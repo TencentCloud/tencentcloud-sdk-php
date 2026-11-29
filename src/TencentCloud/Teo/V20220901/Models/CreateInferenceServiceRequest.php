@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setZoneId(string $ZoneId) 设置<p>站点 ID。</p>
  * @method string getName() 获取<p>推理服务的名称。长度限制不超过 30 个字符，仅支持小写字母、数字、连字符，以字母开头，数字或字母结尾，不支持重复。</p>
  * @method void setName(string $Name) 设置<p>推理服务的名称。长度限制不超过 30 个字符，仅支持小写字母、数字、连字符，以字母开头，数字或字母结尾，不支持重复。</p>
- * @method integer getListenPort() 获取<p>模型服务需要监听的端口。仅支持 1-65535 之间的整数。</p>
- * @method void setListenPort(integer $ListenPort) 设置<p>模型服务需要监听的端口。仅支持 1-65535 之间的整数。</p>
+ * @method integer getListenPort() 获取<p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
+ * @method void setListenPort(integer $ListenPort) 设置<p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
  * @method array getContainers() 获取<p>推理服务的容器配置。当前仅支持设置 1 个容器。</p>
  * @method void setContainers(array $Containers) 设置<p>推理服务的容器配置。当前仅支持设置 1 个容器。</p>
  * @method InferenceResourceConfig getResourceConfig() 获取<p>推理服务的资源配置。</p>
@@ -50,7 +50,7 @@ class CreateInferenceServiceRequest extends AbstractModel
     public $Name;
 
     /**
-     * @var integer <p>模型服务需要监听的端口。仅支持 1-65535 之间的整数。</p>
+     * @var integer <p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
      */
     public $ListenPort;
 
@@ -82,7 +82,7 @@ class CreateInferenceServiceRequest extends AbstractModel
     /**
      * @param string $ZoneId <p>站点 ID。</p>
      * @param string $Name <p>推理服务的名称。长度限制不超过 30 个字符，仅支持小写字母、数字、连字符，以字母开头，数字或字母结尾，不支持重复。</p>
-     * @param integer $ListenPort <p>模型服务需要监听的端口。仅支持 1-65535 之间的整数。</p>
+     * @param integer $ListenPort <p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
      * @param array $Containers <p>推理服务的容器配置。当前仅支持设置 1 个容器。</p>
      * @param InferenceResourceConfig $ResourceConfig <p>推理服务的资源配置。</p>
      * @param InferenceAffinityConfig $AffinityConfig <p>推理服务亲和性配置。</p>

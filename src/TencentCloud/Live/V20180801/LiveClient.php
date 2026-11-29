@@ -53,6 +53,7 @@ use TencentCloud\Live\V20180801\Models as Models;
  * @method Models\CreateCommonMixStreamResponse CreateCommonMixStream(Models\CreateCommonMixStreamRequest $req) 该接口用来创建通用混流。用法与旧接口 mix_streamv2.start_mix_stream_advanced 基本一致。
 注意：当前最多支持16路混流。
 最佳实践：https://cloud.tencent.com/document/product/267/45566
+ * @method Models\CreateCustomDictTemplateResponse CreateCustomDictTemplate(Models\CreateCustomDictTemplateRequest $req) 创建单个字幕模板。
  * @method Models\CreateLiveAvatarCloneFigureResponse CreateLiveAvatarCloneFigure(Models\CreateLiveAvatarCloneFigureRequest $req) 调用该接口，用于创建数字人直播间/AIGC直播间话术。
  * @method Models\CreateLiveAvatarRoomResponse CreateLiveAvatarRoom(Models\CreateLiveAvatarRoomRequest $req) 调用该接口，用于创建数字人直播间。
  * @method Models\CreateLiveAvatarScriptResponse CreateLiveAvatarScript(Models\CreateLiveAvatarScriptRequest $req) 调用该接口，用于创建数字人直播间/AIGC直播间话术。
@@ -134,6 +135,7 @@ use TencentCloud\Live\V20180801\Models as Models;
 3. 创建的截图任务记录在平台侧只保留3个月。
 4. 当前截图任务管理API（CreateScreenshotTask/StopScreenshotTask/DeleteScreenshotTask）与旧API（CreateLiveInstantSnapshot/StopLiveInstantSnapshot）不兼容，两套接口不能混用。
 5. 避免 创建截图任务 与 推流 操作同时进行，可能导致因截图任务未生效而引起任务延迟启动问题，两者操作间隔建议大于3秒。
+ * @method Models\CreateSubtitleTemplateResponse CreateSubtitleTemplate(Models\CreateSubtitleTemplateRequest $req) 创建单个字幕模板。
  * @method Models\CreateVideoRedrawTaskResponse CreateVideoRedrawTask(Models\CreateVideoRedrawTaskRequest $req) 创建AI转绘任务
  * @method Models\DeleteAuditImagesResponse DeleteAuditImages(Models\DeleteAuditImagesRequest $req) 直播审核图库删除图片。
  * @method Models\DeleteAuditKeywordLibResponse DeleteAuditKeywordLib(Models\DeleteAuditKeywordLibRequest $req) 删除关键词库，直播审核功能使用。
@@ -211,6 +213,8 @@ DomainName+AppName+StreamName+TemplateId唯一标识单个转码规则，如需�
  * @method Models\DescribeCasterTransitionTypesResponse DescribeCasterTransitionTypes(Models\DescribeCasterTransitionTypesRequest $req) 该接口用来获取所有的转场名称及其对应的素材url。
  * @method Models\DescribeCasterUserStatusResponse DescribeCasterUserStatus(Models\DescribeCasterUserStatusRequest $req) 本接口用来查询当前APPID导播台业务状态
  * @method Models\DescribeConcurrentRecordStreamNumResponse DescribeConcurrentRecordStreamNum(Models\DescribeConcurrentRecordStreamNumRequest $req) 查询并发录制路数，对慢直播和普通直播适用。
+ * @method Models\DescribeCustomDictTemplateResponse DescribeCustomDictTemplate(Models\DescribeCustomDictTemplateRequest $req) 获取单个字幕热词模板。
+ * @method Models\DescribeCustomDictTemplatesResponse DescribeCustomDictTemplates(Models\DescribeCustomDictTemplatesRequest $req) 返回当前用户的字幕热词模板列表。
  * @method Models\DescribeDeliverBandwidthListResponse DescribeDeliverBandwidthList(Models\DescribeDeliverBandwidthListRequest $req) 查询直播转推计费带宽，查询时间范围最大支持3个月内的数据，时间跨度最长31天。
  * @method Models\DescribeDeliverLogDownListResponse DescribeDeliverLogDownList(Models\DescribeDeliverLogDownListRequest $req) 批量获取转推日志的URL。
  * @method Models\DescribeGroupProIspPlayInfoListResponse DescribeGroupProIspPlayInfoList(Models\DescribeGroupProIspPlayInfoListRequest $req) 该接口为监控数据接口，数据采集及统计方式与计费数据不同，仅供运营分析使用，不能用于计费对账参考。
@@ -341,6 +345,8 @@ DomainName+AppName+StreamName+TemplateId唯一标识单个转码规则，如需�
 查询播放数据，支持按流名称查询详细播放数据，也可按播放域名查询详细总数据，数据延迟4分钟左右。
  * @method Models\DescribeStreamPushInfoListResponse DescribeStreamPushInfoList(Models\DescribeStreamPushInfoListRequest $req) 该接口为监控数据接口，数据采集及统计方式与计费数据不同，仅供运营分析使用，不能用于计费对账参考。
 查询流id的上行推流质量数据，包括音视频的帧率，码率，流逝时间，编码格式等。
+ * @method Models\DescribeSubtitleTemplateResponse DescribeSubtitleTemplate(Models\DescribeSubtitleTemplateRequest $req) 获取单个字幕模板。
+ * @method Models\DescribeSubtitleTemplatesResponse DescribeSubtitleTemplates(Models\DescribeSubtitleTemplatesRequest $req) 返回当前用户的字幕模板列表。
  * @method Models\DescribeTimeShiftRecordDetailResponse DescribeTimeShiftRecordDetail(Models\DescribeTimeShiftRecordDetailRequest $req) 前提调用 DescribeTimeShiftStreamList 获得请求必要参数。查询指定范围内的时移流录制详情，最大支持24小时范围查询。
  * @method Models\DescribeTimeShiftStreamListResponse DescribeTimeShiftStreamList(Models\DescribeTimeShiftStreamListRequest $req) 查询某个时间范围内所有时移流列表。最大支持查询24小时内的数据。
  * @method Models\DescribeTopClientIpSumInfoListResponse DescribeTopClientIpSumInfoList(Models\DescribeTopClientIpSumInfoListRequest $req) 该接口为监控数据接口，数据采集及统计方式与计费数据不同，仅供运营分析使用，不能用于计费对账参考。
@@ -376,6 +382,7 @@ DomainName+AppName+StreamName+TemplateId唯一标识单个转码规则，如需�
  * @method Models\ModifyCasterMarkWordInfoResponse ModifyCasterMarkWordInfo(Models\ModifyCasterMarkWordInfoRequest $req) 该接口用来修改导播台文本配置。
  * @method Models\ModifyCasterOutputInfoResponse ModifyCasterOutputInfo(Models\ModifyCasterOutputInfoRequest $req) 该接口用来修改导播台的推流信息。
 注：只有在主监启动前设置才生效，主监启动后设置，下次推流生效。
+ * @method Models\ModifyCustomDictTemplateResponse ModifyCustomDictTemplate(Models\ModifyCustomDictTemplateRequest $req) 新增自定义词库模板。
  * @method Models\ModifyLiveAvatarRoomResponse ModifyLiveAvatarRoom(Models\ModifyLiveAvatarRoomRequest $req) 调用该接口，用于修改数字人(包括AIGC数字人)直播间。
  * @method Models\ModifyLiveAvatarScriptResponse ModifyLiveAvatarScript(Models\ModifyLiveAvatarScriptRequest $req) 调用该接口，用于修改数字人直播间话术。
  * @method Models\ModifyLiveCallbackTemplateResponse ModifyLiveCallbackTemplate(Models\ModifyLiveCallbackTemplateRequest $req) 修改回调模板。
@@ -398,6 +405,7 @@ DomainName+AppName+StreamName+TemplateId唯一标识单个转码规则，如需�
  * @method Models\ModifyOriginStreamInfoResponse ModifyOriginStreamInfo(Models\ModifyOriginStreamInfoRequest $req) 变更直播源站配置，支持直播源站格式。
  * @method Models\ModifyPullStreamConfigResponse ModifyPullStreamConfig(Models\ModifyPullStreamConfigRequest $req) 更新拉流配置。该接口为已下线接口，请使用新接口 ModifyLivePullStreamTask。
  * @method Models\ModifyPullStreamStatusResponse ModifyPullStreamStatus(Models\ModifyPullStreamStatusRequest $req) 修改直播拉流配置的状态。该接口已下线,请使用新接口 ModifyLivePullStreamTask。
+ * @method Models\ModifySubtitleTemplateResponse ModifySubtitleTemplate(Models\ModifySubtitleTemplateRequest $req) 修改字幕模板。
  * @method Models\ReleaseCasterResponse ReleaseCaster(Models\ReleaseCasterRequest $req) 调用该接口，释放导播台实例，但保留所有的配置。
 执行该接口，预监与主监画面停止，第三方推流停止。
 点播文件与直播地址将停止展示，客户自行推到导播台的流需要手动停止。

@@ -20,114 +20,122 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 推理服务信息。
  *
- * @method string getServiceId() 获取推理服务 ID。
- * @method void setServiceId(string $ServiceId) 设置推理服务 ID。
- * @method string getName() 获取推理服务的名称。
- * @method void setName(string $Name) 设置推理服务的名称。
- * @method string getDescription() 获取描述信息。
- * @method void setDescription(string $Description) 设置描述信息。
- * @method integer getListenPort() 获取模型服务需要监听的端口。仅支持 1-65535 之间的整数。
- * @method void setListenPort(integer $ListenPort) 设置模型服务需要监听的端口。仅支持 1-65535 之间的整数。
- * @method array getRequestPaths() 获取推理服务的请求路径列表。最多支持 20 个路径。
- * @method void setRequestPaths(array $RequestPaths) 设置推理服务的请求路径列表。最多支持 20 个路径。
- * @method array getContainers() 获取推理服务的容器配置。
- * @method void setContainers(array $Containers) 设置推理服务的容器配置。
- * @method InferenceResourceConfig getResourceConfig() 获取推理服务的资源配置。
- * @method void setResourceConfig(InferenceResourceConfig $ResourceConfig) 设置推理服务的资源配置。
- * @method string getStatus() 获取推理服务状态，包含以下几种状态：<li>Deploying：部署中；</li><li>Running：运行中；</li><li>Stopping：停止中；</li><li>Stopped：已停止；</li><li>Exception：异常；</li><li>Banned：被封禁。</li>
- * @method void setStatus(string $Status) 设置推理服务状态，包含以下几种状态：<li>Deploying：部署中；</li><li>Running：运行中；</li><li>Stopping：停止中；</li><li>Stopped：已停止；</li><li>Exception：异常；</li><li>Banned：被封禁。</li>
- * @method string getScalingStatus() 获取伸缩状态。取值有：<li>Normal：稳定运行，无进行中的伸缩操作；</li><li>ScalingOut：扩容中；</li><li>ScalingIn：缩容中。</li>
- * @method void setScalingStatus(string $ScalingStatus) 设置伸缩状态。取值有：<li>Normal：稳定运行，无进行中的伸缩操作；</li><li>ScalingOut：扩容中；</li><li>ScalingIn：缩容中。</li>
- * @method integer getCurrentInstanceCount() 获取当前运行中的实例数量。
- * @method void setCurrentInstanceCount(integer $CurrentInstanceCount) 设置当前运行中的实例数量。
- * @method string getInferenceURL() 获取推理访问地址，可通过链接访问底层模型进行推理。
- * @method void setInferenceURL(string $InferenceURL) 设置推理访问地址，可通过链接访问底层模型进行推理。
- * @method string getCreateTime() 获取创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
- * @method void setCreateTime(string $CreateTime) 设置创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
- * @method string getUpdateTime() 获取最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
- * @method void setUpdateTime(string $UpdateTime) 设置最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
+ * @method string getServiceId() 获取<p>推理服务 ID。</p>
+ * @method void setServiceId(string $ServiceId) 设置<p>推理服务 ID。</p>
+ * @method string getName() 获取<p>推理服务的名称。</p>
+ * @method void setName(string $Name) 设置<p>推理服务的名称。</p>
+ * @method string getDescription() 获取<p>描述信息。</p>
+ * @method void setDescription(string $Description) 设置<p>描述信息。</p>
+ * @method integer getListenPort() 获取<p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
+ * @method void setListenPort(integer $ListenPort) 设置<p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
+ * @method array getRequestPaths() 获取<p>推理服务的请求路径列表。最多支持 20 个路径。</p>
+ * @method void setRequestPaths(array $RequestPaths) 设置<p>推理服务的请求路径列表。最多支持 20 个路径。</p>
+ * @method array getContainers() 获取<p>推理服务的容器配置。</p>
+ * @method void setContainers(array $Containers) 设置<p>推理服务的容器配置。</p>
+ * @method InferenceResourceConfig getResourceConfig() 获取<p>推理服务的资源配置。</p>
+ * @method void setResourceConfig(InferenceResourceConfig $ResourceConfig) 设置<p>推理服务的资源配置。</p>
+ * @method InferenceAffinityConfig getAffinityConfig() 获取<p>推理服务亲和性配置。</p>
+ * @method void setAffinityConfig(InferenceAffinityConfig $AffinityConfig) 设置<p>推理服务亲和性配置。</p>
+ * @method string getStatus() 获取<p>推理服务状态，包含以下几种状态：<li>Deploying：部署中；</li><li>Running：运行中；</li><li>Stopping：停止中；</li><li>Stopped：已停止；</li><li>Exception：异常；</li><li>Banned：被封禁。</li></p>
+ * @method void setStatus(string $Status) 设置<p>推理服务状态，包含以下几种状态：<li>Deploying：部署中；</li><li>Running：运行中；</li><li>Stopping：停止中；</li><li>Stopped：已停止；</li><li>Exception：异常；</li><li>Banned：被封禁。</li></p>
+ * @method string getScalingStatus() 获取<p>伸缩状态。取值有：<li>Normal：稳定运行，无进行中的伸缩操作；</li><li>ScalingOut：扩容中；</li><li>ScalingIn：缩容中。</li></p>
+ * @method void setScalingStatus(string $ScalingStatus) 设置<p>伸缩状态。取值有：<li>Normal：稳定运行，无进行中的伸缩操作；</li><li>ScalingOut：扩容中；</li><li>ScalingIn：缩容中。</li></p>
+ * @method integer getCurrentInstanceCount() 获取<p>当前运行中的实例数量。</p>
+ * @method void setCurrentInstanceCount(integer $CurrentInstanceCount) 设置<p>当前运行中的实例数量。</p>
+ * @method string getInferenceURL() 获取<p>推理访问地址，可通过链接访问底层模型进行推理。</p>
+ * @method void setInferenceURL(string $InferenceURL) 设置<p>推理访问地址，可通过链接访问底层模型进行推理。</p>
+ * @method string getCreateTime() 获取<p>创建时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
+ * @method void setCreateTime(string $CreateTime) 设置<p>创建时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
+ * @method string getUpdateTime() 获取<p>最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
+ * @method void setUpdateTime(string $UpdateTime) 设置<p>最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
  */
 class InferenceService extends AbstractModel
 {
     /**
-     * @var string 推理服务 ID。
+     * @var string <p>推理服务 ID。</p>
      */
     public $ServiceId;
 
     /**
-     * @var string 推理服务的名称。
+     * @var string <p>推理服务的名称。</p>
      */
     public $Name;
 
     /**
-     * @var string 描述信息。
+     * @var string <p>描述信息。</p>
      */
     public $Description;
 
     /**
-     * @var integer 模型服务需要监听的端口。仅支持 1-65535 之间的整数。
+     * @var integer <p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
      */
     public $ListenPort;
 
     /**
-     * @var array 推理服务的请求路径列表。最多支持 20 个路径。
+     * @var array <p>推理服务的请求路径列表。最多支持 20 个路径。</p>
      */
     public $RequestPaths;
 
     /**
-     * @var array 推理服务的容器配置。
+     * @var array <p>推理服务的容器配置。</p>
      */
     public $Containers;
 
     /**
-     * @var InferenceResourceConfig 推理服务的资源配置。
+     * @var InferenceResourceConfig <p>推理服务的资源配置。</p>
      */
     public $ResourceConfig;
 
     /**
-     * @var string 推理服务状态，包含以下几种状态：<li>Deploying：部署中；</li><li>Running：运行中；</li><li>Stopping：停止中；</li><li>Stopped：已停止；</li><li>Exception：异常；</li><li>Banned：被封禁。</li>
+     * @var InferenceAffinityConfig <p>推理服务亲和性配置。</p>
+     */
+    public $AffinityConfig;
+
+    /**
+     * @var string <p>推理服务状态，包含以下几种状态：<li>Deploying：部署中；</li><li>Running：运行中；</li><li>Stopping：停止中；</li><li>Stopped：已停止；</li><li>Exception：异常；</li><li>Banned：被封禁。</li></p>
      */
     public $Status;
 
     /**
-     * @var string 伸缩状态。取值有：<li>Normal：稳定运行，无进行中的伸缩操作；</li><li>ScalingOut：扩容中；</li><li>ScalingIn：缩容中。</li>
+     * @var string <p>伸缩状态。取值有：<li>Normal：稳定运行，无进行中的伸缩操作；</li><li>ScalingOut：扩容中；</li><li>ScalingIn：缩容中。</li></p>
      */
     public $ScalingStatus;
 
     /**
-     * @var integer 当前运行中的实例数量。
+     * @var integer <p>当前运行中的实例数量。</p>
      */
     public $CurrentInstanceCount;
 
     /**
-     * @var string 推理访问地址，可通过链接访问底层模型进行推理。
+     * @var string <p>推理访问地址，可通过链接访问底层模型进行推理。</p>
      */
     public $InferenceURL;
 
     /**
-     * @var string 创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
+     * @var string <p>创建时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
      */
     public $CreateTime;
 
     /**
-     * @var string 最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
+     * @var string <p>最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
      */
     public $UpdateTime;
 
     /**
-     * @param string $ServiceId 推理服务 ID。
-     * @param string $Name 推理服务的名称。
-     * @param string $Description 描述信息。
-     * @param integer $ListenPort 模型服务需要监听的端口。仅支持 1-65535 之间的整数。
-     * @param array $RequestPaths 推理服务的请求路径列表。最多支持 20 个路径。
-     * @param array $Containers 推理服务的容器配置。
-     * @param InferenceResourceConfig $ResourceConfig 推理服务的资源配置。
-     * @param string $Status 推理服务状态，包含以下几种状态：<li>Deploying：部署中；</li><li>Running：运行中；</li><li>Stopping：停止中；</li><li>Stopped：已停止；</li><li>Exception：异常；</li><li>Banned：被封禁。</li>
-     * @param string $ScalingStatus 伸缩状态。取值有：<li>Normal：稳定运行，无进行中的伸缩操作；</li><li>ScalingOut：扩容中；</li><li>ScalingIn：缩容中。</li>
-     * @param integer $CurrentInstanceCount 当前运行中的实例数量。
-     * @param string $InferenceURL 推理访问地址，可通过链接访问底层模型进行推理。
-     * @param string $CreateTime 创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
-     * @param string $UpdateTime 最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
+     * @param string $ServiceId <p>推理服务 ID。</p>
+     * @param string $Name <p>推理服务的名称。</p>
+     * @param string $Description <p>描述信息。</p>
+     * @param integer $ListenPort <p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
+     * @param array $RequestPaths <p>推理服务的请求路径列表。最多支持 20 个路径。</p>
+     * @param array $Containers <p>推理服务的容器配置。</p>
+     * @param InferenceResourceConfig $ResourceConfig <p>推理服务的资源配置。</p>
+     * @param InferenceAffinityConfig $AffinityConfig <p>推理服务亲和性配置。</p>
+     * @param string $Status <p>推理服务状态，包含以下几种状态：<li>Deploying：部署中；</li><li>Running：运行中；</li><li>Stopping：停止中；</li><li>Stopped：已停止；</li><li>Exception：异常；</li><li>Banned：被封禁。</li></p>
+     * @param string $ScalingStatus <p>伸缩状态。取值有：<li>Normal：稳定运行，无进行中的伸缩操作；</li><li>ScalingOut：扩容中；</li><li>ScalingIn：缩容中。</li></p>
+     * @param integer $CurrentInstanceCount <p>当前运行中的实例数量。</p>
+     * @param string $InferenceURL <p>推理访问地址，可通过链接访问底层模型进行推理。</p>
+     * @param string $CreateTime <p>创建时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
+     * @param string $UpdateTime <p>最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
      */
     function __construct()
     {
@@ -174,6 +182,11 @@ class InferenceService extends AbstractModel
         if (array_key_exists("ResourceConfig",$param) and $param["ResourceConfig"] !== null) {
             $this->ResourceConfig = new InferenceResourceConfig();
             $this->ResourceConfig->deserialize($param["ResourceConfig"]);
+        }
+
+        if (array_key_exists("AffinityConfig",$param) and $param["AffinityConfig"] !== null) {
+            $this->AffinityConfig = new InferenceAffinityConfig();
+            $this->AffinityConfig->deserialize($param["AffinityConfig"]);
         }
 
         if (array_key_exists("Status",$param) and $param["Status"] !== null) {

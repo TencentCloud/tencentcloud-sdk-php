@@ -36,6 +36,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setResourceBaseType(string $ResourceBaseType) 设置<p>类型为ComputeResource和EMR以及默认，默认为EMR</p>
  * @method string getComputeResourceId() 获取<p>计算资源id</p>
  * @method void setComputeResourceId(string $ComputeResourceId) 设置<p>计算资源id</p>
+ * @method string getNativeNodeType() 获取<p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+ * @method void setNativeNodeType(string $NativeNodeType) 设置<p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
  */
 class DescribeNodeSpecRequest extends AbstractModel
 {
@@ -80,6 +82,11 @@ class DescribeNodeSpecRequest extends AbstractModel
     public $ComputeResourceId;
 
     /**
+     * @var string <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+     */
+    public $NativeNodeType;
+
+    /**
      * @param integer $ZoneId <p>可用区Id，可以通过<a href="https://cloud.tencent.com/document/product/1596/77929">可用区列表</a>查询相关信息</p>
      * @param integer $CvmPayMode <p>0,按量，1包年包月，99按量+包年包月，错填将不会展示费用信息</p>
      * @param string $NodeType <p>节点类型,Master,Core,Task,Router,All</p>
@@ -88,6 +95,7 @@ class DescribeNodeSpecRequest extends AbstractModel
      * @param string $SceneName <p>场景名</p>
      * @param string $ResourceBaseType <p>类型为ComputeResource和EMR以及默认，默认为EMR</p>
      * @param string $ComputeResourceId <p>计算资源id</p>
+     * @param string $NativeNodeType <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
      */
     function __construct()
     {
@@ -132,6 +140,10 @@ class DescribeNodeSpecRequest extends AbstractModel
 
         if (array_key_exists("ComputeResourceId",$param) and $param["ComputeResourceId"] !== null) {
             $this->ComputeResourceId = $param["ComputeResourceId"];
+        }
+
+        if (array_key_exists("NativeNodeType",$param) and $param["NativeNodeType"] !== null) {
+            $this->NativeNodeType = $param["NativeNodeType"];
         }
     }
 }

@@ -71,7 +71,7 @@ use TencentCloud\Tokenhub\V20260322\Models as Models;
 以模型为基准展示所有在线文本类型模型的接入点概览，支持按状态、计费方式、创建来源等条件筛选，使用 Offset/Limit 分页。
  * @method Models\DescribeModelListResponse DescribeModelList(Models\DescribeModelListRequest $req) 查询模型列表。
 
-支持按模型 ID、模型名称、模型能力等条件筛选，支持分页和排序。
+支持按模型 ID、模型名称等条件筛选，支持分页和排序。
  * @method Models\DescribeModelQuotaResponse DescribeModelQuota(Models\DescribeModelQuotaRequest $req) 查询指定模型的 TPM 和 QPM 配额上限。
  * @method Models\DescribeTokenPlanResponse DescribeTokenPlan(Models\DescribeTokenPlanRequest $req) 查询 TokenPlan 套餐详情。
 

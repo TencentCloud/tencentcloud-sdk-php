@@ -25,6 +25,7 @@ use TencentCloud\Emr\V20190103\Models as Models;
 /**
  * @method Models\AddMetricScaleStrategyResponse AddMetricScaleStrategy(Models\AddMetricScaleStrategyRequest $req) 添加扩缩容规则，按负载和时间
  * @method Models\AddNodeResourceConfigResponse AddNodeResourceConfig(Models\AddNodeResourceConfigRequest $req) 增加当前集群的节点规格配置
+ * @method Models\AddShellScriptTaskResponse AddShellScriptTask(Models\AddShellScriptTaskRequest $req) 生成集群脚本任务
  * @method Models\AddUsersForUserManagerResponse AddUsersForUserManager(Models\AddUsersForUserManagerRequest $req) 该接口支持安装了OpenLdap组件的集群。
 新增用户列表（用户管理）。
  * @method Models\AttachDisksResponse AttachDisks(Models\AttachDisksRequest $req) 云盘挂载

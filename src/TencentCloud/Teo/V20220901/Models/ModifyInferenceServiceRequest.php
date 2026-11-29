@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setZoneId(string $ZoneId) 设置<p>站点 ID。</p>
  * @method string getServiceId() 获取<p>推理服务 ID。</p>
  * @method void setServiceId(string $ServiceId) 设置<p>推理服务 ID。</p>
- * @method integer getListenPort() 获取<p>模型服务需要监听的端口。仅支持 1-65535 之间的整数。</p>
- * @method void setListenPort(integer $ListenPort) 设置<p>模型服务需要监听的端口。仅支持 1-65535 之间的整数。</p>
+ * @method integer getListenPort() 获取<p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
+ * @method void setListenPort(integer $ListenPort) 设置<p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
  * @method array getRequestPaths() 获取<p>推理服务的请求路径列表。最多支持 20 个路径。</p>
  * @method void setRequestPaths(array $RequestPaths) 设置<p>推理服务的请求路径列表。最多支持 20 个路径。</p>
  * @method array getContainers() 获取<p>推理服务的容器配置。当前仅支持设置 1 个容器。</p>
@@ -50,7 +50,7 @@ class ModifyInferenceServiceRequest extends AbstractModel
     public $ServiceId;
 
     /**
-     * @var integer <p>模型服务需要监听的端口。仅支持 1-65535 之间的整数。</p>
+     * @var integer <p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
      */
     public $ListenPort;
 
@@ -82,7 +82,7 @@ class ModifyInferenceServiceRequest extends AbstractModel
     /**
      * @param string $ZoneId <p>站点 ID。</p>
      * @param string $ServiceId <p>推理服务 ID。</p>
-     * @param integer $ListenPort <p>模型服务需要监听的端口。仅支持 1-65535 之间的整数。</p>
+     * @param integer $ListenPort <p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
      * @param array $RequestPaths <p>推理服务的请求路径列表。最多支持 20 个路径。</p>
      * @param array $Containers <p>推理服务的容器配置。当前仅支持设置 1 个容器。</p>
      * @param InferenceResourceConfigForModify $ResourceConfig <p>推理服务的资源配置。</p>

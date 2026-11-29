@@ -24,6 +24,8 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setCatalogId(string $CatalogId) 设置新创建的数据目录的id
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method boolean getMetaCollectTaskConfigured() 获取采集任务是否正常配置：仅确认任务已持久化时为 true；未开启、创建失败或无法确认时为 false。不包含首次执行结果，目录创建结果不受该字段影响。
+ * @method void setMetaCollectTaskConfigured(boolean $MetaCollectTaskConfigured) 设置采集任务是否正常配置：仅确认任务已持久化时为 true；未开启、创建失败或无法确认时为 false。不包含首次执行结果，目录创建结果不受该字段影响。
  */
 class CreateCatalogRsp extends AbstractModel
 {
@@ -34,8 +36,14 @@ class CreateCatalogRsp extends AbstractModel
     public $CatalogId;
 
     /**
+     * @var boolean 采集任务是否正常配置：仅确认任务已持久化时为 true；未开启、创建失败或无法确认时为 false。不包含首次执行结果，目录创建结果不受该字段影响。
+     */
+    public $MetaCollectTaskConfigured;
+
+    /**
      * @param string $CatalogId 新创建的数据目录的id
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param boolean $MetaCollectTaskConfigured 采集任务是否正常配置：仅确认任务已持久化时为 true；未开启、创建失败或无法确认时为 false。不包含首次执行结果，目录创建结果不受该字段影响。
      */
     function __construct()
     {
@@ -52,6 +60,10 @@ class CreateCatalogRsp extends AbstractModel
         }
         if (array_key_exists("CatalogId",$param) and $param["CatalogId"] !== null) {
             $this->CatalogId = $param["CatalogId"];
+        }
+
+        if (array_key_exists("MetaCollectTaskConfigured",$param) and $param["MetaCollectTaskConfigured"] !== null) {
+            $this->MetaCollectTaskConfigured = $param["MetaCollectTaskConfigured"];
         }
     }
 }

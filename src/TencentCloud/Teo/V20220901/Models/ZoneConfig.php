@@ -20,285 +20,285 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 站点加速配置。
  *
- * @method SmartRoutingParameters getSmartRouting() 获取智能加速配置。
+ * @method SmartRoutingParameters getSmartRouting() 获取<p>智能加速配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setSmartRouting(SmartRoutingParameters $SmartRouting) 设置智能加速配置。
+ * @method void setSmartRouting(SmartRoutingParameters $SmartRouting) 设置<p>智能加速配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method CacheConfigParameters getCache() 获取缓存过期时间配置。
+ * @method CacheConfigParameters getCache() 获取<p>缓存过期时间配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setCache(CacheConfigParameters $Cache) 设置缓存过期时间配置。
+ * @method void setCache(CacheConfigParameters $Cache) 设置<p>缓存过期时间配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method MaxAgeParameters getMaxAge() 获取浏览器缓存配置。
+ * @method MaxAgeParameters getMaxAge() 获取<p>浏览器缓存配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setMaxAge(MaxAgeParameters $MaxAge) 设置浏览器缓存配置。
+ * @method void setMaxAge(MaxAgeParameters $MaxAge) 设置<p>浏览器缓存配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method CacheKeyConfigParameters getCacheKey() 获取节点缓存键配置。
+ * @method CacheKeyConfigParameters getCacheKey() 获取<p>节点缓存键配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setCacheKey(CacheKeyConfigParameters $CacheKey) 设置节点缓存键配置。
+ * @method void setCacheKey(CacheKeyConfigParameters $CacheKey) 设置<p>节点缓存键配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method CachePrefreshParameters getCachePrefresh() 获取缓存预刷新配置。
+ * @method CachePrefreshParameters getCachePrefresh() 获取<p>缓存预刷新配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setCachePrefresh(CachePrefreshParameters $CachePrefresh) 设置缓存预刷新配置。
+ * @method void setCachePrefresh(CachePrefreshParameters $CachePrefresh) 设置<p>缓存预刷新配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method OfflineCacheParameters getOfflineCache() 获取离线缓存配置。
+ * @method OfflineCacheParameters getOfflineCache() 获取<p>离线缓存配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setOfflineCache(OfflineCacheParameters $OfflineCache) 设置离线缓存配置。
+ * @method void setOfflineCache(OfflineCacheParameters $OfflineCache) 设置<p>离线缓存配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method CompressionParameters getCompression() 获取智能压缩配置。
+ * @method CompressionParameters getCompression() 获取<p>智能压缩配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setCompression(CompressionParameters $Compression) 设置智能压缩配置。
+ * @method void setCompression(CompressionParameters $Compression) 设置<p>智能压缩配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method ForceRedirectHTTPSParameters getForceRedirectHTTPS() 获取访问协议强制 HTTPS 跳转配置。
+ * @method ForceRedirectHTTPSParameters getForceRedirectHTTPS() 获取<p>访问协议强制 HTTPS 跳转配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setForceRedirectHTTPS(ForceRedirectHTTPSParameters $ForceRedirectHTTPS) 设置访问协议强制 HTTPS 跳转配置。
+ * @method void setForceRedirectHTTPS(ForceRedirectHTTPSParameters $ForceRedirectHTTPS) 设置<p>访问协议强制 HTTPS 跳转配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method HSTSParameters getHSTS() 获取HSTS 相关配置。
+ * @method HSTSParameters getHSTS() 获取<p>HSTS 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setHSTS(HSTSParameters $HSTS) 设置HSTS 相关配置。
+ * @method void setHSTS(HSTSParameters $HSTS) 设置<p>HSTS 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method TLSConfigParameters getTLSConfig() 获取TLS 相关配置。
+ * @method TLSConfigParameters getTLSConfig() 获取<p>TLS 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTLSConfig(TLSConfigParameters $TLSConfig) 设置TLS 相关配置。
+ * @method void setTLSConfig(TLSConfigParameters $TLSConfig) 设置<p>TLS 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method OCSPStaplingParameters getOCSPStapling() 获取OCSP 装订配置。
+ * @method OCSPStaplingParameters getOCSPStapling() 获取<p>OCSP 装订配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setOCSPStapling(OCSPStaplingParameters $OCSPStapling) 设置OCSP 装订配置。
+ * @method void setOCSPStapling(OCSPStaplingParameters $OCSPStapling) 设置<p>OCSP 装订配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method HTTP2Parameters getHTTP2() 获取HTTP2 相关配置。
+ * @method HTTP2Parameters getHTTP2() 获取<p>HTTP2 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setHTTP2(HTTP2Parameters $HTTP2) 设置HTTP2 相关配置。
+ * @method void setHTTP2(HTTP2Parameters $HTTP2) 设置<p>HTTP2 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method QUICParameters getQUIC() 获取QUIC 访问配置。
+ * @method QUICParameters getQUIC() 获取<p>QUIC 访问配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setQUIC(QUICParameters $QUIC) 设置QUIC 访问配置。
+ * @method void setQUIC(QUICParameters $QUIC) 设置<p>QUIC 访问配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method UpstreamHTTP2Parameters getUpstreamHTTP2() 获取HTTP2 回源配置。
+ * @method UpstreamHTTP2Parameters getUpstreamHTTP2() 获取<p>HTTP2 回源配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setUpstreamHTTP2(UpstreamHTTP2Parameters $UpstreamHTTP2) 设置HTTP2 回源配置。
+ * @method void setUpstreamHTTP2(UpstreamHTTP2Parameters $UpstreamHTTP2) 设置<p>HTTP2 回源配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method IPv6Parameters getIPv6() 获取IPv6 访问配置。
+ * @method IPv6Parameters getIPv6() 获取<p>IPv6 访问配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setIPv6(IPv6Parameters $IPv6) 设置IPv6 访问配置。
+ * @method void setIPv6(IPv6Parameters $IPv6) 设置<p>IPv6 访问配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method WebSocketParameters getWebSocket() 获取WebSocket 配置。
+ * @method WebSocketParameters getWebSocket() 获取<p>WebSocket 配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setWebSocket(WebSocketParameters $WebSocket) 设置WebSocket 配置。
+ * @method void setWebSocket(WebSocketParameters $WebSocket) 设置<p>WebSocket 配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method PostMaxSizeParameters getPostMaxSize() 获取POST 请求传输配置。
+ * @method PostMaxSizeParameters getPostMaxSize() 获取<p>POST 请求传输配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setPostMaxSize(PostMaxSizeParameters $PostMaxSize) 设置POST 请求传输配置。
+ * @method void setPostMaxSize(PostMaxSizeParameters $PostMaxSize) 设置<p>POST 请求传输配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method ClientIPHeaderParameters getClientIPHeader() 获取客户端 IP 回源请求头配置。
+ * @method ClientIPHeaderParameters getClientIPHeader() 获取<p>客户端 IP 回源请求头配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setClientIPHeader(ClientIPHeaderParameters $ClientIPHeader) 设置客户端 IP 回源请求头配置。
+ * @method void setClientIPHeader(ClientIPHeaderParameters $ClientIPHeader) 设置<p>客户端 IP 回源请求头配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method ClientIPCountryParameters getClientIPCountry() 获取回源时是否携带客户端 IP 所属地域信息的配置。
+ * @method ClientIPCountryParameters getClientIPCountry() 获取<p>回源时是否携带客户端 IP 所属地域信息的配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setClientIPCountry(ClientIPCountryParameters $ClientIPCountry) 设置回源时是否携带客户端 IP 所属地域信息的配置。
+ * @method void setClientIPCountry(ClientIPCountryParameters $ClientIPCountry) 设置<p>回源时是否携带客户端 IP 所属地域信息的配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method GrpcParameters getGrpc() 获取gRPC 协议支持配置。
+ * @method GrpcParameters getGrpc() 获取<p>gRPC 协议支持配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setGrpc(GrpcParameters $Grpc) 设置gRPC 协议支持配置。
+ * @method void setGrpc(GrpcParameters $Grpc) 设置<p>gRPC 协议支持配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method NetworkErrorLoggingParameters getNetworkErrorLogging() 获取网络错误日志记录配置。
+ * @method NetworkErrorLoggingParameters getNetworkErrorLogging() 获取<p>网络错误日志记录配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setNetworkErrorLogging(NetworkErrorLoggingParameters $NetworkErrorLogging) 设置网络错误日志记录配置。
+ * @method void setNetworkErrorLogging(NetworkErrorLoggingParameters $NetworkErrorLogging) 设置<p>网络错误日志记录配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method AccelerateMainlandParameters getAccelerateMainland() 获取中国大陆加速优化配置。
+ * @method AccelerateMainlandParameters getAccelerateMainland() 获取<p>中国大陆加速优化配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setAccelerateMainland(AccelerateMainlandParameters $AccelerateMainland) 设置中国大陆加速优化配置。
+ * @method void setAccelerateMainland(AccelerateMainlandParameters $AccelerateMainland) 设置<p>中国大陆加速优化配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method StandardDebugParameters getStandardDebug() 获取标准 Debug 配置。
+ * @method StandardDebugParameters getStandardDebug() 获取<p>标准 Debug 配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setStandardDebug(StandardDebugParameters $StandardDebug) 设置标准 Debug 配置。
+ * @method void setStandardDebug(StandardDebugParameters $StandardDebug) 设置<p>标准 Debug 配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class ZoneConfig extends AbstractModel
 {
     /**
-     * @var SmartRoutingParameters 智能加速配置。
+     * @var SmartRoutingParameters <p>智能加速配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $SmartRouting;
 
     /**
-     * @var CacheConfigParameters 缓存过期时间配置。
+     * @var CacheConfigParameters <p>缓存过期时间配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Cache;
 
     /**
-     * @var MaxAgeParameters 浏览器缓存配置。
+     * @var MaxAgeParameters <p>浏览器缓存配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $MaxAge;
 
     /**
-     * @var CacheKeyConfigParameters 节点缓存键配置。
+     * @var CacheKeyConfigParameters <p>节点缓存键配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $CacheKey;
 
     /**
-     * @var CachePrefreshParameters 缓存预刷新配置。
+     * @var CachePrefreshParameters <p>缓存预刷新配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $CachePrefresh;
 
     /**
-     * @var OfflineCacheParameters 离线缓存配置。
+     * @var OfflineCacheParameters <p>离线缓存配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $OfflineCache;
 
     /**
-     * @var CompressionParameters 智能压缩配置。
+     * @var CompressionParameters <p>智能压缩配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Compression;
 
     /**
-     * @var ForceRedirectHTTPSParameters 访问协议强制 HTTPS 跳转配置。
+     * @var ForceRedirectHTTPSParameters <p>访问协议强制 HTTPS 跳转配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ForceRedirectHTTPS;
 
     /**
-     * @var HSTSParameters HSTS 相关配置。
+     * @var HSTSParameters <p>HSTS 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $HSTS;
 
     /**
-     * @var TLSConfigParameters TLS 相关配置。
+     * @var TLSConfigParameters <p>TLS 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TLSConfig;
 
     /**
-     * @var OCSPStaplingParameters OCSP 装订配置。
+     * @var OCSPStaplingParameters <p>OCSP 装订配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $OCSPStapling;
 
     /**
-     * @var HTTP2Parameters HTTP2 相关配置。
+     * @var HTTP2Parameters <p>HTTP2 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $HTTP2;
 
     /**
-     * @var QUICParameters QUIC 访问配置。
+     * @var QUICParameters <p>QUIC 访问配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $QUIC;
 
     /**
-     * @var UpstreamHTTP2Parameters HTTP2 回源配置。
+     * @var UpstreamHTTP2Parameters <p>HTTP2 回源配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $UpstreamHTTP2;
 
     /**
-     * @var IPv6Parameters IPv6 访问配置。
+     * @var IPv6Parameters <p>IPv6 访问配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $IPv6;
 
     /**
-     * @var WebSocketParameters WebSocket 配置。
+     * @var WebSocketParameters <p>WebSocket 配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $WebSocket;
 
     /**
-     * @var PostMaxSizeParameters POST 请求传输配置。
+     * @var PostMaxSizeParameters <p>POST 请求传输配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $PostMaxSize;
 
     /**
-     * @var ClientIPHeaderParameters 客户端 IP 回源请求头配置。
+     * @var ClientIPHeaderParameters <p>客户端 IP 回源请求头配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ClientIPHeader;
 
     /**
-     * @var ClientIPCountryParameters 回源时是否携带客户端 IP 所属地域信息的配置。
+     * @var ClientIPCountryParameters <p>回源时是否携带客户端 IP 所属地域信息的配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ClientIPCountry;
 
     /**
-     * @var GrpcParameters gRPC 协议支持配置。
+     * @var GrpcParameters <p>gRPC 协议支持配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Grpc;
 
     /**
-     * @var NetworkErrorLoggingParameters 网络错误日志记录配置。
+     * @var NetworkErrorLoggingParameters <p>网络错误日志记录配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $NetworkErrorLogging;
 
     /**
-     * @var AccelerateMainlandParameters 中国大陆加速优化配置。
+     * @var AccelerateMainlandParameters <p>中国大陆加速优化配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $AccelerateMainland;
 
     /**
-     * @var StandardDebugParameters 标准 Debug 配置。
+     * @var StandardDebugParameters <p>标准 Debug 配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $StandardDebug;
 
     /**
-     * @param SmartRoutingParameters $SmartRouting 智能加速配置。
+     * @param SmartRoutingParameters $SmartRouting <p>智能加速配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param CacheConfigParameters $Cache 缓存过期时间配置。
+     * @param CacheConfigParameters $Cache <p>缓存过期时间配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param MaxAgeParameters $MaxAge 浏览器缓存配置。
+     * @param MaxAgeParameters $MaxAge <p>浏览器缓存配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param CacheKeyConfigParameters $CacheKey 节点缓存键配置。
+     * @param CacheKeyConfigParameters $CacheKey <p>节点缓存键配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param CachePrefreshParameters $CachePrefresh 缓存预刷新配置。
+     * @param CachePrefreshParameters $CachePrefresh <p>缓存预刷新配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param OfflineCacheParameters $OfflineCache 离线缓存配置。
+     * @param OfflineCacheParameters $OfflineCache <p>离线缓存配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param CompressionParameters $Compression 智能压缩配置。
+     * @param CompressionParameters $Compression <p>智能压缩配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param ForceRedirectHTTPSParameters $ForceRedirectHTTPS 访问协议强制 HTTPS 跳转配置。
+     * @param ForceRedirectHTTPSParameters $ForceRedirectHTTPS <p>访问协议强制 HTTPS 跳转配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param HSTSParameters $HSTS HSTS 相关配置。
+     * @param HSTSParameters $HSTS <p>HSTS 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param TLSConfigParameters $TLSConfig TLS 相关配置。
+     * @param TLSConfigParameters $TLSConfig <p>TLS 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param OCSPStaplingParameters $OCSPStapling OCSP 装订配置。
+     * @param OCSPStaplingParameters $OCSPStapling <p>OCSP 装订配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param HTTP2Parameters $HTTP2 HTTP2 相关配置。
+     * @param HTTP2Parameters $HTTP2 <p>HTTP2 相关配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param QUICParameters $QUIC QUIC 访问配置。
+     * @param QUICParameters $QUIC <p>QUIC 访问配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param UpstreamHTTP2Parameters $UpstreamHTTP2 HTTP2 回源配置。
+     * @param UpstreamHTTP2Parameters $UpstreamHTTP2 <p>HTTP2 回源配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param IPv6Parameters $IPv6 IPv6 访问配置。
+     * @param IPv6Parameters $IPv6 <p>IPv6 访问配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param WebSocketParameters $WebSocket WebSocket 配置。
+     * @param WebSocketParameters $WebSocket <p>WebSocket 配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param PostMaxSizeParameters $PostMaxSize POST 请求传输配置。
+     * @param PostMaxSizeParameters $PostMaxSize <p>POST 请求传输配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param ClientIPHeaderParameters $ClientIPHeader 客户端 IP 回源请求头配置。
+     * @param ClientIPHeaderParameters $ClientIPHeader <p>客户端 IP 回源请求头配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param ClientIPCountryParameters $ClientIPCountry 回源时是否携带客户端 IP 所属地域信息的配置。
+     * @param ClientIPCountryParameters $ClientIPCountry <p>回源时是否携带客户端 IP 所属地域信息的配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param GrpcParameters $Grpc gRPC 协议支持配置。
+     * @param GrpcParameters $Grpc <p>gRPC 协议支持配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param NetworkErrorLoggingParameters $NetworkErrorLogging 网络错误日志记录配置。
+     * @param NetworkErrorLoggingParameters $NetworkErrorLogging <p>网络错误日志记录配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param AccelerateMainlandParameters $AccelerateMainland 中国大陆加速优化配置。
+     * @param AccelerateMainlandParameters $AccelerateMainland <p>中国大陆加速优化配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param StandardDebugParameters $StandardDebug 标准 Debug 配置。
+     * @param StandardDebugParameters $StandardDebug <p>标准 Debug 配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()

@@ -20,66 +20,74 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeNodeResourceConfigFast请求参数结构体
  *
- * @method string getInstanceId() 获取集群实例Id
- * @method void setInstanceId(string $InstanceId) 设置集群实例Id
- * @method string getResourceType() 获取节点类型 CORE TASK ROUTER ALL
- * @method void setResourceType(string $ResourceType) 设置节点类型 CORE TASK ROUTER ALL
- * @method integer getPayMode() 获取计费类型
- * @method void setPayMode(integer $PayMode) 设置计费类型
- * @method integer getZoneId() 获取可用区ID
- * @method void setZoneId(integer $ZoneId) 设置可用区ID
- * @method string getResourceBaseType() 获取类型为ComputeResource和EMR以及默认，默认为EMR
- * @method void setResourceBaseType(string $ResourceBaseType) 设置类型为ComputeResource和EMR以及默认，默认为EMR
- * @method string getComputeResourceId() 获取计算资源id
- * @method void setComputeResourceId(string $ComputeResourceId) 设置计算资源id
- * @method string getHardwareResourceType() 获取硬件类型
- * @method void setHardwareResourceType(string $HardwareResourceType) 设置硬件类型
+ * @method string getInstanceId() 获取<p>集群实例Id</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>集群实例Id</p>
+ * @method string getResourceType() 获取<p>节点类型 CORE TASK ROUTER ALL</p>
+ * @method void setResourceType(string $ResourceType) 设置<p>节点类型 CORE TASK ROUTER ALL</p>
+ * @method integer getPayMode() 获取<p>计费类型</p>
+ * @method void setPayMode(integer $PayMode) 设置<p>计费类型</p>
+ * @method integer getZoneId() 获取<p>可用区ID</p>
+ * @method void setZoneId(integer $ZoneId) 设置<p>可用区ID</p>
+ * @method string getResourceBaseType() 获取<p>类型为ComputeResource和EMR以及默认，默认为EMR</p>
+ * @method void setResourceBaseType(string $ResourceBaseType) 设置<p>类型为ComputeResource和EMR以及默认，默认为EMR</p>
+ * @method string getComputeResourceId() 获取<p>计算资源id</p>
+ * @method void setComputeResourceId(string $ComputeResourceId) 设置<p>计算资源id</p>
+ * @method string getHardwareResourceType() 获取<p>硬件类型</p>
+ * @method void setHardwareResourceType(string $HardwareResourceType) 设置<p>硬件类型</p>
+ * @method string getNodeType() 获取<p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+ * @method void setNodeType(string $NodeType) 设置<p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
  */
 class DescribeNodeResourceConfigFastRequest extends AbstractModel
 {
     /**
-     * @var string 集群实例Id
+     * @var string <p>集群实例Id</p>
      */
     public $InstanceId;
 
     /**
-     * @var string 节点类型 CORE TASK ROUTER ALL
+     * @var string <p>节点类型 CORE TASK ROUTER ALL</p>
      */
     public $ResourceType;
 
     /**
-     * @var integer 计费类型
+     * @var integer <p>计费类型</p>
      */
     public $PayMode;
 
     /**
-     * @var integer 可用区ID
+     * @var integer <p>可用区ID</p>
      */
     public $ZoneId;
 
     /**
-     * @var string 类型为ComputeResource和EMR以及默认，默认为EMR
+     * @var string <p>类型为ComputeResource和EMR以及默认，默认为EMR</p>
      */
     public $ResourceBaseType;
 
     /**
-     * @var string 计算资源id
+     * @var string <p>计算资源id</p>
      */
     public $ComputeResourceId;
 
     /**
-     * @var string 硬件类型
+     * @var string <p>硬件类型</p>
      */
     public $HardwareResourceType;
 
     /**
-     * @param string $InstanceId 集群实例Id
-     * @param string $ResourceType 节点类型 CORE TASK ROUTER ALL
-     * @param integer $PayMode 计费类型
-     * @param integer $ZoneId 可用区ID
-     * @param string $ResourceBaseType 类型为ComputeResource和EMR以及默认，默认为EMR
-     * @param string $ComputeResourceId 计算资源id
-     * @param string $HardwareResourceType 硬件类型
+     * @var string <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+     */
+    public $NodeType;
+
+    /**
+     * @param string $InstanceId <p>集群实例Id</p>
+     * @param string $ResourceType <p>节点类型 CORE TASK ROUTER ALL</p>
+     * @param integer $PayMode <p>计费类型</p>
+     * @param integer $ZoneId <p>可用区ID</p>
+     * @param string $ResourceBaseType <p>类型为ComputeResource和EMR以及默认，默认为EMR</p>
+     * @param string $ComputeResourceId <p>计算资源id</p>
+     * @param string $HardwareResourceType <p>硬件类型</p>
+     * @param string $NodeType <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
      */
     function __construct()
     {
@@ -120,6 +128,10 @@ class DescribeNodeResourceConfigFastRequest extends AbstractModel
 
         if (array_key_exists("HardwareResourceType",$param) and $param["HardwareResourceType"] !== null) {
             $this->HardwareResourceType = $param["HardwareResourceType"];
+        }
+
+        if (array_key_exists("NodeType",$param) and $param["NodeType"] !== null) {
+            $this->NodeType = $param["NodeType"];
         }
     }
 }

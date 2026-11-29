@@ -48,6 +48,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setVendor(string $Vendor) 设置<p>厂商</p>
  * @method array getAllowedRegions() 获取<p>可接入地域列表。</p>
  * @method void setAllowedRegions(array $AllowedRegions) 设置<p>可接入地域列表。</p>
+ * @method array getAllowedClusterIds() 获取<p>设备生效的可接入自有网关集群 ID 列表（已按「分组优先」计算）</p>
+ * @method void setAllowedClusterIds(array $AllowedClusterIds) 设置<p>设备生效的可接入自有网关集群 ID 列表（已按「分组优先」计算）</p>
+ * @method string getAccessClustersSource() 获取<p>生效配置来源：Device=设备自身配置；Group=所属分组配置；非客户自有网关设备为空串</p>
+ * @method void setAccessClustersSource(string $AccessClustersSource) 设置<p>生效配置来源：Device=设备自身配置；Group=所属分组配置；非客户自有网关设备为空串</p>
  */
 class DeviceBaseInfo extends AbstractModel
 {
@@ -122,6 +126,16 @@ class DeviceBaseInfo extends AbstractModel
     public $AllowedRegions;
 
     /**
+     * @var array <p>设备生效的可接入自有网关集群 ID 列表（已按「分组优先」计算）</p>
+     */
+    public $AllowedClusterIds;
+
+    /**
+     * @var string <p>生效配置来源：Device=设备自身配置；Group=所属分组配置；非客户自有网关设备为空串</p>
+     */
+    public $AccessClustersSource;
+
+    /**
      * @param string $DeviceId <p>设备唯一ID</p>
      * @param string $DeviceName <p>设备名称</p>
      * @param string $CreateTime <p>设备创建的时间，单位：ms</p>
@@ -136,6 +150,8 @@ class DeviceBaseInfo extends AbstractModel
      * @param string $Sn <p>设备sn</p>
      * @param string $Vendor <p>厂商</p>
      * @param array $AllowedRegions <p>可接入地域列表。</p>
+     * @param array $AllowedClusterIds <p>设备生效的可接入自有网关集群 ID 列表（已按「分组优先」计算）</p>
+     * @param string $AccessClustersSource <p>生效配置来源：Device=设备自身配置；Group=所属分组配置；非客户自有网关设备为空串</p>
      */
     function __construct()
     {
@@ -204,6 +220,14 @@ class DeviceBaseInfo extends AbstractModel
 
         if (array_key_exists("AllowedRegions",$param) and $param["AllowedRegions"] !== null) {
             $this->AllowedRegions = $param["AllowedRegions"];
+        }
+
+        if (array_key_exists("AllowedClusterIds",$param) and $param["AllowedClusterIds"] !== null) {
+            $this->AllowedClusterIds = $param["AllowedClusterIds"];
+        }
+
+        if (array_key_exists("AccessClustersSource",$param) and $param["AccessClustersSource"] !== null) {
+            $this->AccessClustersSource = $param["AccessClustersSource"];
         }
     }
 }

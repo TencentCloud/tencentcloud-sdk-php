@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setOffset(integer $Offset) 设置偏移量，从 0 开始
  * @method integer getLimit() 获取返回数量，缺省为 20，最大 100
  * @method void setLimit(integer $Limit) 设置返回数量，缺省为 20，最大 100
- * @method array getFilters() 获取过滤条件数组，多个 Filter 之间为 AND 关系，同一 Filter 内多个 Values 为 OR 关系
- * @method void setFilters(array $Filters) 设置过滤条件数组，多个 Filter 之间为 AND 关系，同一 Filter 内多个 Values 为 OR 关系
+ * @method array getFilters() 获取过滤条件数组，多个 Filter 之间为 AND 关系，同一 Filter 内多个 Values 为 OR 关系。新增可取的 Name=MemoryEnabled：取值 true / false（不区分大小写，也接受 1 / 0），缺省不过滤；无法识别的值返回 InvalidParameterValue.InvalidMemoryEnabled，不会静默当作不过滤；false 包含功能上线前创建的存量 Agent
+ * @method void setFilters(array $Filters) 设置过滤条件数组，多个 Filter 之间为 AND 关系，同一 Filter 内多个 Values 为 OR 关系。新增可取的 Name=MemoryEnabled：取值 true / false（不区分大小写，也接受 1 / 0），缺省不过滤；无法识别的值返回 InvalidParameterValue.InvalidMemoryEnabled，不会静默当作不过滤；false 包含功能上线前创建的存量 Agent
  * @method string getSortBy() 获取排序字段
  * @method void setSortBy(string $SortBy) 设置排序字段
  * @method string getSortDirection() 获取排序方向：ASC / DESC
@@ -44,7 +44,7 @@ class DescribeAgentListRequest extends AbstractModel
     public $Limit;
 
     /**
-     * @var array 过滤条件数组，多个 Filter 之间为 AND 关系，同一 Filter 内多个 Values 为 OR 关系
+     * @var array 过滤条件数组，多个 Filter 之间为 AND 关系，同一 Filter 内多个 Values 为 OR 关系。新增可取的 Name=MemoryEnabled：取值 true / false（不区分大小写，也接受 1 / 0），缺省不过滤；无法识别的值返回 InvalidParameterValue.InvalidMemoryEnabled，不会静默当作不过滤；false 包含功能上线前创建的存量 Agent
      */
     public $Filters;
 
@@ -61,7 +61,7 @@ class DescribeAgentListRequest extends AbstractModel
     /**
      * @param integer $Offset 偏移量，从 0 开始
      * @param integer $Limit 返回数量，缺省为 20，最大 100
-     * @param array $Filters 过滤条件数组，多个 Filter 之间为 AND 关系，同一 Filter 内多个 Values 为 OR 关系
+     * @param array $Filters 过滤条件数组，多个 Filter 之间为 AND 关系，同一 Filter 内多个 Values 为 OR 关系。新增可取的 Name=MemoryEnabled：取值 true / false（不区分大小写，也接受 1 / 0），缺省不过滤；无法识别的值返回 InvalidParameterValue.InvalidMemoryEnabled，不会静默当作不过滤；false 包含功能上线前创建的存量 Agent
      * @param string $SortBy 排序字段
      * @param string $SortDirection 排序方向：ASC / DESC
      */

@@ -34,6 +34,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCatalogSource(string $CatalogSource) 设置<p>数据目录来源，可选（融合版新增字段），取值参考 CatalogSourceEnum：METALAKE（专业版）/ CONNECTION（分析版），不传时默认按 METALAKE 处理</p>
  * @method string getConnectionCatalogName() 获取<p>连接侧数据目录名或数据库名，三段式数据源必填，二段式数据源（如 MySQL）不填。Doris/StarRocks/TChouse-D 等 MySQL 内核三段式数据源填写 external catalog 名称；PostgreSQL/Tencent PG/GaussDB/Hologres 等 PG 内核三段式数据源填写 databaseName；MySQL 等二段式数据源不填。</p>
  * @method void setConnectionCatalogName(string $ConnectionCatalogName) 设置<p>连接侧数据目录名或数据库名，三段式数据源必填，二段式数据源（如 MySQL）不填。Doris/StarRocks/TChouse-D 等 MySQL 内核三段式数据源填写 external catalog 名称；PostgreSQL/Tencent PG/GaussDB/Hologres 等 PG 内核三段式数据源填写 databaseName；MySQL 等二段式数据源不填。</p>
+ * @method CatalogAutoCollectConfig getAutoCollectConfig() 获取自动元数据采集配置，可选；仅适用于原接口创建 CONNECTION 直连目录，不参与目录创建逻辑。按外层 message presence 区分行为：未传时保持旧行为，仅创建目录，不创建采集任务；已传且配置合法时，目录创建成功后创建采集任务，并固定立即运行一次；显式传 {} 属于非法配置，但不阻塞目录创建、不回滚目录，目录保留且不创建采集任务。自动采集结果不扩展 CreateCatalogRsp；响应仍只返回 CatalogId。
+ * @method void setAutoCollectConfig(CatalogAutoCollectConfig $AutoCollectConfig) 设置自动元数据采集配置，可选；仅适用于原接口创建 CONNECTION 直连目录，不参与目录创建逻辑。按外层 message presence 区分行为：未传时保持旧行为，仅创建目录，不创建采集任务；已传且配置合法时，目录创建成功后创建采集任务，并固定立即运行一次；显式传 {} 属于非法配置，但不阻塞目录创建、不回滚目录，目录保留且不创建采集任务。自动采集结果不扩展 CreateCatalogRsp；响应仍只返回 CatalogId。
  */
 class CreateCatalogRequest extends AbstractModel
 {
@@ -73,6 +75,11 @@ class CreateCatalogRequest extends AbstractModel
     public $ConnectionCatalogName;
 
     /**
+     * @var CatalogAutoCollectConfig 自动元数据采集配置，可选；仅适用于原接口创建 CONNECTION 直连目录，不参与目录创建逻辑。按外层 message presence 区分行为：未传时保持旧行为，仅创建目录，不创建采集任务；已传且配置合法时，目录创建成功后创建采集任务，并固定立即运行一次；显式传 {} 属于非法配置，但不阻塞目录创建、不回滚目录，目录保留且不创建采集任务。自动采集结果不扩展 CreateCatalogRsp；响应仍只返回 CatalogId。
+     */
+    public $AutoCollectConfig;
+
+    /**
      * @param string $Name <p>catalog名称</p>
      * @param string $Type <p>catalog类型, 可选值TABLE、MODEL、VOLUME</p>
      * @param string $WorkspaceId <p>工作空间唯一id</p>
@@ -80,6 +87,7 @@ class CreateCatalogRequest extends AbstractModel
      * @param string $ConnectionId <p>connection 的 ID，通过ListConnections接口获取</p>
      * @param string $CatalogSource <p>数据目录来源，可选（融合版新增字段），取值参考 CatalogSourceEnum：METALAKE（专业版）/ CONNECTION（分析版），不传时默认按 METALAKE 处理</p>
      * @param string $ConnectionCatalogName <p>连接侧数据目录名或数据库名，三段式数据源必填，二段式数据源（如 MySQL）不填。Doris/StarRocks/TChouse-D 等 MySQL 内核三段式数据源填写 external catalog 名称；PostgreSQL/Tencent PG/GaussDB/Hologres 等 PG 内核三段式数据源填写 databaseName；MySQL 等二段式数据源不填。</p>
+     * @param CatalogAutoCollectConfig $AutoCollectConfig 自动元数据采集配置，可选；仅适用于原接口创建 CONNECTION 直连目录，不参与目录创建逻辑。按外层 message presence 区分行为：未传时保持旧行为，仅创建目录，不创建采集任务；已传且配置合法时，目录创建成功后创建采集任务，并固定立即运行一次；显式传 {} 属于非法配置，但不阻塞目录创建、不回滚目录，目录保留且不创建采集任务。自动采集结果不扩展 CreateCatalogRsp；响应仍只返回 CatalogId。
      */
     function __construct()
     {
@@ -120,6 +128,11 @@ class CreateCatalogRequest extends AbstractModel
 
         if (array_key_exists("ConnectionCatalogName",$param) and $param["ConnectionCatalogName"] !== null) {
             $this->ConnectionCatalogName = $param["ConnectionCatalogName"];
+        }
+
+        if (array_key_exists("AutoCollectConfig",$param) and $param["AutoCollectConfig"] !== null) {
+            $this->AutoCollectConfig = new CatalogAutoCollectConfig();
+            $this->AutoCollectConfig->deserialize($param["AutoCollectConfig"]);
         }
     }
 }

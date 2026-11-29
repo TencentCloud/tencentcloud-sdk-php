@@ -20,70 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeNodeDataDisks请求参数结构体
  *
- * @method string getInstanceId() 获取EMR集群实例ID
- * @method void setInstanceId(string $InstanceId) 设置EMR集群实例ID
- * @method array getCvmInstanceIds() 获取节点CVM实例Id列表
- * @method void setCvmInstanceIds(array $CvmInstanceIds) 设置节点CVM实例Id列表
- * @method array getFilters() 获取查询云盘的过滤条件
- * @method void setFilters(array $Filters) 设置查询云盘的过滤条件
- * @method string getInnerSearch() 获取模糊搜索
- * @method void setInnerSearch(string $InnerSearch) 设置模糊搜索
- * @method integer getLimit() 获取每页返回数量，默认值为100，最大值为100。
- * @method void setLimit(integer $Limit) 设置每页返回数量，默认值为100，最大值为100。
- * @method integer getOffset() 获取数据偏移值
- * @method void setOffset(integer $Offset) 设置数据偏移值
- * @method string getScene() 获取场景值：
-ModifyDiskExtraPerformance ：调整数据盘额外性能
- * @method void setScene(string $Scene) 设置场景值：
-ModifyDiskExtraPerformance ：调整数据盘额外性能
+ * @method string getInstanceId() 获取<p>EMR集群实例ID</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>EMR集群实例ID</p>
+ * @method array getCvmInstanceIds() 获取<p>节点CVM实例Id列表</p>
+ * @method void setCvmInstanceIds(array $CvmInstanceIds) 设置<p>节点CVM实例Id列表</p>
+ * @method array getFilters() 获取<p>查询云盘的过滤条件</p>
+ * @method void setFilters(array $Filters) 设置<p>查询云盘的过滤条件</p>
+ * @method string getInnerSearch() 获取<p>模糊搜索</p>
+ * @method void setInnerSearch(string $InnerSearch) 设置<p>模糊搜索</p>
+ * @method integer getLimit() 获取<p>每页返回数量，默认值为100，最大值为100。</p>
+ * @method void setLimit(integer $Limit) 设置<p>每页返回数量，默认值为100，最大值为100。</p>
+ * @method integer getOffset() 获取<p>数据偏移值</p>
+ * @method void setOffset(integer $Offset) 设置<p>数据偏移值</p>
+ * @method string getScene() 获取<p>场景值：<br>ModifyDiskExtraPerformance ：调整数据盘额外性能</p>
+ * @method void setScene(string $Scene) 设置<p>场景值：<br>ModifyDiskExtraPerformance ：调整数据盘额外性能</p>
  */
 class DescribeNodeDataDisksRequest extends AbstractModel
 {
     /**
-     * @var string EMR集群实例ID
+     * @var string <p>EMR集群实例ID</p>
      */
     public $InstanceId;
 
     /**
-     * @var array 节点CVM实例Id列表
+     * @var array <p>节点CVM实例Id列表</p>
      */
     public $CvmInstanceIds;
 
     /**
-     * @var array 查询云盘的过滤条件
+     * @var array <p>查询云盘的过滤条件</p>
      */
     public $Filters;
 
     /**
-     * @var string 模糊搜索
+     * @var string <p>模糊搜索</p>
      */
     public $InnerSearch;
 
     /**
-     * @var integer 每页返回数量，默认值为100，最大值为100。
+     * @var integer <p>每页返回数量，默认值为100，最大值为100。</p>
      */
     public $Limit;
 
     /**
-     * @var integer 数据偏移值
+     * @var integer <p>数据偏移值</p>
      */
     public $Offset;
 
     /**
-     * @var string 场景值：
-ModifyDiskExtraPerformance ：调整数据盘额外性能
+     * @var string <p>场景值：<br>ModifyDiskExtraPerformance ：调整数据盘额外性能</p>
      */
     public $Scene;
 
     /**
-     * @param string $InstanceId EMR集群实例ID
-     * @param array $CvmInstanceIds 节点CVM实例Id列表
-     * @param array $Filters 查询云盘的过滤条件
-     * @param string $InnerSearch 模糊搜索
-     * @param integer $Limit 每页返回数量，默认值为100，最大值为100。
-     * @param integer $Offset 数据偏移值
-     * @param string $Scene 场景值：
-ModifyDiskExtraPerformance ：调整数据盘额外性能
+     * @param string $InstanceId <p>EMR集群实例ID</p>
+     * @param array $CvmInstanceIds <p>节点CVM实例Id列表</p>
+     * @param array $Filters <p>查询云盘的过滤条件</p>
+     * @param string $InnerSearch <p>模糊搜索</p>
+     * @param integer $Limit <p>每页返回数量，默认值为100，最大值为100。</p>
+     * @param integer $Offset <p>数据偏移值</p>
+     * @param string $Scene <p>场景值：<br>ModifyDiskExtraPerformance ：调整数据盘额外性能</p>
      */
     function __construct()
     {

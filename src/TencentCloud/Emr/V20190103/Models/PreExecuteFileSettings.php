@@ -20,114 +20,114 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 预执行脚本配置
  *
- * @method string getPath() 获取脚本在COS上路径，已废弃
- * @method void setPath(string $Path) 设置脚本在COS上路径，已废弃
- * @method array getArgs() 获取执行脚本参数
- * @method void setArgs(array $Args) 设置执行脚本参数
- * @method string getBucket() 获取COS的Bucket名称，已废弃
- * @method void setBucket(string $Bucket) 设置COS的Bucket名称，已废弃
- * @method string getRegion() 获取COS的Region名称，已废弃
- * @method void setRegion(string $Region) 设置COS的Region名称，已废弃
- * @method string getDomain() 获取COS的Domain数据，已废弃
- * @method void setDomain(string $Domain) 设置COS的Domain数据，已废弃
- * @method integer getRunOrder() 获取执行顺序
- * @method void setRunOrder(integer $RunOrder) 设置执行顺序
- * @method string getWhenRun() 获取resourceAfter 或 clusterAfter
- * @method void setWhenRun(string $WhenRun) 设置resourceAfter 或 clusterAfter
- * @method string getCosFileName() 获取脚本文件名，已废弃
- * @method void setCosFileName(string $CosFileName) 设置脚本文件名，已废弃
- * @method string getCosFileURI() 获取脚本的cos地址
- * @method void setCosFileURI(string $CosFileURI) 设置脚本的cos地址
- * @method string getCosSecretId() 获取cos的SecretId
- * @method void setCosSecretId(string $CosSecretId) 设置cos的SecretId
- * @method string getCosSecretKey() 获取Cos的SecretKey
- * @method void setCosSecretKey(string $CosSecretKey) 设置Cos的SecretKey
- * @method string getAppId() 获取cos的appid，已废弃
- * @method void setAppId(string $AppId) 设置cos的appid，已废弃
- * @method string getRemark() 获取备注
- * @method void setRemark(string $Remark) 设置备注
+ * @method string getPath() 获取<p>脚本在COS上路径，已废弃</p>
+ * @method void setPath(string $Path) 设置<p>脚本在COS上路径，已废弃</p>
+ * @method array getArgs() 获取<p>执行脚本参数</p>
+ * @method void setArgs(array $Args) 设置<p>执行脚本参数</p>
+ * @method string getBucket() 获取<p>COS的Bucket名称，已废弃</p>
+ * @method void setBucket(string $Bucket) 设置<p>COS的Bucket名称，已废弃</p>
+ * @method string getRegion() 获取<p>COS的Region名称，已废弃</p>
+ * @method void setRegion(string $Region) 设置<p>COS的Region名称，已废弃</p>
+ * @method string getDomain() 获取<p>COS的Domain数据，已废弃</p>
+ * @method void setDomain(string $Domain) 设置<p>COS的Domain数据，已废弃</p>
+ * @method integer getRunOrder() 获取<p>执行顺序</p>
+ * @method void setRunOrder(integer $RunOrder) 设置<p>执行顺序</p>
+ * @method string getWhenRun() 获取<p>resourceAfter 或 clusterAfter</p>
+ * @method void setWhenRun(string $WhenRun) 设置<p>resourceAfter 或 clusterAfter</p>
+ * @method string getCosFileName() 获取<p>脚本文件名，已废弃</p>
+ * @method void setCosFileName(string $CosFileName) 设置<p>脚本文件名，已废弃</p>
+ * @method string getCosFileURI() 获取<p>脚本的cos地址</p>
+ * @method void setCosFileURI(string $CosFileURI) 设置<p>脚本的cos地址</p>
+ * @method string getCosSecretId() 获取<p>cos的SecretId</p>
+ * @method void setCosSecretId(string $CosSecretId) 设置<p>cos的SecretId</p>
+ * @method string getCosSecretKey() 获取<p>Cos的SecretKey</p>
+ * @method void setCosSecretKey(string $CosSecretKey) 设置<p>Cos的SecretKey</p>
+ * @method string getAppId() 获取<p>cos的appid，已废弃</p>
+ * @method void setAppId(string $AppId) 设置<p>cos的appid，已废弃</p>
+ * @method string getRemark() 获取<p>备注</p>
+ * @method void setRemark(string $Remark) 设置<p>备注</p>
  */
 class PreExecuteFileSettings extends AbstractModel
 {
     /**
-     * @var string 脚本在COS上路径，已废弃
+     * @var string <p>脚本在COS上路径，已废弃</p>
      */
     public $Path;
 
     /**
-     * @var array 执行脚本参数
+     * @var array <p>执行脚本参数</p>
      */
     public $Args;
 
     /**
-     * @var string COS的Bucket名称，已废弃
+     * @var string <p>COS的Bucket名称，已废弃</p>
      */
     public $Bucket;
 
     /**
-     * @var string COS的Region名称，已废弃
+     * @var string <p>COS的Region名称，已废弃</p>
      */
     public $Region;
 
     /**
-     * @var string COS的Domain数据，已废弃
+     * @var string <p>COS的Domain数据，已废弃</p>
      */
     public $Domain;
 
     /**
-     * @var integer 执行顺序
+     * @var integer <p>执行顺序</p>
      */
     public $RunOrder;
 
     /**
-     * @var string resourceAfter 或 clusterAfter
+     * @var string <p>resourceAfter 或 clusterAfter</p>
      */
     public $WhenRun;
 
     /**
-     * @var string 脚本文件名，已废弃
+     * @var string <p>脚本文件名，已废弃</p>
      */
     public $CosFileName;
 
     /**
-     * @var string 脚本的cos地址
+     * @var string <p>脚本的cos地址</p>
      */
     public $CosFileURI;
 
     /**
-     * @var string cos的SecretId
+     * @var string <p>cos的SecretId</p>
      */
     public $CosSecretId;
 
     /**
-     * @var string Cos的SecretKey
+     * @var string <p>Cos的SecretKey</p>
      */
     public $CosSecretKey;
 
     /**
-     * @var string cos的appid，已废弃
+     * @var string <p>cos的appid，已废弃</p>
      */
     public $AppId;
 
     /**
-     * @var string 备注
+     * @var string <p>备注</p>
      */
     public $Remark;
 
     /**
-     * @param string $Path 脚本在COS上路径，已废弃
-     * @param array $Args 执行脚本参数
-     * @param string $Bucket COS的Bucket名称，已废弃
-     * @param string $Region COS的Region名称，已废弃
-     * @param string $Domain COS的Domain数据，已废弃
-     * @param integer $RunOrder 执行顺序
-     * @param string $WhenRun resourceAfter 或 clusterAfter
-     * @param string $CosFileName 脚本文件名，已废弃
-     * @param string $CosFileURI 脚本的cos地址
-     * @param string $CosSecretId cos的SecretId
-     * @param string $CosSecretKey Cos的SecretKey
-     * @param string $AppId cos的appid，已废弃
-     * @param string $Remark 备注
+     * @param string $Path <p>脚本在COS上路径，已废弃</p>
+     * @param array $Args <p>执行脚本参数</p>
+     * @param string $Bucket <p>COS的Bucket名称，已废弃</p>
+     * @param string $Region <p>COS的Region名称，已废弃</p>
+     * @param string $Domain <p>COS的Domain数据，已废弃</p>
+     * @param integer $RunOrder <p>执行顺序</p>
+     * @param string $WhenRun <p>resourceAfter 或 clusterAfter</p>
+     * @param string $CosFileName <p>脚本文件名，已废弃</p>
+     * @param string $CosFileURI <p>脚本的cos地址</p>
+     * @param string $CosSecretId <p>cos的SecretId</p>
+     * @param string $CosSecretKey <p>Cos的SecretKey</p>
+     * @param string $AppId <p>cos的appid，已废弃</p>
+     * @param string $Remark <p>备注</p>
      */
     function __construct()
     {

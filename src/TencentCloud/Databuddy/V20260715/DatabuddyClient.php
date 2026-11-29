@@ -26,6 +26,8 @@ use TencentCloud\Databuddy\V20260715\Models as Models;
  * @method Models\AddConsoleUsersResponse AddConsoleUsers(Models\AddConsoleUsersRequest $req) 添加控制台用户，该接口为控制台级接口，仅支持在中心地域调用：国内站请传入 ap-guangzhou，国际站请传入 ap-singapore；其他地域调用将返回 UnsupportedRegion。
  * @method Models\AddWorkspaceGroupsResponse AddWorkspaceGroups(Models\AddWorkspaceGroupsRequest $req) 添加工作空间用户组
  * @method Models\AddWorkspaceUsersResponse AddWorkspaceUsers(Models\AddWorkspaceUsersRequest $req) 创建用户组
+ * @method Models\BatchAttachAssetTagResponse BatchAttachAssetTag(Models\BatchAttachAssetTagRequest $req) 对多个资产批量打标，按资产维度独立处理，支持资产级标签和字段级标签同时更新。
+ * @method Models\CreateAnalysisSpaceResponse CreateAnalysisSpace(Models\CreateAnalysisSpaceRequest $req) 创建分析空间，可同时绑定 TABLE、SEMANTIC_MODEL、ENTITY、LOGICAL_VIEW 四类资源。后端会按资源类型校验 ResourceId 格式及上游资源有效性；创建成功后返回 AnalysisSpaceId。
  * @method Models\CreateCatalogResponse CreateCatalog(Models\CreateCatalogRequest $req) 创建数据目录接口
  * @method Models\CreateConsoleGroupResponse CreateConsoleGroup(Models\CreateConsoleGroupRequest $req) 创建控制台用户组，该接口为控制台级接口，仅支持在中心地域调用：国内站请传入 ap-guangzhou，国际站请传入 ap-singapore；其他地域调用将返回 UnsupportedRegion。
  * @method Models\CreateExperimentResponse CreateExperiment(Models\CreateExperimentRequest $req) 创建实验。实验是 MLflow 训练跟踪的容器，用于承载训练运行记录与已记录模型。支持 MACHINE_LEARNING/CLASSIFICATION/REGRESSION/FORECASTING/AGENT 五种类型；AutoML 类型（分类/回归/时序预测）需同时传入 AutoMlConf 与 TrainingData。
@@ -42,12 +44,17 @@ use TencentCloud\Databuddy\V20260715\Models as Models;
 使用场景：在数据湖仓库中创建新的存储位置
  * @method Models\CreateModelResponse CreateModel(Models\CreateModelRequest $req) 创建模型接口
  * @method Models\CreateModelVersionResponse CreateModelVersion(Models\CreateModelVersionRequest $req) 创建模型版本
+ * @method Models\CreateQueryResponse CreateQuery(Models\CreateQueryRequest $req) 创建SQL脚本
+ * @method Models\CreateScheduledTaskResponse CreateScheduledTask(Models\CreateScheduledTaskRequest $req) 创建定时任务。
  * @method Models\CreateSchemaResponse CreateSchema(Models\CreateSchemaRequest $req) 创建schema
+ * @method Models\CreateTagsResponse CreateTags(Models\CreateTagsRequest $req) 创建标签，支持批量创建标签及其标签值。
  * @method Models\CreateVolumeResponse CreateVolume(Models\CreateVolumeRequest $req) 创建数据卷接口
  * @method Models\CreateWorkflowResponse CreateWorkflow(Models\CreateWorkflowRequest $req) 创建工作流
  * @method Models\CreateWorkspaceResponse CreateWorkspace(Models\CreateWorkspaceRequest $req) 创建工作空间，该接口为控制台级接口，仅支持在中心地域调用：国内站请传入 ap-guangzhou，国际站请传入 ap-singapore；其他地域调用将返回 UnsupportedRegion。
  * @method Models\CreateWorkspaceRoleResponse CreateWorkspaceRole(Models\CreateWorkspaceRoleRequest $req) 创建工作空间角色
+ * @method Models\DeleteAnalysisSpaceResponse DeleteAnalysisSpace(Models\DeleteAnalysisSpaceRequest $req) 删除分析空间（软删除）。AnalysisSpaceId 可通过 CreateAnalysisSpace、ListAnalysisSpaces 或 GetAnalysisSpace 获取。
  * @method Models\DeleteCatalogResponse DeleteCatalog(Models\DeleteCatalogRequest $req) 删除catalog
+ * @method Models\DeleteComputeResponse DeleteCompute(Models\DeleteComputeRequest $req) 删除计算资源
  * @method Models\DeleteConsoleGroupsResponse DeleteConsoleGroups(Models\DeleteConsoleGroupsRequest $req) 删除控制台用户组，该接口为控制台级接口，仅支持在中心地域调用：国内站请传入 ap-guangzhou，国际站请传入 ap-singapore；其他地域调用将返回 UnsupportedRegion。
  * @method Models\DeleteFileResponse DeleteFile(Models\DeleteFileRequest $req) 将文件移入回收站（软删除），同时清理该文件的版本记录与执行结果快照。
 
@@ -73,13 +80,18 @@ use TencentCloud\Databuddy\V20260715\Models as Models;
 前置条件：存储位置名称必须存在
 错误码：MetaLakeNotFound - 存储位置不存在
  * @method Models\DeleteModelResponse DeleteModel(Models\DeleteModelRequest $req) 删除模型
+ * @method Models\DeleteQueryResponse DeleteQuery(Models\DeleteQueryRequest $req) 删除SQL脚本
+ * @method Models\DeleteScheduledTaskResponse DeleteScheduledTask(Models\DeleteScheduledTaskRequest $req) 删除定时任务。
  * @method Models\DeleteSchemaResponse DeleteSchema(Models\DeleteSchemaRequest $req) 删除schema
  * @method Models\DeleteTableResponse DeleteTable(Models\DeleteTableRequest $req) 删除table
+ * @method Models\DeleteTagsResponse DeleteTags(Models\DeleteTagsRequest $req) 批量删除标签。治理标签会转换为自定义标签而非物理删除。
  * @method Models\DeleteViewResponse DeleteView(Models\DeleteViewRequest $req) 删除view
  * @method Models\DeleteVolumeResponse DeleteVolume(Models\DeleteVolumeRequest $req) 删除数据卷
  * @method Models\DeleteWorkflowResponse DeleteWorkflow(Models\DeleteWorkflowRequest $req) 删除工作流
  * @method Models\DeleteWorkspaceResponse DeleteWorkspace(Models\DeleteWorkspaceRequest $req) 删除工作空间
  * @method Models\DeleteWorkspaceRoleResponse DeleteWorkspaceRole(Models\DeleteWorkspaceRoleRequest $req) 删除工作空间角色
+ * @method Models\GetAnalysisSpaceResponse GetAnalysisSpace(Models\GetAnalysisSpaceRequest $req) 获取分析空间详情（仅基础信息，不含资源列表）。资源列表请调用 ListAnalysisSpaceResources。
+ * @method Models\GetAssetTagsResponse GetAssetTags(Models\GetAssetTagsRequest $req) 批量查询资产的标签信息。
  * @method Models\GetCatalogResponse GetCatalog(Models\GetCatalogRequest $req) 查询catalog详情
  * @method Models\GetFileResponse GetFile(Models\GetFileRequest $req) 获取文件的元信息，可选包含文件内容，支持按版本读取历史快照。
 
@@ -107,33 +119,46 @@ use TencentCloud\Databuddy\V20260715\Models as Models;
 错误码：MetaLakeNotFound - 存储位置不存在
  * @method Models\GetModelResponse GetModel(Models\GetModelRequest $req) 获取模型详情
  * @method Models\GetModelVersionResponse GetModelVersion(Models\GetModelVersionRequest $req) 获取模型版本详情
+ * @method Models\GetQueryResponse GetQuery(Models\GetQueryRequest $req) 获取SQL脚本详情
+ * @method Models\GetQueryRunResponse GetQueryRun(Models\GetQueryRunRequest $req) 获取SQL脚本运行记录的结果
  * @method Models\GetSchemaResponse GetSchema(Models\GetSchemaRequest $req) 查询schema详情
  * @method Models\GetSessionStatusResponse GetSessionStatus(Models\GetSessionStatusRequest $req) 查询会话任务运行状态（支持批量）
  * @method Models\GetTableResponse GetTable(Models\GetTableRequest $req) 查询table详情
  * @method Models\GetTablesResponse GetTables(Models\GetTablesRequest $req) 批量获取表的元数据。使用场景：根据表的全名列表（catalogName.schemaName.tableName）批量获取表的详细元数据信息。前置条件：需要有对应workspace的读权限，仅返回当前workspace有权限的catalog下的表。权限校验：通过getAuthedCatalogNames获取有权限的catalogName进行过滤，不在权限范围内的表会被静默跳过。限制：FullNames最大支持20个表全名
+ * @method Models\GetTagsResponse GetTags(Models\GetTagsRequest $req) 根据标签ID和值ID批量查询标签名称和标签值，结果与请求QueryItems保持顺序对应。
  * @method Models\GetViewResponse GetView(Models\GetViewRequest $req) 查询view详情
  * @method Models\GetVolumeResponse GetVolume(Models\GetVolumeRequest $req) 获取模型详情
  * @method Models\GetWorkflowResponse GetWorkflow(Models\GetWorkflowRequest $req) 获取工作流详细信息
  * @method Models\GetWorkflowRunResponse GetWorkflowRun(Models\GetWorkflowRunRequest $req) 查询工作流运行详情
  * @method Models\GetWorkflowTaskRunResponse GetWorkflowTaskRun(Models\GetWorkflowTaskRunRequest $req) 查询任务运行详情
  * @method Models\GetWorkspaceResponse GetWorkspace(Models\GetWorkspaceRequest $req) 查询工作空间详情
+ * @method Models\GrantEntityPermissionResponse GrantEntityPermission(Models\GrantEntityPermissionRequest $req) 批量授予实体操作权限
  * @method Models\KillWorkflowRunResponse KillWorkflowRun(Models\KillWorkflowRunRequest $req) 终止工作流的运行
+ * @method Models\ListAnalysisSpacesResponse ListAnalysisSpaces(Models\ListAnalysisSpacesRequest $req) 查询分析空间列表（页码分页）。企业级共享：同企业同工作空间下的成员均可见。按创建时间倒序固定排序。
  * @method Models\ListCatalogNamesResponse ListCatalogNames(Models\ListCatalogNamesRequest $req) 分页查询数据目录名称列表
  * @method Models\ListCatalogsResponse ListCatalogs(Models\ListCatalogsRequest $req) 分页获取数据目录列表
  * @method Models\ListConsoleGroupUsersResponse ListConsoleGroupUsers(Models\ListConsoleGroupUsersRequest $req) 查询控制台用户组成员列表，该接口为控制台级接口，仅支持在中心地域调用：国内站请传入 ap-guangzhou，国际站请传入 ap-singapore；其他地域调用将返回 UnsupportedRegion。
  * @method Models\ListConsoleGroupsResponse ListConsoleGroups(Models\ListConsoleGroupsRequest $req) 查询控制台用户组列表，该接口为控制台级接口，仅支持在中心地域调用：国内站请传入 ap-guangzhou，国际站请传入 ap-singapore；其他地域调用将返回 UnsupportedRegion。
  * @method Models\ListConsoleRolesResponse ListConsoleRoles(Models\ListConsoleRolesRequest $req) 查询控制台角色列表，该接口为控制台级接口，仅支持在中心地域调用：国内站请传入 ap-guangzhou，国际站请传入 ap-singapore；其他地域调用将返回 UnsupportedRegion。
  * @method Models\ListConsoleUsersResponse ListConsoleUsers(Models\ListConsoleUsersRequest $req) 查询控制台用户列表，该接口为控制台级接口，仅支持在中心地域调用：国内站请传入 ap-guangzhou，国际站请传入 ap-singapore；其他地域调用将返回 UnsupportedRegion。
+ * @method Models\ListEntityPermissionScopesResponse ListEntityPermissionScopes(Models\ListEntityPermissionScopesRequest $req) 查询实体权限类型
+ * @method Models\ListEntityPermissionsResponse ListEntityPermissions(Models\ListEntityPermissionsRequest $req) 查询实体已授权列表
+ * @method Models\ListEntityTypeMetasResponse ListEntityTypeMetas(Models\ListEntityTypeMetasRequest $req) 查询所有支持的实体类型及显示名称
  * @method Models\ListFeatureTablesResponse ListFeatureTables(Models\ListFeatureTablesRequest $req) 查询特征表列表
  * @method Models\ListFilesResponse ListFiles(Models\ListFilesRequest $req) 获取文件夹和文件列表
  * @method Models\ListLocationsResponse ListLocations(Models\ListLocationsRequest $req) 分页查询存储位置列表
 使用场景：分页查询数据湖仓库中的存储位置详情列表，支持模式匹配和快照分页
  * @method Models\ListModelsResponse ListModels(Models\ListModelsRequest $req) 分页获取模型信息
+ * @method Models\ListQueriesResponse ListQueries(Models\ListQueriesRequest $req) 获取SQL脚本列表
+ * @method Models\ListQueryRunsResponse ListQueryRuns(Models\ListQueryRunsRequest $req) 获取SQL脚本的所有运行记录
+ * @method Models\ListReleasedQueriesResponse ListReleasedQueries(Models\ListReleasedQueriesRequest $req) 获取已发布的SQL脚本列表
+ * @method Models\ListScheduledTaskLogsResponse ListScheduledTaskLogs(Models\ListScheduledTaskLogsRequest $req) 查询执行记录列表
  * @method Models\ListScheduledTasksResponse ListScheduledTasks(Models\ListScheduledTasksRequest $req) 分页查询工作空间下的定时任务列表；支持按 SessionType、AnalysisSpaceId、TaskName 过滤。返回内容包含任务的完整详情，含 SkillIds 与 MCPIds。
  * @method Models\ListSchemaNamesResponse ListSchemaNames(Models\ListSchemaNamesRequest $req) 分页查询数据库名称列表
  * @method Models\ListSchemasResponse ListSchemas(Models\ListSchemasRequest $req) 获取schema列表
  * @method Models\ListTableNamesResponse ListTableNames(Models\ListTableNamesRequest $req) 分页查询数据表名称列表
  * @method Models\ListTablesResponse ListTables(Models\ListTablesRequest $req) 获取table列表
+ * @method Models\ListTagsResponse ListTags(Models\ListTagsRequest $req) 查询标签列表，支持按条件过滤，包含分页功能。
  * @method Models\ListViewNamesResponse ListViewNames(Models\ListViewNamesRequest $req) 分页查询视图名称列表
  * @method Models\ListViewsResponse ListViews(Models\ListViewsRequest $req) 获取view列表
  * @method Models\ListVolumesResponse ListVolumes(Models\ListVolumesRequest $req) 分页获取数据卷信息
@@ -145,22 +170,26 @@ use TencentCloud\Databuddy\V20260715\Models as Models;
  * @method Models\ListWorkspaceRolesResponse ListWorkspaceRoles(Models\ListWorkspaceRolesRequest $req) 查询工作空间角色列表
  * @method Models\ListWorkspaceUsersResponse ListWorkspaceUsers(Models\ListWorkspaceUsersRequest $req) 查询工作空间用户列表
  * @method Models\ListWorkspacesResponse ListWorkspaces(Models\ListWorkspacesRequest $req) 查询工作空间列表，该接口为控制台级接口，仅支持在中心地域调用：国内站请传入 ap-guangzhou，国际站请传入 ap-singapore；其他地域调用将返回 UnsupportedRegion。
+ * @method Models\PublishQueryResponse PublishQuery(Models\PublishQueryRequest $req) 发布SQL脚本
  * @method Models\ReadProductJsonResponse ReadProductJson(Models\ReadProductJsonRequest $req) databuddy 产物获取接口
  * @method Models\RemoveConsoleUsersResponse RemoveConsoleUsers(Models\RemoveConsoleUsersRequest $req) <p>批量移除控制台用户（单次最多10个；前置校验任一不满足整体拒绝；执行阶段单个失败不中断后续删除，成败以 SuccessUins/FailItems 为准），该接口为控制台级接口，仅支持在中心地域调用：国内站请传入 ap-guangzhou，国际站请传入 ap-singapore；其他地域调用将返回 UnsupportedRegion。</p>
  * @method Models\RemoveWorkspaceGroupsResponse RemoveWorkspaceGroups(Models\RemoveWorkspaceGroupsRequest $req) 移除工作空间用户组
  * @method Models\RemoveWorkspaceUsersResponse RemoveWorkspaceUsers(Models\RemoveWorkspaceUsersRequest $req) <p>批量移除工作空间用户（单次最多10个；单个 UIN 失败不影响其他 UIN 移除，成败以 SuccessUins/FailItems 为准）</p>
  * @method Models\RerunWorkflowRunResponse RerunWorkflowRun(Models\RerunWorkflowRunRequest $req) 重跑工作流
+ * @method Models\RevokeEntityPermissionResponse RevokeEntityPermission(Models\RevokeEntityPermissionRequest $req) 批量回收实体操作权限
  * @method Models\RunWorkflowResponse RunWorkflow(Models\RunWorkflowRequest $req) 运行工作流
  * @method Models\SearchAssetResponse SearchAsset(Models\SearchAssetRequest $req) 资产统一搜索
  * @method Models\StartComputeResponse StartCompute(Models\StartComputeRequest $req) 启动计算资源
  * @method Models\StopComputeResponse StopCompute(Models\StopComputeRequest $req) 停止计算资源
  * @method Models\UnbindWorkflowBundleResponse UnbindWorkflowBundle(Models\UnbindWorkflowBundleRequest $req) 解绑工作流Bundle信息
 说明：本接口语义等同于规范动词清单中的 Detach，因兼容既有产品形态保留 Unbind 命名
+ * @method Models\UpdateAnalysisSpaceResponse UpdateAnalysisSpace(Models\UpdateAnalysisSpaceRequest $req) 更新分析空间基础信息（名称、描述、示例问题）。Name 和 Description 未传时保持不变；ExampleQuestions 为必填全量覆盖字段。资源绑定更新请调用 UpdateAnalysisSpaceResources。
  * @method Models\UpdateCatalogResponse UpdateCatalog(Models\UpdateCatalogRequest $req) 修改数据目录信息
 使用场景：修改数据目录的注释，按需传入NewComment字段
 前置条件：数据目录必须存在
  * @method Models\UpdateConsoleGroupResponse UpdateConsoleGroup(Models\UpdateConsoleGroupRequest $req) 修改控制台用户组，该接口为控制台级接口，仅支持在中心地域调用：国内站请传入 ap-guangzhou，国际站请传入 ap-singapore；其他地域调用将返回 UnsupportedRegion。
  * @method Models\UpdateConsoleUsersResponse UpdateConsoleUsers(Models\UpdateConsoleUsersRequest $req) 修改控制台用户角色，该接口为控制台级接口，仅支持在中心地域调用：国内站请传入 ap-guangzhou，国际站请传入 ap-singapore；其他地域调用将返回 UnsupportedRegion。
+ * @method Models\UpdateEntityPermissionResponse UpdateEntityPermission(Models\UpdateEntityPermissionRequest $req) 批量更新实体操作权限
  * @method Models\UpdateFileResponse UpdateFile(Models\UpdateFileRequest $req) 更新文件内容与运行配置（计算资源、默认 catalog/schema、参数等），返回更新后的文件元信息。
 
 **前置条件**
@@ -195,6 +224,8 @@ use TencentCloud\Databuddy\V20260715\Models as Models;
  * @method Models\UpdateModelVersionResponse UpdateModelVersion(Models\UpdateModelVersionRequest $req) 修改模型版本信息
 使用场景：修改模型版本的别名或注释，按需传入对应字段
 前置条件：模型版本必须存在
+ * @method Models\UpdateQueryResponse UpdateQuery(Models\UpdateQueryRequest $req) 更新SQL脚本
+ * @method Models\UpdateScheduledTaskResponse UpdateScheduledTask(Models\UpdateScheduledTaskRequest $req) 更新定时任务（PATCH 语义，只传需要更新的字段）。SkillIds/ModelId 变化会在下次执行时重建沙箱 Runtime；MCPIds 变化仅刷新 prompt 软引导，不重建 Runtime。三态字段（SkillIds、MCPIds）：不传保持原值、传空串清空、传非空覆盖。
  * @method Models\UpdateSchemaResponse UpdateSchema(Models\UpdateSchemaRequest $req) 修改schema信息
 使用场景：修改schema的注释，按需传入NewComment字段
 前置条件：schema必须存在
@@ -204,6 +235,7 @@ use TencentCloud\Databuddy\V20260715\Models as Models;
  * @method Models\UpdateTableColumnResponse UpdateTableColumn(Models\UpdateTableColumnRequest $req) 修改表字段描述
 使用场景：修改表中一个或多个字段的注释
 前置条件：用户需对目标表有写权限；字段名必须存在于目标表中
+ * @method Models\UpdateTagsResponse UpdateTags(Models\UpdateTagsRequest $req) 修改标签基本信息和标签值。
  * @method Models\UpdateViewResponse UpdateView(Models\UpdateViewRequest $req) 修改视图信息
 使用场景：修改视图的名称或注释，按需传入NewName/NewComment字段
 前置条件：视图必须存在

@@ -64,6 +64,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setTriggerStrategy(array $TriggerStrategy) 设置<p>触发策略</p>
  * @method integer getConcurrencyLimit() 获取<p>智能体并发限制</p>
  * @method void setConcurrencyLimit(integer $ConcurrencyLimit) 设置<p>智能体并发限制</p>
+ * @method HolidaySetting getHolidaySetting() 获取<p>国际节假日设置，暂支持以下18个国家和地区：巴西、美国、日本、埃及、菲律宾、马来西亚、西班牙、墨西哥、中国澳门、沙特阿拉伯、印尼、泰国、越南、新加坡、尼日利亚、中国香港、韩国、葡萄牙，使用此字段时AvailableWorkTimeConfig字段中DayType只能设置为EveryDay或Custom。</p>
+ * @method void setHolidaySetting(HolidaySetting $HolidaySetting) 设置<p>国际节假日设置，暂支持以下18个国家和地区：巴西、美国、日本、埃及、菲律宾、马来西亚、西班牙、墨西哥、中国澳门、沙特阿拉伯、印尼、泰国、越南、新加坡、尼日利亚、中国香港、韩国、葡萄牙，使用此字段时AvailableWorkTimeConfig字段中DayType只能设置为EveryDay或Custom。</p>
  */
 class CreateAutoCalloutTaskRequest extends AbstractModel
 {
@@ -178,6 +180,11 @@ class CreateAutoCalloutTaskRequest extends AbstractModel
     public $ConcurrencyLimit;
 
     /**
+     * @var HolidaySetting <p>国际节假日设置，暂支持以下18个国家和地区：巴西、美国、日本、埃及、菲律宾、马来西亚、西班牙、墨西哥、中国澳门、沙特阿拉伯、印尼、泰国、越南、新加坡、尼日利亚、中国香港、韩国、葡萄牙，使用此字段时AvailableWorkTimeConfig字段中DayType只能设置为EveryDay或Custom。</p>
+     */
+    public $HolidaySetting;
+
+    /**
      * @param integer $SdkAppId <p>应用 ID（必填），可以查看 https://console.cloud.tencent.com/ccc</p>
      * @param integer $NotBefore <p>任务起始时间戳，Unix 秒级时间戳</p>
      * @param array $Callees <p>被叫号码列表</p>
@@ -200,6 +207,7 @@ class CreateAutoCalloutTaskRequest extends AbstractModel
      * @param array $AvailableWorkTimeConfig <p>生效的工作时间配置。建议使用此字段代替AvailableTime 字段，当同时使用时，优先生效AvailableTime。</p>
      * @param array $TriggerStrategy <p>触发策略</p>
      * @param integer $ConcurrencyLimit <p>智能体并发限制</p>
+     * @param HolidaySetting $HolidaySetting <p>国际节假日设置，暂支持以下18个国家和地区：巴西、美国、日本、埃及、菲律宾、马来西亚、西班牙、墨西哥、中国澳门、沙特阿拉伯、印尼、泰国、越南、新加坡、尼日利亚、中国香港、韩国、葡萄牙，使用此字段时AvailableWorkTimeConfig字段中DayType只能设置为EveryDay或Custom。</p>
      */
     function __construct()
     {
@@ -330,6 +338,11 @@ class CreateAutoCalloutTaskRequest extends AbstractModel
 
         if (array_key_exists("ConcurrencyLimit",$param) and $param["ConcurrencyLimit"] !== null) {
             $this->ConcurrencyLimit = $param["ConcurrencyLimit"];
+        }
+
+        if (array_key_exists("HolidaySetting",$param) and $param["HolidaySetting"] !== null) {
+            $this->HolidaySetting = new HolidaySetting();
+            $this->HolidaySetting->deserialize($param["HolidaySetting"]);
         }
     }
 }

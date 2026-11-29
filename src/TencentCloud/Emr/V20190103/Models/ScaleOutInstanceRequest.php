@@ -84,6 +84,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setWarehouseName(string $WarehouseName) 设置<p>扩容指定计算组</p>
  * @method integer getPartitionNumber() 获取<p>分区置放群组分区</p>
  * @method void setPartitionNumber(integer $PartitionNumber) 设置<p>分区置放群组分区</p>
+ * @method string getNodeType() 获取<p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+ * @method void setNodeType(string $NodeType) 设置<p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
  */
 class ScaleOutInstanceRequest extends AbstractModel
 {
@@ -248,6 +250,11 @@ class ScaleOutInstanceRequest extends AbstractModel
     public $PartitionNumber;
 
     /**
+     * @var string <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+     */
+    public $NodeType;
+
+    /**
      * @param string $TimeUnit <p>扩容的时间单位。取值范围：</p><li>s：表示秒。PayMode取值为0时，TimeUnit只能取值为s。</li><li>m：表示月份。PayMode取值为1时，TimeUnit只能取值为m。</li>
      * @param integer $TimeSpan <p>扩容的时长。结合TimeUnit一起使用。</p><li>TimeUnit为s时，该参数只能填写3600，表示按量计费实例。</li><li>TimeUnit为m时，该参数填写的数字表示包年包月实例的购买时长，如1表示购买一个月</li>
      * @param string $InstanceId <p>实例ID。</p>
@@ -280,6 +287,7 @@ class ScaleOutInstanceRequest extends AbstractModel
      * @param NodeMark $NodeMarks <p>节点标记信息，目前只提供tf平台使用</p>
      * @param string $WarehouseName <p>扩容指定计算组</p>
      * @param integer $PartitionNumber <p>分区置放群组分区</p>
+     * @param string $NodeType <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
      */
     function __construct()
     {
@@ -434,6 +442,10 @@ class ScaleOutInstanceRequest extends AbstractModel
 
         if (array_key_exists("PartitionNumber",$param) and $param["PartitionNumber"] !== null) {
             $this->PartitionNumber = $param["PartitionNumber"];
+        }
+
+        if (array_key_exists("NodeType",$param) and $param["NodeType"] !== null) {
+            $this->NodeType = $param["NodeType"];
         }
     }
 }

@@ -154,6 +154,22 @@ use TencentCloud\Common\AbstractModel;
  * @method void setNodeGroupId(string $NodeGroupId) 设置<p>所在节点组ID</p>
  * @method string getNodeGroupName() 获取<p>所在节点组名称</p>
  * @method void setNodeGroupName(string $NodeGroupName) 设置<p>所在节点组名称</p>
+ * @method string getNodeType() 获取<p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+ * @method void setNodeType(string $NodeType) 设置<p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+ * @method string getImageId() 获取<p>镜像ID</p>
+ * @method void setImageId(string $ImageId) 设置<p>镜像ID</p>
+ * @method string getImageName() 获取<p>镜像名称</p>
+ * @method void setImageName(string $ImageName) 设置<p>镜像名称</p>
+ * @method string getGpuDriverVersion() 获取<p>驱动版本</p>
+ * @method void setGpuDriverVersion(string $GpuDriverVersion) 设置<p>驱动版本</p>
+ * @method string getCUDAVersion() 获取<p>CUDA版本</p>
+ * @method void setCUDAVersion(string $CUDAVersion) 设置<p>CUDA版本</p>
+ * @method string getCUDNNVersion() 获取<p>CUDNN版本</p>
+ * @method void setCUDNNVersion(string $CUDNNVersion) 设置<p>CUDNN版本</p>
+ * @method string getInstanceType() 获取<p>实例规格</p>
+ * @method void setInstanceType(string $InstanceType) 设置<p>实例规格</p>
+ * @method boolean getAgentInstalled() 获取<p>是否已安装EMR Agent</p>
+ * @method void setAgentInstalled(boolean $AgentInstalled) 设置<p>是否已安装EMR Agent</p>
  */
 class NodeHardwareInfo extends AbstractModel
 {
@@ -477,6 +493,46 @@ class NodeHardwareInfo extends AbstractModel
     public $NodeGroupName;
 
     /**
+     * @var string <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+     */
+    public $NodeType;
+
+    /**
+     * @var string <p>镜像ID</p>
+     */
+    public $ImageId;
+
+    /**
+     * @var string <p>镜像名称</p>
+     */
+    public $ImageName;
+
+    /**
+     * @var string <p>驱动版本</p>
+     */
+    public $GpuDriverVersion;
+
+    /**
+     * @var string <p>CUDA版本</p>
+     */
+    public $CUDAVersion;
+
+    /**
+     * @var string <p>CUDNN版本</p>
+     */
+    public $CUDNNVersion;
+
+    /**
+     * @var string <p>实例规格</p>
+     */
+    public $InstanceType;
+
+    /**
+     * @var boolean <p>是否已安装EMR Agent</p>
+     */
+    public $AgentInstalled;
+
+    /**
      * @param integer $AppId <p>用户APPID</p>
      * @param string $SerialNo <p>序列号</p>
      * @param string $OrderNo <p>机器实例ID</p>
@@ -544,6 +600,14 @@ class NodeHardwareInfo extends AbstractModel
      * @param array $DiskHealthIssues <p>磁盘问题描述</p>
      * @param string $NodeGroupId <p>所在节点组ID</p>
      * @param string $NodeGroupName <p>所在节点组名称</p>
+     * @param string $NodeType <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+     * @param string $ImageId <p>镜像ID</p>
+     * @param string $ImageName <p>镜像名称</p>
+     * @param string $GpuDriverVersion <p>驱动版本</p>
+     * @param string $CUDAVersion <p>CUDA版本</p>
+     * @param string $CUDNNVersion <p>CUDNN版本</p>
+     * @param string $InstanceType <p>实例规格</p>
+     * @param boolean $AgentInstalled <p>是否已安装EMR Agent</p>
      */
     function __construct()
     {
@@ -825,6 +889,38 @@ class NodeHardwareInfo extends AbstractModel
 
         if (array_key_exists("NodeGroupName",$param) and $param["NodeGroupName"] !== null) {
             $this->NodeGroupName = $param["NodeGroupName"];
+        }
+
+        if (array_key_exists("NodeType",$param) and $param["NodeType"] !== null) {
+            $this->NodeType = $param["NodeType"];
+        }
+
+        if (array_key_exists("ImageId",$param) and $param["ImageId"] !== null) {
+            $this->ImageId = $param["ImageId"];
+        }
+
+        if (array_key_exists("ImageName",$param) and $param["ImageName"] !== null) {
+            $this->ImageName = $param["ImageName"];
+        }
+
+        if (array_key_exists("GpuDriverVersion",$param) and $param["GpuDriverVersion"] !== null) {
+            $this->GpuDriverVersion = $param["GpuDriverVersion"];
+        }
+
+        if (array_key_exists("CUDAVersion",$param) and $param["CUDAVersion"] !== null) {
+            $this->CUDAVersion = $param["CUDAVersion"];
+        }
+
+        if (array_key_exists("CUDNNVersion",$param) and $param["CUDNNVersion"] !== null) {
+            $this->CUDNNVersion = $param["CUDNNVersion"];
+        }
+
+        if (array_key_exists("InstanceType",$param) and $param["InstanceType"] !== null) {
+            $this->InstanceType = $param["InstanceType"];
+        }
+
+        if (array_key_exists("AgentInstalled",$param) and $param["AgentInstalled"] !== null) {
+            $this->AgentInstalled = $param["AgentInstalled"];
         }
     }
 }

@@ -337,6 +337,7 @@ MCU 混流转码费用，请参考文档：[云端混流转码计费说明](http
 • 阈值判决完全由服务端裁定（默认 60 分），Score 为字符串保留两位小数，Decision 为 0/1。
 • 不消费声纹配额、不改动底库，仅做比对。
  * @method Models\VoiceCloneResponse VoiceClone(Models\VoiceCloneRequest $req) 声音克隆
+ * @method Models\VoiceDesignResponse VoiceDesign(Models\VoiceDesignRequest $req) 声音设计
  */
 
 class TrtcClient extends AbstractClient

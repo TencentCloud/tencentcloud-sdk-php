@@ -88,6 +88,10 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setAccountId(string $AccountId) 设置绑定的 OneID 企业账号 ID（数字字符串形态，如 1438693592234206274）；空=未绑定（缺省）。与 DescribeAgent.AgentInfo.AccountId 同源同语义；创建时可选传入，之后不可变
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method boolean getMemoryEnabled() 获取记忆开关。仅本企业自建的 Agent 下发，推送给本企业的 Agent 不下发；字段缺失 = 状态未知，不得当作关闭
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setMemoryEnabled(boolean $MemoryEnabled) 设置记忆开关。仅本企业自建的 Agent 下发，推送给本企业的 Agent 不下发；字段缺失 = 状态未知，不得当作关闭
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class AgentItem extends AbstractModel
 {
@@ -194,6 +198,12 @@ class AgentItem extends AbstractModel
     public $AccountId;
 
     /**
+     * @var boolean 记忆开关。仅本企业自建的 Agent 下发，推送给本企业的 Agent 不下发；字段缺失 = 状态未知，不得当作关闭
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $MemoryEnabled;
+
+    /**
      * @param string $AgentId Agent 业务 ID（全局唯一，数字字符串形态）
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $AgentName Agent 名称
@@ -227,6 +237,8 @@ class AgentItem extends AbstractModel
      * @param string $CreatorUin 创建人 UIN（建号时落库的 sub_account_uin；主账号自建时为主账号 uin）。注意语义为「实际操作建号的账号」
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $AccountId 绑定的 OneID 企业账号 ID（数字字符串形态，如 1438693592234206274）；空=未绑定（缺省）。与 DescribeAgent.AgentInfo.AccountId 同源同语义；创建时可选传入，之后不可变
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param boolean $MemoryEnabled 记忆开关。仅本企业自建的 Agent 下发，推送给本企业的 Agent 不下发；字段缺失 = 状态未知，不得当作关闭
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -308,6 +320,10 @@ class AgentItem extends AbstractModel
 
         if (array_key_exists("AccountId",$param) and $param["AccountId"] !== null) {
             $this->AccountId = $param["AccountId"];
+        }
+
+        if (array_key_exists("MemoryEnabled",$param) and $param["MemoryEnabled"] !== null) {
+            $this->MemoryEnabled = $param["MemoryEnabled"];
         }
     }
 }

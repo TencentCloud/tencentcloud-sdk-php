@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeNodeResourceConfigFast返回参数结构体
  *
- * @method array getData() 获取DescribeResourceConfig接口返回值
- * @method void setData(array $Data) 设置DescribeResourceConfig接口返回值
+ * @method array getData() 获取<p>DescribeResourceConfig接口返回值</p>
+ * @method void setData(array $Data) 设置<p>DescribeResourceConfig接口返回值</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeNodeResourceConfigFastResponse extends AbstractModel
 {
     /**
-     * @var array DescribeResourceConfig接口返回值
+     * @var array <p>DescribeResourceConfig接口返回值</p>
      */
     public $Data;
 
@@ -38,7 +38,7 @@ class DescribeNodeResourceConfigFastResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param array $Data DescribeResourceConfig接口返回值
+     * @param array $Data <p>DescribeResourceConfig接口返回值</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

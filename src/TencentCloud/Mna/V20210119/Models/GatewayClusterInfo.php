@@ -32,6 +32,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setInstanceCount(integer $InstanceCount) 设置<p>集群下网关实例数量。</p>
  * @method array getGatewayList() 获取<p>网关列表。</p>
  * @method void setGatewayList(array $GatewayList) 设置<p>网关列表。</p>
+ * @method integer getManualIsolated() 获取<p>集群是否被禁用0：正常，1:禁用</p>
+ * @method void setManualIsolated(integer $ManualIsolated) 设置<p>集群是否被禁用0：正常，1:禁用</p>
+ * @method integer getAvailable() 获取<p>集群是否可用</p><p>枚举值：</p><ul><li>0： 可用</li><li>1： 不可用</li></ul>
+ * @method void setAvailable(integer $Available) 设置<p>集群是否可用</p><p>枚举值：</p><ul><li>0： 可用</li><li>1： 不可用</li></ul>
  */
 class GatewayClusterInfo extends AbstractModel
 {
@@ -66,12 +70,24 @@ class GatewayClusterInfo extends AbstractModel
     public $GatewayList;
 
     /**
+     * @var integer <p>集群是否被禁用0：正常，1:禁用</p>
+     */
+    public $ManualIsolated;
+
+    /**
+     * @var integer <p>集群是否可用</p><p>枚举值：</p><ul><li>0： 可用</li><li>1： 不可用</li></ul>
+     */
+    public $Available;
+
+    /**
      * @param string $ClusterId <p>集群 ID。</p>
      * @param string $ClusterName <p>集群名称。</p>
      * @param integer $CreateTime <p>创建时间。</p>
      * @param string $PublicIp <p>公网访问 IP。</p>
      * @param integer $InstanceCount <p>集群下网关实例数量。</p>
      * @param array $GatewayList <p>网关列表。</p>
+     * @param integer $ManualIsolated <p>集群是否被禁用0：正常，1:禁用</p>
+     * @param integer $Available <p>集群是否可用</p><p>枚举值：</p><ul><li>0： 可用</li><li>1： 不可用</li></ul>
      */
     function __construct()
     {
@@ -113,6 +129,14 @@ class GatewayClusterInfo extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->GatewayList, $obj);
             }
+        }
+
+        if (array_key_exists("ManualIsolated",$param) and $param["ManualIsolated"] !== null) {
+            $this->ManualIsolated = $param["ManualIsolated"];
+        }
+
+        if (array_key_exists("Available",$param) and $param["Available"] !== null) {
+            $this->Available = $param["Available"];
         }
     }
 }

@@ -20,74 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * TerminateClusterNodes请求参数结构体
  *
- * @method string getInstanceId() 获取实例ID
- * @method void setInstanceId(string $InstanceId) 设置实例ID
- * @method array getCvmInstanceIds() 获取销毁资源列表
- * @method void setCvmInstanceIds(array $CvmInstanceIds) 设置销毁资源列表
- * @method string getNodeFlag() 获取销毁节点类型取值范围：
-  <li>MASTER</li>
-  <li>TASK</li>
-  <li>CORE</li>
-  <li>ROUTER</li>
- * @method void setNodeFlag(string $NodeFlag) 设置销毁节点类型取值范围：
-  <li>MASTER</li>
-  <li>TASK</li>
-  <li>CORE</li>
-  <li>ROUTER</li>
- * @method boolean getGraceDownFlag() 获取优雅缩容开关
-  <li>true:开启</li>
-  <li>false:不开启</li>
- * @method void setGraceDownFlag(boolean $GraceDownFlag) 设置优雅缩容开关
-  <li>true:开启</li>
-  <li>false:不开启</li>
- * @method integer getGraceDownTime() 获取优雅缩容等待时间,时间范围60到1800  单位秒
- * @method void setGraceDownTime(integer $GraceDownTime) 设置优雅缩容等待时间,时间范围60到1800  单位秒
+ * @method string getInstanceId() 获取<p>实例ID</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>实例ID</p>
+ * @method array getCvmInstanceIds() 获取<p>销毁资源列表</p>
+ * @method void setCvmInstanceIds(array $CvmInstanceIds) 设置<p>销毁资源列表</p>
+ * @method string getNodeFlag() 获取<p>销毁节点类型取值范围：<br>  <li>MASTER</li><br>  <li>TASK</li><br>  <li>CORE</li><br>  <li>ROUTER</li></p>
+ * @method void setNodeFlag(string $NodeFlag) 设置<p>销毁节点类型取值范围：<br>  <li>MASTER</li><br>  <li>TASK</li><br>  <li>CORE</li><br>  <li>ROUTER</li></p>
+ * @method boolean getGraceDownFlag() 获取<p>优雅缩容开关<br>  <li>true:开启</li><br>  <li>false:不开启</li></p>
+ * @method void setGraceDownFlag(boolean $GraceDownFlag) 设置<p>优雅缩容开关<br>  <li>true:开启</li><br>  <li>false:不开启</li></p>
+ * @method integer getGraceDownTime() 获取<p>优雅缩容等待时间,时间范围60到1800  单位秒</p>
+ * @method void setGraceDownTime(integer $GraceDownTime) 设置<p>优雅缩容等待时间,时间范围60到1800  单位秒</p>
+ * @method PreScaleInScriptConfig getPreScaleInScriptConfig() 获取<p>节点缩容前脚本</p>
+ * @method void setPreScaleInScriptConfig(PreScaleInScriptConfig $PreScaleInScriptConfig) 设置<p>节点缩容前脚本</p>
  */
 class TerminateClusterNodesRequest extends AbstractModel
 {
     /**
-     * @var string 实例ID
+     * @var string <p>实例ID</p>
      */
     public $InstanceId;
 
     /**
-     * @var array 销毁资源列表
+     * @var array <p>销毁资源列表</p>
      */
     public $CvmInstanceIds;
 
     /**
-     * @var string 销毁节点类型取值范围：
-  <li>MASTER</li>
-  <li>TASK</li>
-  <li>CORE</li>
-  <li>ROUTER</li>
+     * @var string <p>销毁节点类型取值范围：<br>  <li>MASTER</li><br>  <li>TASK</li><br>  <li>CORE</li><br>  <li>ROUTER</li></p>
      */
     public $NodeFlag;
 
     /**
-     * @var boolean 优雅缩容开关
-  <li>true:开启</li>
-  <li>false:不开启</li>
+     * @var boolean <p>优雅缩容开关<br>  <li>true:开启</li><br>  <li>false:不开启</li></p>
      */
     public $GraceDownFlag;
 
     /**
-     * @var integer 优雅缩容等待时间,时间范围60到1800  单位秒
+     * @var integer <p>优雅缩容等待时间,时间范围60到1800  单位秒</p>
      */
     public $GraceDownTime;
 
     /**
-     * @param string $InstanceId 实例ID
-     * @param array $CvmInstanceIds 销毁资源列表
-     * @param string $NodeFlag 销毁节点类型取值范围：
-  <li>MASTER</li>
-  <li>TASK</li>
-  <li>CORE</li>
-  <li>ROUTER</li>
-     * @param boolean $GraceDownFlag 优雅缩容开关
-  <li>true:开启</li>
-  <li>false:不开启</li>
-     * @param integer $GraceDownTime 优雅缩容等待时间,时间范围60到1800  单位秒
+     * @var PreScaleInScriptConfig <p>节点缩容前脚本</p>
+     */
+    public $PreScaleInScriptConfig;
+
+    /**
+     * @param string $InstanceId <p>实例ID</p>
+     * @param array $CvmInstanceIds <p>销毁资源列表</p>
+     * @param string $NodeFlag <p>销毁节点类型取值范围：<br>  <li>MASTER</li><br>  <li>TASK</li><br>  <li>CORE</li><br>  <li>ROUTER</li></p>
+     * @param boolean $GraceDownFlag <p>优雅缩容开关<br>  <li>true:开启</li><br>  <li>false:不开启</li></p>
+     * @param integer $GraceDownTime <p>优雅缩容等待时间,时间范围60到1800  单位秒</p>
+     * @param PreScaleInScriptConfig $PreScaleInScriptConfig <p>节点缩容前脚本</p>
      */
     function __construct()
     {
@@ -120,6 +104,11 @@ class TerminateClusterNodesRequest extends AbstractModel
 
         if (array_key_exists("GraceDownTime",$param) and $param["GraceDownTime"] !== null) {
             $this->GraceDownTime = $param["GraceDownTime"];
+        }
+
+        if (array_key_exists("PreScaleInScriptConfig",$param) and $param["PreScaleInScriptConfig"] !== null) {
+            $this->PreScaleInScriptConfig = new PreScaleInScriptConfig();
+            $this->PreScaleInScriptConfig->deserialize($param["PreScaleInScriptConfig"]);
         }
     }
 }

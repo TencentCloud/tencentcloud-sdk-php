@@ -42,6 +42,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setWelcomeMessage(string $WelcomeMessage) 设置<p>嵌出页首页欢迎语（可选；华莱士嵌出界面优化需求）。展示位置：嵌出页首页顶部标题下方。建议 ≤ 30 字，空串=首页不展示欢迎语。</p>
  * @method string getAvatar() 获取<p>用户头像（只接受cos白名单cos.wedata3.hos以及随机头像CDN：cloudcache.tencent-cloud.com/qcloud/ui/static/We_Data/*.png）</p>
  * @method void setAvatar(string $Avatar) 设置<p>用户头像（只接受cos白名单cos.wedata3.hos以及随机头像CDN：cloudcache.tencent-cloud.com/qcloud/ui/static/We_Data/*.png）</p>
+ * @method boolean getAsyncPrepare() 获取<p>是否在后台准备数据资产（可选，默认 false）：true 时请求内只做参数校验，智能体置为 PREPARING 后立即返回，资源校验、写入和知识库同步在后台完成，前端轮询 GetAnalysisSpace 的 PrepareStatus；不传保持同步行为</p>
+ * @method void setAsyncPrepare(boolean $AsyncPrepare) 设置<p>是否在后台准备数据资产（可选，默认 false）：true 时请求内只做参数校验，智能体置为 PREPARING 后立即返回，资源校验、写入和知识库同步在后台完成，前端轮询 GetAnalysisSpace 的 PrepareStatus；不传保持同步行为</p>
+ * @method string getReportStyle() 获取<p>分析报告偏好：TRACEABLE=分析溯源，PRESENTATION=汇报与分享。不传时按当前租户默认规则处理。</p>
+ * @method void setReportStyle(string $ReportStyle) 设置<p>分析报告偏好：TRACEABLE=分析溯源，PRESENTATION=汇报与分享。不传时按当前租户默认规则处理。</p>
  */
 class CreateAnalysisSpaceRequest extends AbstractModel
 {
@@ -101,6 +105,16 @@ class CreateAnalysisSpaceRequest extends AbstractModel
     public $Avatar;
 
     /**
+     * @var boolean <p>是否在后台准备数据资产（可选，默认 false）：true 时请求内只做参数校验，智能体置为 PREPARING 后立即返回，资源校验、写入和知识库同步在后台完成，前端轮询 GetAnalysisSpace 的 PrepareStatus；不传保持同步行为</p>
+     */
+    public $AsyncPrepare;
+
+    /**
+     * @var string <p>分析报告偏好：TRACEABLE=分析溯源，PRESENTATION=汇报与分享。不传时按当前租户默认规则处理。</p>
+     */
+    public $ReportStyle;
+
+    /**
      * @param string $WorkspaceId <p>工作空间 ID。可从当前 DataBuddy 工作空间上下文获取。</p>
      * @param string $Name <p>分析空间名称（必填；同企业同 workspace 下唯一；1.UTF-8 不超过255字节（大约85个汉字。2.不含含/或\。3.ASCII 控制字符范围（0-31和 127）。4.去掉首尾空格后不能是.或..）</p>
      * @param string $Description <p>分析空间描述（可选）</p>
@@ -112,6 +126,8 @@ class CreateAnalysisSpaceRequest extends AbstractModel
      * @param string $HomepageImage <p>嵌出页首页图片 URL（可选；华莱士嵌出界面优化需求）。展示位置：嵌出页首页中部品牌图区。前端上传图片后拿到 URL 再传给后端，后端仅做持久化，不校验图片内容。空串=未设置首页图片。</p>
      * @param string $WelcomeMessage <p>嵌出页首页欢迎语（可选；华莱士嵌出界面优化需求）。展示位置：嵌出页首页顶部标题下方。建议 ≤ 30 字，空串=首页不展示欢迎语。</p>
      * @param string $Avatar <p>用户头像（只接受cos白名单cos.wedata3.hos以及随机头像CDN：cloudcache.tencent-cloud.com/qcloud/ui/static/We_Data/*.png）</p>
+     * @param boolean $AsyncPrepare <p>是否在后台准备数据资产（可选，默认 false）：true 时请求内只做参数校验，智能体置为 PREPARING 后立即返回，资源校验、写入和知识库同步在后台完成，前端轮询 GetAnalysisSpace 的 PrepareStatus；不传保持同步行为</p>
+     * @param string $ReportStyle <p>分析报告偏好：TRACEABLE=分析溯源，PRESENTATION=汇报与分享。不传时按当前租户默认规则处理。</p>
      */
     function __construct()
     {
@@ -173,6 +189,14 @@ class CreateAnalysisSpaceRequest extends AbstractModel
 
         if (array_key_exists("Avatar",$param) and $param["Avatar"] !== null) {
             $this->Avatar = $param["Avatar"];
+        }
+
+        if (array_key_exists("AsyncPrepare",$param) and $param["AsyncPrepare"] !== null) {
+            $this->AsyncPrepare = $param["AsyncPrepare"];
+        }
+
+        if (array_key_exists("ReportStyle",$param) and $param["ReportStyle"] !== null) {
+            $this->ReportStyle = $param["ReportStyle"];
         }
     }
 }

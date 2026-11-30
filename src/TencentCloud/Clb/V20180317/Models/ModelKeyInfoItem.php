@@ -90,6 +90,12 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setEndpointPath(string $EndpointPath) 设置<p>请求后缀</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getConnectionType() 获取<p>连接方式。Public表示沿用原有接入方式；IntranetAccess表示内网接入（Intranet Access）。用于实例列表展示及连接方式回显，存量接入返回Public。该字段与AccessType分别表示连接方式和接入类型。</p>
+ * @method void setConnectionType(string $ConnectionType) 设置<p>连接方式。Public表示沿用原有接入方式；IntranetAccess表示内网接入（Intranet Access）。用于实例列表展示及连接方式回显，存量接入返回Public。该字段与AccessType分别表示连接方式和接入类型。</p>
+ * @method string getIntranetSite() 获取<p>内网接入站点，即CreateModel时选择的IntranetSite。仅ConnectionType=IntranetAccess时返回；Public接入及未保存站点的存量内网接入返回空。</p><p>按公共参数Language返回对应语言文案：zh-CN返回中文（如 国内站（广州）· 按量计费），其他返回英文（如 Mainland Account (Guangzhou) - Pay-as-you-go）。返回值可直接作为TestServiceProviderConnection / DescribeUpperModels 的IntranetSite入参。</p><ul><li>Mainland Account (Guangzhou) - Pay-as-you-go / 国内站（广州）· 按量计费：国内站账号，广州地域</li><li>Mainland Account (Singapore) - Pay-as-you-go / 国内站（新加坡）· 按量计费：国内站账号，新加坡地域</li><li>International Account (Guangzhou) - Pay-as-you-go / 国际站（广州）· 按量计费：国际站账号，广州地域</li><li>International Account (Singapore) - Pay-as-you-go / 国际站（新加坡）· 按量计费：国际站账号，新加坡地域</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setIntranetSite(string $IntranetSite) 设置<p>内网接入站点，即CreateModel时选择的IntranetSite。仅ConnectionType=IntranetAccess时返回；Public接入及未保存站点的存量内网接入返回空。</p><p>按公共参数Language返回对应语言文案：zh-CN返回中文（如 国内站（广州）· 按量计费），其他返回英文（如 Mainland Account (Guangzhou) - Pay-as-you-go）。返回值可直接作为TestServiceProviderConnection / DescribeUpperModels 的IntranetSite入参。</p><ul><li>Mainland Account (Guangzhou) - Pay-as-you-go / 国内站（广州）· 按量计费：国内站账号，广州地域</li><li>Mainland Account (Singapore) - Pay-as-you-go / 国内站（新加坡）· 按量计费：国内站账号，新加坡地域</li><li>International Account (Guangzhou) - Pay-as-you-go / 国际站（广州）· 按量计费：国际站账号，广州地域</li><li>International Account (Singapore) - Pay-as-you-go / 国际站（新加坡）· 按量计费：国际站账号，新加坡地域</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class ModelKeyInfoItem extends AbstractModel
 {
@@ -225,6 +231,17 @@ class ModelKeyInfoItem extends AbstractModel
     public $EndpointPath;
 
     /**
+     * @var string <p>连接方式。Public表示沿用原有接入方式；IntranetAccess表示内网接入（Intranet Access）。用于实例列表展示及连接方式回显，存量接入返回Public。该字段与AccessType分别表示连接方式和接入类型。</p>
+     */
+    public $ConnectionType;
+
+    /**
+     * @var string <p>内网接入站点，即CreateModel时选择的IntranetSite。仅ConnectionType=IntranetAccess时返回；Public接入及未保存站点的存量内网接入返回空。</p><p>按公共参数Language返回对应语言文案：zh-CN返回中文（如 国内站（广州）· 按量计费），其他返回英文（如 Mainland Account (Guangzhou) - Pay-as-you-go）。返回值可直接作为TestServiceProviderConnection / DescribeUpperModels 的IntranetSite入参。</p><ul><li>Mainland Account (Guangzhou) - Pay-as-you-go / 国内站（广州）· 按量计费：国内站账号，广州地域</li><li>Mainland Account (Singapore) - Pay-as-you-go / 国内站（新加坡）· 按量计费：国内站账号，新加坡地域</li><li>International Account (Guangzhou) - Pay-as-you-go / 国际站（广州）· 按量计费：国际站账号，广州地域</li><li>International Account (Singapore) - Pay-as-you-go / 国际站（新加坡）· 按量计费：国际站账号，新加坡地域</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $IntranetSite;
+
+    /**
      * @param string $AccessType <p>接入类型</p>
      * @param string $ApiBase <p>API Base URL</p>
 注意：此字段可能返回 null，表示取不到有效值。
@@ -259,6 +276,9 @@ class ModelKeyInfoItem extends AbstractModel
      * @param string $Capability <p>模型输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>video： 视频</li><li>rerank： 重排序</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $EndpointPath <p>请求后缀</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $ConnectionType <p>连接方式。Public表示沿用原有接入方式；IntranetAccess表示内网接入（Intranet Access）。用于实例列表展示及连接方式回显，存量接入返回Public。该字段与AccessType分别表示连接方式和接入类型。</p>
+     * @param string $IntranetSite <p>内网接入站点，即CreateModel时选择的IntranetSite。仅ConnectionType=IntranetAccess时返回；Public接入及未保存站点的存量内网接入返回空。</p><p>按公共参数Language返回对应语言文案：zh-CN返回中文（如 国内站（广州）· 按量计费），其他返回英文（如 Mainland Account (Guangzhou) - Pay-as-you-go）。返回值可直接作为TestServiceProviderConnection / DescribeUpperModels 的IntranetSite入参。</p><ul><li>Mainland Account (Guangzhou) - Pay-as-you-go / 国内站（广州）· 按量计费：国内站账号，广州地域</li><li>Mainland Account (Singapore) - Pay-as-you-go / 国内站（新加坡）· 按量计费：国内站账号，新加坡地域</li><li>International Account (Guangzhou) - Pay-as-you-go / 国际站（广州）· 按量计费：国际站账号，广州地域</li><li>International Account (Singapore) - Pay-as-you-go / 国际站（新加坡）· 按量计费：国际站账号，新加坡地域</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -394,6 +414,14 @@ class ModelKeyInfoItem extends AbstractModel
 
         if (array_key_exists("EndpointPath",$param) and $param["EndpointPath"] !== null) {
             $this->EndpointPath = $param["EndpointPath"];
+        }
+
+        if (array_key_exists("ConnectionType",$param) and $param["ConnectionType"] !== null) {
+            $this->ConnectionType = $param["ConnectionType"];
+        }
+
+        if (array_key_exists("IntranetSite",$param) and $param["IntranetSite"] !== null) {
+            $this->IntranetSite = $param["IntranetSite"];
         }
     }
 }

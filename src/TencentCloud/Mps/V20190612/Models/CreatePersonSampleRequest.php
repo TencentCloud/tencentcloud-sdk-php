@@ -36,12 +36,8 @@ use TencentCloud\Common\AbstractModel;
 注意：图片必须是单人像五官较清晰的照片，像素不低于 200*200。
  * @method void setFaceContents(array $FaceContents) 设置素材图片 [Base64](https://tools.ietf.org/html/rfc4648) 编码后的字符串，仅支持 jpeg、png 图片格式。数组长度限制：5 张图片。
 注意：图片必须是单人像五官较清晰的照片，像素不低于 200*200。
- * @method array getTags() 获取素材标签
-<li>数组长度限制：20 个标签；</li>
-<li>单个标签长度限制：128 个字符。</li>
- * @method void setTags(array $Tags) 设置素材标签
-<li>数组长度限制：20 个标签；</li>
-<li>单个标签长度限制：128 个字符。</li>
+ * @method array getTags() 获取素材标签<li>数组长度限制：20 个标签；</li><li>单个标签长度限制：128 个字符。</li>
+ * @method void setTags(array $Tags) 设置素材标签<li>数组长度限制：20 个标签；</li><li>单个标签长度限制：128 个字符。</li>
  */
 class CreatePersonSampleRequest extends AbstractModel
 {
@@ -70,9 +66,7 @@ class CreatePersonSampleRequest extends AbstractModel
     public $FaceContents;
 
     /**
-     * @var array 素材标签
-<li>数组长度限制：20 个标签；</li>
-<li>单个标签长度限制：128 个字符。</li>
+     * @var array 素材标签<li>数组长度限制：20 个标签；</li><li>单个标签长度限制：128 个字符。</li>
      */
     public $Tags;
 
@@ -85,9 +79,7 @@ class CreatePersonSampleRequest extends AbstractModel
      * @param string $Description 素材描述，长度限制：1024 个字符。
      * @param array $FaceContents 素材图片 [Base64](https://tools.ietf.org/html/rfc4648) 编码后的字符串，仅支持 jpeg、png 图片格式。数组长度限制：5 张图片。
 注意：图片必须是单人像五官较清晰的照片，像素不低于 200*200。
-     * @param array $Tags 素材标签
-<li>数组长度限制：20 个标签；</li>
-<li>单个标签长度限制：128 个字符。</li>
+     * @param array $Tags 素材标签<li>数组长度限制：20 个标签；</li><li>单个标签长度限制：128 个字符。</li>
      */
     function __construct()
     {

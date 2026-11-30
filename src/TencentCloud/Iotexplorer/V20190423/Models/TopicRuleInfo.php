@@ -20,42 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 规则信息
  *
- * @method string getRuleName() 获取规则名称
- * @method void setRuleName(string $RuleName) 设置规则名称
- * @method string getDescription() 获取规则描述
- * @method void setDescription(string $Description) 设置规则描述
- * @method integer getCreatedAt() 获取创建时间
- * @method void setCreatedAt(integer $CreatedAt) 设置创建时间
- * @method boolean getRuleDisabled() 获取规则是否禁用
- * @method void setRuleDisabled(boolean $RuleDisabled) 设置规则是否禁用
+ * @method string getRuleName() 获取<p>规则名称</p>
+ * @method void setRuleName(string $RuleName) 设置<p>规则名称</p>
+ * @method string getDescription() 获取<p>规则描述</p>
+ * @method void setDescription(string $Description) 设置<p>规则描述</p>
+ * @method integer getCreatedAt() 获取<p>创建时间</p>
+ * @method void setCreatedAt(integer $CreatedAt) 设置<p>创建时间</p>
+ * @method boolean getRuleDisabled() 获取<p>规则是否禁用</p>
+ * @method void setRuleDisabled(boolean $RuleDisabled) 设置<p>规则是否禁用</p>
+ * @method string getInstanceId() 获取<p>实例id</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>实例id</p>
  */
 class TopicRuleInfo extends AbstractModel
 {
     /**
-     * @var string 规则名称
+     * @var string <p>规则名称</p>
      */
     public $RuleName;
 
     /**
-     * @var string 规则描述
+     * @var string <p>规则描述</p>
      */
     public $Description;
 
     /**
-     * @var integer 创建时间
+     * @var integer <p>创建时间</p>
      */
     public $CreatedAt;
 
     /**
-     * @var boolean 规则是否禁用
+     * @var boolean <p>规则是否禁用</p>
      */
     public $RuleDisabled;
 
     /**
-     * @param string $RuleName 规则名称
-     * @param string $Description 规则描述
-     * @param integer $CreatedAt 创建时间
-     * @param boolean $RuleDisabled 规则是否禁用
+     * @var string <p>实例id</p>
+     */
+    public $InstanceId;
+
+    /**
+     * @param string $RuleName <p>规则名称</p>
+     * @param string $Description <p>规则描述</p>
+     * @param integer $CreatedAt <p>创建时间</p>
+     * @param boolean $RuleDisabled <p>规则是否禁用</p>
+     * @param string $InstanceId <p>实例id</p>
      */
     function __construct()
     {
@@ -84,6 +92,10 @@ class TopicRuleInfo extends AbstractModel
 
         if (array_key_exists("RuleDisabled",$param) and $param["RuleDisabled"] !== null) {
             $this->RuleDisabled = $param["RuleDisabled"];
+        }
+
+        if (array_key_exists("InstanceId",$param) and $param["InstanceId"] !== null) {
+            $this->InstanceId = $param["InstanceId"];
         }
     }
 }

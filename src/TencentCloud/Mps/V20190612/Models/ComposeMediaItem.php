@@ -20,90 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 视频编辑/合成任务 轨道元素信息。
  *
- * @method string getType() 获取元素类型。取值有：
-<li>Video：视频元素。</li>
-<li>Audio：音频元素。</li>
-<li>Image：图片元素。</li>
-<li>Transition：转场元素。</li>
-<li>Subtitle：字幕元素。</li>
-<li>Empty：空白元素。</li>
- * @method void setType(string $Type) 设置元素类型。取值有：
-<li>Video：视频元素。</li>
-<li>Audio：音频元素。</li>
-<li>Image：图片元素。</li>
-<li>Transition：转场元素。</li>
-<li>Subtitle：字幕元素。</li>
-<li>Empty：空白元素。</li>
- * @method ComposeVideoItem getVideo() 获取视频元素，当 Type = Video 时有效。
- * @method void setVideo(ComposeVideoItem $Video) 设置视频元素，当 Type = Video 时有效。
- * @method ComposeAudioItem getAudio() 获取音频元素，当 Type = Audio 时有效。
- * @method void setAudio(ComposeAudioItem $Audio) 设置音频元素，当 Type = Audio 时有效。
- * @method ComposeImageItem getImage() 获取图片元素，当 Type = Image 时有效。
- * @method void setImage(ComposeImageItem $Image) 设置图片元素，当 Type = Image 时有效。
- * @method ComposeTransitionItem getTransition() 获取转场元素，当 Type = Transition 时有效。
- * @method void setTransition(ComposeTransitionItem $Transition) 设置转场元素，当 Type = Transition 时有效。
- * @method ComposeSubtitleItem getSubtitle() 获取字幕元素，当 Type = Subtitle 是有效。
- * @method void setSubtitle(ComposeSubtitleItem $Subtitle) 设置字幕元素，当 Type = Subtitle 是有效。
- * @method ComposeEmptyItem getEmpty() 获取空白元素，当 Type = Empty 时有效。用于时间轴的占位。
- * @method void setEmpty(ComposeEmptyItem $Empty) 设置空白元素，当 Type = Empty 时有效。用于时间轴的占位。
+ * @method string getType() 获取<p>元素类型。取值有：</p><li>Video：视频元素。</li><li>Audio：音频元素。</li><li>Image：图片元素。</li><li>Transition：转场元素。</li><li>Subtitle：字幕元素。</li><li>Empty：空白元素。</li>
+ * @method void setType(string $Type) 设置<p>元素类型。取值有：</p><li>Video：视频元素。</li><li>Audio：音频元素。</li><li>Image：图片元素。</li><li>Transition：转场元素。</li><li>Subtitle：字幕元素。</li><li>Empty：空白元素。</li>
+ * @method ComposeVideoItem getVideo() 获取<p>视频元素，当 Type = Video 时有效。</p>
+ * @method void setVideo(ComposeVideoItem $Video) 设置<p>视频元素，当 Type = Video 时有效。</p>
+ * @method ComposeAudioItem getAudio() 获取<p>音频元素，当 Type = Audio 时有效。</p>
+ * @method void setAudio(ComposeAudioItem $Audio) 设置<p>音频元素，当 Type = Audio 时有效。</p>
+ * @method ComposeImageItem getImage() 获取<p>图片元素，当 Type = Image 时有效。</p>
+ * @method void setImage(ComposeImageItem $Image) 设置<p>图片元素，当 Type = Image 时有效。</p>
+ * @method ComposeTransitionItem getTransition() 获取<p>转场元素，当 Type = Transition 时有效。</p>
+ * @method void setTransition(ComposeTransitionItem $Transition) 设置<p>转场元素，当 Type = Transition 时有效。</p>
+ * @method ComposeSubtitleItem getSubtitle() 获取<p>字幕元素，当&nbsp;Type = Subtitle 时有效。</p>
+ * @method void setSubtitle(ComposeSubtitleItem $Subtitle) 设置<p>字幕元素，当&nbsp;Type = Subtitle 时有效。</p>
+ * @method ComposeEmptyItem getEmpty() 获取<p>空白元素，当 Type = Empty 时有效。用于时间轴的占位。</p>
+ * @method void setEmpty(ComposeEmptyItem $Empty) 设置<p>空白元素，当 Type = Empty 时有效。用于时间轴的占位。</p>
  */
 class ComposeMediaItem extends AbstractModel
 {
     /**
-     * @var string 元素类型。取值有：
-<li>Video：视频元素。</li>
-<li>Audio：音频元素。</li>
-<li>Image：图片元素。</li>
-<li>Transition：转场元素。</li>
-<li>Subtitle：字幕元素。</li>
-<li>Empty：空白元素。</li>
+     * @var string <p>元素类型。取值有：</p><li>Video：视频元素。</li><li>Audio：音频元素。</li><li>Image：图片元素。</li><li>Transition：转场元素。</li><li>Subtitle：字幕元素。</li><li>Empty：空白元素。</li>
      */
     public $Type;
 
     /**
-     * @var ComposeVideoItem 视频元素，当 Type = Video 时有效。
+     * @var ComposeVideoItem <p>视频元素，当 Type = Video 时有效。</p>
      */
     public $Video;
 
     /**
-     * @var ComposeAudioItem 音频元素，当 Type = Audio 时有效。
+     * @var ComposeAudioItem <p>音频元素，当 Type = Audio 时有效。</p>
      */
     public $Audio;
 
     /**
-     * @var ComposeImageItem 图片元素，当 Type = Image 时有效。
+     * @var ComposeImageItem <p>图片元素，当 Type = Image 时有效。</p>
      */
     public $Image;
 
     /**
-     * @var ComposeTransitionItem 转场元素，当 Type = Transition 时有效。
+     * @var ComposeTransitionItem <p>转场元素，当 Type = Transition 时有效。</p>
      */
     public $Transition;
 
     /**
-     * @var ComposeSubtitleItem 字幕元素，当 Type = Subtitle 是有效。
+     * @var ComposeSubtitleItem <p>字幕元素，当&nbsp;Type = Subtitle 时有效。</p>
      */
     public $Subtitle;
 
     /**
-     * @var ComposeEmptyItem 空白元素，当 Type = Empty 时有效。用于时间轴的占位。
+     * @var ComposeEmptyItem <p>空白元素，当 Type = Empty 时有效。用于时间轴的占位。</p>
      */
     public $Empty;
 
     /**
-     * @param string $Type 元素类型。取值有：
-<li>Video：视频元素。</li>
-<li>Audio：音频元素。</li>
-<li>Image：图片元素。</li>
-<li>Transition：转场元素。</li>
-<li>Subtitle：字幕元素。</li>
-<li>Empty：空白元素。</li>
-     * @param ComposeVideoItem $Video 视频元素，当 Type = Video 时有效。
-     * @param ComposeAudioItem $Audio 音频元素，当 Type = Audio 时有效。
-     * @param ComposeImageItem $Image 图片元素，当 Type = Image 时有效。
-     * @param ComposeTransitionItem $Transition 转场元素，当 Type = Transition 时有效。
-     * @param ComposeSubtitleItem $Subtitle 字幕元素，当 Type = Subtitle 是有效。
-     * @param ComposeEmptyItem $Empty 空白元素，当 Type = Empty 时有效。用于时间轴的占位。
+     * @param string $Type <p>元素类型。取值有：</p><li>Video：视频元素。</li><li>Audio：音频元素。</li><li>Image：图片元素。</li><li>Transition：转场元素。</li><li>Subtitle：字幕元素。</li><li>Empty：空白元素。</li>
+     * @param ComposeVideoItem $Video <p>视频元素，当 Type = Video 时有效。</p>
+     * @param ComposeAudioItem $Audio <p>音频元素，当 Type = Audio 时有效。</p>
+     * @param ComposeImageItem $Image <p>图片元素，当 Type = Image 时有效。</p>
+     * @param ComposeTransitionItem $Transition <p>转场元素，当 Type = Transition 时有效。</p>
+     * @param ComposeSubtitleItem $Subtitle <p>字幕元素，当&nbsp;Type = Subtitle 时有效。</p>
+     * @param ComposeEmptyItem $Empty <p>空白元素，当 Type = Empty 时有效。用于时间轴的占位。</p>
      */
     function __construct()
     {

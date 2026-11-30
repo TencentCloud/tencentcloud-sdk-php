@@ -42,6 +42,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setA2AConfig(A2AConfig $A2AConfig) 设置A2A 对外互通配置与注册态（只读回显；原四个平铺字段收进结构）
  * @method string getAccountId() 获取绑定的 OneID 企业账号 ID。允许为空：未绑定的存量与新建 Agent 该字段缺省，绑定后回显绑定值
  * @method void setAccountId(string $AccountId) 设置绑定的 OneID 企业账号 ID。允许为空：未绑定的存量与新建 Agent 该字段缺省，绑定后回显绑定值
+ * @method string getCreatorUin() 获取创建人 UIN（建号时落库的 SubAccountUin；主账号自建时为主账号 Uin）。未记录时缺省
+ * @method void setCreatorUin(string $CreatorUin) 设置创建人 UIN（建号时落库的 SubAccountUin；主账号自建时为主账号 Uin）。未记录时缺省
+ * @method boolean getMemoryEnabled() 获取记忆开关。读路径恒下发（含 false）；字段缺失 = 状态未知，不得当作关闭。仅 DescribeAgent 读路径填充，CreateAgent / ModifyAgent 回显不下发
+ * @method void setMemoryEnabled(boolean $MemoryEnabled) 设置记忆开关。读路径恒下发（含 false）；字段缺失 = 状态未知，不得当作关闭。仅 DescribeAgent 读路径填充，CreateAgent / ModifyAgent 回显不下发
+ * @method boolean getMemoryEvolutionEnabled() 获取Agent 进化开关，口径同 MemoryEnabled。当前只存标志，不产生外部副作用
+ * @method void setMemoryEvolutionEnabled(boolean $MemoryEvolutionEnabled) 设置Agent 进化开关，口径同 MemoryEnabled。当前只存标志，不产生外部副作用
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
@@ -103,6 +109,21 @@ class DescribeAgentResponse extends AbstractModel
     public $AccountId;
 
     /**
+     * @var string 创建人 UIN（建号时落库的 SubAccountUin；主账号自建时为主账号 Uin）。未记录时缺省
+     */
+    public $CreatorUin;
+
+    /**
+     * @var boolean 记忆开关。读路径恒下发（含 false）；字段缺失 = 状态未知，不得当作关闭。仅 DescribeAgent 读路径填充，CreateAgent / ModifyAgent 回显不下发
+     */
+    public $MemoryEnabled;
+
+    /**
+     * @var boolean Agent 进化开关，口径同 MemoryEnabled。当前只存标志，不产生外部副作用
+     */
+    public $MemoryEvolutionEnabled;
+
+    /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     public $RequestId;
@@ -119,6 +140,9 @@ class DescribeAgentResponse extends AbstractModel
      * @param array $RoutingSet 流量路由配置（VersionId 恒为字符串，防 JS 精度丢失）
      * @param A2AConfig $A2AConfig A2A 对外互通配置与注册态（只读回显；原四个平铺字段收进结构）
      * @param string $AccountId 绑定的 OneID 企业账号 ID。允许为空：未绑定的存量与新建 Agent 该字段缺省，绑定后回显绑定值
+     * @param string $CreatorUin 创建人 UIN（建号时落库的 SubAccountUin；主账号自建时为主账号 Uin）。未记录时缺省
+     * @param boolean $MemoryEnabled 记忆开关。读路径恒下发（含 false）；字段缺失 = 状态未知，不得当作关闭。仅 DescribeAgent 读路径填充，CreateAgent / ModifyAgent 回显不下发
+     * @param boolean $MemoryEvolutionEnabled Agent 进化开关，口径同 MemoryEnabled。当前只存标志，不产生外部副作用
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -182,6 +206,18 @@ class DescribeAgentResponse extends AbstractModel
 
         if (array_key_exists("AccountId",$param) and $param["AccountId"] !== null) {
             $this->AccountId = $param["AccountId"];
+        }
+
+        if (array_key_exists("CreatorUin",$param) and $param["CreatorUin"] !== null) {
+            $this->CreatorUin = $param["CreatorUin"];
+        }
+
+        if (array_key_exists("MemoryEnabled",$param) and $param["MemoryEnabled"] !== null) {
+            $this->MemoryEnabled = $param["MemoryEnabled"];
+        }
+
+        if (array_key_exists("MemoryEvolutionEnabled",$param) and $param["MemoryEvolutionEnabled"] !== null) {
+            $this->MemoryEvolutionEnabled = $param["MemoryEvolutionEnabled"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

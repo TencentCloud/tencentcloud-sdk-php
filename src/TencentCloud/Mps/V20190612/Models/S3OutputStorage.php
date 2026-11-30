@@ -20,57 +20,57 @@ use TencentCloud\Common\AbstractModel;
 /**
  * AWS S3 输出位置
  *
- * @method string getS3Bucket() 获取S3 bucket。
+ * @method string getS3Bucket() 获取<p>S3 bucket。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setS3Bucket(string $S3Bucket) 设置S3 bucket。
+ * @method void setS3Bucket(string $S3Bucket) 设置<p>S3 bucket。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getS3Region() 获取S3 bucket 对应的区域。
+ * @method string getS3Region() 获取<p>S3 bucket 对应的区域。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setS3Region(string $S3Region) 设置S3 bucket 对应的区域。
+ * @method void setS3Region(string $S3Region) 设置<p>S3 bucket 对应的区域。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getS3SecretId() 获取AWS 内网上传 媒体资源的秘钥id。
+ * @method string getS3SecretId() 获取<p>AWS 内网上传 媒体资源的密钥id。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setS3SecretId(string $S3SecretId) 设置AWS 内网上传 媒体资源的秘钥id。
+ * @method void setS3SecretId(string $S3SecretId) 设置<p>AWS 内网上传 媒体资源的密钥id。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getS3SecretKey() 获取AWS 内网上传 媒体资源的秘钥key。
+ * @method string getS3SecretKey() 获取<p>AWS 内网上传 媒体资源的密钥key。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setS3SecretKey(string $S3SecretKey) 设置AWS 内网上传 媒体资源的秘钥key。
+ * @method void setS3SecretKey(string $S3SecretKey) 设置<p>AWS 内网上传 媒体资源的密钥key。</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class S3OutputStorage extends AbstractModel
 {
     /**
-     * @var string S3 bucket。
+     * @var string <p>S3 bucket。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $S3Bucket;
 
     /**
-     * @var string S3 bucket 对应的区域。
+     * @var string <p>S3 bucket 对应的区域。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $S3Region;
 
     /**
-     * @var string AWS 内网上传 媒体资源的秘钥id。
+     * @var string <p>AWS 内网上传 媒体资源的密钥id。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $S3SecretId;
 
     /**
-     * @var string AWS 内网上传 媒体资源的秘钥key。
+     * @var string <p>AWS 内网上传 媒体资源的密钥key。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $S3SecretKey;
 
     /**
-     * @param string $S3Bucket S3 bucket。
+     * @param string $S3Bucket <p>S3 bucket。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $S3Region S3 bucket 对应的区域。
+     * @param string $S3Region <p>S3 bucket 对应的区域。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $S3SecretId AWS 内网上传 媒体资源的秘钥id。
+     * @param string $S3SecretId <p>AWS 内网上传 媒体资源的密钥id。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $S3SecretKey AWS 内网上传 媒体资源的秘钥key。
+     * @param string $S3SecretKey <p>AWS 内网上传 媒体资源的密钥key。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()

@@ -34,8 +34,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setMemberId(array $MemberId) 设置<p>集团账号的成员id</p>
  * @method string getName() 获取<p>策略名称</p>
  * @method void setName(string $Name) 设置<p>策略名称</p>
- * @method string getContentType() 获取<p>内容类型 / Content Type: md5-文件MD5/File MD5, cmdline-命令行/Command Line, dns-DNS, ip_inbound-入站IP/Inbound IP, ip_outbound-出站IP/Outbound IP, custom_file-自定义文件/Custom File, process_network-进程网络/Process Network,k8s_api-K8s API/K8s API</p><p>枚举值：</p><ul><li>md5-文件MD5： File MD5</li></ul>
- * @method void setContentType(string $ContentType) 设置<p>内容类型 / Content Type: md5-文件MD5/File MD5, cmdline-命令行/Command Line, dns-DNS, ip_inbound-入站IP/Inbound IP, ip_outbound-出站IP/Outbound IP, custom_file-自定义文件/Custom File, process_network-进程网络/Process Network,k8s_api-K8s API/K8s API</p><p>枚举值：</p><ul><li>md5-文件MD5： File MD5</li></ul>
+ * @method string getContentType() 获取<p>内容类型 / Content Type: md5-文件MD5/File MD5, cmdline-命令行/Command Line, dns-DNS, ip_inbound-入站IP/Inbound IP, ip_outbound-出站IP/Outbound IP, custom_file-自定义文件/Custom File, process_network-进程网络/Process Network,k8s_api-K8s API/K8s API,vul_def 应用防护-漏洞防御,memshell_inject 应用防护-内存马注入,memshell_scan 应用防护-内存马扫描</p><p>枚举值：</p><ul><li>md5： 文件 MD5，文件查杀-恶意文件</li><li>custom_file：  自定义文件（文件名/目录正则），文件查杀-恶意文件</li><li>cmdline： 高危命令/反弹 Shell/本地提权</li><li>dns： 恶意域名，恶意请求</li><li>ip_inbound： 入站 IP，暴破/网络攻击/异常登录</li><li>ip_outbound： 出站 IP，恶意请求</li><li>process_network： 进程网络（进程 + 目标 IP/端口），反弹shell</li><li>k8s_api： K8s API 异常请求，仅集群范围</li><li>file_operation： 文件操作，高危命令-文件监控</li><li>vul_def： 应用防护-漏洞防御</li><li>memshell_inject： 应用防护-内存马注入</li><li>memshell_scan： 应用防护-内存马扫描</li></ul>
+ * @method void setContentType(string $ContentType) 设置<p>内容类型 / Content Type: md5-文件MD5/File MD5, cmdline-命令行/Command Line, dns-DNS, ip_inbound-入站IP/Inbound IP, ip_outbound-出站IP/Outbound IP, custom_file-自定义文件/Custom File, process_network-进程网络/Process Network,k8s_api-K8s API/K8s API,vul_def 应用防护-漏洞防御,memshell_inject 应用防护-内存马注入,memshell_scan 应用防护-内存马扫描</p><p>枚举值：</p><ul><li>md5： 文件 MD5，文件查杀-恶意文件</li><li>custom_file：  自定义文件（文件名/目录正则），文件查杀-恶意文件</li><li>cmdline： 高危命令/反弹 Shell/本地提权</li><li>dns： 恶意域名，恶意请求</li><li>ip_inbound： 入站 IP，暴破/网络攻击/异常登录</li><li>ip_outbound： 出站 IP，恶意请求</li><li>process_network： 进程网络（进程 + 目标 IP/端口），反弹shell</li><li>k8s_api： K8s API 异常请求，仅集群范围</li><li>file_operation： 文件操作，高危命令-文件监控</li><li>vul_def： 应用防护-漏洞防御</li><li>memshell_inject： 应用防护-内存马注入</li><li>memshell_scan： 应用防护-内存马扫描</li></ul>
  * @method integer getLevel() 获取<p>告警等级 / Alert Level: 1-高危/High, 2-中危/Medium, 3-低危/Low, 4-提示/Reminder</p>
  * @method void setLevel(integer $Level) 设置<p>告警等级 / Alert Level: 1-高危/High, 2-中危/Medium, 3-低危/Low, 4-提示/Reminder</p>
  * @method integer getDetectMode() 获取<p>检测模式 / Detect Mode: 0-精准/Precise, 1-均衡/Balanced, 2-深度/Deep</p>
@@ -88,6 +88,16 @@ use TencentCloud\Common\AbstractModel;
  * @method void setFileOperationRules(RuleContentFileOperation $FileOperationRules) 设置<p>文件操作规则，ContentType=file_operation 时填充（文件路径正则 AND 动作多选或）</p>
  * @method RuleContentK8sAPI getK8sApiRule() 获取<p>ContentType=k8s_api 时传入的 K8s API 规则，各非空字段的值需要 Base64 编码，k8s_api 规则只按集群生效</p>
  * @method void setK8sApiRule(RuleContentK8sAPI $K8sApiRule) 设置<p>ContentType=k8s_api 时传入的 K8s API 规则，各非空字段的值需要 Base64 编码，k8s_api 规则只按集群生效</p>
+ * @method RuleContentContainerEscape getContainerEscapeRules() 获取<p>容器逃逸白名单规则（ContentType=container_escape 时传入/返回）</p>
+ * @method void setContainerEscapeRules(RuleContentContainerEscape $ContainerEscapeRules) 设置<p>容器逃逸白名单规则（ContentType=container_escape 时传入/返回）</p>
+ * @method RuleContentMemShellScan getMemShellScanRule() 获取<p>内存马扫描白名单内容</p>
+ * @method void setMemShellScanRule(RuleContentMemShellScan $MemShellScanRule) 设置<p>内存马扫描白名单内容</p>
+ * @method RuleContentRaspAllow getRaspAllowRule() 获取<p>漏洞防御和内存马注入白名单内容</p>
+ * @method void setRaspAllowRule(RuleContentRaspAllow $RaspAllowRule) 设置<p>漏洞防御和内存马注入白名单内容</p>
+ * @method array getContainerNodeInstanceIDsWithAppId() 获取<p>容器高级配置-直接选择容器节点</p>
+ * @method void setContainerNodeInstanceIDsWithAppId(array $ContainerNodeInstanceIDsWithAppId) 设置<p>容器高级配置-直接选择容器节点</p>
+ * @method array getSuperNodeUniqueIDsWithAppId() 获取<p>容器高级配置-直接选择超级节点</p>
+ * @method void setSuperNodeUniqueIDsWithAppId(array $SuperNodeUniqueIDsWithAppId) 设置<p>容器高级配置-直接选择超级节点</p>
  */
 class ModifyEDRRuleRequest extends AbstractModel
 {
@@ -127,7 +137,7 @@ class ModifyEDRRuleRequest extends AbstractModel
     public $Name;
 
     /**
-     * @var string <p>内容类型 / Content Type: md5-文件MD5/File MD5, cmdline-命令行/Command Line, dns-DNS, ip_inbound-入站IP/Inbound IP, ip_outbound-出站IP/Outbound IP, custom_file-自定义文件/Custom File, process_network-进程网络/Process Network,k8s_api-K8s API/K8s API</p><p>枚举值：</p><ul><li>md5-文件MD5： File MD5</li></ul>
+     * @var string <p>内容类型 / Content Type: md5-文件MD5/File MD5, cmdline-命令行/Command Line, dns-DNS, ip_inbound-入站IP/Inbound IP, ip_outbound-出站IP/Outbound IP, custom_file-自定义文件/Custom File, process_network-进程网络/Process Network,k8s_api-K8s API/K8s API,vul_def 应用防护-漏洞防御,memshell_inject 应用防护-内存马注入,memshell_scan 应用防护-内存马扫描</p><p>枚举值：</p><ul><li>md5： 文件 MD5，文件查杀-恶意文件</li><li>custom_file：  自定义文件（文件名/目录正则），文件查杀-恶意文件</li><li>cmdline： 高危命令/反弹 Shell/本地提权</li><li>dns： 恶意域名，恶意请求</li><li>ip_inbound： 入站 IP，暴破/网络攻击/异常登录</li><li>ip_outbound： 出站 IP，恶意请求</li><li>process_network： 进程网络（进程 + 目标 IP/端口），反弹shell</li><li>k8s_api： K8s API 异常请求，仅集群范围</li><li>file_operation： 文件操作，高危命令-文件监控</li><li>vul_def： 应用防护-漏洞防御</li><li>memshell_inject： 应用防护-内存马注入</li><li>memshell_scan： 应用防护-内存马扫描</li></ul>
      */
     public $ContentType;
 
@@ -262,6 +272,31 @@ class ModifyEDRRuleRequest extends AbstractModel
     public $K8sApiRule;
 
     /**
+     * @var RuleContentContainerEscape <p>容器逃逸白名单规则（ContentType=container_escape 时传入/返回）</p>
+     */
+    public $ContainerEscapeRules;
+
+    /**
+     * @var RuleContentMemShellScan <p>内存马扫描白名单内容</p>
+     */
+    public $MemShellScanRule;
+
+    /**
+     * @var RuleContentRaspAllow <p>漏洞防御和内存马注入白名单内容</p>
+     */
+    public $RaspAllowRule;
+
+    /**
+     * @var array <p>容器高级配置-直接选择容器节点</p>
+     */
+    public $ContainerNodeInstanceIDsWithAppId;
+
+    /**
+     * @var array <p>容器高级配置-直接选择超级节点</p>
+     */
+    public $SuperNodeUniqueIDsWithAppId;
+
+    /**
      * @param integer $RuleType <p>策略类型 / Rule Type: 0-系统策略/System Rule, 1-自定义策略/Custom Rule</p>
      * @param integer $AlertAction <p>执行动作 / Action: 0-告警/Alert, 1-放行/Allow, 2-告警并拦截/Alert and Block</p>
      * @param integer $CWPScope <p>生效资产 / Effective Scope: 0-指定主机/Specified Hosts, 1-全部主机/All Hosts, 2-专业版/Professional, 3-旗舰版/Flagship, 4-专业版+旗舰版/Professional+Flagship     QUUIDS        []string json:&quot;QUUIDS&quot;                                      // 主机列表 / Host QUUIDS (when Scope=0)</p>
@@ -269,7 +304,7 @@ class ModifyEDRRuleRequest extends AbstractModel
      * @param integer $Status <p>开关 / Status: 0-开启/Enabled, 1-关闭/Disabled</p>
      * @param array $MemberId <p>集团账号的成员id</p>
      * @param string $Name <p>策略名称</p>
-     * @param string $ContentType <p>内容类型 / Content Type: md5-文件MD5/File MD5, cmdline-命令行/Command Line, dns-DNS, ip_inbound-入站IP/Inbound IP, ip_outbound-出站IP/Outbound IP, custom_file-自定义文件/Custom File, process_network-进程网络/Process Network,k8s_api-K8s API/K8s API</p><p>枚举值：</p><ul><li>md5-文件MD5： File MD5</li></ul>
+     * @param string $ContentType <p>内容类型 / Content Type: md5-文件MD5/File MD5, cmdline-命令行/Command Line, dns-DNS, ip_inbound-入站IP/Inbound IP, ip_outbound-出站IP/Outbound IP, custom_file-自定义文件/Custom File, process_network-进程网络/Process Network,k8s_api-K8s API/K8s API,vul_def 应用防护-漏洞防御,memshell_inject 应用防护-内存马注入,memshell_scan 应用防护-内存马扫描</p><p>枚举值：</p><ul><li>md5： 文件 MD5，文件查杀-恶意文件</li><li>custom_file：  自定义文件（文件名/目录正则），文件查杀-恶意文件</li><li>cmdline： 高危命令/反弹 Shell/本地提权</li><li>dns： 恶意域名，恶意请求</li><li>ip_inbound： 入站 IP，暴破/网络攻击/异常登录</li><li>ip_outbound： 出站 IP，恶意请求</li><li>process_network： 进程网络（进程 + 目标 IP/端口），反弹shell</li><li>k8s_api： K8s API 异常请求，仅集群范围</li><li>file_operation： 文件操作，高危命令-文件监控</li><li>vul_def： 应用防护-漏洞防御</li><li>memshell_inject： 应用防护-内存马注入</li><li>memshell_scan： 应用防护-内存马扫描</li></ul>
      * @param integer $Level <p>告警等级 / Alert Level: 1-高危/High, 2-中危/Medium, 3-低危/Low, 4-提示/Reminder</p>
      * @param integer $DetectMode <p>检测模式 / Detect Mode: 0-精准/Precise, 1-均衡/Balanced, 2-深度/Deep</p>
      * @param string $AttackStage <p>攻击阶段</p>
@@ -296,6 +331,11 @@ class ModifyEDRRuleRequest extends AbstractModel
      * @param array $ConditionMatches <p>容器条件匹配</p>
      * @param RuleContentFileOperation $FileOperationRules <p>文件操作规则，ContentType=file_operation 时填充（文件路径正则 AND 动作多选或）</p>
      * @param RuleContentK8sAPI $K8sApiRule <p>ContentType=k8s_api 时传入的 K8s API 规则，各非空字段的值需要 Base64 编码，k8s_api 规则只按集群生效</p>
+     * @param RuleContentContainerEscape $ContainerEscapeRules <p>容器逃逸白名单规则（ContentType=container_escape 时传入/返回）</p>
+     * @param RuleContentMemShellScan $MemShellScanRule <p>内存马扫描白名单内容</p>
+     * @param RuleContentRaspAllow $RaspAllowRule <p>漏洞防御和内存马注入白名单内容</p>
+     * @param array $ContainerNodeInstanceIDsWithAppId <p>容器高级配置-直接选择容器节点</p>
+     * @param array $SuperNodeUniqueIDsWithAppId <p>容器高级配置-直接选择超级节点</p>
      */
     function __construct()
     {
@@ -479,6 +519,39 @@ class ModifyEDRRuleRequest extends AbstractModel
         if (array_key_exists("K8sApiRule",$param) and $param["K8sApiRule"] !== null) {
             $this->K8sApiRule = new RuleContentK8sAPI();
             $this->K8sApiRule->deserialize($param["K8sApiRule"]);
+        }
+
+        if (array_key_exists("ContainerEscapeRules",$param) and $param["ContainerEscapeRules"] !== null) {
+            $this->ContainerEscapeRules = new RuleContentContainerEscape();
+            $this->ContainerEscapeRules->deserialize($param["ContainerEscapeRules"]);
+        }
+
+        if (array_key_exists("MemShellScanRule",$param) and $param["MemShellScanRule"] !== null) {
+            $this->MemShellScanRule = new RuleContentMemShellScan();
+            $this->MemShellScanRule->deserialize($param["MemShellScanRule"]);
+        }
+
+        if (array_key_exists("RaspAllowRule",$param) and $param["RaspAllowRule"] !== null) {
+            $this->RaspAllowRule = new RuleContentRaspAllow();
+            $this->RaspAllowRule->deserialize($param["RaspAllowRule"]);
+        }
+
+        if (array_key_exists("ContainerNodeInstanceIDsWithAppId",$param) and $param["ContainerNodeInstanceIDsWithAppId"] !== null) {
+            $this->ContainerNodeInstanceIDsWithAppId = [];
+            foreach ($param["ContainerNodeInstanceIDsWithAppId"] as $key => $value){
+                $obj = new InstanceIDWithAppIdItem();
+                $obj->deserialize($value);
+                array_push($this->ContainerNodeInstanceIDsWithAppId, $obj);
+            }
+        }
+
+        if (array_key_exists("SuperNodeUniqueIDsWithAppId",$param) and $param["SuperNodeUniqueIDsWithAppId"] !== null) {
+            $this->SuperNodeUniqueIDsWithAppId = [];
+            foreach ($param["SuperNodeUniqueIDsWithAppId"] as $key => $value){
+                $obj = new SuperNodeWithAppIdItem();
+                $obj->deserialize($value);
+                array_push($this->SuperNodeUniqueIDsWithAppId, $obj);
+            }
         }
     }
 }

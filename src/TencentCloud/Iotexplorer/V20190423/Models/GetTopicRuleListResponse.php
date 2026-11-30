@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetTopicRuleList返回参数结构体
  *
- * @method integer getTotalCnt() 获取规则总数量
- * @method void setTotalCnt(integer $TotalCnt) 设置规则总数量
- * @method array getRules() 获取规则列表
- * @method void setRules(array $Rules) 设置规则列表
+ * @method integer getTotalCnt() 获取<p>规则总数量</p>
+ * @method void setTotalCnt(integer $TotalCnt) 设置<p>规则总数量</p>
+ * @method array getRules() 获取<p>规则列表</p>
+ * @method void setRules(array $Rules) 设置<p>规则列表</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class GetTopicRuleListResponse extends AbstractModel
 {
     /**
-     * @var integer 规则总数量
+     * @var integer <p>规则总数量</p>
      */
     public $TotalCnt;
 
     /**
-     * @var array 规则列表
+     * @var array <p>规则列表</p>
      */
     public $Rules;
 
@@ -45,8 +45,8 @@ class GetTopicRuleListResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $TotalCnt 规则总数量
-     * @param array $Rules 规则列表
+     * @param integer $TotalCnt <p>规则总数量</p>
+     * @param array $Rules <p>规则列表</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

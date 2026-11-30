@@ -20,50 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * TopicRule结构
  *
- * @method string getRuleName() 获取规则名称。
- * @method void setRuleName(string $RuleName) 设置规则名称。
- * @method string getSql() 获取规则的SQL语句，如： SELECT * FROM 'pid/dname/event'，然后对其进行base64编码，得：U0VMRUNUICogRlJPTSAncGlkL2RuYW1lL2V2ZW50Jw==
- * @method void setSql(string $Sql) 设置规则的SQL语句，如： SELECT * FROM 'pid/dname/event'，然后对其进行base64编码，得：U0VMRUNUICogRlJPTSAncGlkL2RuYW1lL2V2ZW50Jw==
- * @method string getDescription() 获取规则描述。
- * @method void setDescription(string $Description) 设置规则描述。
- * @method string getActions() 获取行为的JSON字符串。
- * @method void setActions(string $Actions) 设置行为的JSON字符串。
- * @method boolean getRuleDisabled() 获取是否禁用规则
- * @method void setRuleDisabled(boolean $RuleDisabled) 设置是否禁用规则
+ * @method string getRuleName() 获取<p>规则名称。</p>
+ * @method void setRuleName(string $RuleName) 设置<p>规则名称。</p>
+ * @method string getSql() 获取<p>规则的SQL语句，如： SELECT * FROM &#39;pid/dname/event&#39;，然后对其进行base64编码，得：U0VMRUNUICogRlJPTSAncGlkL2RuYW1lL2V2ZW50Jw==</p>
+ * @method void setSql(string $Sql) 设置<p>规则的SQL语句，如： SELECT * FROM &#39;pid/dname/event&#39;，然后对其进行base64编码，得：U0VMRUNUICogRlJPTSAncGlkL2RuYW1lL2V2ZW50Jw==</p>
+ * @method string getDescription() 获取<p>规则描述。</p>
+ * @method void setDescription(string $Description) 设置<p>规则描述。</p>
+ * @method string getActions() 获取<p>行为的JSON字符串。</p>
+ * @method void setActions(string $Actions) 设置<p>行为的JSON字符串。</p>
+ * @method boolean getRuleDisabled() 获取<p>是否禁用规则</p>
+ * @method void setRuleDisabled(boolean $RuleDisabled) 设置<p>是否禁用规则</p>
+ * @method string getInstanceId() 获取<p>实例id</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>实例id</p>
  */
 class TopicRule extends AbstractModel
 {
     /**
-     * @var string 规则名称。
+     * @var string <p>规则名称。</p>
      */
     public $RuleName;
 
     /**
-     * @var string 规则的SQL语句，如： SELECT * FROM 'pid/dname/event'，然后对其进行base64编码，得：U0VMRUNUICogRlJPTSAncGlkL2RuYW1lL2V2ZW50Jw==
+     * @var string <p>规则的SQL语句，如： SELECT * FROM &#39;pid/dname/event&#39;，然后对其进行base64编码，得：U0VMRUNUICogRlJPTSAncGlkL2RuYW1lL2V2ZW50Jw==</p>
      */
     public $Sql;
 
     /**
-     * @var string 规则描述。
+     * @var string <p>规则描述。</p>
      */
     public $Description;
 
     /**
-     * @var string 行为的JSON字符串。
+     * @var string <p>行为的JSON字符串。</p>
      */
     public $Actions;
 
     /**
-     * @var boolean 是否禁用规则
+     * @var boolean <p>是否禁用规则</p>
      */
     public $RuleDisabled;
 
     /**
-     * @param string $RuleName 规则名称。
-     * @param string $Sql 规则的SQL语句，如： SELECT * FROM 'pid/dname/event'，然后对其进行base64编码，得：U0VMRUNUICogRlJPTSAncGlkL2RuYW1lL2V2ZW50Jw==
-     * @param string $Description 规则描述。
-     * @param string $Actions 行为的JSON字符串。
-     * @param boolean $RuleDisabled 是否禁用规则
+     * @var string <p>实例id</p>
+     */
+    public $InstanceId;
+
+    /**
+     * @param string $RuleName <p>规则名称。</p>
+     * @param string $Sql <p>规则的SQL语句，如： SELECT * FROM &#39;pid/dname/event&#39;，然后对其进行base64编码，得：U0VMRUNUICogRlJPTSAncGlkL2RuYW1lL2V2ZW50Jw==</p>
+     * @param string $Description <p>规则描述。</p>
+     * @param string $Actions <p>行为的JSON字符串。</p>
+     * @param boolean $RuleDisabled <p>是否禁用规则</p>
+     * @param string $InstanceId <p>实例id</p>
      */
     function __construct()
     {
@@ -96,6 +104,10 @@ class TopicRule extends AbstractModel
 
         if (array_key_exists("RuleDisabled",$param) and $param["RuleDisabled"] !== null) {
             $this->RuleDisabled = $param["RuleDisabled"];
+        }
+
+        if (array_key_exists("InstanceId",$param) and $param["InstanceId"] !== null) {
+            $this->InstanceId = $param["InstanceId"];
         }
     }
 }

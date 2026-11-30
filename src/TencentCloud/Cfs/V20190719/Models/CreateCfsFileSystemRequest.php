@@ -40,6 +40,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setFsName(string $FsName) 设置<p>用户自定义文件系统名称</p>
  * @method boolean getEncrypted() 获取<p>文件系统是否加密，若留空则默认为不加密</p>
  * @method void setEncrypted(boolean $Encrypted) 设置<p>文件系统是否加密，若留空则默认为不加密</p>
+ * @method string getKmsKeyId() 获取<p>加密密钥 ID</p><p>仅通用系列文件系统加密时必须指定。通用系列文件系统加密为白名单功能，且非所有地域均支持，如需使用请提交工单申请。</p>
+ * @method void setKmsKeyId(string $KmsKeyId) 设置<p>加密密钥 ID</p><p>仅通用系列文件系统加密时必须指定。通用系列文件系统加密为白名单功能，且非所有地域均支持，如需使用请提交工单申请。</p>
  * @method array getResourceTags() 获取<p>文件系统标签</p>
  * @method void setResourceTags(array $ResourceTags) 设置<p>文件系统标签</p>
  * @method string getClientToken() 获取<p>用于保证请求幂等性的字符串。该字符串由客户生成，需保证不同请求之间唯一，最大值不超过64个ASCII字符。若不指定该参数，则无法保证请求的幂等性。用于保证请求幂等性的字符串失效时间为2小时。</p>
@@ -116,6 +118,11 @@ class CreateCfsFileSystemRequest extends AbstractModel
     public $Encrypted;
 
     /**
+     * @var string <p>加密密钥 ID</p><p>仅通用系列文件系统加密时必须指定。通用系列文件系统加密为白名单功能，且非所有地域均支持，如需使用请提交工单申请。</p>
+     */
+    public $KmsKeyId;
+
+    /**
      * @var array <p>文件系统标签</p>
      */
     public $ResourceTags;
@@ -181,6 +188,7 @@ class CreateCfsFileSystemRequest extends AbstractModel
      * @param string $MountIP <p>指定IP地址，仅VPC网络支持；若不填写、将在该子网下随机分配 IP，Turbo系列当前不支持指定</p>
      * @param string $FsName <p>用户自定义文件系统名称</p>
      * @param boolean $Encrypted <p>文件系统是否加密，若留空则默认为不加密</p>
+     * @param string $KmsKeyId <p>加密密钥 ID</p><p>仅通用系列文件系统加密时必须指定。通用系列文件系统加密为白名单功能，且非所有地域均支持，如需使用请提交工单申请。</p>
      * @param array $ResourceTags <p>文件系统标签</p>
      * @param string $ClientToken <p>用于保证请求幂等性的字符串。该字符串由客户生成，需保证不同请求之间唯一，最大值不超过64个ASCII字符。若不指定该参数，则无法保证请求的幂等性。用于保证请求幂等性的字符串失效时间为2小时。</p>
      * @param string $CcnId <p>云联网ID， 若网络类型选择的是CCN，该字段为必填</p><p>取值参考：<a href="https://cloud.tencent.com/document/product/215/19199">查询CCN列表</a></p><p>当 Scenario=AgentSandbox 时，即创建 AgentCFS 时无需传入，传入将被忽略</p>
@@ -244,6 +252,10 @@ class CreateCfsFileSystemRequest extends AbstractModel
 
         if (array_key_exists("Encrypted",$param) and $param["Encrypted"] !== null) {
             $this->Encrypted = $param["Encrypted"];
+        }
+
+        if (array_key_exists("KmsKeyId",$param) and $param["KmsKeyId"] !== null) {
+            $this->KmsKeyId = $param["KmsKeyId"];
         }
 
         if (array_key_exists("ResourceTags",$param) and $param["ResourceTags"] !== null) {

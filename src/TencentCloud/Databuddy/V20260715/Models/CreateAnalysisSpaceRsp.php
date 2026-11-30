@@ -22,6 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getAnalysisSpaceId() 获取新建分析空间唯一标识。请保存该值，用于后续 GetAnalysisSpace、UpdateAnalysisSpace、DeleteAnalysisSpace 及资源绑定相关接口。
  * @method void setAnalysisSpaceId(string $AnalysisSpaceId) 设置新建分析空间唯一标识。请保存该值，用于后续 GetAnalysisSpace、UpdateAnalysisSpace、DeleteAnalysisSpace 及资源绑定相关接口。
+ * @method string getPrepareStatus() 获取<p>数据资产准备状态：同步执行时为 READY，后台准备时为 PREPARING</p>
+ * @method void setPrepareStatus(string $PrepareStatus) 设置<p>数据资产准备状态：同步执行时为 READY，后台准备时为 PREPARING</p>
  */
 class CreateAnalysisSpaceRsp extends AbstractModel
 {
@@ -31,7 +33,13 @@ class CreateAnalysisSpaceRsp extends AbstractModel
     public $AnalysisSpaceId;
 
     /**
+     * @var string <p>数据资产准备状态：同步执行时为 READY，后台准备时为 PREPARING</p>
+     */
+    public $PrepareStatus;
+
+    /**
      * @param string $AnalysisSpaceId 新建分析空间唯一标识。请保存该值，用于后续 GetAnalysisSpace、UpdateAnalysisSpace、DeleteAnalysisSpace 及资源绑定相关接口。
+     * @param string $PrepareStatus <p>数据资产准备状态：同步执行时为 READY，后台准备时为 PREPARING</p>
      */
     function __construct()
     {
@@ -48,6 +56,10 @@ class CreateAnalysisSpaceRsp extends AbstractModel
         }
         if (array_key_exists("AnalysisSpaceId",$param) and $param["AnalysisSpaceId"] !== null) {
             $this->AnalysisSpaceId = $param["AnalysisSpaceId"];
+        }
+
+        if (array_key_exists("PrepareStatus",$param) and $param["PrepareStatus"] !== null) {
+            $this->PrepareStatus = $param["PrepareStatus"];
         }
     }
 }

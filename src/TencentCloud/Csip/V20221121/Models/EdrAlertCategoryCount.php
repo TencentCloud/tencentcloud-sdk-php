@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * EDR告警大类对应的告警数量
  *
- * @method string getAlertCategory() 获取<p>告警大类</p>
- * @method void setAlertCategory(string $AlertCategory) 设置<p>告警大类</p>
+ * @method string getAlertCategory() 获取<p>告警大类（英文枚举：VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API/CONTAINER_ESCAPE）</p>
+ * @method void setAlertCategory(string $AlertCategory) 设置<p>告警大类（英文枚举：VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API/CONTAINER_ESCAPE）</p>
  * @method integer getCount() 获取<p>告警数量</p>
  * @method void setCount(integer $Count) 设置<p>告警数量</p>
  */
 class EdrAlertCategoryCount extends AbstractModel
 {
     /**
-     * @var string <p>告警大类</p>
+     * @var string <p>告警大类（英文枚举：VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API/CONTAINER_ESCAPE）</p>
      */
     public $AlertCategory;
 
@@ -38,7 +38,7 @@ class EdrAlertCategoryCount extends AbstractModel
     public $Count;
 
     /**
-     * @param string $AlertCategory <p>告警大类</p>
+     * @param string $AlertCategory <p>告警大类（英文枚举：VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API/CONTAINER_ESCAPE）</p>
      * @param integer $Count <p>告警数量</p>
      */
     function __construct()

@@ -44,6 +44,7 @@ use TencentCloud\Live\V20180801\Models as Models;
  * @method Models\CreateAuditRuleResponse CreateAuditRule(Models\CreateAuditRuleRequest $req) 创建审核规则。
  * @method Models\CreateAuditTemplateResponse CreateAuditTemplate(Models\CreateAuditTemplateRequest $req) 创建单个审核模板。
  * @method Models\CreateAvatarEditingLiveResponse CreateAvatarEditingLive(Models\CreateAvatarEditingLiveRequest $req) 调用该接口，用于创建数字人直播间。
+ * @method Models\CreateAvatarRealtimeSessionResponse CreateAvatarRealtimeSession(Models\CreateAvatarRealtimeSessionRequest $req) 调用该接口，用于创建数字人直播间。
  * @method Models\CreateCasterResponse CreateCaster(Models\CreateCasterRequest $req) 该接口用来创建新的导播台
  * @method Models\CreateCasterInputPushUrlResponse CreateCasterInputPushUrl(Models\CreateCasterInputPushUrlRequest $req) 该接口用来生成导播台推流地址
  * @method Models\CreateCasterPgmResponse CreateCasterPgm(Models\CreateCasterPgmRequest $req) 该接口用来启动主监任务，并将获取主监画面的播放地址。
@@ -192,6 +193,7 @@ DomainName+AppName+StreamName+TemplateId唯一标识单个转码规则，如需�
  * @method Models\DescribeAuditTemplateResponse DescribeAuditTemplate(Models\DescribeAuditTemplateRequest $req) 获取单个审核模板。
  * @method Models\DescribeAuditTemplatesResponse DescribeAuditTemplates(Models\DescribeAuditTemplatesRequest $req) 返回当前用户的审核模板列表。
  * @method Models\DescribeAvatarEditingLiveResponse DescribeAvatarEditingLive(Models\DescribeAvatarEditingLiveRequest $req) 调用该接口，查询数字人直播间信息列表。
+ * @method Models\DescribeAvatarRealtimeSessionResponse DescribeAvatarRealtimeSession(Models\DescribeAvatarRealtimeSessionRequest $req) 调用该接口，查询数字人直播间信息列表。
  * @method Models\DescribeBackupStreamListResponse DescribeBackupStreamList(Models\DescribeBackupStreamListRequest $req) 返回正在直播中的流列表。适用于推流成功后查询在线流信息。
 
 注意：
@@ -371,6 +373,7 @@ DomainName+AppName+StreamName+TemplateId唯一标识单个转码规则，如需�
 注意：
 1. 仅支持对有效且运行中的点播源任务进行插播操作。
 2. 拉转推插播文件时，事件及回调中的索引均保持为插播前的值。
+ * @method Models\InterruptAvatarRealtimeResponse InterruptAvatarRealtime(Models\InterruptAvatarRealtimeRequest $req) 调用该接口，用于停止数字人直播间。
  * @method Models\ModifyAuditKeywordLibResponse ModifyAuditKeywordLib(Models\ModifyAuditKeywordLibRequest $req) 更新关键词库信息，直播审核功能使用。
  * @method Models\ModifyAuditTemplateResponse ModifyAuditTemplate(Models\ModifyAuditTemplateRequest $req) 修改审核模板。
  * @method Models\ModifyCasterResponse ModifyCaster(Models\ModifyCasterRequest $req) 该接口用来设置导播台的描述、名称、录制模板id等参数。
@@ -415,6 +418,7 @@ DomainName+AppName+StreamName+TemplateId唯一标识单个转码规则，如需�
 2. 点播源任务的重启，会根据VodRefreshType决定是续播还是从头开始播。
  * @method Models\ResumeDelayLiveStreamResponse ResumeDelayLiveStream(Models\ResumeDelayLiveStreamRequest $req) 取消直播流设置的延时配置，恢复实时直播画面。
  * @method Models\ResumeLiveStreamResponse ResumeLiveStream(Models\ResumeLiveStreamRequest $req) 恢复某条流的推流。
+ * @method Models\SendAvatarRealtimeTextResponse SendAvatarRealtimeText(Models\SendAvatarRealtimeTextRequest $req) 调用该接口，用于临时驱动数字人播报。
  * @method Models\SendLiveCloudEffectResponse SendLiveCloudEffect(Models\SendLiveCloudEffectRequest $req) 使用该接口发送云端特效到线上正活跃的直播流，观众可在播放端看到特效从直播流画面中展示。
  * @method Models\SendTemporaryScriptToAvatarRoomResponse SendTemporaryScriptToAvatarRoom(Models\SendTemporaryScriptToAvatarRoomRequest $req) 调用该接口，用于临时驱动数字人播报。
  * @method Models\StartLiveAvatarRoomResponse StartLiveAvatarRoom(Models\StartLiveAvatarRoomRequest $req) 调用该接口，用于启动数字人（包括AIGC数字人）直播间。
@@ -422,6 +426,7 @@ DomainName+AppName+StreamName+TemplateId唯一标识单个转码规则，如需�
  * @method Models\StartLiveStreamMonitorResponse StartLiveStreamMonitor(Models\StartLiveStreamMonitorRequest $req) 该接口用来启动直播流监播任务。
  * @method Models\StartLiveSubtitleResponse StartLiveSubtitle(Models\StartLiveSubtitleRequest $req) 使用该接口启动直播字幕。
  * @method Models\StopAvatarEditingLiveResponse StopAvatarEditingLive(Models\StopAvatarEditingLiveRequest $req) 调用该接口，用于停止数字人直播间。
+ * @method Models\StopAvatarRealtimeSessionResponse StopAvatarRealtimeSession(Models\StopAvatarRealtimeSessionRequest $req) 调用该接口，用于停止数字人直播间。
  * @method Models\StopCasterPgmResponse StopCasterPgm(Models\StopCasterPgmRequest $req) 该接口用来停止导播台的主监输出。
 停止主监后，对应的推流到腾讯云直播源站和推流到其他第三方平台均将会停止。
  * @method Models\StopCasterPvwResponse StopCasterPvw(Models\StopCasterPvwRequest $req) 该接口用来停止导播台的预监任务。
@@ -433,6 +438,7 @@ DomainName+AppName+StreamName+TemplateId唯一标识单个转码规则，如需�
  * @method Models\StopRecordTaskResponse StopRecordTask(Models\StopRecordTaskRequest $req) 提前结束录制，中止运行中的录制任务并生成录制文件。任务被成功终止后，本次任务将不再启动。
  * @method Models\StopScreenshotTaskResponse StopScreenshotTask(Models\StopScreenshotTaskRequest $req) 提前结束截图，中止运行中的截图任务。任务被成功终止后，本次任务将不再启动。
  * @method Models\SwitchAvatarEditingSceneResponse SwitchAvatarEditingScene(Models\SwitchAvatarEditingSceneRequest $req) 调用该接口，用于临时驱动数字人播报。
+ * @method Models\SwitchAvatarRealtimePromptResponse SwitchAvatarRealtimePrompt(Models\SwitchAvatarRealtimePromptRequest $req) 调用该接口，用于临时驱动数字人播报。
  * @method Models\SwitchBackupStreamResponse SwitchBackupStream(Models\SwitchBackupStreamRequest $req) 调用该接口实现切换当前播放所使用的主备流。
  * @method Models\SwitchCasterToEmergencyResponse SwitchCasterToEmergency(Models\SwitchCasterToEmergencyRequest $req) 该接口用来将导播台切换到备播状态。
 该接口使用时，主监任务需处于运行状态。

@@ -299,8 +299,25 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeCWPExposePathResponse DescribeCWPExposePath(Models\DescribeCWPExposePathRequest $req) 查询云边界分析路径节点(主机专用)
  * @method Models\DescribeCWPExposuresResponse DescribeCWPExposures(Models\DescribeCWPExposuresRequest $req) 云边界分析资产列表(适用于主机资产)
  * @method Models\DescribeCWPLicenseBindScheduleResponse DescribeCWPLicenseBindSchedule(Models\DescribeCWPLicenseBindScheduleRequest $req) 查询授权绑定任务的进度
+ * @method Models\DescribeCWPMachineAppsResponse DescribeCWPMachineApps(Models\DescribeCWPMachineAppsRequest $req) 主机资产指纹-软件应用列表
+ * @method Models\DescribeCWPMachineCoreModulesResponse DescribeCWPMachineCoreModules(Models\DescribeCWPMachineCoreModulesRequest $req) 主机资产指纹-内核模块列表
+ * @method Models\DescribeCWPMachineDatabasesResponse DescribeCWPMachineDatabases(Models\DescribeCWPMachineDatabasesRequest $req) 主机资产指纹-数据库列表
  * @method Models\DescribeCWPMachineDetailResponse DescribeCWPMachineDetail(Models\DescribeCWPMachineDetailRequest $req) 主机详情
+ * @method Models\DescribeCWPMachineEnvsResponse DescribeCWPMachineEnvs(Models\DescribeCWPMachineEnvsRequest $req) 主机资产指纹-环境变量列表
+ * @method Models\DescribeCWPMachineInitServicesResponse DescribeCWPMachineInitServices(Models\DescribeCWPMachineInitServicesRequest $req) 主机资产指纹-启动服务列表
+ * @method Models\DescribeCWPMachineJarsResponse DescribeCWPMachineJars(Models\DescribeCWPMachineJarsRequest $req) 主机资产指纹-Jar包列表
  * @method Models\DescribeCWPMachineOsListResponse DescribeCWPMachineOsList(Models\DescribeCWPMachineOsListRequest $req) 查询可筛选操作系统列表.
+ * @method Models\DescribeCWPMachinePlanTasksResponse DescribeCWPMachinePlanTasks(Models\DescribeCWPMachinePlanTasksRequest $req) 主机资产指纹-计划任务列表
+ * @method Models\DescribeCWPMachinePortsResponse DescribeCWPMachinePorts(Models\DescribeCWPMachinePortsRequest $req) 主机资产指纹-端口
+ * @method Models\DescribeCWPMachineProcessResponse DescribeCWPMachineProcess(Models\DescribeCWPMachineProcessRequest $req) 主机资产指纹-进程列表
+ * @method Models\DescribeCWPMachineSystemPkgsResponse DescribeCWPMachineSystemPkgs(Models\DescribeCWPMachineSystemPkgsRequest $req) 主机资产指纹-系统安装包列表
+ * @method Models\DescribeCWPMachineSystemsResponse DescribeCWPMachineSystems(Models\DescribeCWPMachineSystemsRequest $req) 主机资产指纹-资源监控列表
+ * @method Models\DescribeCWPMachineUsersResponse DescribeCWPMachineUsers(Models\DescribeCWPMachineUsersRequest $req) 主机列表
+ * @method Models\DescribeCWPMachineVersionStatisticsResponse DescribeCWPMachineVersionStatistics(Models\DescribeCWPMachineVersionStatisticsRequest $req) 统计主机防护版本数量
+ * @method Models\DescribeCWPMachineWebAppsResponse DescribeCWPMachineWebApps(Models\DescribeCWPMachineWebAppsRequest $req) 主机资产指纹-Web应用列表
+ * @method Models\DescribeCWPMachineWebFramesResponse DescribeCWPMachineWebFrames(Models\DescribeCWPMachineWebFramesRequest $req) 主机资产指纹-Web框架列表
+ * @method Models\DescribeCWPMachineWebLocationsResponse DescribeCWPMachineWebLocations(Models\DescribeCWPMachineWebLocationsRequest $req) 主机资产指纹-Web站点列表
+ * @method Models\DescribeCWPMachineWebServicesResponse DescribeCWPMachineWebServices(Models\DescribeCWPMachineWebServicesRequest $req) 主机资产指纹-Web应用列表
  * @method Models\DescribeCWPMachinesResponse DescribeCWPMachines(Models\DescribeCWPMachinesRequest $req) 主机列表
  * @method Models\DescribeCWPOrderListResponse DescribeCWPOrderList(Models\DescribeCWPOrderListRequest $req) 查询资源订单列表
  * @method Models\DescribeCWPScanIpInfoResponse DescribeCWPScanIpInfo(Models\DescribeCWPScanIpInfoRequest $req) 查询腾讯云扫描IP信息
@@ -626,6 +643,7 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeVoucherEligibilityResponse DescribeVoucherEligibility(Models\DescribeVoucherEligibilityRequest $req) 检查当前用户是否有资格领取指定活动的代金券。
  * @method Models\DescribeVpcAssetsResponse DescribeVpcAssets(Models\DescribeVpcAssetsRequest $req) 获取vpc列表
  * @method Models\DescribeVulComponentRelateHostResponse DescribeVulComponentRelateHost(Models\DescribeVulComponentRelateHostRequest $req) 获取漏洞组件关联主机
+ * @method Models\DescribeVulFixRecommendListResponse DescribeVulFixRecommendList(Models\DescribeVulFixRecommendListRequest $req) 查询与当前待修复漏洞处于「相同资产 + 相同组件」范围内、且支持一键修复的其他漏洞，用于在用户提交修复任务前引导其合并下发，减少同一资产重复创建快照与修复任务排队。
  * @method Models\DescribeVulFixTaskDetailResponse DescribeVulFixTaskDetail(Models\DescribeVulFixTaskDetailRequest $req) 查询指定漏洞修复任务的详情信息，包含每台主机的修复状态、快照状态等明细数据，支持分页和筛选。
  * @method Models\DescribeVulFixTaskListResponse DescribeVulFixTaskList(Models\DescribeVulFixTaskListRequest $req) 分页查询漏洞修复任务记录列表，支持按修复状态、时间范围等条件筛选，展示每个修复任务的概要信息。
  * @method Models\DescribeVulFixableMachineListResponse DescribeVulFixableMachineList(Models\DescribeVulFixableMachineListRequest $req) 查询指定漏洞可以被修复的主机列表。在用户提交修复任务前，需要先查询哪些主机支持自动修复，为用户选择修复目标提供数据支持。

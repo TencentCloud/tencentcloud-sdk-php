@@ -28,8 +28,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDescription(string $Description) 设置<p>音色描述信息</p>
  * @method string getCategory() 获取<p>音色类别</p><p>枚举值：</p><ul><li>system： 系统音色</li></ul>
  * @method void setCategory(string $Category) 设置<p>音色类别</p><p>枚举值：</p><ul><li>system： 系统音色</li></ul>
- * @method string getGender() 获取<p>性别</p><p>枚举值：</p><ul><li>male： 男</li><li>famale： 女</li></ul>
- * @method void setGender(string $Gender) 设置<p>性别</p><p>枚举值：</p><ul><li>male： 男</li><li>famale： 女</li></ul>
+ * @method string getGender() 获取<p>性别</p><p>枚举值：</p><ul><li>male： 男</li><li>female： 女</li></ul>
+ * @method void setGender(string $Gender) 设置<p>性别</p><p>枚举值：</p><ul><li>male： 男</li><li>female： 女</li></ul>
  * @method string getAge() 获取<p>年龄</p><p>枚举值：</p><ul><li>child： 儿童</li><li>teenager： 少年</li><li>youth： 青年</li><li>middle_aged： 中年</li><li>senior： 老年</li><li>unknown： 未知</li></ul>
  * @method void setAge(string $Age) 设置<p>年龄</p><p>枚举值：</p><ul><li>child： 儿童</li><li>teenager： 少年</li><li>youth： 青年</li><li>middle_aged： 中年</li><li>senior： 老年</li><li>unknown： 未知</li></ul>
  * @method array getLanguages() 获取<p>支持语种列表</p><p>如：en</p>
@@ -70,7 +70,7 @@ class VoiceInfo extends AbstractModel
     public $Category;
 
     /**
-     * @var string <p>性别</p><p>枚举值：</p><ul><li>male： 男</li><li>famale： 女</li></ul>
+     * @var string <p>性别</p><p>枚举值：</p><ul><li>male： 男</li><li>female： 女</li></ul>
      */
     public $Gender;
 
@@ -119,7 +119,7 @@ class VoiceInfo extends AbstractModel
      * @param string $Name <p>音色名</p>
      * @param string $Description <p>音色描述信息</p>
      * @param string $Category <p>音色类别</p><p>枚举值：</p><ul><li>system： 系统音色</li></ul>
-     * @param string $Gender <p>性别</p><p>枚举值：</p><ul><li>male： 男</li><li>famale： 女</li></ul>
+     * @param string $Gender <p>性别</p><p>枚举值：</p><ul><li>male： 男</li><li>female： 女</li></ul>
      * @param string $Age <p>年龄</p><p>枚举值：</p><ul><li>child： 儿童</li><li>teenager： 少年</li><li>youth： 青年</li><li>middle_aged： 中年</li><li>senior： 老年</li><li>unknown： 未知</li></ul>
      * @param array $Languages <p>支持语种列表</p><p>如：en</p>
      * @param string $AudioUrl <p>试听音频URL</p>

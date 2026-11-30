@@ -32,18 +32,22 @@ use TencentCloud\Common\AbstractModel;
  * @method void setModelProtocol(string $ModelProtocol) 设置<p>模型厂商协议，当ProviderKey传入时必填</p>
  * @method string getModelProvider() 获取<p>模型的厂商</p>
  * @method void setModelProvider(string $ModelProvider) 设置<p>模型的厂商</p>
- * @method string getApiBase() 获取<p>自定义ApiBase，当ProviderKey传入且AccessType且PrivateCustom/PublicCustom时必填</p>
- * @method void setApiBase(string $ApiBase) 设置<p>自定义ApiBase，当ProviderKey传入且AccessType且PrivateCustom/PublicCustom时必填</p>
- * @method string getHostHeader() 获取<p>请求携带的Host头部，当AccessType为PrivateCustom时生效</p>
- * @method void setHostHeader(string $HostHeader) 设置<p>请求携带的Host头部，当AccessType为PrivateCustom时生效</p>
+ * @method string getApiBase() 获取<p>自定义ApiBase，当ProviderKey传入且AccessType且PrivateCustom/PublicCustom时必填</p><p>ConnectionType为IntranetAccess时省略，由平台确定内网地址，传入将被拒绝。</p>
+ * @method void setApiBase(string $ApiBase) 设置<p>自定义ApiBase，当ProviderKey传入且AccessType且PrivateCustom/PublicCustom时必填</p><p>ConnectionType为IntranetAccess时省略，由平台确定内网地址，传入将被拒绝。</p>
+ * @method string getHostHeader() 获取<p>请求携带的Host头部，当AccessType为PrivateCustom时生效</p><p>ConnectionType为IntranetAccess时省略，传入将被拒绝。</p>
+ * @method void setHostHeader(string $HostHeader) 设置<p>请求携带的Host头部，当AccessType为PrivateCustom时生效</p><p>ConnectionType为IntranetAccess时省略，传入将被拒绝。</p>
  * @method string getServiceProviderId() 获取<p>BYOK实例ID，当AccessType为PrivateCustom时生效，ProviderKey传入时必填</p>
  * @method void setServiceProviderId(string $ServiceProviderId) 设置<p>BYOK实例ID，当AccessType为PrivateCustom时生效，ProviderKey传入时必填</p>
- * @method boolean getVerifySSL() 获取<p>是否校验服务提供商的SSL证书</p><p>PublicBYOK时为True且禁止传入；若传入VerifySSL，则优先同步入参逻辑；若传入了ServiceProviderId则同步已创建的Byok实例该Model的逻辑；否则PublicCustom模式下为True，PrivateCustom模式下为False。</p>
- * @method void setVerifySSL(boolean $VerifySSL) 设置<p>是否校验服务提供商的SSL证书</p><p>PublicBYOK时为True且禁止传入；若传入VerifySSL，则优先同步入参逻辑；若传入了ServiceProviderId则同步已创建的Byok实例该Model的逻辑；否则PublicCustom模式下为True，PrivateCustom模式下为False。</p>
+ * @method boolean getVerifySSL() 获取<p>是否校验服务提供商的SSL证书</p><p>PublicBYOK时为True且禁止传入；若传入VerifySSL，则优先同步入参逻辑；若传入了ServiceProviderId则同步已创建的Byok实例该Model的逻辑；否则PublicCustom模式下为True，PrivateCustom模式下为False。</p><p>ConnectionType为IntranetAccess时省略，传入将被拒绝。</p>
+ * @method void setVerifySSL(boolean $VerifySSL) 设置<p>是否校验服务提供商的SSL证书</p><p>PublicBYOK时为True且禁止传入；若传入VerifySSL，则优先同步入参逻辑；若传入了ServiceProviderId则同步已创建的Byok实例该Model的逻辑；否则PublicCustom模式下为True，PrivateCustom模式下为False。</p><p>ConnectionType为IntranetAccess时省略，传入将被拒绝。</p>
  * @method string getHealthCheckProtocol() 获取<p>健康检查协议</p><p>枚举值：</p><ul><li>chat： 表示/chat/completion协议</li><li>messages： 表示/v1/messages协议</li><li>responses： 表示/responses协议</li></ul>
  * @method void setHealthCheckProtocol(string $HealthCheckProtocol) 设置<p>健康检查协议</p><p>枚举值：</p><ul><li>chat： 表示/chat/completion协议</li><li>messages： 表示/v1/messages协议</li><li>responses： 表示/responses协议</li></ul>
- * @method string getCMRPrivateNetworkTunnelId() 获取<p>CMR私网管道ID</p>
- * @method void setCMRPrivateNetworkTunnelId(string $CMRPrivateNetworkTunnelId) 设置<p>CMR私网管道ID</p>
+ * @method string getCMRPrivateNetworkTunnelId() 获取<p>CMR私网管道ID</p><p>ConnectionType为IntranetAccess时省略，传入将被拒绝。</p>
+ * @method void setCMRPrivateNetworkTunnelId(string $CMRPrivateNetworkTunnelId) 设置<p>CMR私网管道ID</p><p>ConnectionType为IntranetAccess时省略，传入将被拒绝。</p>
+ * @method string getConnectionType() 获取<p>连接方式。可选值：Public（沿用原有接入方式）、IntranetAccess（内网接入 / Intranet Access）。内网接入当前仅适用于TokenHub按量服务的生文模型，不支持Token Plan。内网地址及请求路径由平台确定，不传ApiBase、HostHeader、VerifySSL或私网管道参数。</p><p>通过ProviderKeyId或ServiceProviderId读取已有接入时，不传则使用已保存的连接方式，显式传入必须与实例一致；其他情况不传默认Public。创建前内网探测须提供AccessType=PublicCustom、ModelProvider=tokenhub、ModelProtocol（如tokenhub-chat）、ProviderKey、Model及IntranetSite。</p><p>内网接入的探测协议取实例协议，显式传入的HealthCheckProtocol必须一致。内网接入的探测结果仅随本次响应返回，不更新模型已记录的多模态能力。</p>
+ * @method void setConnectionType(string $ConnectionType) 设置<p>连接方式。可选值：Public（沿用原有接入方式）、IntranetAccess（内网接入 / Intranet Access）。内网接入当前仅适用于TokenHub按量服务的生文模型，不支持Token Plan。内网地址及请求路径由平台确定，不传ApiBase、HostHeader、VerifySSL或私网管道参数。</p><p>通过ProviderKeyId或ServiceProviderId读取已有接入时，不传则使用已保存的连接方式，显式传入必须与实例一致；其他情况不传默认Public。创建前内网探测须提供AccessType=PublicCustom、ModelProvider=tokenhub、ModelProtocol（如tokenhub-chat）、ProviderKey、Model及IntranetSite。</p><p>内网接入的探测协议取实例协议，显式传入的HealthCheckProtocol必须一致。内网接入的探测结果仅随本次响应返回，不更新模型已记录的多模态能力。</p>
+ * @method string getIntranetSite() 获取<p>内网接入站点，标识用户选择的账号站点及地域，取值与CreateModel的IntranetSite一致。仅ConnectionType=IntranetAccess时有效；Public时不允许传入。</p><p>支持中英文输入，取值须与下列文案之一完全一致（英文 / 中文等价）：</p><ul><li>Mainland Account (Guangzhou) - Pay-as-you-go / 国内站（广州）· 按量计费：国内站账号，广州地域</li><li>Mainland Account (Singapore) - Pay-as-you-go / 国内站（新加坡）· 按量计费：国内站账号，新加坡地域</li><li>International Account (Guangzhou) - Pay-as-you-go / 国际站（广州）· 按量计费：国际站账号，广州地域</li><li>International Account (Singapore) - Pay-as-you-go / 国际站（新加坡）· 按量计费：国际站账号，新加坡地域</li></ul><p>创建前测试/查询内网时必填，服务端按该站点地域确定内网目标，不再按主账号站点及公共参数Region推断，以保证测试目标与CreateModel最终创建的目标一致。通过ProviderKeyId或ServiceProviderId读取已有内网接入时可不传，使用实例已保存的站点；显式传入必须与实例一致。取值不在上述范围内或该站点地域未配置内网目标时返回InvalidParameter。</p>
+ * @method void setIntranetSite(string $IntranetSite) 设置<p>内网接入站点，标识用户选择的账号站点及地域，取值与CreateModel的IntranetSite一致。仅ConnectionType=IntranetAccess时有效；Public时不允许传入。</p><p>支持中英文输入，取值须与下列文案之一完全一致（英文 / 中文等价）：</p><ul><li>Mainland Account (Guangzhou) - Pay-as-you-go / 国内站（广州）· 按量计费：国内站账号，广州地域</li><li>Mainland Account (Singapore) - Pay-as-you-go / 国内站（新加坡）· 按量计费：国内站账号，新加坡地域</li><li>International Account (Guangzhou) - Pay-as-you-go / 国际站（广州）· 按量计费：国际站账号，广州地域</li><li>International Account (Singapore) - Pay-as-you-go / 国际站（新加坡）· 按量计费：国际站账号，新加坡地域</li></ul><p>创建前测试/查询内网时必填，服务端按该站点地域确定内网目标，不再按主账号站点及公共参数Region推断，以保证测试目标与CreateModel最终创建的目标一致。通过ProviderKeyId或ServiceProviderId读取已有内网接入时可不传，使用实例已保存的站点；显式传入必须与实例一致。取值不在上述范围内或该站点地域未配置内网目标时返回InvalidParameter。</p>
  */
 class TestModelInputModalitiesRequest extends AbstractModel
 {
@@ -78,12 +82,12 @@ class TestModelInputModalitiesRequest extends AbstractModel
     public $ModelProvider;
 
     /**
-     * @var string <p>自定义ApiBase，当ProviderKey传入且AccessType且PrivateCustom/PublicCustom时必填</p>
+     * @var string <p>自定义ApiBase，当ProviderKey传入且AccessType且PrivateCustom/PublicCustom时必填</p><p>ConnectionType为IntranetAccess时省略，由平台确定内网地址，传入将被拒绝。</p>
      */
     public $ApiBase;
 
     /**
-     * @var string <p>请求携带的Host头部，当AccessType为PrivateCustom时生效</p>
+     * @var string <p>请求携带的Host头部，当AccessType为PrivateCustom时生效</p><p>ConnectionType为IntranetAccess时省略，传入将被拒绝。</p>
      */
     public $HostHeader;
 
@@ -93,7 +97,7 @@ class TestModelInputModalitiesRequest extends AbstractModel
     public $ServiceProviderId;
 
     /**
-     * @var boolean <p>是否校验服务提供商的SSL证书</p><p>PublicBYOK时为True且禁止传入；若传入VerifySSL，则优先同步入参逻辑；若传入了ServiceProviderId则同步已创建的Byok实例该Model的逻辑；否则PublicCustom模式下为True，PrivateCustom模式下为False。</p>
+     * @var boolean <p>是否校验服务提供商的SSL证书</p><p>PublicBYOK时为True且禁止传入；若传入VerifySSL，则优先同步入参逻辑；若传入了ServiceProviderId则同步已创建的Byok实例该Model的逻辑；否则PublicCustom模式下为True，PrivateCustom模式下为False。</p><p>ConnectionType为IntranetAccess时省略，传入将被拒绝。</p>
      */
     public $VerifySSL;
 
@@ -103,9 +107,19 @@ class TestModelInputModalitiesRequest extends AbstractModel
     public $HealthCheckProtocol;
 
     /**
-     * @var string <p>CMR私网管道ID</p>
+     * @var string <p>CMR私网管道ID</p><p>ConnectionType为IntranetAccess时省略，传入将被拒绝。</p>
      */
     public $CMRPrivateNetworkTunnelId;
+
+    /**
+     * @var string <p>连接方式。可选值：Public（沿用原有接入方式）、IntranetAccess（内网接入 / Intranet Access）。内网接入当前仅适用于TokenHub按量服务的生文模型，不支持Token Plan。内网地址及请求路径由平台确定，不传ApiBase、HostHeader、VerifySSL或私网管道参数。</p><p>通过ProviderKeyId或ServiceProviderId读取已有接入时，不传则使用已保存的连接方式，显式传入必须与实例一致；其他情况不传默认Public。创建前内网探测须提供AccessType=PublicCustom、ModelProvider=tokenhub、ModelProtocol（如tokenhub-chat）、ProviderKey、Model及IntranetSite。</p><p>内网接入的探测协议取实例协议，显式传入的HealthCheckProtocol必须一致。内网接入的探测结果仅随本次响应返回，不更新模型已记录的多模态能力。</p>
+     */
+    public $ConnectionType;
+
+    /**
+     * @var string <p>内网接入站点，标识用户选择的账号站点及地域，取值与CreateModel的IntranetSite一致。仅ConnectionType=IntranetAccess时有效；Public时不允许传入。</p><p>支持中英文输入，取值须与下列文案之一完全一致（英文 / 中文等价）：</p><ul><li>Mainland Account (Guangzhou) - Pay-as-you-go / 国内站（广州）· 按量计费：国内站账号，广州地域</li><li>Mainland Account (Singapore) - Pay-as-you-go / 国内站（新加坡）· 按量计费：国内站账号，新加坡地域</li><li>International Account (Guangzhou) - Pay-as-you-go / 国际站（广州）· 按量计费：国际站账号，广州地域</li><li>International Account (Singapore) - Pay-as-you-go / 国际站（新加坡）· 按量计费：国际站账号，新加坡地域</li></ul><p>创建前测试/查询内网时必填，服务端按该站点地域确定内网目标，不再按主账号站点及公共参数Region推断，以保证测试目标与CreateModel最终创建的目标一致。通过ProviderKeyId或ServiceProviderId读取已有内网接入时可不传，使用实例已保存的站点；显式传入必须与实例一致。取值不在上述范围内或该站点地域未配置内网目标时返回InvalidParameter。</p>
+     */
+    public $IntranetSite;
 
     /**
      * @param string $Model <p>待探测的模型（原始模型名称）</p>
@@ -114,12 +128,14 @@ class TestModelInputModalitiesRequest extends AbstractModel
      * @param string $AccessType <p>BYOK类型，当ProviderKey传入时必填</p>
      * @param string $ModelProtocol <p>模型厂商协议，当ProviderKey传入时必填</p>
      * @param string $ModelProvider <p>模型的厂商</p>
-     * @param string $ApiBase <p>自定义ApiBase，当ProviderKey传入且AccessType且PrivateCustom/PublicCustom时必填</p>
-     * @param string $HostHeader <p>请求携带的Host头部，当AccessType为PrivateCustom时生效</p>
+     * @param string $ApiBase <p>自定义ApiBase，当ProviderKey传入且AccessType且PrivateCustom/PublicCustom时必填</p><p>ConnectionType为IntranetAccess时省略，由平台确定内网地址，传入将被拒绝。</p>
+     * @param string $HostHeader <p>请求携带的Host头部，当AccessType为PrivateCustom时生效</p><p>ConnectionType为IntranetAccess时省略，传入将被拒绝。</p>
      * @param string $ServiceProviderId <p>BYOK实例ID，当AccessType为PrivateCustom时生效，ProviderKey传入时必填</p>
-     * @param boolean $VerifySSL <p>是否校验服务提供商的SSL证书</p><p>PublicBYOK时为True且禁止传入；若传入VerifySSL，则优先同步入参逻辑；若传入了ServiceProviderId则同步已创建的Byok实例该Model的逻辑；否则PublicCustom模式下为True，PrivateCustom模式下为False。</p>
+     * @param boolean $VerifySSL <p>是否校验服务提供商的SSL证书</p><p>PublicBYOK时为True且禁止传入；若传入VerifySSL，则优先同步入参逻辑；若传入了ServiceProviderId则同步已创建的Byok实例该Model的逻辑；否则PublicCustom模式下为True，PrivateCustom模式下为False。</p><p>ConnectionType为IntranetAccess时省略，传入将被拒绝。</p>
      * @param string $HealthCheckProtocol <p>健康检查协议</p><p>枚举值：</p><ul><li>chat： 表示/chat/completion协议</li><li>messages： 表示/v1/messages协议</li><li>responses： 表示/responses协议</li></ul>
-     * @param string $CMRPrivateNetworkTunnelId <p>CMR私网管道ID</p>
+     * @param string $CMRPrivateNetworkTunnelId <p>CMR私网管道ID</p><p>ConnectionType为IntranetAccess时省略，传入将被拒绝。</p>
+     * @param string $ConnectionType <p>连接方式。可选值：Public（沿用原有接入方式）、IntranetAccess（内网接入 / Intranet Access）。内网接入当前仅适用于TokenHub按量服务的生文模型，不支持Token Plan。内网地址及请求路径由平台确定，不传ApiBase、HostHeader、VerifySSL或私网管道参数。</p><p>通过ProviderKeyId或ServiceProviderId读取已有接入时，不传则使用已保存的连接方式，显式传入必须与实例一致；其他情况不传默认Public。创建前内网探测须提供AccessType=PublicCustom、ModelProvider=tokenhub、ModelProtocol（如tokenhub-chat）、ProviderKey、Model及IntranetSite。</p><p>内网接入的探测协议取实例协议，显式传入的HealthCheckProtocol必须一致。内网接入的探测结果仅随本次响应返回，不更新模型已记录的多模态能力。</p>
+     * @param string $IntranetSite <p>内网接入站点，标识用户选择的账号站点及地域，取值与CreateModel的IntranetSite一致。仅ConnectionType=IntranetAccess时有效；Public时不允许传入。</p><p>支持中英文输入，取值须与下列文案之一完全一致（英文 / 中文等价）：</p><ul><li>Mainland Account (Guangzhou) - Pay-as-you-go / 国内站（广州）· 按量计费：国内站账号，广州地域</li><li>Mainland Account (Singapore) - Pay-as-you-go / 国内站（新加坡）· 按量计费：国内站账号，新加坡地域</li><li>International Account (Guangzhou) - Pay-as-you-go / 国际站（广州）· 按量计费：国际站账号，广州地域</li><li>International Account (Singapore) - Pay-as-you-go / 国际站（新加坡）· 按量计费：国际站账号，新加坡地域</li></ul><p>创建前测试/查询内网时必填，服务端按该站点地域确定内网目标，不再按主账号站点及公共参数Region推断，以保证测试目标与CreateModel最终创建的目标一致。通过ProviderKeyId或ServiceProviderId读取已有内网接入时可不传，使用实例已保存的站点；显式传入必须与实例一致。取值不在上述范围内或该站点地域未配置内网目标时返回InvalidParameter。</p>
      */
     function __construct()
     {
@@ -180,6 +196,14 @@ class TestModelInputModalitiesRequest extends AbstractModel
 
         if (array_key_exists("CMRPrivateNetworkTunnelId",$param) and $param["CMRPrivateNetworkTunnelId"] !== null) {
             $this->CMRPrivateNetworkTunnelId = $param["CMRPrivateNetworkTunnelId"];
+        }
+
+        if (array_key_exists("ConnectionType",$param) and $param["ConnectionType"] !== null) {
+            $this->ConnectionType = $param["ConnectionType"];
+        }
+
+        if (array_key_exists("IntranetSite",$param) and $param["IntranetSite"] !== null) {
+            $this->IntranetSite = $param["IntranetSite"];
         }
     }
 }

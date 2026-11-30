@@ -20,54 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 用户自定义文本审核任务控制参数
  *
- * @method string getSwitch() 获取用户自定文本审核任务开关，可选值：
-<li>ON：开启自定义文本审核任务；</li>
-<li>OFF：关闭自定义文本审核任务。</li>
- * @method void setSwitch(string $Switch) 设置用户自定文本审核任务开关，可选值：
-<li>ON：开启自定义文本审核任务；</li>
-<li>OFF：关闭自定义文本审核任务。</li>
- * @method array getLabelSet() 获取用户自定义文本过滤标签，审核结果包含选择的标签则返回结果，如果过滤标签为空，则审核结果全部返回。如果要使用标签过滤功能，添加自定义文本关键词素材时需要添加对应标签。
-标签个数最多 10 个，每个标签长度最多 16 个字符。
- * @method void setLabelSet(array $LabelSet) 设置用户自定义文本过滤标签，审核结果包含选择的标签则返回结果，如果过滤标签为空，则审核结果全部返回。如果要使用标签过滤功能，添加自定义文本关键词素材时需要添加对应标签。
-标签个数最多 10 个，每个标签长度最多 16 个字符。
- * @method integer getBlockConfidence() 获取判定涉嫌违规的分数阈值，当智能审核达到该分数以上，认为涉嫌违规，不填默认为 100 分。取值范围：0~100。
- * @method void setBlockConfidence(integer $BlockConfidence) 设置判定涉嫌违规的分数阈值，当智能审核达到该分数以上，认为涉嫌违规，不填默认为 100 分。取值范围：0~100。
- * @method integer getReviewConfidence() 获取判定需人工复核是否违规的分数阈值，当智能审核达到该分数以上，认为需人工复核，不填默认为 75 分。取值范围：0~100。
- * @method void setReviewConfidence(integer $ReviewConfidence) 设置判定需人工复核是否违规的分数阈值，当智能审核达到该分数以上，认为需人工复核，不填默认为 75 分。取值范围：0~100。
+ * @method string getSwitch() 获取<p>用户自定义文本审核任务开关，可选值：</p><li>ON：开启自定义文本审核任务；</li><li>OFF：关闭自定义文本审核任务。</li>
+ * @method void setSwitch(string $Switch) 设置<p>用户自定义文本审核任务开关，可选值：</p><li>ON：开启自定义文本审核任务；</li><li>OFF：关闭自定义文本审核任务。</li>
+ * @method array getLabelSet() 获取<p>用户自定义文本过滤标签，审核结果包含选择的标签则返回结果，如果过滤标签为空，则审核结果全部返回。如果要使用标签过滤功能，添加自定义文本关键词素材时需要添加对应标签。<br>标签个数最多 10 个，每个标签长度最多 16 个字符。</p>
+ * @method void setLabelSet(array $LabelSet) 设置<p>用户自定义文本过滤标签，审核结果包含选择的标签则返回结果，如果过滤标签为空，则审核结果全部返回。如果要使用标签过滤功能，添加自定义文本关键词素材时需要添加对应标签。<br>标签个数最多 10 个，每个标签长度最多 16 个字符。</p>
+ * @method integer getBlockConfidence() 获取<p>判定涉嫌违规的分数阈值，当智能审核达到该分数以上，认为涉嫌违规，不填默认为 100 分。取值范围：0~100。</p>
+ * @method void setBlockConfidence(integer $BlockConfidence) 设置<p>判定涉嫌违规的分数阈值，当智能审核达到该分数以上，认为涉嫌违规，不填默认为 100 分。取值范围：0~100。</p>
+ * @method integer getReviewConfidence() 获取<p>判定需人工复核是否违规的分数阈值，当智能审核达到该分数以上，认为需人工复核，不填默认为 75 分。取值范围：0~100。</p>
+ * @method void setReviewConfidence(integer $ReviewConfidence) 设置<p>判定需人工复核是否违规的分数阈值，当智能审核达到该分数以上，认为需人工复核，不填默认为 75 分。取值范围：0~100。</p>
  */
 class UserDefineOcrTextReviewTemplateInfo extends AbstractModel
 {
     /**
-     * @var string 用户自定文本审核任务开关，可选值：
-<li>ON：开启自定义文本审核任务；</li>
-<li>OFF：关闭自定义文本审核任务。</li>
+     * @var string <p>用户自定义文本审核任务开关，可选值：</p><li>ON：开启自定义文本审核任务；</li><li>OFF：关闭自定义文本审核任务。</li>
      */
     public $Switch;
 
     /**
-     * @var array 用户自定义文本过滤标签，审核结果包含选择的标签则返回结果，如果过滤标签为空，则审核结果全部返回。如果要使用标签过滤功能，添加自定义文本关键词素材时需要添加对应标签。
-标签个数最多 10 个，每个标签长度最多 16 个字符。
+     * @var array <p>用户自定义文本过滤标签，审核结果包含选择的标签则返回结果，如果过滤标签为空，则审核结果全部返回。如果要使用标签过滤功能，添加自定义文本关键词素材时需要添加对应标签。<br>标签个数最多 10 个，每个标签长度最多 16 个字符。</p>
      */
     public $LabelSet;
 
     /**
-     * @var integer 判定涉嫌违规的分数阈值，当智能审核达到该分数以上，认为涉嫌违规，不填默认为 100 分。取值范围：0~100。
+     * @var integer <p>判定涉嫌违规的分数阈值，当智能审核达到该分数以上，认为涉嫌违规，不填默认为 100 分。取值范围：0~100。</p>
      */
     public $BlockConfidence;
 
     /**
-     * @var integer 判定需人工复核是否违规的分数阈值，当智能审核达到该分数以上，认为需人工复核，不填默认为 75 分。取值范围：0~100。
+     * @var integer <p>判定需人工复核是否违规的分数阈值，当智能审核达到该分数以上，认为需人工复核，不填默认为 75 分。取值范围：0~100。</p>
      */
     public $ReviewConfidence;
 
     /**
-     * @param string $Switch 用户自定文本审核任务开关，可选值：
-<li>ON：开启自定义文本审核任务；</li>
-<li>OFF：关闭自定义文本审核任务。</li>
-     * @param array $LabelSet 用户自定义文本过滤标签，审核结果包含选择的标签则返回结果，如果过滤标签为空，则审核结果全部返回。如果要使用标签过滤功能，添加自定义文本关键词素材时需要添加对应标签。
-标签个数最多 10 个，每个标签长度最多 16 个字符。
-     * @param integer $BlockConfidence 判定涉嫌违规的分数阈值，当智能审核达到该分数以上，认为涉嫌违规，不填默认为 100 分。取值范围：0~100。
-     * @param integer $ReviewConfidence 判定需人工复核是否违规的分数阈值，当智能审核达到该分数以上，认为需人工复核，不填默认为 75 分。取值范围：0~100。
+     * @param string $Switch <p>用户自定义文本审核任务开关，可选值：</p><li>ON：开启自定义文本审核任务；</li><li>OFF：关闭自定义文本审核任务。</li>
+     * @param array $LabelSet <p>用户自定义文本过滤标签，审核结果包含选择的标签则返回结果，如果过滤标签为空，则审核结果全部返回。如果要使用标签过滤功能，添加自定义文本关键词素材时需要添加对应标签。<br>标签个数最多 10 个，每个标签长度最多 16 个字符。</p>
+     * @param integer $BlockConfidence <p>判定涉嫌违规的分数阈值，当智能审核达到该分数以上，认为涉嫌违规，不填默认为 100 分。取值范围：0~100。</p>
+     * @param integer $ReviewConfidence <p>判定需人工复核是否违规的分数阈值，当智能审核达到该分数以上，认为需人工复核，不填默认为 75 分。取值范围：0~100。</p>
      */
     function __construct()
     {

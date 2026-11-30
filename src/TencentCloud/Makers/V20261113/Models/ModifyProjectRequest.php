@@ -40,6 +40,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCoverUrl(string $CoverUrl) 设置<p>封面地址</p>
  * @method string getNodeJsVersion() 获取<p>Node.js 版本</p>
  * @method void setNodeJsVersion(string $NodeJsVersion) 设置<p>Node.js 版本</p>
+ * @method string getBuildMachine() 获取<p>构建规格</p><p>枚举值：</p><ul><li>standard： 4C6G，默认档，所有套餐可用</li><li>enhanced： 8C14G，专业版及以上可用；低配套餐声明时按 standard 处理并提示升级</li></ul>
+ * @method void setBuildMachine(string $BuildMachine) 设置<p>构建规格</p><p>枚举值：</p><ul><li>standard： 4C6G，默认档，所有套餐可用</li><li>enhanced： 8C14G，专业版及以上可用；低配套餐声明时按 standard 处理并提示升级</li></ul>
  */
 class ModifyProjectRequest extends AbstractModel
 {
@@ -94,6 +96,11 @@ class ModifyProjectRequest extends AbstractModel
     public $NodeJsVersion;
 
     /**
+     * @var string <p>构建规格</p><p>枚举值：</p><ul><li>standard： 4C6G，默认档，所有套餐可用</li><li>enhanced： 8C14G，专业版及以上可用；低配套餐声明时按 standard 处理并提示升级</li></ul>
+     */
+    public $BuildMachine;
+
+    /**
      * @param string $ZoneId <p>Makers 站点 ID</p>
      * @param string $ProjectId <p>项目 ID</p>
      * @param string $Name <p>项目名称</p>
@@ -104,6 +111,7 @@ class ModifyProjectRequest extends AbstractModel
      * @param string $Framework <p>框架</p>
      * @param string $CoverUrl <p>封面地址</p>
      * @param string $NodeJsVersion <p>Node.js 版本</p>
+     * @param string $BuildMachine <p>构建规格</p><p>枚举值：</p><ul><li>standard： 4C6G，默认档，所有套餐可用</li><li>enhanced： 8C14G，专业版及以上可用；低配套餐声明时按 standard 处理并提示升级</li></ul>
      */
     function __construct()
     {
@@ -156,6 +164,10 @@ class ModifyProjectRequest extends AbstractModel
 
         if (array_key_exists("NodeJsVersion",$param) and $param["NodeJsVersion"] !== null) {
             $this->NodeJsVersion = $param["NodeJsVersion"];
+        }
+
+        if (array_key_exists("BuildMachine",$param) and $param["BuildMachine"] !== null) {
+            $this->BuildMachine = $param["BuildMachine"];
         }
     }
 }

@@ -20,142 +20,134 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 工作流信息详情。
  *
- * @method integer getWorkflowId() 获取工作流 ID。
- * @method void setWorkflowId(integer $WorkflowId) 设置工作流 ID。
- * @method string getWorkflowName() 获取工作流名称。
- * @method void setWorkflowName(string $WorkflowName) 设置工作流名称。
- * @method string getStatus() 获取工作流状态，取值范围：
-<li>Enabled：已启用，</li>
-<li>Disabled：已禁用。</li>
- * @method void setStatus(string $Status) 设置工作流状态，取值范围：
-<li>Enabled：已启用，</li>
-<li>Disabled：已禁用。</li>
- * @method WorkflowTrigger getTrigger() 获取工作流绑定的输入规则，当上传视频命中该规则到该对象时即触发工作流。
- * @method void setTrigger(WorkflowTrigger $Trigger) 设置工作流绑定的输入规则，当上传视频命中该规则到该对象时即触发工作流。
- * @method TaskOutputStorage getOutputStorage() 获取媒体处理的文件输出存储位置。
- * @method void setOutputStorage(TaskOutputStorage $OutputStorage) 设置媒体处理的文件输出存储位置。
- * @method MediaProcessTaskInput getMediaProcessTask() 获取媒体处理类型任务参数。
- * @method void setMediaProcessTask(MediaProcessTaskInput $MediaProcessTask) 设置媒体处理类型任务参数。
- * @method AiContentReviewTaskInput getAiContentReviewTask() 获取视频内容审核类型任务参数。
+ * @method integer getWorkflowId() 获取<p>工作流 ID。</p>
+ * @method void setWorkflowId(integer $WorkflowId) 设置<p>工作流 ID。</p>
+ * @method string getWorkflowName() 获取<p>工作流名称。</p>
+ * @method void setWorkflowName(string $WorkflowName) 设置<p>工作流名称。</p>
+ * @method string getStatus() 获取<p>工作流状态，取值范围：</p><li>Enabled：已启用，</li><li>Disabled：已禁用。</li>
+ * @method void setStatus(string $Status) 设置<p>工作流状态，取值范围：</p><li>Enabled：已启用，</li><li>Disabled：已禁用。</li>
+ * @method WorkflowTrigger getTrigger() 获取<p>工作流绑定的输入规则，当上传视频命中该规则到该对象时即触发工作流。</p>
+ * @method void setTrigger(WorkflowTrigger $Trigger) 设置<p>工作流绑定的输入规则，当上传视频命中该规则到该对象时即触发工作流。</p>
+ * @method TaskOutputStorage getOutputStorage() 获取<p>媒体处理的文件输出存储位置。</p>
+ * @method void setOutputStorage(TaskOutputStorage $OutputStorage) 设置<p>媒体处理的文件输出存储位置。</p>
+ * @method MediaProcessTaskInput getMediaProcessTask() 获取<p>媒体处理类型任务参数。</p>
+ * @method void setMediaProcessTask(MediaProcessTaskInput $MediaProcessTask) 设置<p>媒体处理类型任务参数。</p>
+ * @method AiContentReviewTaskInput getAiContentReviewTask() 获取<p>视频内容审核类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setAiContentReviewTask(AiContentReviewTaskInput $AiContentReviewTask) 设置视频内容审核类型任务参数。
+ * @method void setAiContentReviewTask(AiContentReviewTaskInput $AiContentReviewTask) 设置<p>视频内容审核类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method AiAnalysisTaskInput getAiAnalysisTask() 获取视频内容分析类型任务参数。
+ * @method AiAnalysisTaskInput getAiAnalysisTask() 获取<p>视频内容分析类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setAiAnalysisTask(AiAnalysisTaskInput $AiAnalysisTask) 设置视频内容分析类型任务参数。
+ * @method void setAiAnalysisTask(AiAnalysisTaskInput $AiAnalysisTask) 设置<p>视频内容分析类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method AiRecognitionTaskInput getAiRecognitionTask() 获取视频内容识别类型任务参数。
+ * @method AiRecognitionTaskInput getAiRecognitionTask() 获取<p>视频内容识别类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setAiRecognitionTask(AiRecognitionTaskInput $AiRecognitionTask) 设置视频内容识别类型任务参数。
+ * @method void setAiRecognitionTask(AiRecognitionTaskInput $AiRecognitionTask) 设置<p>视频内容识别类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method TaskNotifyConfig getTaskNotifyConfig() 获取任务的事件通知信息，不填代表不获取事件通知。
- * @method void setTaskNotifyConfig(TaskNotifyConfig $TaskNotifyConfig) 设置任务的事件通知信息，不填代表不获取事件通知。
- * @method integer getTaskPriority() 获取任务流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。
- * @method void setTaskPriority(integer $TaskPriority) 设置任务流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。
- * @method string getOutputDir() 获取媒体处理生成的文件输出的目标目录，如`/movie/201907/`。
- * @method void setOutputDir(string $OutputDir) 设置媒体处理生成的文件输出的目标目录，如`/movie/201907/`。
- * @method string getCreateTime() 获取工作流创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
- * @method void setCreateTime(string $CreateTime) 设置工作流创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
- * @method string getUpdateTime() 获取工作流最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
- * @method void setUpdateTime(string $UpdateTime) 设置工作流最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
+ * @method TaskNotifyConfig getTaskNotifyConfig() 获取<p>任务的事件通知信息，不填代表不获取事件通知。</p>
+ * @method void setTaskNotifyConfig(TaskNotifyConfig $TaskNotifyConfig) 设置<p>任务的事件通知信息，不填代表不获取事件通知。</p>
+ * @method integer getTaskPriority() 获取<p>任务流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。</p>
+ * @method void setTaskPriority(integer $TaskPriority) 设置<p>任务流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。</p>
+ * @method string getOutputDir() 获取<p>媒体处理生成的文件输出的目标目录，如<code>/movie/201907/</code>。</p>
+ * @method void setOutputDir(string $OutputDir) 设置<p>媒体处理生成的文件输出的目标目录，如<code>/movie/201907/</code>。</p>
+ * @method string getCreateTime() 获取<p>工作流创建时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
+ * @method void setCreateTime(string $CreateTime) 设置<p>工作流创建时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
+ * @method string getUpdateTime() 获取<p>工作流最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
+ * @method void setUpdateTime(string $UpdateTime) 设置<p>工作流最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
  */
 class WorkflowInfo extends AbstractModel
 {
     /**
-     * @var integer 工作流 ID。
+     * @var integer <p>工作流 ID。</p>
      */
     public $WorkflowId;
 
     /**
-     * @var string 工作流名称。
+     * @var string <p>工作流名称。</p>
      */
     public $WorkflowName;
 
     /**
-     * @var string 工作流状态，取值范围：
-<li>Enabled：已启用，</li>
-<li>Disabled：已禁用。</li>
+     * @var string <p>工作流状态，取值范围：</p><li>Enabled：已启用，</li><li>Disabled：已禁用。</li>
      */
     public $Status;
 
     /**
-     * @var WorkflowTrigger 工作流绑定的输入规则，当上传视频命中该规则到该对象时即触发工作流。
+     * @var WorkflowTrigger <p>工作流绑定的输入规则，当上传视频命中该规则到该对象时即触发工作流。</p>
      */
     public $Trigger;
 
     /**
-     * @var TaskOutputStorage 媒体处理的文件输出存储位置。
+     * @var TaskOutputStorage <p>媒体处理的文件输出存储位置。</p>
      */
     public $OutputStorage;
 
     /**
-     * @var MediaProcessTaskInput 媒体处理类型任务参数。
+     * @var MediaProcessTaskInput <p>媒体处理类型任务参数。</p>
      */
     public $MediaProcessTask;
 
     /**
-     * @var AiContentReviewTaskInput 视频内容审核类型任务参数。
+     * @var AiContentReviewTaskInput <p>视频内容审核类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $AiContentReviewTask;
 
     /**
-     * @var AiAnalysisTaskInput 视频内容分析类型任务参数。
+     * @var AiAnalysisTaskInput <p>视频内容分析类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $AiAnalysisTask;
 
     /**
-     * @var AiRecognitionTaskInput 视频内容识别类型任务参数。
+     * @var AiRecognitionTaskInput <p>视频内容识别类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $AiRecognitionTask;
 
     /**
-     * @var TaskNotifyConfig 任务的事件通知信息，不填代表不获取事件通知。
+     * @var TaskNotifyConfig <p>任务的事件通知信息，不填代表不获取事件通知。</p>
      */
     public $TaskNotifyConfig;
 
     /**
-     * @var integer 任务流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。
+     * @var integer <p>任务流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。</p>
      */
     public $TaskPriority;
 
     /**
-     * @var string 媒体处理生成的文件输出的目标目录，如`/movie/201907/`。
+     * @var string <p>媒体处理生成的文件输出的目标目录，如<code>/movie/201907/</code>。</p>
      */
     public $OutputDir;
 
     /**
-     * @var string 工作流创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
+     * @var string <p>工作流创建时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
      */
     public $CreateTime;
 
     /**
-     * @var string 工作流最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
+     * @var string <p>工作流最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
      */
     public $UpdateTime;
 
     /**
-     * @param integer $WorkflowId 工作流 ID。
-     * @param string $WorkflowName 工作流名称。
-     * @param string $Status 工作流状态，取值范围：
-<li>Enabled：已启用，</li>
-<li>Disabled：已禁用。</li>
-     * @param WorkflowTrigger $Trigger 工作流绑定的输入规则，当上传视频命中该规则到该对象时即触发工作流。
-     * @param TaskOutputStorage $OutputStorage 媒体处理的文件输出存储位置。
-     * @param MediaProcessTaskInput $MediaProcessTask 媒体处理类型任务参数。
-     * @param AiContentReviewTaskInput $AiContentReviewTask 视频内容审核类型任务参数。
+     * @param integer $WorkflowId <p>工作流 ID。</p>
+     * @param string $WorkflowName <p>工作流名称。</p>
+     * @param string $Status <p>工作流状态，取值范围：</p><li>Enabled：已启用，</li><li>Disabled：已禁用。</li>
+     * @param WorkflowTrigger $Trigger <p>工作流绑定的输入规则，当上传视频命中该规则到该对象时即触发工作流。</p>
+     * @param TaskOutputStorage $OutputStorage <p>媒体处理的文件输出存储位置。</p>
+     * @param MediaProcessTaskInput $MediaProcessTask <p>媒体处理类型任务参数。</p>
+     * @param AiContentReviewTaskInput $AiContentReviewTask <p>视频内容审核类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param AiAnalysisTaskInput $AiAnalysisTask 视频内容分析类型任务参数。
+     * @param AiAnalysisTaskInput $AiAnalysisTask <p>视频内容分析类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param AiRecognitionTaskInput $AiRecognitionTask 视频内容识别类型任务参数。
+     * @param AiRecognitionTaskInput $AiRecognitionTask <p>视频内容识别类型任务参数。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param TaskNotifyConfig $TaskNotifyConfig 任务的事件通知信息，不填代表不获取事件通知。
-     * @param integer $TaskPriority 任务流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。
-     * @param string $OutputDir 媒体处理生成的文件输出的目标目录，如`/movie/201907/`。
-     * @param string $CreateTime 工作流创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
-     * @param string $UpdateTime 工作流最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
+     * @param TaskNotifyConfig $TaskNotifyConfig <p>任务的事件通知信息，不填代表不获取事件通知。</p>
+     * @param integer $TaskPriority <p>任务流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。</p>
+     * @param string $OutputDir <p>媒体处理生成的文件输出的目标目录，如<code>/movie/201907/</code>。</p>
+     * @param string $CreateTime <p>工作流创建时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
+     * @param string $UpdateTime <p>工作流最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
      */
     function __construct()
     {

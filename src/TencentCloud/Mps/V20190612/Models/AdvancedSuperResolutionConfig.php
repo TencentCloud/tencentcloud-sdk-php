@@ -20,161 +20,101 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 超分配置
  *
- * @method string getSwitch() 获取能力配置开关，可选值：
-<li>ON：开启；</li>
-<li>OFF：关闭。</li>
-默认值：ON。
- * @method void setSwitch(string $Switch) 设置能力配置开关，可选值：
-<li>ON：开启；</li>
-<li>OFF：关闭。</li>
-默认值：ON。
- * @method string getType() 获取类型，可选值：
-<li>standard：通用超分</li>
-<li>super：高级超分super版。</li>
-<li>ultra：高级超分ultra版。</li>
-默认值：standard。
+ * @method string getSwitch() 获取<p>能力配置开关，可选值：</p><li>ON：开启；</li><li>OFF：关闭。</li>默认值：ON。
+ * @method void setSwitch(string $Switch) 设置<p>能力配置开关，可选值：</p><li>ON：开启；</li><li>OFF：关闭。</li>默认值：ON。
+ * @method string getType() 获取<p>高级超分类型。</p><p>枚举值：</p><ul><li>standard： 通用超分</li><li>super： 高级超分super版</li><li>ultra： 高级超分ultra版</li><li>fidelity： 高级超分fidelity版</li><li>fidelity_v2： 高级超分fidelity_v2版</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setType(string $Type) 设置类型，可选值：
-<li>standard：通用超分</li>
-<li>super：高级超分super版。</li>
-<li>ultra：高级超分ultra版。</li>
-默认值：standard。
+ * @method void setType(string $Type) 设置<p>高级超分类型。</p><p>枚举值：</p><ul><li>standard： 通用超分</li><li>super： 高级超分super版</li><li>ultra： 高级超分ultra版</li><li>fidelity： 高级超分fidelity版</li><li>fidelity_v2： 高级超分fidelity_v2版</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getMode() 获取输出图片模式，默认percent。
-<li> aspect: 超分至指定宽高的较大矩形。</li>
-<li> fixed: 超分至固定宽高，强制缩放。</li>
-<li> percent: 超分倍率，可以为小数。</li>
+ * @method string getMode() 获取<p>输出图片模式，默认percent。</p><li> aspect: 超分至指定宽高的较大矩形。</li><li> fixed: 超分至固定宽高，强制缩放。</li><li> percent: 超分倍率，可以为小数。</li>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setMode(string $Mode) 设置输出图片模式，默认percent。
-<li> aspect: 超分至指定宽高的较大矩形。</li>
-<li> fixed: 超分至固定宽高，强制缩放。</li>
-<li> percent: 超分倍率，可以为小数。</li>
+ * @method void setMode(string $Mode) 设置<p>输出图片模式，默认percent。</p><li> aspect: 超分至指定宽高的较大矩形。</li><li> fixed: 超分至固定宽高，强制缩放。</li><li> percent: 超分倍率，可以为小数。</li>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method float getPercent() 获取超分倍率，可以为小数。
-注意：当Mode等于percent时使用。
+ * @method float getPercent() 获取<p>超分倍率，可以为小数。<br>注意：当Mode等于percent时使用。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setPercent(float $Percent) 设置超分倍率，可以为小数。
-注意：当Mode等于percent时使用。
+ * @method void setPercent(float $Percent) 设置<p>超分倍率，可以为小数。<br>注意：当Mode等于percent时使用。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getWidth() 获取目标图片宽度，不能超过4096。
-注意：当Mode等于aspect或fixed时，优先使用此配置。
+ * @method integer getWidth() 获取<p>目标图片宽度，不能超过4096。<br>注意：当Mode等于aspect或fixed时，优先使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setWidth(integer $Width) 设置目标图片宽度，不能超过4096。
-注意：当Mode等于aspect或fixed时，优先使用此配置。
+ * @method void setWidth(integer $Width) 设置<p>目标图片宽度，不能超过4096。<br>注意：当Mode等于aspect或fixed时，优先使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getHeight() 获取目标图片高度，不能超过4096。
-注意：当Mode等于aspect或fixed时，优先使用此配置。
+ * @method integer getHeight() 获取<p>目标图片高度，不能超过4096。<br>注意：当Mode等于aspect或fixed时，优先使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setHeight(integer $Height) 设置目标图片高度，不能超过4096。
-注意：当Mode等于aspect或fixed时，优先使用此配置。
+ * @method void setHeight(integer $Height) 设置<p>目标图片高度，不能超过4096。<br>注意：当Mode等于aspect或fixed时，优先使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getLongSide() 获取目标图片长边长度，不能超过4096。
-注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。
+ * @method integer getLongSide() 获取<p>目标图片长边长度，不能超过4096。<br>注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setLongSide(integer $LongSide) 设置目标图片长边长度，不能超过4096。
-注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。
+ * @method void setLongSide(integer $LongSide) 设置<p>目标图片长边长度，不能超过4096。<br>注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getShortSide() 获取目标图片短边长度，不能超过4096。
-注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。
+ * @method integer getShortSide() 获取<p>目标图片短边长度，不能超过4096。<br>注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setShortSide(integer $ShortSide) 设置目标图片短边长度，不能超过4096。
-注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。
+ * @method void setShortSide(integer $ShortSide) 设置<p>目标图片短边长度，不能超过4096。<br>注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class AdvancedSuperResolutionConfig extends AbstractModel
 {
     /**
-     * @var string 能力配置开关，可选值：
-<li>ON：开启；</li>
-<li>OFF：关闭。</li>
-默认值：ON。
+     * @var string <p>能力配置开关，可选值：</p><li>ON：开启；</li><li>OFF：关闭。</li>默认值：ON。
      */
     public $Switch;
 
     /**
-     * @var string 类型，可选值：
-<li>standard：通用超分</li>
-<li>super：高级超分super版。</li>
-<li>ultra：高级超分ultra版。</li>
-默认值：standard。
+     * @var string <p>高级超分类型。</p><p>枚举值：</p><ul><li>standard： 通用超分</li><li>super： 高级超分super版</li><li>ultra： 高级超分ultra版</li><li>fidelity： 高级超分fidelity版</li><li>fidelity_v2： 高级超分fidelity_v2版</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Type;
 
     /**
-     * @var string 输出图片模式，默认percent。
-<li> aspect: 超分至指定宽高的较大矩形。</li>
-<li> fixed: 超分至固定宽高，强制缩放。</li>
-<li> percent: 超分倍率，可以为小数。</li>
+     * @var string <p>输出图片模式，默认percent。</p><li> aspect: 超分至指定宽高的较大矩形。</li><li> fixed: 超分至固定宽高，强制缩放。</li><li> percent: 超分倍率，可以为小数。</li>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Mode;
 
     /**
-     * @var float 超分倍率，可以为小数。
-注意：当Mode等于percent时使用。
+     * @var float <p>超分倍率，可以为小数。<br>注意：当Mode等于percent时使用。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Percent;
 
     /**
-     * @var integer 目标图片宽度，不能超过4096。
-注意：当Mode等于aspect或fixed时，优先使用此配置。
+     * @var integer <p>目标图片宽度，不能超过4096。<br>注意：当Mode等于aspect或fixed时，优先使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Width;
 
     /**
-     * @var integer 目标图片高度，不能超过4096。
-注意：当Mode等于aspect或fixed时，优先使用此配置。
+     * @var integer <p>目标图片高度，不能超过4096。<br>注意：当Mode等于aspect或fixed时，优先使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Height;
 
     /**
-     * @var integer 目标图片长边长度，不能超过4096。
-注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。
+     * @var integer <p>目标图片长边长度，不能超过4096。<br>注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $LongSide;
 
     /**
-     * @var integer 目标图片短边长度，不能超过4096。
-注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。
+     * @var integer <p>目标图片短边长度，不能超过4096。<br>注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ShortSide;
 
     /**
-     * @param string $Switch 能力配置开关，可选值：
-<li>ON：开启；</li>
-<li>OFF：关闭。</li>
-默认值：ON。
-     * @param string $Type 类型，可选值：
-<li>standard：通用超分</li>
-<li>super：高级超分super版。</li>
-<li>ultra：高级超分ultra版。</li>
-默认值：standard。
+     * @param string $Switch <p>能力配置开关，可选值：</p><li>ON：开启；</li><li>OFF：关闭。</li>默认值：ON。
+     * @param string $Type <p>高级超分类型。</p><p>枚举值：</p><ul><li>standard： 通用超分</li><li>super： 高级超分super版</li><li>ultra： 高级超分ultra版</li><li>fidelity： 高级超分fidelity版</li><li>fidelity_v2： 高级超分fidelity_v2版</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $Mode 输出图片模式，默认percent。
-<li> aspect: 超分至指定宽高的较大矩形。</li>
-<li> fixed: 超分至固定宽高，强制缩放。</li>
-<li> percent: 超分倍率，可以为小数。</li>
+     * @param string $Mode <p>输出图片模式，默认percent。</p><li> aspect: 超分至指定宽高的较大矩形。</li><li> fixed: 超分至固定宽高，强制缩放。</li><li> percent: 超分倍率，可以为小数。</li>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param float $Percent 超分倍率，可以为小数。
-注意：当Mode等于percent时使用。
+     * @param float $Percent <p>超分倍率，可以为小数。<br>注意：当Mode等于percent时使用。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $Width 目标图片宽度，不能超过4096。
-注意：当Mode等于aspect或fixed时，优先使用此配置。
+     * @param integer $Width <p>目标图片宽度，不能超过4096。<br>注意：当Mode等于aspect或fixed时，优先使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $Height 目标图片高度，不能超过4096。
-注意：当Mode等于aspect或fixed时，优先使用此配置。
+     * @param integer $Height <p>目标图片高度，不能超过4096。<br>注意：当Mode等于aspect或fixed时，优先使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $LongSide 目标图片长边长度，不能超过4096。
-注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。
+     * @param integer $LongSide <p>目标图片长边长度，不能超过4096。<br>注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $ShortSide 目标图片短边长度，不能超过4096。
-注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。
+     * @param integer $ShortSide <p>目标图片短边长度，不能超过4096。<br>注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()

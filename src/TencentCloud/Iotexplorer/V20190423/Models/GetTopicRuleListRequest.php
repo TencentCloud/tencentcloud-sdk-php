@@ -20,26 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetTopicRuleList请求参数结构体
  *
- * @method integer getPageNum() 获取请求的页数
- * @method void setPageNum(integer $PageNum) 设置请求的页数
- * @method integer getPageSize() 获取分页的大小
- * @method void setPageSize(integer $PageSize) 设置分页的大小
+ * @method integer getPageNum() 获取<p>请求的页数</p>
+ * @method void setPageNum(integer $PageNum) 设置<p>请求的页数</p>
+ * @method integer getPageSize() 获取<p>分页的大小</p>
+ * @method void setPageSize(integer $PageSize) 设置<p>分页的大小</p>
+ * @method string getInstanceId() 获取<p>实例id</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>实例id</p>
  */
 class GetTopicRuleListRequest extends AbstractModel
 {
     /**
-     * @var integer 请求的页数
+     * @var integer <p>请求的页数</p>
      */
     public $PageNum;
 
     /**
-     * @var integer 分页的大小
+     * @var integer <p>分页的大小</p>
      */
     public $PageSize;
 
     /**
-     * @param integer $PageNum 请求的页数
-     * @param integer $PageSize 分页的大小
+     * @var string <p>实例id</p>
+     */
+    public $InstanceId;
+
+    /**
+     * @param integer $PageNum <p>请求的页数</p>
+     * @param integer $PageSize <p>分页的大小</p>
+     * @param string $InstanceId <p>实例id</p>
      */
     function __construct()
     {
@@ -60,6 +68,10 @@ class GetTopicRuleListRequest extends AbstractModel
 
         if (array_key_exists("PageSize",$param) and $param["PageSize"] !== null) {
             $this->PageSize = $param["PageSize"];
+        }
+
+        if (array_key_exists("InstanceId",$param) and $param["InstanceId"] !== null) {
+            $this->InstanceId = $param["InstanceId"];
         }
     }
 }

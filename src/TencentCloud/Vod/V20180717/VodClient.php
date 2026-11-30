@@ -491,7 +491,31 @@ use TencentCloud\Vod\V20180717\Models as Models;
 ><li>图片文件大小支持：文件 < 5M；</li>
 ><li>图片文件分辨率支持：建议分辨率大于256x256，否则可能会影响识别效果；</li>
 ><li>图片文件支持格式：PNG、JPG、JPEG、BMP、GIF、WEBP格式。</li>
- * @method Models\ProcessImageAsyncResponse ProcessImageAsync(Models\ProcessImageAsyncRequest $req) 该接口用于图片处理任务
+ * @method Models\ProcessImageAsyncResponse ProcessImageAsync(Models\ProcessImageAsyncRequest $req) 该接口用于图片处理任务。
+
+#### 配套接口
+* [创建图片异步处理模板](https://cloud.tencent.com/document/api/266/127862)
+* [获取图片异步处理模板列表](https://cloud.tencent.com/document/api/266/127860)
+* [修改图片异步处理模板](https://cloud.tencent.com/document/api/266/127859)
+* [删除图片异步处理模板](https://cloud.tencent.com/document/api/266/127861)
+* [查询任务详情](https://cloud.tencent.com/document/api/266/33431)
+
+#### 预制模板
+图片异步处理 API 的`ImageTaskInput.Definition` 参数可使用自定义模板ID，也可使用下列预制模板：
+
+| 模板编号（Definition） | 模板名称 | 功能说明 |
+| ---: | --- | --- |
+| 14 | 图片理解 | 图片内容分析、辅助分类与检索 |
+| 15 | AI擦除 | 图片中文字或水印的擦除 |
+| 16 | 图片修复 | 图片修复与瑕疵处理，老照片修复 |
+| 17 | AI抠图 | 主体抠图、背景替换前的素材准备 |
+| 19 | 图片美颜 | 人像照片美化 |
+| 20 | 通用抠图 | 商品或主体前景提取、素材合成 |
+| 22 | 图片超分至4K | 图片超分-超分至4K-ultra（短边2160，长边自适应），可用于优化图片清晰度、高分辨率展示、大屏素材准备 |
+| 23 | 图片超分至2K | 图片超分-超分至2K-ultra（短边1440，长边自适应），可用于优化图片清晰度、高分辨率图片展示、素材清晰度提升 |
+| 25 | 图片压缩75质量 | 图片压缩-75%质量-JPEG，可用于网页配图、缩略图等需要控制文件体积的场景 |
+| 27 | 图片超分两倍超分 | 图片超分-两倍超分-ultra，可用于小尺寸图片放大、提高展示分辨率与清晰度 |
+| 30 | 通用物体人物擦除 | 通过蒙版擦除图片中指定区域的人物或物体 |
  * @method Models\ProcessMediaResponse ProcessMedia(Models\ProcessMediaRequest $req) 对点播中的音视频媒体发起处理任务，功能包括：
 1. 视频转码（带水印）；
 2. 视频转动图；

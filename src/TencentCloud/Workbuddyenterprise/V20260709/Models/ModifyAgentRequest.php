@@ -20,42 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyAgent请求参数结构体
  *
- * @method string getAgentId() 获取Agent 业务 ID
- * @method void setAgentId(string $AgentId) 设置Agent 业务 ID
- * @method string getAgentName() 获取Agent 名称（可选，仅传递需要更新的字段）
- * @method void setAgentName(string $AgentName) 设置Agent 名称（可选，仅传递需要更新的字段）
- * @method string getDescription() 获取Agent 描述（可选）
- * @method void setDescription(string $Description) 设置Agent 描述（可选）
- * @method string getAvatarUrl() 获取头像 URL（可选）
- * @method void setAvatarUrl(string $AvatarUrl) 设置头像 URL（可选）
+ * @method string getAgentId() 获取<p>Agent 业务 ID</p>
+ * @method void setAgentId(string $AgentId) 设置<p>Agent 业务 ID</p>
+ * @method string getAgentName() 获取<p>Agent 名称（可选，仅传递需要更新的字段）</p>
+ * @method void setAgentName(string $AgentName) 设置<p>Agent 名称（可选，仅传递需要更新的字段）</p>
+ * @method string getDescription() 获取<p>Agent 描述（可选）</p>
+ * @method void setDescription(string $Description) 设置<p>Agent 描述（可选）</p>
+ * @method string getAvatarUrl() 获取<p>头像 URL（可选）</p>
+ * @method void setAvatarUrl(string $AvatarUrl) 设置<p>头像 URL（可选）</p>
+ * @method boolean getMemoryEnabled() 获取<p>agent记忆功能开关</p>
+ * @method void setMemoryEnabled(boolean $MemoryEnabled) 设置<p>agent记忆功能开关</p>
+ * @method boolean getMemoryEvolutionEnabled() 获取<p>agent记忆进化开关</p>
+ * @method void setMemoryEvolutionEnabled(boolean $MemoryEvolutionEnabled) 设置<p>agent记忆进化开关</p>
  */
 class ModifyAgentRequest extends AbstractModel
 {
     /**
-     * @var string Agent 业务 ID
+     * @var string <p>Agent 业务 ID</p>
      */
     public $AgentId;
 
     /**
-     * @var string Agent 名称（可选，仅传递需要更新的字段）
+     * @var string <p>Agent 名称（可选，仅传递需要更新的字段）</p>
      */
     public $AgentName;
 
     /**
-     * @var string Agent 描述（可选）
+     * @var string <p>Agent 描述（可选）</p>
      */
     public $Description;
 
     /**
-     * @var string 头像 URL（可选）
+     * @var string <p>头像 URL（可选）</p>
      */
     public $AvatarUrl;
 
     /**
-     * @param string $AgentId Agent 业务 ID
-     * @param string $AgentName Agent 名称（可选，仅传递需要更新的字段）
-     * @param string $Description Agent 描述（可选）
-     * @param string $AvatarUrl 头像 URL（可选）
+     * @var boolean <p>agent记忆功能开关</p>
+     */
+    public $MemoryEnabled;
+
+    /**
+     * @var boolean <p>agent记忆进化开关</p>
+     */
+    public $MemoryEvolutionEnabled;
+
+    /**
+     * @param string $AgentId <p>Agent 业务 ID</p>
+     * @param string $AgentName <p>Agent 名称（可选，仅传递需要更新的字段）</p>
+     * @param string $Description <p>Agent 描述（可选）</p>
+     * @param string $AvatarUrl <p>头像 URL（可选）</p>
+     * @param boolean $MemoryEnabled <p>agent记忆功能开关</p>
+     * @param boolean $MemoryEvolutionEnabled <p>agent记忆进化开关</p>
      */
     function __construct()
     {
@@ -84,6 +100,14 @@ class ModifyAgentRequest extends AbstractModel
 
         if (array_key_exists("AvatarUrl",$param) and $param["AvatarUrl"] !== null) {
             $this->AvatarUrl = $param["AvatarUrl"];
+        }
+
+        if (array_key_exists("MemoryEnabled",$param) and $param["MemoryEnabled"] !== null) {
+            $this->MemoryEnabled = $param["MemoryEnabled"];
+        }
+
+        if (array_key_exists("MemoryEvolutionEnabled",$param) and $param["MemoryEvolutionEnabled"] !== null) {
+            $this->MemoryEvolutionEnabled = $param["MemoryEvolutionEnabled"];
         }
     }
 }

@@ -20,58 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeSnapshotByTimeOffsetTemplates请求参数结构体
  *
- * @method array getDefinitions() 获取指定时间点截图模板唯一标识过滤条件，数组长度限制：100。
- * @method void setDefinitions(array $Definitions) 设置指定时间点截图模板唯一标识过滤条件，数组长度限制：100。
- * @method integer getOffset() 获取分页偏移量，默认值：0。
- * @method void setOffset(integer $Offset) 设置分页偏移量，默认值：0。
- * @method integer getLimit() 获取返回记录条数，默认值：10，最大值：100。
- * @method void setLimit(integer $Limit) 设置返回记录条数，默认值：10，最大值：100。
- * @method string getType() 获取模板类型过滤条件，可选值：
-<li>Preset：系统预置模板；</li>
-<li>Custom：用户自定义模板。</li>
- * @method void setType(string $Type) 设置模板类型过滤条件，可选值：
-<li>Preset：系统预置模板；</li>
-<li>Custom：用户自定义模板。</li>
- * @method string getName() 获取指定时间点截图模板标识过滤条件，长度限制：64 个字符。
- * @method void setName(string $Name) 设置指定时间点截图模板标识过滤条件，长度限制：64 个字符。
+ * @method array getDefinitions() 获取<p>指定时间点截图模板唯一标识过滤条件，数组长度限制：100。</p>
+ * @method void setDefinitions(array $Definitions) 设置<p>指定时间点截图模板唯一标识过滤条件，数组长度限制：100。</p>
+ * @method integer getOffset() 获取<p>分页偏移量，默认值：0。</p>
+ * @method void setOffset(integer $Offset) 设置<p>分页偏移量，默认值：0。</p>
+ * @method integer getLimit() 获取<p>返回记录条数，默认值：10，最大值：100。</p>
+ * @method void setLimit(integer $Limit) 设置<p>返回记录条数，默认值：10，最大值：100。</p>
+ * @method string getType() 获取<p>模板类型过滤条件，可选值：</p><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li>
+ * @method void setType(string $Type) 设置<p>模板类型过滤条件，可选值：</p><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li>
+ * @method string getName() 获取<p>指定时间点截图模板标识过滤条件，长度限制：64 个字符。</p>
+ * @method void setName(string $Name) 设置<p>指定时间点截图模板标识过滤条件，长度限制：64 个字符。</p>
  */
 class DescribeSnapshotByTimeOffsetTemplatesRequest extends AbstractModel
 {
     /**
-     * @var array 指定时间点截图模板唯一标识过滤条件，数组长度限制：100。
+     * @var array <p>指定时间点截图模板唯一标识过滤条件，数组长度限制：100。</p>
      */
     public $Definitions;
 
     /**
-     * @var integer 分页偏移量，默认值：0。
+     * @var integer <p>分页偏移量，默认值：0。</p>
      */
     public $Offset;
 
     /**
-     * @var integer 返回记录条数，默认值：10，最大值：100。
+     * @var integer <p>返回记录条数，默认值：10，最大值：100。</p>
      */
     public $Limit;
 
     /**
-     * @var string 模板类型过滤条件，可选值：
-<li>Preset：系统预置模板；</li>
-<li>Custom：用户自定义模板。</li>
+     * @var string <p>模板类型过滤条件，可选值：</p><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li>
      */
     public $Type;
 
     /**
-     * @var string 指定时间点截图模板标识过滤条件，长度限制：64 个字符。
+     * @var string <p>指定时间点截图模板标识过滤条件，长度限制：64 个字符。</p>
      */
     public $Name;
 
     /**
-     * @param array $Definitions 指定时间点截图模板唯一标识过滤条件，数组长度限制：100。
-     * @param integer $Offset 分页偏移量，默认值：0。
-     * @param integer $Limit 返回记录条数，默认值：10，最大值：100。
-     * @param string $Type 模板类型过滤条件，可选值：
-<li>Preset：系统预置模板；</li>
-<li>Custom：用户自定义模板。</li>
-     * @param string $Name 指定时间点截图模板标识过滤条件，长度限制：64 个字符。
+     * @param array $Definitions <p>指定时间点截图模板唯一标识过滤条件，数组长度限制：100。</p>
+     * @param integer $Offset <p>分页偏移量，默认值：0。</p>
+     * @param integer $Limit <p>返回记录条数，默认值：10，最大值：100。</p>
+     * @param string $Type <p>模板类型过滤条件，可选值：</p><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li>
+     * @param string $Name <p>指定时间点截图模板标识过滤条件，长度限制：64 个字符。</p>
      */
     function __construct()
     {

@@ -20,42 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 催办接口返回的详细信息。
  *
- * @method boolean getCanRemind() 获取合同流程是否可以催办：
-true - 可以，false - 不可以。
-若无法催办，将返回RemindMessage以解释原因。
- * @method void setCanRemind(boolean $CanRemind) 设置合同流程是否可以催办：
-true - 可以，false - 不可以。
-若无法催办，将返回RemindMessage以解释原因。
- * @method string getFlowId() 获取合同流程ID，为32位字符串。
- * @method void setFlowId(string $FlowId) 设置合同流程ID，为32位字符串。
- * @method string getRemindMessage() 获取在合同流程无法催办的情况下，系统将返回RemindMessage以阐述原因。
- * @method void setRemindMessage(string $RemindMessage) 设置在合同流程无法催办的情况下，系统将返回RemindMessage以阐述原因。
+ * @method boolean getCanRemind() 获取<p>合同流程是否可以催办：<br>true - 可以，false - 不可以。<br>若无法催办，将返回RemindMessage以解释原因。</p>
+ * @method void setCanRemind(boolean $CanRemind) 设置<p>合同流程是否可以催办：<br>true - 可以，false - 不可以。<br>若无法催办，将返回RemindMessage以解释原因。</p>
+ * @method string getFlowId() 获取<p>合同流程ID，为32位字符串。</p>
+ * @method void setFlowId(string $FlowId) 设置<p>合同流程ID，为32位字符串。</p>
+ * @method string getRemindMessage() 获取<p>在合同流程无法催办的情况下，系统将返回RemindMessage以阐述原因。</p>
+ * @method void setRemindMessage(string $RemindMessage) 设置<p>在合同流程无法催办的情况下，系统将返回RemindMessage以阐述原因。</p>
  */
 class RemindFlowRecords extends AbstractModel
 {
     /**
-     * @var boolean 合同流程是否可以催办：
-true - 可以，false - 不可以。
-若无法催办，将返回RemindMessage以解释原因。
+     * @var boolean <p>合同流程是否可以催办：<br>true - 可以，false - 不可以。<br>若无法催办，将返回RemindMessage以解释原因。</p>
      */
     public $CanRemind;
 
     /**
-     * @var string 合同流程ID，为32位字符串。
+     * @var string <p>合同流程ID，为32位字符串。</p>
      */
     public $FlowId;
 
     /**
-     * @var string 在合同流程无法催办的情况下，系统将返回RemindMessage以阐述原因。
+     * @var string <p>在合同流程无法催办的情况下，系统将返回RemindMessage以阐述原因。</p>
      */
     public $RemindMessage;
 
     /**
-     * @param boolean $CanRemind 合同流程是否可以催办：
-true - 可以，false - 不可以。
-若无法催办，将返回RemindMessage以解释原因。
-     * @param string $FlowId 合同流程ID，为32位字符串。
-     * @param string $RemindMessage 在合同流程无法催办的情况下，系统将返回RemindMessage以阐述原因。
+     * @param boolean $CanRemind <p>合同流程是否可以催办：<br>true - 可以，false - 不可以。<br>若无法催办，将返回RemindMessage以解释原因。</p>
+     * @param string $FlowId <p>合同流程ID，为32位字符串。</p>
+     * @param string $RemindMessage <p>在合同流程无法催办的情况下，系统将返回RemindMessage以阐述原因。</p>
      */
     function __construct()
     {

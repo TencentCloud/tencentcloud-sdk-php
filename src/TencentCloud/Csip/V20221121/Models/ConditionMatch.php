@@ -18,7 +18,7 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 高级镜像条件匹配（三个匹配串有且仅有一个非空）
+ * 高级镜像条件匹配（5个匹配串有且仅有一个非空）
  *
  * @method string getImageIDMatchString() 获取<p>镜像ID匹配串（三选一，有且仅有一个非空）</p>
  * @method void setImageIDMatchString(string $ImageIDMatchString) 设置<p>镜像ID匹配串（三选一，有且仅有一个非空）</p>
@@ -28,6 +28,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setImageAddressMatchString(string $ImageAddressMatchString) 设置<p>镜像地址匹配串（三选一，有且仅有一个非空）</p>
  * @method string getMatchType() 获取<p>匹配条件，取值：EQUALS-等于/NOT_EQUALS-不等于/STARTS_WITH-以…开头/NOT_STARTS_WITH-不以…开头/ENDS_WITH-以…结尾/NOT_ENDS_WITH-不以…结尾/CONTAINS-包含/NOT_CONTAINS-不包含</p>
  * @method void setMatchType(string $MatchType) 设置<p>匹配条件，取值：EQUALS-等于/NOT_EQUALS-不等于/STARTS_WITH-以…开头/NOT_STARTS_WITH-不以…开头/ENDS_WITH-以…结尾/NOT_ENDS_WITH-不以…结尾/CONTAINS-包含/NOT_CONTAINS-不包含</p>
+ * @method string getNodeIDMatchString() 获取<p>节点ID匹配字符串</p>
+ * @method void setNodeIDMatchString(string $NodeIDMatchString) 设置<p>节点ID匹配字符串</p>
+ * @method string getNodeNameMatchString() 获取<p>节点名称匹配字符串</p>
+ * @method void setNodeNameMatchString(string $NodeNameMatchString) 设置<p>节点名称匹配字符串</p>
  */
 class ConditionMatch extends AbstractModel
 {
@@ -52,10 +56,22 @@ class ConditionMatch extends AbstractModel
     public $MatchType;
 
     /**
+     * @var string <p>节点ID匹配字符串</p>
+     */
+    public $NodeIDMatchString;
+
+    /**
+     * @var string <p>节点名称匹配字符串</p>
+     */
+    public $NodeNameMatchString;
+
+    /**
      * @param string $ImageIDMatchString <p>镜像ID匹配串（三选一，有且仅有一个非空）</p>
      * @param string $ImageNameMatchString <p>镜像名匹配串（三选一，有且仅有一个非空）</p>
      * @param string $ImageAddressMatchString <p>镜像地址匹配串（三选一，有且仅有一个非空）</p>
      * @param string $MatchType <p>匹配条件，取值：EQUALS-等于/NOT_EQUALS-不等于/STARTS_WITH-以…开头/NOT_STARTS_WITH-不以…开头/ENDS_WITH-以…结尾/NOT_ENDS_WITH-不以…结尾/CONTAINS-包含/NOT_CONTAINS-不包含</p>
+     * @param string $NodeIDMatchString <p>节点ID匹配字符串</p>
+     * @param string $NodeNameMatchString <p>节点名称匹配字符串</p>
      */
     function __construct()
     {
@@ -84,6 +100,14 @@ class ConditionMatch extends AbstractModel
 
         if (array_key_exists("MatchType",$param) and $param["MatchType"] !== null) {
             $this->MatchType = $param["MatchType"];
+        }
+
+        if (array_key_exists("NodeIDMatchString",$param) and $param["NodeIDMatchString"] !== null) {
+            $this->NodeIDMatchString = $param["NodeIDMatchString"];
+        }
+
+        if (array_key_exists("NodeNameMatchString",$param) and $param["NodeNameMatchString"] !== null) {
+            $this->NodeNameMatchString = $param["NodeNameMatchString"];
         }
     }
 }

@@ -20,90 +20,98 @@ use TencentCloud\Common\AbstractModel;
 /**
  * AddNodeResourceConfig请求参数结构体
  *
- * @method string getInstanceId() 获取集群实例Id
- * @method void setInstanceId(string $InstanceId) 设置集群实例Id
- * @method string getResourceType() 获取节点类型 CORE TASK ROUTER
- * @method void setResourceType(string $ResourceType) 设置节点类型 CORE TASK ROUTER
- * @method Resource getResourceConfig() 获取资源详情
- * @method void setResourceConfig(Resource $ResourceConfig) 设置资源详情
- * @method integer getPayMode() 获取付费模式
- * @method void setPayMode(integer $PayMode) 设置付费模式
- * @method string getIsDefault() 获取是否默认配置,DEFAULT,BACKUP,不填默认不是默认配置
- * @method void setIsDefault(string $IsDefault) 设置是否默认配置,DEFAULT,BACKUP,不填默认不是默认配置
- * @method integer getZoneId() 获取地域ID
- * @method void setZoneId(integer $ZoneId) 设置地域ID
- * @method array getMultipleResourceConfig() 获取添加多个规格时，第1个规格详情在ResourceConfig参数，第2-n个在MultipleResourceConfig参数
- * @method void setMultipleResourceConfig(array $MultipleResourceConfig) 设置添加多个规格时，第1个规格详情在ResourceConfig参数，第2-n个在MultipleResourceConfig参数
- * @method string getResourceBaseType() 获取类型为ComputeResource和EMR以及默认，默认为EMR
- * @method void setResourceBaseType(string $ResourceBaseType) 设置类型为ComputeResource和EMR以及默认，默认为EMR
- * @method string getComputeResourceId() 获取计算资源id
- * @method void setComputeResourceId(string $ComputeResourceId) 设置计算资源id
- * @method string getHardwareResourceType() 获取硬件类型
- * @method void setHardwareResourceType(string $HardwareResourceType) 设置硬件类型
+ * @method string getInstanceId() 获取<p>集群实例Id</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>集群实例Id</p>
+ * @method string getResourceType() 获取<p>节点类型 CORE TASK ROUTER</p>
+ * @method void setResourceType(string $ResourceType) 设置<p>节点类型 CORE TASK ROUTER</p>
+ * @method Resource getResourceConfig() 获取<p>资源详情</p>
+ * @method void setResourceConfig(Resource $ResourceConfig) 设置<p>资源详情</p>
+ * @method integer getPayMode() 获取<p>付费模式</p>
+ * @method void setPayMode(integer $PayMode) 设置<p>付费模式</p>
+ * @method string getIsDefault() 获取<p>是否默认配置,DEFAULT,BACKUP,不填默认不是默认配置</p>
+ * @method void setIsDefault(string $IsDefault) 设置<p>是否默认配置,DEFAULT,BACKUP,不填默认不是默认配置</p>
+ * @method integer getZoneId() 获取<p>地域ID</p>
+ * @method void setZoneId(integer $ZoneId) 设置<p>地域ID</p>
+ * @method array getMultipleResourceConfig() 获取<p>添加多个规格时，第1个规格详情在ResourceConfig参数，第2-n个在MultipleResourceConfig参数</p>
+ * @method void setMultipleResourceConfig(array $MultipleResourceConfig) 设置<p>添加多个规格时，第1个规格详情在ResourceConfig参数，第2-n个在MultipleResourceConfig参数</p>
+ * @method string getResourceBaseType() 获取<p>类型为ComputeResource和EMR以及默认，默认为EMR</p>
+ * @method void setResourceBaseType(string $ResourceBaseType) 设置<p>类型为ComputeResource和EMR以及默认，默认为EMR</p>
+ * @method string getComputeResourceId() 获取<p>计算资源id</p>
+ * @method void setComputeResourceId(string $ComputeResourceId) 设置<p>计算资源id</p>
+ * @method string getHardwareResourceType() 获取<p>硬件类型</p>
+ * @method void setHardwareResourceType(string $HardwareResourceType) 设置<p>硬件类型</p>
+ * @method string getNodeType() 获取<p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+ * @method void setNodeType(string $NodeType) 设置<p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
  */
 class AddNodeResourceConfigRequest extends AbstractModel
 {
     /**
-     * @var string 集群实例Id
+     * @var string <p>集群实例Id</p>
      */
     public $InstanceId;
 
     /**
-     * @var string 节点类型 CORE TASK ROUTER
+     * @var string <p>节点类型 CORE TASK ROUTER</p>
      */
     public $ResourceType;
 
     /**
-     * @var Resource 资源详情
+     * @var Resource <p>资源详情</p>
      */
     public $ResourceConfig;
 
     /**
-     * @var integer 付费模式
+     * @var integer <p>付费模式</p>
      */
     public $PayMode;
 
     /**
-     * @var string 是否默认配置,DEFAULT,BACKUP,不填默认不是默认配置
+     * @var string <p>是否默认配置,DEFAULT,BACKUP,不填默认不是默认配置</p>
      */
     public $IsDefault;
 
     /**
-     * @var integer 地域ID
+     * @var integer <p>地域ID</p>
      */
     public $ZoneId;
 
     /**
-     * @var array 添加多个规格时，第1个规格详情在ResourceConfig参数，第2-n个在MultipleResourceConfig参数
+     * @var array <p>添加多个规格时，第1个规格详情在ResourceConfig参数，第2-n个在MultipleResourceConfig参数</p>
      */
     public $MultipleResourceConfig;
 
     /**
-     * @var string 类型为ComputeResource和EMR以及默认，默认为EMR
+     * @var string <p>类型为ComputeResource和EMR以及默认，默认为EMR</p>
      */
     public $ResourceBaseType;
 
     /**
-     * @var string 计算资源id
+     * @var string <p>计算资源id</p>
      */
     public $ComputeResourceId;
 
     /**
-     * @var string 硬件类型
+     * @var string <p>硬件类型</p>
      */
     public $HardwareResourceType;
 
     /**
-     * @param string $InstanceId 集群实例Id
-     * @param string $ResourceType 节点类型 CORE TASK ROUTER
-     * @param Resource $ResourceConfig 资源详情
-     * @param integer $PayMode 付费模式
-     * @param string $IsDefault 是否默认配置,DEFAULT,BACKUP,不填默认不是默认配置
-     * @param integer $ZoneId 地域ID
-     * @param array $MultipleResourceConfig 添加多个规格时，第1个规格详情在ResourceConfig参数，第2-n个在MultipleResourceConfig参数
-     * @param string $ResourceBaseType 类型为ComputeResource和EMR以及默认，默认为EMR
-     * @param string $ComputeResourceId 计算资源id
-     * @param string $HardwareResourceType 硬件类型
+     * @var string <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+     */
+    public $NodeType;
+
+    /**
+     * @param string $InstanceId <p>集群实例Id</p>
+     * @param string $ResourceType <p>节点类型 CORE TASK ROUTER</p>
+     * @param Resource $ResourceConfig <p>资源详情</p>
+     * @param integer $PayMode <p>付费模式</p>
+     * @param string $IsDefault <p>是否默认配置,DEFAULT,BACKUP,不填默认不是默认配置</p>
+     * @param integer $ZoneId <p>地域ID</p>
+     * @param array $MultipleResourceConfig <p>添加多个规格时，第1个规格详情在ResourceConfig参数，第2-n个在MultipleResourceConfig参数</p>
+     * @param string $ResourceBaseType <p>类型为ComputeResource和EMR以及默认，默认为EMR</p>
+     * @param string $ComputeResourceId <p>计算资源id</p>
+     * @param string $HardwareResourceType <p>硬件类型</p>
+     * @param string $NodeType <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
      */
     function __construct()
     {
@@ -162,6 +170,10 @@ class AddNodeResourceConfigRequest extends AbstractModel
 
         if (array_key_exists("HardwareResourceType",$param) and $param["HardwareResourceType"] !== null) {
             $this->HardwareResourceType = $param["HardwareResourceType"];
+        }
+
+        if (array_key_exists("NodeType",$param) and $param["NodeType"] !== null) {
+            $this->NodeType = $param["NodeType"];
         }
     }
 }

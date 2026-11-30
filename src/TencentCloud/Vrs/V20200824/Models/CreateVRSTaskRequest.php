@@ -44,8 +44,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setVPRAudioId(string $VPRAudioId) 设置<p>校验音频ID。（仅基础版声音复刻使用）</p>
  * @method integer getEnableVoiceEnhance() 获取<p>是否开启语音增强，0 - 关闭，1 - 开启 。默认关闭<br>语音增强仅适用于一句话复刻场景</p>
  * @method void setEnableVoiceEnhance(integer $EnableVoiceEnhance) 设置<p>是否开启语音增强，0 - 关闭，1 - 开启 。默认关闭<br>语音增强仅适用于一句话复刻场景</p>
- * @method string getEngineType() 获取<p>模型引擎，可选值：</p><ul><li><p>WXZL（默认）</p></li><li><p>YTLX_V2（新版）</p></li></ul><p>示例：YTLX_V2</p>
- * @method void setEngineType(string $EngineType) 设置<p>模型引擎，可选值：</p><ul><li><p>WXZL（默认）</p></li><li><p>YTLX_V2（新版）</p></li></ul><p>示例：YTLX_V2</p>
+ * @method string getEngineType() 获取<p>模型引擎，可选值：- WXZL（默认）- YTLX_V2（新版）</p>
+ * @method void setEngineType(string $EngineType) 设置<p>模型引擎，可选值：- WXZL（默认）- YTLX_V2（新版）</p>
  */
 class CreateVRSTaskRequest extends AbstractModel
 {
@@ -110,7 +110,7 @@ class CreateVRSTaskRequest extends AbstractModel
     public $EnableVoiceEnhance;
 
     /**
-     * @var string <p>模型引擎，可选值：</p><ul><li><p>WXZL（默认）</p></li><li><p>YTLX_V2（新版）</p></li></ul><p>示例：YTLX_V2</p>
+     * @var string <p>模型引擎，可选值：- WXZL（默认）- YTLX_V2（新版）</p>
      */
     public $EngineType;
 
@@ -127,7 +127,7 @@ class CreateVRSTaskRequest extends AbstractModel
      * @param integer $TaskType <p>复刻类型。<br>5 - 一句话声音复刻。</p>
      * @param string $VPRAudioId <p>校验音频ID。（仅基础版声音复刻使用）</p>
      * @param integer $EnableVoiceEnhance <p>是否开启语音增强，0 - 关闭，1 - 开启 。默认关闭<br>语音增强仅适用于一句话复刻场景</p>
-     * @param string $EngineType <p>模型引擎，可选值：</p><ul><li><p>WXZL（默认）</p></li><li><p>YTLX_V2（新版）</p></li></ul><p>示例：YTLX_V2</p>
+     * @param string $EngineType <p>模型引擎，可选值：- WXZL（默认）- YTLX_V2（新版）</p>
      */
     function __construct()
     {

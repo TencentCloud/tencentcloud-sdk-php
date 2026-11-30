@@ -20,18 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 图片异步处理扩展参数。
  *
- * @method array getPrompts() 获取输入模型的提示词。
- * @method void setPrompts(array $Prompts) 设置输入模型的提示词。
+ * @method array getPrompts() 获取<p>输入模型的提示词。</p>
+ * @method void setPrompts(array $Prompts) 设置<p>输入模型的提示词。</p>
+ * @method ImageMaskInfo getMaskInfo() 获取<p>擦除蒙版。白色区域擦除，黑色区域保留。<br>仅在通用物体人物擦除模板中有效。</p>
+ * @method void setMaskInfo(ImageMaskInfo $MaskInfo) 设置<p>擦除蒙版。白色区域擦除，黑色区域保留。<br>仅在通用物体人物擦除模板中有效。</p>
  */
 class ProcessImageAsyncInputExtendedParameter extends AbstractModel
 {
     /**
-     * @var array 输入模型的提示词。
+     * @var array <p>输入模型的提示词。</p>
      */
     public $Prompts;
 
     /**
-     * @param array $Prompts 输入模型的提示词。
+     * @var ImageMaskInfo <p>擦除蒙版。白色区域擦除，黑色区域保留。<br>仅在通用物体人物擦除模板中有效。</p>
+     */
+    public $MaskInfo;
+
+    /**
+     * @param array $Prompts <p>输入模型的提示词。</p>
+     * @param ImageMaskInfo $MaskInfo <p>擦除蒙版。白色区域擦除，黑色区域保留。<br>仅在通用物体人物擦除模板中有效。</p>
      */
     function __construct()
     {
@@ -48,6 +56,11 @@ class ProcessImageAsyncInputExtendedParameter extends AbstractModel
         }
         if (array_key_exists("Prompts",$param) and $param["Prompts"] !== null) {
             $this->Prompts = $param["Prompts"];
+        }
+
+        if (array_key_exists("MaskInfo",$param) and $param["MaskInfo"] !== null) {
+            $this->MaskInfo = new ImageMaskInfo();
+            $this->MaskInfo->deserialize($param["MaskInfo"]);
         }
     }
 }

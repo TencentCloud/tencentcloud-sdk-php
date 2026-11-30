@@ -20,58 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateAsrHotwords请求参数结构体
  *
- * @method integer getType() 获取0 临时热词 1 文件热词
- * @method void setType(integer $Type) 设置0 临时热词 1 文件热词
- * @method string getName() 获取热词库名称
- * @method void setName(string $Name) 设置热词库名称
- * @method string getContent() 获取热词库文本，Type为 0 必选
- * @method void setContent(string $Content) 设置热词库文本，Type为 0 必选
- * @method string getFileContent() 获取热词库文件的 base64 的内容，Type 为 1 必选
-
-
- * @method void setFileContent(string $FileContent) 设置热词库文件的 base64 的内容，Type 为 1 必选
-
-
- * @method string getFileName() 获取上传的文件名
- * @method void setFileName(string $FileName) 设置上传的文件名
+ * @method integer getType() 获取<p>0 临时热词 1 文件热词</p>
+ * @method void setType(integer $Type) 设置<p>0 临时热词 1 文件热词</p>
+ * @method string getName() 获取<p>热词库名称</p>
+ * @method void setName(string $Name) 设置<p>热词库名称</p>
+ * @method string getContent() 获取<p>热词库文本，Type为 0 必选</p>
+ * @method void setContent(string $Content) 设置<p>热词库文本，Type为 0 必选</p>
+ * @method string getFileContent() 获取<p>热词库文件的 base64 的内容（可携带 data URI），Type 为 1 必选</p>
+ * @method void setFileContent(string $FileContent) 设置<p>热词库文件的 base64 的内容（可携带 data URI），Type 为 1 必选</p>
+ * @method string getFileName() 获取<p>上传的文件名</p>
+ * @method void setFileName(string $FileName) 设置<p>上传的文件名</p>
  */
 class CreateAsrHotwordsRequest extends AbstractModel
 {
     /**
-     * @var integer 0 临时热词 1 文件热词
+     * @var integer <p>0 临时热词 1 文件热词</p>
      */
     public $Type;
 
     /**
-     * @var string 热词库名称
+     * @var string <p>热词库名称</p>
      */
     public $Name;
 
     /**
-     * @var string 热词库文本，Type为 0 必选
+     * @var string <p>热词库文本，Type为 0 必选</p>
      */
     public $Content;
 
     /**
-     * @var string 热词库文件的 base64 的内容，Type 为 1 必选
-
-
+     * @var string <p>热词库文件的 base64 的内容（可携带 data URI），Type 为 1 必选</p>
      */
     public $FileContent;
 
     /**
-     * @var string 上传的文件名
+     * @var string <p>上传的文件名</p>
      */
     public $FileName;
 
     /**
-     * @param integer $Type 0 临时热词 1 文件热词
-     * @param string $Name 热词库名称
-     * @param string $Content 热词库文本，Type为 0 必选
-     * @param string $FileContent 热词库文件的 base64 的内容，Type 为 1 必选
-
-
-     * @param string $FileName 上传的文件名
+     * @param integer $Type <p>0 临时热词 1 文件热词</p>
+     * @param string $Name <p>热词库名称</p>
+     * @param string $Content <p>热词库文本，Type为 0 必选</p>
+     * @param string $FileContent <p>热词库文件的 base64 的内容（可携带 data URI），Type 为 1 必选</p>
+     * @param string $FileName <p>上传的文件名</p>
      */
     function __construct()
     {

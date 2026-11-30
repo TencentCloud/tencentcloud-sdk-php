@@ -20,138 +20,98 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ProcessImage请求参数结构体
  *
- * @method MediaInputInfo getInputInfo() 获取图片处理的文件输入信息。
- * @method void setInputInfo(MediaInputInfo $InputInfo) 设置图片处理的文件输入信息。
- * @method TaskOutputStorage getOutputStorage() 获取图片处理输出文件的目标存储。不填则继承 InputInfo 中的存储位置。
- * @method void setOutputStorage(TaskOutputStorage $OutputStorage) 设置图片处理输出文件的目标存储。不填则继承 InputInfo 中的存储位置。
- * @method string getOutputDir() 获取图片处理生成的文件输出的路径。如果不填表示与 InputInfo 中文件所在的目录一致。如果是目录，如`/image/201907/`，表示继承原文件名输出到该目录。
- * @method void setOutputDir(string $OutputDir) 设置图片处理生成的文件输出的路径。如果不填表示与 InputInfo 中文件所在的目录一致。如果是目录，如`/image/201907/`，表示继承原文件名输出到该目录。
- * @method string getOutputPath() 获取输出路径，可以为相对路径或者绝对路径。
-若需定义输出路径，路径需以`.{format}`结尾。变量名请参考 [文件名变量说明](https://cloud.tencent.com/document/product/862/37039)。
-相对路径示例：
-<li>文件名_{变量名}.{format}</li>
-<li>文件名.{format}</li>
-绝对路径示例：
-<li>/自定义路径/文件名_{变量名}.{format}</li>
-如果不填，则默认为相对路径：{inputName}.{format}。
- * @method void setOutputPath(string $OutputPath) 设置输出路径，可以为相对路径或者绝对路径。
-若需定义输出路径，路径需以`.{format}`结尾。变量名请参考 [文件名变量说明](https://cloud.tencent.com/document/product/862/37039)。
-相对路径示例：
-<li>文件名_{变量名}.{format}</li>
-<li>文件名.{format}</li>
-绝对路径示例：
-<li>/自定义路径/文件名_{变量名}.{format}</li>
-如果不填，则默认为相对路径：{inputName}.{format}。
- * @method integer getDefinition() 获取图片处理模板唯一标识。
-图片模板功能内测中，如需使用请提交工单申请。
- * @method void setDefinition(integer $Definition) 设置图片处理模板唯一标识。
-图片模板功能内测中，如需使用请提交工单申请。
- * @method string getResourceId() 获取资源ID，需要保证对应资源是开启状态。默认为账号主资源ID。
- * @method void setResourceId(string $ResourceId) 设置资源ID，需要保证对应资源是开启状态。默认为账号主资源ID。
- * @method ImageTaskInput getImageTask() 获取图片处理参数。
- * @method void setImageTask(ImageTaskInput $ImageTask) 设置图片处理参数。
- * @method integer getScheduleId() 获取图片处理编排场景 ID。
-
-- 30000：文字水印擦除
-- 30010：图片扩展
-- 30100：换装场景
- * @method void setScheduleId(integer $ScheduleId) 设置图片处理编排场景 ID。
-
-- 30000：文字水印擦除
-- 30010：图片扩展
-- 30100：换装场景
- * @method AddOnParameter getAddOnParameter() 获取图片处理附加参数。
- * @method void setAddOnParameter(AddOnParameter $AddOnParameter) 设置图片处理附加参数。
- * @method string getStdExtInfo() 获取图片处理拓展参数。
- * @method void setStdExtInfo(string $StdExtInfo) 设置图片处理拓展参数。
+ * @method MediaInputInfo getInputInfo() 获取<p>图片处理的文件输入信息。</p>
+ * @method void setInputInfo(MediaInputInfo $InputInfo) 设置<p>图片处理的文件输入信息。</p>
+ * @method TaskOutputStorage getOutputStorage() 获取<p>图片处理输出文件的目标存储。不填则继承 InputInfo 中的存储位置。</p>
+ * @method void setOutputStorage(TaskOutputStorage $OutputStorage) 设置<p>图片处理输出文件的目标存储。不填则继承 InputInfo 中的存储位置。</p>
+ * @method string getOutputDir() 获取<p>图片处理生成的文件输出的路径。如果不填表示与 InputInfo 中文件所在的目录一致。如果是目录，如<code>/image/201907/</code>，表示继承原文件名输出到该目录。</p>
+ * @method void setOutputDir(string $OutputDir) 设置<p>图片处理生成的文件输出的路径。如果不填表示与 InputInfo 中文件所在的目录一致。如果是目录，如<code>/image/201907/</code>，表示继承原文件名输出到该目录。</p>
+ * @method string getOutputPath() 获取<p>输出路径，可以为相对路径或者绝对路径。<br>若需定义输出路径，路径需以<code>.{format}</code>结尾。变量名请参考 <a href="https://cloud.tencent.com/document/product/862/37039">文件名变量说明</a>。<br>相对路径示例：</p><li>文件名_{变量名}.{format}</li><li>文件名.{format}</li>绝对路径示例：<li>/自定义路径/文件名_{变量名}.{format}</li>如果不填，则默认为相对路径：{inputName}.{format}。
+ * @method void setOutputPath(string $OutputPath) 设置<p>输出路径，可以为相对路径或者绝对路径。<br>若需定义输出路径，路径需以<code>.{format}</code>结尾。变量名请参考 <a href="https://cloud.tencent.com/document/product/862/37039">文件名变量说明</a>。<br>相对路径示例：</p><li>文件名_{变量名}.{format}</li><li>文件名.{format}</li>绝对路径示例：<li>/自定义路径/文件名_{变量名}.{format}</li>如果不填，则默认为相对路径：{inputName}.{format}。
+ * @method integer getDefinition() 获取<p>图片处理模板唯一标识。<br>图片模板功能内测中，如需使用请提交工单申请。</p>
+ * @method void setDefinition(integer $Definition) 设置<p>图片处理模板唯一标识。<br>图片模板功能内测中，如需使用请提交工单申请。</p>
+ * @method string getResourceId() 获取<p>资源ID，需要保证对应资源是开启状态。默认为账号主资源ID。</p>
+ * @method void setResourceId(string $ResourceId) 设置<p>资源ID，需要保证对应资源是开启状态。默认为账号主资源ID。</p>
+ * @method ImageTaskInput getImageTask() 获取<p>图片处理参数。</p>
+ * @method void setImageTask(ImageTaskInput $ImageTask) 设置<p>图片处理参数。</p>
+ * @method integer getScheduleId() 获取<p>图片处理编排场景 ID。</p><ul><li>30000：文字水印擦除</li><li>30010：图片扩展</li><li>30100：换装场景</li><li>30030：印花提取</li><li>30040：图片修复</li></ul>
+ * @method void setScheduleId(integer $ScheduleId) 设置<p>图片处理编排场景 ID。</p><ul><li>30000：文字水印擦除</li><li>30010：图片扩展</li><li>30100：换装场景</li><li>30030：印花提取</li><li>30040：图片修复</li></ul>
+ * @method AddOnParameter getAddOnParameter() 获取<p>图片处理附加参数。</p>
+ * @method void setAddOnParameter(AddOnParameter $AddOnParameter) 设置<p>图片处理附加参数。</p>
+ * @method TaskNotifyConfig getTaskNotifyConfig() 获取<p>任务的事件通知信息，不填代表不获取事件通知。</p><ul><li>当前仅支持 URL 形式回调。</li></ul>
+ * @method void setTaskNotifyConfig(TaskNotifyConfig $TaskNotifyConfig) 设置<p>任务的事件通知信息，不填代表不获取事件通知。</p><ul><li>当前仅支持 URL 形式回调。</li></ul>
+ * @method string getStdExtInfo() 获取<p>图片处理拓展参数。</p>
+ * @method void setStdExtInfo(string $StdExtInfo) 设置<p>图片处理拓展参数。</p>
  */
 class ProcessImageRequest extends AbstractModel
 {
     /**
-     * @var MediaInputInfo 图片处理的文件输入信息。
+     * @var MediaInputInfo <p>图片处理的文件输入信息。</p>
      */
     public $InputInfo;
 
     /**
-     * @var TaskOutputStorage 图片处理输出文件的目标存储。不填则继承 InputInfo 中的存储位置。
+     * @var TaskOutputStorage <p>图片处理输出文件的目标存储。不填则继承 InputInfo 中的存储位置。</p>
      */
     public $OutputStorage;
 
     /**
-     * @var string 图片处理生成的文件输出的路径。如果不填表示与 InputInfo 中文件所在的目录一致。如果是目录，如`/image/201907/`，表示继承原文件名输出到该目录。
+     * @var string <p>图片处理生成的文件输出的路径。如果不填表示与 InputInfo 中文件所在的目录一致。如果是目录，如<code>/image/201907/</code>，表示继承原文件名输出到该目录。</p>
      */
     public $OutputDir;
 
     /**
-     * @var string 输出路径，可以为相对路径或者绝对路径。
-若需定义输出路径，路径需以`.{format}`结尾。变量名请参考 [文件名变量说明](https://cloud.tencent.com/document/product/862/37039)。
-相对路径示例：
-<li>文件名_{变量名}.{format}</li>
-<li>文件名.{format}</li>
-绝对路径示例：
-<li>/自定义路径/文件名_{变量名}.{format}</li>
-如果不填，则默认为相对路径：{inputName}.{format}。
+     * @var string <p>输出路径，可以为相对路径或者绝对路径。<br>若需定义输出路径，路径需以<code>.{format}</code>结尾。变量名请参考 <a href="https://cloud.tencent.com/document/product/862/37039">文件名变量说明</a>。<br>相对路径示例：</p><li>文件名_{变量名}.{format}</li><li>文件名.{format}</li>绝对路径示例：<li>/自定义路径/文件名_{变量名}.{format}</li>如果不填，则默认为相对路径：{inputName}.{format}。
      */
     public $OutputPath;
 
     /**
-     * @var integer 图片处理模板唯一标识。
-图片模板功能内测中，如需使用请提交工单申请。
+     * @var integer <p>图片处理模板唯一标识。<br>图片模板功能内测中，如需使用请提交工单申请。</p>
      */
     public $Definition;
 
     /**
-     * @var string 资源ID，需要保证对应资源是开启状态。默认为账号主资源ID。
+     * @var string <p>资源ID，需要保证对应资源是开启状态。默认为账号主资源ID。</p>
      */
     public $ResourceId;
 
     /**
-     * @var ImageTaskInput 图片处理参数。
+     * @var ImageTaskInput <p>图片处理参数。</p>
      */
     public $ImageTask;
 
     /**
-     * @var integer 图片处理编排场景 ID。
-
-- 30000：文字水印擦除
-- 30010：图片扩展
-- 30100：换装场景
+     * @var integer <p>图片处理编排场景 ID。</p><ul><li>30000：文字水印擦除</li><li>30010：图片扩展</li><li>30100：换装场景</li><li>30030：印花提取</li><li>30040：图片修复</li></ul>
      */
     public $ScheduleId;
 
     /**
-     * @var AddOnParameter 图片处理附加参数。
+     * @var AddOnParameter <p>图片处理附加参数。</p>
      */
     public $AddOnParameter;
 
     /**
-     * @var string 图片处理拓展参数。
+     * @var TaskNotifyConfig <p>任务的事件通知信息，不填代表不获取事件通知。</p><ul><li>当前仅支持 URL 形式回调。</li></ul>
+     */
+    public $TaskNotifyConfig;
+
+    /**
+     * @var string <p>图片处理拓展参数。</p>
      */
     public $StdExtInfo;
 
     /**
-     * @param MediaInputInfo $InputInfo 图片处理的文件输入信息。
-     * @param TaskOutputStorage $OutputStorage 图片处理输出文件的目标存储。不填则继承 InputInfo 中的存储位置。
-     * @param string $OutputDir 图片处理生成的文件输出的路径。如果不填表示与 InputInfo 中文件所在的目录一致。如果是目录，如`/image/201907/`，表示继承原文件名输出到该目录。
-     * @param string $OutputPath 输出路径，可以为相对路径或者绝对路径。
-若需定义输出路径，路径需以`.{format}`结尾。变量名请参考 [文件名变量说明](https://cloud.tencent.com/document/product/862/37039)。
-相对路径示例：
-<li>文件名_{变量名}.{format}</li>
-<li>文件名.{format}</li>
-绝对路径示例：
-<li>/自定义路径/文件名_{变量名}.{format}</li>
-如果不填，则默认为相对路径：{inputName}.{format}。
-     * @param integer $Definition 图片处理模板唯一标识。
-图片模板功能内测中，如需使用请提交工单申请。
-     * @param string $ResourceId 资源ID，需要保证对应资源是开启状态。默认为账号主资源ID。
-     * @param ImageTaskInput $ImageTask 图片处理参数。
-     * @param integer $ScheduleId 图片处理编排场景 ID。
-
-- 30000：文字水印擦除
-- 30010：图片扩展
-- 30100：换装场景
-     * @param AddOnParameter $AddOnParameter 图片处理附加参数。
-     * @param string $StdExtInfo 图片处理拓展参数。
+     * @param MediaInputInfo $InputInfo <p>图片处理的文件输入信息。</p>
+     * @param TaskOutputStorage $OutputStorage <p>图片处理输出文件的目标存储。不填则继承 InputInfo 中的存储位置。</p>
+     * @param string $OutputDir <p>图片处理生成的文件输出的路径。如果不填表示与 InputInfo 中文件所在的目录一致。如果是目录，如<code>/image/201907/</code>，表示继承原文件名输出到该目录。</p>
+     * @param string $OutputPath <p>输出路径，可以为相对路径或者绝对路径。<br>若需定义输出路径，路径需以<code>.{format}</code>结尾。变量名请参考 <a href="https://cloud.tencent.com/document/product/862/37039">文件名变量说明</a>。<br>相对路径示例：</p><li>文件名_{变量名}.{format}</li><li>文件名.{format}</li>绝对路径示例：<li>/自定义路径/文件名_{变量名}.{format}</li>如果不填，则默认为相对路径：{inputName}.{format}。
+     * @param integer $Definition <p>图片处理模板唯一标识。<br>图片模板功能内测中，如需使用请提交工单申请。</p>
+     * @param string $ResourceId <p>资源ID，需要保证对应资源是开启状态。默认为账号主资源ID。</p>
+     * @param ImageTaskInput $ImageTask <p>图片处理参数。</p>
+     * @param integer $ScheduleId <p>图片处理编排场景 ID。</p><ul><li>30000：文字水印擦除</li><li>30010：图片扩展</li><li>30100：换装场景</li><li>30030：印花提取</li><li>30040：图片修复</li></ul>
+     * @param AddOnParameter $AddOnParameter <p>图片处理附加参数。</p>
+     * @param TaskNotifyConfig $TaskNotifyConfig <p>任务的事件通知信息，不填代表不获取事件通知。</p><ul><li>当前仅支持 URL 形式回调。</li></ul>
+     * @param string $StdExtInfo <p>图片处理拓展参数。</p>
      */
     function __construct()
     {
@@ -204,6 +164,11 @@ class ProcessImageRequest extends AbstractModel
         if (array_key_exists("AddOnParameter",$param) and $param["AddOnParameter"] !== null) {
             $this->AddOnParameter = new AddOnParameter();
             $this->AddOnParameter->deserialize($param["AddOnParameter"]);
+        }
+
+        if (array_key_exists("TaskNotifyConfig",$param) and $param["TaskNotifyConfig"] !== null) {
+            $this->TaskNotifyConfig = new TaskNotifyConfig();
+            $this->TaskNotifyConfig->deserialize($param["TaskNotifyConfig"]);
         }
 
         if (array_key_exists("StdExtInfo",$param) and $param["StdExtInfo"] !== null) {

@@ -20,42 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 工蜂 Webhook 来源配置。
  *
- * @method array getEventList() 获取监听的工蜂事件标识，原值传递，1 至 20 个，如 push、merge_request。
- * @method void setEventList(array $EventList) 设置监听的工蜂事件标识，原值传递，1 至 20 个，如 push、merge_request。
- * @method string getProjectId() 获取工蜂项目 ID 或项目路径，不能为空。
- * @method void setProjectId(string $ProjectId) 设置工蜂项目 ID 或项目路径，不能为空。
- * @method array getBranchRuleList() 获取分支规则列表，最多 20 个；空表示全部分支。
- * @method void setBranchRuleList(array $BranchRuleList) 设置分支规则列表，最多 20 个；空表示全部分支。
- * @method array getMRActionList() 获取合并请求动作标识，最多 20 个；监听 merge_request 时必填，如 open、merge。
- * @method void setMRActionList(array $MRActionList) 设置合并请求动作标识，最多 20 个；监听 merge_request 时必填，如 open、merge。
+ * @method array getEventList() 获取<p>监听的工蜂事件标识，原值传递，1 至 20 个，如 push、merge_request。</p>
+ * @method void setEventList(array $EventList) 设置<p>监听的工蜂事件标识，原值传递，1 至 20 个，如 push、merge_request。</p>
+ * @method string getProjectId() 获取<p>工蜂项目 ID 或项目路径，不能为空。</p>
+ * @method void setProjectId(string $ProjectId) 设置<p>工蜂项目 ID 或项目路径，不能为空。</p>
+ * @method array getBranchRuleList() 获取<p>分支规则列表，最多 20 个；空表示全部分支。</p>
+ * @method void setBranchRuleList(array $BranchRuleList) 设置<p>分支规则列表，最多 20 个；空表示全部分支。</p>
+ * @method array getMRActionList() 获取<p>合并请求动作标识，最多 20 个；监听 merge_request 时必填，如 open、merge。</p>
+ * @method void setMRActionList(array $MRActionList) 设置<p>合并请求动作标识，最多 20 个；监听 merge_request 时必填，如 open、merge。</p>
+ * @method string getProjectName() 获取<p>项目名称</p>
+ * @method void setProjectName(string $ProjectName) 设置<p>项目名称</p>
  */
 class AppTriggerGongfengWebhookConfig extends AbstractModel
 {
     /**
-     * @var array 监听的工蜂事件标识，原值传递，1 至 20 个，如 push、merge_request。
+     * @var array <p>监听的工蜂事件标识，原值传递，1 至 20 个，如 push、merge_request。</p>
      */
     public $EventList;
 
     /**
-     * @var string 工蜂项目 ID 或项目路径，不能为空。
+     * @var string <p>工蜂项目 ID 或项目路径，不能为空。</p>
      */
     public $ProjectId;
 
     /**
-     * @var array 分支规则列表，最多 20 个；空表示全部分支。
+     * @var array <p>分支规则列表，最多 20 个；空表示全部分支。</p>
      */
     public $BranchRuleList;
 
     /**
-     * @var array 合并请求动作标识，最多 20 个；监听 merge_request 时必填，如 open、merge。
+     * @var array <p>合并请求动作标识，最多 20 个；监听 merge_request 时必填，如 open、merge。</p>
      */
     public $MRActionList;
 
     /**
-     * @param array $EventList 监听的工蜂事件标识，原值传递，1 至 20 个，如 push、merge_request。
-     * @param string $ProjectId 工蜂项目 ID 或项目路径，不能为空。
-     * @param array $BranchRuleList 分支规则列表，最多 20 个；空表示全部分支。
-     * @param array $MRActionList 合并请求动作标识，最多 20 个；监听 merge_request 时必填，如 open、merge。
+     * @var string <p>项目名称</p>
+     */
+    public $ProjectName;
+
+    /**
+     * @param array $EventList <p>监听的工蜂事件标识，原值传递，1 至 20 个，如 push、merge_request。</p>
+     * @param string $ProjectId <p>工蜂项目 ID 或项目路径，不能为空。</p>
+     * @param array $BranchRuleList <p>分支规则列表，最多 20 个；空表示全部分支。</p>
+     * @param array $MRActionList <p>合并请求动作标识，最多 20 个；监听 merge_request 时必填，如 open、merge。</p>
+     * @param string $ProjectName <p>项目名称</p>
      */
     function __construct()
     {
@@ -84,6 +92,10 @@ class AppTriggerGongfengWebhookConfig extends AbstractModel
 
         if (array_key_exists("MRActionList",$param) and $param["MRActionList"] !== null) {
             $this->MRActionList = $param["MRActionList"];
+        }
+
+        if (array_key_exists("ProjectName",$param) and $param["ProjectName"] !== null) {
+            $this->ProjectName = $param["ProjectName"];
         }
     }
 }

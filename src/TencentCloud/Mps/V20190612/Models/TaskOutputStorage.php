@@ -20,65 +20,53 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 媒体处理输出对象信息。
  *
- * @method string getType() 获取媒体处理输出对象存储位置的类型，支持：
-<li>COS：COS存储</li>
-<li>AWS-S3：AWS 存储，只适用于AWS任务，且要求同区域</li>
-<li> VOD：点播专业版 </li>
- * @method void setType(string $Type) 设置媒体处理输出对象存储位置的类型，支持：
-<li>COS：COS存储</li>
-<li>AWS-S3：AWS 存储，只适用于AWS任务，且要求同区域</li>
-<li> VOD：点播专业版 </li>
- * @method CosOutputStorage getCosOutputStorage() 获取当 Type 为 COS 时有效，则该项为必填，表示媒体处理 COS 输出位置。
+ * @method string getType() 获取<p>媒体处理输出对象存储位置的类型，支持：</p><li>COS：COS存储</li><li>AWS-S3：AWS 存储，只适用于AWS任务，且要求同区域</li><li> VOD：点播专业版 </li>
+ * @method void setType(string $Type) 设置<p>媒体处理输出对象存储位置的类型，支持：</p><li>COS：COS存储</li><li>AWS-S3：AWS 存储，只适用于AWS任务，且要求同区域</li><li> VOD：点播专业版 </li>
+ * @method CosOutputStorage getCosOutputStorage() 获取<p>当 Type 为 COS 时有效，则该项为必填，表示媒体处理 COS 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setCosOutputStorage(CosOutputStorage $CosOutputStorage) 设置当 Type 为 COS 时有效，则该项为必填，表示媒体处理 COS 输出位置。
+ * @method void setCosOutputStorage(CosOutputStorage $CosOutputStorage) 设置<p>当 Type 为 COS 时有效，则该项为必填，表示媒体处理 COS 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method S3OutputStorage getS3OutputStorage() 获取当 Type 为 AWS-S3 时有效，则该项为必填，表示媒体处理 AWS S3 输出位置。
+ * @method S3OutputStorage getS3OutputStorage() 获取<p>当 Type 为 AWS-S3 时有效，则该项为必填，表示媒体处理 AWS S3 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setS3OutputStorage(S3OutputStorage $S3OutputStorage) 设置当 Type 为 AWS-S3 时有效，则该项为必填，表示媒体处理 AWS S3 输出位置。
+ * @method void setS3OutputStorage(S3OutputStorage $S3OutputStorage) 设置<p>当 Type 为 AWS-S3 时有效，则该项为必填，表示媒体处理 AWS S3 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method VODOutputStorage getVODOutputStorage() 获取当 Type 为 VOD 时有效，则该项为必填，表示媒体处理 点播专业版 输出位置。
+ * @method VODOutputStorage getVODOutputStorage() 获取<p>当 Type 为 VOD 时有效，则该项为必填，表示媒体处理 点播专业版 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setVODOutputStorage(VODOutputStorage $VODOutputStorage) 设置当 Type 为 VOD 时有效，则该项为必填，表示媒体处理 点播专业版 输出位置。
+ * @method void setVODOutputStorage(VODOutputStorage $VODOutputStorage) 设置<p>当 Type 为 VOD 时有效，则该项为必填，表示媒体处理 点播专业版 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class TaskOutputStorage extends AbstractModel
 {
     /**
-     * @var string 媒体处理输出对象存储位置的类型，支持：
-<li>COS：COS存储</li>
-<li>AWS-S3：AWS 存储，只适用于AWS任务，且要求同区域</li>
-<li> VOD：点播专业版 </li>
+     * @var string <p>媒体处理输出对象存储位置的类型，支持：</p><li>COS：COS存储</li><li>AWS-S3：AWS 存储，只适用于AWS任务，且要求同区域</li><li> VOD：点播专业版 </li>
      */
     public $Type;
 
     /**
-     * @var CosOutputStorage 当 Type 为 COS 时有效，则该项为必填，表示媒体处理 COS 输出位置。
+     * @var CosOutputStorage <p>当 Type 为 COS 时有效，则该项为必填，表示媒体处理 COS 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $CosOutputStorage;
 
     /**
-     * @var S3OutputStorage 当 Type 为 AWS-S3 时有效，则该项为必填，表示媒体处理 AWS S3 输出位置。
+     * @var S3OutputStorage <p>当 Type 为 AWS-S3 时有效，则该项为必填，表示媒体处理 AWS S3 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $S3OutputStorage;
 
     /**
-     * @var VODOutputStorage 当 Type 为 VOD 时有效，则该项为必填，表示媒体处理 点播专业版 输出位置。
+     * @var VODOutputStorage <p>当 Type 为 VOD 时有效，则该项为必填，表示媒体处理 点播专业版 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $VODOutputStorage;
 
     /**
-     * @param string $Type 媒体处理输出对象存储位置的类型，支持：
-<li>COS：COS存储</li>
-<li>AWS-S3：AWS 存储，只适用于AWS任务，且要求同区域</li>
-<li> VOD：点播专业版 </li>
-     * @param CosOutputStorage $CosOutputStorage 当 Type 为 COS 时有效，则该项为必填，表示媒体处理 COS 输出位置。
+     * @param string $Type <p>媒体处理输出对象存储位置的类型，支持：</p><li>COS：COS存储</li><li>AWS-S3：AWS 存储，只适用于AWS任务，且要求同区域</li><li> VOD：点播专业版 </li>
+     * @param CosOutputStorage $CosOutputStorage <p>当 Type 为 COS 时有效，则该项为必填，表示媒体处理 COS 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param S3OutputStorage $S3OutputStorage 当 Type 为 AWS-S3 时有效，则该项为必填，表示媒体处理 AWS S3 输出位置。
+     * @param S3OutputStorage $S3OutputStorage <p>当 Type 为 AWS-S3 时有效，则该项为必填，表示媒体处理 AWS S3 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param VODOutputStorage $VODOutputStorage 当 Type 为 VOD 时有效，则该项为必填，表示媒体处理 点播专业版 输出位置。
+     * @param VODOutputStorage $VODOutputStorage <p>当 Type 为 VOD 时有效，则该项为必填，表示媒体处理 点播专业版 输出位置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()

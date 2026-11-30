@@ -58,8 +58,6 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDnsCache(string $DnsCache) 设置<p>是否开启Dns缓存能力。只支持EVENT函数。</p><p>默认值：FALSE</p>
  * @method string getIgnoreSysLog() 获取<p>忽略系统日志上报</p>
  * @method void setIgnoreSysLog(string $IgnoreSysLog) 设置<p>忽略系统日志上报</p>
- * @method array getEipConfig() 获取<p>固定IP配置</p>
- * @method void setEipConfig(array $EipConfig) 设置<p>固定IP配置</p>
  */
 class UpdateFunctionConfigurationRequest extends AbstractModel
 {
@@ -159,11 +157,6 @@ class UpdateFunctionConfigurationRequest extends AbstractModel
     public $IgnoreSysLog;
 
     /**
-     * @var array <p>固定IP配置</p>
-     */
-    public $EipConfig;
-
-    /**
      * @param string $EnvId <p>环境ID</p>
      * @param string $FunctionName <p>要修改的函数名称</p>
      * @param string $Description <p>函数描述。最大支持 1000 个英文字母、数字、空格、逗号和英文句号，支持中文</p>
@@ -183,7 +176,6 @@ class UpdateFunctionConfigurationRequest extends AbstractModel
      * @param integer $InitTimeout <p>函数初始化执行超时时间</p>
      * @param string $DnsCache <p>是否开启Dns缓存能力。只支持EVENT函数。</p><p>默认值：FALSE</p>
      * @param string $IgnoreSysLog <p>忽略系统日志上报</p>
-     * @param array $EipConfig <p>固定IP配置</p>
      */
     function __construct()
     {
@@ -280,15 +272,6 @@ class UpdateFunctionConfigurationRequest extends AbstractModel
 
         if (array_key_exists("IgnoreSysLog",$param) and $param["IgnoreSysLog"] !== null) {
             $this->IgnoreSysLog = $param["IgnoreSysLog"];
-        }
-
-        if (array_key_exists("EipConfig",$param) and $param["EipConfig"] !== null) {
-            $this->EipConfig = [];
-            foreach ($param["EipConfig"] as $key => $value){
-                $obj = new FunctionEipConfigFixed();
-                $obj->deserialize($value);
-                array_push($this->EipConfig, $obj);
-            }
         }
     }
 }

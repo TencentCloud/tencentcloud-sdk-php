@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateAsrHotwords返回参数结构体
  *
- * @method string getHotwordsId() 获取热词库 id
- * @method void setHotwordsId(string $HotwordsId) 设置热词库 id
+ * @method string getHotwordsId() 获取<p>热词库 id</p>
+ * @method void setHotwordsId(string $HotwordsId) 设置<p>热词库 id</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class CreateAsrHotwordsResponse extends AbstractModel
 {
     /**
-     * @var string 热词库 id
+     * @var string <p>热词库 id</p>
      */
     public $HotwordsId;
 
@@ -38,7 +38,7 @@ class CreateAsrHotwordsResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $HotwordsId 热词库 id
+     * @param string $HotwordsId <p>热词库 id</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

@@ -20,85 +20,77 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 编排任务信息
  *
- * @method string getTaskId() 获取编排任务 ID。
- * @method void setTaskId(string $TaskId) 设置编排任务 ID。
- * @method string getStatus() 获取任务流状态，取值：
-<li>PROCESSING：处理中；</li>
-<li>FINISH：已完成。</li>
- * @method void setStatus(string $Status) 设置任务流状态，取值：
-<li>PROCESSING：处理中；</li>
-<li>FINISH：已完成。</li>
- * @method integer getErrCode() 获取源异常时返回非0错误码，返回0 时请使用各个具体任务的 ErrCode。
- * @method void setErrCode(integer $ErrCode) 设置源异常时返回非0错误码，返回0 时请使用各个具体任务的 ErrCode。
- * @method string getMessage() 获取源异常时返回对应异常Message，否则请使用各个具体任务的 Message。
- * @method void setMessage(string $Message) 设置源异常时返回对应异常Message，否则请使用各个具体任务的 Message。
- * @method MediaInputInfo getInputInfo() 获取媒体处理的目标文件信息。
+ * @method string getTaskId() 获取<p>编排任务 ID。</p>
+ * @method void setTaskId(string $TaskId) 设置<p>编排任务 ID。</p>
+ * @method string getStatus() 获取<p>任务流状态，取值：</p><li>PROCESSING：处理中；</li><li>FINISH：已完成。</li>
+ * @method void setStatus(string $Status) 设置<p>任务流状态，取值：</p><li>PROCESSING：处理中；</li><li>FINISH：已完成。</li>
+ * @method integer getErrCode() 获取<p>源异常时返回非0错误码，返回0 时请使用各个具体任务的 ErrCode。</p>
+ * @method void setErrCode(integer $ErrCode) 设置<p>源异常时返回非0错误码，返回0 时请使用各个具体任务的 ErrCode。</p>
+ * @method string getMessage() 获取<p>源异常时返回对应异常Message，否则请使用各个具体任务的 Message。</p>
+ * @method void setMessage(string $Message) 设置<p>源异常时返回对应异常Message，否则请使用各个具体任务的 Message。</p>
+ * @method MediaInputInfo getInputInfo() 获取<p>媒体处理的目标文件信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setInputInfo(MediaInputInfo $InputInfo) 设置媒体处理的目标文件信息。
+ * @method void setInputInfo(MediaInputInfo $InputInfo) 设置<p>媒体处理的目标文件信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method MediaMetaData getMetaData() 获取原始视频的元信息。
+ * @method MediaMetaData getMetaData() 获取<p>原始视频的元信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setMetaData(MediaMetaData $MetaData) 设置原始视频的元信息。
+ * @method void setMetaData(MediaMetaData $MetaData) 设置<p>原始视频的元信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method array getActivityResultSet() 获取编排任务输出。
+ * @method array getActivityResultSet() 获取<p>编排任务输出。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setActivityResultSet(array $ActivityResultSet) 设置编排任务输出。
+ * @method void setActivityResultSet(array $ActivityResultSet) 设置<p>编排任务输出。</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class ScheduleTask extends AbstractModel
 {
     /**
-     * @var string 编排任务 ID。
+     * @var string <p>编排任务 ID。</p>
      */
     public $TaskId;
 
     /**
-     * @var string 任务流状态，取值：
-<li>PROCESSING：处理中；</li>
-<li>FINISH：已完成。</li>
+     * @var string <p>任务流状态，取值：</p><li>PROCESSING：处理中；</li><li>FINISH：已完成。</li>
      */
     public $Status;
 
     /**
-     * @var integer 源异常时返回非0错误码，返回0 时请使用各个具体任务的 ErrCode。
+     * @var integer <p>源异常时返回非0错误码，返回0 时请使用各个具体任务的 ErrCode。</p>
      */
     public $ErrCode;
 
     /**
-     * @var string 源异常时返回对应异常Message，否则请使用各个具体任务的 Message。
+     * @var string <p>源异常时返回对应异常Message，否则请使用各个具体任务的 Message。</p>
      */
     public $Message;
 
     /**
-     * @var MediaInputInfo 媒体处理的目标文件信息。
+     * @var MediaInputInfo <p>媒体处理的目标文件信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $InputInfo;
 
     /**
-     * @var MediaMetaData 原始视频的元信息。
+     * @var MediaMetaData <p>原始视频的元信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $MetaData;
 
     /**
-     * @var array 编排任务输出。
+     * @var array <p>编排任务输出。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ActivityResultSet;
 
     /**
-     * @param string $TaskId 编排任务 ID。
-     * @param string $Status 任务流状态，取值：
-<li>PROCESSING：处理中；</li>
-<li>FINISH：已完成。</li>
-     * @param integer $ErrCode 源异常时返回非0错误码，返回0 时请使用各个具体任务的 ErrCode。
-     * @param string $Message 源异常时返回对应异常Message，否则请使用各个具体任务的 Message。
-     * @param MediaInputInfo $InputInfo 媒体处理的目标文件信息。
+     * @param string $TaskId <p>编排任务 ID。</p>
+     * @param string $Status <p>任务流状态，取值：</p><li>PROCESSING：处理中；</li><li>FINISH：已完成。</li>
+     * @param integer $ErrCode <p>源异常时返回非0错误码，返回0 时请使用各个具体任务的 ErrCode。</p>
+     * @param string $Message <p>源异常时返回对应异常Message，否则请使用各个具体任务的 Message。</p>
+     * @param MediaInputInfo $InputInfo <p>媒体处理的目标文件信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param MediaMetaData $MetaData 原始视频的元信息。
+     * @param MediaMetaData $MetaData <p>原始视频的元信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param array $ActivityResultSet 编排任务输出。
+     * @param array $ActivityResultSet <p>编排任务输出。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()

@@ -20,26 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * TAPD Webhook 来源配置。
  *
- * @method array getEventList() 获取监听的 TAPD 事件标识，原值传递，1 至 20 个，如 story::create、bug::update。
- * @method void setEventList(array $EventList) 设置监听的 TAPD 事件标识，原值传递，1 至 20 个，如 story::create、bug::update。
- * @method string getProjectId() 获取TAPD 项目 ID，不能为空。
- * @method void setProjectId(string $ProjectId) 设置TAPD 项目 ID，不能为空。
+ * @method array getEventList() 获取<p>监听的 TAPD 事件标识，原值传递，1 至 20 个，如 story::create、bug::update。</p>
+ * @method void setEventList(array $EventList) 设置<p>监听的 TAPD 事件标识，原值传递，1 至 20 个，如 story::create、bug::update。</p>
+ * @method string getProjectId() 获取<p>TAPD 项目 ID，不能为空。</p>
+ * @method void setProjectId(string $ProjectId) 设置<p>TAPD 项目 ID，不能为空。</p>
+ * @method string getProjectName() 获取<p>项目名称</p>
+ * @method void setProjectName(string $ProjectName) 设置<p>项目名称</p>
  */
 class AppTriggerTAPDWebhookConfig extends AbstractModel
 {
     /**
-     * @var array 监听的 TAPD 事件标识，原值传递，1 至 20 个，如 story::create、bug::update。
+     * @var array <p>监听的 TAPD 事件标识，原值传递，1 至 20 个，如 story::create、bug::update。</p>
      */
     public $EventList;
 
     /**
-     * @var string TAPD 项目 ID，不能为空。
+     * @var string <p>TAPD 项目 ID，不能为空。</p>
      */
     public $ProjectId;
 
     /**
-     * @param array $EventList 监听的 TAPD 事件标识，原值传递，1 至 20 个，如 story::create、bug::update。
-     * @param string $ProjectId TAPD 项目 ID，不能为空。
+     * @var string <p>项目名称</p>
+     */
+    public $ProjectName;
+
+    /**
+     * @param array $EventList <p>监听的 TAPD 事件标识，原值传递，1 至 20 个，如 story::create、bug::update。</p>
+     * @param string $ProjectId <p>TAPD 项目 ID，不能为空。</p>
+     * @param string $ProjectName <p>项目名称</p>
      */
     function __construct()
     {
@@ -60,6 +68,10 @@ class AppTriggerTAPDWebhookConfig extends AbstractModel
 
         if (array_key_exists("ProjectId",$param) and $param["ProjectId"] !== null) {
             $this->ProjectId = $param["ProjectId"];
+        }
+
+        if (array_key_exists("ProjectName",$param) and $param["ProjectName"] !== null) {
+            $this->ProjectName = $param["ProjectName"];
         }
     }
 }

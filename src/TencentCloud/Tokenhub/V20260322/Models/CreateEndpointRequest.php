@@ -24,6 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setEndpointName(string $EndpointName) 设置<p>服务名称。最大 64 字符。</p>
  * @method string getModelId() 获取<p>模型 ID。可通过 DescribeModelList 接口获取。</p>
  * @method void setModelId(string $ModelId) 设置<p>模型 ID。可通过 DescribeModelList 接口获取。</p>
+ * @method string getServiceType() 获取<p>服务类型。取值：TEXT_GENERATION（文本生成）、IMAGE_GENERATION（图片生成）、VIDEO_GENERATION（视频生成）。</p>
+ * @method void setServiceType(string $ServiceType) 设置<p>服务类型。取值：TEXT_GENERATION（文本生成）、IMAGE_GENERATION（图片生成）、VIDEO_GENERATION（视频生成）。</p>
  * @method string getChargeType() 获取<p>计费方式。取值：FREE（免费体验）、TOKEN（按 Token 计费）、TPM（TPM 保障）、COMPUTE_UNIT（按算力单元计费）。</p>
  * @method void setChargeType(string $ChargeType) 设置<p>计费方式。取值：FREE（免费体验）、TOKEN（按 Token 计费）、TPM（TPM 保障）、COMPUTE_UNIT（按算力单元计费）。</p>
  * @method integer getRPM() 获取<p>RPM（每分钟请求数）限流上限。可选。必须大于 0，且不能超过用户在该模型上的 RPM 上限。不传则使用默认值（60）。</p>
@@ -46,6 +48,11 @@ class CreateEndpointRequest extends AbstractModel
      * @var string <p>模型 ID。可通过 DescribeModelList 接口获取。</p>
      */
     public $ModelId;
+
+    /**
+     * @var string <p>服务类型。取值：TEXT_GENERATION（文本生成）、IMAGE_GENERATION（图片生成）、VIDEO_GENERATION（视频生成）。</p>
+     */
+    public $ServiceType;
 
     /**
      * @var string <p>计费方式。取值：FREE（免费体验）、TOKEN（按 Token 计费）、TPM（TPM 保障）、COMPUTE_UNIT（按算力单元计费）。</p>
@@ -75,6 +82,7 @@ class CreateEndpointRequest extends AbstractModel
     /**
      * @param string $EndpointName <p>服务名称。最大 64 字符。</p>
      * @param string $ModelId <p>模型 ID。可通过 DescribeModelList 接口获取。</p>
+     * @param string $ServiceType <p>服务类型。取值：TEXT_GENERATION（文本生成）、IMAGE_GENERATION（图片生成）、VIDEO_GENERATION（视频生成）。</p>
      * @param string $ChargeType <p>计费方式。取值：FREE（免费体验）、TOKEN（按 Token 计费）、TPM（TPM 保障）、COMPUTE_UNIT（按算力单元计费）。</p>
      * @param integer $RPM <p>RPM（每分钟请求数）限流上限。可选。必须大于 0，且不能超过用户在该模型上的 RPM 上限。不传则使用默认值（60）。</p>
      * @param integer $TPM <p>TPM（每分钟 Token 数）限流上限，单位为 tokens/min。可选。必须大于 0，且不能超过用户在该模型上的 TPM 上限。设置后会同时作用于输入 TPM 和输出 TPM。不传则使用默认值（0 表示不限流）。</p>
@@ -100,6 +108,10 @@ class CreateEndpointRequest extends AbstractModel
 
         if (array_key_exists("ModelId",$param) and $param["ModelId"] !== null) {
             $this->ModelId = $param["ModelId"];
+        }
+
+        if (array_key_exists("ServiceType",$param) and $param["ServiceType"] !== null) {
+            $this->ServiceType = $param["ServiceType"];
         }
 
         if (array_key_exists("ChargeType",$param) and $param["ChargeType"] !== null) {

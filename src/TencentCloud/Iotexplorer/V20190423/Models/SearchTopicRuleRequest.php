@@ -20,18 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * SearchTopicRule请求参数结构体
  *
- * @method string getRuleName() 获取规则名
- * @method void setRuleName(string $RuleName) 设置规则名
+ * @method string getRuleName() 获取<p>规则名</p>
+ * @method void setRuleName(string $RuleName) 设置<p>规则名</p>
+ * @method string getInstanceId() 获取<p>实例id</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>实例id</p>
  */
 class SearchTopicRuleRequest extends AbstractModel
 {
     /**
-     * @var string 规则名
+     * @var string <p>规则名</p>
      */
     public $RuleName;
 
     /**
-     * @param string $RuleName 规则名
+     * @var string <p>实例id</p>
+     */
+    public $InstanceId;
+
+    /**
+     * @param string $RuleName <p>规则名</p>
+     * @param string $InstanceId <p>实例id</p>
      */
     function __construct()
     {
@@ -48,6 +56,10 @@ class SearchTopicRuleRequest extends AbstractModel
         }
         if (array_key_exists("RuleName",$param) and $param["RuleName"] !== null) {
             $this->RuleName = $param["RuleName"];
+        }
+
+        if (array_key_exists("InstanceId",$param) and $param["InstanceId"] !== null) {
+            $this->InstanceId = $param["InstanceId"];
         }
     }
 }

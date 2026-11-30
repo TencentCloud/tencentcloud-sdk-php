@@ -60,6 +60,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setNamespace(string $Namespace) 设置<p>Coding 命名空间。Provider 为 Coding 时使用</p>
  * @method integer getCodingProjectId() 获取<p>Coding 项目 ID。Provider 为 Coding 时使用</p>
  * @method void setCodingProjectId(integer $CodingProjectId) 设置<p>Coding 项目 ID。Provider 为 Coding 时使用</p>
+ * @method string getBuildMachine() 获取<p>构建规格</p><p>枚举值：</p><ul><li>standard： 4C6G，默认档，所有套餐可用</li><li>enhanced： 8C14G，专业版及以上可用；低配套餐声明时按 standard 处理并提示升级</li></ul>
+ * @method void setBuildMachine(string $BuildMachine) 设置<p>构建规格</p><p>枚举值：</p><ul><li>standard： 4C6G，默认档，所有套餐可用</li><li>enhanced： 8C14G，专业版及以上可用；低配套餐声明时按 standard 处理并提示升级</li></ul>
  */
 class CreateProjectRequest extends AbstractModel
 {
@@ -164,6 +166,11 @@ class CreateProjectRequest extends AbstractModel
     public $CodingProjectId;
 
     /**
+     * @var string <p>构建规格</p><p>枚举值：</p><ul><li>standard： 4C6G，默认档，所有套餐可用</li><li>enhanced： 8C14G，专业版及以上可用；低配套餐声明时按 standard 处理并提示升级</li></ul>
+     */
+    public $BuildMachine;
+
+    /**
      * @param string $ZoneId <p>Makers 站点 ID</p>
      * @param string $Name <p>项目名称</p>
      * @param string $Channel <p>创建来源。Template、Custom、CLI、Guest</p>
@@ -184,6 +191,7 @@ class CreateProjectRequest extends AbstractModel
      * @param array $EnvVars <p>初始环境变量</p>
      * @param string $Namespace <p>Coding 命名空间。Provider 为 Coding 时使用</p>
      * @param integer $CodingProjectId <p>Coding 项目 ID。Provider 为 Coding 时使用</p>
+     * @param string $BuildMachine <p>构建规格</p><p>枚举值：</p><ul><li>standard： 4C6G，默认档，所有套餐可用</li><li>enhanced： 8C14G，专业版及以上可用；低配套餐声明时按 standard 处理并提示升级</li></ul>
      */
     function __construct()
     {
@@ -281,6 +289,10 @@ class CreateProjectRequest extends AbstractModel
 
         if (array_key_exists("CodingProjectId",$param) and $param["CodingProjectId"] !== null) {
             $this->CodingProjectId = $param["CodingProjectId"];
+        }
+
+        if (array_key_exists("BuildMachine",$param) and $param["BuildMachine"] !== null) {
+            $this->BuildMachine = $param["BuildMachine"];
         }
     }
 }

@@ -42,6 +42,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setShowSql(integer $ShowSql) 设置<p>是否展示sql（0-不展示，1-展示），默认1</p>
  * @method string getAvatar() 获取<p>用户头像（只接受cos白名单cos.wedata3.hos以及随机头像CDN：cloudcache.tencent-cloud.com/qcloud/ui/static/We_Data/*.png）</p>
  * @method void setAvatar(string $Avatar) 设置<p>用户头像（只接受cos白名单cos.wedata3.hos以及随机头像CDN：cloudcache.tencent-cloud.com/qcloud/ui/static/We_Data/*.png）</p>
+ * @method string getReportStyle() 获取<p>分析报告偏好（可选）：TRACEABLE=分析溯源，PRESENTATION=汇报与分享；未传表示不修改。</p>
+ * @method void setReportStyle(string $ReportStyle) 设置<p>分析报告偏好（可选）：TRACEABLE=分析溯源，PRESENTATION=汇报与分享；未传表示不修改。</p>
  */
 class UpdateAnalysisSpaceRequest extends AbstractModel
 {
@@ -101,6 +103,11 @@ class UpdateAnalysisSpaceRequest extends AbstractModel
     public $Avatar;
 
     /**
+     * @var string <p>分析报告偏好（可选）：TRACEABLE=分析溯源，PRESENTATION=汇报与分享；未传表示不修改。</p>
+     */
+    public $ReportStyle;
+
+    /**
      * @param string $AnalysisSpaceId <p>分析空间唯一标识。可通过 CreateAnalysisSpace 的返回值、ListAnalysisSpaces 列表项或 GetAnalysisSpace 返回值获取。</p>
      * @param string $WorkspaceId <p>工作空间 ID。可从当前 DataBuddy 工作空间上下文获取。</p>
      * @param array $ExampleQuestions <p>示例问题列表（必填，采用全量覆盖语义）。调用方必须完整回传当前列表；传空数组 [] 表示清空。最多 20 条，单条长度不超过 500 字符。</p>
@@ -112,6 +119,7 @@ class UpdateAnalysisSpaceRequest extends AbstractModel
      * @param string $WelcomeMessage <p>嵌出页首页欢迎语（可选；华莱士嵌出界面优化需求）。proto3 optional PATCH 三态（语义同 HomepageImage）；建议 ≤ 30 字。</p>
      * @param integer $ShowSql <p>是否展示sql（0-不展示，1-展示），默认1</p>
      * @param string $Avatar <p>用户头像（只接受cos白名单cos.wedata3.hos以及随机头像CDN：cloudcache.tencent-cloud.com/qcloud/ui/static/We_Data/*.png）</p>
+     * @param string $ReportStyle <p>分析报告偏好（可选）：TRACEABLE=分析溯源，PRESENTATION=汇报与分享；未传表示不修改。</p>
      */
     function __construct()
     {
@@ -168,6 +176,10 @@ class UpdateAnalysisSpaceRequest extends AbstractModel
 
         if (array_key_exists("Avatar",$param) and $param["Avatar"] !== null) {
             $this->Avatar = $param["Avatar"];
+        }
+
+        if (array_key_exists("ReportStyle",$param) and $param["ReportStyle"] !== null) {
+            $this->ReportStyle = $param["ReportStyle"];
         }
     }
 }

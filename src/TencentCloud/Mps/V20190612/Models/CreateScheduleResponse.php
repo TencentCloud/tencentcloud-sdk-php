@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateSchedule返回参数结构体
  *
- * @method integer getScheduleId() 获取编排 ID。
- * @method void setScheduleId(integer $ScheduleId) 设置编排 ID。
+ * @method integer getScheduleId() 获取<p>编排 ID。</p>
+ * @method void setScheduleId(integer $ScheduleId) 设置<p>编排 ID。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class CreateScheduleResponse extends AbstractModel
 {
     /**
-     * @var integer 编排 ID。
+     * @var integer <p>编排 ID。</p>
      */
     public $ScheduleId;
 
@@ -38,7 +38,7 @@ class CreateScheduleResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $ScheduleId 编排 ID。
+     * @param integer $ScheduleId <p>编排 ID。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

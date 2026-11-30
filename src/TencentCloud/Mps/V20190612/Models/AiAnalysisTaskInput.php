@@ -20,49 +20,29 @@ use TencentCloud\Common\AbstractModel;
 /**
  * AI 视频智能分析输入参数类型
  *
- * @method integer getDefinition() 获取视频内容分析模板 ID。
- * @method void setDefinition(integer $Definition) 设置视频内容分析模板 ID。
- * @method string getExtendedParameter() 获取扩展参数，其值为序列化的 json字符串。
-注意：此参数为定制需求参数，参考如下：
-[智能檫除](https://cloud.tencent.com/document/product/862/101530)
-[智能拆条](https://cloud.tencent.com/document/product/862/112098)
-[高光集锦](https://cloud.tencent.com/document/product/862/107280)
-[智能横转竖](https://cloud.tencent.com/document/product/862/112112)
+ * @method integer getDefinition() 获取<p>视频内容分析模板 ID。</p>
+ * @method void setDefinition(integer $Definition) 设置<p>视频内容分析模板 ID。</p>
+ * @method string getExtendedParameter() 获取<p>扩展参数，其值为序列化的 json字符串。<br>注意：此参数为定制需求参数，参考如下：<br><a href="https://cloud.tencent.com/document/product/862/101530">智能擦除</a><br><a href="https://cloud.tencent.com/document/product/862/112098">智能拆条</a><br><a href="https://cloud.tencent.com/document/product/862/107280">高光集锦</a><br><a href="https://cloud.tencent.com/document/product/862/112112">智能横转竖</a></p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setExtendedParameter(string $ExtendedParameter) 设置扩展参数，其值为序列化的 json字符串。
-注意：此参数为定制需求参数，参考如下：
-[智能檫除](https://cloud.tencent.com/document/product/862/101530)
-[智能拆条](https://cloud.tencent.com/document/product/862/112098)
-[高光集锦](https://cloud.tencent.com/document/product/862/107280)
-[智能横转竖](https://cloud.tencent.com/document/product/862/112112)
+ * @method void setExtendedParameter(string $ExtendedParameter) 设置<p>扩展参数，其值为序列化的 json字符串。<br>注意：此参数为定制需求参数，参考如下：<br><a href="https://cloud.tencent.com/document/product/862/101530">智能擦除</a><br><a href="https://cloud.tencent.com/document/product/862/112098">智能拆条</a><br><a href="https://cloud.tencent.com/document/product/862/107280">高光集锦</a><br><a href="https://cloud.tencent.com/document/product/862/112112">智能横转竖</a></p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class AiAnalysisTaskInput extends AbstractModel
 {
     /**
-     * @var integer 视频内容分析模板 ID。
+     * @var integer <p>视频内容分析模板 ID。</p>
      */
     public $Definition;
 
     /**
-     * @var string 扩展参数，其值为序列化的 json字符串。
-注意：此参数为定制需求参数，参考如下：
-[智能檫除](https://cloud.tencent.com/document/product/862/101530)
-[智能拆条](https://cloud.tencent.com/document/product/862/112098)
-[高光集锦](https://cloud.tencent.com/document/product/862/107280)
-[智能横转竖](https://cloud.tencent.com/document/product/862/112112)
+     * @var string <p>扩展参数，其值为序列化的 json字符串。<br>注意：此参数为定制需求参数，参考如下：<br><a href="https://cloud.tencent.com/document/product/862/101530">智能擦除</a><br><a href="https://cloud.tencent.com/document/product/862/112098">智能拆条</a><br><a href="https://cloud.tencent.com/document/product/862/107280">高光集锦</a><br><a href="https://cloud.tencent.com/document/product/862/112112">智能横转竖</a></p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ExtendedParameter;
 
     /**
-     * @param integer $Definition 视频内容分析模板 ID。
-     * @param string $ExtendedParameter 扩展参数，其值为序列化的 json字符串。
-注意：此参数为定制需求参数，参考如下：
-[智能檫除](https://cloud.tencent.com/document/product/862/101530)
-[智能拆条](https://cloud.tencent.com/document/product/862/112098)
-[高光集锦](https://cloud.tencent.com/document/product/862/107280)
-[智能横转竖](https://cloud.tencent.com/document/product/862/112112)
+     * @param integer $Definition <p>视频内容分析模板 ID。</p>
+     * @param string $ExtendedParameter <p>扩展参数，其值为序列化的 json字符串。<br>注意：此参数为定制需求参数，参考如下：<br><a href="https://cloud.tencent.com/document/product/862/101530">智能擦除</a><br><a href="https://cloud.tencent.com/document/product/862/112098">智能拆条</a><br><a href="https://cloud.tencent.com/document/product/862/107280">高光集锦</a><br><a href="https://cloud.tencent.com/document/product/862/112112">智能横转竖</a></p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()

@@ -66,6 +66,9 @@ use TencentCloud\Tokenhub\V20260322\Models as Models;
  * @method Models\DescribeGlossaryEntriesResponse DescribeGlossaryEntries(Models\DescribeGlossaryEntriesRequest $req) 查询术语条目列表。
 
 查询指定术语库下的术语条目。支持分页。
+ * @method Models\DescribeModelCapabilityListResponse DescribeModelCapabilityList(Models\DescribeModelCapabilityListRequest $req) 查询模型能力列表。
+
+支持查询所有能力或指定模型的能力列表，支持分页。
  * @method Models\DescribeModelEndpointListResponse DescribeModelEndpointList(Models\DescribeModelEndpointListRequest $req) 查询模型接入点列表。
 
 以模型为基准展示所有在线文本类型模型的接入点概览，支持按状态、计费方式、创建来源等条件筛选，使用 Offset/Limit 分页。

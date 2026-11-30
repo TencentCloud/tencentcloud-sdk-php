@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ExecuteFunction请求参数结构体
  *
- * @method string getFunctionName() 获取调用后端接口名称。
- * @method void setFunctionName(string $FunctionName) 设置调用后端接口名称。
- * @method string getFunctionArg() 获取接口参数，具体参数格式调用时与后端协调。
- * @method void setFunctionArg(string $FunctionArg) 设置接口参数，具体参数格式调用时与后端协调。
+ * @method string getFunctionName() 获取<p>调用后端接口名称。</p>
+ * @method void setFunctionName(string $FunctionName) 设置<p>调用后端接口名称。</p>
+ * @method string getFunctionArg() 获取<p>接口参数，具体参数格式调用时与后端协调。</p>
+ * @method void setFunctionArg(string $FunctionArg) 设置<p>接口参数，具体参数格式调用时与后端协调。</p>
  */
 class ExecuteFunctionRequest extends AbstractModel
 {
     /**
-     * @var string 调用后端接口名称。
+     * @var string <p>调用后端接口名称。</p>
      */
     public $FunctionName;
 
     /**
-     * @var string 接口参数，具体参数格式调用时与后端协调。
+     * @var string <p>接口参数，具体参数格式调用时与后端协调。</p>
      */
     public $FunctionArg;
 
     /**
-     * @param string $FunctionName 调用后端接口名称。
-     * @param string $FunctionArg 接口参数，具体参数格式调用时与后端协调。
+     * @param string $FunctionName <p>调用后端接口名称。</p>
+     * @param string $FunctionArg <p>接口参数，具体参数格式调用时与后端协调。</p>
      */
     function __construct()
     {

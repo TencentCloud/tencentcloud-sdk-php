@@ -20,66 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 列表查询接口采用新filter 接口，直接传给后台供后台查询过滤
  *
- * @method integer getLimit() 获取查询数量限制
- * @method void setLimit(integer $Limit) 设置查询数量限制
- * @method integer getOffset() 获取查询偏移位置
- * @method void setOffset(integer $Offset) 设置查询偏移位置
- * @method string getOrder() 获取排序采用升序还是降序 升:asc 降 desc
- * @method void setOrder(string $Order) 设置排序采用升序还是降序 升:asc 降 desc
- * @method string getBy() 获取需排序的字段
- * @method void setBy(string $By) 设置需排序的字段
- * @method array getFilters() 获取过滤的列及内容
- * @method void setFilters(array $Filters) 设置过滤的列及内容
- * @method string getStartTime() 获取可填无， 日志使用查询时间
- * @method void setStartTime(string $StartTime) 设置可填无， 日志使用查询时间
- * @method string getEndTime() 获取可填无， 日志使用查询时间
- * @method void setEndTime(string $EndTime) 设置可填无， 日志使用查询时间
+ * @method integer getLimit() 获取<p>查询数量限制</p>
+ * @method void setLimit(integer $Limit) 设置<p>查询数量限制</p>
+ * @method integer getOffset() 获取<p>查询偏移位置</p>
+ * @method void setOffset(integer $Offset) 设置<p>查询偏移位置</p>
+ * @method string getOrder() 获取<p>排序采用升序还是降序 升:asc 降 desc</p>
+ * @method void setOrder(string $Order) 设置<p>排序采用升序还是降序 升:asc 降 desc</p>
+ * @method string getBy() 获取<p>需排序的字段</p>
+ * @method void setBy(string $By) 设置<p>需排序的字段</p>
+ * @method array getFilters() 获取<p>过滤的列及内容</p>
+ * @method void setFilters(array $Filters) 设置<p>过滤的列及内容</p>
+ * @method string getStartTime() 获取<p>可填无， 日志使用查询时间</p>
+ * @method void setStartTime(string $StartTime) 设置<p>可填无， 日志使用查询时间</p>
+ * @method string getEndTime() 获取<p>可填无， 日志使用查询时间</p>
+ * @method void setEndTime(string $EndTime) 设置<p>可填无， 日志使用查询时间</p>
  */
 class Filter extends AbstractModel
 {
     /**
-     * @var integer 查询数量限制
+     * @var integer <p>查询数量限制</p>
      */
     public $Limit;
 
     /**
-     * @var integer 查询偏移位置
+     * @var integer <p>查询偏移位置</p>
      */
     public $Offset;
 
     /**
-     * @var string 排序采用升序还是降序 升:asc 降 desc
+     * @var string <p>排序采用升序还是降序 升:asc 降 desc</p>
      */
     public $Order;
 
     /**
-     * @var string 需排序的字段
+     * @var string <p>需排序的字段</p>
      */
     public $By;
 
     /**
-     * @var array 过滤的列及内容
+     * @var array <p>过滤的列及内容</p>
      */
     public $Filters;
 
     /**
-     * @var string 可填无， 日志使用查询时间
+     * @var string <p>可填无， 日志使用查询时间</p>
      */
     public $StartTime;
 
     /**
-     * @var string 可填无， 日志使用查询时间
+     * @var string <p>可填无， 日志使用查询时间</p>
      */
     public $EndTime;
 
     /**
-     * @param integer $Limit 查询数量限制
-     * @param integer $Offset 查询偏移位置
-     * @param string $Order 排序采用升序还是降序 升:asc 降 desc
-     * @param string $By 需排序的字段
-     * @param array $Filters 过滤的列及内容
-     * @param string $StartTime 可填无， 日志使用查询时间
-     * @param string $EndTime 可填无， 日志使用查询时间
+     * @param integer $Limit <p>查询数量限制</p>
+     * @param integer $Offset <p>查询偏移位置</p>
+     * @param string $Order <p>排序采用升序还是降序 升:asc 降 desc</p>
+     * @param string $By <p>需排序的字段</p>
+     * @param array $Filters <p>过滤的列及内容</p>
+     * @param string $StartTime <p>可填无， 日志使用查询时间</p>
+     * @param string $EndTime <p>可填无， 日志使用查询时间</p>
      */
     function __construct()
     {

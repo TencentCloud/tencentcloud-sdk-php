@@ -20,78 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeSmartEraseTemplates请求参数结构体
  *
- * @method array getDefinitions() 获取智能擦除模板唯一标识过滤条件，数组长度限制：100。
- * @method void setDefinitions(array $Definitions) 设置智能擦除模板唯一标识过滤条件，数组长度限制：100。
- * @method integer getOffset() 获取分页偏移量，默认值：0。
- * @method void setOffset(integer $Offset) 设置分页偏移量，默认值：0。
- * @method integer getLimit() 获取返回记录条数，默认值：10，最大值：100。
- * @method void setLimit(integer $Limit) 设置返回记录条数，默认值：10，最大值：100。
- * @method string getType() 获取模板类型过滤条件，不填则返回所有，可选值：
-* Preset：系统预置模板；
-* Custom：用户自定义模板。
- * @method void setType(string $Type) 设置模板类型过滤条件，不填则返回所有，可选值：
-* Preset：系统预置模板；
-* Custom：用户自定义模板。
- * @method string getEraseType() 获取智能擦除模板擦除类型过滤条件。
-- subtitle 去字幕
-- watermark 去水印
-- privacy 隐私保护
- * @method void setEraseType(string $EraseType) 设置智能擦除模板擦除类型过滤条件。
-- subtitle 去字幕
-- watermark 去水印
-- privacy 隐私保护
- * @method string getName() 获取智能擦除模板名过滤条件，长度限制：64 个字符。
- * @method void setName(string $Name) 设置智能擦除模板名过滤条件，长度限制：64 个字符。
+ * @method array getDefinitions() 获取<p>智能擦除模板唯一标识过滤条件，数组长度限制：100。</p>
+ * @method void setDefinitions(array $Definitions) 设置<p>智能擦除模板唯一标识过滤条件，数组长度限制：100。</p>
+ * @method integer getOffset() 获取<p>分页偏移量，默认值：0。</p>
+ * @method void setOffset(integer $Offset) 设置<p>分页偏移量，默认值：0。</p>
+ * @method integer getLimit() 获取<p>返回记录条数，默认值：10，最大值：100。</p>
+ * @method void setLimit(integer $Limit) 设置<p>返回记录条数，默认值：10，最大值：100。</p>
+ * @method string getType() 获取<p>模板类型过滤条件，不填则返回所有，可选值：</p><ul><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li></ul>
+ * @method void setType(string $Type) 设置<p>模板类型过滤条件，不填则返回所有，可选值：</p><ul><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li></ul>
+ * @method string getEraseType() 获取<p>智能擦除模板擦除类型过滤条件。</p><ul><li>subtitle 去字幕</li><li>watermark 去水印</li><li>privacy 隐私保护</li></ul>
+ * @method void setEraseType(string $EraseType) 设置<p>智能擦除模板擦除类型过滤条件。</p><ul><li>subtitle 去字幕</li><li>watermark 去水印</li><li>privacy 隐私保护</li></ul>
+ * @method string getName() 获取<p>智能擦除模板名过滤条件，长度限制：64 个字符。</p>
+ * @method void setName(string $Name) 设置<p>智能擦除模板名过滤条件，长度限制：64 个字符。</p>
  */
 class DescribeSmartEraseTemplatesRequest extends AbstractModel
 {
     /**
-     * @var array 智能擦除模板唯一标识过滤条件，数组长度限制：100。
+     * @var array <p>智能擦除模板唯一标识过滤条件，数组长度限制：100。</p>
      */
     public $Definitions;
 
     /**
-     * @var integer 分页偏移量，默认值：0。
+     * @var integer <p>分页偏移量，默认值：0。</p>
      */
     public $Offset;
 
     /**
-     * @var integer 返回记录条数，默认值：10，最大值：100。
+     * @var integer <p>返回记录条数，默认值：10，最大值：100。</p>
      */
     public $Limit;
 
     /**
-     * @var string 模板类型过滤条件，不填则返回所有，可选值：
-* Preset：系统预置模板；
-* Custom：用户自定义模板。
+     * @var string <p>模板类型过滤条件，不填则返回所有，可选值：</p><ul><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li></ul>
      */
     public $Type;
 
     /**
-     * @var string 智能擦除模板擦除类型过滤条件。
-- subtitle 去字幕
-- watermark 去水印
-- privacy 隐私保护
+     * @var string <p>智能擦除模板擦除类型过滤条件。</p><ul><li>subtitle 去字幕</li><li>watermark 去水印</li><li>privacy 隐私保护</li></ul>
      */
     public $EraseType;
 
     /**
-     * @var string 智能擦除模板名过滤条件，长度限制：64 个字符。
+     * @var string <p>智能擦除模板名过滤条件，长度限制：64 个字符。</p>
      */
     public $Name;
 
     /**
-     * @param array $Definitions 智能擦除模板唯一标识过滤条件，数组长度限制：100。
-     * @param integer $Offset 分页偏移量，默认值：0。
-     * @param integer $Limit 返回记录条数，默认值：10，最大值：100。
-     * @param string $Type 模板类型过滤条件，不填则返回所有，可选值：
-* Preset：系统预置模板；
-* Custom：用户自定义模板。
-     * @param string $EraseType 智能擦除模板擦除类型过滤条件。
-- subtitle 去字幕
-- watermark 去水印
-- privacy 隐私保护
-     * @param string $Name 智能擦除模板名过滤条件，长度限制：64 个字符。
+     * @param array $Definitions <p>智能擦除模板唯一标识过滤条件，数组长度限制：100。</p>
+     * @param integer $Offset <p>分页偏移量，默认值：0。</p>
+     * @param integer $Limit <p>返回记录条数，默认值：10，最大值：100。</p>
+     * @param string $Type <p>模板类型过滤条件，不填则返回所有，可选值：</p><ul><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li></ul>
+     * @param string $EraseType <p>智能擦除模板擦除类型过滤条件。</p><ul><li>subtitle 去字幕</li><li>watermark 去水印</li><li>privacy 隐私保护</li></ul>
+     * @param string $Name <p>智能擦除模板名过滤条件，长度限制：64 个字符。</p>
      */
     function __construct()
     {

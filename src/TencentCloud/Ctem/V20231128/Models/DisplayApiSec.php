@@ -44,6 +44,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setIsRiskAPI(boolean $IsRiskAPI) 设置<p>是否风险API</p>
  * @method integer getAggregationCount() 获取<p>聚合视角下该组真实子项总数；非聚合视角为 0</p>
  * @method void setAggregationCount(integer $AggregationCount) 设置<p>聚合视角下该组真实子项总数；非聚合视角为 0</p>
+ * @method string getLastCheckTime() 获取<p>最近复测时间</p>
+ * @method void setLastCheckTime(string $LastCheckTime) 设置<p>最近复测时间</p>
  */
 class DisplayApiSec extends AbstractModel
 {
@@ -108,6 +110,11 @@ class DisplayApiSec extends AbstractModel
     public $AggregationCount;
 
     /**
+     * @var string <p>最近复测时间</p>
+     */
+    public $LastCheckTime;
+
+    /**
      * @param integer $Id <p>主键ID</p>
      * @param DisplayToolCommon $DisplayToolCommon <p>公共字段</p>
      * @param string $Url <p>Url</p>
@@ -120,6 +127,7 @@ class DisplayApiSec extends AbstractModel
      * @param string $Response <p>响应体</p>
      * @param boolean $IsRiskAPI <p>是否风险API</p>
      * @param integer $AggregationCount <p>聚合视角下该组真实子项总数；非聚合视角为 0</p>
+     * @param string $LastCheckTime <p>最近复测时间</p>
      */
     function __construct()
     {
@@ -181,6 +189,10 @@ class DisplayApiSec extends AbstractModel
 
         if (array_key_exists("AggregationCount",$param) and $param["AggregationCount"] !== null) {
             $this->AggregationCount = $param["AggregationCount"];
+        }
+
+        if (array_key_exists("LastCheckTime",$param) and $param["LastCheckTime"] !== null) {
+            $this->LastCheckTime = $param["LastCheckTime"];
         }
     }
 }

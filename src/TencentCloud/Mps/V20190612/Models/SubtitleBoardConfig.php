@@ -20,218 +20,98 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 字幕压制模块背景配置
  *
- * @method integer getSubtitleBoardConfigSwitch() 获取字幕压制模块背景配置开关，0关闭，1开启，默认0
- * @method void setSubtitleBoardConfigSwitch(integer $SubtitleBoardConfigSwitch) 设置字幕压制模块背景配置开关，0关闭，1开启，默认0
- * @method integer getBoardX() 获取字幕背景底板的x轴坐标位置；支持像素和百分比格式：
-
-- 像素：Npx，N范围：[-4096,4096]。
-- 百分百：N%，N范围：[-100,100]；例如10%表示字幕背景底板x坐标=10%*源视频宽度。
-
-默认值：0px。
-注意：坐标轴原点位于源视频的中轴线底部，字幕底板的基准点在其中轴线底部，参考下图：
-![image](https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png)
-
- * @method void setBoardX(integer $BoardX) 设置字幕背景底板的x轴坐标位置；支持像素和百分比格式：
-
-- 像素：Npx，N范围：[-4096,4096]。
-- 百分百：N%，N范围：[-100,100]；例如10%表示字幕背景底板x坐标=10%*源视频宽度。
-
-默认值：0px。
-注意：坐标轴原点位于源视频的中轴线底部，字幕底板的基准点在其中轴线底部，参考下图：
-![image](https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png)
-
- * @method integer getBoardXUnit() 获取BoardX单位, 0 像素，1百分比，默认为0，像素
- * @method void setBoardXUnit(integer $BoardXUnit) 设置BoardX单位, 0 像素，1百分比，默认为0，像素
- * @method integer getBoardY() 获取字幕背景底板的y轴坐标位置；支持像素和百分比格式：
-
-- 像素：Npx，N范围：[0,4096]。
-- 百分百：N%，N范围：[0,100]；例如10%表示字幕背景底板y坐标=10%*源视频高度。
-
-不传表示不开启字幕背景底板。
-注意：坐标轴原点位于源视频的中轴线底部，字幕背景底板的基准点在其中轴线底部，参考下图：
-![image](https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png)
-
- * @method void setBoardY(integer $BoardY) 设置字幕背景底板的y轴坐标位置；支持像素和百分比格式：
-
-- 像素：Npx，N范围：[0,4096]。
-- 百分百：N%，N范围：[0,100]；例如10%表示字幕背景底板y坐标=10%*源视频高度。
-
-不传表示不开启字幕背景底板。
-注意：坐标轴原点位于源视频的中轴线底部，字幕背景底板的基准点在其中轴线底部，参考下图：
-![image](https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png)
-
- * @method integer getBoardYUnit() 获取BoardY单位, 0 像素，1百分比，默认为0，像素
- * @method void setBoardYUnit(integer $BoardYUnit) 设置BoardY单位, 0 像素，1百分比，默认为0，像素
- * @method integer getBoardWidth() 获取底板的宽度，正整数。
-- 代表像素时，取值范围：[0,4096]。
-- 代表百分数时，[0, 100]。
-开启底板且不填此值时，默认源视频宽像素的90%。
-
- * @method void setBoardWidth(integer $BoardWidth) 设置底板的宽度，正整数。
-- 代表像素时，取值范围：[0,4096]。
-- 代表百分数时，[0, 100]。
-开启底板且不填此值时，默认源视频宽像素的90%。
-
- * @method integer getBoardWidthUnit() 获取底板的宽度单位，0 像素，1百分比，默认为0，像素
-
- * @method void setBoardWidthUnit(integer $BoardWidthUnit) 设置底板的宽度单位，0 像素，1百分比，默认为0，像素
-
- * @method integer getBoardHeight() 获取底板的高度，正整数。
-- 代表像素时，取值范围：[0,4096]。
-- 代表百分数时，[0, 100]。
-开启底板且不填此值时，默认为源视频高像素的15%。
-
- * @method void setBoardHeight(integer $BoardHeight) 设置底板的高度，正整数。
-- 代表像素时，取值范围：[0,4096]。
-- 代表百分数时，[0, 100]。
-开启底板且不填此值时，默认为源视频高像素的15%。
-
- * @method integer getBoardHeightUnit() 获取底板的高度单位，0 像素，1百分比，默认为0，像素
-
- * @method void setBoardHeightUnit(integer $BoardHeightUnit) 设置底板的高度单位，0 像素，1百分比，默认为0，像素
-
- * @method string getBoardColor() 获取底板颜色。格式：0xRRGGBB，
-默认值：0x000000（黑色）。
- * @method void setBoardColor(string $BoardColor) 设置底板颜色。格式：0xRRGGBB，
-默认值：0x000000（黑色）。
- * @method float getBoardAlpha() 获取字幕背景板透明度，取值范围：[0, 1]
-<li>0：完全透明</li>
-<li>1：完全不透明</li>
-默认值：0.8。
- * @method void setBoardAlpha(float $BoardAlpha) 设置字幕背景板透明度，取值范围：[0, 1]
-<li>0：完全透明</li>
-<li>1：完全不透明</li>
-默认值：0.8。
+ * @method integer getSubtitleBoardConfigSwitch() 获取<p>字幕压制模块背景配置开关，0关闭，1开启，默认0</p>
+ * @method void setSubtitleBoardConfigSwitch(integer $SubtitleBoardConfigSwitch) 设置<p>字幕压制模块背景配置开关，0关闭，1开启，默认0</p>
+ * @method integer getBoardX() 获取<p>字幕背景底板的x轴坐标位置；支持像素和百分比格式：- 像素：Npx，N范围：[-4096,4096]。- 百分比：N%，N范围：[-100,100]；例如10%表示字幕背景底板x坐标=10%*源视频宽度。默认值：0px。注意：坐标轴原点位于源视频的中轴线底部，字幕底板的基准点在其中轴线底部，参考下图：<img src="https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png" alt="image"></p>
+ * @method void setBoardX(integer $BoardX) 设置<p>字幕背景底板的x轴坐标位置；支持像素和百分比格式：- 像素：Npx，N范围：[-4096,4096]。- 百分比：N%，N范围：[-100,100]；例如10%表示字幕背景底板x坐标=10%*源视频宽度。默认值：0px。注意：坐标轴原点位于源视频的中轴线底部，字幕底板的基准点在其中轴线底部，参考下图：<img src="https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png" alt="image"></p>
+ * @method integer getBoardXUnit() 获取<p>BoardX单位, 0 像素，1百分比，默认为0，像素</p>
+ * @method void setBoardXUnit(integer $BoardXUnit) 设置<p>BoardX单位, 0 像素，1百分比，默认为0，像素</p>
+ * @method integer getBoardY() 获取<p>字幕背景底板的y轴坐标位置；支持像素和百分比格式：- 像素：Npx，N范围：[0,4096]。- 百分比：N%，N范围：[0,100]；例如10%表示字幕背景底板y坐标=10%*源视频高度。不传表示不开启字幕背景底板。注意：坐标轴原点位于源视频的中轴线底部，字幕背景底板的基准点在其中轴线底部，参考下图：<img src="https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png" alt="image"></p>
+ * @method void setBoardY(integer $BoardY) 设置<p>字幕背景底板的y轴坐标位置；支持像素和百分比格式：- 像素：Npx，N范围：[0,4096]。- 百分比：N%，N范围：[0,100]；例如10%表示字幕背景底板y坐标=10%*源视频高度。不传表示不开启字幕背景底板。注意：坐标轴原点位于源视频的中轴线底部，字幕背景底板的基准点在其中轴线底部，参考下图：<img src="https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png" alt="image"></p>
+ * @method integer getBoardYUnit() 获取<p>BoardY单位, 0 像素，1百分比，默认为0，像素</p>
+ * @method void setBoardYUnit(integer $BoardYUnit) 设置<p>BoardY单位, 0 像素，1百分比，默认为0，像素</p>
+ * @method integer getBoardWidth() 获取<p>底板的宽度，正整数。</p><ul><li>代表像素时，取值范围：[0,4096]。</li><li>代表百分数时，[0, 100]。<br>开启底板且不填此值时，默认源视频宽像素的90%。</li></ul>
+ * @method void setBoardWidth(integer $BoardWidth) 设置<p>底板的宽度，正整数。</p><ul><li>代表像素时，取值范围：[0,4096]。</li><li>代表百分数时，[0, 100]。<br>开启底板且不填此值时，默认源视频宽像素的90%。</li></ul>
+ * @method integer getBoardWidthUnit() 获取<p>底板的宽度单位，0 像素，1百分比，默认为0，像素</p>
+ * @method void setBoardWidthUnit(integer $BoardWidthUnit) 设置<p>底板的宽度单位，0 像素，1百分比，默认为0，像素</p>
+ * @method integer getBoardHeight() 获取<p>底板的高度，正整数。</p><ul><li>代表像素时，取值范围：[0,4096]。</li><li>代表百分数时，[0, 100]。<br>开启底板且不填此值时，默认为源视频高像素的15%。</li></ul>
+ * @method void setBoardHeight(integer $BoardHeight) 设置<p>底板的高度，正整数。</p><ul><li>代表像素时，取值范围：[0,4096]。</li><li>代表百分数时，[0, 100]。<br>开启底板且不填此值时，默认为源视频高像素的15%。</li></ul>
+ * @method integer getBoardHeightUnit() 获取<p>底板的高度单位，0 像素，1百分比，默认为0，像素</p>
+ * @method void setBoardHeightUnit(integer $BoardHeightUnit) 设置<p>底板的高度单位，0 像素，1百分比，默认为0，像素</p>
+ * @method string getBoardColor() 获取<p>底板颜色。格式：0xRRGGBB，<br>默认值：0x000000（黑色）。</p>
+ * @method void setBoardColor(string $BoardColor) 设置<p>底板颜色。格式：0xRRGGBB，<br>默认值：0x000000（黑色）。</p>
+ * @method float getBoardAlpha() 获取<p>字幕背景板透明度，取值范围：[0, 1]</p><li>0：完全透明</li><li>1：完全不透明</li>默认值：0.8。
+ * @method void setBoardAlpha(float $BoardAlpha) 设置<p>字幕背景板透明度，取值范围：[0, 1]</p><li>0：完全透明</li><li>1：完全不透明</li>默认值：0.8。
  */
 class SubtitleBoardConfig extends AbstractModel
 {
     /**
-     * @var integer 字幕压制模块背景配置开关，0关闭，1开启，默认0
+     * @var integer <p>字幕压制模块背景配置开关，0关闭，1开启，默认0</p>
      */
     public $SubtitleBoardConfigSwitch;
 
     /**
-     * @var integer 字幕背景底板的x轴坐标位置；支持像素和百分比格式：
-
-- 像素：Npx，N范围：[-4096,4096]。
-- 百分百：N%，N范围：[-100,100]；例如10%表示字幕背景底板x坐标=10%*源视频宽度。
-
-默认值：0px。
-注意：坐标轴原点位于源视频的中轴线底部，字幕底板的基准点在其中轴线底部，参考下图：
-![image](https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png)
-
+     * @var integer <p>字幕背景底板的x轴坐标位置；支持像素和百分比格式：- 像素：Npx，N范围：[-4096,4096]。- 百分比：N%，N范围：[-100,100]；例如10%表示字幕背景底板x坐标=10%*源视频宽度。默认值：0px。注意：坐标轴原点位于源视频的中轴线底部，字幕底板的基准点在其中轴线底部，参考下图：<img src="https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png" alt="image"></p>
      */
     public $BoardX;
 
     /**
-     * @var integer BoardX单位, 0 像素，1百分比，默认为0，像素
+     * @var integer <p>BoardX单位, 0 像素，1百分比，默认为0，像素</p>
      */
     public $BoardXUnit;
 
     /**
-     * @var integer 字幕背景底板的y轴坐标位置；支持像素和百分比格式：
-
-- 像素：Npx，N范围：[0,4096]。
-- 百分百：N%，N范围：[0,100]；例如10%表示字幕背景底板y坐标=10%*源视频高度。
-
-不传表示不开启字幕背景底板。
-注意：坐标轴原点位于源视频的中轴线底部，字幕背景底板的基准点在其中轴线底部，参考下图：
-![image](https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png)
-
+     * @var integer <p>字幕背景底板的y轴坐标位置；支持像素和百分比格式：- 像素：Npx，N范围：[0,4096]。- 百分比：N%，N范围：[0,100]；例如10%表示字幕背景底板y坐标=10%*源视频高度。不传表示不开启字幕背景底板。注意：坐标轴原点位于源视频的中轴线底部，字幕背景底板的基准点在其中轴线底部，参考下图：<img src="https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png" alt="image"></p>
      */
     public $BoardY;
 
     /**
-     * @var integer BoardY单位, 0 像素，1百分比，默认为0，像素
+     * @var integer <p>BoardY单位, 0 像素，1百分比，默认为0，像素</p>
      */
     public $BoardYUnit;
 
     /**
-     * @var integer 底板的宽度，正整数。
-- 代表像素时，取值范围：[0,4096]。
-- 代表百分数时，[0, 100]。
-开启底板且不填此值时，默认源视频宽像素的90%。
-
+     * @var integer <p>底板的宽度，正整数。</p><ul><li>代表像素时，取值范围：[0,4096]。</li><li>代表百分数时，[0, 100]。<br>开启底板且不填此值时，默认源视频宽像素的90%。</li></ul>
      */
     public $BoardWidth;
 
     /**
-     * @var integer 底板的宽度单位，0 像素，1百分比，默认为0，像素
-
+     * @var integer <p>底板的宽度单位，0 像素，1百分比，默认为0，像素</p>
      */
     public $BoardWidthUnit;
 
     /**
-     * @var integer 底板的高度，正整数。
-- 代表像素时，取值范围：[0,4096]。
-- 代表百分数时，[0, 100]。
-开启底板且不填此值时，默认为源视频高像素的15%。
-
+     * @var integer <p>底板的高度，正整数。</p><ul><li>代表像素时，取值范围：[0,4096]。</li><li>代表百分数时，[0, 100]。<br>开启底板且不填此值时，默认为源视频高像素的15%。</li></ul>
      */
     public $BoardHeight;
 
     /**
-     * @var integer 底板的高度单位，0 像素，1百分比，默认为0，像素
-
+     * @var integer <p>底板的高度单位，0 像素，1百分比，默认为0，像素</p>
      */
     public $BoardHeightUnit;
 
     /**
-     * @var string 底板颜色。格式：0xRRGGBB，
-默认值：0x000000（黑色）。
+     * @var string <p>底板颜色。格式：0xRRGGBB，<br>默认值：0x000000（黑色）。</p>
      */
     public $BoardColor;
 
     /**
-     * @var float 字幕背景板透明度，取值范围：[0, 1]
-<li>0：完全透明</li>
-<li>1：完全不透明</li>
-默认值：0.8。
+     * @var float <p>字幕背景板透明度，取值范围：[0, 1]</p><li>0：完全透明</li><li>1：完全不透明</li>默认值：0.8。
      */
     public $BoardAlpha;
 
     /**
-     * @param integer $SubtitleBoardConfigSwitch 字幕压制模块背景配置开关，0关闭，1开启，默认0
-     * @param integer $BoardX 字幕背景底板的x轴坐标位置；支持像素和百分比格式：
-
-- 像素：Npx，N范围：[-4096,4096]。
-- 百分百：N%，N范围：[-100,100]；例如10%表示字幕背景底板x坐标=10%*源视频宽度。
-
-默认值：0px。
-注意：坐标轴原点位于源视频的中轴线底部，字幕底板的基准点在其中轴线底部，参考下图：
-![image](https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png)
-
-     * @param integer $BoardXUnit BoardX单位, 0 像素，1百分比，默认为0，像素
-     * @param integer $BoardY 字幕背景底板的y轴坐标位置；支持像素和百分比格式：
-
-- 像素：Npx，N范围：[0,4096]。
-- 百分百：N%，N范围：[0,100]；例如10%表示字幕背景底板y坐标=10%*源视频高度。
-
-不传表示不开启字幕背景底板。
-注意：坐标轴原点位于源视频的中轴线底部，字幕背景底板的基准点在其中轴线底部，参考下图：
-![image](https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png)
-
-     * @param integer $BoardYUnit BoardY单位, 0 像素，1百分比，默认为0，像素
-     * @param integer $BoardWidth 底板的宽度，正整数。
-- 代表像素时，取值范围：[0,4096]。
-- 代表百分数时，[0, 100]。
-开启底板且不填此值时，默认源视频宽像素的90%。
-
-     * @param integer $BoardWidthUnit 底板的宽度单位，0 像素，1百分比，默认为0，像素
-
-     * @param integer $BoardHeight 底板的高度，正整数。
-- 代表像素时，取值范围：[0,4096]。
-- 代表百分数时，[0, 100]。
-开启底板且不填此值时，默认为源视频高像素的15%。
-
-     * @param integer $BoardHeightUnit 底板的高度单位，0 像素，1百分比，默认为0，像素
-
-     * @param string $BoardColor 底板颜色。格式：0xRRGGBB，
-默认值：0x000000（黑色）。
-     * @param float $BoardAlpha 字幕背景板透明度，取值范围：[0, 1]
-<li>0：完全透明</li>
-<li>1：完全不透明</li>
-默认值：0.8。
+     * @param integer $SubtitleBoardConfigSwitch <p>字幕压制模块背景配置开关，0关闭，1开启，默认0</p>
+     * @param integer $BoardX <p>字幕背景底板的x轴坐标位置；支持像素和百分比格式：- 像素：Npx，N范围：[-4096,4096]。- 百分比：N%，N范围：[-100,100]；例如10%表示字幕背景底板x坐标=10%*源视频宽度。默认值：0px。注意：坐标轴原点位于源视频的中轴线底部，字幕底板的基准点在其中轴线底部，参考下图：<img src="https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png" alt="image"></p>
+     * @param integer $BoardXUnit <p>BoardX单位, 0 像素，1百分比，默认为0，像素</p>
+     * @param integer $BoardY <p>字幕背景底板的y轴坐标位置；支持像素和百分比格式：- 像素：Npx，N范围：[0,4096]。- 百分比：N%，N范围：[0,100]；例如10%表示字幕背景底板y坐标=10%*源视频高度。不传表示不开启字幕背景底板。注意：坐标轴原点位于源视频的中轴线底部，字幕背景底板的基准点在其中轴线底部，参考下图：<img src="https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png" alt="image"></p>
+     * @param integer $BoardYUnit <p>BoardY单位, 0 像素，1百分比，默认为0，像素</p>
+     * @param integer $BoardWidth <p>底板的宽度，正整数。</p><ul><li>代表像素时，取值范围：[0,4096]。</li><li>代表百分数时，[0, 100]。<br>开启底板且不填此值时，默认源视频宽像素的90%。</li></ul>
+     * @param integer $BoardWidthUnit <p>底板的宽度单位，0 像素，1百分比，默认为0，像素</p>
+     * @param integer $BoardHeight <p>底板的高度，正整数。</p><ul><li>代表像素时，取值范围：[0,4096]。</li><li>代表百分数时，[0, 100]。<br>开启底板且不填此值时，默认为源视频高像素的15%。</li></ul>
+     * @param integer $BoardHeightUnit <p>底板的高度单位，0 像素，1百分比，默认为0，像素</p>
+     * @param string $BoardColor <p>底板颜色。格式：0xRRGGBB，<br>默认值：0x000000（黑色）。</p>
+     * @param float $BoardAlpha <p>字幕背景板透明度，取值范围：[0, 1]</p><li>0：完全透明</li><li>1：完全不透明</li>默认值：0.8。
      */
     function __construct()
     {

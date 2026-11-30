@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateWorkflow返回参数结构体
  *
- * @method integer getWorkflowId() 获取工作流 ID。
- * @method void setWorkflowId(integer $WorkflowId) 设置工作流 ID。
+ * @method integer getWorkflowId() 获取<p>工作流 ID。</p>
+ * @method void setWorkflowId(integer $WorkflowId) 设置<p>工作流 ID。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class CreateWorkflowResponse extends AbstractModel
 {
     /**
-     * @var integer 工作流 ID。
+     * @var integer <p>工作流 ID。</p>
      */
     public $WorkflowId;
 
@@ -38,7 +38,7 @@ class CreateWorkflowResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $WorkflowId 工作流 ID。
+     * @param integer $WorkflowId <p>工作流 ID。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DisableSchedule请求参数结构体
  *
- * @method integer getScheduleId() 获取编排唯一表示。
- * @method void setScheduleId(integer $ScheduleId) 设置编排唯一表示。
+ * @method integer getScheduleId() 获取<p>编排唯一标识。</p>
+ * @method void setScheduleId(integer $ScheduleId) 设置<p>编排唯一标识。</p>
  */
 class DisableScheduleRequest extends AbstractModel
 {
     /**
-     * @var integer 编排唯一表示。
+     * @var integer <p>编排唯一标识。</p>
      */
     public $ScheduleId;
 
     /**
-     * @param integer $ScheduleId 编排唯一表示。
+     * @param integer $ScheduleId <p>编排唯一标识。</p>
      */
     function __construct()
     {

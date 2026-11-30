@@ -98,6 +98,16 @@ use TencentCloud\Common\AbstractModel;
  * @method void setFileOperationRules(RuleContentFileOperation $FileOperationRules) 设置<p>文件操作规则，ContentType=file_operation 时填充（文件路径正则 AND 动作多选或）</p>
  * @method RuleContentK8sAPI getK8sApiRule() 获取<p>K8s API 规则，ContentType=k8s_api 的自定义规则填充</p>
  * @method void setK8sApiRule(RuleContentK8sAPI $K8sApiRule) 设置<p>K8s API 规则，ContentType=k8s_api 的自定义规则填充</p>
+ * @method RuleContentContainerEscape getContainerEscapeRules() 获取<p>容器逃逸白名单规则（ContentType=container_escape 时传入/返回）</p>
+ * @method void setContainerEscapeRules(RuleContentContainerEscape $ContainerEscapeRules) 设置<p>容器逃逸白名单规则（ContentType=container_escape 时传入/返回）</p>
+ * @method RuleContentMemShellScan getMemShellScanRule() 获取<p>内存马扫描白名单内容</p>
+ * @method void setMemShellScanRule(RuleContentMemShellScan $MemShellScanRule) 设置<p>内存马扫描白名单内容</p>
+ * @method RuleContentRaspAllow getRaspAllowRule() 获取<p>漏洞防御和内存马注入白名单内容</p>
+ * @method void setRaspAllowRule(RuleContentRaspAllow $RaspAllowRule) 设置<p>漏洞防御和内存马注入白名单内容</p>
+ * @method array getContainerNodeInstanceIDs() 获取<p>直接选择的容器节点列表</p>
+ * @method void setContainerNodeInstanceIDs(array $ContainerNodeInstanceIDs) 设置<p>直接选择的容器节点列表</p>
+ * @method array getSuperNodeUniqueIDs() 获取<p>直接选择的超级节点列表</p>
+ * @method void setSuperNodeUniqueIDs(array $SuperNodeUniqueIDs) 设置<p>直接选择的超级节点列表</p>
  */
 class EDRRule extends AbstractModel
 {
@@ -297,6 +307,31 @@ class EDRRule extends AbstractModel
     public $K8sApiRule;
 
     /**
+     * @var RuleContentContainerEscape <p>容器逃逸白名单规则（ContentType=container_escape 时传入/返回）</p>
+     */
+    public $ContainerEscapeRules;
+
+    /**
+     * @var RuleContentMemShellScan <p>内存马扫描白名单内容</p>
+     */
+    public $MemShellScanRule;
+
+    /**
+     * @var RuleContentRaspAllow <p>漏洞防御和内存马注入白名单内容</p>
+     */
+    public $RaspAllowRule;
+
+    /**
+     * @var array <p>直接选择的容器节点列表</p>
+     */
+    public $ContainerNodeInstanceIDs;
+
+    /**
+     * @var array <p>直接选择的超级节点列表</p>
+     */
+    public $SuperNodeUniqueIDs;
+
+    /**
      * @param string $RuleID <p>策略ID</p>
      * @param integer $RuleType <p>策略类型，0-系统策略/System Rule, 1-自定义策略/Custom Rule</p>
      * @param string $Name <p>策略名称</p>
@@ -336,6 +371,11 @@ class EDRRule extends AbstractModel
      * @param array $TagItems <p>安全中心标签</p>
      * @param RuleContentFileOperation $FileOperationRules <p>文件操作规则，ContentType=file_operation 时填充（文件路径正则 AND 动作多选或）</p>
      * @param RuleContentK8sAPI $K8sApiRule <p>K8s API 规则，ContentType=k8s_api 的自定义规则填充</p>
+     * @param RuleContentContainerEscape $ContainerEscapeRules <p>容器逃逸白名单规则（ContentType=container_escape 时传入/返回）</p>
+     * @param RuleContentMemShellScan $MemShellScanRule <p>内存马扫描白名单内容</p>
+     * @param RuleContentRaspAllow $RaspAllowRule <p>漏洞防御和内存马注入白名单内容</p>
+     * @param array $ContainerNodeInstanceIDs <p>直接选择的容器节点列表</p>
+     * @param array $SuperNodeUniqueIDs <p>直接选择的超级节点列表</p>
      */
     function __construct()
     {
@@ -518,6 +558,29 @@ class EDRRule extends AbstractModel
         if (array_key_exists("K8sApiRule",$param) and $param["K8sApiRule"] !== null) {
             $this->K8sApiRule = new RuleContentK8sAPI();
             $this->K8sApiRule->deserialize($param["K8sApiRule"]);
+        }
+
+        if (array_key_exists("ContainerEscapeRules",$param) and $param["ContainerEscapeRules"] !== null) {
+            $this->ContainerEscapeRules = new RuleContentContainerEscape();
+            $this->ContainerEscapeRules->deserialize($param["ContainerEscapeRules"]);
+        }
+
+        if (array_key_exists("MemShellScanRule",$param) and $param["MemShellScanRule"] !== null) {
+            $this->MemShellScanRule = new RuleContentMemShellScan();
+            $this->MemShellScanRule->deserialize($param["MemShellScanRule"]);
+        }
+
+        if (array_key_exists("RaspAllowRule",$param) and $param["RaspAllowRule"] !== null) {
+            $this->RaspAllowRule = new RuleContentRaspAllow();
+            $this->RaspAllowRule->deserialize($param["RaspAllowRule"]);
+        }
+
+        if (array_key_exists("ContainerNodeInstanceIDs",$param) and $param["ContainerNodeInstanceIDs"] !== null) {
+            $this->ContainerNodeInstanceIDs = $param["ContainerNodeInstanceIDs"];
+        }
+
+        if (array_key_exists("SuperNodeUniqueIDs",$param) and $param["SuperNodeUniqueIDs"] !== null) {
+            $this->SuperNodeUniqueIDs = $param["SuperNodeUniqueIDs"];
         }
     }
 }

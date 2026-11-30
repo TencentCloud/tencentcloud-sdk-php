@@ -20,26 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateTopicRule请求参数结构体
  *
- * @method string getRuleName() 获取规则名称
- * @method void setRuleName(string $RuleName) 设置规则名称
- * @method TopicRulePayload getTopicRulePayload() 获取规则内容
- * @method void setTopicRulePayload(TopicRulePayload $TopicRulePayload) 设置规则内容
+ * @method string getRuleName() 获取<p>规则名称</p>
+ * @method void setRuleName(string $RuleName) 设置<p>规则名称</p>
+ * @method TopicRulePayload getTopicRulePayload() 获取<p>规则内容</p>
+ * @method void setTopicRulePayload(TopicRulePayload $TopicRulePayload) 设置<p>规则内容</p>
+ * @method string getInstanceId() 获取<p>实例id</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>实例id</p>
  */
 class CreateTopicRuleRequest extends AbstractModel
 {
     /**
-     * @var string 规则名称
+     * @var string <p>规则名称</p>
      */
     public $RuleName;
 
     /**
-     * @var TopicRulePayload 规则内容
+     * @var TopicRulePayload <p>规则内容</p>
      */
     public $TopicRulePayload;
 
     /**
-     * @param string $RuleName 规则名称
-     * @param TopicRulePayload $TopicRulePayload 规则内容
+     * @var string <p>实例id</p>
+     */
+    public $InstanceId;
+
+    /**
+     * @param string $RuleName <p>规则名称</p>
+     * @param TopicRulePayload $TopicRulePayload <p>规则内容</p>
+     * @param string $InstanceId <p>实例id</p>
      */
     function __construct()
     {
@@ -61,6 +69,10 @@ class CreateTopicRuleRequest extends AbstractModel
         if (array_key_exists("TopicRulePayload",$param) and $param["TopicRulePayload"] !== null) {
             $this->TopicRulePayload = new TopicRulePayload();
             $this->TopicRulePayload->deserialize($param["TopicRulePayload"]);
+        }
+
+        if (array_key_exists("InstanceId",$param) and $param["InstanceId"] !== null) {
+            $this->InstanceId = $param["InstanceId"];
         }
     }
 }

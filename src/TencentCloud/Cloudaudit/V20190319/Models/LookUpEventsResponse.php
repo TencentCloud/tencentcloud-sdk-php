@@ -20,36 +20,36 @@ use TencentCloud\Common\AbstractModel;
 /**
  * LookUpEvents返回参数结构体
  *
- * @method string getNextToken() 获取查看更多日志的凭证
- * @method void setNextToken(string $NextToken) 设置查看更多日志的凭证
- * @method array getEvents() 获取日志集合
- * @method void setEvents(array $Events) 设置日志集合
- * @method boolean getListOver() 获取日志集合是否结束
- * @method void setListOver(boolean $ListOver) 设置日志集合是否结束
- * @method integer getTotalCount() 获取数量
- * @method void setTotalCount(integer $TotalCount) 设置数量
+ * @method string getNextToken() 获取<p>查看更多日志的凭证</p>
+ * @method void setNextToken(string $NextToken) 设置<p>查看更多日志的凭证</p>
+ * @method array getEvents() 获取<p>日志集合</p>
+ * @method void setEvents(array $Events) 设置<p>日志集合</p>
+ * @method boolean getListOver() 获取<p>日志集合是否结束</p>
+ * @method void setListOver(boolean $ListOver) 设置<p>日志集合是否结束</p>
+ * @method integer getTotalCount() 获取<p>数量</p>
+ * @method void setTotalCount(integer $TotalCount) 设置<p>数量</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class LookUpEventsResponse extends AbstractModel
 {
     /**
-     * @var string 查看更多日志的凭证
+     * @var string <p>查看更多日志的凭证</p>
      */
     public $NextToken;
 
     /**
-     * @var array 日志集合
+     * @var array <p>日志集合</p>
      */
     public $Events;
 
     /**
-     * @var boolean 日志集合是否结束
+     * @var boolean <p>日志集合是否结束</p>
      */
     public $ListOver;
 
     /**
-     * @var integer 数量
+     * @var integer <p>数量</p>
      */
     public $TotalCount;
 
@@ -59,10 +59,10 @@ class LookUpEventsResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $NextToken 查看更多日志的凭证
-     * @param array $Events 日志集合
-     * @param boolean $ListOver 日志集合是否结束
-     * @param integer $TotalCount 数量
+     * @param string $NextToken <p>查看更多日志的凭证</p>
+     * @param array $Events <p>日志集合</p>
+     * @param boolean $ListOver <p>日志集合是否结束</p>
+     * @param integer $TotalCount <p>数量</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

@@ -26,6 +26,10 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setInstanceId(string $InstanceId) 设置节点实例ID。
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getPrivateIp() 获取节点内网IP。
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setPrivateIp(string $PrivateIp) 设置节点内网IP。
+注意：此字段可能返回 null，表示取不到有效值。
  * @method string getZone() 获取节点所在可用区信息。
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setZone(string $Zone) 设置节点所在可用区信息。
@@ -33,6 +37,10 @@ use TencentCloud\Common\AbstractModel;
  * @method string getNodeState() 获取节点状态。<li>SUBMITTED：已完成提交。</li><li>CREATING：创建中。</li><li>CREATED：完成创建。</li><li>INITING：初始化中。</li><li>INIT_FAILED：初始化失败。</li><li>RUNNING：运行中。</li><li>DELETING：销毁中。</li>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setNodeState(string $NodeState) 设置节点状态。<li>SUBMITTED：已完成提交。</li><li>CREATING：创建中。</li><li>CREATED：完成创建。</li><li>INITING：初始化中。</li><li>INIT_FAILED：初始化失败。</li><li>RUNNING：运行中。</li><li>DELETING：销毁中。</li>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getHealthStatus() 获取节点巡检健康态(集群一致性巡检落库核销, 独立于 NodeState 生命周期态)。<li>HEALTHY：健康。</li><li>ABNORMAL：异常。</li><li>UNKNOWN：未知(从未被巡检覆盖/新加入节点)。</li>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setHealthStatus(string $HealthStatus) 设置节点巡检健康态(集群一致性巡检落库核销, 独立于 NodeState 生命周期态)。<li>HEALTHY：健康。</li><li>ABNORMAL：异常。</li><li>UNKNOWN：未知(从未被巡检覆盖/新加入节点)。</li>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method string getImageId() 获取镜像ID。
 注意：此字段可能返回 null，表示取不到有效值。
@@ -75,6 +83,12 @@ class NodeOverview extends AbstractModel
     public $InstanceId;
 
     /**
+     * @var string 节点内网IP。
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $PrivateIp;
+
+    /**
      * @var string 节点所在可用区信息。
 注意：此字段可能返回 null，表示取不到有效值。
      */
@@ -85,6 +99,12 @@ class NodeOverview extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $NodeState;
+
+    /**
+     * @var string 节点巡检健康态(集群一致性巡检落库核销, 独立于 NodeState 生命周期态)。<li>HEALTHY：健康。</li><li>ABNORMAL：异常。</li><li>UNKNOWN：未知(从未被巡检覆盖/新加入节点)。</li>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $HealthStatus;
 
     /**
      * @var string 镜像ID。
@@ -135,9 +155,13 @@ class NodeOverview extends AbstractModel
      * @param string $ClusterId 集群ID
      * @param string $InstanceId 节点实例ID。
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $PrivateIp 节点内网IP。
+注意：此字段可能返回 null，表示取不到有效值。
      * @param string $Zone 节点所在可用区信息。
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $NodeState 节点状态。<li>SUBMITTED：已完成提交。</li><li>CREATING：创建中。</li><li>CREATED：完成创建。</li><li>INITING：初始化中。</li><li>INIT_FAILED：初始化失败。</li><li>RUNNING：运行中。</li><li>DELETING：销毁中。</li>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $HealthStatus 节点巡检健康态(集群一致性巡检落库核销, 独立于 NodeState 生命周期态)。<li>HEALTHY：健康。</li><li>ABNORMAL：异常。</li><li>UNKNOWN：未知(从未被巡检覆盖/新加入节点)。</li>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $ImageId 镜像ID。
 注意：此字段可能返回 null，表示取不到有效值。
@@ -174,12 +198,20 @@ class NodeOverview extends AbstractModel
             $this->InstanceId = $param["InstanceId"];
         }
 
+        if (array_key_exists("PrivateIp",$param) and $param["PrivateIp"] !== null) {
+            $this->PrivateIp = $param["PrivateIp"];
+        }
+
         if (array_key_exists("Zone",$param) and $param["Zone"] !== null) {
             $this->Zone = $param["Zone"];
         }
 
         if (array_key_exists("NodeState",$param) and $param["NodeState"] !== null) {
             $this->NodeState = $param["NodeState"];
+        }
+
+        if (array_key_exists("HealthStatus",$param) and $param["HealthStatus"] !== null) {
+            $this->HealthStatus = $param["HealthStatus"];
         }
 
         if (array_key_exists("ImageId",$param) and $param["ImageId"] !== null) {

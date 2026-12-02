@@ -82,6 +82,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSuggestScheme(string $SuggestScheme) 设置<p>修复建议</p>
  * @method array getRecentLoginList() 获取<p>最近登录历史</p>
  * @method void setRecentLoginList(array $RecentLoginList) 设置<p>最近登录历史</p>
+ * @method string getMachineType() 获取<p>机器类型</p>
+ * @method void setMachineType(string $MachineType) 设置<p>机器类型</p>
  */
 class HostLoginList extends AbstractModel
 {
@@ -241,6 +243,11 @@ class HostLoginList extends AbstractModel
     public $RecentLoginList;
 
     /**
+     * @var string <p>机器类型</p>
+     */
+    public $MachineType;
+
+    /**
      * @param integer $Id <p>记录Id</p>
      * @param string $Uuid <p>主机Uuid</p>
      * @param string $MachineIp <p>主机ip</p>
@@ -272,6 +279,7 @@ class HostLoginList extends AbstractModel
      * @param string $HarmDescribe <p>危害描述</p>
      * @param string $SuggestScheme <p>修复建议</p>
      * @param array $RecentLoginList <p>最近登录历史</p>
+     * @param string $MachineType <p>机器类型</p>
      */
     function __construct()
     {
@@ -415,6 +423,10 @@ class HostLoginList extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->RecentLoginList, $obj);
             }
+        }
+
+        if (array_key_exists("MachineType",$param) and $param["MachineType"] !== null) {
+            $this->MachineType = $param["MachineType"];
         }
     }
 }

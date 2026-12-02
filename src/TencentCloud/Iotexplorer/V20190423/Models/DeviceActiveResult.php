@@ -20,55 +20,55 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 设备激活结果数据
  *
- * @method string getModelId() 获取模板ID
+ * @method string getModelId() 获取<p>模板ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setModelId(string $ModelId) 设置模板ID
+ * @method void setModelId(string $ModelId) 设置<p>模板ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getSn() 获取SN信息
- * @method void setSn(string $Sn) 设置SN信息
- * @method integer getErrCode() 获取设备激活状态，0：激活成功；50011：系统错误；50012：产品不存在；50013：设备不存在；50014：产品无权限；50015：不是音视频产品；50016：SN格式错误；50017：激活码类型错误；50018：激活次数限频；50019：激活码不足；50020：SN已暂停；
- * @method void setErrCode(integer $ErrCode) 设置设备激活状态，0：激活成功；50011：系统错误；50012：产品不存在；50013：设备不存在；50014：产品无权限；50015：不是音视频产品；50016：SN格式错误；50017：激活码类型错误；50018：激活次数限频；50019：激活码不足；50020：SN已暂停；
- * @method string getErrMessage() 获取错误信息
- * @method void setErrMessage(string $ErrMessage) 设置错误信息
- * @method integer getExpireTime() 获取过期时间
- * @method void setExpireTime(integer $ExpireTime) 设置过期时间
+ * @method string getSn() 获取<p>SN信息</p>
+ * @method void setSn(string $Sn) 设置<p>SN信息</p>
+ * @method integer getErrCode() 获取<p>设备激活结果（错误码）</p><p>枚举值：</p><ul><li>0： 激活成功</li><li>50011： 系统错误</li><li>50012： 产品不存在</li><li>50013： 设备不存在</li><li>50014： 产品无权限</li><li>50015： 不是音视频产品</li><li>50016： SN格式错误</li><li>50017： 激活码类型错误</li><li>50018： 激活次数限频</li><li>50019： 激活码不足</li><li>50020： SN已暂停</li></ul>
+ * @method void setErrCode(integer $ErrCode) 设置<p>设备激活结果（错误码）</p><p>枚举值：</p><ul><li>0： 激活成功</li><li>50011： 系统错误</li><li>50012： 产品不存在</li><li>50013： 设备不存在</li><li>50014： 产品无权限</li><li>50015： 不是音视频产品</li><li>50016： SN格式错误</li><li>50017： 激活码类型错误</li><li>50018： 激活次数限频</li><li>50019： 激活码不足</li><li>50020： SN已暂停</li></ul>
+ * @method string getErrMessage() 获取<p>错误信息</p>
+ * @method void setErrMessage(string $ErrMessage) 设置<p>错误信息</p>
+ * @method integer getExpireTime() 获取<p>过期时间</p>
+ * @method void setExpireTime(integer $ExpireTime) 设置<p>过期时间</p>
  */
 class DeviceActiveResult extends AbstractModel
 {
     /**
-     * @var string 模板ID
+     * @var string <p>模板ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @deprecated
      */
     public $ModelId;
 
     /**
-     * @var string SN信息
+     * @var string <p>SN信息</p>
      */
     public $Sn;
 
     /**
-     * @var integer 设备激活状态，0：激活成功；50011：系统错误；50012：产品不存在；50013：设备不存在；50014：产品无权限；50015：不是音视频产品；50016：SN格式错误；50017：激活码类型错误；50018：激活次数限频；50019：激活码不足；50020：SN已暂停；
+     * @var integer <p>设备激活结果（错误码）</p><p>枚举值：</p><ul><li>0： 激活成功</li><li>50011： 系统错误</li><li>50012： 产品不存在</li><li>50013： 设备不存在</li><li>50014： 产品无权限</li><li>50015： 不是音视频产品</li><li>50016： SN格式错误</li><li>50017： 激活码类型错误</li><li>50018： 激活次数限频</li><li>50019： 激活码不足</li><li>50020： SN已暂停</li></ul>
      */
     public $ErrCode;
 
     /**
-     * @var string 错误信息
+     * @var string <p>错误信息</p>
      */
     public $ErrMessage;
 
     /**
-     * @var integer 过期时间
+     * @var integer <p>过期时间</p>
      */
     public $ExpireTime;
 
     /**
-     * @param string $ModelId 模板ID
+     * @param string $ModelId <p>模板ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $Sn SN信息
-     * @param integer $ErrCode 设备激活状态，0：激活成功；50011：系统错误；50012：产品不存在；50013：设备不存在；50014：产品无权限；50015：不是音视频产品；50016：SN格式错误；50017：激活码类型错误；50018：激活次数限频；50019：激活码不足；50020：SN已暂停；
-     * @param string $ErrMessage 错误信息
-     * @param integer $ExpireTime 过期时间
+     * @param string $Sn <p>SN信息</p>
+     * @param integer $ErrCode <p>设备激活结果（错误码）</p><p>枚举值：</p><ul><li>0： 激活成功</li><li>50011： 系统错误</li><li>50012： 产品不存在</li><li>50013： 设备不存在</li><li>50014： 产品无权限</li><li>50015： 不是音视频产品</li><li>50016： SN格式错误</li><li>50017： 激活码类型错误</li><li>50018： 激活次数限频</li><li>50019： 激活码不足</li><li>50020： SN已暂停</li></ul>
+     * @param string $ErrMessage <p>错误信息</p>
+     * @param integer $ExpireTime <p>过期时间</p>
      */
     function __construct()
     {

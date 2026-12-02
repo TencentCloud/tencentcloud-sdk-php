@@ -83,6 +83,7 @@ use TencentCloud\Databuddy\V20260715\Models as Models;
  * @method Models\DeleteQueryResponse DeleteQuery(Models\DeleteQueryRequest $req) 删除SQL脚本
  * @method Models\DeleteScheduledTaskResponse DeleteScheduledTask(Models\DeleteScheduledTaskRequest $req) 删除定时任务。
  * @method Models\DeleteSchemaResponse DeleteSchema(Models\DeleteSchemaRequest $req) 删除schema
+ * @method Models\DeleteSemanticModelResponse DeleteSemanticModel(Models\DeleteSemanticModelRequest $req) 删除语义实体（YAML格式）
  * @method Models\DeleteTableResponse DeleteTable(Models\DeleteTableRequest $req) 删除table
  * @method Models\DeleteTagsResponse DeleteTags(Models\DeleteTagsRequest $req) 批量删除标签。治理标签会转换为自定义标签而非物理删除。
  * @method Models\DeleteViewResponse DeleteView(Models\DeleteViewRequest $req) 删除view
@@ -90,6 +91,9 @@ use TencentCloud\Databuddy\V20260715\Models as Models;
  * @method Models\DeleteWorkflowResponse DeleteWorkflow(Models\DeleteWorkflowRequest $req) 删除工作流
  * @method Models\DeleteWorkspaceResponse DeleteWorkspace(Models\DeleteWorkspaceRequest $req) 删除工作空间
  * @method Models\DeleteWorkspaceRoleResponse DeleteWorkspaceRole(Models\DeleteWorkspaceRoleRequest $req) 删除工作空间角色
+ * @method Models\DisableSemanticModelResponse DisableSemanticModel(Models\DisableSemanticModelRequest $req) 下线语义实体（YAML格式）
+ * @method Models\EnableSemanticModelResponse EnableSemanticModel(Models\EnableSemanticModelRequest $req) 上线语义实体（YAML格式）
+ * @method Models\ExportSemanticModelResponse ExportSemanticModel(Models\ExportSemanticModelRequest $req) 导出语义资产（YAML格式）
  * @method Models\GetAnalysisSpaceResponse GetAnalysisSpace(Models\GetAnalysisSpaceRequest $req) 获取分析空间详情（仅基础信息，不含资源列表）。资源列表请调用 ListAnalysisSpaceResources。
  * @method Models\GetAssetTagsResponse GetAssetTags(Models\GetAssetTagsRequest $req) 批量查询资产的标签信息。
  * @method Models\GetCatalogResponse GetCatalog(Models\GetCatalogRequest $req) 查询catalog详情
@@ -122,6 +126,7 @@ use TencentCloud\Databuddy\V20260715\Models as Models;
  * @method Models\GetQueryResponse GetQuery(Models\GetQueryRequest $req) 获取SQL脚本详情
  * @method Models\GetQueryRunResponse GetQueryRun(Models\GetQueryRunRequest $req) 获取SQL脚本运行记录的结果
  * @method Models\GetSchemaResponse GetSchema(Models\GetSchemaRequest $req) 查询schema详情
+ * @method Models\GetSemanticModelResponse GetSemanticModel(Models\GetSemanticModelRequest $req) 查询单个语义模型详情
  * @method Models\GetSessionStatusResponse GetSessionStatus(Models\GetSessionStatusRequest $req) 查询会话任务运行状态（支持批量）
  * @method Models\GetTableResponse GetTable(Models\GetTableRequest $req) 查询table详情
  * @method Models\GetTablesResponse GetTables(Models\GetTablesRequest $req) 批量获取表的元数据。使用场景：根据表的全名列表（catalogName.schemaName.tableName）批量获取表的详细元数据信息。前置条件：需要有对应workspace的读权限，仅返回当前workspace有权限的catalog下的表。权限校验：通过getAuthedCatalogNames获取有权限的catalogName进行过滤，不在权限范围内的表会被静默跳过。限制：FullNames最大支持20个表全名
@@ -156,6 +161,7 @@ use TencentCloud\Databuddy\V20260715\Models as Models;
  * @method Models\ListScheduledTasksResponse ListScheduledTasks(Models\ListScheduledTasksRequest $req) 分页查询工作空间下的定时任务列表；支持按 SessionType、AnalysisSpaceId、TaskName 过滤。返回内容包含任务的完整详情，含 SkillIds 与 MCPIds。
  * @method Models\ListSchemaNamesResponse ListSchemaNames(Models\ListSchemaNamesRequest $req) 分页查询数据库名称列表
  * @method Models\ListSchemasResponse ListSchemas(Models\ListSchemasRequest $req) 获取schema列表
+ * @method Models\ListSemanticModelsResponse ListSemanticModels(Models\ListSemanticModelsRequest $req) 查询语义模型列表
  * @method Models\ListTableNamesResponse ListTableNames(Models\ListTableNamesRequest $req) 分页查询数据表名称列表
  * @method Models\ListTablesResponse ListTables(Models\ListTablesRequest $req) 获取table列表
  * @method Models\ListTagsResponse ListTags(Models\ListTagsRequest $req) 查询标签列表，支持按条件过滤，包含分页功能。

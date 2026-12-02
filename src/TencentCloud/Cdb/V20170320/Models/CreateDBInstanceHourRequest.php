@@ -112,6 +112,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setFourthZone(string $FourthZone) 设置<p>备库 3 的可用区信息，默认为空，购买四节点主实例时可指定该参数。</p>
  * @method AutoStrategy getAutoStrategy() 获取<p>弹性扩容参数（如果不传，则不开启）</p>
  * @method void setAutoStrategy(AutoStrategy $AutoStrategy) 设置<p>弹性扩容参数（如果不传，则不开启）</p>
+ * @method boolean getSemiSyncAutoDegrade() 获取<p>支持半同步自定义降级</p>
+ * @method void setSemiSyncAutoDegrade(boolean $SemiSyncAutoDegrade) 设置<p>支持半同步自定义降级</p>
  */
 class CreateDBInstanceHourRequest extends AbstractModel
 {
@@ -346,6 +348,11 @@ class CreateDBInstanceHourRequest extends AbstractModel
     public $AutoStrategy;
 
     /**
+     * @var boolean <p>支持半同步自定义降级</p>
+     */
+    public $SemiSyncAutoDegrade;
+
+    /**
      * @param integer $GoodsNum <p>实例数量，默认值为 1，最小值 1，最大值为 100。</p>
      * @param integer $Memory <p>实例内存大小，单位：MB，请使用 <a href="https://cloud.tencent.com/document/api/236/17229">获取云数据库可售卖规格</a> 接口获取可创建的内存规格。</p>
      * @param integer $Volume <p>实例硬盘大小，单位：GB，请使用 <a href="https://cloud.tencent.com/document/api/236/17229">获取云数据库可售卖规格</a> 接口获取可创建的硬盘范围。</p>
@@ -392,6 +399,7 @@ class CreateDBInstanceHourRequest extends AbstractModel
      * @param string $DestroyProtect <p>开启或关闭实例销毁保护。on-开启，off-关闭</p>
      * @param string $FourthZone <p>备库 3 的可用区信息，默认为空，购买四节点主实例时可指定该参数。</p>
      * @param AutoStrategy $AutoStrategy <p>弹性扩容参数（如果不传，则不开启）</p>
+     * @param boolean $SemiSyncAutoDegrade <p>支持半同步自定义降级</p>
      */
     function __construct()
     {
@@ -601,6 +609,10 @@ class CreateDBInstanceHourRequest extends AbstractModel
         if (array_key_exists("AutoStrategy",$param) and $param["AutoStrategy"] !== null) {
             $this->AutoStrategy = new AutoStrategy();
             $this->AutoStrategy->deserialize($param["AutoStrategy"]);
+        }
+
+        if (array_key_exists("SemiSyncAutoDegrade",$param) and $param["SemiSyncAutoDegrade"] !== null) {
+            $this->SemiSyncAutoDegrade = $param["SemiSyncAutoDegrade"];
         }
     }
 }

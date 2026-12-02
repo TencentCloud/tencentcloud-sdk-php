@@ -146,6 +146,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDedicatedIPCount(integer $DedicatedIPCount) 设置<p>已经配置独享ip的数量</p>
  * @method array getTagInfos() 获取<p>标签结构体</p>
  * @method void setTagInfos(array $TagInfos) 设置<p>标签结构体</p>
+ * @method RCEExtendPkg getRCEExtendPkg() 获取<p>RCE QPS扩展包</p>
+ * @method void setRCEExtendPkg(RCEExtendPkg $RCEExtendPkg) 设置<p>RCE QPS扩展包</p>
  */
 class AfterPayInstanceInfo extends AbstractModel
 {
@@ -465,6 +467,11 @@ class AfterPayInstanceInfo extends AbstractModel
     public $TagInfos;
 
     /**
+     * @var RCEExtendPkg <p>RCE QPS扩展包</p>
+     */
+    public $RCEExtendPkg;
+
+    /**
      * @param integer $AppId <p>用户appid</p>
      * @param string $InstanceId <p>实例唯一ID</p>
      * @param string $InstanceName <p>实例名称</p>
@@ -528,6 +535,7 @@ class AfterPayInstanceInfo extends AbstractModel
      * @param DedicatedIPPkg $DedicatedIPPkg <p>独享ip资源信息</p>
      * @param integer $DedicatedIPCount <p>已经配置独享ip的数量</p>
      * @param array $TagInfos <p>标签结构体</p>
+     * @param RCEExtendPkg $RCEExtendPkg <p>RCE QPS扩展包</p>
      */
     function __construct()
     {
@@ -816,6 +824,11 @@ class AfterPayInstanceInfo extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->TagInfos, $obj);
             }
+        }
+
+        if (array_key_exists("RCEExtendPkg",$param) and $param["RCEExtendPkg"] !== null) {
+            $this->RCEExtendPkg = new RCEExtendPkg();
+            $this->RCEExtendPkg->deserialize($param["RCEExtendPkg"]);
         }
     }
 }

@@ -42,6 +42,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPageUrl(string $PageUrl) 设置<p>页面 URL</p>
  * @method string getNormalizedPageUrl() 获取<p>归一化页面 URL</p>
  * @method void setNormalizedPageUrl(string $NormalizedPageUrl) 设置<p>归一化页面 URL</p>
+ * @method string getReferrer() 获取<p>来源页 URL；无来源页时省略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setReferrer(string $Referrer) 设置<p>来源页 URL；无来源页时省略</p>
+注意：此字段可能返回 null，表示取不到有效值。
  * @method string getPageTitle() 获取<p>页面标题</p>
  * @method void setPageTitle(string $PageTitle) 设置<p>页面标题</p>
  * @method string getPlatform() 获取<p>平台</p>
@@ -151,6 +155,12 @@ class ExplorationEventItem extends AbstractModel
      * @var string <p>归一化页面 URL</p>
      */
     public $NormalizedPageUrl;
+
+    /**
+     * @var string <p>来源页 URL；无来源页时省略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $Referrer;
 
     /**
      * @var string <p>页面标题</p>
@@ -282,6 +292,8 @@ class ExplorationEventItem extends AbstractModel
      * @param string $DeviceId <p>设备 ID</p>
      * @param string $PageUrl <p>页面 URL</p>
      * @param string $NormalizedPageUrl <p>归一化页面 URL</p>
+     * @param string $Referrer <p>来源页 URL；无来源页时省略</p>
+注意：此字段可能返回 null，表示取不到有效值。
      * @param string $PageTitle <p>页面标题</p>
      * @param string $Platform <p>平台</p>
      * @param string $AppVersion <p>应用版本</p>
@@ -364,6 +376,10 @@ class ExplorationEventItem extends AbstractModel
 
         if (array_key_exists("NormalizedPageUrl",$param) and $param["NormalizedPageUrl"] !== null) {
             $this->NormalizedPageUrl = $param["NormalizedPageUrl"];
+        }
+
+        if (array_key_exists("Referrer",$param) and $param["Referrer"] !== null) {
+            $this->Referrer = $param["Referrer"];
         }
 
         if (array_key_exists("PageTitle",$param) and $param["PageTitle"] !== null) {

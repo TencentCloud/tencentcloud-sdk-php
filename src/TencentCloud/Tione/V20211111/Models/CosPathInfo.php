@@ -20,46 +20,54 @@ use TencentCloud\Common\AbstractModel;
 /**
  * cos的路径信息
  *
- * @method string getBucket() 获取存储桶
+ * @method string getBucket() 获取<p>存储桶</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setBucket(string $Bucket) 设置存储桶
+ * @method void setBucket(string $Bucket) 设置<p>存储桶</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getRegion() 获取所在地域
+ * @method string getRegion() 获取<p>所在地域</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setRegion(string $Region) 设置所在地域
+ * @method void setRegion(string $Region) 设置<p>所在地域</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method array getPaths() 获取路径列表，目前只支持单个
+ * @method array getPaths() 获取<p>路径列表，目前只支持单个</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setPaths(array $Paths) 设置路径列表，目前只支持单个
+ * @method void setPaths(array $Paths) 设置<p>路径列表，目前只支持单个</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getMountParams() 获取<p>COSFS 自定义挂载参数，用于覆盖 cosfs2 默认配置。</p>
+ * @method void setMountParams(string $MountParams) 设置<p>COSFS 自定义挂载参数，用于覆盖 cosfs2 默认配置。</p>
  */
 class CosPathInfo extends AbstractModel
 {
     /**
-     * @var string 存储桶
+     * @var string <p>存储桶</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Bucket;
 
     /**
-     * @var string 所在地域
+     * @var string <p>所在地域</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Region;
 
     /**
-     * @var array 路径列表，目前只支持单个
+     * @var array <p>路径列表，目前只支持单个</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Paths;
 
     /**
-     * @param string $Bucket 存储桶
+     * @var string <p>COSFS 自定义挂载参数，用于覆盖 cosfs2 默认配置。</p>
+     */
+    public $MountParams;
+
+    /**
+     * @param string $Bucket <p>存储桶</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $Region 所在地域
+     * @param string $Region <p>所在地域</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param array $Paths 路径列表，目前只支持单个
+     * @param array $Paths <p>路径列表，目前只支持单个</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $MountParams <p>COSFS 自定义挂载参数，用于覆盖 cosfs2 默认配置。</p>
      */
     function __construct()
     {
@@ -84,6 +92,10 @@ class CosPathInfo extends AbstractModel
 
         if (array_key_exists("Paths",$param) and $param["Paths"] !== null) {
             $this->Paths = $param["Paths"];
+        }
+
+        if (array_key_exists("MountParams",$param) and $param["MountParams"] !== null) {
+            $this->MountParams = $param["MountParams"];
         }
     }
 }

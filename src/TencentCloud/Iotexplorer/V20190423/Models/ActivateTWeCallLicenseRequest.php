@@ -20,35 +20,35 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ActivateTWeCallLicense请求参数结构体
  *
- * @method integer getPkgType() 获取TWecall类型：0-体验套餐；1-基础版；3-高级版；
- * @method void setPkgType(integer $PkgType) 设置TWecall类型：0-体验套餐；1-基础版；3-高级版；
- * @method string getMiniProgramAppId() 获取参数已弃用，不用传参
- * @method void setMiniProgramAppId(string $MiniProgramAppId) 设置参数已弃用，不用传参
- * @method array getDeviceList() 获取设备列表
- * @method void setDeviceList(array $DeviceList) 设置设备列表
+ * @method integer getPkgType() 获取<p>微信通话(TWeCall)激活码规格：0-体验套餐；1-基础版；3-高级版；5-纯音频</p><p>枚举值：</p><ul><li>0： 体验套餐</li><li>1： 基础版</li><li>2： 高级版</li><li>5： 纯音频</li></ul>
+ * @method void setPkgType(integer $PkgType) 设置<p>微信通话(TWeCall)激活码规格：0-体验套餐；1-基础版；3-高级版；5-纯音频</p><p>枚举值：</p><ul><li>0： 体验套餐</li><li>1： 基础版</li><li>2： 高级版</li><li>5： 纯音频</li></ul>
+ * @method string getMiniProgramAppId() 获取<p>参数已弃用，不用传参</p>
+ * @method void setMiniProgramAppId(string $MiniProgramAppId) 设置<p>参数已弃用，不用传参</p>
+ * @method array getDeviceList() 获取<p>待激活的微信通话服务设备列表。每一个Sn必须是在平台创建的产品ID_设备名称的组合</p>
+ * @method void setDeviceList(array $DeviceList) 设置<p>待激活的微信通话服务设备列表。每一个Sn必须是在平台创建的产品ID_设备名称的组合</p>
  */
 class ActivateTWeCallLicenseRequest extends AbstractModel
 {
     /**
-     * @var integer TWecall类型：0-体验套餐；1-基础版；3-高级版；
+     * @var integer <p>微信通话(TWeCall)激活码规格：0-体验套餐；1-基础版；3-高级版；5-纯音频</p><p>枚举值：</p><ul><li>0： 体验套餐</li><li>1： 基础版</li><li>2： 高级版</li><li>5： 纯音频</li></ul>
      */
     public $PkgType;
 
     /**
-     * @var string 参数已弃用，不用传参
+     * @var string <p>参数已弃用，不用传参</p>
      * @deprecated
      */
     public $MiniProgramAppId;
 
     /**
-     * @var array 设备列表
+     * @var array <p>待激活的微信通话服务设备列表。每一个Sn必须是在平台创建的产品ID_设备名称的组合</p>
      */
     public $DeviceList;
 
     /**
-     * @param integer $PkgType TWecall类型：0-体验套餐；1-基础版；3-高级版；
-     * @param string $MiniProgramAppId 参数已弃用，不用传参
-     * @param array $DeviceList 设备列表
+     * @param integer $PkgType <p>微信通话(TWeCall)激活码规格：0-体验套餐；1-基础版；3-高级版；5-纯音频</p><p>枚举值：</p><ul><li>0： 体验套餐</li><li>1： 基础版</li><li>2： 高级版</li><li>5： 纯音频</li></ul>
+     * @param string $MiniProgramAppId <p>参数已弃用，不用传参</p>
+     * @param array $DeviceList <p>待激活的微信通话服务设备列表。每一个Sn必须是在平台创建的产品ID_设备名称的组合</p>
      */
     function __construct()
     {

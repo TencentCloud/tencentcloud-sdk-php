@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method BatchS3SourceInfo getInputStorage() 获取<p>批量输入源信息（目录前缀）</p>
  * @method void setInputStorage(BatchS3SourceInfo $InputStorage) 设置<p>批量输入源信息（目录前缀）</p>
- * @method integer getAnnotationType() 获取<p>标注模式（当前仅开放精标注）</p><p>枚举值：</p><ul><li>3： 精标注</li></ul>
- * @method void setAnnotationType(integer $AnnotationType) 设置<p>标注模式（当前仅开放精标注）</p><p>枚举值：</p><ul><li>3： 精标注</li></ul>
+ * @method integer getAnnotationType() 获取<p>标注模式（当前仅开放精标注）</p><p>枚举值：</p><ul><li>3： 精标注</li><li>2： 粗标注</li></ul>
+ * @method void setAnnotationType(integer $AnnotationType) 设置<p>标注模式（当前仅开放精标注）</p><p>枚举值：</p><ul><li>3： 精标注</li><li>2： 粗标注</li></ul>
  * @method AnnotationContext getAnnotationContext() 获取<p>标注上下文信息</p>
  * @method void setAnnotationContext(AnnotationContext $AnnotationContext) 设置<p>标注上下文信息</p>
  * @method ProcessParams getProcessParams() 获取<p>标注处理参数，预留字段，当前无效</p>
@@ -43,7 +43,7 @@ class CreateBatchVideoAnnotationJobRequest extends AbstractModel
     public $InputStorage;
 
     /**
-     * @var integer <p>标注模式（当前仅开放精标注）</p><p>枚举值：</p><ul><li>3： 精标注</li></ul>
+     * @var integer <p>标注模式（当前仅开放精标注）</p><p>枚举值：</p><ul><li>3： 精标注</li><li>2： 粗标注</li></ul>
      */
     public $AnnotationType;
 
@@ -74,7 +74,7 @@ class CreateBatchVideoAnnotationJobRequest extends AbstractModel
 
     /**
      * @param BatchS3SourceInfo $InputStorage <p>批量输入源信息（目录前缀）</p>
-     * @param integer $AnnotationType <p>标注模式（当前仅开放精标注）</p><p>枚举值：</p><ul><li>3： 精标注</li></ul>
+     * @param integer $AnnotationType <p>标注模式（当前仅开放精标注）</p><p>枚举值：</p><ul><li>3： 精标注</li><li>2： 粗标注</li></ul>
      * @param AnnotationContext $AnnotationContext <p>标注上下文信息</p>
      * @param ProcessParams $ProcessParams <p>标注处理参数，预留字段，当前无效</p>
      * @param OutputStorage $OutputStorage <p>批量结果输出存储信息，不传则不投递</p>

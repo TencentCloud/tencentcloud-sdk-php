@@ -26,6 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setMode(string $Mode) 设置<p>云数据库的模式，目前仅支持传入 &quot;protectMode&quot; 表示修改主从同步方式。</p>
  * @method integer getProtectMode() 获取<p>数据同步方式，可选值：0-异步复制，1-半同步复制，2-强同步复制。</p>
  * @method void setProtectMode(integer $ProtectMode) 设置<p>数据同步方式，可选值：0-异步复制，1-半同步复制，2-强同步复制。</p>
+ * @method boolean getSemiSyncAutoDegrade() 获取<p>支持半同步自定义降级</p>
+ * @method void setSemiSyncAutoDegrade(boolean $SemiSyncAutoDegrade) 设置<p>支持半同步自定义降级</p>
  */
 class ModifyDBInstanceModesRequest extends AbstractModel
 {
@@ -45,9 +47,15 @@ class ModifyDBInstanceModesRequest extends AbstractModel
     public $ProtectMode;
 
     /**
+     * @var boolean <p>支持半同步自定义降级</p>
+     */
+    public $SemiSyncAutoDegrade;
+
+    /**
      * @param string $InstanceId <p>实例ID，格式如：cdb-c1nl9rpv，与云数据库控制台页面中显示的实例ID相同。</p>
      * @param string $Mode <p>云数据库的模式，目前仅支持传入 &quot;protectMode&quot; 表示修改主从同步方式。</p>
      * @param integer $ProtectMode <p>数据同步方式，可选值：0-异步复制，1-半同步复制，2-强同步复制。</p>
+     * @param boolean $SemiSyncAutoDegrade <p>支持半同步自定义降级</p>
      */
     function __construct()
     {
@@ -72,6 +80,10 @@ class ModifyDBInstanceModesRequest extends AbstractModel
 
         if (array_key_exists("ProtectMode",$param) and $param["ProtectMode"] !== null) {
             $this->ProtectMode = $param["ProtectMode"];
+        }
+
+        if (array_key_exists("SemiSyncAutoDegrade",$param) and $param["SemiSyncAutoDegrade"] !== null) {
+            $this->SemiSyncAutoDegrade = $param["SemiSyncAutoDegrade"];
         }
     }
 }

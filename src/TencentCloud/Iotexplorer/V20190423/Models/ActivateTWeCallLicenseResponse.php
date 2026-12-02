@@ -20,30 +20,30 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ActivateTWeCallLicense返回参数结构体
  *
- * @method array getDeviceList() 获取设备激活返回数据
- * @method void setDeviceList(array $DeviceList) 设置设备激活返回数据
- * @method array getFailureList() 获取设备激活失败返回数据
- * @method void setFailureList(array $FailureList) 设置设备激活失败返回数据
- * @method array getSuccessList() 获取设备激活成功返回数据
- * @method void setSuccessList(array $SuccessList) 设置设备激活成功返回数据
+ * @method array getDeviceList() 获取<p>设备激活返回数据</p>
+ * @method void setDeviceList(array $DeviceList) 设置<p>设备激活返回数据</p>
+ * @method array getFailureList() 获取<p>设备激活失败返回数据</p>
+ * @method void setFailureList(array $FailureList) 设置<p>设备激活失败返回数据</p>
+ * @method array getSuccessList() 获取<p>设备激活成功返回数据</p>
+ * @method void setSuccessList(array $SuccessList) 设置<p>设备激活成功返回数据</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class ActivateTWeCallLicenseResponse extends AbstractModel
 {
     /**
-     * @var array 设备激活返回数据
+     * @var array <p>设备激活返回数据</p>
      * @deprecated
      */
     public $DeviceList;
 
     /**
-     * @var array 设备激活失败返回数据
+     * @var array <p>设备激活失败返回数据</p>
      */
     public $FailureList;
 
     /**
-     * @var array 设备激活成功返回数据
+     * @var array <p>设备激活成功返回数据</p>
      */
     public $SuccessList;
 
@@ -53,9 +53,9 @@ class ActivateTWeCallLicenseResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param array $DeviceList 设备激活返回数据
-     * @param array $FailureList 设备激活失败返回数据
-     * @param array $SuccessList 设备激活成功返回数据
+     * @param array $DeviceList <p>设备激活返回数据</p>
+     * @param array $FailureList <p>设备激活失败返回数据</p>
+     * @param array $SuccessList <p>设备激活成功返回数据</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

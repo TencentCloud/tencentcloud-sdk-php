@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * RetryAnnotationTask请求参数结构体
  *
- * @method string getTaskId() 获取<p>处理项 ID，仅超时（3）或异常（4）状态可重试</p>
- * @method void setTaskId(string $TaskId) 设置<p>处理项 ID，仅超时（3）或异常（4）状态可重试</p>
+ * @method string getTaskId() 获取<p>处理项 ID</p><p>取值参考：</p><ul><li><a href="https://cloud.tencent.com/document/api/1584/137347">CreateVideoAnnotationJob</a></li><li><a href="https://cloud.tencent.com/document/api/1584/137348">CreateBatchVideoAnnotationJob</a></li></ul><p>仅超时（3）或异常（4）状态可重试</p>
+ * @method void setTaskId(string $TaskId) 设置<p>处理项 ID</p><p>取值参考：</p><ul><li><a href="https://cloud.tencent.com/document/api/1584/137347">CreateVideoAnnotationJob</a></li><li><a href="https://cloud.tencent.com/document/api/1584/137348">CreateBatchVideoAnnotationJob</a></li></ul><p>仅超时（3）或异常（4）状态可重试</p>
  */
 class RetryAnnotationTaskRequest extends AbstractModel
 {
     /**
-     * @var string <p>处理项 ID，仅超时（3）或异常（4）状态可重试</p>
+     * @var string <p>处理项 ID</p><p>取值参考：</p><ul><li><a href="https://cloud.tencent.com/document/api/1584/137347">CreateVideoAnnotationJob</a></li><li><a href="https://cloud.tencent.com/document/api/1584/137348">CreateBatchVideoAnnotationJob</a></li></ul><p>仅超时（3）或异常（4）状态可重试</p>
      */
     public $TaskId;
 
     /**
-     * @param string $TaskId <p>处理项 ID，仅超时（3）或异常（4）状态可重试</p>
+     * @param string $TaskId <p>处理项 ID</p><p>取值参考：</p><ul><li><a href="https://cloud.tencent.com/document/api/1584/137347">CreateVideoAnnotationJob</a></li><li><a href="https://cloud.tencent.com/document/api/1584/137348">CreateBatchVideoAnnotationJob</a></li></ul><p>仅超时（3）或异常（4）状态可重试</p>
      */
     function __construct()
     {

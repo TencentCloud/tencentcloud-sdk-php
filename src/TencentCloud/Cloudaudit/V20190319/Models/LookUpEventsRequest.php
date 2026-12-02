@@ -20,58 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * LookUpEvents请求参数结构体
  *
- * @method integer getStartTime() 获取开始时间
- * @method void setStartTime(integer $StartTime) 设置开始时间
- * @method integer getEndTime() 获取结束时间
- * @method void setEndTime(integer $EndTime) 设置结束时间
- * @method array getLookupAttributes() 获取检索条件
- * @method void setLookupAttributes(array $LookupAttributes) 设置检索条件
- * @method string getNextToken() 获取查看更多日志的凭证
- * @method void setNextToken(string $NextToken) 设置查看更多日志的凭证
- * @method integer getMaxResults() 获取返回日志的最大条数
- * @method void setMaxResults(integer $MaxResults) 设置返回日志的最大条数
- * @method string getMode() 获取操作审计模式，有效值：standard | quick，其中standard是标准模式，quick是极速模式。默认为标准模式
- * @method void setMode(string $Mode) 设置操作审计模式，有效值：standard | quick，其中standard是标准模式，quick是极速模式。默认为标准模式
+ * @method integer getStartTime() 获取<p>开始时间</p>
+ * @method void setStartTime(integer $StartTime) 设置<p>开始时间</p>
+ * @method integer getEndTime() 获取<p>结束时间</p>
+ * @method void setEndTime(integer $EndTime) 设置<p>结束时间</p>
+ * @method array getLookupAttributes() 获取<p>检索条件</p>
+ * @method void setLookupAttributes(array $LookupAttributes) 设置<p>检索条件</p>
+ * @method string getNextToken() 获取<p>查看更多日志的凭证</p>
+ * @method void setNextToken(string $NextToken) 设置<p>查看更多日志的凭证</p>
+ * @method integer getMaxResults() 获取<p>返回日志的最大条数</p>
+ * @method void setMaxResults(integer $MaxResults) 设置<p>返回日志的最大条数</p>
+ * @method string getMode() 获取<p>操作审计模式，有效值：standard | quick，其中standard是标准模式，quick是极速模式。默认为标准模式</p>
+ * @method void setMode(string $Mode) 设置<p>操作审计模式，有效值：standard | quick，其中standard是标准模式，quick是极速模式。默认为标准模式</p>
  */
 class LookUpEventsRequest extends AbstractModel
 {
     /**
-     * @var integer 开始时间
+     * @var integer <p>开始时间</p>
      */
     public $StartTime;
 
     /**
-     * @var integer 结束时间
+     * @var integer <p>结束时间</p>
      */
     public $EndTime;
 
     /**
-     * @var array 检索条件
+     * @var array <p>检索条件</p>
      */
     public $LookupAttributes;
 
     /**
-     * @var string 查看更多日志的凭证
+     * @var string <p>查看更多日志的凭证</p>
      */
     public $NextToken;
 
     /**
-     * @var integer 返回日志的最大条数
+     * @var integer <p>返回日志的最大条数</p>
      */
     public $MaxResults;
 
     /**
-     * @var string 操作审计模式，有效值：standard | quick，其中standard是标准模式，quick是极速模式。默认为标准模式
+     * @var string <p>操作审计模式，有效值：standard | quick，其中standard是标准模式，quick是极速模式。默认为标准模式</p>
      */
     public $Mode;
 
     /**
-     * @param integer $StartTime 开始时间
-     * @param integer $EndTime 结束时间
-     * @param array $LookupAttributes 检索条件
-     * @param string $NextToken 查看更多日志的凭证
-     * @param integer $MaxResults 返回日志的最大条数
-     * @param string $Mode 操作审计模式，有效值：standard | quick，其中standard是标准模式，quick是极速模式。默认为标准模式
+     * @param integer $StartTime <p>开始时间</p>
+     * @param integer $EndTime <p>结束时间</p>
+     * @param array $LookupAttributes <p>检索条件</p>
+     * @param string $NextToken <p>查看更多日志的凭证</p>
+     * @param integer $MaxResults <p>返回日志的最大条数</p>
+     * @param string $Mode <p>操作审计模式，有效值：standard | quick，其中standard是标准模式，quick是极速模式。默认为标准模式</p>
      */
     function __construct()
     {

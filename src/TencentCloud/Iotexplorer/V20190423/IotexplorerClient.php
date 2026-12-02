@@ -23,7 +23,7 @@ use TencentCloud\Common\Credential;
 use TencentCloud\Iotexplorer\V20190423\Models as Models;
 
 /**
- * @method Models\ActivateTWeCallLicenseResponse ActivateTWeCallLicense(Models\ActivateTWeCallLicenseRequest $req) 激活
+ * @method Models\ActivateTWeCallLicenseResponse ActivateTWeCallLicense(Models\ActivateTWeCallLicenseRequest $req) 激活微信通话(TWeCall)一个或多个激活码，设备呼叫微信小程序前，必须先激活后才具备拨打微信小程序的权限。
  * @method Models\ActivateTWeTalkResponse ActivateTWeTalk(Models\ActivateTWeTalkRequest $req) TWeTalk设备激活接口。
  * @method Models\BatchCreateTWeSeeRecognitionTaskResponse BatchCreateTWeSeeRecognitionTask(Models\BatchCreateTWeSeeRecognitionTaskRequest $req) 批量同步执行 TWeSee 语义理解任务
  * @method Models\BatchCreateTWeSeeSubscriptionResponse BatchCreateTWeSeeSubscription(Models\BatchCreateTWeSeeSubscriptionRequest $req) 批量开通 TWeSee 预付费订阅

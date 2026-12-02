@@ -22,6 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getInstanceID() 获取<p>实例 ID</p>
  * @method void setInstanceID(string $InstanceID) 设置<p>实例 ID</p>
+ * @method string getInstanceName() 获取<p>实例名称</p>
+ * @method void setInstanceName(string $InstanceName) 设置<p>实例名称</p>
  * @method string getContainerID() 获取<p>容器 ID</p>
  * @method void setContainerID(string $ContainerID) 设置<p>容器 ID</p>
  * @method string getPath() 获取<p>凭据所在路径</p>
@@ -41,6 +43,11 @@ class AIAgentCredentialLocation extends AbstractModel
      * @var string <p>实例 ID</p>
      */
     public $InstanceID;
+
+    /**
+     * @var string <p>实例名称</p>
+     */
+    public $InstanceName;
 
     /**
      * @var string <p>容器 ID</p>
@@ -74,6 +81,7 @@ class AIAgentCredentialLocation extends AbstractModel
 
     /**
      * @param string $InstanceID <p>实例 ID</p>
+     * @param string $InstanceName <p>实例名称</p>
      * @param string $ContainerID <p>容器 ID</p>
      * @param string $Path <p>凭据所在路径</p>
      * @param integer $Line <p>凭据所在行号</p>
@@ -96,6 +104,10 @@ class AIAgentCredentialLocation extends AbstractModel
         }
         if (array_key_exists("InstanceID",$param) and $param["InstanceID"] !== null) {
             $this->InstanceID = $param["InstanceID"];
+        }
+
+        if (array_key_exists("InstanceName",$param) and $param["InstanceName"] !== null) {
+            $this->InstanceName = $param["InstanceName"];
         }
 
         if (array_key_exists("ContainerID",$param) and $param["ContainerID"] !== null) {

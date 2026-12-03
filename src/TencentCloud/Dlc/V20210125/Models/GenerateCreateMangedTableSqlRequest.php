@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GenerateCreateMangedTableSql请求参数结构体
  *
- * @method TableBaseInfo getTableBaseInfo() 获取表基本信息
- * @method void setTableBaseInfo(TableBaseInfo $TableBaseInfo) 设置表基本信息
- * @method array getColumns() 获取表字段信息
- * @method void setColumns(array $Columns) 设置表字段信息
- * @method array getPartitions() 获取表分区信息
- * @method void setPartitions(array $Partitions) 设置表分区信息
- * @method array getProperties() 获取表属性信息
- * @method void setProperties(array $Properties) 设置表属性信息
- * @method array getUpsertKeys() 获取V2 upsert表 upsert键
- * @method void setUpsertKeys(array $UpsertKeys) 设置V2 upsert表 upsert键
+ * @method TableBaseInfo getTableBaseInfo() 获取<p>表基本信息</p>
+ * @method void setTableBaseInfo(TableBaseInfo $TableBaseInfo) 设置<p>表基本信息</p>
+ * @method array getColumns() 获取<p>表字段信息</p>
+ * @method void setColumns(array $Columns) 设置<p>表字段信息</p>
+ * @method array getPartitions() 获取<p>表分区信息</p>
+ * @method void setPartitions(array $Partitions) 设置<p>表分区信息</p>
+ * @method array getProperties() 获取<p>表属性信息</p>
+ * @method void setProperties(array $Properties) 设置<p>表属性信息</p>
+ * @method array getUpsertKeys() 获取<p>V2 upsert表 upsert键</p>
+ * @method void setUpsertKeys(array $UpsertKeys) 设置<p>V2 upsert表 upsert键</p>
  */
 class GenerateCreateMangedTableSqlRequest extends AbstractModel
 {
     /**
-     * @var TableBaseInfo 表基本信息
+     * @var TableBaseInfo <p>表基本信息</p>
      */
     public $TableBaseInfo;
 
     /**
-     * @var array 表字段信息
+     * @var array <p>表字段信息</p>
      */
     public $Columns;
 
     /**
-     * @var array 表分区信息
+     * @var array <p>表分区信息</p>
      */
     public $Partitions;
 
     /**
-     * @var array 表属性信息
+     * @var array <p>表属性信息</p>
      */
     public $Properties;
 
     /**
-     * @var array V2 upsert表 upsert键
+     * @var array <p>V2 upsert表 upsert键</p>
      */
     public $UpsertKeys;
 
     /**
-     * @param TableBaseInfo $TableBaseInfo 表基本信息
-     * @param array $Columns 表字段信息
-     * @param array $Partitions 表分区信息
-     * @param array $Properties 表属性信息
-     * @param array $UpsertKeys V2 upsert表 upsert键
+     * @param TableBaseInfo $TableBaseInfo <p>表基本信息</p>
+     * @param array $Columns <p>表字段信息</p>
+     * @param array $Partitions <p>表分区信息</p>
+     * @param array $Properties <p>表属性信息</p>
+     * @param array $UpsertKeys <p>V2 upsert表 upsert键</p>
      */
     function __construct()
     {

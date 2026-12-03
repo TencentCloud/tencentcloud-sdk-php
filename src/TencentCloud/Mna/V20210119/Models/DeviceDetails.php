@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 设备详细信息
  *
- * @method DeviceBaseInfo getDeviceBaseInfo() 获取设备基本信息
- * @method void setDeviceBaseInfo(DeviceBaseInfo $DeviceBaseInfo) 设置设备基本信息
- * @method array getDeviceNetInfo() 获取设备网络信息
- * @method void setDeviceNetInfo(array $DeviceNetInfo) 设置设备网络信息
- * @method string getGatewaySite() 获取聚合服务器地址
- * @method void setGatewaySite(string $GatewaySite) 设置聚合服务器地址
- * @method float getBusinessDownRate() 获取业务下行速率
- * @method void setBusinessDownRate(float $BusinessDownRate) 设置业务下行速率
- * @method float getBusinessUpRate() 获取业务上行速率
- * @method void setBusinessUpRate(float $BusinessUpRate) 设置业务上行速率
+ * @method DeviceBaseInfo getDeviceBaseInfo() 获取<p>设备基本信息</p>
+ * @method void setDeviceBaseInfo(DeviceBaseInfo $DeviceBaseInfo) 设置<p>设备基本信息</p>
+ * @method array getDeviceNetInfo() 获取<p>设备网络信息</p>
+ * @method void setDeviceNetInfo(array $DeviceNetInfo) 设置<p>设备网络信息</p>
+ * @method string getGatewaySite() 获取<p>聚合服务器地址</p>
+ * @method void setGatewaySite(string $GatewaySite) 设置<p>聚合服务器地址</p>
+ * @method float getBusinessDownRate() 获取<p>业务下行速率</p><p>单位：bps</p>
+ * @method void setBusinessDownRate(float $BusinessDownRate) 设置<p>业务下行速率</p><p>单位：bps</p>
+ * @method float getBusinessUpRate() 获取<p>业务上行速率</p><p>单位：bps</p>
+ * @method void setBusinessUpRate(float $BusinessUpRate) 设置<p>业务上行速率</p><p>单位：bps</p>
  */
 class DeviceDetails extends AbstractModel
 {
     /**
-     * @var DeviceBaseInfo 设备基本信息
+     * @var DeviceBaseInfo <p>设备基本信息</p>
      */
     public $DeviceBaseInfo;
 
     /**
-     * @var array 设备网络信息
+     * @var array <p>设备网络信息</p>
      */
     public $DeviceNetInfo;
 
     /**
-     * @var string 聚合服务器地址
+     * @var string <p>聚合服务器地址</p>
      */
     public $GatewaySite;
 
     /**
-     * @var float 业务下行速率
+     * @var float <p>业务下行速率</p><p>单位：bps</p>
      */
     public $BusinessDownRate;
 
     /**
-     * @var float 业务上行速率
+     * @var float <p>业务上行速率</p><p>单位：bps</p>
      */
     public $BusinessUpRate;
 
     /**
-     * @param DeviceBaseInfo $DeviceBaseInfo 设备基本信息
-     * @param array $DeviceNetInfo 设备网络信息
-     * @param string $GatewaySite 聚合服务器地址
-     * @param float $BusinessDownRate 业务下行速率
-     * @param float $BusinessUpRate 业务上行速率
+     * @param DeviceBaseInfo $DeviceBaseInfo <p>设备基本信息</p>
+     * @param array $DeviceNetInfo <p>设备网络信息</p>
+     * @param string $GatewaySite <p>聚合服务器地址</p>
+     * @param float $BusinessDownRate <p>业务下行速率</p><p>单位：bps</p>
+     * @param float $BusinessUpRate <p>业务上行速率</p><p>单位：bps</p>
      */
     function __construct()
     {

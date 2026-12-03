@@ -56,6 +56,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setHasMTR(boolean $HasMTR) 设置<p>本批次是否包含路由追踪</p>
  * @method string getSessionId() 获取<p>所属用户会话 ID</p>
  * @method void setSessionId(string $SessionId) 设置<p>所属用户会话 ID</p>
+ * @method string getOs() 获取<p>执行拨测的客户端操作系统，例如 Android、iOS 或 Mac OS X。</p>
+ * @method void setOs(string $Os) 设置<p>执行拨测的客户端操作系统，例如 Android、iOS 或 Mac OS X。</p>
  */
 class DialExecution extends AbstractModel
 {
@@ -146,6 +148,11 @@ class DialExecution extends AbstractModel
     public $SessionId;
 
     /**
+     * @var string <p>执行拨测的客户端操作系统，例如 Android、iOS 或 Mac OS X。</p>
+     */
+    public $Os;
+
+    /**
      * @param string $TaskId <p>任务 ID</p>
      * @param string $TaskName <p>任务名称。任务已删除时仍返回当时名称，找不到则为空。</p>
      * @param string $TaskSessionId <p>拨测批次 ID</p>
@@ -164,6 +171,7 @@ class DialExecution extends AbstractModel
      * @param float $AvgDuration <p>本批次成功目标的平均时延，单位毫秒</p>
      * @param boolean $HasMTR <p>本批次是否包含路由追踪</p>
      * @param string $SessionId <p>所属用户会话 ID</p>
+     * @param string $Os <p>执行拨测的客户端操作系统，例如 Android、iOS 或 Mac OS X。</p>
      */
     function __construct()
     {
@@ -249,6 +257,10 @@ class DialExecution extends AbstractModel
 
         if (array_key_exists("SessionId",$param) and $param["SessionId"] !== null) {
             $this->SessionId = $param["SessionId"];
+        }
+
+        if (array_key_exists("Os",$param) and $param["Os"] !== null) {
+            $this->Os = $param["Os"];
         }
     }
 }

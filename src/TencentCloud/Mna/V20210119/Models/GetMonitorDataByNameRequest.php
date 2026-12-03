@@ -20,42 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetMonitorDataByName请求参数结构体
  *
- * @method string getDeviceName() 获取设备名称
- * @method void setDeviceName(string $DeviceName) 设置设备名称
- * @method integer getBeginTime() 获取开始时间
- * @method void setBeginTime(integer $BeginTime) 设置开始时间
- * @method integer getEndTime() 获取结束时间
- * @method void setEndTime(integer $EndTime) 设置结束时间
- * @method integer getGatewayType() 获取网关类型。0：公有云网关；1：自有网关。不传默认为0。
- * @method void setGatewayType(integer $GatewayType) 设置网关类型。0：公有云网关；1：自有网关。不传默认为0。
+ * @method string getDeviceName() 获取<p>设备名称</p>
+ * @method void setDeviceName(string $DeviceName) 设置<p>设备名称</p>
+ * @method integer getBeginTime() 获取<p>开始时间</p>
+ * @method void setBeginTime(integer $BeginTime) 设置<p>开始时间</p>
+ * @method integer getEndTime() 获取<p>结束时间</p>
+ * @method void setEndTime(integer $EndTime) 设置<p>结束时间</p>
+ * @method integer getGatewayType() 获取<p>网关类型。0：公有云网关；1：自有网关。不传默认为0。</p>
+ * @method void setGatewayType(integer $GatewayType) 设置<p>网关类型。0：公有云网关；1：自有网关。不传默认为0。</p>
  */
 class GetMonitorDataByNameRequest extends AbstractModel
 {
     /**
-     * @var string 设备名称
+     * @var string <p>设备名称</p>
      */
     public $DeviceName;
 
     /**
-     * @var integer 开始时间
+     * @var integer <p>开始时间</p>
      */
     public $BeginTime;
 
     /**
-     * @var integer 结束时间
+     * @var integer <p>结束时间</p>
      */
     public $EndTime;
 
     /**
-     * @var integer 网关类型。0：公有云网关；1：自有网关。不传默认为0。
+     * @var integer <p>网关类型。0：公有云网关；1：自有网关。不传默认为0。</p>
      */
     public $GatewayType;
 
     /**
-     * @param string $DeviceName 设备名称
-     * @param integer $BeginTime 开始时间
-     * @param integer $EndTime 结束时间
-     * @param integer $GatewayType 网关类型。0：公有云网关；1：自有网关。不传默认为0。
+     * @param string $DeviceName <p>设备名称</p>
+     * @param integer $BeginTime <p>开始时间</p>
+     * @param integer $EndTime <p>结束时间</p>
+     * @param integer $GatewayType <p>网关类型。0：公有云网关；1：自有网关。不传默认为0。</p>
      */
     function __construct()
     {

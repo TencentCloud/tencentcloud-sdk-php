@@ -26,6 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDeploymentOutput(string $DeploymentOutput) 设置<p>部署服务输出信息，基于部署签发 License 时需要该参数。</p>
  * @method array getMetadata() 获取<p>License 前端展示信息。key、value 形式，比如可传入，颁发机构：XXXX 有限公司</p>
  * @method void setMetadata(array $Metadata) 设置<p>License 前端展示信息。key、value 形式，比如可传入，颁发机构：XXXX 有限公司</p>
+ * @method string getDosageType() 获取<p>用量类型</p>
+ * @method void setDosageType(string $DosageType) 设置<p>用量类型</p>
  */
 class LicenseData extends AbstractModel
 {
@@ -45,9 +47,15 @@ class LicenseData extends AbstractModel
     public $Metadata;
 
     /**
+     * @var string <p>用量类型</p>
+     */
+    public $DosageType;
+
+    /**
      * @param string $Text <p>License 文本内容。支持密钥、证书等文本形式，二进制的密钥需要伙伴进行 base64 转码</p>
      * @param string $DeploymentOutput <p>部署服务输出信息，基于部署签发 License 时需要该参数。</p>
      * @param array $Metadata <p>License 前端展示信息。key、value 形式，比如可传入，颁发机构：XXXX 有限公司</p>
+     * @param string $DosageType <p>用量类型</p>
      */
     function __construct()
     {
@@ -77,6 +85,10 @@ class LicenseData extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->Metadata, $obj);
             }
+        }
+
+        if (array_key_exists("DosageType",$param) and $param["DosageType"] !== null) {
+            $this->DosageType = $param["DosageType"];
         }
     }
 }

@@ -32,6 +32,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setFlowId(string $FlowId) 设置<p>工作流实例关联 ID（长度 ≤64）：同一工作流/会话的多条 SQL 作业传相同 FlowId，可共享同一 Spark 会话、复用已就绪引擎。MinorType=SPARK_SQL 时必填；FlowId 非空时必须同时传 ExecutionId。WAREHOUSE 模式下 FlowId 即会话句柄（一个 FlowId 只对应一个会话）：会话过期或已销毁后须换新 FlowId，否则返回 FailedOperation.FlowIdNotExists。</p>
  * @method string getExecutionId() 获取<p>工作流内部执行标识（长度 ≤64），同一 FlowId 下每次提交须唯一（如自增序号/UUID）。用于重复提交防重：同一账号下命中未删除的同 (FlowId, ExecutionId) 作业时返回 FailedOperation.FlowExecutionConflict。FlowId 非空时必填（SPARK_SQL 因 FlowId 必填而必填）。</p>
  * @method void setExecutionId(string $ExecutionId) 设置<p>工作流内部执行标识（长度 ≤64），同一 FlowId 下每次提交须唯一（如自增序号/UUID）。用于重复提交防重：同一账号下命中未删除的同 (FlowId, ExecutionId) 作业时返回 FailedOperation.FlowExecutionConflict。FlowId 非空时必填（SPARK_SQL 因 FlowId 必填而必填）。</p>
+ * @method string getJobSource() 获取<p>任务渠道标签：调用方传入则用，否则兜底 UNKNOWN。</p>
+ * @method void setJobSource(string $JobSource) 设置<p>任务渠道标签：调用方传入则用，否则兜底 UNKNOWN。</p>
+ * @method string getSourceExtra() 获取<p>任务子渠道标签：调用方传入则用，否则为空。</p>
+ * @method void setSourceExtra(string $SourceExtra) 设置<p>任务子渠道标签：调用方传入则用，否则为空。</p>
  * @method string getRunMode() 获取<p>运行模式，必填。WAREHOUSE / JOB.</p>
  * @method void setRunMode(string $RunMode) 设置<p>运行模式，必填。WAREHOUSE / JOB.</p>
  * @method string getWarehouseId() 获取<p>计算仓库 ID。RunMode=WAREHOUSE 时必填（仓库需处于 RUNNING，或 STOPPED 且 AutoStart 开启（提交后冷启动拉起））；RunMode=JOB 时必须为空。</p>
@@ -86,6 +90,16 @@ class CreateJobRequest extends AbstractModel
      * @var string <p>工作流内部执行标识（长度 ≤64），同一 FlowId 下每次提交须唯一（如自增序号/UUID）。用于重复提交防重：同一账号下命中未删除的同 (FlowId, ExecutionId) 作业时返回 FailedOperation.FlowExecutionConflict。FlowId 非空时必填（SPARK_SQL 因 FlowId 必填而必填）。</p>
      */
     public $ExecutionId;
+
+    /**
+     * @var string <p>任务渠道标签：调用方传入则用，否则兜底 UNKNOWN。</p>
+     */
+    public $JobSource;
+
+    /**
+     * @var string <p>任务子渠道标签：调用方传入则用，否则为空。</p>
+     */
+    public $SourceExtra;
 
     /**
      * @var string <p>运行模式，必填。WAREHOUSE / JOB.</p>
@@ -149,6 +163,8 @@ class CreateJobRequest extends AbstractModel
      * @param string $MinorType <p>作业子类型，决定入口形态：SPARK_SQL（SQL 作业，Entrypoint.Statement 必填）/ SPARK_BATCH（批处理作业，Entrypoint.EntryFile 必填）/ SPARK_STREAM（流作业，EntryFile 与 CheckpointLocation 必填）。</p>
      * @param string $FlowId <p>工作流实例关联 ID（长度 ≤64）：同一工作流/会话的多条 SQL 作业传相同 FlowId，可共享同一 Spark 会话、复用已就绪引擎。MinorType=SPARK_SQL 时必填；FlowId 非空时必须同时传 ExecutionId。WAREHOUSE 模式下 FlowId 即会话句柄（一个 FlowId 只对应一个会话）：会话过期或已销毁后须换新 FlowId，否则返回 FailedOperation.FlowIdNotExists。</p>
      * @param string $ExecutionId <p>工作流内部执行标识（长度 ≤64），同一 FlowId 下每次提交须唯一（如自增序号/UUID）。用于重复提交防重：同一账号下命中未删除的同 (FlowId, ExecutionId) 作业时返回 FailedOperation.FlowExecutionConflict。FlowId 非空时必填（SPARK_SQL 因 FlowId 必填而必填）。</p>
+     * @param string $JobSource <p>任务渠道标签：调用方传入则用，否则兜底 UNKNOWN。</p>
+     * @param string $SourceExtra <p>任务子渠道标签：调用方传入则用，否则为空。</p>
      * @param string $RunMode <p>运行模式，必填。WAREHOUSE / JOB.</p>
      * @param string $WarehouseId <p>计算仓库 ID。RunMode=WAREHOUSE 时必填（仓库需处于 RUNNING，或 STOPPED 且 AutoStart 开启（提交后冷启动拉起））；RunMode=JOB 时必须为空。</p>
      * @param string $RuntimeCode <p>运行时/镜像编码（可选值见 DescribeSparkRuntimes）。RunMode=JOB 时必填；RunMode=WAREHOUSE 时忽略。</p>
@@ -196,6 +212,14 @@ class CreateJobRequest extends AbstractModel
 
         if (array_key_exists("ExecutionId",$param) and $param["ExecutionId"] !== null) {
             $this->ExecutionId = $param["ExecutionId"];
+        }
+
+        if (array_key_exists("JobSource",$param) and $param["JobSource"] !== null) {
+            $this->JobSource = $param["JobSource"];
+        }
+
+        if (array_key_exists("SourceExtra",$param) and $param["SourceExtra"] !== null) {
+            $this->SourceExtra = $param["SourceExtra"];
         }
 
         if (array_key_exists("RunMode",$param) and $param["RunMode"] !== null) {

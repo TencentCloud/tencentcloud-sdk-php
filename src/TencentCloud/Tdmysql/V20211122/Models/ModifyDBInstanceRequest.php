@@ -44,6 +44,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPrimaryAZ(string $PrimaryAZ) 设置<p>主可用区，AZMode传3时生效</p>
  * @method integer getFullReplications() 获取<p>全功能型副本数，取值范围1-3</p>
  * @method void setFullReplications(integer $FullReplications) 设置<p>全功能型副本数，取值范围1-3</p>
+ * @method integer getWaitSwitch() 获取<p>切换时间：0 立即执行（默认）；1 维护时间内执行（闪断动作仅在实例维护窗口内发起）</p>
+ * @method void setWaitSwitch(integer $WaitSwitch) 设置<p>切换时间：0 立即执行（默认）；1 维护时间内执行（闪断动作仅在实例维护窗口内发起）</p>
  */
 class ModifyDBInstanceRequest extends AbstractModel
 {
@@ -108,6 +110,11 @@ class ModifyDBInstanceRequest extends AbstractModel
     public $FullReplications;
 
     /**
+     * @var integer <p>切换时间：0 立即执行（默认）；1 维护时间内执行（闪断动作仅在实例维护窗口内发起）</p>
+     */
+    public $WaitSwitch;
+
+    /**
      * @param string $InstanceId <p>实例ID</p>
      * @param boolean $DryRun <p>是否仅做预检查，不实际执行变配。true: 仅返回变配计划和预检查结果；false: 实际执行变配（默认）</p>
      * @param integer $HybridNodeCpu <p>对等节点CPU核数，不传则保持当前值不变</p>
@@ -120,6 +127,7 @@ class ModifyDBInstanceRequest extends AbstractModel
      * @param integer $AZMode <p>可用区模式，1: 单可用区，3: 多可用区主AZ模式</p>
      * @param string $PrimaryAZ <p>主可用区，AZMode传3时生效</p>
      * @param integer $FullReplications <p>全功能型副本数，取值范围1-3</p>
+     * @param integer $WaitSwitch <p>切换时间：0 立即执行（默认）；1 维护时间内执行（闪断动作仅在实例维护窗口内发起）</p>
      */
     function __construct()
     {
@@ -180,6 +188,10 @@ class ModifyDBInstanceRequest extends AbstractModel
 
         if (array_key_exists("FullReplications",$param) and $param["FullReplications"] !== null) {
             $this->FullReplications = $param["FullReplications"];
+        }
+
+        if (array_key_exists("WaitSwitch",$param) and $param["WaitSwitch"] !== null) {
+            $this->WaitSwitch = $param["WaitSwitch"];
         }
     }
 }

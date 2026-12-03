@@ -20,85 +20,85 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyAgentVersion返回参数结构体
  *
- * @method string getVersionId() 获取版本 ID
- * @method void setVersionId(string $VersionId) 设置版本 ID
- * @method string getAgentId() 获取Agent 业务 ID
- * @method void setAgentId(string $AgentId) 设置Agent 业务 ID
- * @method string getVersionName() 获取版本名称
- * @method void setVersionName(string $VersionName) 设置版本名称
- * @method string getVersionType() 获取版本类型：DEFAULT / TEST / PROD
- * @method void setVersionType(string $VersionType) 设置版本类型：DEFAULT / TEST / PROD
- * @method string getDescription() 获取版本变更说明
- * @method void setDescription(string $Description) 设置版本变更说明
- * @method string getModel() 获取模型标识
- * @method void setModel(string $Model) 设置模型标识
- * @method string getManifest() 获取Manifest v2.0 精简 manifest 原文（JSON 字符串）
- * @method void setManifest(string $Manifest) 设置Manifest v2.0 精简 manifest 原文（JSON 字符串）
- * @method string getStatus() 获取版本状态：DRAFT / ENABLED / DISABLED
- * @method void setStatus(string $Status) 设置版本状态：DRAFT / ENABLED / DISABLED
- * @method string getCreatedTime() 获取创建时间
- * @method void setCreatedTime(string $CreatedTime) 设置创建时间
- * @method string getModifiedTime() 获取更新时间
- * @method void setModifiedTime(string $ModifiedTime) 设置更新时间
- * @method string getSandboxTemplateId() 获取绑定的沙箱模板 ID；未绑定时为空，创建会话沙箱使用系统默认模板。
- * @method void setSandboxTemplateId(string $SandboxTemplateId) 设置绑定的沙箱模板 ID；未绑定时为空，创建会话沙箱使用系统默认模板。
+ * @method string getVersionId() 获取<p>版本 ID</p>
+ * @method void setVersionId(string $VersionId) 设置<p>版本 ID</p>
+ * @method string getAgentId() 获取<p>Agent 业务 ID</p>
+ * @method void setAgentId(string $AgentId) 设置<p>Agent 业务 ID</p>
+ * @method string getVersionName() 获取<p>版本名称</p>
+ * @method void setVersionName(string $VersionName) 设置<p>版本名称</p>
+ * @method string getVersionType() 获取<p>版本类型：DEFAULT / TEST / PROD</p>
+ * @method void setVersionType(string $VersionType) 设置<p>版本类型：DEFAULT / TEST / PROD</p>
+ * @method string getDescription() 获取<p>版本变更说明</p>
+ * @method void setDescription(string $Description) 设置<p>版本变更说明</p>
+ * @method string getModel() 获取<p>模型标识</p>
+ * @method void setModel(string $Model) 设置<p>模型标识</p>
+ * @method string getManifest() 获取<p>Manifest v2.0 精简 manifest 原文（JSON 字符串）</p>
+ * @method void setManifest(string $Manifest) 设置<p>Manifest v2.0 精简 manifest 原文（JSON 字符串）</p>
+ * @method string getStatus() 获取<p>版本状态：DRAFT / ENABLED / DISABLED</p>
+ * @method void setStatus(string $Status) 设置<p>版本状态：DRAFT / ENABLED / DISABLED</p>
+ * @method string getCreatedTime() 获取<p>创建时间</p>
+ * @method void setCreatedTime(string $CreatedTime) 设置<p>创建时间</p>
+ * @method string getModifiedTime() 获取<p>更新时间</p>
+ * @method void setModifiedTime(string $ModifiedTime) 设置<p>更新时间</p>
+ * @method string getSandboxTemplateId() 获取<p>绑定的沙箱模板 ID；未绑定时为空，创建会话沙箱使用系统默认模板。</p>
+ * @method void setSandboxTemplateId(string $SandboxTemplateId) 设置<p>绑定的沙箱模板 ID；未绑定时为空，创建会话沙箱使用系统默认模板。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class ModifyAgentVersionResponse extends AbstractModel
 {
     /**
-     * @var string 版本 ID
+     * @var string <p>版本 ID</p>
      */
     public $VersionId;
 
     /**
-     * @var string Agent 业务 ID
+     * @var string <p>Agent 业务 ID</p>
      */
     public $AgentId;
 
     /**
-     * @var string 版本名称
+     * @var string <p>版本名称</p>
      */
     public $VersionName;
 
     /**
-     * @var string 版本类型：DEFAULT / TEST / PROD
+     * @var string <p>版本类型：DEFAULT / TEST / PROD</p>
      */
     public $VersionType;
 
     /**
-     * @var string 版本变更说明
+     * @var string <p>版本变更说明</p>
      */
     public $Description;
 
     /**
-     * @var string 模型标识
+     * @var string <p>模型标识</p>
      */
     public $Model;
 
     /**
-     * @var string Manifest v2.0 精简 manifest 原文（JSON 字符串）
+     * @var string <p>Manifest v2.0 精简 manifest 原文（JSON 字符串）</p>
      */
     public $Manifest;
 
     /**
-     * @var string 版本状态：DRAFT / ENABLED / DISABLED
+     * @var string <p>版本状态：DRAFT / ENABLED / DISABLED</p>
      */
     public $Status;
 
     /**
-     * @var string 创建时间
+     * @var string <p>创建时间</p>
      */
     public $CreatedTime;
 
     /**
-     * @var string 更新时间
+     * @var string <p>更新时间</p>
      */
     public $ModifiedTime;
 
     /**
-     * @var string 绑定的沙箱模板 ID；未绑定时为空，创建会话沙箱使用系统默认模板。
+     * @var string <p>绑定的沙箱模板 ID；未绑定时为空，创建会话沙箱使用系统默认模板。</p>
      */
     public $SandboxTemplateId;
 
@@ -108,17 +108,17 @@ class ModifyAgentVersionResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $VersionId 版本 ID
-     * @param string $AgentId Agent 业务 ID
-     * @param string $VersionName 版本名称
-     * @param string $VersionType 版本类型：DEFAULT / TEST / PROD
-     * @param string $Description 版本变更说明
-     * @param string $Model 模型标识
-     * @param string $Manifest Manifest v2.0 精简 manifest 原文（JSON 字符串）
-     * @param string $Status 版本状态：DRAFT / ENABLED / DISABLED
-     * @param string $CreatedTime 创建时间
-     * @param string $ModifiedTime 更新时间
-     * @param string $SandboxTemplateId 绑定的沙箱模板 ID；未绑定时为空，创建会话沙箱使用系统默认模板。
+     * @param string $VersionId <p>版本 ID</p>
+     * @param string $AgentId <p>Agent 业务 ID</p>
+     * @param string $VersionName <p>版本名称</p>
+     * @param string $VersionType <p>版本类型：DEFAULT / TEST / PROD</p>
+     * @param string $Description <p>版本变更说明</p>
+     * @param string $Model <p>模型标识</p>
+     * @param string $Manifest <p>Manifest v2.0 精简 manifest 原文（JSON 字符串）</p>
+     * @param string $Status <p>版本状态：DRAFT / ENABLED / DISABLED</p>
+     * @param string $CreatedTime <p>创建时间</p>
+     * @param string $ModifiedTime <p>更新时间</p>
+     * @param string $SandboxTemplateId <p>绑定的沙箱模板 ID；未绑定时为空，创建会话沙箱使用系统默认模板。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

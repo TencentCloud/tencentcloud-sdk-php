@@ -20,69 +20,69 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 数据源信息
  *
- * @method string getDatasourceId() 获取数据源id
+ * @method string getDatasourceId() 获取<p>数据源id</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setDatasourceId(string $DatasourceId) 设置数据源id
+ * @method void setDatasourceId(string $DatasourceId) 设置<p>数据源id</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getDatasourceName() 获取数据源名称
+ * @method string getDatasourceName() 获取<p>数据源名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setDatasourceName(string $DatasourceName) 设置数据源名称
+ * @method void setDatasourceName(string $DatasourceName) 设置<p>数据源名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getDatasourceClusterId() 获取数据源集群ID
+ * @method string getDatasourceClusterId() 获取<p>数据源集群ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setDatasourceClusterId(string $DatasourceClusterId) 设置数据源集群ID
+ * @method void setDatasourceClusterId(string $DatasourceClusterId) 设置<p>数据源集群ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getDatasourceUrn() 获取数据源urn
+ * @method string getDatasourceUrn() 获取<p>数据源urn</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setDatasourceUrn(string $DatasourceUrn) 设置数据源urn
+ * @method void setDatasourceUrn(string $DatasourceUrn) 设置<p>数据源urn</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getDatasourceEnv() 获取数据源环境
+ * @method string getDatasourceEnv() 获取<p>数据源环境</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setDatasourceEnv(string $DatasourceEnv) 设置数据源环境
+ * @method void setDatasourceEnv(string $DatasourceEnv) 设置<p>数据源环境</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class GovDatasourceInfo extends AbstractModel
 {
     /**
-     * @var string 数据源id
+     * @var string <p>数据源id</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $DatasourceId;
 
     /**
-     * @var string 数据源名称
+     * @var string <p>数据源名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $DatasourceName;
 
     /**
-     * @var string 数据源集群ID
+     * @var string <p>数据源集群ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $DatasourceClusterId;
 
     /**
-     * @var string 数据源urn
+     * @var string <p>数据源urn</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $DatasourceUrn;
 
     /**
-     * @var string 数据源环境
+     * @var string <p>数据源环境</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $DatasourceEnv;
 
     /**
-     * @param string $DatasourceId 数据源id
+     * @param string $DatasourceId <p>数据源id</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $DatasourceName 数据源名称
+     * @param string $DatasourceName <p>数据源名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $DatasourceClusterId 数据源集群ID
+     * @param string $DatasourceClusterId <p>数据源集群ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $DatasourceUrn 数据源urn
+     * @param string $DatasourceUrn <p>数据源urn</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $DatasourceEnv 数据源环境
+     * @param string $DatasourceEnv <p>数据源环境</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()

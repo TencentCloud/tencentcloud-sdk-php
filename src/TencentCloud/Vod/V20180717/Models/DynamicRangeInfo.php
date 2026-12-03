@@ -20,42 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 画面动态范围信息。
  *
- * @method string getType() 获取画面动态范围信息。可取值：
-<li>SDR：Standard Dynamic Range 标准动态范围；</li>
-<li>HDR：High Dynamic Range 高动态范围。</li>
- * @method void setType(string $Type) 设置画面动态范围信息。可取值：
-<li>SDR：Standard Dynamic Range 标准动态范围；</li>
-<li>HDR：High Dynamic Range 高动态范围。</li>
- * @method string getHDRType() 获取高动态范围类型，当 Type 为 HDR 时有效。目前支持的可取值：
-<li>hdr10：表示 hdr10 标准；</li>
-<li>hlg：表示 hlg 标准。</li>
- * @method void setHDRType(string $HDRType) 设置高动态范围类型，当 Type 为 HDR 时有效。目前支持的可取值：
-<li>hdr10：表示 hdr10 标准；</li>
-<li>hlg：表示 hlg 标准。</li>
+ * @method string getType() 获取<p>画面动态范围信息。</p><p>枚举值：</p><ul><li>SDR： Standard Dynamic Range 标准动态范围</li><li>HDR： High Dynamic Range 高动态范围</li><li>Unknown： 无法判定视频的动态范围，例如未探测到可识别的 HDR/SDR 属性或探测失败</li></ul>
+ * @method void setType(string $Type) 设置<p>画面动态范围信息。</p><p>枚举值：</p><ul><li>SDR： Standard Dynamic Range 标准动态范围</li><li>HDR： High Dynamic Range 高动态范围</li><li>Unknown： 无法判定视频的动态范围，例如未探测到可识别的 HDR/SDR 属性或探测失败</li></ul>
+ * @method string getHDRType() 获取<p>高动态范围类型，当 Type 为 HDR 时有效。目前支持的可取值：</p><li>hdr10：表示 hdr10 标准；</li><li>hlg：表示 hlg 标准。</li>
+ * @method void setHDRType(string $HDRType) 设置<p>高动态范围类型，当 Type 为 HDR 时有效。目前支持的可取值：</p><li>hdr10：表示 hdr10 标准；</li><li>hlg：表示 hlg 标准。</li>
  */
 class DynamicRangeInfo extends AbstractModel
 {
     /**
-     * @var string 画面动态范围信息。可取值：
-<li>SDR：Standard Dynamic Range 标准动态范围；</li>
-<li>HDR：High Dynamic Range 高动态范围。</li>
+     * @var string <p>画面动态范围信息。</p><p>枚举值：</p><ul><li>SDR： Standard Dynamic Range 标准动态范围</li><li>HDR： High Dynamic Range 高动态范围</li><li>Unknown： 无法判定视频的动态范围，例如未探测到可识别的 HDR/SDR 属性或探测失败</li></ul>
      */
     public $Type;
 
     /**
-     * @var string 高动态范围类型，当 Type 为 HDR 时有效。目前支持的可取值：
-<li>hdr10：表示 hdr10 标准；</li>
-<li>hlg：表示 hlg 标准。</li>
+     * @var string <p>高动态范围类型，当 Type 为 HDR 时有效。目前支持的可取值：</p><li>hdr10：表示 hdr10 标准；</li><li>hlg：表示 hlg 标准。</li>
      */
     public $HDRType;
 
     /**
-     * @param string $Type 画面动态范围信息。可取值：
-<li>SDR：Standard Dynamic Range 标准动态范围；</li>
-<li>HDR：High Dynamic Range 高动态范围。</li>
-     * @param string $HDRType 高动态范围类型，当 Type 为 HDR 时有效。目前支持的可取值：
-<li>hdr10：表示 hdr10 标准；</li>
-<li>hlg：表示 hlg 标准。</li>
+     * @param string $Type <p>画面动态范围信息。</p><p>枚举值：</p><ul><li>SDR： Standard Dynamic Range 标准动态范围</li><li>HDR： High Dynamic Range 高动态范围</li><li>Unknown： 无法判定视频的动态范围，例如未探测到可识别的 HDR/SDR 属性或探测失败</li></ul>
+     * @param string $HDRType <p>高动态范围类型，当 Type 为 HDR 时有效。目前支持的可取值：</p><li>hdr10：表示 hdr10 标准；</li><li>hlg：表示 hlg 标准。</li>
      */
     function __construct()
     {

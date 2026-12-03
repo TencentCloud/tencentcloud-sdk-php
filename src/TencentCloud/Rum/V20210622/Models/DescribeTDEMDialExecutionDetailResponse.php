@@ -50,6 +50,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setTargetIps(array $TargetIps) 设置<p>本批次目标 IP</p>
  * @method array getProbes() 获取<p>每个目标的探测结果</p>
  * @method void setProbes(array $Probes) 设置<p>每个目标的探测结果</p>
+ * @method string getOs() 获取<p>执行拨测的客户端操作系统，例如 Android、iOS 或 Mac OS X。</p>
+ * @method void setOs(string $Os) 设置<p>执行拨测的客户端操作系统，例如 Android、iOS 或 Mac OS X。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
@@ -131,6 +133,11 @@ class DescribeTDEMDialExecutionDetailResponse extends AbstractModel
     public $Probes;
 
     /**
+     * @var string <p>执行拨测的客户端操作系统，例如 Android、iOS 或 Mac OS X。</p>
+     */
+    public $Os;
+
+    /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     public $RequestId;
@@ -151,6 +158,7 @@ class DescribeTDEMDialExecutionDetailResponse extends AbstractModel
      * @param string $Region <p>客户端地区</p>
      * @param array $TargetIps <p>本批次目标 IP</p>
      * @param array $Probes <p>每个目标的探测结果</p>
+     * @param string $Os <p>执行拨测的客户端操作系统，例如 Android、iOS 或 Mac OS X。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -229,6 +237,10 @@ class DescribeTDEMDialExecutionDetailResponse extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->Probes, $obj);
             }
+        }
+
+        if (array_key_exists("Os",$param) and $param["Os"] !== null) {
+            $this->Os = $param["Os"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

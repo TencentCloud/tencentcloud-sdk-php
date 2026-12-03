@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setGatewayId(string $GatewayId) 设置<p>网关实例id</p>
  * @method string getModelAPIId() 获取<p>模型 API ID</p>
  * @method void setModelAPIId(string $ModelAPIId) 设置<p>模型 API ID</p>
- * @method boolean getEnable() 获取<p>是否启用 IP 黑白名单</p>
- * @method void setEnable(boolean $Enable) 设置<p>是否启用 IP 黑白名单</p>
+ * @method boolean getEnable() 获取<p>是否启用 IP 黑白名单。省略时默认启用；传 false 表示关闭。启用时须同时传入 RestrictionType 和 AddressList。</p>
+ * @method void setEnable(boolean $Enable) 设置<p>是否启用 IP 黑白名单。省略时默认启用；传 false 表示关闭。启用时须同时传入 RestrictionType 和 AddressList。</p>
  * @method string getRestrictionType() 获取<p>限制类型</p><p>枚举值：</p><ul><li>whiteList： 白名单</li><li>blackList： 黑名单</li></ul>
  * @method void setRestrictionType(string $RestrictionType) 设置<p>限制类型</p><p>枚举值：</p><ul><li>whiteList： 白名单</li><li>blackList： 黑名单</li></ul>
  * @method array getAddressList() 获取<p>IP 或 CIDR 列表，每项须为合法 IP/CIDR（支持 IPv4/IPv6），长度 [1,400]</p>
@@ -44,7 +44,7 @@ class ModifyAIGWLLMModelAPIIPRestrictionRequest extends AbstractModel
     public $ModelAPIId;
 
     /**
-     * @var boolean <p>是否启用 IP 黑白名单</p>
+     * @var boolean <p>是否启用 IP 黑白名单。省略时默认启用；传 false 表示关闭。启用时须同时传入 RestrictionType 和 AddressList。</p>
      */
     public $Enable;
 
@@ -61,7 +61,7 @@ class ModifyAIGWLLMModelAPIIPRestrictionRequest extends AbstractModel
     /**
      * @param string $GatewayId <p>网关实例id</p>
      * @param string $ModelAPIId <p>模型 API ID</p>
-     * @param boolean $Enable <p>是否启用 IP 黑白名单</p>
+     * @param boolean $Enable <p>是否启用 IP 黑白名单。省略时默认启用；传 false 表示关闭。启用时须同时传入 RestrictionType 和 AddressList。</p>
      * @param string $RestrictionType <p>限制类型</p><p>枚举值：</p><ul><li>whiteList： 白名单</li><li>blackList： 黑名单</li></ul>
      * @param array $AddressList <p>IP 或 CIDR 列表，每项须为合法 IP/CIDR（支持 IPv4/IPv6），长度 [1,400]</p>
      */

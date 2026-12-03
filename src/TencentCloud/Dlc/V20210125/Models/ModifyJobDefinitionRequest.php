@@ -48,6 +48,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRunMode(string $RunMode) 设置<p>目标运行模式：WAREHOUSE / JOB；未传=保持不变。切换模式时两种模式的参数集严格隔离（切换 WAREHOUSE 须提供 WarehouseId 且禁传 JOB 模式专属字段，反之亦然）。</p>
  * @method string getWarehouseId() 获取<p>计算仓库 ID。仅目标 RunMode=WAREHOUSE 时可传（必填）；未传 RunMode 或目标为 JOB 时禁止传。</p>
  * @method void setWarehouseId(string $WarehouseId) 设置<p>计算仓库 ID。仅目标 RunMode=WAREHOUSE 时可传（必填）；未传 RunMode 或目标为 JOB 时禁止传。</p>
+ * @method string getJobSource() 获取<p>任务渠道标签：创建后不可变，仅幂等回显（传不同值报错）。</p>
+ * @method void setJobSource(string $JobSource) 设置<p>任务渠道标签：创建后不可变，仅幂等回显（传不同值报错）。</p>
+ * @method string getSourceExtra() 获取<p>任务子渠道标签：调用方传入则用，否则为空。</p>
+ * @method void setSourceExtra(string $SourceExtra) 设置<p>任务子渠道标签：调用方传入则用，否则为空。</p>
  */
 class ModifyJobDefinitionRequest extends AbstractModel
 {
@@ -122,6 +126,16 @@ class ModifyJobDefinitionRequest extends AbstractModel
     public $WarehouseId;
 
     /**
+     * @var string <p>任务渠道标签：创建后不可变，仅幂等回显（传不同值报错）。</p>
+     */
+    public $JobSource;
+
+    /**
+     * @var string <p>任务子渠道标签：调用方传入则用，否则为空。</p>
+     */
+    public $SourceExtra;
+
+    /**
      * @param string $JobDefinitionId <p>作业定义 ID。必填。</p>
      * @param string $Name <p>作业定义名称。创建后不可修改：仅接受与当前名称相同的值（回显），传不同值报错；不传表示不修改。</p>
      * @param string $Description <p>修改后的作业定义描述。</p>
@@ -136,6 +150,8 @@ class ModifyJobDefinitionRequest extends AbstractModel
      * @param array $EnvVars <p>环境变量（KEY=VALUE）列表，非必填，传了即整体覆盖。仅对 JOB 模式定义生效；目标 RunMode=WAREHOUSE 时禁止传。</p>
      * @param string $RunMode <p>目标运行模式：WAREHOUSE / JOB；未传=保持不变。切换模式时两种模式的参数集严格隔离（切换 WAREHOUSE 须提供 WarehouseId 且禁传 JOB 模式专属字段，反之亦然）。</p>
      * @param string $WarehouseId <p>计算仓库 ID。仅目标 RunMode=WAREHOUSE 时可传（必填）；未传 RunMode 或目标为 JOB 时禁止传。</p>
+     * @param string $JobSource <p>任务渠道标签：创建后不可变，仅幂等回显（传不同值报错）。</p>
+     * @param string $SourceExtra <p>任务子渠道标签：调用方传入则用，否则为空。</p>
      */
     function __construct()
     {
@@ -209,6 +225,14 @@ class ModifyJobDefinitionRequest extends AbstractModel
 
         if (array_key_exists("WarehouseId",$param) and $param["WarehouseId"] !== null) {
             $this->WarehouseId = $param["WarehouseId"];
+        }
+
+        if (array_key_exists("JobSource",$param) and $param["JobSource"] !== null) {
+            $this->JobSource = $param["JobSource"];
+        }
+
+        if (array_key_exists("SourceExtra",$param) and $param["SourceExtra"] !== null) {
+            $this->SourceExtra = $param["SourceExtra"];
         }
     }
 }

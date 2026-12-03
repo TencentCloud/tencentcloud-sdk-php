@@ -158,6 +158,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSSLStatus(string $SSLStatus) 设置<p>SSL开启状态</p>
  * @method string getCollation() 获取<p>字符集的排序规则</p>
  * @method void setCollation(string $Collation) 设置<p>字符集的排序规则</p>
+ * @method string getOfflineTime() 获取<p>过期时间</p>
+ * @method void setOfflineTime(string $OfflineTime) 设置<p>过期时间</p>
+ * @method integer getInstanceTotalDisk() 获取<p>全部 hybrid 节点磁盘购买规格之和，单位 GB；等于 Disk × StorageNodeNum</p><p>单位：GB</p>
+ * @method void setInstanceTotalDisk(integer $InstanceTotalDisk) 设置<p>全部 hybrid 节点磁盘购买规格之和，单位 GB；等于 Disk × StorageNodeNum</p><p>单位：GB</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
@@ -489,6 +493,16 @@ class DescribeDBInstanceDetailResponse extends AbstractModel
     public $Collation;
 
     /**
+     * @var string <p>过期时间</p>
+     */
+    public $OfflineTime;
+
+    /**
+     * @var integer <p>全部 hybrid 节点磁盘购买规格之和，单位 GB；等于 Disk × StorageNodeNum</p><p>单位：GB</p>
+     */
+    public $InstanceTotalDisk;
+
+    /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     public $RequestId;
@@ -563,6 +577,8 @@ class DescribeDBInstanceDetailResponse extends AbstractModel
      * @param array $AutoScaleConfigs <p>serverless自动变配配置</p>
      * @param string $SSLStatus <p>SSL开启状态</p>
      * @param string $Collation <p>字符集的排序规则</p>
+     * @param string $OfflineTime <p>过期时间</p>
+     * @param integer $InstanceTotalDisk <p>全部 hybrid 节点磁盘购买规格之和，单位 GB；等于 Disk × StorageNodeNum</p><p>单位：GB</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -860,6 +876,14 @@ class DescribeDBInstanceDetailResponse extends AbstractModel
 
         if (array_key_exists("Collation",$param) and $param["Collation"] !== null) {
             $this->Collation = $param["Collation"];
+        }
+
+        if (array_key_exists("OfflineTime",$param) and $param["OfflineTime"] !== null) {
+            $this->OfflineTime = $param["OfflineTime"];
+        }
+
+        if (array_key_exists("InstanceTotalDisk",$param) and $param["InstanceTotalDisk"] !== null) {
+            $this->InstanceTotalDisk = $param["InstanceTotalDisk"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

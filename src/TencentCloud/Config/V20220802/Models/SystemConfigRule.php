@@ -74,6 +74,12 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method string getIdentifierType() 获取<p>规则类型</p>
  * @method void setIdentifierType(string $IdentifierType) 设置<p>规则类型</p>
+ * @method string getRuleNameEn() 获取<p>规则名称英文字段</p>
+ * @method void setRuleNameEn(string $RuleNameEn) 设置<p>规则名称英文字段</p>
+ * @method array getLabelEn() 获取<p>标签英文字段</p>
+ * @method void setLabelEn(array $LabelEn) 设置<p>标签英文字段</p>
+ * @method string getDescriptionEn() 获取<p>描述英文字段</p>
+ * @method void setDescriptionEn(string $DescriptionEn) 设置<p>描述英文字段</p>
  */
 class SystemConfigRule extends AbstractModel
 {
@@ -161,6 +167,21 @@ class SystemConfigRule extends AbstractModel
     public $IdentifierType;
 
     /**
+     * @var string <p>规则名称英文字段</p>
+     */
+    public $RuleNameEn;
+
+    /**
+     * @var array <p>标签英文字段</p>
+     */
+    public $LabelEn;
+
+    /**
+     * @var string <p>描述英文字段</p>
+     */
+    public $DescriptionEn;
+
+    /**
      * @param string $Identifier <p>规则标识</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $RuleName <p>规则名</p>
@@ -188,6 +209,9 @@ class SystemConfigRule extends AbstractModel
      * @param integer $ReferenceCount <p>使用次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $IdentifierType <p>规则类型</p>
+     * @param string $RuleNameEn <p>规则名称英文字段</p>
+     * @param array $LabelEn <p>标签英文字段</p>
+     * @param string $DescriptionEn <p>描述英文字段</p>
      */
     function __construct()
     {
@@ -266,6 +290,18 @@ class SystemConfigRule extends AbstractModel
 
         if (array_key_exists("IdentifierType",$param) and $param["IdentifierType"] !== null) {
             $this->IdentifierType = $param["IdentifierType"];
+        }
+
+        if (array_key_exists("RuleNameEn",$param) and $param["RuleNameEn"] !== null) {
+            $this->RuleNameEn = $param["RuleNameEn"];
+        }
+
+        if (array_key_exists("LabelEn",$param) and $param["LabelEn"] !== null) {
+            $this->LabelEn = $param["LabelEn"];
+        }
+
+        if (array_key_exists("DescriptionEn",$param) and $param["DescriptionEn"] !== null) {
+            $this->DescriptionEn = $param["DescriptionEn"];
         }
     }
 }

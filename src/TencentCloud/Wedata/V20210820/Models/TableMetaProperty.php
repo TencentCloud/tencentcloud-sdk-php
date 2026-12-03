@@ -20,33 +20,33 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 表附加信息
  *
- * @method string getKey() 获取属性的key
+ * @method string getKey() 获取<p>属性的key</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setKey(string $Key) 设置属性的key
+ * @method void setKey(string $Key) 设置<p>属性的key</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getValue() 获取属性的值
+ * @method string getValue() 获取<p>属性的值</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setValue(string $Value) 设置属性的值
+ * @method void setValue(string $Value) 设置<p>属性的值</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class TableMetaProperty extends AbstractModel
 {
     /**
-     * @var string 属性的key
+     * @var string <p>属性的key</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Key;
 
     /**
-     * @var string 属性的值
+     * @var string <p>属性的值</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Value;
 
     /**
-     * @param string $Key 属性的key
+     * @param string $Key <p>属性的key</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $Value 属性的值
+     * @param string $Value <p>属性的值</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()

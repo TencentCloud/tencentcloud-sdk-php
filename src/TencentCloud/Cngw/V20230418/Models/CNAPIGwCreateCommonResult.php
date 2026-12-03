@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 创建资源通用结果
  *
- * @method string getID() 获取对应的id 值
- * @method void setID(string $ID) 设置对应的id 值
- * @method boolean getSuccess() 获取是否成功
- * @method void setSuccess(boolean $Success) 设置是否成功
+ * @method string getID() 获取<p>对应的id 值</p>
+ * @method void setID(string $ID) 设置<p>对应的id 值</p>
+ * @method boolean getSuccess() 获取<p>是否成功</p>
+ * @method void setSuccess(boolean $Success) 设置<p>是否成功</p>
  */
 class CNAPIGwCreateCommonResult extends AbstractModel
 {
     /**
-     * @var string 对应的id 值
+     * @var string <p>对应的id 值</p>
      */
     public $ID;
 
     /**
-     * @var boolean 是否成功
+     * @var boolean <p>是否成功</p>
      */
     public $Success;
 
     /**
-     * @param string $ID 对应的id 值
-     * @param boolean $Success 是否成功
+     * @param string $ID <p>对应的id 值</p>
+     * @param boolean $Success <p>是否成功</p>
      */
     function __construct()
     {

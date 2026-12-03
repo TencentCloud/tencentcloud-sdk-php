@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyInstanceNetwork请求参数结构体
  *
- * @method string getInstanceId() 获取实例ID
- * @method void setInstanceId(string $InstanceId) 设置实例ID
- * @method string getVpcId() 获取希望转到的VPC网络的VpcId
- * @method void setVpcId(string $VpcId) 设置希望转到的VPC网络的VpcId
- * @method string getSubnetId() 获取希望转到的VPC网络的子网ID
- * @method void setSubnetId(string $SubnetId) 设置希望转到的VPC网络的子网ID
- * @method integer getVipReleaseDelay() 获取VIP保留时长，单位小时，取值范围（0~168），0表示立即释放，有一分钟释放延迟。不传此参数，默认24小时释放VIP。
- * @method void setVipReleaseDelay(integer $VipReleaseDelay) 设置VIP保留时长，单位小时，取值范围（0~168），0表示立即释放，有一分钟释放延迟。不传此参数，默认24小时释放VIP。
- * @method string getVip() 获取指定vip变更，不填表示随机vip
- * @method void setVip(string $Vip) 设置指定vip变更，不填表示随机vip
+ * @method string getInstanceId() 获取<p>实例ID</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>实例ID</p>
+ * @method string getVpcId() 获取<p>希望转到的VPC网络的VpcId</p>
+ * @method void setVpcId(string $VpcId) 设置<p>希望转到的VPC网络的VpcId</p>
+ * @method string getSubnetId() 获取<p>希望转到的VPC网络的子网ID</p>
+ * @method void setSubnetId(string $SubnetId) 设置<p>希望转到的VPC网络的子网ID</p>
+ * @method integer getVipReleaseDelay() 获取<p>VIP保留时长，单位小时，取值范围（0~168），0表示立即释放，有一分钟释放延迟。不传此参数，默认24小时释放VIP。</p>
+ * @method void setVipReleaseDelay(integer $VipReleaseDelay) 设置<p>VIP保留时长，单位小时，取值范围（0~168），0表示立即释放，有一分钟释放延迟。不传此参数，默认24小时释放VIP。</p>
+ * @method string getVip() 获取<p>指定vip变更，不填表示随机vip</p>
+ * @method void setVip(string $Vip) 设置<p>指定vip变更，不填表示随机vip</p>
  */
 class ModifyInstanceNetworkRequest extends AbstractModel
 {
     /**
-     * @var string 实例ID
+     * @var string <p>实例ID</p>
      */
     public $InstanceId;
 
     /**
-     * @var string 希望转到的VPC网络的VpcId
+     * @var string <p>希望转到的VPC网络的VpcId</p>
      */
     public $VpcId;
 
     /**
-     * @var string 希望转到的VPC网络的子网ID
+     * @var string <p>希望转到的VPC网络的子网ID</p>
      */
     public $SubnetId;
 
     /**
-     * @var integer VIP保留时长，单位小时，取值范围（0~168），0表示立即释放，有一分钟释放延迟。不传此参数，默认24小时释放VIP。
+     * @var integer <p>VIP保留时长，单位小时，取值范围（0~168），0表示立即释放，有一分钟释放延迟。不传此参数，默认24小时释放VIP。</p>
      */
     public $VipReleaseDelay;
 
     /**
-     * @var string 指定vip变更，不填表示随机vip
+     * @var string <p>指定vip变更，不填表示随机vip</p>
      */
     public $Vip;
 
     /**
-     * @param string $InstanceId 实例ID
-     * @param string $VpcId 希望转到的VPC网络的VpcId
-     * @param string $SubnetId 希望转到的VPC网络的子网ID
-     * @param integer $VipReleaseDelay VIP保留时长，单位小时，取值范围（0~168），0表示立即释放，有一分钟释放延迟。不传此参数，默认24小时释放VIP。
-     * @param string $Vip 指定vip变更，不填表示随机vip
+     * @param string $InstanceId <p>实例ID</p>
+     * @param string $VpcId <p>希望转到的VPC网络的VpcId</p>
+     * @param string $SubnetId <p>希望转到的VPC网络的子网ID</p>
+     * @param integer $VipReleaseDelay <p>VIP保留时长，单位小时，取值范围（0~168），0表示立即释放，有一分钟释放延迟。不传此参数，默认24小时释放VIP。</p>
+     * @param string $Vip <p>指定vip变更，不填表示随机vip</p>
      */
     function __construct()
     {

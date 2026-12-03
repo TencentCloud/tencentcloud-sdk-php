@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GenerateInternalTable返回参数结构体
  *
- * @method Execution getExecution() 获取返回sql
- * @method void setExecution(Execution $Execution) 设置返回sql
- * @method boolean getIsTIcebergSql() 获取是否tciceberg
- * @method void setIsTIcebergSql(boolean $IsTIcebergSql) 设置是否tciceberg
+ * @method Execution getExecution() 获取<p>返回sql</p>
+ * @method void setExecution(Execution $Execution) 设置<p>返回sql</p>
+ * @method boolean getIsTIcebergSql() 获取<p>是否tciceberg</p>
+ * @method void setIsTIcebergSql(boolean $IsTIcebergSql) 设置<p>是否tciceberg</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class GenerateInternalTableResponse extends AbstractModel
 {
     /**
-     * @var Execution 返回sql
+     * @var Execution <p>返回sql</p>
      */
     public $Execution;
 
     /**
-     * @var boolean 是否tciceberg
+     * @var boolean <p>是否tciceberg</p>
      */
     public $IsTIcebergSql;
 
@@ -45,8 +45,8 @@ class GenerateInternalTableResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param Execution $Execution 返回sql
-     * @param boolean $IsTIcebergSql 是否tciceberg
+     * @param Execution $Execution <p>返回sql</p>
+     * @param boolean $IsTIcebergSql <p>是否tciceberg</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

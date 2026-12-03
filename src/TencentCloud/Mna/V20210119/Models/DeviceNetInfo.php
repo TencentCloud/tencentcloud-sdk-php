@@ -20,178 +20,122 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 设备网络状态信息
  *
- * @method integer getType() 获取网络类型：
-0:数据
-1:Wi-Fi
-2:有线
- * @method void setType(integer $Type) 设置网络类型：
-0:数据
-1:Wi-Fi
-2:有线
- * @method boolean getDataEnable() 获取启用/禁用
- * @method void setDataEnable(boolean $DataEnable) 设置启用/禁用
- * @method string getUploadLimit() 获取上行限速
- * @method void setUploadLimit(string $UploadLimit) 设置上行限速
- * @method string getDownloadLimit() 获取下行限速
- * @method void setDownloadLimit(string $DownloadLimit) 设置下行限速
- * @method integer getDataRx() 获取接收实时速率
- * @method void setDataRx(integer $DataRx) 设置接收实时速率
- * @method integer getDataTx() 获取发送实时速率
- * @method void setDataTx(integer $DataTx) 设置发送实时速率
- * @method integer getVendor() 获取运营商类型：
-1: 中国移动；
-2: 中国电信; 
-3: 中国联通
- * @method void setVendor(integer $Vendor) 设置运营商类型：
-1: 中国移动；
-2: 中国电信; 
-3: 中国联通
- * @method integer getState() 获取连接状态：
-0:无连接
-1:连接中
-2:已连接
- * @method void setState(integer $State) 设置连接状态：
-0:无连接
-1:连接中
-2:已连接
- * @method string getPublicIp() 获取公网IP
- * @method void setPublicIp(string $PublicIp) 设置公网IP
- * @method integer getSignalStrength() 获取信号强度/单位：dbm
- * @method void setSignalStrength(integer $SignalStrength) 设置信号强度/单位：dbm
- * @method integer getRat() 获取数据网络类型：
--1 ：无效值   
-2：2G 
-3：3G 
-4：4G 
-5：5G
- * @method void setRat(integer $Rat) 设置数据网络类型：
--1 ：无效值   
-2：2G 
-3：3G 
-4：4G 
-5：5G
- * @method string getNetInfoName() 获取网卡名
- * @method void setNetInfoName(string $NetInfoName) 设置网卡名
- * @method float getDownRate() 获取下行实时速率（浮点数类型代替上一版本DataRx的整型）
- * @method void setDownRate(float $DownRate) 设置下行实时速率（浮点数类型代替上一版本DataRx的整型）
- * @method float getUpRate() 获取上行实时速率（浮点数类型代替上一版本TxRate的整型）
- * @method void setUpRate(float $UpRate) 设置上行实时速率（浮点数类型代替上一版本TxRate的整型）
+ * @method integer getType() 获取<p>网络类型：<br>0:数据<br>1:Wi-Fi<br>2:有线</p>
+ * @method void setType(integer $Type) 设置<p>网络类型：<br>0:数据<br>1:Wi-Fi<br>2:有线</p>
+ * @method boolean getDataEnable() 获取<p>启用/禁用</p>
+ * @method void setDataEnable(boolean $DataEnable) 设置<p>启用/禁用</p>
+ * @method string getUploadLimit() 获取<p>上行限速，单位bps</p>
+ * @method void setUploadLimit(string $UploadLimit) 设置<p>上行限速，单位bps</p>
+ * @method string getDownloadLimit() 获取<p>下行限速，单位bps</p>
+ * @method void setDownloadLimit(string $DownloadLimit) 设置<p>下行限速，单位bps</p>
+ * @method integer getDataRx() 获取<p>接收实时速率</p><p>单位：bps</p>
+ * @method void setDataRx(integer $DataRx) 设置<p>接收实时速率</p><p>单位：bps</p>
+ * @method integer getDataTx() 获取<p>发送实时速率</p><p>单位：bps</p>
+ * @method void setDataTx(integer $DataTx) 设置<p>发送实时速率</p><p>单位：bps</p>
+ * @method integer getVendor() 获取<p>运营商类型：<br>1: 中国移动；<br>2: 中国电信;<br>3: 中国联通</p>
+ * @method void setVendor(integer $Vendor) 设置<p>运营商类型：<br>1: 中国移动；<br>2: 中国电信;<br>3: 中国联通</p>
+ * @method integer getState() 获取<p>连接状态：<br>0:无连接<br>1:连接中<br>2:已连接</p>
+ * @method void setState(integer $State) 设置<p>连接状态：<br>0:无连接<br>1:连接中<br>2:已连接</p>
+ * @method string getPublicIp() 获取<p>公网IP</p>
+ * @method void setPublicIp(string $PublicIp) 设置<p>公网IP</p>
+ * @method integer getSignalStrength() 获取<p>信号强度/单位：dbm</p>
+ * @method void setSignalStrength(integer $SignalStrength) 设置<p>信号强度/单位：dbm</p>
+ * @method integer getRat() 获取<p>数据网络类型：<br>-1 ：无效值<br>2：2G<br>3：3G<br>4：4G<br>5：5G</p>
+ * @method void setRat(integer $Rat) 设置<p>数据网络类型：<br>-1 ：无效值<br>2：2G<br>3：3G<br>4：4G<br>5：5G</p>
+ * @method string getNetInfoName() 获取<p>网卡名</p>
+ * @method void setNetInfoName(string $NetInfoName) 设置<p>网卡名</p>
+ * @method float getDownRate() 获取<p>下行实时速率（浮点数类型代替上一版本DataRx的整型）</p><p>单位：bps</p>
+ * @method void setDownRate(float $DownRate) 设置<p>下行实时速率（浮点数类型代替上一版本DataRx的整型）</p><p>单位：bps</p>
+ * @method float getUpRate() 获取<p>上行实时速率（浮点数类型代替上一版本TxRate的整型）</p><p>单位：bps</p>
+ * @method void setUpRate(float $UpRate) 设置<p>上行实时速率（浮点数类型代替上一版本TxRate的整型）</p><p>单位：bps</p>
  */
 class DeviceNetInfo extends AbstractModel
 {
     /**
-     * @var integer 网络类型：
-0:数据
-1:Wi-Fi
-2:有线
+     * @var integer <p>网络类型：<br>0:数据<br>1:Wi-Fi<br>2:有线</p>
      */
     public $Type;
 
     /**
-     * @var boolean 启用/禁用
+     * @var boolean <p>启用/禁用</p>
      */
     public $DataEnable;
 
     /**
-     * @var string 上行限速
+     * @var string <p>上行限速，单位bps</p>
      */
     public $UploadLimit;
 
     /**
-     * @var string 下行限速
+     * @var string <p>下行限速，单位bps</p>
      */
     public $DownloadLimit;
 
     /**
-     * @var integer 接收实时速率
+     * @var integer <p>接收实时速率</p><p>单位：bps</p>
      */
     public $DataRx;
 
     /**
-     * @var integer 发送实时速率
+     * @var integer <p>发送实时速率</p><p>单位：bps</p>
      */
     public $DataTx;
 
     /**
-     * @var integer 运营商类型：
-1: 中国移动；
-2: 中国电信; 
-3: 中国联通
+     * @var integer <p>运营商类型：<br>1: 中国移动；<br>2: 中国电信;<br>3: 中国联通</p>
      */
     public $Vendor;
 
     /**
-     * @var integer 连接状态：
-0:无连接
-1:连接中
-2:已连接
+     * @var integer <p>连接状态：<br>0:无连接<br>1:连接中<br>2:已连接</p>
      */
     public $State;
 
     /**
-     * @var string 公网IP
+     * @var string <p>公网IP</p>
      */
     public $PublicIp;
 
     /**
-     * @var integer 信号强度/单位：dbm
+     * @var integer <p>信号强度/单位：dbm</p>
      */
     public $SignalStrength;
 
     /**
-     * @var integer 数据网络类型：
--1 ：无效值   
-2：2G 
-3：3G 
-4：4G 
-5：5G
+     * @var integer <p>数据网络类型：<br>-1 ：无效值<br>2：2G<br>3：3G<br>4：4G<br>5：5G</p>
      */
     public $Rat;
 
     /**
-     * @var string 网卡名
+     * @var string <p>网卡名</p>
      */
     public $NetInfoName;
 
     /**
-     * @var float 下行实时速率（浮点数类型代替上一版本DataRx的整型）
+     * @var float <p>下行实时速率（浮点数类型代替上一版本DataRx的整型）</p><p>单位：bps</p>
      */
     public $DownRate;
 
     /**
-     * @var float 上行实时速率（浮点数类型代替上一版本TxRate的整型）
+     * @var float <p>上行实时速率（浮点数类型代替上一版本TxRate的整型）</p><p>单位：bps</p>
      */
     public $UpRate;
 
     /**
-     * @param integer $Type 网络类型：
-0:数据
-1:Wi-Fi
-2:有线
-     * @param boolean $DataEnable 启用/禁用
-     * @param string $UploadLimit 上行限速
-     * @param string $DownloadLimit 下行限速
-     * @param integer $DataRx 接收实时速率
-     * @param integer $DataTx 发送实时速率
-     * @param integer $Vendor 运营商类型：
-1: 中国移动；
-2: 中国电信; 
-3: 中国联通
-     * @param integer $State 连接状态：
-0:无连接
-1:连接中
-2:已连接
-     * @param string $PublicIp 公网IP
-     * @param integer $SignalStrength 信号强度/单位：dbm
-     * @param integer $Rat 数据网络类型：
--1 ：无效值   
-2：2G 
-3：3G 
-4：4G 
-5：5G
-     * @param string $NetInfoName 网卡名
-     * @param float $DownRate 下行实时速率（浮点数类型代替上一版本DataRx的整型）
-     * @param float $UpRate 上行实时速率（浮点数类型代替上一版本TxRate的整型）
+     * @param integer $Type <p>网络类型：<br>0:数据<br>1:Wi-Fi<br>2:有线</p>
+     * @param boolean $DataEnable <p>启用/禁用</p>
+     * @param string $UploadLimit <p>上行限速，单位bps</p>
+     * @param string $DownloadLimit <p>下行限速，单位bps</p>
+     * @param integer $DataRx <p>接收实时速率</p><p>单位：bps</p>
+     * @param integer $DataTx <p>发送实时速率</p><p>单位：bps</p>
+     * @param integer $Vendor <p>运营商类型：<br>1: 中国移动；<br>2: 中国电信;<br>3: 中国联通</p>
+     * @param integer $State <p>连接状态：<br>0:无连接<br>1:连接中<br>2:已连接</p>
+     * @param string $PublicIp <p>公网IP</p>
+     * @param integer $SignalStrength <p>信号强度/单位：dbm</p>
+     * @param integer $Rat <p>数据网络类型：<br>-1 ：无效值<br>2：2G<br>3：3G<br>4：4G<br>5：5G</p>
+     * @param string $NetInfoName <p>网卡名</p>
+     * @param float $DownRate <p>下行实时速率（浮点数类型代替上一版本DataRx的整型）</p><p>单位：bps</p>
+     * @param float $UpRate <p>上行实时速率（浮点数类型代替上一版本TxRate的整型）</p><p>单位：bps</p>
      */
     function __construct()
     {

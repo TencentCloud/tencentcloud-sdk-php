@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 网卡流量指标数据
  *
- * @method string getNetInfoName() 获取网卡名
- * @method void setNetInfoName(string $NetInfoName) 设置网卡名
- * @method string getPublicIP() 获取公网IP
- * @method void setPublicIP(string $PublicIP) 设置公网IP
- * @method float getCurrent() 获取指标数据（bps/ms/%）
- * @method void setCurrent(float $Current) 设置指标数据（bps/ms/%）
+ * @method string getNetInfoName() 获取<p>网卡名</p>
+ * @method void setNetInfoName(string $NetInfoName) 设置<p>网卡名</p>
+ * @method string getPublicIP() 获取<p>公网IP</p>
+ * @method void setPublicIP(string $PublicIP) 设置<p>公网IP</p>
+ * @method float getCurrent() 获取<p>指标数据</p>
+ * @method void setCurrent(float $Current) 设置<p>指标数据</p>
  */
 class SlotNetInfo extends AbstractModel
 {
     /**
-     * @var string 网卡名
+     * @var string <p>网卡名</p>
      */
     public $NetInfoName;
 
     /**
-     * @var string 公网IP
+     * @var string <p>公网IP</p>
      */
     public $PublicIP;
 
     /**
-     * @var float 指标数据（bps/ms/%）
+     * @var float <p>指标数据</p>
      */
     public $Current;
 
     /**
-     * @param string $NetInfoName 网卡名
-     * @param string $PublicIP 公网IP
-     * @param float $Current 指标数据（bps/ms/%）
+     * @param string $NetInfoName <p>网卡名</p>
+     * @param string $PublicIP <p>公网IP</p>
+     * @param float $Current <p>指标数据</p>
      */
     function __construct()
     {

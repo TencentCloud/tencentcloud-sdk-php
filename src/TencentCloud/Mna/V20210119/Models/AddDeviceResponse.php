@@ -20,29 +20,29 @@ use TencentCloud\Common\AbstractModel;
 /**
  * AddDevice返回参数结构体
  *
- * @method string getDataKey() 获取经过加密算法加密后的base64格式密钥
- * @method void setDataKey(string $DataKey) 设置经过加密算法加密后的base64格式密钥
- * @method string getDeviceId() 获取设备ID
- * @method void setDeviceId(string $DeviceId) 设置设备ID
- * @method string getSignature() 获取签名字符串
- * @method void setSignature(string $Signature) 设置签名字符串
+ * @method string getDataKey() 获取<p>经过加密算法加密后的base64格式密钥</p>
+ * @method void setDataKey(string $DataKey) 设置<p>经过加密算法加密后的base64格式密钥</p>
+ * @method string getDeviceId() 获取<p>设备ID</p>
+ * @method void setDeviceId(string $DeviceId) 设置<p>设备ID</p>
+ * @method string getSignature() 获取<p>签名字符串</p>
+ * @method void setSignature(string $Signature) 设置<p>签名字符串</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class AddDeviceResponse extends AbstractModel
 {
     /**
-     * @var string 经过加密算法加密后的base64格式密钥
+     * @var string <p>经过加密算法加密后的base64格式密钥</p>
      */
     public $DataKey;
 
     /**
-     * @var string 设备ID
+     * @var string <p>设备ID</p>
      */
     public $DeviceId;
 
     /**
-     * @var string 签名字符串
+     * @var string <p>签名字符串</p>
      */
     public $Signature;
 
@@ -52,9 +52,9 @@ class AddDeviceResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $DataKey 经过加密算法加密后的base64格式密钥
-     * @param string $DeviceId 设备ID
-     * @param string $Signature 签名字符串
+     * @param string $DataKey <p>经过加密算法加密后的base64格式密钥</p>
+     * @param string $DeviceId <p>设备ID</p>
+     * @param string $Signature <p>签名字符串</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

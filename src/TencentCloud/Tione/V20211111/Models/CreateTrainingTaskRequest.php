@@ -66,6 +66,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDataSource(string $DataSource) 设置<p>数据来源，eg：DATASET、COS、CFS、CFSTurbo、HDFS、GooseFSx</p>
  * @method string getCallbackUrl() 获取<p>回调地址，用于创建/启动/停止训练任务的异步回调。回调格式&amp;内容详见：<a href="https://cloud.tencent.com/document/product/851/84292">[TI-ONE接口回调说明]</a></p>
  * @method void setCallbackUrl(string $CallbackUrl) 设置<p>回调地址，用于创建/启动/停止训练任务的异步回调。回调格式&amp;内容详见：<a href="https://cloud.tencent.com/document/product/851/84292">[TI-ONE接口回调说明]</a></p>
+ * @method SchedulePolicy getSchedulePolicy() 获取<p>配置调度策略</p>
+ * @method void setSchedulePolicy(SchedulePolicy $SchedulePolicy) 设置<p>配置调度策略</p>
  * @method EncodedStartCmdInfo getEncodedStartCmdInfo() 获取<p>编码后的任务启动命令，与StartCmdInfo同时配置时，仅当前参数生效</p>
  * @method void setEncodedStartCmdInfo(EncodedStartCmdInfo $EncodedStartCmdInfo) 设置<p>编码后的任务启动命令，与StartCmdInfo同时配置时，仅当前参数生效</p>
  * @method array getCodeRepos() 获取<p>代码仓库配置</p>
@@ -199,6 +201,11 @@ class CreateTrainingTaskRequest extends AbstractModel
     public $CallbackUrl;
 
     /**
+     * @var SchedulePolicy <p>配置调度策略</p>
+     */
+    public $SchedulePolicy;
+
+    /**
      * @var EncodedStartCmdInfo <p>编码后的任务启动命令，与StartCmdInfo同时配置时，仅当前参数生效</p>
      */
     public $EncodedStartCmdInfo;
@@ -257,6 +264,7 @@ class CreateTrainingTaskRequest extends AbstractModel
      * @param string $Remark <p>备注，不超过1024个字符</p>
      * @param string $DataSource <p>数据来源，eg：DATASET、COS、CFS、CFSTurbo、HDFS、GooseFSx</p>
      * @param string $CallbackUrl <p>回调地址，用于创建/启动/停止训练任务的异步回调。回调格式&amp;内容详见：<a href="https://cloud.tencent.com/document/product/851/84292">[TI-ONE接口回调说明]</a></p>
+     * @param SchedulePolicy $SchedulePolicy <p>配置调度策略</p>
      * @param EncodedStartCmdInfo $EncodedStartCmdInfo <p>编码后的任务启动命令，与StartCmdInfo同时配置时，仅当前参数生效</p>
      * @param array $CodeRepos <p>代码仓库配置</p>
      * @param ExposeNetworkConfig $ExposeNetworkConfig <p>网络暴露配置</p>
@@ -388,6 +396,11 @@ class CreateTrainingTaskRequest extends AbstractModel
 
         if (array_key_exists("CallbackUrl",$param) and $param["CallbackUrl"] !== null) {
             $this->CallbackUrl = $param["CallbackUrl"];
+        }
+
+        if (array_key_exists("SchedulePolicy",$param) and $param["SchedulePolicy"] !== null) {
+            $this->SchedulePolicy = new SchedulePolicy();
+            $this->SchedulePolicy->deserialize($param["SchedulePolicy"]);
         }
 
         if (array_key_exists("EncodedStartCmdInfo",$param) and $param["EncodedStartCmdInfo"] !== null) {

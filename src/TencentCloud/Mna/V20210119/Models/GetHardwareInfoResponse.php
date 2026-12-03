@@ -20,45 +20,36 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetHardwareInfo返回参数结构体
  *
- * @method integer getLicensePayMode() 获取license授权有效期 
-0：月度授权 
-1：永久授权 
--1：未知
- * @method void setLicensePayMode(integer $LicensePayMode) 设置license授权有效期 
-0：月度授权 
-1：永久授权 
--1：未知
- * @method integer getPayer() 获取付费方 0：客户付费 1：厂商付费
- * @method void setPayer(integer $Payer) 设置付费方 0：客户付费 1：厂商付费
- * @method string getSN() 获取硬件序列号
- * @method void setSN(string $SN) 设置硬件序列号
- * @method string getVendor() 获取厂商名称
- * @method void setVendor(string $Vendor) 设置厂商名称
+ * @method integer getLicensePayMode() 获取<p>license授权有效期<br>0：月度授权<br>1：永久授权<br>-1：未知</p>
+ * @method void setLicensePayMode(integer $LicensePayMode) 设置<p>license授权有效期<br>0：月度授权<br>1：永久授权<br>-1：未知</p>
+ * @method integer getPayer() 获取<p>付费方 0：客户付费 1：厂商付费</p>
+ * @method void setPayer(integer $Payer) 设置<p>付费方 0：客户付费 1：厂商付费</p>
+ * @method string getSN() 获取<p>硬件序列号</p>
+ * @method void setSN(string $SN) 设置<p>硬件序列号</p>
+ * @method string getVendor() 获取<p>厂商名称</p>
+ * @method void setVendor(string $Vendor) 设置<p>厂商名称</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class GetHardwareInfoResponse extends AbstractModel
 {
     /**
-     * @var integer license授权有效期 
-0：月度授权 
-1：永久授权 
--1：未知
+     * @var integer <p>license授权有效期<br>0：月度授权<br>1：永久授权<br>-1：未知</p>
      */
     public $LicensePayMode;
 
     /**
-     * @var integer 付费方 0：客户付费 1：厂商付费
+     * @var integer <p>付费方 0：客户付费 1：厂商付费</p>
      */
     public $Payer;
 
     /**
-     * @var string 硬件序列号
+     * @var string <p>硬件序列号</p>
      */
     public $SN;
 
     /**
-     * @var string 厂商名称
+     * @var string <p>厂商名称</p>
      */
     public $Vendor;
 
@@ -68,13 +59,10 @@ class GetHardwareInfoResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $LicensePayMode license授权有效期 
-0：月度授权 
-1：永久授权 
--1：未知
-     * @param integer $Payer 付费方 0：客户付费 1：厂商付费
-     * @param string $SN 硬件序列号
-     * @param string $Vendor 厂商名称
+     * @param integer $LicensePayMode <p>license授权有效期<br>0：月度授权<br>1：永久授权<br>-1：未知</p>
+     * @param integer $Payer <p>付费方 0：客户付费 1：厂商付费</p>
+     * @param string $SN <p>硬件序列号</p>
+     * @param string $Vendor <p>厂商名称</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

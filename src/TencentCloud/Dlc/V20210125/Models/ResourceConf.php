@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 数据治理资源配置项
  *
- * @method integer getParallelism() 获取当为TCLake优化资源时，优化任务的并行度
- * @method void setParallelism(integer $Parallelism) 设置当为TCLake优化资源时，优化任务的并行度
+ * @method integer getParallelism() 获取<p>当为TCLake优化资源时，优化任务的并行度</p>
+ * @method void setParallelism(integer $Parallelism) 设置<p>当为TCLake优化资源时，优化任务的并行度</p>
  */
 class ResourceConf extends AbstractModel
 {
     /**
-     * @var integer 当为TCLake优化资源时，优化任务的并行度
+     * @var integer <p>当为TCLake优化资源时，优化任务的并行度</p>
      */
     public $Parallelism;
 
     /**
-     * @param integer $Parallelism 当为TCLake优化资源时，优化任务的并行度
+     * @param integer $Parallelism <p>当为TCLake优化资源时，优化任务的并行度</p>
      */
     function __construct()
     {

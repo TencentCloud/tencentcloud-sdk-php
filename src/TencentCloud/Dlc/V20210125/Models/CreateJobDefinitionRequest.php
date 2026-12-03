@@ -46,6 +46,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRunMode(string $RunMode) 设置<p>运行模式，必填。可选值：WAREHOUSE（提交到计算仓库执行）/ JOB（按 Spec 独享资源）。两种模式的参数集严格隔离，详见各字段说明。</p>
  * @method string getWarehouseId() 获取<p>计算仓库 ID。RunMode=WAREHOUSE 时必填（仓库需可启动）；RunMode=JOB 时禁止传。</p>
  * @method void setWarehouseId(string $WarehouseId) 设置<p>计算仓库 ID。RunMode=WAREHOUSE 时必填（仓库需可启动）；RunMode=JOB 时禁止传。</p>
+ * @method string getJobSource() 获取<p>任务渠道标签：调用方传入则用，否则兜底 UNKNOWN。</p>
+ * @method void setJobSource(string $JobSource) 设置<p>任务渠道标签：调用方传入则用，否则兜底 UNKNOWN。</p>
+ * @method string getSourceExtra() 获取<p>任务子渠道标签：调用方传入则用，否则为空。</p>
+ * @method void setSourceExtra(string $SourceExtra) 设置<p>任务子渠道标签：调用方传入则用，否则为空。</p>
  */
 class CreateJobDefinitionRequest extends AbstractModel
 {
@@ -115,6 +119,16 @@ class CreateJobDefinitionRequest extends AbstractModel
     public $WarehouseId;
 
     /**
+     * @var string <p>任务渠道标签：调用方传入则用，否则兜底 UNKNOWN。</p>
+     */
+    public $JobSource;
+
+    /**
+     * @var string <p>任务子渠道标签：调用方传入则用，否则为空。</p>
+     */
+    public $SourceExtra;
+
+    /**
      * @param string $Name <p>作业定义名称。必填，trim 后非空。</p>
      * @param string $Description <p>作业定义描述。</p>
      * @param string $MajorType <p>引擎大类，非必传，缺省 SPARK；当前仅支持 SPARK。</p>
@@ -128,6 +142,8 @@ class CreateJobDefinitionRequest extends AbstractModel
      * @param array $EnvVars <p>环境变量（KEY=VALUE）列表。仅 RunMode=JOB 可传；RunMode=WAREHOUSE 时禁止传。</p>
      * @param string $RunMode <p>运行模式，必填。可选值：WAREHOUSE（提交到计算仓库执行）/ JOB（按 Spec 独享资源）。两种模式的参数集严格隔离，详见各字段说明。</p>
      * @param string $WarehouseId <p>计算仓库 ID。RunMode=WAREHOUSE 时必填（仓库需可启动）；RunMode=JOB 时禁止传。</p>
+     * @param string $JobSource <p>任务渠道标签：调用方传入则用，否则兜底 UNKNOWN。</p>
+     * @param string $SourceExtra <p>任务子渠道标签：调用方传入则用，否则为空。</p>
      */
     function __construct()
     {
@@ -197,6 +213,14 @@ class CreateJobDefinitionRequest extends AbstractModel
 
         if (array_key_exists("WarehouseId",$param) and $param["WarehouseId"] !== null) {
             $this->WarehouseId = $param["WarehouseId"];
+        }
+
+        if (array_key_exists("JobSource",$param) and $param["JobSource"] !== null) {
+            $this->JobSource = $param["JobSource"];
+        }
+
+        if (array_key_exists("SourceExtra",$param) and $param["SourceExtra"] !== null) {
+            $this->SourceExtra = $param["SourceExtra"];
         }
     }
 }

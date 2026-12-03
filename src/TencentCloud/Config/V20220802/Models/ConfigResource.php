@@ -20,58 +20,82 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 资源类型信息
  *
- * @method string getProduct() 获取产品
+ * @method string getProduct() 获取<p>产品</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setProduct(string $Product) 设置产品
+ * @method void setProduct(string $Product) 设置<p>产品</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getProductName() 获取产品名
+ * @method string getProductName() 获取<p>产品名</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setProductName(string $ProductName) 设置产品名
+ * @method void setProductName(string $ProductName) 设置<p>产品名</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getResourceType() 获取资源类型
+ * @method string getResourceType() 获取<p>资源类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setResourceType(string $ResourceType) 设置资源类型
+ * @method void setResourceType(string $ResourceType) 设置<p>资源类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getResourceTypeName() 获取资源类型名
+ * @method string getResourceTypeName() 获取<p>资源类型名</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setResourceTypeName(string $ResourceTypeName) 设置资源类型名
+ * @method void setResourceTypeName(string $ResourceTypeName) 设置<p>资源类型名</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getLinkUrl() 获取<p>跳转链接</p>
+ * @method void setLinkUrl(string $LinkUrl) 设置<p>跳转链接</p>
+ * @method string getResourceTypeNameEn() 获取<p>资源类型英文字段</p>
+ * @method void setResourceTypeNameEn(string $ResourceTypeNameEn) 设置<p>资源类型英文字段</p>
+ * @method string getProductNameEn() 获取<p>产品名称英文字段</p>
+ * @method void setProductNameEn(string $ProductNameEn) 设置<p>产品名称英文字段</p>
  */
 class ConfigResource extends AbstractModel
 {
     /**
-     * @var string 产品
+     * @var string <p>产品</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Product;
 
     /**
-     * @var string 产品名
+     * @var string <p>产品名</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ProductName;
 
     /**
-     * @var string 资源类型
+     * @var string <p>资源类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ResourceType;
 
     /**
-     * @var string 资源类型名
+     * @var string <p>资源类型名</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ResourceTypeName;
 
     /**
-     * @param string $Product 产品
+     * @var string <p>跳转链接</p>
+     */
+    public $LinkUrl;
+
+    /**
+     * @var string <p>资源类型英文字段</p>
+     */
+    public $ResourceTypeNameEn;
+
+    /**
+     * @var string <p>产品名称英文字段</p>
+     */
+    public $ProductNameEn;
+
+    /**
+     * @param string $Product <p>产品</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $ProductName 产品名
+     * @param string $ProductName <p>产品名</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $ResourceType 资源类型
+     * @param string $ResourceType <p>资源类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $ResourceTypeName 资源类型名
+     * @param string $ResourceTypeName <p>资源类型名</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $LinkUrl <p>跳转链接</p>
+     * @param string $ResourceTypeNameEn <p>资源类型英文字段</p>
+     * @param string $ProductNameEn <p>产品名称英文字段</p>
      */
     function __construct()
     {
@@ -100,6 +124,18 @@ class ConfigResource extends AbstractModel
 
         if (array_key_exists("ResourceTypeName",$param) and $param["ResourceTypeName"] !== null) {
             $this->ResourceTypeName = $param["ResourceTypeName"];
+        }
+
+        if (array_key_exists("LinkUrl",$param) and $param["LinkUrl"] !== null) {
+            $this->LinkUrl = $param["LinkUrl"];
+        }
+
+        if (array_key_exists("ResourceTypeNameEn",$param) and $param["ResourceTypeNameEn"] !== null) {
+            $this->ResourceTypeNameEn = $param["ResourceTypeNameEn"];
+        }
+
+        if (array_key_exists("ProductNameEn",$param) and $param["ProductNameEn"] !== null) {
+            $this->ProductNameEn = $param["ProductNameEn"];
         }
     }
 }

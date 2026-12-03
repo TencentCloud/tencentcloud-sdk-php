@@ -20,118 +20,82 @@ use TencentCloud\Common\AbstractModel;
 /**
  * AddDevice请求参数结构体
  *
- * @method string getDeviceName() 获取新建设备的名称
- * @method void setDeviceName(string $DeviceName) 设置新建设备的名称
- * @method string getRemark() 获取新建设备的备注
- * @method void setRemark(string $Remark) 设置新建设备的备注
- * @method string getDataKey() 获取新建设备的base64密钥字符串，非必选，如果不填写则由系统自动生成
- * @method void setDataKey(string $DataKey) 设置新建设备的base64密钥字符串，非必选，如果不填写则由系统自动生成
- * @method boolean getEncrypted() 获取是否设置预置密钥。
-true：设置预置密钥；
-false：不设置预置密钥。
- * @method void setEncrypted(boolean $Encrypted) 设置是否设置预置密钥。
-true：设置预置密钥；
-false：不设置预置密钥。
- * @method integer getAccessScope() 获取接入环境。0：公有云网关；1：自有网关；2：公有云网关和自有网关。不填默认公有云网关。
-具体含义：
-公有云网关：即该设备只能接入公有云网关（就近接入）
-自有网关：即该设备只能接入已经注册上线的自有网关（就近接入或固定ip接入）
-公有云网关和自有网关：即该设备同时可以接入公有云网关和已经注册上线的自有网关（就近接入或固定ip接入）
- * @method void setAccessScope(integer $AccessScope) 设置接入环境。0：公有云网关；1：自有网关；2：公有云网关和自有网关。不填默认公有云网关。
-具体含义：
-公有云网关：即该设备只能接入公有云网关（就近接入）
-自有网关：即该设备只能接入已经注册上线的自有网关（就近接入或固定ip接入）
-公有云网关和自有网关：即该设备同时可以接入公有云网关和已经注册上线的自有网关（就近接入或固定ip接入）
- * @method integer getLicensePayMode() 获取license付费方式： 
-0，月度授权 
-1，永久授权 
-若不传则默认为月度授权，永久授权设备需要调用OrderPerLicense接口支付授权费，否则设备无法使用
- * @method void setLicensePayMode(integer $LicensePayMode) 设置license付费方式： 
-0，月度授权 
-1，永久授权 
-若不传则默认为月度授权，永久授权设备需要调用OrderPerLicense接口支付授权费，否则设备无法使用
- * @method string getGroupName() 获取设备分组名称，非必选，预留参数，需要分组时传入GroupId
- * @method void setGroupName(string $GroupName) 设置设备分组名称，非必选，预留参数，需要分组时传入GroupId
- * @method string getGroupId() 获取设备分组ID，非必选，如果不填写则默认设备无分组
- * @method void setGroupId(string $GroupId) 设置设备分组ID，非必选，如果不填写则默认设备无分组
- * @method integer getFlowTrunc() 获取设备无流量包处理方式，0: 按量付费，1: 截断加速
- * @method void setFlowTrunc(integer $FlowTrunc) 设置设备无流量包处理方式，0: 按量付费，1: 截断加速
+ * @method string getDeviceName() 获取<p>新建设备的名称</p>
+ * @method void setDeviceName(string $DeviceName) 设置<p>新建设备的名称</p>
+ * @method string getRemark() 获取<p>新建设备的备注</p>
+ * @method void setRemark(string $Remark) 设置<p>新建设备的备注</p>
+ * @method string getDataKey() 获取<p>新建设备的base64密钥字符串，非必选，如果不填写则由系统自动生成</p>
+ * @method void setDataKey(string $DataKey) 设置<p>新建设备的base64密钥字符串，非必选，如果不填写则由系统自动生成</p>
+ * @method boolean getEncrypted() 获取<p>是否设置预置密钥。<br>true：设置预置密钥；<br>false：不设置预置密钥。</p>
+ * @method void setEncrypted(boolean $Encrypted) 设置<p>是否设置预置密钥。<br>true：设置预置密钥；<br>false：不设置预置密钥。</p>
+ * @method integer getAccessScope() 获取<p>接入环境。0：公有云网关；1：自有网关；2：公有云网关和自有网关。不填默认公有云网关。<br>具体含义：<br>公有云网关：即该设备只能接入公有云网关（就近接入）<br>自有网关：即该设备只能接入已经注册上线的自有网关（就近接入或固定ip接入）<br>公有云网关和自有网关：即该设备同时可以接入公有云网关和已经注册上线的自有网关（就近接入或固定ip接入）</p>
+ * @method void setAccessScope(integer $AccessScope) 设置<p>接入环境。0：公有云网关；1：自有网关；2：公有云网关和自有网关。不填默认公有云网关。<br>具体含义：<br>公有云网关：即该设备只能接入公有云网关（就近接入）<br>自有网关：即该设备只能接入已经注册上线的自有网关（就近接入或固定ip接入）<br>公有云网关和自有网关：即该设备同时可以接入公有云网关和已经注册上线的自有网关（就近接入或固定ip接入）</p>
+ * @method integer getLicensePayMode() 获取<p>license付费方式：<br>0，月度授权<br>1，永久授权<br>若不传则默认为月度授权，永久授权设备需要调用OrderPerLicense接口支付授权费，否则设备无法使用</p>
+ * @method void setLicensePayMode(integer $LicensePayMode) 设置<p>license付费方式：<br>0，月度授权<br>1，永久授权<br>若不传则默认为月度授权，永久授权设备需要调用OrderPerLicense接口支付授权费，否则设备无法使用</p>
+ * @method string getGroupName() 获取<p>设备分组名称，非必选，预留参数，需要分组时传入GroupId</p>
+ * @method void setGroupName(string $GroupName) 设置<p>设备分组名称，非必选，预留参数，需要分组时传入GroupId</p>
+ * @method string getGroupId() 获取<p>设备分组ID，非必选，如果不填写则默认设备无分组</p>
+ * @method void setGroupId(string $GroupId) 设置<p>设备分组ID，非必选，如果不填写则默认设备无分组</p>
+ * @method integer getFlowTrunc() 获取<p>设备无流量包处理方式，0: 按量付费，1: 截断加速</p>
+ * @method void setFlowTrunc(integer $FlowTrunc) 设置<p>设备无流量包处理方式，0: 按量付费，1: 截断加速</p>
  */
 class AddDeviceRequest extends AbstractModel
 {
     /**
-     * @var string 新建设备的名称
+     * @var string <p>新建设备的名称</p>
      */
     public $DeviceName;
 
     /**
-     * @var string 新建设备的备注
+     * @var string <p>新建设备的备注</p>
      */
     public $Remark;
 
     /**
-     * @var string 新建设备的base64密钥字符串，非必选，如果不填写则由系统自动生成
+     * @var string <p>新建设备的base64密钥字符串，非必选，如果不填写则由系统自动生成</p>
      */
     public $DataKey;
 
     /**
-     * @var boolean 是否设置预置密钥。
-true：设置预置密钥；
-false：不设置预置密钥。
+     * @var boolean <p>是否设置预置密钥。<br>true：设置预置密钥；<br>false：不设置预置密钥。</p>
      */
     public $Encrypted;
 
     /**
-     * @var integer 接入环境。0：公有云网关；1：自有网关；2：公有云网关和自有网关。不填默认公有云网关。
-具体含义：
-公有云网关：即该设备只能接入公有云网关（就近接入）
-自有网关：即该设备只能接入已经注册上线的自有网关（就近接入或固定ip接入）
-公有云网关和自有网关：即该设备同时可以接入公有云网关和已经注册上线的自有网关（就近接入或固定ip接入）
+     * @var integer <p>接入环境。0：公有云网关；1：自有网关；2：公有云网关和自有网关。不填默认公有云网关。<br>具体含义：<br>公有云网关：即该设备只能接入公有云网关（就近接入）<br>自有网关：即该设备只能接入已经注册上线的自有网关（就近接入或固定ip接入）<br>公有云网关和自有网关：即该设备同时可以接入公有云网关和已经注册上线的自有网关（就近接入或固定ip接入）</p>
      */
     public $AccessScope;
 
     /**
-     * @var integer license付费方式： 
-0，月度授权 
-1，永久授权 
-若不传则默认为月度授权，永久授权设备需要调用OrderPerLicense接口支付授权费，否则设备无法使用
+     * @var integer <p>license付费方式：<br>0，月度授权<br>1，永久授权<br>若不传则默认为月度授权，永久授权设备需要调用OrderPerLicense接口支付授权费，否则设备无法使用</p>
      */
     public $LicensePayMode;
 
     /**
-     * @var string 设备分组名称，非必选，预留参数，需要分组时传入GroupId
+     * @var string <p>设备分组名称，非必选，预留参数，需要分组时传入GroupId</p>
      */
     public $GroupName;
 
     /**
-     * @var string 设备分组ID，非必选，如果不填写则默认设备无分组
+     * @var string <p>设备分组ID，非必选，如果不填写则默认设备无分组</p>
      */
     public $GroupId;
 
     /**
-     * @var integer 设备无流量包处理方式，0: 按量付费，1: 截断加速
+     * @var integer <p>设备无流量包处理方式，0: 按量付费，1: 截断加速</p>
      */
     public $FlowTrunc;
 
     /**
-     * @param string $DeviceName 新建设备的名称
-     * @param string $Remark 新建设备的备注
-     * @param string $DataKey 新建设备的base64密钥字符串，非必选，如果不填写则由系统自动生成
-     * @param boolean $Encrypted 是否设置预置密钥。
-true：设置预置密钥；
-false：不设置预置密钥。
-     * @param integer $AccessScope 接入环境。0：公有云网关；1：自有网关；2：公有云网关和自有网关。不填默认公有云网关。
-具体含义：
-公有云网关：即该设备只能接入公有云网关（就近接入）
-自有网关：即该设备只能接入已经注册上线的自有网关（就近接入或固定ip接入）
-公有云网关和自有网关：即该设备同时可以接入公有云网关和已经注册上线的自有网关（就近接入或固定ip接入）
-     * @param integer $LicensePayMode license付费方式： 
-0，月度授权 
-1，永久授权 
-若不传则默认为月度授权，永久授权设备需要调用OrderPerLicense接口支付授权费，否则设备无法使用
-     * @param string $GroupName 设备分组名称，非必选，预留参数，需要分组时传入GroupId
-     * @param string $GroupId 设备分组ID，非必选，如果不填写则默认设备无分组
-     * @param integer $FlowTrunc 设备无流量包处理方式，0: 按量付费，1: 截断加速
+     * @param string $DeviceName <p>新建设备的名称</p>
+     * @param string $Remark <p>新建设备的备注</p>
+     * @param string $DataKey <p>新建设备的base64密钥字符串，非必选，如果不填写则由系统自动生成</p>
+     * @param boolean $Encrypted <p>是否设置预置密钥。<br>true：设置预置密钥；<br>false：不设置预置密钥。</p>
+     * @param integer $AccessScope <p>接入环境。0：公有云网关；1：自有网关；2：公有云网关和自有网关。不填默认公有云网关。<br>具体含义：<br>公有云网关：即该设备只能接入公有云网关（就近接入）<br>自有网关：即该设备只能接入已经注册上线的自有网关（就近接入或固定ip接入）<br>公有云网关和自有网关：即该设备同时可以接入公有云网关和已经注册上线的自有网关（就近接入或固定ip接入）</p>
+     * @param integer $LicensePayMode <p>license付费方式：<br>0，月度授权<br>1，永久授权<br>若不传则默认为月度授权，永久授权设备需要调用OrderPerLicense接口支付授权费，否则设备无法使用</p>
+     * @param string $GroupName <p>设备分组名称，非必选，预留参数，需要分组时传入GroupId</p>
+     * @param string $GroupId <p>设备分组ID，非必选，如果不填写则默认设备无分组</p>
+     * @param integer $FlowTrunc <p>设备无流量包处理方式，0: 按量付费，1: 截断加速</p>
      */
     function __construct()
     {

@@ -22,10 +22,10 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method array getDeviceIds() 获取<p>设备id列表，单次最多请求10个设备</p>
  * @method void setDeviceIds(array $DeviceIds) 设置<p>设备id列表，单次最多请求10个设备</p>
- * @method integer getBeginTime() 获取<p>1659514436</p>
- * @method void setBeginTime(integer $BeginTime) 设置<p>1659514436</p>
- * @method integer getEndTime() 获取<p>1659515000</p>
- * @method void setEndTime(integer $EndTime) 设置<p>1659515000</p>
+ * @method integer getBeginTime() 获取<p>开始时间</p>
+ * @method void setBeginTime(integer $BeginTime) 设置<p>开始时间</p>
+ * @method integer getEndTime() 获取<p>结束时间</p>
+ * @method void setEndTime(integer $EndTime) 设置<p>结束时间</p>
  * @method integer getType() 获取<p>统计流量类型（1：上行流量，2：下行流量， 3: 上下行总和）</p>
  * @method void setType(integer $Type) 设置<p>统计流量类型（1：上行流量，2：下行流量， 3: 上下行总和）</p>
  * @method integer getTimeGranularity() 获取<p>统计时间粒度</p><p>枚举值：</p><ul><li>1： 按小时统计</li><li>2： 按天统计</li><li>3： 按分钟统计</li><li>4： 按5分钟统计</li></ul>
@@ -43,12 +43,12 @@ class GetMultiFlowStatisticRequest extends AbstractModel
     public $DeviceIds;
 
     /**
-     * @var integer <p>1659514436</p>
+     * @var integer <p>开始时间</p>
      */
     public $BeginTime;
 
     /**
-     * @var integer <p>1659515000</p>
+     * @var integer <p>结束时间</p>
      */
     public $EndTime;
 
@@ -74,8 +74,8 @@ class GetMultiFlowStatisticRequest extends AbstractModel
 
     /**
      * @param array $DeviceIds <p>设备id列表，单次最多请求10个设备</p>
-     * @param integer $BeginTime <p>1659514436</p>
-     * @param integer $EndTime <p>1659515000</p>
+     * @param integer $BeginTime <p>开始时间</p>
+     * @param integer $EndTime <p>结束时间</p>
      * @param integer $Type <p>统计流量类型（1：上行流量，2：下行流量， 3: 上下行总和）</p>
      * @param integer $TimeGranularity <p>统计时间粒度</p><p>枚举值：</p><ul><li>1： 按小时统计</li><li>2： 按天统计</li><li>3： 按分钟统计</li><li>4： 按5分钟统计</li></ul>
      * @param string $AccessRegion <p>接入区域。取值范围：[&#39;MC&#39;,&#39;AP&#39;,&#39;EU&#39;,&#39;AM&#39;] MC=中国大陆 AP=亚太 EU=欧洲 AM=美洲。不填代表全量区域。</p>

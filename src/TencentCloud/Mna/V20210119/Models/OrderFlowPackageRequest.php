@@ -20,122 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * OrderFlowPackage请求参数结构体
  *
- * @method string getPackageType() 获取流量包规格类型。可取值如下：
-DEVICE_1_FLOW_20G、DEVICE_2_FLOW_50G、
-DEVICE_3_FLOW_100G、
-DEVICE_5_FLOW_500G，分别代表20G、50G、100G、500G档位的流量包。
-档位也影响流量包可绑定的设备数量上限：
-20G：最多绑定1个设备
-50G：最多绑定2个设备
-100G：最多绑定3个设备
-500G：最多绑定5个设备
- * @method void setPackageType(string $PackageType) 设置流量包规格类型。可取值如下：
-DEVICE_1_FLOW_20G、DEVICE_2_FLOW_50G、
-DEVICE_3_FLOW_100G、
-DEVICE_5_FLOW_500G，分别代表20G、50G、100G、500G档位的流量包。
-档位也影响流量包可绑定的设备数量上限：
-20G：最多绑定1个设备
-50G：最多绑定2个设备
-100G：最多绑定3个设备
-500G：最多绑定5个设备
- * @method array getDeviceList() 获取流量包绑定的设备ID列表。捆绑设备个数上限取决于包的规格档位：
-20G：最多绑定1个设备
-50G：最多绑定2个设备
-100G：最多绑定3个设备
-500G：最多绑定5个设备
- * @method void setDeviceList(array $DeviceList) 设置流量包绑定的设备ID列表。捆绑设备个数上限取决于包的规格档位：
-20G：最多绑定1个设备
-50G：最多绑定2个设备
-100G：最多绑定3个设备
-500G：最多绑定5个设备
- * @method boolean getAutoRenewFlag() 获取是否自动续费，该选项和流量截断冲突，只能开启一个
- * @method void setAutoRenewFlag(boolean $AutoRenewFlag) 设置是否自动续费，该选项和流量截断冲突，只能开启一个
- * @method integer getPackageRegion() 获取区域标识，0：中国境内，1：中国境外
- * @method void setPackageRegion(integer $PackageRegion) 设置区域标识，0：中国境内，1：中国境外
- * @method boolean getFlowTruncFlag() 获取是否开启流量截断功能，该选项和自动续费冲突
- * @method void setFlowTruncFlag(boolean $FlowTruncFlag) 设置是否开启流量截断功能，该选项和自动续费冲突
- * @method boolean getAutoVoucher() 获取是否自动选择代金券，默认false。
-有多张券时的选择策略：按照可支付订单全部金额的券，先到期的券，可抵扣金额最大的券，余额最小的券，现金券 这个优先级进行扣券，且最多只抵扣一张券。
- * @method void setAutoVoucher(boolean $AutoVoucher) 设置是否自动选择代金券，默认false。
-有多张券时的选择策略：按照可支付订单全部金额的券，先到期的券，可抵扣金额最大的券，余额最小的券，现金券 这个优先级进行扣券，且最多只抵扣一张券。
- * @method array getVoucherIds() 获取指定代金券ID。自动选择代金券时此参数无效。目前只允许传入一张代金券。
-注：若指定的代金券不符合订单抵扣条件，则正常支付，不扣券
- * @method void setVoucherIds(array $VoucherIds) 设置指定代金券ID。自动选择代金券时此参数无效。目前只允许传入一张代金券。
-注：若指定的代金券不符合订单抵扣条件，则正常支付，不扣券
+ * @method string getPackageType() 获取<p>流量包规格类型。可取值如下：<br>DEVICE_1_FLOW_20G、DEVICE_2_FLOW_50G、<br>DEVICE_3_FLOW_100G、<br>DEVICE_5_FLOW_500G，分别代表20G、50G、100G、500G档位的流量包。<br>档位也影响流量包可绑定的设备数量上限：<br>20G：最多绑定1个设备<br>50G：最多绑定2个设备<br>100G：最多绑定3个设备<br>500G：最多绑定5个设备</p>
+ * @method void setPackageType(string $PackageType) 设置<p>流量包规格类型。可取值如下：<br>DEVICE_1_FLOW_20G、DEVICE_2_FLOW_50G、<br>DEVICE_3_FLOW_100G、<br>DEVICE_5_FLOW_500G，分别代表20G、50G、100G、500G档位的流量包。<br>档位也影响流量包可绑定的设备数量上限：<br>20G：最多绑定1个设备<br>50G：最多绑定2个设备<br>100G：最多绑定3个设备<br>500G：最多绑定5个设备</p>
+ * @method array getDeviceList() 获取<p>流量包绑定的设备ID列表。捆绑设备个数上限取决于包的规格档位：<br>20G：最多绑定1个设备<br>50G：最多绑定2个设备<br>100G：最多绑定3个设备<br>500G：最多绑定5个设备</p>
+ * @method void setDeviceList(array $DeviceList) 设置<p>流量包绑定的设备ID列表。捆绑设备个数上限取决于包的规格档位：<br>20G：最多绑定1个设备<br>50G：最多绑定2个设备<br>100G：最多绑定3个设备<br>500G：最多绑定5个设备</p>
+ * @method boolean getAutoRenewFlag() 获取<p>是否自动续费，该选项和流量截断冲突，只能开启一个</p>
+ * @method void setAutoRenewFlag(boolean $AutoRenewFlag) 设置<p>是否自动续费，该选项和流量截断冲突，只能开启一个</p>
+ * @method integer getPackageRegion() 获取<p>区域标识，0：中国境内，1：中国境外</p>
+ * @method void setPackageRegion(integer $PackageRegion) 设置<p>区域标识，0：中国境内，1：中国境外</p>
+ * @method boolean getFlowTruncFlag() 获取<p>是否开启流量截断功能，该选项和自动续费冲突</p>
+ * @method void setFlowTruncFlag(boolean $FlowTruncFlag) 设置<p>是否开启流量截断功能，该选项和自动续费冲突</p>
+ * @method boolean getAutoVoucher() 获取<p>是否自动选择代金券，默认false。<br>有多张券时的选择策略：按照可支付订单全部金额的券，先到期的券，可抵扣金额最大的券，余额最小的券，现金券 这个优先级进行扣券，且最多只抵扣一张券。</p>
+ * @method void setAutoVoucher(boolean $AutoVoucher) 设置<p>是否自动选择代金券，默认false。<br>有多张券时的选择策略：按照可支付订单全部金额的券，先到期的券，可抵扣金额最大的券，余额最小的券，现金券 这个优先级进行扣券，且最多只抵扣一张券。</p>
+ * @method array getVoucherIds() 获取<p>指定代金券ID。自动选择代金券时此参数无效。目前只允许传入一张代金券。<br>注：若指定的代金券不符合订单抵扣条件，则正常支付，不扣券</p>
+ * @method void setVoucherIds(array $VoucherIds) 设置<p>指定代金券ID。自动选择代金券时此参数无效。目前只允许传入一张代金券。<br>注：若指定的代金券不符合订单抵扣条件，则正常支付，不扣券</p>
  */
 class OrderFlowPackageRequest extends AbstractModel
 {
     /**
-     * @var string 流量包规格类型。可取值如下：
-DEVICE_1_FLOW_20G、DEVICE_2_FLOW_50G、
-DEVICE_3_FLOW_100G、
-DEVICE_5_FLOW_500G，分别代表20G、50G、100G、500G档位的流量包。
-档位也影响流量包可绑定的设备数量上限：
-20G：最多绑定1个设备
-50G：最多绑定2个设备
-100G：最多绑定3个设备
-500G：最多绑定5个设备
+     * @var string <p>流量包规格类型。可取值如下：<br>DEVICE_1_FLOW_20G、DEVICE_2_FLOW_50G、<br>DEVICE_3_FLOW_100G、<br>DEVICE_5_FLOW_500G，分别代表20G、50G、100G、500G档位的流量包。<br>档位也影响流量包可绑定的设备数量上限：<br>20G：最多绑定1个设备<br>50G：最多绑定2个设备<br>100G：最多绑定3个设备<br>500G：最多绑定5个设备</p>
      */
     public $PackageType;
 
     /**
-     * @var array 流量包绑定的设备ID列表。捆绑设备个数上限取决于包的规格档位：
-20G：最多绑定1个设备
-50G：最多绑定2个设备
-100G：最多绑定3个设备
-500G：最多绑定5个设备
+     * @var array <p>流量包绑定的设备ID列表。捆绑设备个数上限取决于包的规格档位：<br>20G：最多绑定1个设备<br>50G：最多绑定2个设备<br>100G：最多绑定3个设备<br>500G：最多绑定5个设备</p>
      */
     public $DeviceList;
 
     /**
-     * @var boolean 是否自动续费，该选项和流量截断冲突，只能开启一个
+     * @var boolean <p>是否自动续费，该选项和流量截断冲突，只能开启一个</p>
      */
     public $AutoRenewFlag;
 
     /**
-     * @var integer 区域标识，0：中国境内，1：中国境外
+     * @var integer <p>区域标识，0：中国境内，1：中国境外</p>
      */
     public $PackageRegion;
 
     /**
-     * @var boolean 是否开启流量截断功能，该选项和自动续费冲突
+     * @var boolean <p>是否开启流量截断功能，该选项和自动续费冲突</p>
      */
     public $FlowTruncFlag;
 
     /**
-     * @var boolean 是否自动选择代金券，默认false。
-有多张券时的选择策略：按照可支付订单全部金额的券，先到期的券，可抵扣金额最大的券，余额最小的券，现金券 这个优先级进行扣券，且最多只抵扣一张券。
+     * @var boolean <p>是否自动选择代金券，默认false。<br>有多张券时的选择策略：按照可支付订单全部金额的券，先到期的券，可抵扣金额最大的券，余额最小的券，现金券 这个优先级进行扣券，且最多只抵扣一张券。</p>
      */
     public $AutoVoucher;
 
     /**
-     * @var array 指定代金券ID。自动选择代金券时此参数无效。目前只允许传入一张代金券。
-注：若指定的代金券不符合订单抵扣条件，则正常支付，不扣券
+     * @var array <p>指定代金券ID。自动选择代金券时此参数无效。目前只允许传入一张代金券。<br>注：若指定的代金券不符合订单抵扣条件，则正常支付，不扣券</p>
      */
     public $VoucherIds;
 
     /**
-     * @param string $PackageType 流量包规格类型。可取值如下：
-DEVICE_1_FLOW_20G、DEVICE_2_FLOW_50G、
-DEVICE_3_FLOW_100G、
-DEVICE_5_FLOW_500G，分别代表20G、50G、100G、500G档位的流量包。
-档位也影响流量包可绑定的设备数量上限：
-20G：最多绑定1个设备
-50G：最多绑定2个设备
-100G：最多绑定3个设备
-500G：最多绑定5个设备
-     * @param array $DeviceList 流量包绑定的设备ID列表。捆绑设备个数上限取决于包的规格档位：
-20G：最多绑定1个设备
-50G：最多绑定2个设备
-100G：最多绑定3个设备
-500G：最多绑定5个设备
-     * @param boolean $AutoRenewFlag 是否自动续费，该选项和流量截断冲突，只能开启一个
-     * @param integer $PackageRegion 区域标识，0：中国境内，1：中国境外
-     * @param boolean $FlowTruncFlag 是否开启流量截断功能，该选项和自动续费冲突
-     * @param boolean $AutoVoucher 是否自动选择代金券，默认false。
-有多张券时的选择策略：按照可支付订单全部金额的券，先到期的券，可抵扣金额最大的券，余额最小的券，现金券 这个优先级进行扣券，且最多只抵扣一张券。
-     * @param array $VoucherIds 指定代金券ID。自动选择代金券时此参数无效。目前只允许传入一张代金券。
-注：若指定的代金券不符合订单抵扣条件，则正常支付，不扣券
+     * @param string $PackageType <p>流量包规格类型。可取值如下：<br>DEVICE_1_FLOW_20G、DEVICE_2_FLOW_50G、<br>DEVICE_3_FLOW_100G、<br>DEVICE_5_FLOW_500G，分别代表20G、50G、100G、500G档位的流量包。<br>档位也影响流量包可绑定的设备数量上限：<br>20G：最多绑定1个设备<br>50G：最多绑定2个设备<br>100G：最多绑定3个设备<br>500G：最多绑定5个设备</p>
+     * @param array $DeviceList <p>流量包绑定的设备ID列表。捆绑设备个数上限取决于包的规格档位：<br>20G：最多绑定1个设备<br>50G：最多绑定2个设备<br>100G：最多绑定3个设备<br>500G：最多绑定5个设备</p>
+     * @param boolean $AutoRenewFlag <p>是否自动续费，该选项和流量截断冲突，只能开启一个</p>
+     * @param integer $PackageRegion <p>区域标识，0：中国境内，1：中国境外</p>
+     * @param boolean $FlowTruncFlag <p>是否开启流量截断功能，该选项和自动续费冲突</p>
+     * @param boolean $AutoVoucher <p>是否自动选择代金券，默认false。<br>有多张券时的选择策略：按照可支付订单全部金额的券，先到期的券，可抵扣金额最大的券，余额最小的券，现金券 这个优先级进行扣券，且最多只抵扣一张券。</p>
+     * @param array $VoucherIds <p>指定代金券ID。自动选择代金券时此参数无效。目前只允许传入一张代金券。<br>注：若指定的代金券不符合订单抵扣条件，则正常支付，不扣券</p>
      */
     function __construct()
     {

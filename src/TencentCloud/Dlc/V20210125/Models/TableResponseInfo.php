@@ -20,126 +20,126 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 查询表信息对象
  *
- * @method TableBaseInfo getTableBaseInfo() 获取数据表基本信息。
- * @method void setTableBaseInfo(TableBaseInfo $TableBaseInfo) 设置数据表基本信息。
- * @method array getColumns() 获取数据表列信息。
+ * @method TableBaseInfo getTableBaseInfo() 获取<p>数据表基本信息。</p>
+ * @method void setTableBaseInfo(TableBaseInfo $TableBaseInfo) 设置<p>数据表基本信息。</p>
+ * @method array getColumns() 获取<p>数据表列信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setColumns(array $Columns) 设置数据表列信息。
+ * @method void setColumns(array $Columns) 设置<p>数据表列信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method array getPartitions() 获取数据表分块信息。
+ * @method array getPartitions() 获取<p>数据表分块信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setPartitions(array $Partitions) 设置数据表分块信息。
+ * @method void setPartitions(array $Partitions) 设置<p>数据表分块信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getLocation() 获取数据存储路径。
- * @method void setLocation(string $Location) 设置数据存储路径。
- * @method array getProperties() 获取数据表属性信息。
+ * @method string getLocation() 获取<p>数据存储路径。</p>
+ * @method void setLocation(string $Location) 设置<p>数据存储路径。</p>
+ * @method array getProperties() 获取<p>数据表属性信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setProperties(array $Properties) 设置数据表属性信息。
+ * @method void setProperties(array $Properties) 设置<p>数据表属性信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getModifiedTime() 获取数据表更新时间, 单位: ms。
- * @method void setModifiedTime(string $ModifiedTime) 设置数据表更新时间, 单位: ms。
- * @method string getCreateTime() 获取数据表创建时间,单位: ms。
- * @method void setCreateTime(string $CreateTime) 设置数据表创建时间,单位: ms。
- * @method string getInputFormat() 获取数据格式。
- * @method void setInputFormat(string $InputFormat) 设置数据格式。
- * @method integer getStorageSize() 获取数据表存储大小（单位：Byte）
- * @method void setStorageSize(integer $StorageSize) 设置数据表存储大小（单位：Byte）
- * @method integer getRecordCount() 获取数据表行数
- * @method void setRecordCount(integer $RecordCount) 设置数据表行数
- * @method string getMapMaterializedViewName() 获取xxxx
- * @method void setMapMaterializedViewName(string $MapMaterializedViewName) 设置xxxx
- * @method integer getHeatValue() 获取访问热点
- * @method void setHeatValue(integer $HeatValue) 设置访问热点
- * @method string getInputFormatShort() 获取InputFormat的缩写
- * @method void setInputFormatShort(string $InputFormatShort) 设置InputFormat的缩写
+ * @method string getModifiedTime() 获取<p>数据表更新时间, 单位: ms。</p>
+ * @method void setModifiedTime(string $ModifiedTime) 设置<p>数据表更新时间, 单位: ms。</p>
+ * @method string getCreateTime() 获取<p>数据表创建时间,单位: ms。</p>
+ * @method void setCreateTime(string $CreateTime) 设置<p>数据表创建时间,单位: ms。</p>
+ * @method string getInputFormat() 获取<p>数据格式。</p>
+ * @method void setInputFormat(string $InputFormat) 设置<p>数据格式。</p>
+ * @method integer getStorageSize() 获取<p>数据表存储大小（单位：Byte）</p>
+ * @method void setStorageSize(integer $StorageSize) 设置<p>数据表存储大小（单位：Byte）</p>
+ * @method integer getRecordCount() 获取<p>数据表行数</p>
+ * @method void setRecordCount(integer $RecordCount) 设置<p>数据表行数</p>
+ * @method string getMapMaterializedViewName() 获取<p>xxxx</p>
+ * @method void setMapMaterializedViewName(string $MapMaterializedViewName) 设置<p>xxxx</p>
+ * @method integer getHeatValue() 获取<p>访问热点</p>
+ * @method void setHeatValue(integer $HeatValue) 设置<p>访问热点</p>
+ * @method string getInputFormatShort() 获取<p>InputFormat的缩写</p>
+ * @method void setInputFormatShort(string $InputFormatShort) 设置<p>InputFormat的缩写</p>
  */
 class TableResponseInfo extends AbstractModel
 {
     /**
-     * @var TableBaseInfo 数据表基本信息。
+     * @var TableBaseInfo <p>数据表基本信息。</p>
      */
     public $TableBaseInfo;
 
     /**
-     * @var array 数据表列信息。
+     * @var array <p>数据表列信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Columns;
 
     /**
-     * @var array 数据表分块信息。
+     * @var array <p>数据表分块信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Partitions;
 
     /**
-     * @var string 数据存储路径。
+     * @var string <p>数据存储路径。</p>
      */
     public $Location;
 
     /**
-     * @var array 数据表属性信息。
+     * @var array <p>数据表属性信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Properties;
 
     /**
-     * @var string 数据表更新时间, 单位: ms。
+     * @var string <p>数据表更新时间, 单位: ms。</p>
      */
     public $ModifiedTime;
 
     /**
-     * @var string 数据表创建时间,单位: ms。
+     * @var string <p>数据表创建时间,单位: ms。</p>
      */
     public $CreateTime;
 
     /**
-     * @var string 数据格式。
+     * @var string <p>数据格式。</p>
      */
     public $InputFormat;
 
     /**
-     * @var integer 数据表存储大小（单位：Byte）
+     * @var integer <p>数据表存储大小（单位：Byte）</p>
      */
     public $StorageSize;
 
     /**
-     * @var integer 数据表行数
+     * @var integer <p>数据表行数</p>
      */
     public $RecordCount;
 
     /**
-     * @var string xxxx
+     * @var string <p>xxxx</p>
      */
     public $MapMaterializedViewName;
 
     /**
-     * @var integer 访问热点
+     * @var integer <p>访问热点</p>
      */
     public $HeatValue;
 
     /**
-     * @var string InputFormat的缩写
+     * @var string <p>InputFormat的缩写</p>
      */
     public $InputFormatShort;
 
     /**
-     * @param TableBaseInfo $TableBaseInfo 数据表基本信息。
-     * @param array $Columns 数据表列信息。
+     * @param TableBaseInfo $TableBaseInfo <p>数据表基本信息。</p>
+     * @param array $Columns <p>数据表列信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param array $Partitions 数据表分块信息。
+     * @param array $Partitions <p>数据表分块信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $Location 数据存储路径。
-     * @param array $Properties 数据表属性信息。
+     * @param string $Location <p>数据存储路径。</p>
+     * @param array $Properties <p>数据表属性信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $ModifiedTime 数据表更新时间, 单位: ms。
-     * @param string $CreateTime 数据表创建时间,单位: ms。
-     * @param string $InputFormat 数据格式。
-     * @param integer $StorageSize 数据表存储大小（单位：Byte）
-     * @param integer $RecordCount 数据表行数
-     * @param string $MapMaterializedViewName xxxx
-     * @param integer $HeatValue 访问热点
-     * @param string $InputFormatShort InputFormat的缩写
+     * @param string $ModifiedTime <p>数据表更新时间, 单位: ms。</p>
+     * @param string $CreateTime <p>数据表创建时间,单位: ms。</p>
+     * @param string $InputFormat <p>数据格式。</p>
+     * @param integer $StorageSize <p>数据表存储大小（单位：Byte）</p>
+     * @param integer $RecordCount <p>数据表行数</p>
+     * @param string $MapMaterializedViewName <p>xxxx</p>
+     * @param integer $HeatValue <p>访问热点</p>
+     * @param string $InputFormatShort <p>InputFormat的缩写</p>
      */
     function __construct()
     {

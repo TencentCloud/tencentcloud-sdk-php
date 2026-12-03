@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetL3ConnList请求参数结构体
  *
- * @method integer getPageSize() 获取每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备
- * @method void setPageSize(integer $PageSize) 设置每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备
- * @method integer getPageNumber() 获取当前查看页码，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备
- * @method void setPageNumber(integer $PageNumber) 设置当前查看页码，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备
- * @method string getDeviceId() 获取搜索分组的DeviceId，为空时匹配所有分组
- * @method void setDeviceId(string $DeviceId) 设置搜索分组的DeviceId，为空时匹配所有分组
+ * @method integer getPageSize() 获取<p>每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
+ * @method void setPageSize(integer $PageSize) 设置<p>每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
+ * @method integer getPageNumber() 获取<p>当前查看页码，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
+ * @method void setPageNumber(integer $PageNumber) 设置<p>当前查看页码，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
+ * @method string getDeviceId() 获取<p>搜索分组的DeviceId，为空时匹配所有分组</p>
+ * @method void setDeviceId(string $DeviceId) 设置<p>搜索分组的DeviceId，为空时匹配所有分组</p>
  */
 class GetL3ConnListRequest extends AbstractModel
 {
     /**
-     * @var integer 每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备
+     * @var integer <p>每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
      */
     public $PageSize;
 
     /**
-     * @var integer 当前查看页码，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备
+     * @var integer <p>当前查看页码，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
      */
     public $PageNumber;
 
     /**
-     * @var string 搜索分组的DeviceId，为空时匹配所有分组
+     * @var string <p>搜索分组的DeviceId，为空时匹配所有分组</p>
      */
     public $DeviceId;
 
     /**
-     * @param integer $PageSize 每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备
-     * @param integer $PageNumber 当前查看页码，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备
-     * @param string $DeviceId 搜索分组的DeviceId，为空时匹配所有分组
+     * @param integer $PageSize <p>每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
+     * @param integer $PageNumber <p>当前查看页码，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
+     * @param string $DeviceId <p>搜索分组的DeviceId，为空时匹配所有分组</p>
      */
     function __construct()
     {

@@ -20,106 +20,114 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 表示商品 SKU 的单个售卖参数
  *
- * @method string getParamKey() 获取售卖参数标识
- * @method void setParamKey(string $ParamKey) 设置售卖参数标识
- * @method string getParamKeyName() 获取售卖参数的展示名称
+ * @method string getParamKey() 获取<p>售卖参数标识</p>
+ * @method void setParamKey(string $ParamKey) 设置<p>售卖参数标识</p>
+ * @method string getParamKeyName() 获取<p>售卖参数的展示名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setParamKeyName(string $ParamKeyName) 设置售卖参数的展示名称
+ * @method void setParamKeyName(string $ParamKeyName) 设置<p>售卖参数的展示名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getParamId() 获取参数 Id
- * @method void setParamId(string $ParamId) 设置参数 Id
- * @method string getParamValueId() 获取参数值 Id
- * @method void setParamValueId(string $ParamValueId) 设置参数值 Id
- * @method string getParamValue() 获取售卖参数值，当ParamType=Quant时，该值有可能为Null
+ * @method string getParamId() 获取<p>参数 Id</p>
+ * @method void setParamId(string $ParamId) 设置<p>参数 Id</p>
+ * @method string getParamValueId() 获取<p>参数值 Id</p>
+ * @method void setParamValueId(string $ParamValueId) 设置<p>参数值 Id</p>
+ * @method string getParamValue() 获取<p>售卖参数值，当ParamType=Quant时，该值有可能为Null</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setParamValue(string $ParamValue) 设置售卖参数值，当ParamType=Quant时，该值有可能为Null
+ * @method void setParamValue(string $ParamValue) 设置<p>售卖参数值，当ParamType=Quant时，该值有可能为Null</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getParamValueName() 获取售卖参数值的展示名称
+ * @method string getParamValueName() 获取<p>售卖参数值的展示名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setParamValueName(string $ParamValueName) 设置售卖参数值的展示名称
+ * @method void setParamValueName(string $ParamValueName) 设置<p>售卖参数值的展示名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getParamType() 获取售卖参数的类型，目前支持枚举类Enum/数量类Quant
+ * @method string getParamType() 获取<p>售卖参数的类型，目前支持枚举类Enum/数量类Quant</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setParamType(string $ParamType) 设置售卖参数的类型，目前支持枚举类Enum/数量类Quant
+ * @method void setParamType(string $ParamType) 设置<p>售卖参数的类型，目前支持枚举类Enum/数量类Quant</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getModuleId() 获取模块ID
- * @method void setModuleId(string $ModuleId) 设置模块ID
- * @method string getModuleKey() 获取模块key
- * @method void setModuleKey(string $ModuleKey) 设置模块key
- * @method string getModuleName() 获取模块名称
- * @method void setModuleName(string $ModuleName) 设置模块名称
+ * @method string getModuleId() 获取<p>模块ID</p>
+ * @method void setModuleId(string $ModuleId) 设置<p>模块ID</p>
+ * @method string getModuleKey() 获取<p>模块key</p>
+ * @method void setModuleKey(string $ModuleKey) 设置<p>模块key</p>
+ * @method string getModuleName() 获取<p>模块名称</p>
+ * @method void setModuleName(string $ModuleName) 设置<p>模块名称</p>
+ * @method string getParamUnit() 获取<p>规格单位</p>
+ * @method void setParamUnit(string $ParamUnit) 设置<p>规格单位</p>
  */
 class SaleParam extends AbstractModel
 {
     /**
-     * @var string 售卖参数标识
+     * @var string <p>售卖参数标识</p>
      */
     public $ParamKey;
 
     /**
-     * @var string 售卖参数的展示名称
+     * @var string <p>售卖参数的展示名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ParamKeyName;
 
     /**
-     * @var string 参数 Id
+     * @var string <p>参数 Id</p>
      */
     public $ParamId;
 
     /**
-     * @var string 参数值 Id
+     * @var string <p>参数值 Id</p>
      */
     public $ParamValueId;
 
     /**
-     * @var string 售卖参数值，当ParamType=Quant时，该值有可能为Null
+     * @var string <p>售卖参数值，当ParamType=Quant时，该值有可能为Null</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ParamValue;
 
     /**
-     * @var string 售卖参数值的展示名称
+     * @var string <p>售卖参数值的展示名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ParamValueName;
 
     /**
-     * @var string 售卖参数的类型，目前支持枚举类Enum/数量类Quant
+     * @var string <p>售卖参数的类型，目前支持枚举类Enum/数量类Quant</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ParamType;
 
     /**
-     * @var string 模块ID
+     * @var string <p>模块ID</p>
      */
     public $ModuleId;
 
     /**
-     * @var string 模块key
+     * @var string <p>模块key</p>
      */
     public $ModuleKey;
 
     /**
-     * @var string 模块名称
+     * @var string <p>模块名称</p>
      */
     public $ModuleName;
 
     /**
-     * @param string $ParamKey 售卖参数标识
-     * @param string $ParamKeyName 售卖参数的展示名称
+     * @var string <p>规格单位</p>
+     */
+    public $ParamUnit;
+
+    /**
+     * @param string $ParamKey <p>售卖参数标识</p>
+     * @param string $ParamKeyName <p>售卖参数的展示名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $ParamId 参数 Id
-     * @param string $ParamValueId 参数值 Id
-     * @param string $ParamValue 售卖参数值，当ParamType=Quant时，该值有可能为Null
+     * @param string $ParamId <p>参数 Id</p>
+     * @param string $ParamValueId <p>参数值 Id</p>
+     * @param string $ParamValue <p>售卖参数值，当ParamType=Quant时，该值有可能为Null</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $ParamValueName 售卖参数值的展示名称
+     * @param string $ParamValueName <p>售卖参数值的展示名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $ParamType 售卖参数的类型，目前支持枚举类Enum/数量类Quant
+     * @param string $ParamType <p>售卖参数的类型，目前支持枚举类Enum/数量类Quant</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $ModuleId 模块ID
-     * @param string $ModuleKey 模块key
-     * @param string $ModuleName 模块名称
+     * @param string $ModuleId <p>模块ID</p>
+     * @param string $ModuleKey <p>模块key</p>
+     * @param string $ModuleName <p>模块名称</p>
+     * @param string $ParamUnit <p>规格单位</p>
      */
     function __construct()
     {
@@ -172,6 +180,10 @@ class SaleParam extends AbstractModel
 
         if (array_key_exists("ModuleName",$param) and $param["ModuleName"] !== null) {
             $this->ModuleName = $param["ModuleName"];
+        }
+
+        if (array_key_exists("ParamUnit",$param) and $param["ParamUnit"] !== null) {
+            $this->ParamUnit = $param["ParamUnit"];
         }
     }
 }

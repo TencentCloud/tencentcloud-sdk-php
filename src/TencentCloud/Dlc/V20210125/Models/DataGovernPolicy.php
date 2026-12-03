@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 数据治理规则
  *
- * @method string getRuleType() 获取治理规则类型，Customize: 自定义；Intelligence: 智能治理
- * @method void setRuleType(string $RuleType) 设置治理规则类型，Customize: 自定义；Intelligence: 智能治理
- * @method string getGovernEngine() 获取治理引擎
- * @method void setGovernEngine(string $GovernEngine) 设置治理引擎
+ * @method string getRuleType() 获取<p>治理规则类型，Customize: 自定义；Intelligence: 智能治理</p>
+ * @method void setRuleType(string $RuleType) 设置<p>治理规则类型，Customize: 自定义；Intelligence: 智能治理</p>
+ * @method string getGovernEngine() 获取<p>治理引擎</p>
+ * @method void setGovernEngine(string $GovernEngine) 设置<p>治理引擎</p>
  */
 class DataGovernPolicy extends AbstractModel
 {
     /**
-     * @var string 治理规则类型，Customize: 自定义；Intelligence: 智能治理
+     * @var string <p>治理规则类型，Customize: 自定义；Intelligence: 智能治理</p>
      */
     public $RuleType;
 
     /**
-     * @var string 治理引擎
+     * @var string <p>治理引擎</p>
      */
     public $GovernEngine;
 
     /**
-     * @param string $RuleType 治理规则类型，Customize: 自定义；Intelligence: 智能治理
-     * @param string $GovernEngine 治理引擎
+     * @param string $RuleType <p>治理规则类型，Customize: 自定义；Intelligence: 智能治理</p>
+     * @param string $GovernEngine <p>治理引擎</p>
      */
     function __construct()
     {

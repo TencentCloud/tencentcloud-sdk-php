@@ -32,6 +32,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPrimaryAZ(string $PrimaryAZ) 设置<p>AZMode传3时，表示主AZ</p>
  * @method integer getFullReplications() 获取<p>全能型副本数，取值范围包括1-3</p>
  * @method void setFullReplications(integer $FullReplications) 设置<p>全能型副本数，取值范围包括1-3</p>
+ * @method integer getWaitSwitch() 获取<p>切换时间：0 立即执行（默认）；1 维护时间内执行闪断动作</p><p>取值范围：[0, 1]</p><p>单位：无</p>
+ * @method void setWaitSwitch(integer $WaitSwitch) 设置<p>切换时间：0 立即执行（默认）；1 维护时间内执行闪断动作</p><p>取值范围：[0, 1]</p><p>单位：无</p>
  */
 class ExpandInstanceRequest extends AbstractModel
 {
@@ -66,12 +68,18 @@ class ExpandInstanceRequest extends AbstractModel
     public $FullReplications;
 
     /**
+     * @var integer <p>切换时间：0 立即执行（默认）；1 维护时间内执行闪断动作</p><p>取值范围：[0, 1]</p><p>单位：无</p>
+     */
+    public $WaitSwitch;
+
+    /**
      * @param string $InstanceId <p>实例ID</p>
      * @param integer $StorageNodeNum <p>存储节点扩容至多少个节点，如果没有变化，传当前节点数</p>
      * @param array $Zones <p>可用区列表</p>
      * @param integer $AZMode <p>az模式，1: 单AZ 2: 多AZ非主AZ模式 3: 多AZ主AZ模式</p>
      * @param string $PrimaryAZ <p>AZMode传3时，表示主AZ</p>
      * @param integer $FullReplications <p>全能型副本数，取值范围包括1-3</p>
+     * @param integer $WaitSwitch <p>切换时间：0 立即执行（默认）；1 维护时间内执行闪断动作</p><p>取值范围：[0, 1]</p><p>单位：无</p>
      */
     function __construct()
     {
@@ -108,6 +116,10 @@ class ExpandInstanceRequest extends AbstractModel
 
         if (array_key_exists("FullReplications",$param) and $param["FullReplications"] !== null) {
             $this->FullReplications = $param["FullReplications"];
+        }
+
+        if (array_key_exists("WaitSwitch",$param) and $param["WaitSwitch"] !== null) {
+            $this->WaitSwitch = $param["WaitSwitch"];
         }
     }
 }

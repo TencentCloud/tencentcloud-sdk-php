@@ -20,74 +20,74 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 按天更新的表的资产评分
  *
- * @method string getTableId() 获取表ID
- * @method void setTableId(string $TableId) 设置表ID
- * @method string getDayTime() 获取统计日期
- * @method void setDayTime(string $DayTime) 设置统计日期
- * @method float getIntegrity() 获取表完整性评分
- * @method void setIntegrity(float $Integrity) 设置表完整性评分
- * @method float getSafety() 获取表保障性评分
- * @method void setSafety(float $Safety) 设置表保障性评分
- * @method float getTimeliness() 获取表及时性评分
- * @method void setTimeliness(float $Timeliness) 设置表及时性评分
- * @method float getStability() 获取表稳定性评分
- * @method void setStability(float $Stability) 设置表稳定性评分
- * @method float getNormative() 获取表规范性评分
- * @method void setNormative(float $Normative) 设置表规范性评分
- * @method float getAverage() 获取资产评分平均分
- * @method void setAverage(float $Average) 设置资产评分平均分
+ * @method string getTableId() 获取<p>表ID</p>
+ * @method void setTableId(string $TableId) 设置<p>表ID</p>
+ * @method string getDayTime() 获取<p>统计日期</p>
+ * @method void setDayTime(string $DayTime) 设置<p>统计日期</p>
+ * @method float getIntegrity() 获取<p>表完整性评分</p>
+ * @method void setIntegrity(float $Integrity) 设置<p>表完整性评分</p>
+ * @method float getSafety() 获取<p>表保障性评分</p>
+ * @method void setSafety(float $Safety) 设置<p>表保障性评分</p>
+ * @method float getTimeliness() 获取<p>表及时性评分</p>
+ * @method void setTimeliness(float $Timeliness) 设置<p>表及时性评分</p>
+ * @method float getStability() 获取<p>表稳定性评分</p>
+ * @method void setStability(float $Stability) 设置<p>表稳定性评分</p>
+ * @method float getNormative() 获取<p>表规范性评分</p>
+ * @method void setNormative(float $Normative) 设置<p>表规范性评分</p>
+ * @method float getAverage() 获取<p>资产评分平均分</p>
+ * @method void setAverage(float $Average) 设置<p>资产评分平均分</p>
  */
 class TablePropertyScore extends AbstractModel
 {
     /**
-     * @var string 表ID
+     * @var string <p>表ID</p>
      */
     public $TableId;
 
     /**
-     * @var string 统计日期
+     * @var string <p>统计日期</p>
      */
     public $DayTime;
 
     /**
-     * @var float 表完整性评分
+     * @var float <p>表完整性评分</p>
      */
     public $Integrity;
 
     /**
-     * @var float 表保障性评分
+     * @var float <p>表保障性评分</p>
      */
     public $Safety;
 
     /**
-     * @var float 表及时性评分
+     * @var float <p>表及时性评分</p>
      */
     public $Timeliness;
 
     /**
-     * @var float 表稳定性评分
+     * @var float <p>表稳定性评分</p>
      */
     public $Stability;
 
     /**
-     * @var float 表规范性评分
+     * @var float <p>表规范性评分</p>
      */
     public $Normative;
 
     /**
-     * @var float 资产评分平均分
+     * @var float <p>资产评分平均分</p>
      */
     public $Average;
 
     /**
-     * @param string $TableId 表ID
-     * @param string $DayTime 统计日期
-     * @param float $Integrity 表完整性评分
-     * @param float $Safety 表保障性评分
-     * @param float $Timeliness 表及时性评分
-     * @param float $Stability 表稳定性评分
-     * @param float $Normative 表规范性评分
-     * @param float $Average 资产评分平均分
+     * @param string $TableId <p>表ID</p>
+     * @param string $DayTime <p>统计日期</p>
+     * @param float $Integrity <p>表完整性评分</p>
+     * @param float $Safety <p>表保障性评分</p>
+     * @param float $Timeliness <p>表及时性评分</p>
+     * @param float $Stability <p>表稳定性评分</p>
+     * @param float $Normative <p>表规范性评分</p>
+     * @param float $Average <p>资产评分平均分</p>
      */
     function __construct()
     {

@@ -22,6 +22,10 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getJobDefinitionId() 获取<p>作业定义 ID（由 CreateJobDefinition 返回）。必填。</p>
  * @method void setJobDefinitionId(string $JobDefinitionId) 设置<p>作业定义 ID（由 CreateJobDefinition 返回）。必填。</p>
+ * @method string getJobSource() 获取<p>任务渠道标签：非空则覆盖定义上的渠道，否则继承定义值。</p>
+ * @method void setJobSource(string $JobSource) 设置<p>任务渠道标签：非空则覆盖定义上的渠道，否则继承定义值。</p>
+ * @method string getSourceExtra() 获取<p>任务子渠道标签：非空则覆盖定义上的子渠道，否则继承定义值。</p>
+ * @method void setSourceExtra(string $SourceExtra) 设置<p>任务子渠道标签：非空则覆盖定义上的子渠道，否则继承定义值。</p>
  */
 class CreateJobFromDefinitionRequest extends AbstractModel
 {
@@ -31,7 +35,19 @@ class CreateJobFromDefinitionRequest extends AbstractModel
     public $JobDefinitionId;
 
     /**
+     * @var string <p>任务渠道标签：非空则覆盖定义上的渠道，否则继承定义值。</p>
+     */
+    public $JobSource;
+
+    /**
+     * @var string <p>任务子渠道标签：非空则覆盖定义上的子渠道，否则继承定义值。</p>
+     */
+    public $SourceExtra;
+
+    /**
      * @param string $JobDefinitionId <p>作业定义 ID（由 CreateJobDefinition 返回）。必填。</p>
+     * @param string $JobSource <p>任务渠道标签：非空则覆盖定义上的渠道，否则继承定义值。</p>
+     * @param string $SourceExtra <p>任务子渠道标签：非空则覆盖定义上的子渠道，否则继承定义值。</p>
      */
     function __construct()
     {
@@ -48,6 +64,14 @@ class CreateJobFromDefinitionRequest extends AbstractModel
         }
         if (array_key_exists("JobDefinitionId",$param) and $param["JobDefinitionId"] !== null) {
             $this->JobDefinitionId = $param["JobDefinitionId"];
+        }
+
+        if (array_key_exists("JobSource",$param) and $param["JobSource"] !== null) {
+            $this->JobSource = $param["JobSource"];
+        }
+
+        if (array_key_exists("SourceExtra",$param) and $param["SourceExtra"] !== null) {
+            $this->SourceExtra = $param["SourceExtra"];
         }
     }
 }

@@ -20,65 +20,77 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 系统合规包信息
  *
- * @method string getCompliancePackId() 获取合规包ID
- * @method void setCompliancePackId(string $CompliancePackId) 设置合规包ID
- * @method string getCompliancePackName() 获取名称
- * @method void setCompliancePackName(string $CompliancePackName) 设置名称
- * @method string getDescription() 获取描述
+ * @method string getCompliancePackId() 获取<p>合规包ID</p>
+ * @method void setCompliancePackId(string $CompliancePackId) 设置<p>合规包ID</p>
+ * @method string getCompliancePackName() 获取<p>名称</p>
+ * @method void setCompliancePackName(string $CompliancePackName) 设置<p>名称</p>
+ * @method string getDescription() 获取<p>描述</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setDescription(string $Description) 设置描述
+ * @method void setDescription(string $Description) 设置<p>描述</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getRiskLevel() 获取合规包风险等级1：高风险。
-2：中风险。
-3：低风险。
- * @method void setRiskLevel(integer $RiskLevel) 设置合规包风险等级1：高风险。
-2：中风险。
-3：低风险。
- * @method array getConfigRules() 获取合规包规则信息
+ * @method integer getRiskLevel() 获取<p>合规包风险等级1：高风险。<br>2：中风险。<br>3：低风险。</p>
+ * @method void setRiskLevel(integer $RiskLevel) 设置<p>合规包风险等级1：高风险。<br>2：中风险。<br>3：低风险。</p>
+ * @method array getConfigRules() 获取<p>合规包规则信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setConfigRules(array $ConfigRules) 设置合规包规则信息
+ * @method void setConfigRules(array $ConfigRules) 设置<p>合规包规则信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getCompliancePackNameEn() 获取<p>合规包英文字段</p>
+ * @method void setCompliancePackNameEn(string $CompliancePackNameEn) 设置<p>合规包英文字段</p>
+ * @method string getDescriptionEn() 获取<p>描述英文字段</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setDescriptionEn(string $DescriptionEn) 设置<p>描述英文字段</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class SystemCompliancePack extends AbstractModel
 {
     /**
-     * @var string 合规包ID
+     * @var string <p>合规包ID</p>
      */
     public $CompliancePackId;
 
     /**
-     * @var string 名称
+     * @var string <p>名称</p>
      */
     public $CompliancePackName;
 
     /**
-     * @var string 描述
+     * @var string <p>描述</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Description;
 
     /**
-     * @var integer 合规包风险等级1：高风险。
-2：中风险。
-3：低风险。
+     * @var integer <p>合规包风险等级1：高风险。<br>2：中风险。<br>3：低风险。</p>
      */
     public $RiskLevel;
 
     /**
-     * @var array 合规包规则信息
+     * @var array <p>合规包规则信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ConfigRules;
 
     /**
-     * @param string $CompliancePackId 合规包ID
-     * @param string $CompliancePackName 名称
-     * @param string $Description 描述
+     * @var string <p>合规包英文字段</p>
+     */
+    public $CompliancePackNameEn;
+
+    /**
+     * @var string <p>描述英文字段</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $RiskLevel 合规包风险等级1：高风险。
-2：中风险。
-3：低风险。
-     * @param array $ConfigRules 合规包规则信息
+     */
+    public $DescriptionEn;
+
+    /**
+     * @param string $CompliancePackId <p>合规包ID</p>
+     * @param string $CompliancePackName <p>名称</p>
+     * @param string $Description <p>描述</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $RiskLevel <p>合规包风险等级1：高风险。<br>2：中风险。<br>3：低风险。</p>
+     * @param array $ConfigRules <p>合规包规则信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $CompliancePackNameEn <p>合规包英文字段</p>
+     * @param string $DescriptionEn <p>描述英文字段</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -117,6 +129,14 @@ class SystemCompliancePack extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->ConfigRules, $obj);
             }
+        }
+
+        if (array_key_exists("CompliancePackNameEn",$param) and $param["CompliancePackNameEn"] !== null) {
+            $this->CompliancePackNameEn = $param["CompliancePackNameEn"];
+        }
+
+        if (array_key_exists("DescriptionEn",$param) and $param["DescriptionEn"] !== null) {
+            $this->DescriptionEn = $param["DescriptionEn"];
         }
     }
 }

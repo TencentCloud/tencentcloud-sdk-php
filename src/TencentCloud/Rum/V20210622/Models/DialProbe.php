@@ -48,6 +48,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRegion(string $Region) 设置<p>目标 IP 所在地区。与客户端地区无关。无法解析时为未知。</p>
  * @method string getOperator() 获取<p>目标 IP 所属运营商。与客户端运营商无关。无法解析时为未知。</p>
  * @method void setOperator(string $Operator) 设置<p>目标 IP 所属运营商。与客户端运营商无关。无法解析时为未知。</p>
+ * @method string getStatus() 获取<p>目标探测状态。例如，ok 表示探测成功。</p>
+ * @method void setStatus(string $Status) 设置<p>目标探测状态。例如，ok 表示探测成功。</p>
  */
 class DialProbe extends AbstractModel
 {
@@ -118,6 +120,11 @@ class DialProbe extends AbstractModel
     public $Operator;
 
     /**
+     * @var string <p>目标探测状态。例如，ok 表示探测成功。</p>
+     */
+    public $Status;
+
+    /**
      * @param string $TargetIp <p>探测目标 IP</p>
      * @param boolean $PingSuccess <p>本次探测是否成功</p>
      * @param float $Sent <p>发送包数</p>
@@ -132,6 +139,7 @@ class DialProbe extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $Region <p>目标 IP 所在地区。与客户端地区无关。无法解析时为未知。</p>
      * @param string $Operator <p>目标 IP 所属运营商。与客户端运营商无关。无法解析时为未知。</p>
+     * @param string $Status <p>目标探测状态。例如，ok 表示探测成功。</p>
      */
     function __construct()
     {
@@ -196,6 +204,10 @@ class DialProbe extends AbstractModel
 
         if (array_key_exists("Operator",$param) and $param["Operator"] !== null) {
             $this->Operator = $param["Operator"];
+        }
+
+        if (array_key_exists("Status",$param) and $param["Status"] !== null) {
+            $this->Status = $param["Status"];
         }
     }
 }

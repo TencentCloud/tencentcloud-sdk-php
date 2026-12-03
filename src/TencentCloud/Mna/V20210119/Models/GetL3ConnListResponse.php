@@ -20,29 +20,29 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetL3ConnList返回参数结构体
  *
- * @method array getL3ConnList() 获取互通规则列表
- * @method void setL3ConnList(array $L3ConnList) 设置互通规则列表
- * @method integer getLength() 获取设备总记录条数
- * @method void setLength(integer $Length) 设置设备总记录条数
- * @method integer getTotalPage() 获取总页数
- * @method void setTotalPage(integer $TotalPage) 设置总页数
+ * @method array getL3ConnList() 获取<p>互通规则列表</p>
+ * @method void setL3ConnList(array $L3ConnList) 设置<p>互通规则列表</p>
+ * @method integer getLength() 获取<p>互通规则总条数</p>
+ * @method void setLength(integer $Length) 设置<p>互通规则总条数</p>
+ * @method integer getTotalPage() 获取<p>总页数</p>
+ * @method void setTotalPage(integer $TotalPage) 设置<p>总页数</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class GetL3ConnListResponse extends AbstractModel
 {
     /**
-     * @var array 互通规则列表
+     * @var array <p>互通规则列表</p>
      */
     public $L3ConnList;
 
     /**
-     * @var integer 设备总记录条数
+     * @var integer <p>互通规则总条数</p>
      */
     public $Length;
 
     /**
-     * @var integer 总页数
+     * @var integer <p>总页数</p>
      */
     public $TotalPage;
 
@@ -52,9 +52,9 @@ class GetL3ConnListResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param array $L3ConnList 互通规则列表
-     * @param integer $Length 设备总记录条数
-     * @param integer $TotalPage 总页数
+     * @param array $L3ConnList <p>互通规则列表</p>
+     * @param integer $Length <p>互通规则总条数</p>
+     * @param integer $TotalPage <p>总页数</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

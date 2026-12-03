@@ -50,6 +50,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setControl(array $Control) 设置<p>规则编号信息</p>
  * @method array getResourceTypes() 获取<p>资源类型</p>
  * @method void setResourceTypes(array $ResourceTypes) 设置<p>资源类型</p>
+ * @method string getDescriptionEn() 获取<p>描述英文字段</p>
+ * @method void setDescriptionEn(string $DescriptionEn) 设置<p>描述英文字段</p>
+ * @method string getRuleNameEn() 获取<p>规则名称英文字段</p>
+ * @method void setRuleNameEn(string $RuleNameEn) 设置<p>规则名称英文字段</p>
  */
 class CompliancePackRuleForManage extends AbstractModel
 {
@@ -105,6 +109,16 @@ class CompliancePackRuleForManage extends AbstractModel
     public $ResourceTypes;
 
     /**
+     * @var string <p>描述英文字段</p>
+     */
+    public $DescriptionEn;
+
+    /**
+     * @var string <p>规则名称英文字段</p>
+     */
+    public $RuleNameEn;
+
+    /**
      * @param string $Identifier <p>规则唯一身份标识</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $RuleName <p>规则名称</p>
@@ -120,6 +134,8 @@ class CompliancePackRuleForManage extends AbstractModel
      * @param array $CompliancePackRules <p>合规包规则</p>
      * @param array $Control <p>规则编号信息</p>
      * @param array $ResourceTypes <p>资源类型</p>
+     * @param string $DescriptionEn <p>描述英文字段</p>
+     * @param string $RuleNameEn <p>规则名称英文字段</p>
      */
     function __construct()
     {
@@ -178,6 +194,14 @@ class CompliancePackRuleForManage extends AbstractModel
 
         if (array_key_exists("ResourceTypes",$param) and $param["ResourceTypes"] !== null) {
             $this->ResourceTypes = $param["ResourceTypes"];
+        }
+
+        if (array_key_exists("DescriptionEn",$param) and $param["DescriptionEn"] !== null) {
+            $this->DescriptionEn = $param["DescriptionEn"];
+        }
+
+        if (array_key_exists("RuleNameEn",$param) and $param["RuleNameEn"] !== null) {
+            $this->RuleNameEn = $param["RuleNameEn"];
         }
     }
 }

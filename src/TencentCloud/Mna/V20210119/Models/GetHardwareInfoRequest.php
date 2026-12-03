@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetHardwareInfo请求参数结构体
  *
- * @method string getVendor() 获取厂商名称
- * @method void setVendor(string $Vendor) 设置厂商名称
- * @method string getSN() 获取设备SN序列号
- * @method void setSN(string $SN) 设置设备SN序列号
+ * @method string getVendor() 获取<p>厂商名称</p>
+ * @method void setVendor(string $Vendor) 设置<p>厂商名称</p>
+ * @method string getSN() 获取<p>设备SN序列号</p>
+ * @method void setSN(string $SN) 设置<p>设备SN序列号</p>
  */
 class GetHardwareInfoRequest extends AbstractModel
 {
     /**
-     * @var string 厂商名称
+     * @var string <p>厂商名称</p>
      */
     public $Vendor;
 
     /**
-     * @var string 设备SN序列号
+     * @var string <p>设备SN序列号</p>
      */
     public $SN;
 
     /**
-     * @param string $Vendor 厂商名称
-     * @param string $SN 设备SN序列号
+     * @param string $Vendor <p>厂商名称</p>
+     * @param string $SN <p>设备SN序列号</p>
      */
     function __construct()
     {

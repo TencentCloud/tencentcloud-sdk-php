@@ -20,58 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetGroupDetail请求参数结构体
  *
- * @method string getGroupId() 获取分组ID
- * @method void setGroupId(string $GroupId) 设置分组ID
- * @method integer getPageSize() 获取每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备	
-示例值：1
-
- * @method void setPageSize(integer $PageSize) 设置每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备	
-示例值：1
-
- * @method integer getPageNumber() 获取每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备	
-示例值：10
-
- * @method void setPageNumber(integer $PageNumber) 设置每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备	
-示例值：10
-
- * @method string getKeyWord() 获取搜索关键字
- * @method void setKeyWord(string $KeyWord) 设置搜索关键字
+ * @method string getGroupId() 获取<p>分组ID</p>
+ * @method void setGroupId(string $GroupId) 设置<p>分组ID</p>
+ * @method integer getPageSize() 获取<p>每页显示记录数。PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
+ * @method void setPageSize(integer $PageSize) 设置<p>每页显示记录数。PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
+ * @method integer getPageNumber() 获取<p>页码。PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
+ * @method void setPageNumber(integer $PageNumber) 设置<p>页码。PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
+ * @method string getKeyWord() 获取<p>搜索关键字</p>
+ * @method void setKeyWord(string $KeyWord) 设置<p>搜索关键字</p>
  */
 class GetGroupDetailRequest extends AbstractModel
 {
     /**
-     * @var string 分组ID
+     * @var string <p>分组ID</p>
      */
     public $GroupId;
 
     /**
-     * @var integer 每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备	
-示例值：1
-
+     * @var integer <p>每页显示记录数。PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
      */
     public $PageSize;
 
     /**
-     * @var integer 每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备	
-示例值：10
-
+     * @var integer <p>页码。PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
      */
     public $PageNumber;
 
     /**
-     * @var string 搜索关键字
+     * @var string <p>搜索关键字</p>
      */
     public $KeyWord;
 
     /**
-     * @param string $GroupId 分组ID
-     * @param integer $PageSize 每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备	
-示例值：1
-
-     * @param integer $PageNumber 每页显示记录数，PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备	
-示例值：10
-
-     * @param string $KeyWord 搜索关键字
+     * @param string $GroupId <p>分组ID</p>
+     * @param integer $PageSize <p>每页显示记录数。PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
+     * @param integer $PageNumber <p>页码。PageSize、PageNumber值均为-1 时，按照1页无限制条数匹配所有设备</p>
+     * @param string $KeyWord <p>搜索关键字</p>
      */
     function __construct()
     {

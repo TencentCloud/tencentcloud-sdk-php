@@ -30,6 +30,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRiskLevel(integer $RiskLevel) 设置<p>风险等级</p>
  * @method array getConfigRules() 获取<p>合规包规则列表</p>
  * @method void setConfigRules(array $ConfigRules) 设置<p>合规包规则列表</p>
+ * @method string getCompliancePackNameEn() 获取<p>合规包名称英文字段</p>
+ * @method void setCompliancePackNameEn(string $CompliancePackNameEn) 设置<p>合规包名称英文字段</p>
+ * @method string getDescriptionEn() 获取<p>描述英文字段</p>
+ * @method void setDescriptionEn(string $DescriptionEn) 设置<p>描述英文字段</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
@@ -61,6 +65,16 @@ class DescribeSystemCompliancePackResponse extends AbstractModel
     public $ConfigRules;
 
     /**
+     * @var string <p>合规包名称英文字段</p>
+     */
+    public $CompliancePackNameEn;
+
+    /**
+     * @var string <p>描述英文字段</p>
+     */
+    public $DescriptionEn;
+
+    /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     public $RequestId;
@@ -71,6 +85,8 @@ class DescribeSystemCompliancePackResponse extends AbstractModel
      * @param string $Description <p>合规包描述</p>
      * @param integer $RiskLevel <p>风险等级</p>
      * @param array $ConfigRules <p>合规包规则列表</p>
+     * @param string $CompliancePackNameEn <p>合规包名称英文字段</p>
+     * @param string $DescriptionEn <p>描述英文字段</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -109,6 +125,14 @@ class DescribeSystemCompliancePackResponse extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->ConfigRules, $obj);
             }
+        }
+
+        if (array_key_exists("CompliancePackNameEn",$param) and $param["CompliancePackNameEn"] !== null) {
+            $this->CompliancePackNameEn = $param["CompliancePackNameEn"];
+        }
+
+        if (array_key_exists("DescriptionEn",$param) and $param["DescriptionEn"] !== null) {
+            $this->DescriptionEn = $param["DescriptionEn"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

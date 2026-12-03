@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * SetNotifyUrl请求参数结构体
  *
- * @method string getNotifyUrl() 获取告警通知回调url
- * @method void setNotifyUrl(string $NotifyUrl) 设置告警通知回调url
- * @method string getCallbackKey() 获取告警通知回调key
- * @method void setCallbackKey(string $CallbackKey) 设置告警通知回调key
- * @method integer getAlarmValue() 获取流量包的告警阈值
- * @method void setAlarmValue(integer $AlarmValue) 设置流量包的告警阈值
+ * @method string getNotifyUrl() 获取<p>告警通知回调url</p>
+ * @method void setNotifyUrl(string $NotifyUrl) 设置<p>告警通知回调url</p>
+ * @method string getCallbackKey() 获取<p>告警通知回调key</p>
+ * @method void setCallbackKey(string $CallbackKey) 设置<p>告警通知回调key</p>
+ * @method integer getAlarmValue() 获取<p>流量包的告警阈值，设置阈值时则Url和Key不能为空</p><p>单位：%</p>
+ * @method void setAlarmValue(integer $AlarmValue) 设置<p>流量包的告警阈值，设置阈值时则Url和Key不能为空</p><p>单位：%</p>
  */
 class SetNotifyUrlRequest extends AbstractModel
 {
     /**
-     * @var string 告警通知回调url
+     * @var string <p>告警通知回调url</p>
      */
     public $NotifyUrl;
 
     /**
-     * @var string 告警通知回调key
+     * @var string <p>告警通知回调key</p>
      */
     public $CallbackKey;
 
     /**
-     * @var integer 流量包的告警阈值
+     * @var integer <p>流量包的告警阈值，设置阈值时则Url和Key不能为空</p><p>单位：%</p>
      */
     public $AlarmValue;
 
     /**
-     * @param string $NotifyUrl 告警通知回调url
-     * @param string $CallbackKey 告警通知回调key
-     * @param integer $AlarmValue 流量包的告警阈值
+     * @param string $NotifyUrl <p>告警通知回调url</p>
+     * @param string $CallbackKey <p>告警通知回调key</p>
+     * @param integer $AlarmValue <p>流量包的告警阈值，设置阈值时则Url和Key不能为空</p><p>单位：%</p>
      */
     function __construct()
     {

@@ -52,6 +52,7 @@ use TencentCloud\Tdmysql\V20211122\Models as Models;
  * @method Models\DescribeInstanceDataReservedSpaceResponse DescribeInstanceDataReservedSpace(Models\DescribeInstanceDataReservedSpaceRequest $req) 本接口（DescribeInstanceDataReservedSpace）提供查询实例数据保留空间
  * @method Models\DescribeInstanceSSLStatusResponse DescribeInstanceSSLStatus(Models\DescribeInstanceSSLStatusRequest $req) 本接口（DescribeInstanceSSLStatus）提供实例SSL状态查询
  * @method Models\DescribeMaintenanceWindowResponse DescribeMaintenanceWindow(Models\DescribeMaintenanceWindowRequest $req) 查询维护时间窗口配置
+ * @method Models\DescribePasswordComplexityResponse DescribePasswordComplexity(Models\DescribePasswordComplexityRequest $req) 查询实例的密码复杂度
  * @method Models\DescribeSaleInfoResponse DescribeSaleInfo(Models\DescribeSaleInfoRequest $req) 本接口（DescribeSaleInfo）提供查询可用售卖地域功能
  * @method Models\DescribeSlowLogsResponse DescribeSlowLogs(Models\DescribeSlowLogsRequest $req) 本接口提供查询慢日志功能
  * @method Models\DescribeSpecsResponse DescribeSpecs(Models\DescribeSpecsRequest $req) 本接口（DescribeSpecs）提供查询售卖规格功能
@@ -73,6 +74,7 @@ use TencentCloud\Tdmysql\V20211122\Models as Models;
  * @method Models\ModifyInstanceNetworkResponse ModifyInstanceNetwork(Models\ModifyInstanceNetworkRequest $req) 本接口（ModifyInstanceNetwork）用于修改实例所属网络
  * @method Models\ModifyInstanceSSLStatusResponse ModifyInstanceSSLStatus(Models\ModifyInstanceSSLStatusRequest $req) 本接口（ModifyInstanceSSLStatus）提供开关实例SSL的功能
  * @method Models\ModifyMaintenanceWindowResponse ModifyMaintenanceWindow(Models\ModifyMaintenanceWindowRequest $req) 新增/修改实例维护时间窗口配置
+ * @method Models\ModifyPasswordComplexityResponse ModifyPasswordComplexity(Models\ModifyPasswordComplexityRequest $req) 修改密码复杂度
  * @method Models\ModifyUserPrivilegesResponse ModifyUserPrivileges(Models\ModifyUserPrivilegesRequest $req) 本接口(ModifyPrivileges)修改用户权限
  * @method Models\ResetDbaAdminPrivilegesResponse ResetDbaAdminPrivileges(Models\ResetDbaAdminPrivilegesRequest $req) 重置dbaadmin账号权限
  * @method Models\ResetUsersPasswordResponse ResetUsersPassword(Models\ResetUsersPasswordRequest $req) 本接口（ResetUsersPassword）用于批量重置用户密码

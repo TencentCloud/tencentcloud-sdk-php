@@ -24,6 +24,10 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setPriorityClass(string $PriorityClass) 设置<p>任务优先级，取值 p0~p9，p0 最高、p9 最低</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method integer getBackOffLimit() 获取<p>异常重启次数</p><p>取值范围：[0, 100]</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setBackOffLimit(integer $BackOffLimit) 设置<p>异常重启次数</p><p>取值范围：[0, 100]</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class SchedulePolicy extends AbstractModel
 {
@@ -34,7 +38,15 @@ class SchedulePolicy extends AbstractModel
     public $PriorityClass;
 
     /**
+     * @var integer <p>异常重启次数</p><p>取值范围：[0, 100]</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $BackOffLimit;
+
+    /**
      * @param string $PriorityClass <p>任务优先级，取值 p0~p9，p0 最高、p9 最低</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $BackOffLimit <p>异常重启次数</p><p>取值范围：[0, 100]</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -52,6 +64,10 @@ class SchedulePolicy extends AbstractModel
         }
         if (array_key_exists("PriorityClass",$param) and $param["PriorityClass"] !== null) {
             $this->PriorityClass = $param["PriorityClass"];
+        }
+
+        if (array_key_exists("BackOffLimit",$param) and $param["BackOffLimit"] !== null) {
+            $this->BackOffLimit = $param["BackOffLimit"];
         }
     }
 }

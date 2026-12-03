@@ -20,78 +20,78 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateAgent返回参数结构体
  *
- * @method string getAgentId() 获取Agent 业务 ID
- * @method void setAgentId(string $AgentId) 设置Agent 业务 ID
- * @method string getAgentName() 获取Agent 名称
- * @method void setAgentName(string $AgentName) 设置Agent 名称
- * @method string getDescription() 获取Agent 描述
- * @method void setDescription(string $Description) 设置Agent 描述
- * @method string getAvatarUrl() 获取头像 URL
- * @method void setAvatarUrl(string $AvatarUrl) 设置头像 URL
- * @method boolean getIsDebug() 获取是否调试 Agent
- * @method void setIsDebug(boolean $IsDebug) 设置是否调试 Agent
- * @method string getCreatedTime() 获取创建时间（RFC3339）
- * @method void setCreatedTime(string $CreatedTime) 设置创建时间（RFC3339）
- * @method string getModifiedTime() 获取更新时间（RFC3339）
- * @method void setModifiedTime(string $ModifiedTime) 设置更新时间（RFC3339）
- * @method array getRoutingSet() 获取流量路由配置（VersionId 恒为字符串，防 JS 精度丢失）
- * @method void setRoutingSet(array $RoutingSet) 设置流量路由配置（VersionId 恒为字符串，防 JS 精度丢失）
- * @method A2AConfig getA2AConfig() 获取A2A 对外互通配置与注册态（只读回显；原四个平铺字段收进结构）
- * @method void setA2AConfig(A2AConfig $A2AConfig) 设置A2A 对外互通配置与注册态（只读回显；原四个平铺字段收进结构）
- * @method string getAccountId() 获取绑定的 OneID 企业账号 ID。允许为空：未绑定的存量与新建 Agent 该字段缺省，绑定后回显绑定值
- * @method void setAccountId(string $AccountId) 设置绑定的 OneID 企业账号 ID。允许为空：未绑定的存量与新建 Agent 该字段缺省，绑定后回显绑定值
+ * @method string getAgentId() 获取<p>Agent 业务 ID</p>
+ * @method void setAgentId(string $AgentId) 设置<p>Agent 业务 ID</p>
+ * @method string getAgentName() 获取<p>Agent 名称</p>
+ * @method void setAgentName(string $AgentName) 设置<p>Agent 名称</p>
+ * @method string getDescription() 获取<p>Agent 描述</p>
+ * @method void setDescription(string $Description) 设置<p>Agent 描述</p>
+ * @method string getAvatarUrl() 获取<p>头像 URL</p>
+ * @method void setAvatarUrl(string $AvatarUrl) 设置<p>头像 URL</p>
+ * @method boolean getIsDebug() 获取<p>是否调试 Agent</p>
+ * @method void setIsDebug(boolean $IsDebug) 设置<p>是否调试 Agent</p>
+ * @method string getCreatedTime() 获取<p>创建时间（RFC3339）</p>
+ * @method void setCreatedTime(string $CreatedTime) 设置<p>创建时间（RFC3339）</p>
+ * @method string getModifiedTime() 获取<p>更新时间（RFC3339）</p>
+ * @method void setModifiedTime(string $ModifiedTime) 设置<p>更新时间（RFC3339）</p>
+ * @method array getRoutingSet() 获取<p>流量路由配置（VersionId 恒为字符串，防 JS 精度丢失）</p>
+ * @method void setRoutingSet(array $RoutingSet) 设置<p>流量路由配置（VersionId 恒为字符串，防 JS 精度丢失）</p>
+ * @method A2AConfig getA2AConfig() 获取<p>A2A 对外互通配置与注册态（只读回显；原四个平铺字段收进结构）</p>
+ * @method void setA2AConfig(A2AConfig $A2AConfig) 设置<p>A2A 对外互通配置与注册态（只读回显；原四个平铺字段收进结构）</p>
+ * @method string getAccountId() 获取<p>绑定的 OneID 企业账号 ID。允许为空：未绑定的存量与新建 Agent 该字段缺省，绑定后回显绑定值</p>
+ * @method void setAccountId(string $AccountId) 设置<p>绑定的 OneID 企业账号 ID。允许为空：未绑定的存量与新建 Agent 该字段缺省，绑定后回显绑定值</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class CreateAgentResponse extends AbstractModel
 {
     /**
-     * @var string Agent 业务 ID
+     * @var string <p>Agent 业务 ID</p>
      */
     public $AgentId;
 
     /**
-     * @var string Agent 名称
+     * @var string <p>Agent 名称</p>
      */
     public $AgentName;
 
     /**
-     * @var string Agent 描述
+     * @var string <p>Agent 描述</p>
      */
     public $Description;
 
     /**
-     * @var string 头像 URL
+     * @var string <p>头像 URL</p>
      */
     public $AvatarUrl;
 
     /**
-     * @var boolean 是否调试 Agent
+     * @var boolean <p>是否调试 Agent</p>
      */
     public $IsDebug;
 
     /**
-     * @var string 创建时间（RFC3339）
+     * @var string <p>创建时间（RFC3339）</p>
      */
     public $CreatedTime;
 
     /**
-     * @var string 更新时间（RFC3339）
+     * @var string <p>更新时间（RFC3339）</p>
      */
     public $ModifiedTime;
 
     /**
-     * @var array 流量路由配置（VersionId 恒为字符串，防 JS 精度丢失）
+     * @var array <p>流量路由配置（VersionId 恒为字符串，防 JS 精度丢失）</p>
      */
     public $RoutingSet;
 
     /**
-     * @var A2AConfig A2A 对外互通配置与注册态（只读回显；原四个平铺字段收进结构）
+     * @var A2AConfig <p>A2A 对外互通配置与注册态（只读回显；原四个平铺字段收进结构）</p>
      */
     public $A2AConfig;
 
     /**
-     * @var string 绑定的 OneID 企业账号 ID。允许为空：未绑定的存量与新建 Agent 该字段缺省，绑定后回显绑定值
+     * @var string <p>绑定的 OneID 企业账号 ID。允许为空：未绑定的存量与新建 Agent 该字段缺省，绑定后回显绑定值</p>
      */
     public $AccountId;
 
@@ -101,16 +101,16 @@ class CreateAgentResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $AgentId Agent 业务 ID
-     * @param string $AgentName Agent 名称
-     * @param string $Description Agent 描述
-     * @param string $AvatarUrl 头像 URL
-     * @param boolean $IsDebug 是否调试 Agent
-     * @param string $CreatedTime 创建时间（RFC3339）
-     * @param string $ModifiedTime 更新时间（RFC3339）
-     * @param array $RoutingSet 流量路由配置（VersionId 恒为字符串，防 JS 精度丢失）
-     * @param A2AConfig $A2AConfig A2A 对外互通配置与注册态（只读回显；原四个平铺字段收进结构）
-     * @param string $AccountId 绑定的 OneID 企业账号 ID。允许为空：未绑定的存量与新建 Agent 该字段缺省，绑定后回显绑定值
+     * @param string $AgentId <p>Agent 业务 ID</p>
+     * @param string $AgentName <p>Agent 名称</p>
+     * @param string $Description <p>Agent 描述</p>
+     * @param string $AvatarUrl <p>头像 URL</p>
+     * @param boolean $IsDebug <p>是否调试 Agent</p>
+     * @param string $CreatedTime <p>创建时间（RFC3339）</p>
+     * @param string $ModifiedTime <p>更新时间（RFC3339）</p>
+     * @param array $RoutingSet <p>流量路由配置（VersionId 恒为字符串，防 JS 精度丢失）</p>
+     * @param A2AConfig $A2AConfig <p>A2A 对外互通配置与注册态（只读回显；原四个平铺字段收进结构）</p>
+     * @param string $AccountId <p>绑定的 OneID 企业账号 ID。允许为空：未绑定的存量与新建 Agent 该字段缺省，绑定后回显绑定值</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

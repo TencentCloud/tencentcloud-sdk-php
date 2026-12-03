@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * AddL3Conn返回参数结构体
  *
- * @method string getL3ConnId() 获取互通规则ID
- * @method void setL3ConnId(string $L3ConnId) 设置互通规则ID
+ * @method string getL3ConnId() 获取<p>互通规则ID</p>
+ * @method void setL3ConnId(string $L3ConnId) 设置<p>互通规则ID</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class AddL3ConnResponse extends AbstractModel
 {
     /**
-     * @var string 互通规则ID
+     * @var string <p>互通规则ID</p>
      */
     public $L3ConnId;
 
@@ -38,7 +38,7 @@ class AddL3ConnResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $L3ConnId 互通规则ID
+     * @param string $L3ConnId <p>互通规则ID</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

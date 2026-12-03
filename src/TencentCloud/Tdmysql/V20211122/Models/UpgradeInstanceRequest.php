@@ -32,6 +32,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setStorageNodeMem(integer $StorageNodeMem) 设置<p>存储节点内存大小</p>
  * @method string getStorageType() 获取<p>磁盘类型，需要修改磁盘类型时传</p>
  * @method void setStorageType(string $StorageType) 设置<p>磁盘类型，需要修改磁盘类型时传</p>
+ * @method integer getWaitSwitch() 获取<p>切换时间：0 立即执行（默认）；1 维护时间内执行闪断动作</p><p>取值范围：[0, 1]</p><p>单位：无</p>
+ * @method void setWaitSwitch(integer $WaitSwitch) 设置<p>切换时间：0 立即执行（默认）；1 维护时间内执行闪断动作</p><p>取值范围：[0, 1]</p><p>单位：无</p>
  */
 class UpgradeInstanceRequest extends AbstractModel
 {
@@ -66,12 +68,18 @@ class UpgradeInstanceRequest extends AbstractModel
     public $StorageType;
 
     /**
+     * @var integer <p>切换时间：0 立即执行（默认）；1 维护时间内执行闪断动作</p><p>取值范围：[0, 1]</p><p>单位：无</p>
+     */
+    public $WaitSwitch;
+
+    /**
      * @param string $InstanceId <p>实例ID</p>
      * @param string $SpecCode <p>实例规格码</p>
      * @param integer $Disk <p>存储节点磁盘容量，单位GB</p>
      * @param integer $StorageNodeCpu <p>存储节点CPU核数</p>
      * @param integer $StorageNodeMem <p>存储节点内存大小</p>
      * @param string $StorageType <p>磁盘类型，需要修改磁盘类型时传</p>
+     * @param integer $WaitSwitch <p>切换时间：0 立即执行（默认）；1 维护时间内执行闪断动作</p><p>取值范围：[0, 1]</p><p>单位：无</p>
      */
     function __construct()
     {
@@ -108,6 +116,10 @@ class UpgradeInstanceRequest extends AbstractModel
 
         if (array_key_exists("StorageType",$param) and $param["StorageType"] !== null) {
             $this->StorageType = $param["StorageType"];
+        }
+
+        if (array_key_exists("WaitSwitch",$param) and $param["WaitSwitch"] !== null) {
+            $this->WaitSwitch = $param["WaitSwitch"];
         }
     }
 }

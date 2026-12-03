@@ -20,74 +20,74 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateAgent请求参数结构体
  *
- * @method string getAgentName() 获取Agent 名称
- * @method void setAgentName(string $AgentName) 设置Agent 名称
- * @method string getDescription() 获取Agent 描述
- * @method void setDescription(string $Description) 设置Agent 描述
- * @method string getAvatarUrl() 获取头像 URL
- * @method void setAvatarUrl(string $AvatarUrl) 设置头像 URL
- * @method string getModel() 获取模型标识
- * @method void setModel(string $Model) 设置模型标识
- * @method string getManifest() 获取Manifest v2.0 原文（JSON 字符串），作为 default 版本初始内容。ConnectorSet 非空时 Manifest 不可为空，否则返回 InvalidParameter
- * @method void setManifest(string $Manifest) 设置Manifest v2.0 原文（JSON 字符串），作为 default 版本初始内容。ConnectorSet 非空时 Manifest 不可为空，否则返回 InvalidParameter
- * @method array getConnectorSet() 获取该 Agent 最终绑定的连接器集合（全量覆盖语义）：缺省 = 不绑定连接器；非空 = 物化为 manifest v2 mcp_servers 网关条目。ConnectorSet 非空时 Manifest 不可为空，否则返回 InvalidParameter
- * @method void setConnectorSet(array $ConnectorSet) 设置该 Agent 最终绑定的连接器集合（全量覆盖语义）：缺省 = 不绑定连接器；非空 = 物化为 manifest v2 mcp_servers 网关条目。ConnectorSet 非空时 Manifest 不可为空，否则返回 InvalidParameter
- * @method string getAccountId() 获取绑定的 OneID 企业账号 ID。非空时必须是当前主账号已在企业授权表（t_managed_agent_enterprise_authorization）中授权的租户，否则返回 UnauthorizedOperation.AccountNotAuthorized。绑定后不可修改。TrimSpace 后长度 1~64 字符
- * @method void setAccountId(string $AccountId) 设置绑定的 OneID 企业账号 ID。非空时必须是当前主账号已在企业授权表（t_managed_agent_enterprise_authorization）中授权的租户，否则返回 UnauthorizedOperation.AccountNotAuthorized。绑定后不可修改。TrimSpace 后长度 1~64 字符
- * @method boolean getMemoryEnabled() 获取
- * @method void setMemoryEnabled(boolean $MemoryEnabled) 设置
+ * @method string getAgentName() 获取<p>Agent 名称</p>
+ * @method void setAgentName(string $AgentName) 设置<p>Agent 名称</p>
+ * @method string getDescription() 获取<p>Agent 描述</p>
+ * @method void setDescription(string $Description) 设置<p>Agent 描述</p>
+ * @method string getAvatarUrl() 获取<p>头像 URL</p>
+ * @method void setAvatarUrl(string $AvatarUrl) 设置<p>头像 URL</p>
+ * @method string getModel() 获取<p>模型标识</p>
+ * @method void setModel(string $Model) 设置<p>模型标识</p>
+ * @method string getManifest() 获取<p>Manifest v2.0 原文（JSON 字符串），作为 default 版本初始内容。ConnectorSet 非空时 Manifest 不可为空，否则返回 InvalidParameter</p>
+ * @method void setManifest(string $Manifest) 设置<p>Manifest v2.0 原文（JSON 字符串），作为 default 版本初始内容。ConnectorSet 非空时 Manifest 不可为空，否则返回 InvalidParameter</p>
+ * @method array getConnectorSet() 获取<p>该 Agent 最终绑定的连接器集合（全量覆盖语义）：缺省 = 不绑定连接器；非空 = 物化为 manifest v2 mcp_servers 网关条目。ConnectorSet 非空时 Manifest 不可为空，否则返回 InvalidParameter</p>
+ * @method void setConnectorSet(array $ConnectorSet) 设置<p>该 Agent 最终绑定的连接器集合（全量覆盖语义）：缺省 = 不绑定连接器；非空 = 物化为 manifest v2 mcp_servers 网关条目。ConnectorSet 非空时 Manifest 不可为空，否则返回 InvalidParameter</p>
+ * @method string getAccountId() 获取<p>绑定的 OneID 企业账号 ID。非空时必须是当前主账号已在企业授权表（t_managed_agent_enterprise_authorization）中授权的租户，否则返回 UnauthorizedOperation.AccountNotAuthorized。绑定后不可修改。TrimSpace 后长度 1~64 字符</p>
+ * @method void setAccountId(string $AccountId) 设置<p>绑定的 OneID 企业账号 ID。非空时必须是当前主账号已在企业授权表（t_managed_agent_enterprise_authorization）中授权的租户，否则返回 UnauthorizedOperation.AccountNotAuthorized。绑定后不可修改。TrimSpace 后长度 1~64 字符</p>
+ * @method boolean getMemoryEnabled() 获取<p>记忆开关</p>
+ * @method void setMemoryEnabled(boolean $MemoryEnabled) 设置<p>记忆开关</p>
  */
 class CreateAgentRequest extends AbstractModel
 {
     /**
-     * @var string Agent 名称
+     * @var string <p>Agent 名称</p>
      */
     public $AgentName;
 
     /**
-     * @var string Agent 描述
+     * @var string <p>Agent 描述</p>
      */
     public $Description;
 
     /**
-     * @var string 头像 URL
+     * @var string <p>头像 URL</p>
      */
     public $AvatarUrl;
 
     /**
-     * @var string 模型标识
+     * @var string <p>模型标识</p>
      */
     public $Model;
 
     /**
-     * @var string Manifest v2.0 原文（JSON 字符串），作为 default 版本初始内容。ConnectorSet 非空时 Manifest 不可为空，否则返回 InvalidParameter
+     * @var string <p>Manifest v2.0 原文（JSON 字符串），作为 default 版本初始内容。ConnectorSet 非空时 Manifest 不可为空，否则返回 InvalidParameter</p>
      */
     public $Manifest;
 
     /**
-     * @var array 该 Agent 最终绑定的连接器集合（全量覆盖语义）：缺省 = 不绑定连接器；非空 = 物化为 manifest v2 mcp_servers 网关条目。ConnectorSet 非空时 Manifest 不可为空，否则返回 InvalidParameter
+     * @var array <p>该 Agent 最终绑定的连接器集合（全量覆盖语义）：缺省 = 不绑定连接器；非空 = 物化为 manifest v2 mcp_servers 网关条目。ConnectorSet 非空时 Manifest 不可为空，否则返回 InvalidParameter</p>
      */
     public $ConnectorSet;
 
     /**
-     * @var string 绑定的 OneID 企业账号 ID。非空时必须是当前主账号已在企业授权表（t_managed_agent_enterprise_authorization）中授权的租户，否则返回 UnauthorizedOperation.AccountNotAuthorized。绑定后不可修改。TrimSpace 后长度 1~64 字符
+     * @var string <p>绑定的 OneID 企业账号 ID。非空时必须是当前主账号已在企业授权表（t_managed_agent_enterprise_authorization）中授权的租户，否则返回 UnauthorizedOperation.AccountNotAuthorized。绑定后不可修改。TrimSpace 后长度 1~64 字符</p>
      */
     public $AccountId;
 
     /**
-     * @var boolean 
+     * @var boolean <p>记忆开关</p>
      */
     public $MemoryEnabled;
 
     /**
-     * @param string $AgentName Agent 名称
-     * @param string $Description Agent 描述
-     * @param string $AvatarUrl 头像 URL
-     * @param string $Model 模型标识
-     * @param string $Manifest Manifest v2.0 原文（JSON 字符串），作为 default 版本初始内容。ConnectorSet 非空时 Manifest 不可为空，否则返回 InvalidParameter
-     * @param array $ConnectorSet 该 Agent 最终绑定的连接器集合（全量覆盖语义）：缺省 = 不绑定连接器；非空 = 物化为 manifest v2 mcp_servers 网关条目。ConnectorSet 非空时 Manifest 不可为空，否则返回 InvalidParameter
-     * @param string $AccountId 绑定的 OneID 企业账号 ID。非空时必须是当前主账号已在企业授权表（t_managed_agent_enterprise_authorization）中授权的租户，否则返回 UnauthorizedOperation.AccountNotAuthorized。绑定后不可修改。TrimSpace 后长度 1~64 字符
-     * @param boolean $MemoryEnabled 
+     * @param string $AgentName <p>Agent 名称</p>
+     * @param string $Description <p>Agent 描述</p>
+     * @param string $AvatarUrl <p>头像 URL</p>
+     * @param string $Model <p>模型标识</p>
+     * @param string $Manifest <p>Manifest v2.0 原文（JSON 字符串），作为 default 版本初始内容。ConnectorSet 非空时 Manifest 不可为空，否则返回 InvalidParameter</p>
+     * @param array $ConnectorSet <p>该 Agent 最终绑定的连接器集合（全量覆盖语义）：缺省 = 不绑定连接器；非空 = 物化为 manifest v2 mcp_servers 网关条目。ConnectorSet 非空时 Manifest 不可为空，否则返回 InvalidParameter</p>
+     * @param string $AccountId <p>绑定的 OneID 企业账号 ID。非空时必须是当前主账号已在企业授权表（t_managed_agent_enterprise_authorization）中授权的租户，否则返回 UnauthorizedOperation.AccountNotAuthorized。绑定后不可修改。TrimSpace 后长度 1~64 字符</p>
+     * @param boolean $MemoryEnabled <p>记忆开关</p>
      */
     function __construct()
     {

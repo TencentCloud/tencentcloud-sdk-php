@@ -34,8 +34,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setGatewayType(integer $GatewayType) 设置<p>网关类型。0：公有云网关；1：自有网关。不传默认为0。</p>
  * @method array getDeviceList() 获取<p>设备ID列表，最多10个设备，下载多个设备流量和时使用，此时DeviceId可传&quot;-1&quot;</p>
  * @method void setDeviceList(array $DeviceList) 设置<p>设备ID列表，最多10个设备，下载多个设备流量和时使用，此时DeviceId可传&quot;-1&quot;</p>
- * @method string getGroupId() 获取<p>设备分组ID，若不指定分组则不传，按分组下载数据时使用</p>
- * @method void setGroupId(string $GroupId) 设置<p>设备分组ID，若不指定分组则不传，按分组下载数据时使用</p>
+ * @method string getGroupId() 获取<p>设备分组ID，可通过查询分组列表接口获取或在控制台分组页查看。若不指定分组则不传，按分组下载数据时使用</p>
+ * @method void setGroupId(string $GroupId) 设置<p>设备分组ID，可通过查询分组列表接口获取或在控制台分组页查看。若不指定分组则不传，按分组下载数据时使用</p>
  */
 class GetStatisticDataRequest extends AbstractModel
 {
@@ -75,7 +75,7 @@ class GetStatisticDataRequest extends AbstractModel
     public $DeviceList;
 
     /**
-     * @var string <p>设备分组ID，若不指定分组则不传，按分组下载数据时使用</p>
+     * @var string <p>设备分组ID，可通过查询分组列表接口获取或在控制台分组页查看。若不指定分组则不传，按分组下载数据时使用</p>
      */
     public $GroupId;
 
@@ -87,7 +87,7 @@ class GetStatisticDataRequest extends AbstractModel
      * @param string $AccessRegion <p>接入区域。取值范围：[&#39;MC&#39;,&#39;AP&#39;,&#39;EU&#39;,&#39;AM&#39;] MC=中国大陆 AP=亚太 EU=欧洲 AM=美洲。不填代表全量区域。</p>
      * @param integer $GatewayType <p>网关类型。0：公有云网关；1：自有网关。不传默认为0。</p>
      * @param array $DeviceList <p>设备ID列表，最多10个设备，下载多个设备流量和时使用，此时DeviceId可传&quot;-1&quot;</p>
-     * @param string $GroupId <p>设备分组ID，若不指定分组则不传，按分组下载数据时使用</p>
+     * @param string $GroupId <p>设备分组ID，可通过查询分组列表接口获取或在控制台分组页查看。若不指定分组则不传，按分组下载数据时使用</p>
      */
     function __construct()
     {

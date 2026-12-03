@@ -34,6 +34,7 @@ use TencentCloud\Ioa\V20220601\Models as Models;
  * @method Models\CreatePrivilegeCodeResponse CreatePrivilegeCode(Models\CreatePrivilegeCodeRequest $req) 生成特权码，私有化调用path为：capi/Assets/Device/CreatePrivilegeCode，生成的特权码、卸载码，仅对该设备当天有效
  * @method Models\DeleteAccountGroupResponse DeleteAccountGroup(Models\DeleteAccountGroupRequest $req) 管理员在目录管理页面删除一个分组，私有化调用path为：capi/Assets/DeleteAccountGroup
  * @method Models\DeleteAccountGroupResourcesResponse DeleteAccountGroupResources(Models\DeleteAccountGroupResourcesRequest $req) 删除账户组资源授权，私有化调用path为：capi/NGN/DeleteAccountGroupResources
+ * @method Models\DeleteBusinessResourceResponse DeleteBusinessResource(Models\DeleteBusinessResourceRequest $req) 删除对应的业务资源，会进行权限校验,私有化调用path为：capi/GatewayResource/DeleteBusinessResource
  * @method Models\DeleteDeliveryServerResponse DeleteDeliveryServer(Models\DeleteDeliveryServerRequest $req) 删除转发服务器，私有化调用path为：capi/LogCenter/DeliveryLog/DeleteDeliveryServer
  * @method Models\DeleteDeliveryStrategyResponse DeleteDeliveryStrategy(Models\DeleteDeliveryStrategyRequest $req) 删除转发策略，私有化调用path为：capi/LogCenter/DeliveryLog/DeleteDeliveryStrategy
  * @method Models\DeleteDeviceVirtualGroupResponse DeleteDeviceVirtualGroup(Models\DeleteDeviceVirtualGroupRequest $req) 删除终端自定义分组，私有化调用path为：/capi/Assets/Device/DeleteDeviceVirtualGroup

@@ -25,8 +25,11 @@ use TencentCloud\Workbuddyenterprise\V20260709\Models as Models;
 /**
  * @method Models\BindExternalAgentResponse BindExternalAgent(Models\BindExternalAgentRequest $req) 把外部 agent 绑定到某 managed agent
  * @method Models\CreateAgentResponse CreateAgent(Models\CreateAgentRequest $req) 创建一个新的 Managed Agent，同时自动生成 default 版本。配置采用 Manifest v2.0。
+
+Manifest v2.0结构见数据结构 AgentManifest，字段明细与校验规则见[《Agent Manifest 字段说明》](https://cloud.tencent.com/document/product/1831/139534)。
  * @method Models\CreateAgentSessionResponse CreateAgentSession(Models\CreateAgentSessionRequest $req) 为指定 Agent 创建新的会话，返回会话 ID 和聊天凭证。
  * @method Models\CreateAgentVersionResponse CreateAgentVersion(Models\CreateAgentVersionRequest $req) 完全新建版本：外部准备完整 Manifest 后直接传入，不引用任何已有版本。
+Manifest v2.0结构见数据结构 AgentManifest，字段明细与校验规则见[《Agent Manifest 字段说明》](https://cloud.tencent.com/document/product/1831/139534)。
  * @method Models\CreateAgentVersionFromSourceResponse CreateAgentVersionFromSource(Models\CreateAgentVersionFromSourceRequest $req) 基于源版本创建新版本：Manifest / Model / Description 传入即整体覆盖，未传则沿用源版本。
  * @method Models\CreateScheduledTaskResponse CreateScheduledTask(Models\CreateScheduledTaskRequest $req) 创建自动化任务。AgentConfig 由上游传入，managed-agent 仅做协议透传。
  * @method Models\DeleteAgentResponse DeleteAgent(Models\DeleteAgentRequest $req) 删除指定的 Agent 及其所有版本。删除后不可恢复。
@@ -56,7 +59,8 @@ use TencentCloud\Workbuddyenterprise\V20260709\Models as Models;
  * @method Models\ModifyAgentResponse ModifyAgent(Models\ModifyAgentRequest $req) 修改 Agent 基础信息（名称、描述、头像）。AgentName / Description / AvatarUrl 均为可选，仅传递需要更新的字段。
  * @method Models\ModifyAgentA2AConfigResponse ModifyAgentA2AConfig(Models\ModifyAgentA2AConfigRequest $req) 修改 Agent 的 A2A 配置。A2AEnabled 是 Agent 级唯一开关，与具体版本和流量分发策略无关。
  * @method Models\ModifyAgentRoutingResponse ModifyAgentRouting(Models\ModifyAgentRoutingRequest $req) 覆盖式写入 Agent 路由配置（版本权重）。所有 VersionId 必须属于同一 Agent 且未弃用；允许空数组（下线 Agent 对外流量）；非空时权重总和须等于 1。
- * @method Models\ModifyAgentVersionResponse ModifyAgentVersion(Models\ModifyAgentVersionRequest $req) 原地更新 default 或 test 版本的 Manifest / Model / Description / SandboxTemplateId / ConnectorSet（prod 版本冻结不可修改），五个可选字段至少提供一个。ConnectorSet 为全量覆盖语义：缺省表示不改动连接器绑定；空数组表示解绑全部连接器。
+ * @method Models\ModifyAgentVersionResponse ModifyAgentVersion(Models\ModifyAgentVersionRequest $req) 原地更新 default 或 test 版本的 Manifest / Model / Description / SandboxTemplateId / ConnectorSet，五个可选字段至少提供一个。ConnectorSet 为全量覆盖语义：缺省表示不改动连接器绑定；空数组表示解绑全部连接器。
+Manifest v2.0结构见数据结构 AgentManifest，字段明细与校验规则见[《Agent Manifest 字段说明》](https://cloud.tencent.com/document/product/1831/139534)。
  * @method Models\ModifyScheduledTaskResponse ModifyScheduledTask(Models\ModifyScheduledTaskRequest $req) 部分更新自动化任务配置（Patch 语义：仅传递需要更新的字段），支持启停状态切换。
  * @method Models\TriggerScheduledTaskResponse TriggerScheduledTask(Models\TriggerScheduledTaskRequest $req) 手动触发一次自动化任务执行，返回执行日志 ID。
  * @method Models\UnbindExternalAgentResponse UnbindExternalAgent(Models\UnbindExternalAgentRequest $req) 解除外部 agent 与 managed agent 的绑定

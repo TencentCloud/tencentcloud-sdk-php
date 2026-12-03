@@ -20,57 +20,57 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 过去七天（不算当天）表的热度值
  *
- * @method string getTableId() 获取表ID
+ * @method string getTableId() 获取<p>表ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTableId(string $TableId) 设置表ID
+ * @method void setTableId(string $TableId) 设置<p>表ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getDayTime() 获取统计日期
+ * @method string getDayTime() 获取<p>统计日期</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setDayTime(string $DayTime) 设置统计日期
+ * @method void setDayTime(string $DayTime) 设置<p>统计日期</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method float getHeat() 获取表热度
+ * @method float getHeat() 获取<p>表热度</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setHeat(float $Heat) 设置表热度
+ * @method void setHeat(float $Heat) 设置<p>表热度</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method float getMaxHeat() 获取表热度最大值
+ * @method float getMaxHeat() 获取<p>表热度最大值</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setMaxHeat(float $MaxHeat) 设置表热度最大值
+ * @method void setMaxHeat(float $MaxHeat) 设置<p>表热度最大值</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class TableHeat extends AbstractModel
 {
     /**
-     * @var string 表ID
+     * @var string <p>表ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TableId;
 
     /**
-     * @var string 统计日期
+     * @var string <p>统计日期</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $DayTime;
 
     /**
-     * @var float 表热度
+     * @var float <p>表热度</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Heat;
 
     /**
-     * @var float 表热度最大值
+     * @var float <p>表热度最大值</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $MaxHeat;
 
     /**
-     * @param string $TableId 表ID
+     * @param string $TableId <p>表ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $DayTime 统计日期
+     * @param string $DayTime <p>统计日期</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param float $Heat 表热度
+     * @param float $Heat <p>表热度</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param float $MaxHeat 表热度最大值
+     * @param float $MaxHeat <p>表热度最大值</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()

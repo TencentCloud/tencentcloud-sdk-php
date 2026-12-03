@@ -20,65 +20,65 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 目标IP信息
  *
- * @method string getTime() 获取时间：s
- * @method void setTime(string $Time) 设置时间：s
- * @method string getGatewayIp() 获取网关IP
+ * @method string getTime() 获取<p>时间：s</p>
+ * @method void setTime(string $Time) 设置<p>时间：s</p>
+ * @method string getGatewayIp() 获取<p>网关IP</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setGatewayIp(string $GatewayIp) 设置网关IP
+ * @method void setGatewayIp(string $GatewayIp) 设置<p>网关IP</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getGatewaySite() 获取网关地址
+ * @method string getGatewaySite() 获取<p>网关地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setGatewaySite(string $GatewaySite) 设置网关地址
+ * @method void setGatewaySite(string $GatewaySite) 设置<p>网关地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getIpCount() 获取目标IP数量
+ * @method integer getIpCount() 获取<p>目标IP数量</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setIpCount(integer $IpCount) 设置目标IP数量
+ * @method void setIpCount(integer $IpCount) 设置<p>目标IP数量</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method array getIpList() 获取目标IP列表
+ * @method array getIpList() 获取<p>目标IP列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setIpList(array $IpList) 设置目标IP列表
+ * @method void setIpList(array $IpList) 设置<p>目标IP列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class DestIpInfo extends AbstractModel
 {
     /**
-     * @var string 时间：s
+     * @var string <p>时间：s</p>
      */
     public $Time;
 
     /**
-     * @var string 网关IP
+     * @var string <p>网关IP</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $GatewayIp;
 
     /**
-     * @var string 网关地址
+     * @var string <p>网关地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $GatewaySite;
 
     /**
-     * @var integer 目标IP数量
+     * @var integer <p>目标IP数量</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $IpCount;
 
     /**
-     * @var array 目标IP列表
+     * @var array <p>目标IP列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $IpList;
 
     /**
-     * @param string $Time 时间：s
-     * @param string $GatewayIp 网关IP
+     * @param string $Time <p>时间：s</p>
+     * @param string $GatewayIp <p>网关IP</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $GatewaySite 网关地址
+     * @param string $GatewaySite <p>网关地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $IpCount 目标IP数量
+     * @param integer $IpCount <p>目标IP数量</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param array $IpList 目标IP列表
+     * @param array $IpList <p>目标IP列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()

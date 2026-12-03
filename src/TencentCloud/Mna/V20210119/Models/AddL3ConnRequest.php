@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * AddL3Conn请求参数结构体
  *
- * @method string getCidr1() 获取设置互通网段CIDR1，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255
- * @method void setCidr1(string $Cidr1) 设置设置互通网段CIDR1，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255
- * @method string getCidr2() 获取设置互通网段CIDR2，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255
- * @method void setCidr2(string $Cidr2) 设置设置互通网段CIDR2，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255
- * @method string getDeviceId1() 获取CIDR1对应的设备ID
- * @method void setDeviceId1(string $DeviceId1) 设置CIDR1对应的设备ID
- * @method string getDeviceId2() 获取CIDR2对应的设备ID
- * @method void setDeviceId2(string $DeviceId2) 设置CIDR2对应的设备ID
- * @method string getDescription() 获取规则描述
- * @method void setDescription(string $Description) 设置规则描述
+ * @method string getCidr1() 获取<p>设置互通网段CIDR1，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255</p>
+ * @method void setCidr1(string $Cidr1) 设置<p>设置互通网段CIDR1，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255</p>
+ * @method string getCidr2() 获取<p>设置互通网段CIDR2，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255</p>
+ * @method void setCidr2(string $Cidr2) 设置<p>设置互通网段CIDR2，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255</p>
+ * @method string getDeviceId1() 获取<p>CIDR1对应的设备ID</p>
+ * @method void setDeviceId1(string $DeviceId1) 设置<p>CIDR1对应的设备ID</p>
+ * @method string getDeviceId2() 获取<p>CIDR2对应的设备ID</p>
+ * @method void setDeviceId2(string $DeviceId2) 设置<p>CIDR2对应的设备ID</p>
+ * @method string getDescription() 获取<p>规则描述</p>
+ * @method void setDescription(string $Description) 设置<p>规则描述</p>
  */
 class AddL3ConnRequest extends AbstractModel
 {
     /**
-     * @var string 设置互通网段CIDR1，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255
+     * @var string <p>设置互通网段CIDR1，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255</p>
      */
     public $Cidr1;
 
     /**
-     * @var string 设置互通网段CIDR2，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255
+     * @var string <p>设置互通网段CIDR2，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255</p>
      */
     public $Cidr2;
 
     /**
-     * @var string CIDR1对应的设备ID
+     * @var string <p>CIDR1对应的设备ID</p>
      */
     public $DeviceId1;
 
     /**
-     * @var string CIDR2对应的设备ID
+     * @var string <p>CIDR2对应的设备ID</p>
      */
     public $DeviceId2;
 
     /**
-     * @var string 规则描述
+     * @var string <p>规则描述</p>
      */
     public $Description;
 
     /**
-     * @param string $Cidr1 设置互通网段CIDR1，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255
-     * @param string $Cidr2 设置互通网段CIDR2，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255
-     * @param string $DeviceId1 CIDR1对应的设备ID
-     * @param string $DeviceId2 CIDR2对应的设备ID
-     * @param string $Description 规则描述
+     * @param string $Cidr1 <p>设置互通网段CIDR1，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255</p>
+     * @param string $Cidr2 <p>设置互通网段CIDR2，支持： 10.0.0.0 - 10.255.255.255，172.16.0.0 - 172.31.255.255，192.168.0.0 - 192.168.255.255</p>
+     * @param string $DeviceId1 <p>CIDR1对应的设备ID</p>
+     * @param string $DeviceId2 <p>CIDR2对应的设备ID</p>
+     * @param string $Description <p>规则描述</p>
      */
     function __construct()
     {

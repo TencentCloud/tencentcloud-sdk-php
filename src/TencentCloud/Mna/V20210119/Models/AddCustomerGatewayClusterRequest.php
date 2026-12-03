@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setClusterName(string $ClusterName) 设置<p>集群名称。最大 64 字符，支持字母、数字、中划线、下划线、点及中文。</p>
  * @method string getBigArea() 获取<p>部署大区标识。最大 32 字符。例如 CN 表示中国大陆。</p>
  * @method void setBigArea(string $BigArea) 设置<p>部署大区标识。最大 32 字符。例如 CN 表示中国大陆。</p>
- * @method string getRegionId() 获取<p>地域标识。最大 32 字符。例如 ap-guangzhou。</p>
- * @method void setRegionId(string $RegionId) 设置<p>地域标识。最大 32 字符。例如 ap-guangzhou。</p>
+ * @method string getRegionId() 获取<p>地域标识。最大 32 字符，例如 ap-guangzhou，具体取值可联系产品同学获取。</p>
+ * @method void setRegionId(string $RegionId) 设置<p>地域标识。最大 32 字符，例如 ap-guangzhou，具体取值可联系产品同学获取。</p>
  */
 class AddCustomerGatewayClusterRequest extends AbstractModel
 {
@@ -40,14 +40,14 @@ class AddCustomerGatewayClusterRequest extends AbstractModel
     public $BigArea;
 
     /**
-     * @var string <p>地域标识。最大 32 字符。例如 ap-guangzhou。</p>
+     * @var string <p>地域标识。最大 32 字符，例如 ap-guangzhou，具体取值可联系产品同学获取。</p>
      */
     public $RegionId;
 
     /**
      * @param string $ClusterName <p>集群名称。最大 64 字符，支持字母、数字、中划线、下划线、点及中文。</p>
      * @param string $BigArea <p>部署大区标识。最大 32 字符。例如 CN 表示中国大陆。</p>
-     * @param string $RegionId <p>地域标识。最大 32 字符。例如 ap-guangzhou。</p>
+     * @param string $RegionId <p>地域标识。最大 32 字符，例如 ap-guangzhou，具体取值可联系产品同学获取。</p>
      */
     function __construct()
     {

@@ -20,278 +20,210 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 边界防火墙公网IP开关列表
  *
- * @method string getPublicIp() 获取公网IP
- * @method void setPublicIp(string $PublicIp) 设置公网IP
- * @method integer getPublicIpType() 获取公网 IP 类型 1 公网,2 弹性,3 弹性ipv6,4 anycastIP, 6 HighQualityEIP
- * @method void setPublicIpType(integer $PublicIpType) 设置公网 IP 类型 1 公网,2 弹性,3 弹性ipv6,4 anycastIP, 6 HighQualityEIP
- * @method string getInstanceId() 获取实例ID
- * @method void setInstanceId(string $InstanceId) 设置实例ID
- * @method string getInstanceName() 获取实例名
- * @method void setInstanceName(string $InstanceName) 设置实例名
- * @method string getIntranetIp() 获取内网IP
- * @method void setIntranetIp(string $IntranetIp) 设置内网IP
- * @method string getAssetType() 获取资产类型
- * @method void setAssetType(string $AssetType) 设置资产类型
- * @method string getRegion() 获取地域
- * @method void setRegion(string $Region) 设置地域
- * @method integer getPortRiskCount() 获取风险端口数
- * @method void setPortRiskCount(integer $PortRiskCount) 设置风险端口数
- * @method string getLastScanTime() 获取最近扫描时间
- * @method void setLastScanTime(string $LastScanTime) 设置最近扫描时间
- * @method integer getIsRegionEip() 获取是否为region eip
-0 不为region eip，不能选择串行
-1 为region eip 可以选择串行
- * @method void setIsRegionEip(integer $IsRegionEip) 设置是否为region eip
-0 不为region eip，不能选择串行
-1 为region eip 可以选择串行
- * @method string getVpcId() 获取EIP 所关联的VPC
- * @method void setVpcId(string $VpcId) 设置EIP 所关联的VPC
- * @method integer getIsSerialRegion() 获取0: 该地域暂未支持串行
-1: 该用户未在该地域配置串行带宽
-2: 该用户已在该地域配置串行带宽，可以开启串行开关
-3. 该地域可以支持串行，但是未部署公共集群
- * @method void setIsSerialRegion(integer $IsSerialRegion) 设置0: 该地域暂未支持串行
-1: 该用户未在该地域配置串行带宽
-2: 该用户已在该地域配置串行带宽，可以开启串行开关
-3. 该地域可以支持串行，但是未部署公共集群
- * @method integer getIsPublicClb() 获取0: 不是公网CLB 可以开启串行开关
-1: 是公网CLB 不可以开启串行开关
-
- * @method void setIsPublicClb(integer $IsPublicClb) 设置0: 不是公网CLB 可以开启串行开关
-1: 是公网CLB 不可以开启串行开关
-
- * @method integer getEndpointBindEipNum() 获取0: 开启开关时提示要创建私有连接。
-1: 关闭该开关时提示删除私有连接。
-如果大于 1: 关闭开关 、开启开关不需提示创建删除私有连接。
- * @method void setEndpointBindEipNum(integer $EndpointBindEipNum) 设置0: 开启开关时提示要创建私有连接。
-1: 关闭该开关时提示删除私有连接。
-如果大于 1: 关闭开关 、开启开关不需提示创建删除私有连接。
- * @method string getScanMode() 获取扫描深度
- * @method void setScanMode(string $ScanMode) 设置扫描深度
- * @method integer getScanStatus() 获取扫描状态
- * @method void setScanStatus(integer $ScanStatus) 设置扫描状态
- * @method integer getStatus() 获取开关状态
-0 : 关闭
-1 : 开启
-2 : 开启中
-3 : 关闭中
-4 : 异常
- * @method void setStatus(integer $Status) 设置开关状态
-0 : 关闭
-1 : 开启
-2 : 开启中
-3 : 关闭中
-4 : 异常
- * @method string getEndpointId() 获取私有连接ID
- * @method void setEndpointId(string $EndpointId) 设置私有连接ID
- * @method string getEndpointIp() 获取私有连接IP
- * @method void setEndpointIp(string $EndpointIp) 设置私有连接IP
- * @method integer getSwitchMode() 获取0 : 旁路
-1 : 串行
-2 : 正在模式切换
- * @method void setSwitchMode(integer $SwitchMode) 设置0 : 旁路
-1 : 串行
-2 : 正在模式切换
- * @method integer getSwitchWeight() 获取开关权重
- * @method void setSwitchWeight(integer $SwitchWeight) 设置开关权重
- * @method string getDomain() 获取域名化CLB的域名
- * @method void setDomain(string $Domain) 设置域名化CLB的域名
- * @method integer getOverUsedStatus() 获取IP超量状态
- * @method void setOverUsedStatus(integer $OverUsedStatus) 设置IP超量状态
- * @method integer getSwitchSupportType() 获取0 都不支持
-1 支持旁路
-2 支持串行
-3 旁路串行都支持
- * @method void setSwitchSupportType(integer $SwitchSupportType) 设置0 都不支持
-1 支持旁路
-2 支持串行
-3 旁路串行都支持
+ * @method string getPublicIp() 获取<p>公网IP</p>
+ * @method void setPublicIp(string $PublicIp) 设置<p>公网IP</p>
+ * @method integer getPublicIpType() 获取<p>公网 IP 类型 1 公网,2 弹性,3 弹性ipv6,4 anycastIP, 6 HighQualityEIP</p>
+ * @method void setPublicIpType(integer $PublicIpType) 设置<p>公网 IP 类型 1 公网,2 弹性,3 弹性ipv6,4 anycastIP, 6 HighQualityEIP</p>
+ * @method string getInstanceId() 获取<p>实例ID</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>实例ID</p>
+ * @method string getInstanceName() 获取<p>实例名</p>
+ * @method void setInstanceName(string $InstanceName) 设置<p>实例名</p>
+ * @method string getIntranetIp() 获取<p>内网IP</p>
+ * @method void setIntranetIp(string $IntranetIp) 设置<p>内网IP</p>
+ * @method string getAssetType() 获取<p>资产类型</p>
+ * @method void setAssetType(string $AssetType) 设置<p>资产类型</p>
+ * @method string getRegion() 获取<p>地域</p>
+ * @method void setRegion(string $Region) 设置<p>地域</p>
+ * @method integer getPortRiskCount() 获取<p>风险端口数</p>
+ * @method void setPortRiskCount(integer $PortRiskCount) 设置<p>风险端口数</p>
+ * @method string getLastScanTime() 获取<p>最近扫描时间</p>
+ * @method void setLastScanTime(string $LastScanTime) 设置<p>最近扫描时间</p>
+ * @method integer getIsRegionEip() 获取<p>是否为region eip<br>0 不为region eip，不能选择串行<br>1 为region eip 可以选择串行</p>
+ * @method void setIsRegionEip(integer $IsRegionEip) 设置<p>是否为region eip<br>0 不为region eip，不能选择串行<br>1 为region eip 可以选择串行</p>
+ * @method string getVpcId() 获取<p>EIP 所关联的VPC</p>
+ * @method void setVpcId(string $VpcId) 设置<p>EIP 所关联的VPC</p>
+ * @method integer getIsSerialRegion() 获取<p>0: 该地域暂未支持串行<br>1: 该用户未在该地域配置串行带宽<br>2: 该用户已在该地域配置串行带宽，可以开启串行开关</p><ol start="3"><li>该地域可以支持串行，但是未部署公共集群</li></ol>
+ * @method void setIsSerialRegion(integer $IsSerialRegion) 设置<p>0: 该地域暂未支持串行<br>1: 该用户未在该地域配置串行带宽<br>2: 该用户已在该地域配置串行带宽，可以开启串行开关</p><ol start="3"><li>该地域可以支持串行，但是未部署公共集群</li></ol>
+ * @method integer getIsPublicClb() 获取<p>0: 不是公网CLB 可以开启串行开关<br>1: 是公网CLB 不可以开启串行开关</p>
+ * @method void setIsPublicClb(integer $IsPublicClb) 设置<p>0: 不是公网CLB 可以开启串行开关<br>1: 是公网CLB 不可以开启串行开关</p>
+ * @method integer getEndpointBindEipNum() 获取<p>0: 开启开关时提示要创建私有连接。<br>1: 关闭该开关时提示删除私有连接。<br>如果大于 1: 关闭开关 、开启开关不需提示创建删除私有连接。</p>
+ * @method void setEndpointBindEipNum(integer $EndpointBindEipNum) 设置<p>0: 开启开关时提示要创建私有连接。<br>1: 关闭该开关时提示删除私有连接。<br>如果大于 1: 关闭开关 、开启开关不需提示创建删除私有连接。</p>
+ * @method string getScanMode() 获取<p>扫描深度</p>
+ * @method void setScanMode(string $ScanMode) 设置<p>扫描深度</p>
+ * @method integer getScanStatus() 获取<p>扫描状态</p>
+ * @method void setScanStatus(integer $ScanStatus) 设置<p>扫描状态</p>
+ * @method integer getStatus() 获取<p>开关状态<br>0 : 关闭<br>1 : 开启<br>2 : 开启中<br>3 : 关闭中<br>4 : 异常</p>
+ * @method void setStatus(integer $Status) 设置<p>开关状态<br>0 : 关闭<br>1 : 开启<br>2 : 开启中<br>3 : 关闭中<br>4 : 异常</p>
+ * @method string getEndpointId() 获取<p>私有连接ID</p>
+ * @method void setEndpointId(string $EndpointId) 设置<p>私有连接ID</p>
+ * @method string getEndpointIp() 获取<p>私有连接IP</p>
+ * @method void setEndpointIp(string $EndpointIp) 设置<p>私有连接IP</p>
+ * @method integer getSwitchMode() 获取<p>0 : 旁路<br>1 : 串行<br>2 : 正在模式切换</p>
+ * @method void setSwitchMode(integer $SwitchMode) 设置<p>0 : 旁路<br>1 : 串行<br>2 : 正在模式切换</p>
+ * @method integer getSwitchWeight() 获取<p>开关权重</p>
+ * @method void setSwitchWeight(integer $SwitchWeight) 设置<p>开关权重</p>
+ * @method string getDomain() 获取<p>域名化CLB的域名</p>
+ * @method void setDomain(string $Domain) 设置<p>域名化CLB的域名</p>
+ * @method integer getOverUsedStatus() 获取<p>IP超量状态</p>
+ * @method void setOverUsedStatus(integer $OverUsedStatus) 设置<p>IP超量状态</p>
+ * @method integer getSwitchSupportType() 获取<p>0 都不支持<br>1 支持旁路<br>2 支持串行<br>3 旁路串行都支持</p>
+ * @method void setSwitchSupportType(integer $SwitchSupportType) 设置<p>0 都不支持<br>1 支持旁路<br>2 支持串行<br>3 旁路串行都支持</p>
+ * @method integer getEipChecked() 获取<p>资产状态展示</p><p>枚举值：</p><ul><li>0： 资产状态未同步</li><li>1： 资产状态已同步</li></ul>
+ * @method void setEipChecked(integer $EipChecked) 设置<p>资产状态展示</p><p>枚举值：</p><ul><li>0： 资产状态未同步</li><li>1： 资产状态已同步</li></ul>
  */
 class EdgeIpInfo extends AbstractModel
 {
     /**
-     * @var string 公网IP
+     * @var string <p>公网IP</p>
      */
     public $PublicIp;
 
     /**
-     * @var integer 公网 IP 类型 1 公网,2 弹性,3 弹性ipv6,4 anycastIP, 6 HighQualityEIP
+     * @var integer <p>公网 IP 类型 1 公网,2 弹性,3 弹性ipv6,4 anycastIP, 6 HighQualityEIP</p>
      */
     public $PublicIpType;
 
     /**
-     * @var string 实例ID
+     * @var string <p>实例ID</p>
      */
     public $InstanceId;
 
     /**
-     * @var string 实例名
+     * @var string <p>实例名</p>
      */
     public $InstanceName;
 
     /**
-     * @var string 内网IP
+     * @var string <p>内网IP</p>
      */
     public $IntranetIp;
 
     /**
-     * @var string 资产类型
+     * @var string <p>资产类型</p>
      */
     public $AssetType;
 
     /**
-     * @var string 地域
+     * @var string <p>地域</p>
      */
     public $Region;
 
     /**
-     * @var integer 风险端口数
+     * @var integer <p>风险端口数</p>
      */
     public $PortRiskCount;
 
     /**
-     * @var string 最近扫描时间
+     * @var string <p>最近扫描时间</p>
      */
     public $LastScanTime;
 
     /**
-     * @var integer 是否为region eip
-0 不为region eip，不能选择串行
-1 为region eip 可以选择串行
+     * @var integer <p>是否为region eip<br>0 不为region eip，不能选择串行<br>1 为region eip 可以选择串行</p>
      */
     public $IsRegionEip;
 
     /**
-     * @var string EIP 所关联的VPC
+     * @var string <p>EIP 所关联的VPC</p>
      */
     public $VpcId;
 
     /**
-     * @var integer 0: 该地域暂未支持串行
-1: 该用户未在该地域配置串行带宽
-2: 该用户已在该地域配置串行带宽，可以开启串行开关
-3. 该地域可以支持串行，但是未部署公共集群
+     * @var integer <p>0: 该地域暂未支持串行<br>1: 该用户未在该地域配置串行带宽<br>2: 该用户已在该地域配置串行带宽，可以开启串行开关</p><ol start="3"><li>该地域可以支持串行，但是未部署公共集群</li></ol>
      */
     public $IsSerialRegion;
 
     /**
-     * @var integer 0: 不是公网CLB 可以开启串行开关
-1: 是公网CLB 不可以开启串行开关
-
+     * @var integer <p>0: 不是公网CLB 可以开启串行开关<br>1: 是公网CLB 不可以开启串行开关</p>
      */
     public $IsPublicClb;
 
     /**
-     * @var integer 0: 开启开关时提示要创建私有连接。
-1: 关闭该开关时提示删除私有连接。
-如果大于 1: 关闭开关 、开启开关不需提示创建删除私有连接。
+     * @var integer <p>0: 开启开关时提示要创建私有连接。<br>1: 关闭该开关时提示删除私有连接。<br>如果大于 1: 关闭开关 、开启开关不需提示创建删除私有连接。</p>
      */
     public $EndpointBindEipNum;
 
     /**
-     * @var string 扫描深度
+     * @var string <p>扫描深度</p>
      */
     public $ScanMode;
 
     /**
-     * @var integer 扫描状态
+     * @var integer <p>扫描状态</p>
      */
     public $ScanStatus;
 
     /**
-     * @var integer 开关状态
-0 : 关闭
-1 : 开启
-2 : 开启中
-3 : 关闭中
-4 : 异常
+     * @var integer <p>开关状态<br>0 : 关闭<br>1 : 开启<br>2 : 开启中<br>3 : 关闭中<br>4 : 异常</p>
      */
     public $Status;
 
     /**
-     * @var string 私有连接ID
+     * @var string <p>私有连接ID</p>
      */
     public $EndpointId;
 
     /**
-     * @var string 私有连接IP
+     * @var string <p>私有连接IP</p>
      */
     public $EndpointIp;
 
     /**
-     * @var integer 0 : 旁路
-1 : 串行
-2 : 正在模式切换
+     * @var integer <p>0 : 旁路<br>1 : 串行<br>2 : 正在模式切换</p>
      */
     public $SwitchMode;
 
     /**
-     * @var integer 开关权重
+     * @var integer <p>开关权重</p>
      */
     public $SwitchWeight;
 
     /**
-     * @var string 域名化CLB的域名
+     * @var string <p>域名化CLB的域名</p>
      */
     public $Domain;
 
     /**
-     * @var integer IP超量状态
+     * @var integer <p>IP超量状态</p>
      */
     public $OverUsedStatus;
 
     /**
-     * @var integer 0 都不支持
-1 支持旁路
-2 支持串行
-3 旁路串行都支持
+     * @var integer <p>0 都不支持<br>1 支持旁路<br>2 支持串行<br>3 旁路串行都支持</p>
      */
     public $SwitchSupportType;
 
     /**
-     * @param string $PublicIp 公网IP
-     * @param integer $PublicIpType 公网 IP 类型 1 公网,2 弹性,3 弹性ipv6,4 anycastIP, 6 HighQualityEIP
-     * @param string $InstanceId 实例ID
-     * @param string $InstanceName 实例名
-     * @param string $IntranetIp 内网IP
-     * @param string $AssetType 资产类型
-     * @param string $Region 地域
-     * @param integer $PortRiskCount 风险端口数
-     * @param string $LastScanTime 最近扫描时间
-     * @param integer $IsRegionEip 是否为region eip
-0 不为region eip，不能选择串行
-1 为region eip 可以选择串行
-     * @param string $VpcId EIP 所关联的VPC
-     * @param integer $IsSerialRegion 0: 该地域暂未支持串行
-1: 该用户未在该地域配置串行带宽
-2: 该用户已在该地域配置串行带宽，可以开启串行开关
-3. 该地域可以支持串行，但是未部署公共集群
-     * @param integer $IsPublicClb 0: 不是公网CLB 可以开启串行开关
-1: 是公网CLB 不可以开启串行开关
+     * @var integer <p>资产状态展示</p><p>枚举值：</p><ul><li>0： 资产状态未同步</li><li>1： 资产状态已同步</li></ul>
+     */
+    public $EipChecked;
 
-     * @param integer $EndpointBindEipNum 0: 开启开关时提示要创建私有连接。
-1: 关闭该开关时提示删除私有连接。
-如果大于 1: 关闭开关 、开启开关不需提示创建删除私有连接。
-     * @param string $ScanMode 扫描深度
-     * @param integer $ScanStatus 扫描状态
-     * @param integer $Status 开关状态
-0 : 关闭
-1 : 开启
-2 : 开启中
-3 : 关闭中
-4 : 异常
-     * @param string $EndpointId 私有连接ID
-     * @param string $EndpointIp 私有连接IP
-     * @param integer $SwitchMode 0 : 旁路
-1 : 串行
-2 : 正在模式切换
-     * @param integer $SwitchWeight 开关权重
-     * @param string $Domain 域名化CLB的域名
-     * @param integer $OverUsedStatus IP超量状态
-     * @param integer $SwitchSupportType 0 都不支持
-1 支持旁路
-2 支持串行
-3 旁路串行都支持
+    /**
+     * @param string $PublicIp <p>公网IP</p>
+     * @param integer $PublicIpType <p>公网 IP 类型 1 公网,2 弹性,3 弹性ipv6,4 anycastIP, 6 HighQualityEIP</p>
+     * @param string $InstanceId <p>实例ID</p>
+     * @param string $InstanceName <p>实例名</p>
+     * @param string $IntranetIp <p>内网IP</p>
+     * @param string $AssetType <p>资产类型</p>
+     * @param string $Region <p>地域</p>
+     * @param integer $PortRiskCount <p>风险端口数</p>
+     * @param string $LastScanTime <p>最近扫描时间</p>
+     * @param integer $IsRegionEip <p>是否为region eip<br>0 不为region eip，不能选择串行<br>1 为region eip 可以选择串行</p>
+     * @param string $VpcId <p>EIP 所关联的VPC</p>
+     * @param integer $IsSerialRegion <p>0: 该地域暂未支持串行<br>1: 该用户未在该地域配置串行带宽<br>2: 该用户已在该地域配置串行带宽，可以开启串行开关</p><ol start="3"><li>该地域可以支持串行，但是未部署公共集群</li></ol>
+     * @param integer $IsPublicClb <p>0: 不是公网CLB 可以开启串行开关<br>1: 是公网CLB 不可以开启串行开关</p>
+     * @param integer $EndpointBindEipNum <p>0: 开启开关时提示要创建私有连接。<br>1: 关闭该开关时提示删除私有连接。<br>如果大于 1: 关闭开关 、开启开关不需提示创建删除私有连接。</p>
+     * @param string $ScanMode <p>扫描深度</p>
+     * @param integer $ScanStatus <p>扫描状态</p>
+     * @param integer $Status <p>开关状态<br>0 : 关闭<br>1 : 开启<br>2 : 开启中<br>3 : 关闭中<br>4 : 异常</p>
+     * @param string $EndpointId <p>私有连接ID</p>
+     * @param string $EndpointIp <p>私有连接IP</p>
+     * @param integer $SwitchMode <p>0 : 旁路<br>1 : 串行<br>2 : 正在模式切换</p>
+     * @param integer $SwitchWeight <p>开关权重</p>
+     * @param string $Domain <p>域名化CLB的域名</p>
+     * @param integer $OverUsedStatus <p>IP超量状态</p>
+     * @param integer $SwitchSupportType <p>0 都不支持<br>1 支持旁路<br>2 支持串行<br>3 旁路串行都支持</p>
+     * @param integer $EipChecked <p>资产状态展示</p><p>枚举值：</p><ul><li>0： 资产状态未同步</li><li>1： 资产状态已同步</li></ul>
      */
     function __construct()
     {
@@ -400,6 +332,10 @@ class EdgeIpInfo extends AbstractModel
 
         if (array_key_exists("SwitchSupportType",$param) and $param["SwitchSupportType"] !== null) {
             $this->SwitchSupportType = $param["SwitchSupportType"];
+        }
+
+        if (array_key_exists("EipChecked",$param) and $param["EipChecked"] !== null) {
+            $this->EipChecked = $param["EipChecked"];
         }
     }
 }

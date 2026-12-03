@@ -20,17 +20,25 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeForbiddenTablePro返回参数结构体
  *
+ * @method array getForbiddenTableProperties() 获取<p>被禁用的表属性列表，该列表的属性不可进行增删改操作</p>
+ * @method void setForbiddenTableProperties(array $ForbiddenTableProperties) 设置<p>被禁用的表属性列表，该列表的属性不可进行增删改操作</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeForbiddenTableProResponse extends AbstractModel
 {
     /**
+     * @var array <p>被禁用的表属性列表，该列表的属性不可进行增删改操作</p>
+     */
+    public $ForbiddenTableProperties;
+
+    /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     public $RequestId;
 
     /**
+     * @param array $ForbiddenTableProperties <p>被禁用的表属性列表，该列表的属性不可进行增删改操作</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -46,6 +54,10 @@ class DescribeForbiddenTableProResponse extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("ForbiddenTableProperties",$param) and $param["ForbiddenTableProperties"] !== null) {
+            $this->ForbiddenTableProperties = $param["ForbiddenTableProperties"];
+        }
+
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {
             $this->RequestId = $param["RequestId"];
         }

@@ -20,109 +20,109 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 单个知识库检索配置
  *
- * @method DBRetrievalConfig getDbRetrievalConfig() 获取<p>数据库检索配置</p>
+ * @method DBRetrievalConfig getDbRetrievalConfig() 获取数据库检索配置
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setDbRetrievalConfig(DBRetrievalConfig $DbRetrievalConfig) 设置<p>数据库检索配置</p>
+ * @method void setDbRetrievalConfig(DBRetrievalConfig $DbRetrievalConfig) 设置数据库检索配置
 注意：此字段可能返回 null，表示取不到有效值。
- * @method DocRetrievalConfig getDocRetrievalConfig() 获取<p>文档检索配置</p>
+ * @method DocRetrievalConfig getDocRetrievalConfig() 获取文档检索配置
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setDocRetrievalConfig(DocRetrievalConfig $DocRetrievalConfig) 设置<p>文档检索配置</p>
+ * @method void setDocRetrievalConfig(DocRetrievalConfig $DocRetrievalConfig) 设置文档检索配置
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getKbId() 获取<p>知识库 ID</p>
- * @method void setKbId(string $KbId) 设置<p>知识库 ID</p>
- * @method RetrievalOption getOptionConfig() 获取<p>检索可选配置</p>
+ * @method string getKbId() 获取知识库 ID
+ * @method void setKbId(string $KbId) 设置知识库 ID
+ * @method RetrievalOption getOptionConfig() 获取检索可选配置
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setOptionConfig(RetrievalOption $OptionConfig) 设置<p>检索可选配置</p>
+ * @method void setOptionConfig(RetrievalOption $OptionConfig) 设置检索可选配置
 注意：此字段可能返回 null，表示取不到有效值。
- * @method QARetrievalConfig getQaRetrievalConfig() 获取<p>QA 检索配置</p>
+ * @method QARetrievalConfig getQaRetrievalConfig() 获取QA 检索配置
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setQaRetrievalConfig(QARetrievalConfig $QaRetrievalConfig) 设置<p>QA 检索配置</p>
+ * @method void setQaRetrievalConfig(QARetrievalConfig $QaRetrievalConfig) 设置QA 检索配置
 注意：此字段可能返回 null，表示取不到有效值。
- * @method RerankConfig getRerankConfig() 获取<p>rerank 配置</p>
+ * @method RerankConfig getRerankConfig() 获取rerank 配置
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setRerankConfig(RerankConfig $RerankConfig) 设置<p>rerank 配置</p>
+ * @method void setRerankConfig(RerankConfig $RerankConfig) 设置rerank 配置
 注意：此字段可能返回 null，表示取不到有效值。
- * @method SearchFilterConfig getSearchFilterConfig() 获取<p>检索过滤配置</p>
+ * @method SearchFilterConfig getSearchFilterConfig() 获取检索过滤配置
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setSearchFilterConfig(SearchFilterConfig $SearchFilterConfig) 设置<p>检索过滤配置</p>
+ * @method void setSearchFilterConfig(SearchFilterConfig $SearchFilterConfig) 设置检索过滤配置
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getStrategyType() 获取<p>检索策略：1=混合，2=语义，3=关键词，4=无<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SEARCH_STRATEGY_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_STRATEGY_TYPE_MIXING</td><td>1</td><td>混合检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_SEMANTIC</td><td>2</td><td>语义检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_KEYWORD</td><td>3</td><td>关键词检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_NONE</td><td>4</td><td>无语义/向量检索</td></tr></tbody></table></p>
- * @method void setStrategyType(integer $StrategyType) 设置<p>检索策略：1=混合，2=语义，3=关键词，4=无<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SEARCH_STRATEGY_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_STRATEGY_TYPE_MIXING</td><td>1</td><td>混合检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_SEMANTIC</td><td>2</td><td>语义检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_KEYWORD</td><td>3</td><td>关键词检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_NONE</td><td>4</td><td>无语义/向量检索</td></tr></tbody></table></p>
- * @method ModelDetailInfo getTextToSqlModel() 获取<p>text2sql 模型</p>
+ * @method integer getStrategyType() 获取检索策略：1=混合，2=语义，3=关键词，4=无<table><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SEARCH_STRATEGY_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_STRATEGY_TYPE_MIXING</td><td>1</td><td>混合检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_SEMANTIC</td><td>2</td><td>语义检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_KEYWORD</td><td>3</td><td>关键词检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_NONE</td><td>4</td><td>无语义/向量检索</td></tr></table>
+ * @method void setStrategyType(integer $StrategyType) 设置检索策略：1=混合，2=语义，3=关键词，4=无<table><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SEARCH_STRATEGY_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_STRATEGY_TYPE_MIXING</td><td>1</td><td>混合检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_SEMANTIC</td><td>2</td><td>语义检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_KEYWORD</td><td>3</td><td>关键词检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_NONE</td><td>4</td><td>无语义/向量检索</td></tr></table>
+ * @method ModelDetailInfo getTextToSqlModel() 获取text2sql 模型
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTextToSqlModel(ModelDetailInfo $TextToSqlModel) 设置<p>text2sql 模型</p>
+ * @method void setTextToSqlModel(ModelDetailInfo $TextToSqlModel) 设置text2sql 模型
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class KBRetrievalConfig extends AbstractModel
 {
     /**
-     * @var DBRetrievalConfig <p>数据库检索配置</p>
+     * @var DBRetrievalConfig 数据库检索配置
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $DbRetrievalConfig;
 
     /**
-     * @var DocRetrievalConfig <p>文档检索配置</p>
+     * @var DocRetrievalConfig 文档检索配置
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $DocRetrievalConfig;
 
     /**
-     * @var string <p>知识库 ID</p>
+     * @var string 知识库 ID
      */
     public $KbId;
 
     /**
-     * @var RetrievalOption <p>检索可选配置</p>
+     * @var RetrievalOption 检索可选配置
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $OptionConfig;
 
     /**
-     * @var QARetrievalConfig <p>QA 检索配置</p>
+     * @var QARetrievalConfig QA 检索配置
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $QaRetrievalConfig;
 
     /**
-     * @var RerankConfig <p>rerank 配置</p>
+     * @var RerankConfig rerank 配置
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $RerankConfig;
 
     /**
-     * @var SearchFilterConfig <p>检索过滤配置</p>
+     * @var SearchFilterConfig 检索过滤配置
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $SearchFilterConfig;
 
     /**
-     * @var integer <p>检索策略：1=混合，2=语义，3=关键词，4=无<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SEARCH_STRATEGY_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_STRATEGY_TYPE_MIXING</td><td>1</td><td>混合检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_SEMANTIC</td><td>2</td><td>语义检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_KEYWORD</td><td>3</td><td>关键词检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_NONE</td><td>4</td><td>无语义/向量检索</td></tr></tbody></table></p>
+     * @var integer 检索策略：1=混合，2=语义，3=关键词，4=无<table><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SEARCH_STRATEGY_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_STRATEGY_TYPE_MIXING</td><td>1</td><td>混合检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_SEMANTIC</td><td>2</td><td>语义检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_KEYWORD</td><td>3</td><td>关键词检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_NONE</td><td>4</td><td>无语义/向量检索</td></tr></table>
      */
     public $StrategyType;
 
     /**
-     * @var ModelDetailInfo <p>text2sql 模型</p>
+     * @var ModelDetailInfo text2sql 模型
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TextToSqlModel;
 
     /**
-     * @param DBRetrievalConfig $DbRetrievalConfig <p>数据库检索配置</p>
+     * @param DBRetrievalConfig $DbRetrievalConfig 数据库检索配置
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param DocRetrievalConfig $DocRetrievalConfig <p>文档检索配置</p>
+     * @param DocRetrievalConfig $DocRetrievalConfig 文档检索配置
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $KbId <p>知识库 ID</p>
-     * @param RetrievalOption $OptionConfig <p>检索可选配置</p>
+     * @param string $KbId 知识库 ID
+     * @param RetrievalOption $OptionConfig 检索可选配置
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param QARetrievalConfig $QaRetrievalConfig <p>QA 检索配置</p>
+     * @param QARetrievalConfig $QaRetrievalConfig QA 检索配置
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param RerankConfig $RerankConfig <p>rerank 配置</p>
+     * @param RerankConfig $RerankConfig rerank 配置
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param SearchFilterConfig $SearchFilterConfig <p>检索过滤配置</p>
+     * @param SearchFilterConfig $SearchFilterConfig 检索过滤配置
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $StrategyType <p>检索策略：1=混合，2=语义，3=关键词，4=无<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SEARCH_STRATEGY_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_STRATEGY_TYPE_MIXING</td><td>1</td><td>混合检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_SEMANTIC</td><td>2</td><td>语义检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_KEYWORD</td><td>3</td><td>关键词检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_NONE</td><td>4</td><td>无语义/向量检索</td></tr></tbody></table></p>
-     * @param ModelDetailInfo $TextToSqlModel <p>text2sql 模型</p>
+     * @param integer $StrategyType 检索策略：1=混合，2=语义，3=关键词，4=无<table><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SEARCH_STRATEGY_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_STRATEGY_TYPE_MIXING</td><td>1</td><td>混合检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_SEMANTIC</td><td>2</td><td>语义检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_KEYWORD</td><td>3</td><td>关键词检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_NONE</td><td>4</td><td>无语义/向量检索</td></tr></table>
+     * @param ModelDetailInfo $TextToSqlModel text2sql 模型
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()

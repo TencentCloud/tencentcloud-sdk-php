@@ -117,6 +117,7 @@ use TencentCloud\Adp\V20260520\Models as Models;
  * @method Models\DescribeReleaseListResponse DescribeReleaseList(Models\DescribeReleaseListRequest $req) 发布记录列表
  * @method Models\DescribeReleaseSummaryResponse DescribeReleaseSummary(Models\DescribeReleaseSummaryRequest $req) 查询发布任务
  * @method Models\DescribeResourceSummaryResponse DescribeResourceSummary(Models\DescribeResourceSummaryRequest $req) 获取用户资源套餐和增值包用量信息
+ * @method Models\DescribeResourceUsageListResponse DescribeResourceUsageList(Models\DescribeResourceUsageListRequest $req) 查询账号资源详情，返回当前各项资源的配额与用量；每条用量均带资源类型（ResourceType）与计量单位（ResourceUnit），覆盖 PU、知识库存储容量、成员、共享知识库、空间、应用、云盘、专属并发、专属TPM、专属算力、应用接口QPM 等资源
  * @method Models\DescribeSkillCategoryListResponse DescribeSkillCategoryList(Models\DescribeSkillCategoryListRequest $req) 查询 Skill 分类列表
  * @method Models\DescribeSkillDetailResponse DescribeSkillDetail(Models\DescribeSkillDetailRequest $req) 查询skill详情
  * @method Models\DescribeSkillReferenceListResponse DescribeSkillReferenceList(Models\DescribeSkillReferenceListRequest $req) 查询某个 Skill 被引用的详情列表（按 SkillRefType 分组：OpenClaw / cloud agent / 企业助手 agent） 鉴权：同 DescribeSkillDetail（能看该 Skill 即可查）

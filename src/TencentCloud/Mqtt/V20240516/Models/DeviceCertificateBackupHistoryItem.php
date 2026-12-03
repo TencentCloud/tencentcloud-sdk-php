@@ -24,12 +24,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setClientId(string $ClientId) 设置<p>客户端id</p>
  * @method string getDeviceCertificate() 获取<p>设备证书</p>
  * @method void setDeviceCertificate(string $DeviceCertificate) 设置<p>设备证书</p>
- * @method string getDeviceCertificateSn() 获取<p>设备证书SN序列号，用于唯一标识一个设备证书</p>
- * @method void setDeviceCertificateSn(string $DeviceCertificateSn) 设置<p>设备证书SN序列号，用于唯一标识一个设备证书</p>
+ * @method string getDeviceCertificateSn() 获取<p>设备证书ID号，用于唯一标识一个设备证书</p>
+ * @method void setDeviceCertificateSn(string $DeviceCertificateSn) 设置<p>设备证书ID号，用于唯一标识一个设备证书</p>
  * @method string getDeviceCertificateCn() 获取<p>设备证书Cn</p>
  * @method void setDeviceCertificateCn(string $DeviceCertificateCn) 设置<p>设备证书Cn</p>
- * @method string getCaSn() 获取<p>签发该证书的CA证书的序列号</p>
- * @method void setCaSn(string $CaSn) 设置<p>签发该证书的CA证书的序列号</p>
+ * @method string getCaSn() 获取<p>签发该证书的CA证书的ID号</p>
+ * @method void setCaSn(string $CaSn) 设置<p>签发该证书的CA证书的ID号</p>
  * @method string getFormat() 获取<p>证书格式，当前仅支持PEM</p>
  * @method void setFormat(string $Format) 设置<p>证书格式，当前仅支持PEM</p>
  * @method string getStatus() 获取<p>设备证书状态<br>    ACTIVE：激活<br>    INACTIVE：未激活<br>    REVOKED：吊销<br>    PENDING_ACTIVATION：注册待激活</p>
@@ -64,7 +64,7 @@ class DeviceCertificateBackupHistoryItem extends AbstractModel
     public $DeviceCertificate;
 
     /**
-     * @var string <p>设备证书SN序列号，用于唯一标识一个设备证书</p>
+     * @var string <p>设备证书ID号，用于唯一标识一个设备证书</p>
      */
     public $DeviceCertificateSn;
 
@@ -74,7 +74,7 @@ class DeviceCertificateBackupHistoryItem extends AbstractModel
     public $DeviceCertificateCn;
 
     /**
-     * @var string <p>签发该证书的CA证书的序列号</p>
+     * @var string <p>签发该证书的CA证书的ID号</p>
      */
     public $CaSn;
 
@@ -131,9 +131,9 @@ class DeviceCertificateBackupHistoryItem extends AbstractModel
     /**
      * @param string $ClientId <p>客户端id</p>
      * @param string $DeviceCertificate <p>设备证书</p>
-     * @param string $DeviceCertificateSn <p>设备证书SN序列号，用于唯一标识一个设备证书</p>
+     * @param string $DeviceCertificateSn <p>设备证书ID号，用于唯一标识一个设备证书</p>
      * @param string $DeviceCertificateCn <p>设备证书Cn</p>
-     * @param string $CaSn <p>签发该证书的CA证书的序列号</p>
+     * @param string $CaSn <p>签发该证书的CA证书的ID号</p>
      * @param string $Format <p>证书格式，当前仅支持PEM</p>
      * @param string $Status <p>设备证书状态<br>    ACTIVE：激活<br>    INACTIVE：未激活<br>    REVOKED：吊销<br>    PENDING_ACTIVATION：注册待激活</p>
      * @param string $OrganizationalUnit <p>组织单位</p>

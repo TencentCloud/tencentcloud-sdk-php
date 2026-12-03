@@ -20,221 +20,257 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 实例生命周期详情
  *
- * @method string getTaskId() 获取任务id
+ * @method string getTaskId() 获取<p>任务id</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTaskId(string $TaskId) 设置任务id
+ * @method void setTaskId(string $TaskId) 设置<p>任务id</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getTaskName() 获取任务名
+ * @method string getTaskName() 获取<p>任务名</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTaskName(string $TaskName) 设置任务名
+ * @method void setTaskName(string $TaskName) 设置<p>任务名</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getCurRunDate() 获取数据时间
+ * @method string getCurRunDate() 获取<p>数据时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setCurRunDate(string $CurRunDate) 设置数据时间
+ * @method void setCurRunDate(string $CurRunDate) 设置<p>数据时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getLifeRound() 获取实例生命次数
+ * @method integer getLifeRound() 获取<p>实例生命次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setLifeRound(integer $LifeRound) 设置实例生命次数
+ * @method void setLifeRound(integer $LifeRound) 设置<p>实例生命次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getRunType() 获取运行类型 重跑/补录/周期/非周期
+ * @method string getRunType() 获取<p>运行类型 重跑/补录/周期/非周期</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setRunType(string $RunType) 设置运行类型 重跑/补录/周期/非周期
+ * @method void setRunType(string $RunType) 设置<p>运行类型 重跑/补录/周期/非周期</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getTries() 获取重跑次数
+ * @method integer getTries() 获取<p>重跑次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTries(integer $Tries) 设置重跑次数
+ * @method void setTries(integer $Tries) 设置<p>重跑次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method array getInstanceLifeDetailDtoList() 获取实例生命周期
+ * @method array getInstanceLifeDetailDtoList() 获取<p>实例生命周期</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setInstanceLifeDetailDtoList(array $InstanceLifeDetailDtoList) 设置实例生命周期
+ * @method void setInstanceLifeDetailDtoList(array $InstanceLifeDetailDtoList) 设置<p>实例生命周期</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getRunnerState() 获取Runner运行状态
+ * @method string getRunnerState() 获取<p>Runner运行状态</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setRunnerState(string $RunnerState) 设置Runner运行状态
+ * @method void setRunnerState(string $RunnerState) 设置<p>Runner运行状态</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getErrorDesc() 获取错误码
+ * @method string getErrorDesc() 获取<p>错误码</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setErrorDesc(string $ErrorDesc) 设置错误码
+ * @method void setErrorDesc(string $ErrorDesc) 设置<p>错误码</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getErrorCodeLevel() 获取错误告警级别
+ * @method string getErrorCodeLevel() 获取<p>错误告警级别</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setErrorCodeLevel(string $ErrorCodeLevel) 设置错误告警级别
+ * @method void setErrorCodeLevel(string $ErrorCodeLevel) 设置<p>错误告警级别</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method InstanceLogInfo getInstanceLogListOpsDto() 获取实例日志简略信息
+ * @method InstanceLogInfo getInstanceLogListOpsDto() 获取<p>实例日志简略信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setInstanceLogListOpsDto(InstanceLogInfo $InstanceLogListOpsDto) 设置实例日志简略信息
+ * @method void setInstanceLogListOpsDto(InstanceLogInfo $InstanceLogListOpsDto) 设置<p>实例日志简略信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getInstanceState() 获取实例状态
+ * @method string getInstanceState() 获取<p>实例状态</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setInstanceState(string $InstanceState) 设置实例状态
+ * @method void setInstanceState(string $InstanceState) 设置<p>实例状态</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getScheduleRunType() 获取调度运行方式, 0: 周期调度, 1: 空跑调度
+ * @method integer getScheduleRunType() 获取<p>调度运行方式, 0: 周期调度, 1: 空跑调度</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setScheduleRunType(integer $ScheduleRunType) 设置调度运行方式, 0: 周期调度, 1: 空跑调度
+ * @method void setScheduleRunType(integer $ScheduleRunType) 设置<p>调度运行方式, 0: 周期调度, 1: 空跑调度</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getExecutionJobId() 获取统一执行平台，下发执行Id
+ * @method string getExecutionJobId() 获取<p>统一执行平台，下发执行Id</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setExecutionJobId(string $ExecutionJobId) 设置统一执行平台，下发执行Id
+ * @method void setExecutionJobId(string $ExecutionJobId) 设置<p>统一执行平台，下发执行Id</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getInstanceRunType() 获取实例运行类型: 0: 普通运行, 1: 空跑运行
+ * @method integer getInstanceRunType() 获取<p>实例运行类型: 0: 普通运行, 1: 空跑运行</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setInstanceRunType(integer $InstanceRunType) 设置实例运行类型: 0: 普通运行, 1: 空跑运行
+ * @method void setInstanceRunType(integer $InstanceRunType) 设置<p>实例运行类型: 0: 普通运行, 1: 空跑运行</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getTotalLifeRound() 获取实例当前总生命周期数
- * @method void setTotalLifeRound(integer $TotalLifeRound) 设置实例当前总生命周期数
- * @method TaskTypeOpsDto getTaskType() 获取任务类型
+ * @method integer getTotalLifeRound() 获取<p>实例当前总生命周期数</p>
+ * @method void setTotalLifeRound(integer $TotalLifeRound) 设置<p>实例当前总生命周期数</p>
+ * @method TaskTypeOpsDto getTaskType() 获取<p>任务类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTaskType(TaskTypeOpsDto $TaskType) 设置任务类型
+ * @method void setTaskType(TaskTypeOpsDto $TaskType) 设置<p>任务类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getResourceGroup() 获取资源组id
+ * @method string getResourceGroup() 获取<p>资源组id</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setResourceGroup(string $ResourceGroup) 设置资源组id
+ * @method void setResourceGroup(string $ResourceGroup) 设置<p>资源组id</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getServerlessResourceSpec() 获取<p>Serverless 资源规格（CU）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setServerlessResourceSpec(string $ServerlessResourceSpec) 设置<p>Serverless 资源规格（CU）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getServerlessImageId() 获取<p>Serverless 镜像 ID</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setServerlessImageId(string $ServerlessImageId) 设置<p>Serverless 镜像 ID</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getServerlessImageName() 获取<p>Serverless 镜像名称，按镜像 ID 查询执行平台最新值</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setServerlessImageName(string $ServerlessImageName) 设置<p>Serverless 镜像名称，按镜像 ID 查询执行平台最新值</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class InstanceLifeCycleOpsDto extends AbstractModel
 {
     /**
-     * @var string 任务id
+     * @var string <p>任务id</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TaskId;
 
     /**
-     * @var string 任务名
+     * @var string <p>任务名</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TaskName;
 
     /**
-     * @var string 数据时间
+     * @var string <p>数据时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $CurRunDate;
 
     /**
-     * @var integer 实例生命次数
+     * @var integer <p>实例生命次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $LifeRound;
 
     /**
-     * @var string 运行类型 重跑/补录/周期/非周期
+     * @var string <p>运行类型 重跑/补录/周期/非周期</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $RunType;
 
     /**
-     * @var integer 重跑次数
+     * @var integer <p>重跑次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Tries;
 
     /**
-     * @var array 实例生命周期
+     * @var array <p>实例生命周期</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $InstanceLifeDetailDtoList;
 
     /**
-     * @var string Runner运行状态
+     * @var string <p>Runner运行状态</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $RunnerState;
 
     /**
-     * @var string 错误码
+     * @var string <p>错误码</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ErrorDesc;
 
     /**
-     * @var string 错误告警级别
+     * @var string <p>错误告警级别</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ErrorCodeLevel;
 
     /**
-     * @var InstanceLogInfo 实例日志简略信息
+     * @var InstanceLogInfo <p>实例日志简略信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $InstanceLogListOpsDto;
 
     /**
-     * @var string 实例状态
+     * @var string <p>实例状态</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $InstanceState;
 
     /**
-     * @var integer 调度运行方式, 0: 周期调度, 1: 空跑调度
+     * @var integer <p>调度运行方式, 0: 周期调度, 1: 空跑调度</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ScheduleRunType;
 
     /**
-     * @var string 统一执行平台，下发执行Id
+     * @var string <p>统一执行平台，下发执行Id</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ExecutionJobId;
 
     /**
-     * @var integer 实例运行类型: 0: 普通运行, 1: 空跑运行
+     * @var integer <p>实例运行类型: 0: 普通运行, 1: 空跑运行</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $InstanceRunType;
 
     /**
-     * @var integer 实例当前总生命周期数
+     * @var integer <p>实例当前总生命周期数</p>
      */
     public $TotalLifeRound;
 
     /**
-     * @var TaskTypeOpsDto 任务类型
+     * @var TaskTypeOpsDto <p>任务类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TaskType;
 
     /**
-     * @var string 资源组id
+     * @var string <p>资源组id</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ResourceGroup;
 
     /**
-     * @param string $TaskId 任务id
+     * @var string <p>Serverless 资源规格（CU）</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $TaskName 任务名
+     */
+    public $ServerlessResourceSpec;
+
+    /**
+     * @var string <p>Serverless 镜像 ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $CurRunDate 数据时间
+     */
+    public $ServerlessImageId;
+
+    /**
+     * @var string <p>Serverless 镜像名称，按镜像 ID 查询执行平台最新值</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $LifeRound 实例生命次数
+     */
+    public $ServerlessImageName;
+
+    /**
+     * @param string $TaskId <p>任务id</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $RunType 运行类型 重跑/补录/周期/非周期
+     * @param string $TaskName <p>任务名</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $Tries 重跑次数
+     * @param string $CurRunDate <p>数据时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param array $InstanceLifeDetailDtoList 实例生命周期
+     * @param integer $LifeRound <p>实例生命次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $RunnerState Runner运行状态
+     * @param string $RunType <p>运行类型 重跑/补录/周期/非周期</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $ErrorDesc 错误码
+     * @param integer $Tries <p>重跑次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $ErrorCodeLevel 错误告警级别
+     * @param array $InstanceLifeDetailDtoList <p>实例生命周期</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param InstanceLogInfo $InstanceLogListOpsDto 实例日志简略信息
+     * @param string $RunnerState <p>Runner运行状态</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $InstanceState 实例状态
+     * @param string $ErrorDesc <p>错误码</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $ScheduleRunType 调度运行方式, 0: 周期调度, 1: 空跑调度
+     * @param string $ErrorCodeLevel <p>错误告警级别</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $ExecutionJobId 统一执行平台，下发执行Id
+     * @param InstanceLogInfo $InstanceLogListOpsDto <p>实例日志简略信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $InstanceRunType 实例运行类型: 0: 普通运行, 1: 空跑运行
+     * @param string $InstanceState <p>实例状态</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $TotalLifeRound 实例当前总生命周期数
-     * @param TaskTypeOpsDto $TaskType 任务类型
+     * @param integer $ScheduleRunType <p>调度运行方式, 0: 周期调度, 1: 空跑调度</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $ResourceGroup 资源组id
+     * @param string $ExecutionJobId <p>统一执行平台，下发执行Id</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $InstanceRunType <p>实例运行类型: 0: 普通运行, 1: 空跑运行</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $TotalLifeRound <p>实例当前总生命周期数</p>
+     * @param TaskTypeOpsDto $TaskType <p>任务类型</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $ResourceGroup <p>资源组id</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $ServerlessResourceSpec <p>Serverless 资源规格（CU）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $ServerlessImageId <p>Serverless 镜像 ID</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $ServerlessImageName <p>Serverless 镜像名称，按镜像 ID 查询执行平台最新值</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -327,6 +363,18 @@ class InstanceLifeCycleOpsDto extends AbstractModel
 
         if (array_key_exists("ResourceGroup",$param) and $param["ResourceGroup"] !== null) {
             $this->ResourceGroup = $param["ResourceGroup"];
+        }
+
+        if (array_key_exists("ServerlessResourceSpec",$param) and $param["ServerlessResourceSpec"] !== null) {
+            $this->ServerlessResourceSpec = $param["ServerlessResourceSpec"];
+        }
+
+        if (array_key_exists("ServerlessImageId",$param) and $param["ServerlessImageId"] !== null) {
+            $this->ServerlessImageId = $param["ServerlessImageId"];
+        }
+
+        if (array_key_exists("ServerlessImageName",$param) and $param["ServerlessImageName"] !== null) {
+            $this->ServerlessImageName = $param["ServerlessImageName"];
         }
     }
 }

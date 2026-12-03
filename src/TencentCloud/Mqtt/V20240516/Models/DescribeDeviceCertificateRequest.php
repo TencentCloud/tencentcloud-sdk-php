@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeDeviceCertificate请求参数结构体
  *
- * @method string getDeviceCertificateSn() 获取设备证书的SN序列号，用于唯一标识一个设备证书。
- * @method void setDeviceCertificateSn(string $DeviceCertificateSn) 设置设备证书的SN序列号，用于唯一标识一个设备证书。
- * @method string getInstanceId() 获取腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
- * @method void setInstanceId(string $InstanceId) 设置腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
+ * @method string getDeviceCertificateSn() 获取<p>设备证书的ID号，用于唯一标识一个设备证书。</p>
+ * @method void setDeviceCertificateSn(string $DeviceCertificateSn) 设置<p>设备证书的ID号，用于唯一标识一个设备证书。</p>
+ * @method string getInstanceId() 获取<p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
  */
 class DescribeDeviceCertificateRequest extends AbstractModel
 {
     /**
-     * @var string 设备证书的SN序列号，用于唯一标识一个设备证书。
+     * @var string <p>设备证书的ID号，用于唯一标识一个设备证书。</p>
      */
     public $DeviceCertificateSn;
 
     /**
-     * @var string 腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
+     * @var string <p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
      */
     public $InstanceId;
 
     /**
-     * @param string $DeviceCertificateSn 设备证书的SN序列号，用于唯一标识一个设备证书。
-     * @param string $InstanceId 腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
+     * @param string $DeviceCertificateSn <p>设备证书的ID号，用于唯一标识一个设备证书。</p>
+     * @param string $InstanceId <p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
      */
     function __construct()
     {

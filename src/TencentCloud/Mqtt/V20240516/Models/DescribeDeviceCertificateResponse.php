@@ -20,131 +20,113 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeDeviceCertificate返回参数结构体
  *
- * @method integer getCreatedTime() 获取创建时间，毫秒级时间戳 。
- * @method void setCreatedTime(integer $CreatedTime) 设置创建时间，毫秒级时间戳 。
- * @method integer getUpdateTime() 获取上次更新时间，毫秒级时间戳 。
- * @method void setUpdateTime(integer $UpdateTime) 设置上次更新时间，毫秒级时间戳 。
- * @method integer getNotAfterTime() 获取证书失效日期，毫秒级时间戳 。
- * @method void setNotAfterTime(integer $NotAfterTime) 设置证书失效日期，毫秒级时间戳 。
- * @method integer getLastActivationTime() 获取上次激活时间，毫秒级时间戳 。
- * @method void setLastActivationTime(integer $LastActivationTime) 设置上次激活时间，毫秒级时间戳 。
- * @method integer getLastInactivationTime() 获取上次取消激活时间，毫秒级时间戳 。
- * @method void setLastInactivationTime(integer $LastInactivationTime) 设置上次取消激活时间，毫秒级时间戳 。
- * @method string getStatus() 获取设备证书的状态
-    ACTIVE：激活 
-    INACTIVE：未激活
-    REVOKED：吊销
-    PENDING_ACTIVATION：注册待激活
- * @method void setStatus(string $Status) 设置设备证书的状态
-    ACTIVE：激活 
-    INACTIVE：未激活
-    REVOKED：吊销
-    PENDING_ACTIVATION：注册待激活
- * @method string getCaSn() 获取Ca证书序列号
- * @method void setCaSn(string $CaSn) 设置Ca证书序列号
- * @method string getDeviceCertificateSn() 获取设备证书序列号
- * @method void setDeviceCertificateSn(string $DeviceCertificateSn) 设置设备证书序列号
- * @method string getDeviceCertificate() 获取设备证书内容
- * @method void setDeviceCertificate(string $DeviceCertificate) 设置设备证书内容
- * @method string getDeviceCertificateCn() 获取设备证书common name
- * @method void setDeviceCertificateCn(string $DeviceCertificateCn) 设置设备证书common name
- * @method string getFormat() 获取证书格式，当前仅支持PEM格式
- * @method void setFormat(string $Format) 设置证书格式，当前仅支持PEM格式
- * @method string getClientId() 获取客户端id
- * @method void setClientId(string $ClientId) 设置客户端id
- * @method string getCertificateSource() 获取证书来源    
-API：手动注册   
-JITP：自动注册
- * @method void setCertificateSource(string $CertificateSource) 设置证书来源    
-API：手动注册   
-JITP：自动注册
- * @method integer getNotBeforeTime() 获取证书生效开始时间，毫秒级时间戳 。
- * @method void setNotBeforeTime(integer $NotBeforeTime) 设置证书生效开始时间，毫秒级时间戳 。
- * @method string getOrganizationalUnit() 获取组织单位
- * @method void setOrganizationalUnit(string $OrganizationalUnit) 设置组织单位
+ * @method integer getCreatedTime() 获取<p>创建时间，毫秒级时间戳 。</p>
+ * @method void setCreatedTime(integer $CreatedTime) 设置<p>创建时间，毫秒级时间戳 。</p>
+ * @method integer getUpdateTime() 获取<p>上次更新时间，毫秒级时间戳 。</p>
+ * @method void setUpdateTime(integer $UpdateTime) 设置<p>上次更新时间，毫秒级时间戳 。</p>
+ * @method integer getNotAfterTime() 获取<p>证书失效日期，毫秒级时间戳 。</p>
+ * @method void setNotAfterTime(integer $NotAfterTime) 设置<p>证书失效日期，毫秒级时间戳 。</p>
+ * @method integer getLastActivationTime() 获取<p>上次激活时间，毫秒级时间戳 。</p>
+ * @method void setLastActivationTime(integer $LastActivationTime) 设置<p>上次激活时间，毫秒级时间戳 。</p>
+ * @method integer getLastInactivationTime() 获取<p>上次取消激活时间，毫秒级时间戳 。</p>
+ * @method void setLastInactivationTime(integer $LastInactivationTime) 设置<p>上次取消激活时间，毫秒级时间戳 。</p>
+ * @method string getStatus() 获取<p>设备证书的状态<br>    ACTIVE：激活<br>    INACTIVE：未激活<br>    REVOKED：吊销<br>    PENDING_ACTIVATION：注册待激活</p>
+ * @method void setStatus(string $Status) 设置<p>设备证书的状态<br>    ACTIVE：激活<br>    INACTIVE：未激活<br>    REVOKED：吊销<br>    PENDING_ACTIVATION：注册待激活</p>
+ * @method string getCaSn() 获取<p>Ca证书序列号</p>
+ * @method void setCaSn(string $CaSn) 设置<p>Ca证书序列号</p>
+ * @method string getDeviceCertificateSn() 获取<p>设备证书序列号</p>
+ * @method void setDeviceCertificateSn(string $DeviceCertificateSn) 设置<p>设备证书序列号</p>
+ * @method string getDeviceCertificate() 获取<p>设备证书内容</p>
+ * @method void setDeviceCertificate(string $DeviceCertificate) 设置<p>设备证书内容</p>
+ * @method string getDeviceCertificateCn() 获取<p>设备证书common name</p>
+ * @method void setDeviceCertificateCn(string $DeviceCertificateCn) 设置<p>设备证书common name</p>
+ * @method string getFormat() 获取<p>证书格式，当前仅支持PEM格式</p>
+ * @method void setFormat(string $Format) 设置<p>证书格式，当前仅支持PEM格式</p>
+ * @method string getClientId() 获取<p>客户端id</p>
+ * @method void setClientId(string $ClientId) 设置<p>客户端id</p>
+ * @method string getCertificateSource() 获取<p>证书来源<br>API：手动注册<br>JITP：自动注册</p>
+ * @method void setCertificateSource(string $CertificateSource) 设置<p>证书来源<br>API：手动注册<br>JITP：自动注册</p>
+ * @method integer getNotBeforeTime() 获取<p>证书生效开始时间，毫秒级时间戳 。</p>
+ * @method void setNotBeforeTime(integer $NotBeforeTime) 设置<p>证书生效开始时间，毫秒级时间戳 。</p>
+ * @method string getOrganizationalUnit() 获取<p>组织单位</p>
+ * @method void setOrganizationalUnit(string $OrganizationalUnit) 设置<p>组织单位</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeDeviceCertificateResponse extends AbstractModel
 {
     /**
-     * @var integer 创建时间，毫秒级时间戳 。
+     * @var integer <p>创建时间，毫秒级时间戳 。</p>
      */
     public $CreatedTime;
 
     /**
-     * @var integer 上次更新时间，毫秒级时间戳 。
+     * @var integer <p>上次更新时间，毫秒级时间戳 。</p>
      */
     public $UpdateTime;
 
     /**
-     * @var integer 证书失效日期，毫秒级时间戳 。
+     * @var integer <p>证书失效日期，毫秒级时间戳 。</p>
      */
     public $NotAfterTime;
 
     /**
-     * @var integer 上次激活时间，毫秒级时间戳 。
+     * @var integer <p>上次激活时间，毫秒级时间戳 。</p>
      */
     public $LastActivationTime;
 
     /**
-     * @var integer 上次取消激活时间，毫秒级时间戳 。
+     * @var integer <p>上次取消激活时间，毫秒级时间戳 。</p>
      */
     public $LastInactivationTime;
 
     /**
-     * @var string 设备证书的状态
-    ACTIVE：激活 
-    INACTIVE：未激活
-    REVOKED：吊销
-    PENDING_ACTIVATION：注册待激活
+     * @var string <p>设备证书的状态<br>    ACTIVE：激活<br>    INACTIVE：未激活<br>    REVOKED：吊销<br>    PENDING_ACTIVATION：注册待激活</p>
      */
     public $Status;
 
     /**
-     * @var string Ca证书序列号
+     * @var string <p>Ca证书序列号</p>
      */
     public $CaSn;
 
     /**
-     * @var string 设备证书序列号
+     * @var string <p>设备证书序列号</p>
      */
     public $DeviceCertificateSn;
 
     /**
-     * @var string 设备证书内容
+     * @var string <p>设备证书内容</p>
      */
     public $DeviceCertificate;
 
     /**
-     * @var string 设备证书common name
+     * @var string <p>设备证书common name</p>
      */
     public $DeviceCertificateCn;
 
     /**
-     * @var string 证书格式，当前仅支持PEM格式
+     * @var string <p>证书格式，当前仅支持PEM格式</p>
      */
     public $Format;
 
     /**
-     * @var string 客户端id
+     * @var string <p>客户端id</p>
      */
     public $ClientId;
 
     /**
-     * @var string 证书来源    
-API：手动注册   
-JITP：自动注册
+     * @var string <p>证书来源<br>API：手动注册<br>JITP：自动注册</p>
      */
     public $CertificateSource;
 
     /**
-     * @var integer 证书生效开始时间，毫秒级时间戳 。
+     * @var integer <p>证书生效开始时间，毫秒级时间戳 。</p>
      */
     public $NotBeforeTime;
 
     /**
-     * @var string 组织单位
+     * @var string <p>组织单位</p>
      */
     public $OrganizationalUnit;
 
@@ -154,27 +136,21 @@ JITP：自动注册
     public $RequestId;
 
     /**
-     * @param integer $CreatedTime 创建时间，毫秒级时间戳 。
-     * @param integer $UpdateTime 上次更新时间，毫秒级时间戳 。
-     * @param integer $NotAfterTime 证书失效日期，毫秒级时间戳 。
-     * @param integer $LastActivationTime 上次激活时间，毫秒级时间戳 。
-     * @param integer $LastInactivationTime 上次取消激活时间，毫秒级时间戳 。
-     * @param string $Status 设备证书的状态
-    ACTIVE：激活 
-    INACTIVE：未激活
-    REVOKED：吊销
-    PENDING_ACTIVATION：注册待激活
-     * @param string $CaSn Ca证书序列号
-     * @param string $DeviceCertificateSn 设备证书序列号
-     * @param string $DeviceCertificate 设备证书内容
-     * @param string $DeviceCertificateCn 设备证书common name
-     * @param string $Format 证书格式，当前仅支持PEM格式
-     * @param string $ClientId 客户端id
-     * @param string $CertificateSource 证书来源    
-API：手动注册   
-JITP：自动注册
-     * @param integer $NotBeforeTime 证书生效开始时间，毫秒级时间戳 。
-     * @param string $OrganizationalUnit 组织单位
+     * @param integer $CreatedTime <p>创建时间，毫秒级时间戳 。</p>
+     * @param integer $UpdateTime <p>上次更新时间，毫秒级时间戳 。</p>
+     * @param integer $NotAfterTime <p>证书失效日期，毫秒级时间戳 。</p>
+     * @param integer $LastActivationTime <p>上次激活时间，毫秒级时间戳 。</p>
+     * @param integer $LastInactivationTime <p>上次取消激活时间，毫秒级时间戳 。</p>
+     * @param string $Status <p>设备证书的状态<br>    ACTIVE：激活<br>    INACTIVE：未激活<br>    REVOKED：吊销<br>    PENDING_ACTIVATION：注册待激活</p>
+     * @param string $CaSn <p>Ca证书序列号</p>
+     * @param string $DeviceCertificateSn <p>设备证书序列号</p>
+     * @param string $DeviceCertificate <p>设备证书内容</p>
+     * @param string $DeviceCertificateCn <p>设备证书common name</p>
+     * @param string $Format <p>证书格式，当前仅支持PEM格式</p>
+     * @param string $ClientId <p>客户端id</p>
+     * @param string $CertificateSource <p>证书来源<br>API：手动注册<br>JITP：自动注册</p>
+     * @param integer $NotBeforeTime <p>证书生效开始时间，毫秒级时间戳 。</p>
+     * @param string $OrganizationalUnit <p>组织单位</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

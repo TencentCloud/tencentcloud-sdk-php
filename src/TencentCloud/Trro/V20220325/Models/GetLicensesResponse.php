@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetLicenses返回参数结构体
  *
- * @method array getLicenses() 获取license列表
- * @method void setLicenses(array $Licenses) 设置license列表
- * @method integer getTotalCount() 获取license列表项数量
- * @method void setTotalCount(integer $TotalCount) 设置license列表项数量
+ * @method array getLicenses() 获取<p>license列表</p>
+ * @method void setLicenses(array $Licenses) 设置<p>license列表</p>
+ * @method integer getTotalCount() 获取<p>license列表项数量</p>
+ * @method void setTotalCount(integer $TotalCount) 设置<p>license列表项数量</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class GetLicensesResponse extends AbstractModel
 {
     /**
-     * @var array license列表
+     * @var array <p>license列表</p>
      */
     public $Licenses;
 
     /**
-     * @var integer license列表项数量
+     * @var integer <p>license列表项数量</p>
      */
     public $TotalCount;
 
@@ -45,8 +45,8 @@ class GetLicensesResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param array $Licenses license列表
-     * @param integer $TotalCount license列表项数量
+     * @param array $Licenses <p>license列表</p>
+     * @param integer $TotalCount <p>license列表项数量</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

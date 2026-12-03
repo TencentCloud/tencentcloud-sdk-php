@@ -20,66 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * RegisterDeviceCertificate请求参数结构体
  *
- * @method string getInstanceId() 获取腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
- * @method void setInstanceId(string $InstanceId) 设置腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
- * @method string getDeviceCertificate() 获取设备证书内容，可参考 [使用 CA 证书生成服务端/客户端证书](https://cloud.tencent.com/document/product/1778/114817#aab79cc8-a148-412e-beb8-9c9e158eb944) 生成
- * @method void setDeviceCertificate(string $DeviceCertificate) 设置设备证书内容，可参考 [使用 CA 证书生成服务端/客户端证书](https://cloud.tencent.com/document/product/1778/114817#aab79cc8-a148-412e-beb8-9c9e158eb944) 生成
- * @method string getCaSn() 获取关联的CA证书SN
- * @method void setCaSn(string $CaSn) 设置关联的CA证书SN
- * @method string getClientId() 获取客户端ID，需要关联该证书的客户端ID。根据实际业务使用填写
- * @method void setClientId(string $ClientId) 设置客户端ID，需要关联该证书的客户端ID。根据实际业务使用填写
- * @method string getFormat() 获取证书格式，默认为PEM，当前仅支持PEM格式
- * @method void setFormat(string $Format) 设置证书格式，默认为PEM，当前仅支持PEM格式
- * @method string getStatus() 获取 客户端证书状态，默认激活状态（ACTIVE）
-ACTIVE：激活     
-INACTIVE：未激活     
- * @method void setStatus(string $Status) 设置 客户端证书状态，默认激活状态（ACTIVE）
-ACTIVE：激活     
-INACTIVE：未激活     
+ * @method string getInstanceId() 获取<p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
+ * @method string getDeviceCertificate() 获取<p>设备证书内容，可参考 <a href="https://cloud.tencent.com/document/product/1778/114817#aab79cc8-a148-412e-beb8-9c9e158eb944">使用 CA 证书生成服务端/客户端证书</a> 生成</p>
+ * @method void setDeviceCertificate(string $DeviceCertificate) 设置<p>设备证书内容，可参考 <a href="https://cloud.tencent.com/document/product/1778/114817#aab79cc8-a148-412e-beb8-9c9e158eb944">使用 CA 证书生成服务端/客户端证书</a> 生成</p>
+ * @method string getCaSn() 获取<p>关联的CA证书SN</p>
+ * @method void setCaSn(string $CaSn) 设置<p>关联的CA证书SN</p>
+ * @method string getClientId() 获取<p>客户端ID，需要关联该证书的客户端ID。根据实际业务使用填写</p>
+ * @method void setClientId(string $ClientId) 设置<p>客户端ID，需要关联该证书的客户端ID。根据实际业务使用填写</p>
+ * @method string getFormat() 获取<p>证书格式，默认为PEM，当前仅支持PEM格式</p>
+ * @method void setFormat(string $Format) 设置<p>证书格式，默认为PEM，当前仅支持PEM格式</p>
+ * @method string getStatus() 获取<p>客户端证书状态，默认激活状态（ACTIVE）<br>ACTIVE：激活<br>INACTIVE：未激活</p>
+ * @method void setStatus(string $Status) 设置<p>客户端证书状态，默认激活状态（ACTIVE）<br>ACTIVE：激活<br>INACTIVE：未激活</p>
  */
 class RegisterDeviceCertificateRequest extends AbstractModel
 {
     /**
-     * @var string 腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
+     * @var string <p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
      */
     public $InstanceId;
 
     /**
-     * @var string 设备证书内容，可参考 [使用 CA 证书生成服务端/客户端证书](https://cloud.tencent.com/document/product/1778/114817#aab79cc8-a148-412e-beb8-9c9e158eb944) 生成
+     * @var string <p>设备证书内容，可参考 <a href="https://cloud.tencent.com/document/product/1778/114817#aab79cc8-a148-412e-beb8-9c9e158eb944">使用 CA 证书生成服务端/客户端证书</a> 生成</p>
      */
     public $DeviceCertificate;
 
     /**
-     * @var string 关联的CA证书SN
+     * @var string <p>关联的CA证书SN</p>
      */
     public $CaSn;
 
     /**
-     * @var string 客户端ID，需要关联该证书的客户端ID。根据实际业务使用填写
+     * @var string <p>客户端ID，需要关联该证书的客户端ID。根据实际业务使用填写</p>
      */
     public $ClientId;
 
     /**
-     * @var string 证书格式，默认为PEM，当前仅支持PEM格式
+     * @var string <p>证书格式，默认为PEM，当前仅支持PEM格式</p>
      */
     public $Format;
 
     /**
-     * @var string  客户端证书状态，默认激活状态（ACTIVE）
-ACTIVE：激活     
-INACTIVE：未激活     
+     * @var string <p>客户端证书状态，默认激活状态（ACTIVE）<br>ACTIVE：激活<br>INACTIVE：未激活</p>
      */
     public $Status;
 
     /**
-     * @param string $InstanceId 腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
-     * @param string $DeviceCertificate 设备证书内容，可参考 [使用 CA 证书生成服务端/客户端证书](https://cloud.tencent.com/document/product/1778/114817#aab79cc8-a148-412e-beb8-9c9e158eb944) 生成
-     * @param string $CaSn 关联的CA证书SN
-     * @param string $ClientId 客户端ID，需要关联该证书的客户端ID。根据实际业务使用填写
-     * @param string $Format 证书格式，默认为PEM，当前仅支持PEM格式
-     * @param string $Status  客户端证书状态，默认激活状态（ACTIVE）
-ACTIVE：激活     
-INACTIVE：未激活     
+     * @param string $InstanceId <p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
+     * @param string $DeviceCertificate <p>设备证书内容，可参考 <a href="https://cloud.tencent.com/document/product/1778/114817#aab79cc8-a148-412e-beb8-9c9e158eb944">使用 CA 证书生成服务端/客户端证书</a> 生成</p>
+     * @param string $CaSn <p>关联的CA证书SN</p>
+     * @param string $ClientId <p>客户端ID，需要关联该证书的客户端ID。根据实际业务使用填写</p>
+     * @param string $Format <p>证书格式，默认为PEM，当前仅支持PEM格式</p>
+     * @param string $Status <p>客户端证书状态，默认激活状态（ACTIVE）<br>ACTIVE：激活<br>INACTIVE：未激活</p>
      */
     function __construct()
     {

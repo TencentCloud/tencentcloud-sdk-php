@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 最终 rerank 配置
  *
- * @method string getModelName() 获取<p>模型名称</p>
- * @method void setModelName(string $ModelName) 设置<p>模型名称</p>
+ * @method string getModelName() 获取模型名称
+ * @method void setModelName(string $ModelName) 设置模型名称
  */
 class FinalRerankConfig extends AbstractModel
 {
     /**
-     * @var string <p>模型名称</p>
+     * @var string 模型名称
      */
     public $ModelName;
 
     /**
-     * @param string $ModelName <p>模型名称</p>
+     * @param string $ModelName 模型名称
      */
     function __construct()
     {

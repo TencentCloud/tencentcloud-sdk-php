@@ -321,6 +321,7 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeCWPMachinesResponse DescribeCWPMachines(Models\DescribeCWPMachinesRequest $req) 主机列表
  * @method Models\DescribeCWPOrderListResponse DescribeCWPOrderList(Models\DescribeCWPOrderListRequest $req) 查询资源订单列表
  * @method Models\DescribeCWPScanIpInfoResponse DescribeCWPScanIpInfo(Models\DescribeCWPScanIpInfoRequest $req) 查询腾讯云扫描IP信息
+ * @method Models\DescribeCWPSummaryResponse DescribeCWPSummary(Models\DescribeCWPSummaryRequest $req) 主机数据概览
  * @method Models\DescribeCWPTaskDurationResponse DescribeCWPTaskDuration(Models\DescribeCWPTaskDurationRequest $req) 获取任务下发时长
  * @method Models\DescribeCallRecordResponse DescribeCallRecord(Models\DescribeCallRecordRequest $req) 获取调用记录列表
  * @method Models\DescribeCheckConnectivityHostListResponse DescribeCheckConnectivityHostList(Models\DescribeCheckConnectivityHostListRequest $req) 查询联通性检测主机列表

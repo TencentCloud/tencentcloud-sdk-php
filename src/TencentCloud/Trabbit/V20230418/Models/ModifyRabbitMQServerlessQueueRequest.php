@@ -20,66 +20,82 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyRabbitMQServerlessQueue请求参数结构体
  *
- * @method string getInstanceId() 获取实例Id
- * @method void setInstanceId(string $InstanceId) 设置实例Id
- * @method string getVirtualHost() 获取Vhost参数
- * @method void setVirtualHost(string $VirtualHost) 设置Vhost参数
- * @method string getQueueName() 获取队列名称
- * @method void setQueueName(string $QueueName) 设置队列名称
- * @method string getRemark() 获取新修改的备注
- * @method void setRemark(string $Remark) 设置新修改的备注
- * @method integer getMessageTTL() 获取MessageTTL参数单位ms,classic类型专用	
- * @method void setMessageTTL(integer $MessageTTL) 设置MessageTTL参数单位ms,classic类型专用	
- * @method string getDeadLetterExchange() 获取DeadLetterExchange参数。可将过期或被拒绝的消息投往指定的死信 exchange。
- * @method void setDeadLetterExchange(string $DeadLetterExchange) 设置DeadLetterExchange参数。可将过期或被拒绝的消息投往指定的死信 exchange。
- * @method string getDeadLetterRoutingKey() 获取DeadLetterRoutingKey参数。只能包含字母、数字、"."、"-"，"@"，"_"
- * @method void setDeadLetterRoutingKey(string $DeadLetterRoutingKey) 设置DeadLetterRoutingKey参数。只能包含字母、数字、"."、"-"，"@"，"_"
+ * @method string getInstanceId() 获取<p>实例Id</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>实例Id</p>
+ * @method string getVirtualHost() 获取<p>Vhost参数</p>
+ * @method void setVirtualHost(string $VirtualHost) 设置<p>Vhost参数</p>
+ * @method string getQueueName() 获取<p>队列名称</p>
+ * @method void setQueueName(string $QueueName) 设置<p>队列名称</p>
+ * @method string getRemark() 获取<p>新修改的备注</p>
+ * @method void setRemark(string $Remark) 设置<p>新修改的备注</p>
+ * @method integer getMessageTTL() 获取<p>MessageTTL参数单位ms,classic类型专用</p>
+ * @method void setMessageTTL(integer $MessageTTL) 设置<p>MessageTTL参数单位ms,classic类型专用</p>
+ * @method string getDeadLetterExchange() 获取<p>DeadLetterExchange参数。可将过期或被拒绝的消息投往指定的死信 exchange。</p>
+ * @method void setDeadLetterExchange(string $DeadLetterExchange) 设置<p>DeadLetterExchange参数。可将过期或被拒绝的消息投往指定的死信 exchange。</p>
+ * @method string getDeadLetterRoutingKey() 获取<p>DeadLetterRoutingKey参数。只能包含字母、数字、&quot;.&quot;、&quot;-&quot;，&quot;@&quot;，&quot;_&quot;</p>
+ * @method void setDeadLetterRoutingKey(string $DeadLetterRoutingKey) 设置<p>DeadLetterRoutingKey参数。只能包含字母、数字、&quot;.&quot;、&quot;-&quot;，&quot;@&quot;，&quot;_&quot;</p>
+ * @method integer getDeliveryLimit() 获取<p>投递次数</p><p>取值范围：[1, 16]</p><p>默认值：16</p>
+ * @method void setDeliveryLimit(integer $DeliveryLimit) 设置<p>投递次数</p><p>取值范围：[1, 16]</p><p>默认值：16</p>
+ * @method integer getConsumerTimeout() 获取<p>消费超时时间</p><p>取值范围：[30, 720]</p><p>单位：分</p>
+ * @method void setConsumerTimeout(integer $ConsumerTimeout) 设置<p>消费超时时间</p><p>取值范围：[30, 720]</p><p>单位：分</p>
  */
 class ModifyRabbitMQServerlessQueueRequest extends AbstractModel
 {
     /**
-     * @var string 实例Id
+     * @var string <p>实例Id</p>
      */
     public $InstanceId;
 
     /**
-     * @var string Vhost参数
+     * @var string <p>Vhost参数</p>
      */
     public $VirtualHost;
 
     /**
-     * @var string 队列名称
+     * @var string <p>队列名称</p>
      */
     public $QueueName;
 
     /**
-     * @var string 新修改的备注
+     * @var string <p>新修改的备注</p>
      */
     public $Remark;
 
     /**
-     * @var integer MessageTTL参数单位ms,classic类型专用	
+     * @var integer <p>MessageTTL参数单位ms,classic类型专用</p>
      */
     public $MessageTTL;
 
     /**
-     * @var string DeadLetterExchange参数。可将过期或被拒绝的消息投往指定的死信 exchange。
+     * @var string <p>DeadLetterExchange参数。可将过期或被拒绝的消息投往指定的死信 exchange。</p>
      */
     public $DeadLetterExchange;
 
     /**
-     * @var string DeadLetterRoutingKey参数。只能包含字母、数字、"."、"-"，"@"，"_"
+     * @var string <p>DeadLetterRoutingKey参数。只能包含字母、数字、&quot;.&quot;、&quot;-&quot;，&quot;@&quot;，&quot;_&quot;</p>
      */
     public $DeadLetterRoutingKey;
 
     /**
-     * @param string $InstanceId 实例Id
-     * @param string $VirtualHost Vhost参数
-     * @param string $QueueName 队列名称
-     * @param string $Remark 新修改的备注
-     * @param integer $MessageTTL MessageTTL参数单位ms,classic类型专用	
-     * @param string $DeadLetterExchange DeadLetterExchange参数。可将过期或被拒绝的消息投往指定的死信 exchange。
-     * @param string $DeadLetterRoutingKey DeadLetterRoutingKey参数。只能包含字母、数字、"."、"-"，"@"，"_"
+     * @var integer <p>投递次数</p><p>取值范围：[1, 16]</p><p>默认值：16</p>
+     */
+    public $DeliveryLimit;
+
+    /**
+     * @var integer <p>消费超时时间</p><p>取值范围：[30, 720]</p><p>单位：分</p>
+     */
+    public $ConsumerTimeout;
+
+    /**
+     * @param string $InstanceId <p>实例Id</p>
+     * @param string $VirtualHost <p>Vhost参数</p>
+     * @param string $QueueName <p>队列名称</p>
+     * @param string $Remark <p>新修改的备注</p>
+     * @param integer $MessageTTL <p>MessageTTL参数单位ms,classic类型专用</p>
+     * @param string $DeadLetterExchange <p>DeadLetterExchange参数。可将过期或被拒绝的消息投往指定的死信 exchange。</p>
+     * @param string $DeadLetterRoutingKey <p>DeadLetterRoutingKey参数。只能包含字母、数字、&quot;.&quot;、&quot;-&quot;，&quot;@&quot;，&quot;_&quot;</p>
+     * @param integer $DeliveryLimit <p>投递次数</p><p>取值范围：[1, 16]</p><p>默认值：16</p>
+     * @param integer $ConsumerTimeout <p>消费超时时间</p><p>取值范围：[30, 720]</p><p>单位：分</p>
      */
     function __construct()
     {
@@ -120,6 +136,14 @@ class ModifyRabbitMQServerlessQueueRequest extends AbstractModel
 
         if (array_key_exists("DeadLetterRoutingKey",$param) and $param["DeadLetterRoutingKey"] !== null) {
             $this->DeadLetterRoutingKey = $param["DeadLetterRoutingKey"];
+        }
+
+        if (array_key_exists("DeliveryLimit",$param) and $param["DeliveryLimit"] !== null) {
+            $this->DeliveryLimit = $param["DeliveryLimit"];
+        }
+
+        if (array_key_exists("ConsumerTimeout",$param) and $param["ConsumerTimeout"] !== null) {
+            $this->ConsumerTimeout = $param["ConsumerTimeout"];
         }
     }
 }

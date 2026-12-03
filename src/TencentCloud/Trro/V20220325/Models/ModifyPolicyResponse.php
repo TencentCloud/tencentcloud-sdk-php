@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyPolicy返回参数结构体
  *
- * @method array getFailedInsertIds() 获取添加关联失败的现场设备ID列表
- * @method void setFailedInsertIds(array $FailedInsertIds) 设置添加关联失败的现场设备ID列表
- * @method array getFailedDeleteIds() 获取解除关联失败的现场设备ID列表
- * @method void setFailedDeleteIds(array $FailedDeleteIds) 设置解除关联失败的现场设备ID列表
+ * @method array getFailedInsertIds() 获取<p>添加关联失败的现场设备ID列表</p>
+ * @method void setFailedInsertIds(array $FailedInsertIds) 设置<p>添加关联失败的现场设备ID列表</p>
+ * @method array getFailedDeleteIds() 获取<p>解除关联失败的现场设备ID列表</p>
+ * @method void setFailedDeleteIds(array $FailedDeleteIds) 设置<p>解除关联失败的现场设备ID列表</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class ModifyPolicyResponse extends AbstractModel
 {
     /**
-     * @var array 添加关联失败的现场设备ID列表
+     * @var array <p>添加关联失败的现场设备ID列表</p>
      */
     public $FailedInsertIds;
 
     /**
-     * @var array 解除关联失败的现场设备ID列表
+     * @var array <p>解除关联失败的现场设备ID列表</p>
      */
     public $FailedDeleteIds;
 
@@ -45,8 +45,8 @@ class ModifyPolicyResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param array $FailedInsertIds 添加关联失败的现场设备ID列表
-     * @param array $FailedDeleteIds 解除关联失败的现场设备ID列表
+     * @param array $FailedInsertIds <p>添加关联失败的现场设备ID列表</p>
+     * @param array $FailedDeleteIds <p>解除关联失败的现场设备ID列表</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

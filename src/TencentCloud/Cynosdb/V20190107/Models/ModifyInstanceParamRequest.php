@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyInstanceParam请求参数结构体
  *
- * @method string getClusterId() 获取集群ID
- * @method void setClusterId(string $ClusterId) 设置集群ID
- * @method array getInstanceIds() 获取实例ID
- * @method void setInstanceIds(array $InstanceIds) 设置实例ID
- * @method array getClusterParamList() 获取集群参数列表，例如 [{           "CurrentValue":"2",        "ParamName":"auto_increment_increment"}]
- * @method void setClusterParamList(array $ClusterParamList) 设置集群参数列表，例如 [{           "CurrentValue":"2",        "ParamName":"auto_increment_increment"}]
- * @method array getInstanceParamList() 获取实例参数列表，例如[{           "CurrentValue":"2",        "ParamName":"innodb_stats_transient_sample_pages"}]
- * @method void setInstanceParamList(array $InstanceParamList) 设置实例参数列表，例如[{           "CurrentValue":"2",        "ParamName":"innodb_stats_transient_sample_pages"}]
- * @method string getIsInMaintainPeriod() 获取yes：在运维时间窗内修改，no：立即执行（默认值）
- * @method void setIsInMaintainPeriod(string $IsInMaintainPeriod) 设置yes：在运维时间窗内修改，no：立即执行（默认值）
+ * @method string getClusterId() 获取<p>集群ID</p>
+ * @method void setClusterId(string $ClusterId) 设置<p>集群ID</p>
+ * @method array getInstanceIds() 获取<p>实例ID</p>
+ * @method void setInstanceIds(array $InstanceIds) 设置<p>实例ID</p>
+ * @method array getClusterParamList() 获取<p>集群参数列表，例如 [{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;auto_increment_increment&quot;}]</p>
+ * @method void setClusterParamList(array $ClusterParamList) 设置<p>集群参数列表，例如 [{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;auto_increment_increment&quot;}]</p>
+ * @method array getInstanceParamList() 获取<p>实例参数列表，例如[{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;innodb_stats_transient_sample_pages&quot;}]</p>
+ * @method void setInstanceParamList(array $InstanceParamList) 设置<p>实例参数列表，例如[{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;innodb_stats_transient_sample_pages&quot;}]</p>
+ * @method string getIsInMaintainPeriod() 获取<p>yes：在运维时间窗内修改，no：立即执行（默认值）</p>
+ * @method void setIsInMaintainPeriod(string $IsInMaintainPeriod) 设置<p>yes：在运维时间窗内修改，no：立即执行（默认值）</p>
  */
 class ModifyInstanceParamRequest extends AbstractModel
 {
     /**
-     * @var string 集群ID
+     * @var string <p>集群ID</p>
      */
     public $ClusterId;
 
     /**
-     * @var array 实例ID
+     * @var array <p>实例ID</p>
      */
     public $InstanceIds;
 
     /**
-     * @var array 集群参数列表，例如 [{           "CurrentValue":"2",        "ParamName":"auto_increment_increment"}]
+     * @var array <p>集群参数列表，例如 [{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;auto_increment_increment&quot;}]</p>
      */
     public $ClusterParamList;
 
     /**
-     * @var array 实例参数列表，例如[{           "CurrentValue":"2",        "ParamName":"innodb_stats_transient_sample_pages"}]
+     * @var array <p>实例参数列表，例如[{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;innodb_stats_transient_sample_pages&quot;}]</p>
      */
     public $InstanceParamList;
 
     /**
-     * @var string yes：在运维时间窗内修改，no：立即执行（默认值）
+     * @var string <p>yes：在运维时间窗内修改，no：立即执行（默认值）</p>
      */
     public $IsInMaintainPeriod;
 
     /**
-     * @param string $ClusterId 集群ID
-     * @param array $InstanceIds 实例ID
-     * @param array $ClusterParamList 集群参数列表，例如 [{           "CurrentValue":"2",        "ParamName":"auto_increment_increment"}]
-     * @param array $InstanceParamList 实例参数列表，例如[{           "CurrentValue":"2",        "ParamName":"innodb_stats_transient_sample_pages"}]
-     * @param string $IsInMaintainPeriod yes：在运维时间窗内修改，no：立即执行（默认值）
+     * @param string $ClusterId <p>集群ID</p>
+     * @param array $InstanceIds <p>实例ID</p>
+     * @param array $ClusterParamList <p>集群参数列表，例如 [{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;auto_increment_increment&quot;}]</p>
+     * @param array $InstanceParamList <p>实例参数列表，例如[{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;innodb_stats_transient_sample_pages&quot;}]</p>
+     * @param string $IsInMaintainPeriod <p>yes：在运维时间窗内修改，no：立即执行（默认值）</p>
      */
     function __construct()
     {

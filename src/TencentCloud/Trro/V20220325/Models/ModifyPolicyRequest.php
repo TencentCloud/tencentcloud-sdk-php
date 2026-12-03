@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyPolicy请求参数结构体
  *
- * @method string getProjectId() 获取修改权限配置的项目ID
- * @method void setProjectId(string $ProjectId) 设置修改权限配置的项目ID
- * @method string getRemoteDeviceId() 获取修改权限配置的远端设备ID
- * @method void setRemoteDeviceId(string $RemoteDeviceId) 设置修改权限配置的远端设备ID
- * @method array getFieldDeviceIds() 获取权限修改涉及的现场设备ID数组
- * @method void setFieldDeviceIds(array $FieldDeviceIds) 设置权限修改涉及的现场设备ID数组
- * @method string getPolicyMode() 获取修改的目标权限模式，black为黑名单，white为白名单
- * @method void setPolicyMode(string $PolicyMode) 设置修改的目标权限模式，black为黑名单，white为白名单
- * @method string getModifyMode() 获取修改模式，add为新增（添加现场设备I关联），remove为删除（解除现场设备关联），set为设置（更新现场设备关联）
- * @method void setModifyMode(string $ModifyMode) 设置修改模式，add为新增（添加现场设备I关联），remove为删除（解除现场设备关联），set为设置（更新现场设备关联）
+ * @method string getProjectId() 获取<p>修改权限配置的项目ID</p>
+ * @method void setProjectId(string $ProjectId) 设置<p>修改权限配置的项目ID</p>
+ * @method string getRemoteDeviceId() 获取<p>修改权限配置的远端设备ID</p>
+ * @method void setRemoteDeviceId(string $RemoteDeviceId) 设置<p>修改权限配置的远端设备ID</p>
+ * @method array getFieldDeviceIds() 获取<p>权限修改涉及的现场设备ID数组</p>
+ * @method void setFieldDeviceIds(array $FieldDeviceIds) 设置<p>权限修改涉及的现场设备ID数组</p>
+ * @method string getPolicyMode() 获取<p>修改的目标权限模式，black为黑名单，white为白名单</p>
+ * @method void setPolicyMode(string $PolicyMode) 设置<p>修改的目标权限模式，black为黑名单，white为白名单</p>
+ * @method string getModifyMode() 获取<p>修改模式</p><p>枚举值：</p><ul><li>add： 新增（添加现场设备关联）</li><li>remove： 删除（解除现场设备关联）</li><li>set： 更新（更新现场设备关联）</li></ul>
+ * @method void setModifyMode(string $ModifyMode) 设置<p>修改模式</p><p>枚举值：</p><ul><li>add： 新增（添加现场设备关联）</li><li>remove： 删除（解除现场设备关联）</li><li>set： 更新（更新现场设备关联）</li></ul>
  */
 class ModifyPolicyRequest extends AbstractModel
 {
     /**
-     * @var string 修改权限配置的项目ID
+     * @var string <p>修改权限配置的项目ID</p>
      */
     public $ProjectId;
 
     /**
-     * @var string 修改权限配置的远端设备ID
+     * @var string <p>修改权限配置的远端设备ID</p>
      */
     public $RemoteDeviceId;
 
     /**
-     * @var array 权限修改涉及的现场设备ID数组
+     * @var array <p>权限修改涉及的现场设备ID数组</p>
      */
     public $FieldDeviceIds;
 
     /**
-     * @var string 修改的目标权限模式，black为黑名单，white为白名单
+     * @var string <p>修改的目标权限模式，black为黑名单，white为白名单</p>
      */
     public $PolicyMode;
 
     /**
-     * @var string 修改模式，add为新增（添加现场设备I关联），remove为删除（解除现场设备关联），set为设置（更新现场设备关联）
+     * @var string <p>修改模式</p><p>枚举值：</p><ul><li>add： 新增（添加现场设备关联）</li><li>remove： 删除（解除现场设备关联）</li><li>set： 更新（更新现场设备关联）</li></ul>
      */
     public $ModifyMode;
 
     /**
-     * @param string $ProjectId 修改权限配置的项目ID
-     * @param string $RemoteDeviceId 修改权限配置的远端设备ID
-     * @param array $FieldDeviceIds 权限修改涉及的现场设备ID数组
-     * @param string $PolicyMode 修改的目标权限模式，black为黑名单，white为白名单
-     * @param string $ModifyMode 修改模式，add为新增（添加现场设备I关联），remove为删除（解除现场设备关联），set为设置（更新现场设备关联）
+     * @param string $ProjectId <p>修改权限配置的项目ID</p>
+     * @param string $RemoteDeviceId <p>修改权限配置的远端设备ID</p>
+     * @param array $FieldDeviceIds <p>权限修改涉及的现场设备ID数组</p>
+     * @param string $PolicyMode <p>修改的目标权限模式，black为黑名单，white为白名单</p>
+     * @param string $ModifyMode <p>修改模式</p><p>枚举值：</p><ul><li>add： 新增（添加现场设备关联）</li><li>remove： 删除（解除现场设备关联）</li><li>set： 更新（更新现场设备关联）</li></ul>
      */
     function __construct()
     {

@@ -42,12 +42,18 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCanFeedback(boolean $CanFeedback) 设置<p>是否可以反馈</p>
  * @method boolean getCanRate() 获取<p>是否可以点赞点踩</p>
  * @method void setCanRate(boolean $CanRate) 设置<p>是否可以点赞点踩</p>
+ * @method array getCommandExecutionInfo() 获取<p>命令执行信息</p>
+ * @method void setCommandExecutionInfo(array $CommandExecutionInfo) 设置<p>命令执行信息</p>
  * @method string getEndTime() 获取<p>消息处理开始时间戳（毫秒）</p>
  * @method void setEndTime(string $EndTime) 设置<p>消息处理开始时间戳（毫秒）</p>
  * @method boolean getHasRead() 获取<p>是否已读</p>
  * @method void setHasRead(boolean $HasRead) 设置<p>是否已读</p>
  * @method boolean getIsModelGenerated() 获取<p>是否大模型生成</p>
  * @method void setIsModelGenerated(boolean $IsModelGenerated) 设置<p>是否大模型生成</p>
+ * @method boolean getIsSubAgent() 获取<p>是否是子 Agent 的消息</p>
+ * @method void setIsSubAgent(boolean $IsSubAgent) 设置<p>是否是子 Agent 的消息</p>
+ * @method boolean getIsTeammate() 获取<p>是否是 Agent Team 模式下的 teammate 成员</p>
+ * @method void setIsTeammate(boolean $IsTeammate) 设置<p>是否是 Agent Team 模式下的 teammate 成员</p>
  * @method array getReasonList() 获取<p>用户反馈标签列表</p>
  * @method void setReasonList(array $ReasonList) 设置<p>用户反馈标签列表</p>
  * @method integer getReplyMethod() 获取<p>回复方式</p>
@@ -56,16 +62,14 @@ use TencentCloud\Common\AbstractModel;
  * @method void setScore(integer $Score) 设置<p>用户打分</p>
  * @method string getSubAgentRunId() 获取<p>子 Agent 运行 Id</p>
  * @method void setSubAgentRunId(string $SubAgentRunId) 设置<p>子 Agent 运行 Id</p>
- * @method boolean getIsSubAgent() 获取<p>是否是子 Agent 的消息</p>
- * @method void setIsSubAgent(boolean $IsSubAgent) 设置<p>是否是子 Agent 的消息</p>
  * @method string getSubAgentThreadId() 获取<p>子 Agent 线程 ID</p>
  * @method void setSubAgentThreadId(string $SubAgentThreadId) 设置<p>子 Agent 线程 ID</p>
- * @method boolean getIsTeammate() 获取<p>是否是 Agent Team 模式下的 teammate 成员</p>
- * @method void setIsTeammate(boolean $IsTeammate) 设置<p>是否是 Agent Team 模式下的 teammate 成员</p>
  * @method string getTeammateName() 获取<p>Agent Team 模式下的 teammate 名称</p>
  * @method void setTeammateName(string $TeammateName) 设置<p>Agent Team 模式下的 teammate 名称</p>
  * @method string getWorkflowNodeName() 获取<p>工作流节点名称</p>
  * @method void setWorkflowNodeName(string $WorkflowNodeName) 设置<p>工作流节点名称</p>
+ * @method string getToolDescription() 获取<p>工具描述</p>
+ * @method void setToolDescription(string $ToolDescription) 设置<p>工具描述</p>
  */
 class ConversationMessageExtraInfo extends AbstractModel
 {
@@ -125,6 +129,11 @@ class ConversationMessageExtraInfo extends AbstractModel
     public $CanRate;
 
     /**
+     * @var array <p>命令执行信息</p>
+     */
+    public $CommandExecutionInfo;
+
+    /**
      * @var string <p>消息处理开始时间戳（毫秒）</p>
      */
     public $EndTime;
@@ -138,6 +147,16 @@ class ConversationMessageExtraInfo extends AbstractModel
      * @var boolean <p>是否大模型生成</p>
      */
     public $IsModelGenerated;
+
+    /**
+     * @var boolean <p>是否是子 Agent 的消息</p>
+     */
+    public $IsSubAgent;
+
+    /**
+     * @var boolean <p>是否是 Agent Team 模式下的 teammate 成员</p>
+     */
+    public $IsTeammate;
 
     /**
      * @var array <p>用户反馈标签列表</p>
@@ -160,19 +179,9 @@ class ConversationMessageExtraInfo extends AbstractModel
     public $SubAgentRunId;
 
     /**
-     * @var boolean <p>是否是子 Agent 的消息</p>
-     */
-    public $IsSubAgent;
-
-    /**
      * @var string <p>子 Agent 线程 ID</p>
      */
     public $SubAgentThreadId;
-
-    /**
-     * @var boolean <p>是否是 Agent Team 模式下的 teammate 成员</p>
-     */
-    public $IsTeammate;
 
     /**
      * @var string <p>Agent Team 模式下的 teammate 名称</p>
@@ -183,6 +192,11 @@ class ConversationMessageExtraInfo extends AbstractModel
      * @var string <p>工作流节点名称</p>
      */
     public $WorkflowNodeName;
+
+    /**
+     * @var string <p>工具描述</p>
+     */
+    public $ToolDescription;
 
     /**
      * @param string $AgentIcon <p>智能体图标</p>
@@ -196,18 +210,20 @@ class ConversationMessageExtraInfo extends AbstractModel
      * @param string $TraceId <p>Trace ID</p>
      * @param boolean $CanFeedback <p>是否可以反馈</p>
      * @param boolean $CanRate <p>是否可以点赞点踩</p>
+     * @param array $CommandExecutionInfo <p>命令执行信息</p>
      * @param string $EndTime <p>消息处理开始时间戳（毫秒）</p>
      * @param boolean $HasRead <p>是否已读</p>
      * @param boolean $IsModelGenerated <p>是否大模型生成</p>
+     * @param boolean $IsSubAgent <p>是否是子 Agent 的消息</p>
+     * @param boolean $IsTeammate <p>是否是 Agent Team 模式下的 teammate 成员</p>
      * @param array $ReasonList <p>用户反馈标签列表</p>
      * @param integer $ReplyMethod <p>回复方式</p>
      * @param integer $Score <p>用户打分</p>
      * @param string $SubAgentRunId <p>子 Agent 运行 Id</p>
-     * @param boolean $IsSubAgent <p>是否是子 Agent 的消息</p>
      * @param string $SubAgentThreadId <p>子 Agent 线程 ID</p>
-     * @param boolean $IsTeammate <p>是否是 Agent Team 模式下的 teammate 成员</p>
      * @param string $TeammateName <p>Agent Team 模式下的 teammate 名称</p>
      * @param string $WorkflowNodeName <p>工作流节点名称</p>
+     * @param string $ToolDescription <p>工具描述</p>
      */
     function __construct()
     {
@@ -266,6 +282,15 @@ class ConversationMessageExtraInfo extends AbstractModel
             $this->CanRate = $param["CanRate"];
         }
 
+        if (array_key_exists("CommandExecutionInfo",$param) and $param["CommandExecutionInfo"] !== null) {
+            $this->CommandExecutionInfo = [];
+            foreach ($param["CommandExecutionInfo"] as $key => $value){
+                $obj = new CommandExecutionInfo();
+                $obj->deserialize($value);
+                array_push($this->CommandExecutionInfo, $obj);
+            }
+        }
+
         if (array_key_exists("EndTime",$param) and $param["EndTime"] !== null) {
             $this->EndTime = $param["EndTime"];
         }
@@ -276,6 +301,14 @@ class ConversationMessageExtraInfo extends AbstractModel
 
         if (array_key_exists("IsModelGenerated",$param) and $param["IsModelGenerated"] !== null) {
             $this->IsModelGenerated = $param["IsModelGenerated"];
+        }
+
+        if (array_key_exists("IsSubAgent",$param) and $param["IsSubAgent"] !== null) {
+            $this->IsSubAgent = $param["IsSubAgent"];
+        }
+
+        if (array_key_exists("IsTeammate",$param) and $param["IsTeammate"] !== null) {
+            $this->IsTeammate = $param["IsTeammate"];
         }
 
         if (array_key_exists("ReasonList",$param) and $param["ReasonList"] !== null) {
@@ -294,16 +327,8 @@ class ConversationMessageExtraInfo extends AbstractModel
             $this->SubAgentRunId = $param["SubAgentRunId"];
         }
 
-        if (array_key_exists("IsSubAgent",$param) and $param["IsSubAgent"] !== null) {
-            $this->IsSubAgent = $param["IsSubAgent"];
-        }
-
         if (array_key_exists("SubAgentThreadId",$param) and $param["SubAgentThreadId"] !== null) {
             $this->SubAgentThreadId = $param["SubAgentThreadId"];
-        }
-
-        if (array_key_exists("IsTeammate",$param) and $param["IsTeammate"] !== null) {
-            $this->IsTeammate = $param["IsTeammate"];
         }
 
         if (array_key_exists("TeammateName",$param) and $param["TeammateName"] !== null) {
@@ -312,6 +337,10 @@ class ConversationMessageExtraInfo extends AbstractModel
 
         if (array_key_exists("WorkflowNodeName",$param) and $param["WorkflowNodeName"] !== null) {
             $this->WorkflowNodeName = $param["WorkflowNodeName"];
+        }
+
+        if (array_key_exists("ToolDescription",$param) and $param["ToolDescription"] !== null) {
+            $this->ToolDescription = $param["ToolDescription"];
         }
     }
 }

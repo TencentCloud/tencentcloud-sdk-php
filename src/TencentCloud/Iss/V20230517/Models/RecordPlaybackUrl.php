@@ -20,18 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 云录像回放url
  *
- * @method string getHls() 获取hls回放url
- * @method void setHls(string $Hls) 设置hls回放url
+ * @method string getHls() 获取<p>hls回放url</p>
+ * @method void setHls(string $Hls) 设置<p>hls回放url</p>
+ * @method string getFlv() 获取<p>flv播放地址</p>
+ * @method void setFlv(string $Flv) 设置<p>flv播放地址</p>
  */
 class RecordPlaybackUrl extends AbstractModel
 {
     /**
-     * @var string hls回放url
+     * @var string <p>hls回放url</p>
      */
     public $Hls;
 
     /**
-     * @param string $Hls hls回放url
+     * @var string <p>flv播放地址</p>
+     */
+    public $Flv;
+
+    /**
+     * @param string $Hls <p>hls回放url</p>
+     * @param string $Flv <p>flv播放地址</p>
      */
     function __construct()
     {
@@ -48,6 +56,10 @@ class RecordPlaybackUrl extends AbstractModel
         }
         if (array_key_exists("Hls",$param) and $param["Hls"] !== null) {
             $this->Hls = $param["Hls"];
+        }
+
+        if (array_key_exists("Flv",$param) and $param["Flv"] !== null) {
+            $this->Flv = $param["Flv"];
         }
     }
 }

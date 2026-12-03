@@ -68,10 +68,30 @@ use TencentCloud\Common\AbstractModel;
  * @method void setIsAdaptiveBitRate(integer $IsAdaptiveBitRate) 设置<p>是否创建自适应码率，默认值 0。<br>0：否。<br>1：是。</p>
  * @method array getAdaptiveChildren() 获取<p>自适应码率，子转码模板信息，当 IsAdaptiveBitRate 为 1 时有效。</p>
  * @method void setAdaptiveChildren(array $AdaptiveChildren) 设置<p>自适应码率，子转码模板信息，当 IsAdaptiveBitRate 为 1 时有效。</p>
+ * @method string getHlsContainerFormat() 获取<p>HLS 分片类型。<br>可选值：ts、fmp4、空字符串。<br>注：编码方式为 H.265 时生效；非 H.265 时可将该字段设置为空字符串。</p>
+ * @method void setHlsContainerFormat(string $HlsContainerFormat) 设置<p>HLS 分片类型。<br>可选值：ts、fmp4、空字符串。<br>注：编码方式为 H.265 时生效；非 H.265 时可将该字段设置为空字符串。</p>
+ * @method string getHlsMp4VideoCodecTag() 获取<p>编码标签。<br>可选值：hvc1、hev1、空字符串。<br>注：HLS 分片类型选择 fmp4 时生效；非 fmp4 时可将该字段设置为空字符串。</p>
+ * @method void setHlsMp4VideoCodecTag(string $HlsMp4VideoCodecTag) 设置<p>编码标签。<br>可选值：hvc1、hev1、空字符串。<br>注：HLS 分片类型选择 fmp4 时生效；非 fmp4 时可将该字段设置为空字符串。</p>
+ * @method integer getOpenFaceBlur() 获取<p>人脸模糊功能。<br>0 或不传：关闭。<br>1：开启。</p>
+ * @method void setOpenFaceBlur(integer $OpenFaceBlur) 设置<p>人脸模糊功能。<br>0 或不传：关闭。<br>1：开启。</p>
+ * @method float getLoudness() 获取<p>响度。</p>
+ * @method void setLoudness(float $Loudness) 设置<p>响度。</p>
+ * @method integer getSubtitleTemplateId() 获取<p>直播字幕模板 Id 。</p>
+ * @method void setSubtitleTemplateId(integer $SubtitleTemplateId) 设置<p>直播字幕模板 Id 。</p>
  * @method integer getAudienceDrivenTranscode() 获取<p>是否智能降码，1 表示智能降码。如果设置了智能降码，AiTransCode  = 1、Height = 0、VideoBitrate = 0、AdaptBitratePercent、AudienceThreshold 必须传递。</p>
  * @method void setAudienceDrivenTranscode(integer $AudienceDrivenTranscode) 设置<p>是否智能降码，1 表示智能降码。如果设置了智能降码，AiTransCode  = 1、Height = 0、VideoBitrate = 0、AdaptBitratePercent、AudienceThreshold 必须传递。</p>
  * @method integer getAudienceThreshold() 获取<p>智能降码人数阈值，当 AudienceDrivenTranscode = 1 时需要传递。</p><p>取值范围：[100, 1000000]</p>
  * @method void setAudienceThreshold(integer $AudienceThreshold) 设置<p>智能降码人数阈值，当 AudienceDrivenTranscode = 1 时需要传递。</p><p>取值范围：[100, 1000000]</p>
+ * @method integer getAudioSampleRate() 获取<p>音频采样率，控制音频采样频率</p><p>单位：Hz</p><p>仅支持枚举值 44100、48000，0表示不配置该项</p>
+ * @method void setAudioSampleRate(integer $AudioSampleRate) 设置<p>音频采样率，控制音频采样频率</p><p>单位：Hz</p><p>仅支持枚举值 44100、48000，0表示不配置该项</p>
+ * @method integer getAudioChannels() 获取<p>音频声道数</p><p>单位：路</p><p>1=单声道，2=双声道</p>
+ * @method void setAudioChannels(integer $AudioChannels) 设置<p>音频声道数</p><p>单位：路</p><p>1=单声道，2=双声道</p>
+ * @method integer getPassthroughSEI() 获取<p>是否透传 SEI 信息    </p><p>0=否，1=是</p>
+ * @method void setPassthroughSEI(integer $PassthroughSEI) 设置<p>是否透传 SEI 信息    </p><p>0=否，1=是</p>
+ * @method integer getIdleStopTime() 获取<p>无人观看时停止时长阈值</p><p>单位：秒</p><p>取之范围为15 ~ 86400，0表示不配置该项；只支持普通转码跟极速高清模版  自适应码率模版不支持转码停止时长。</p>
+ * @method void setIdleStopTime(integer $IdleStopTime) 设置<p>无人观看时停止时长阈值</p><p>单位：秒</p><p>取之范围为15 ~ 86400，0表示不配置该项；只支持普通转码跟极速高清模版  自适应码率模版不支持转码停止时长。</p>
+ * @method integer getMaxVideoBitrate() 获取<p>视频码率上限</p><p>取值范围：[101, 2000]</p><p>单位：kbps</p>
+ * @method void setMaxVideoBitrate(integer $MaxVideoBitrate) 设置<p>视频码率上限</p><p>取值范围：[101, 2000]</p><p>单位：kbps</p>
  */
 class CreateLiveTranscodeTemplateRequest extends AbstractModel
 {
@@ -196,6 +216,31 @@ class CreateLiveTranscodeTemplateRequest extends AbstractModel
     public $AdaptiveChildren;
 
     /**
+     * @var string <p>HLS 分片类型。<br>可选值：ts、fmp4、空字符串。<br>注：编码方式为 H.265 时生效；非 H.265 时可将该字段设置为空字符串。</p>
+     */
+    public $HlsContainerFormat;
+
+    /**
+     * @var string <p>编码标签。<br>可选值：hvc1、hev1、空字符串。<br>注：HLS 分片类型选择 fmp4 时生效；非 fmp4 时可将该字段设置为空字符串。</p>
+     */
+    public $HlsMp4VideoCodecTag;
+
+    /**
+     * @var integer <p>人脸模糊功能。<br>0 或不传：关闭。<br>1：开启。</p>
+     */
+    public $OpenFaceBlur;
+
+    /**
+     * @var float <p>响度。</p>
+     */
+    public $Loudness;
+
+    /**
+     * @var integer <p>直播字幕模板 Id 。</p>
+     */
+    public $SubtitleTemplateId;
+
+    /**
      * @var integer <p>是否智能降码，1 表示智能降码。如果设置了智能降码，AiTransCode  = 1、Height = 0、VideoBitrate = 0、AdaptBitratePercent、AudienceThreshold 必须传递。</p>
      */
     public $AudienceDrivenTranscode;
@@ -204,6 +249,31 @@ class CreateLiveTranscodeTemplateRequest extends AbstractModel
      * @var integer <p>智能降码人数阈值，当 AudienceDrivenTranscode = 1 时需要传递。</p><p>取值范围：[100, 1000000]</p>
      */
     public $AudienceThreshold;
+
+    /**
+     * @var integer <p>音频采样率，控制音频采样频率</p><p>单位：Hz</p><p>仅支持枚举值 44100、48000，0表示不配置该项</p>
+     */
+    public $AudioSampleRate;
+
+    /**
+     * @var integer <p>音频声道数</p><p>单位：路</p><p>1=单声道，2=双声道</p>
+     */
+    public $AudioChannels;
+
+    /**
+     * @var integer <p>是否透传 SEI 信息    </p><p>0=否，1=是</p>
+     */
+    public $PassthroughSEI;
+
+    /**
+     * @var integer <p>无人观看时停止时长阈值</p><p>单位：秒</p><p>取之范围为15 ~ 86400，0表示不配置该项；只支持普通转码跟极速高清模版  自适应码率模版不支持转码停止时长。</p>
+     */
+    public $IdleStopTime;
+
+    /**
+     * @var integer <p>视频码率上限</p><p>取值范围：[101, 2000]</p><p>单位：kbps</p>
+     */
+    public $MaxVideoBitrate;
 
     /**
      * @param string $TemplateName <p>模板名称，例： 900p 仅支持字母和数字的组合。<br>长度限制：<br>  标准转码：1-10个字符<br>  极速高清转码：3-10个字符</p>
@@ -230,8 +300,18 @@ class CreateLiveTranscodeTemplateRequest extends AbstractModel
      * @param string $DRMTracks <p>DRM 加密项，可选值：AUDIO、SD、HD、UHD1、UHD2，后四个为一组，同组中的内容只能选一个。<br>不传递或者为空字符串，清空之前的DRM配置。</p>
      * @param integer $IsAdaptiveBitRate <p>是否创建自适应码率，默认值 0。<br>0：否。<br>1：是。</p>
      * @param array $AdaptiveChildren <p>自适应码率，子转码模板信息，当 IsAdaptiveBitRate 为 1 时有效。</p>
+     * @param string $HlsContainerFormat <p>HLS 分片类型。<br>可选值：ts、fmp4、空字符串。<br>注：编码方式为 H.265 时生效；非 H.265 时可将该字段设置为空字符串。</p>
+     * @param string $HlsMp4VideoCodecTag <p>编码标签。<br>可选值：hvc1、hev1、空字符串。<br>注：HLS 分片类型选择 fmp4 时生效；非 fmp4 时可将该字段设置为空字符串。</p>
+     * @param integer $OpenFaceBlur <p>人脸模糊功能。<br>0 或不传：关闭。<br>1：开启。</p>
+     * @param float $Loudness <p>响度。</p>
+     * @param integer $SubtitleTemplateId <p>直播字幕模板 Id 。</p>
      * @param integer $AudienceDrivenTranscode <p>是否智能降码，1 表示智能降码。如果设置了智能降码，AiTransCode  = 1、Height = 0、VideoBitrate = 0、AdaptBitratePercent、AudienceThreshold 必须传递。</p>
      * @param integer $AudienceThreshold <p>智能降码人数阈值，当 AudienceDrivenTranscode = 1 时需要传递。</p><p>取值范围：[100, 1000000]</p>
+     * @param integer $AudioSampleRate <p>音频采样率，控制音频采样频率</p><p>单位：Hz</p><p>仅支持枚举值 44100、48000，0表示不配置该项</p>
+     * @param integer $AudioChannels <p>音频声道数</p><p>单位：路</p><p>1=单声道，2=双声道</p>
+     * @param integer $PassthroughSEI <p>是否透传 SEI 信息    </p><p>0=否，1=是</p>
+     * @param integer $IdleStopTime <p>无人观看时停止时长阈值</p><p>单位：秒</p><p>取之范围为15 ~ 86400，0表示不配置该项；只支持普通转码跟极速高清模版  自适应码率模版不支持转码停止时长。</p>
+     * @param integer $MaxVideoBitrate <p>视频码率上限</p><p>取值范围：[101, 2000]</p><p>单位：kbps</p>
      */
     function __construct()
     {
@@ -347,12 +427,52 @@ class CreateLiveTranscodeTemplateRequest extends AbstractModel
             }
         }
 
+        if (array_key_exists("HlsContainerFormat",$param) and $param["HlsContainerFormat"] !== null) {
+            $this->HlsContainerFormat = $param["HlsContainerFormat"];
+        }
+
+        if (array_key_exists("HlsMp4VideoCodecTag",$param) and $param["HlsMp4VideoCodecTag"] !== null) {
+            $this->HlsMp4VideoCodecTag = $param["HlsMp4VideoCodecTag"];
+        }
+
+        if (array_key_exists("OpenFaceBlur",$param) and $param["OpenFaceBlur"] !== null) {
+            $this->OpenFaceBlur = $param["OpenFaceBlur"];
+        }
+
+        if (array_key_exists("Loudness",$param) and $param["Loudness"] !== null) {
+            $this->Loudness = $param["Loudness"];
+        }
+
+        if (array_key_exists("SubtitleTemplateId",$param) and $param["SubtitleTemplateId"] !== null) {
+            $this->SubtitleTemplateId = $param["SubtitleTemplateId"];
+        }
+
         if (array_key_exists("AudienceDrivenTranscode",$param) and $param["AudienceDrivenTranscode"] !== null) {
             $this->AudienceDrivenTranscode = $param["AudienceDrivenTranscode"];
         }
 
         if (array_key_exists("AudienceThreshold",$param) and $param["AudienceThreshold"] !== null) {
             $this->AudienceThreshold = $param["AudienceThreshold"];
+        }
+
+        if (array_key_exists("AudioSampleRate",$param) and $param["AudioSampleRate"] !== null) {
+            $this->AudioSampleRate = $param["AudioSampleRate"];
+        }
+
+        if (array_key_exists("AudioChannels",$param) and $param["AudioChannels"] !== null) {
+            $this->AudioChannels = $param["AudioChannels"];
+        }
+
+        if (array_key_exists("PassthroughSEI",$param) and $param["PassthroughSEI"] !== null) {
+            $this->PassthroughSEI = $param["PassthroughSEI"];
+        }
+
+        if (array_key_exists("IdleStopTime",$param) and $param["IdleStopTime"] !== null) {
+            $this->IdleStopTime = $param["IdleStopTime"];
+        }
+
+        if (array_key_exists("MaxVideoBitrate",$param) and $param["MaxVideoBitrate"] !== null) {
+            $this->MaxVideoBitrate = $param["MaxVideoBitrate"];
         }
     }
 }

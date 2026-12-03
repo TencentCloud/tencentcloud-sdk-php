@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeProjectList请求参数结构体
  *
- * @method integer getPageSize() 获取每页返回的最大项目数量，不填默认为10
- * @method void setPageSize(integer $PageSize) 设置每页返回的最大项目数量，不填默认为10
- * @method integer getPageNumber() 获取当前页码，不填默认为1（首页）
- * @method void setPageNumber(integer $PageNumber) 设置当前页码，不填默认为1（首页）
+ * @method integer getPageSize() 获取<p>每页返回的最大项目数量，不填默认为10</p>
+ * @method void setPageSize(integer $PageSize) 设置<p>每页返回的最大项目数量，不填默认为10</p>
+ * @method integer getPageNumber() 获取<p>当前页码，不填默认为1（首页）</p>
+ * @method void setPageNumber(integer $PageNumber) 设置<p>当前页码，不填默认为1（首页）</p>
  */
 class DescribeProjectListRequest extends AbstractModel
 {
     /**
-     * @var integer 每页返回的最大项目数量，不填默认为10
+     * @var integer <p>每页返回的最大项目数量，不填默认为10</p>
      */
     public $PageSize;
 
     /**
-     * @var integer 当前页码，不填默认为1（首页）
+     * @var integer <p>当前页码，不填默认为1（首页）</p>
      */
     public $PageNumber;
 
     /**
-     * @param integer $PageSize 每页返回的最大项目数量，不填默认为10
-     * @param integer $PageNumber 当前页码，不填默认为1（首页）
+     * @param integer $PageSize <p>每页返回的最大项目数量，不填默认为10</p>
+     * @param integer $PageNumber <p>当前页码，不填默认为1（首页）</p>
      */
     function __construct()
     {

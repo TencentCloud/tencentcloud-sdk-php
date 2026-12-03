@@ -20,90 +20,82 @@ use TencentCloud\Common\AbstractModel;
 /**
  * RollBackCluster请求参数结构体
  *
- * @method string getClusterId() 获取集群ID
- * @method void setClusterId(string $ClusterId) 设置集群ID
- * @method string getRollbackStrategy() 获取回档策略 timeRollback-按时间点回档 snapRollback-按备份文件回档
- * @method void setRollbackStrategy(string $RollbackStrategy) 设置回档策略 timeRollback-按时间点回档 snapRollback-按备份文件回档
- * @method integer getRollbackId() 获取备份文件ID。
-回档策略为按备份文件回档时必填。
- * @method void setRollbackId(integer $RollbackId) 设置备份文件ID。
-回档策略为按备份文件回档时必填。
- * @method string getExpectTime() 获取期望回档时间。
-回档策略为timeRollback按时间点回档时必填。
- * @method void setExpectTime(string $ExpectTime) 设置期望回档时间。
-回档策略为timeRollback按时间点回档时必填。
- * @method integer getExpectTimeThresh() 获取期望阈值（已废弃）
- * @method void setExpectTimeThresh(integer $ExpectTimeThresh) 设置期望阈值（已废弃）
- * @method array getRollbackDatabases() 获取回档数据库列表
- * @method void setRollbackDatabases(array $RollbackDatabases) 设置回档数据库列表
- * @method array getRollbackTables() 获取回档数据库表列表
- * @method void setRollbackTables(array $RollbackTables) 设置回档数据库表列表
- * @method string getRollbackMode() 获取按时间点回档模式，full: 普通; db: 快速; table: 极速  （默认是普通）
- * @method void setRollbackMode(string $RollbackMode) 设置按时间点回档模式，full: 普通; db: 快速; table: 极速  （默认是普通）
- * @method string getVaultId() 获取保险箱id
- * @method void setVaultId(string $VaultId) 设置保险箱id
+ * @method string getClusterId() 获取<p>集群ID</p>
+ * @method void setClusterId(string $ClusterId) 设置<p>集群ID</p>
+ * @method string getRollbackStrategy() 获取<p>回档策略 timeRollback-按时间点回档 snapRollback-按备份文件回档</p>
+ * @method void setRollbackStrategy(string $RollbackStrategy) 设置<p>回档策略 timeRollback-按时间点回档 snapRollback-按备份文件回档</p>
+ * @method integer getRollbackId() 获取<p>备份文件ID。<br>回档策略为按备份文件回档时必填。</p>
+ * @method void setRollbackId(integer $RollbackId) 设置<p>备份文件ID。<br>回档策略为按备份文件回档时必填。</p>
+ * @method string getExpectTime() 获取<p>期望回档时间。<br>回档策略为timeRollback按时间点回档时必填。</p>
+ * @method void setExpectTime(string $ExpectTime) 设置<p>期望回档时间。<br>回档策略为timeRollback按时间点回档时必填。</p>
+ * @method integer getExpectTimeThresh() 获取<p>期望阈值（已废弃）</p>
+ * @method void setExpectTimeThresh(integer $ExpectTimeThresh) 设置<p>期望阈值（已废弃）</p>
+ * @method array getRollbackDatabases() 获取<p>回档数据库列表</p>
+ * @method void setRollbackDatabases(array $RollbackDatabases) 设置<p>回档数据库列表</p>
+ * @method array getRollbackTables() 获取<p>回档数据库表列表</p>
+ * @method void setRollbackTables(array $RollbackTables) 设置<p>回档数据库表列表</p>
+ * @method string getRollbackMode() 获取<p>按时间点回档模式，full: 普通; db: 快速; table: 极速  （默认是普通）</p>
+ * @method void setRollbackMode(string $RollbackMode) 设置<p>按时间点回档模式，full: 普通; db: 快速; table: 极速  （默认是普通）</p>
+ * @method string getVaultId() 获取<p>保险箱id</p>
+ * @method void setVaultId(string $VaultId) 设置<p>保险箱id</p>
  */
 class RollBackClusterRequest extends AbstractModel
 {
     /**
-     * @var string 集群ID
+     * @var string <p>集群ID</p>
      */
     public $ClusterId;
 
     /**
-     * @var string 回档策略 timeRollback-按时间点回档 snapRollback-按备份文件回档
+     * @var string <p>回档策略 timeRollback-按时间点回档 snapRollback-按备份文件回档</p>
      */
     public $RollbackStrategy;
 
     /**
-     * @var integer 备份文件ID。
-回档策略为按备份文件回档时必填。
+     * @var integer <p>备份文件ID。<br>回档策略为按备份文件回档时必填。</p>
      */
     public $RollbackId;
 
     /**
-     * @var string 期望回档时间。
-回档策略为timeRollback按时间点回档时必填。
+     * @var string <p>期望回档时间。<br>回档策略为timeRollback按时间点回档时必填。</p>
      */
     public $ExpectTime;
 
     /**
-     * @var integer 期望阈值（已废弃）
+     * @var integer <p>期望阈值（已废弃）</p>
      */
     public $ExpectTimeThresh;
 
     /**
-     * @var array 回档数据库列表
+     * @var array <p>回档数据库列表</p>
      */
     public $RollbackDatabases;
 
     /**
-     * @var array 回档数据库表列表
+     * @var array <p>回档数据库表列表</p>
      */
     public $RollbackTables;
 
     /**
-     * @var string 按时间点回档模式，full: 普通; db: 快速; table: 极速  （默认是普通）
+     * @var string <p>按时间点回档模式，full: 普通; db: 快速; table: 极速  （默认是普通）</p>
      */
     public $RollbackMode;
 
     /**
-     * @var string 保险箱id
+     * @var string <p>保险箱id</p>
      */
     public $VaultId;
 
     /**
-     * @param string $ClusterId 集群ID
-     * @param string $RollbackStrategy 回档策略 timeRollback-按时间点回档 snapRollback-按备份文件回档
-     * @param integer $RollbackId 备份文件ID。
-回档策略为按备份文件回档时必填。
-     * @param string $ExpectTime 期望回档时间。
-回档策略为timeRollback按时间点回档时必填。
-     * @param integer $ExpectTimeThresh 期望阈值（已废弃）
-     * @param array $RollbackDatabases 回档数据库列表
-     * @param array $RollbackTables 回档数据库表列表
-     * @param string $RollbackMode 按时间点回档模式，full: 普通; db: 快速; table: 极速  （默认是普通）
-     * @param string $VaultId 保险箱id
+     * @param string $ClusterId <p>集群ID</p>
+     * @param string $RollbackStrategy <p>回档策略 timeRollback-按时间点回档 snapRollback-按备份文件回档</p>
+     * @param integer $RollbackId <p>备份文件ID。<br>回档策略为按备份文件回档时必填。</p>
+     * @param string $ExpectTime <p>期望回档时间。<br>回档策略为timeRollback按时间点回档时必填。</p>
+     * @param integer $ExpectTimeThresh <p>期望阈值（已废弃）</p>
+     * @param array $RollbackDatabases <p>回档数据库列表</p>
+     * @param array $RollbackTables <p>回档数据库表列表</p>
+     * @param string $RollbackMode <p>按时间点回档模式，full: 普通; db: 快速; table: 极速  （默认是普通）</p>
+     * @param string $VaultId <p>保险箱id</p>
      */
     function __construct()
     {

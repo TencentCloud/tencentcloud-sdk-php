@@ -532,6 +532,7 @@ LimitTypes取值范围：
  * @method Models\DescribeVpnGatewayCcnRoutesResponse DescribeVpnGatewayCcnRoutes(Models\DescribeVpnGatewayCcnRoutesRequest $req) 本接口（DescribeVpnGatewayCcnRoutes）用于查询VPN网关云联网路由。
  * @method Models\DescribeVpnGatewayRoutesResponse DescribeVpnGatewayRoutes(Models\DescribeVpnGatewayRoutesRequest $req) 本接口（DescribeVpnGatewayRoutes）用于查询VPN网关路由。
  * @method Models\DescribeVpnGatewaySslClientsResponse DescribeVpnGatewaySslClients(Models\DescribeVpnGatewaySslClientsRequest $req) 本接口（DescribeVpnGatewaySslClients）用于查询SSL-VPN-CLIENT 列表。
+ * @method Models\DescribeVpnGatewaySslServerLogsResponse DescribeVpnGatewaySslServerLogs(Models\DescribeVpnGatewaySslServerLogsRequest $req) 本接口（DescribeVpnGatewaySslServerLogs）用于查询SSL-VPN-SERVER日志。
  * @method Models\DescribeVpnGatewaySslServersResponse DescribeVpnGatewaySslServers(Models\DescribeVpnGatewaySslServersRequest $req) 本接口（DescribeVpnGatewaySslServers）用于查询SSL-VPN SERVER 列表信息。
  * @method Models\DescribeVpnGatewaysResponse DescribeVpnGateways(Models\DescribeVpnGatewaysRequest $req) 本接口（DescribeVpnGateways）用于查询VPN网关列表。
  * @method Models\DetachCcnInstancesResponse DetachCcnInstances(Models\DetachCcnInstancesRequest $req) 本接口（DetachCcnInstances）用于从云联网实例中解关联指定的网络实例。<br />

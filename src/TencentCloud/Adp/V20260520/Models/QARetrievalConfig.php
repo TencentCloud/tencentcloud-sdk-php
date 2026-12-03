@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * QA 检索配置
  *
- * @method float getConfidence() 获取<p>置信度阈值</p>
- * @method void setConfidence(float $Confidence) 设置<p>置信度阈值</p>
- * @method boolean getEnabled() 获取<p>是否启用</p>
- * @method void setEnabled(boolean $Enabled) 设置<p>是否启用</p>
- * @method integer getTopN() 获取<p>返回前 N 条</p>
- * @method void setTopN(integer $TopN) 设置<p>返回前 N 条</p>
+ * @method float getConfidence() 获取置信度阈值
+ * @method void setConfidence(float $Confidence) 设置置信度阈值
+ * @method boolean getEnabled() 获取是否启用
+ * @method void setEnabled(boolean $Enabled) 设置是否启用
+ * @method integer getTopN() 获取返回前 N 条
+ * @method void setTopN(integer $TopN) 设置返回前 N 条
  */
 class QARetrievalConfig extends AbstractModel
 {
     /**
-     * @var float <p>置信度阈值</p>
+     * @var float 置信度阈值
      */
     public $Confidence;
 
     /**
-     * @var boolean <p>是否启用</p>
+     * @var boolean 是否启用
      */
     public $Enabled;
 
     /**
-     * @var integer <p>返回前 N 条</p>
+     * @var integer 返回前 N 条
      */
     public $TopN;
 
     /**
-     * @param float $Confidence <p>置信度阈值</p>
-     * @param boolean $Enabled <p>是否启用</p>
-     * @param integer $TopN <p>返回前 N 条</p>
+     * @param float $Confidence 置信度阈值
+     * @param boolean $Enabled 是否启用
+     * @param integer $TopN 返回前 N 条
      */
     function __construct()
     {

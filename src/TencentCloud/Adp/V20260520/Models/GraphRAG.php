@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GraphRAG 配置
  *
- * @method boolean getEnabled() 获取<p>是否启用</p>
- * @method void setEnabled(boolean $Enabled) 设置<p>是否启用</p>
+ * @method boolean getEnabled() 获取是否启用
+ * @method void setEnabled(boolean $Enabled) 设置是否启用
  */
 class GraphRAG extends AbstractModel
 {
     /**
-     * @var boolean <p>是否启用</p>
+     * @var boolean 是否启用
      */
     public $Enabled;
 
     /**
-     * @param boolean $Enabled <p>是否启用</p>
+     * @param boolean $Enabled 是否启用
      */
     function __construct()
     {

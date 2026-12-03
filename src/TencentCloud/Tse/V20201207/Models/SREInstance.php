@@ -106,6 +106,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setMaxCapacityLimitEnabled(boolean $MaxCapacityLimitEnabled) 设置<p>禁止限流</p>
  * @method array getMaintenanceWindow() 获取<p>维护窗口</p>
  * @method void setMaintenanceWindow(array $MaintenanceWindow) 设置<p>维护窗口</p>
+ * @method array getTagInfos() 获取<p>标签信息</p>
+ * @method void setTagInfos(array $TagInfos) 设置<p>标签信息</p>
  */
 class SREInstance extends AbstractModel
 {
@@ -325,6 +327,11 @@ class SREInstance extends AbstractModel
     public $MaintenanceWindow;
 
     /**
+     * @var array <p>标签信息</p>
+     */
+    public $TagInfos;
+
+    /**
      * @param string $InstanceId <p>实例ID</p>
      * @param string $Name <p>名称</p>
      * @param string $Edition <p>版本号</p>
@@ -368,6 +375,7 @@ class SREInstance extends AbstractModel
      * @param boolean $MutationEnabled <p>是否禁止变更</p>
      * @param boolean $MaxCapacityLimitEnabled <p>禁止限流</p>
      * @param array $MaintenanceWindow <p>维护窗口</p>
+     * @param array $TagInfos <p>标签信息</p>
      */
     function __construct()
     {
@@ -587,6 +595,15 @@ class SREInstance extends AbstractModel
                 $obj = new MaintenanceWindow();
                 $obj->deserialize($value);
                 array_push($this->MaintenanceWindow, $obj);
+            }
+        }
+
+        if (array_key_exists("TagInfos",$param) and $param["TagInfos"] !== null) {
+            $this->TagInfos = [];
+            foreach ($param["TagInfos"] as $key => $value){
+                $obj = new InstanceTagInfo();
+                $obj->deserialize($value);
+                array_push($this->TagInfos, $obj);
             }
         }
     }

@@ -40,6 +40,10 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setFile(ConversationFileInfo $File) 设置<p>文件信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method ConversationMcpApp getMcpApp() 获取<p>MCP-APP调用信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setMcpApp(ConversationMcpApp $McpApp) 设置<p>MCP-APP调用信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
  * @method array getOptionCardList() 获取<p>选项卡列表</p>
  * @method void setOptionCardList(array $OptionCardList) 设置<p>选项卡列表</p>
  * @method array getOptionCards() 获取<p>选项卡列表</p>
@@ -80,9 +84,9 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setWorkflowInput(string $WorkflowInput) 设置<p>工作流输入参数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method ConversationMcpApp getMcpApp() 获取<p>MCP-APP调用信息</p>
+ * @method ConversationSecureInput getSecureInput() 获取<p>安全输入组件</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setMcpApp(ConversationMcpApp $McpApp) 设置<p>MCP-APP调用信息</p>
+ * @method void setSecureInput(ConversationSecureInput $SecureInput) 设置<p>安全输入组件</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class ConversationContent extends AbstractModel
@@ -124,6 +128,12 @@ class ConversationContent extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $File;
+
+    /**
+     * @var ConversationMcpApp <p>MCP-APP调用信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $McpApp;
 
     /**
      * @var array <p>选项卡列表</p>
@@ -202,10 +212,10 @@ class ConversationContent extends AbstractModel
     public $WorkflowInput;
 
     /**
-     * @var ConversationMcpApp <p>MCP-APP调用信息</p>
+     * @var ConversationSecureInput <p>安全输入组件</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
-    public $McpApp;
+    public $SecureInput;
 
     /**
      * @param string $Text <p>文本内容</p>
@@ -217,6 +227,8 @@ class ConversationContent extends AbstractModel
      * @param string $EnterpriseCharts <p>企业表单</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param ConversationFileInfo $File <p>文件信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param ConversationMcpApp $McpApp <p>MCP-APP调用信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param array $OptionCardList <p>选项卡列表</p>
      * @param array $OptionCards <p>选项卡列表</p>
@@ -238,7 +250,7 @@ class ConversationContent extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $WorkflowInput <p>工作流输入参数</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param ConversationMcpApp $McpApp <p>MCP-APP调用信息</p>
+     * @param ConversationSecureInput $SecureInput <p>安全输入组件</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -281,6 +293,11 @@ class ConversationContent extends AbstractModel
         if (array_key_exists("File",$param) and $param["File"] !== null) {
             $this->File = new ConversationFileInfo();
             $this->File->deserialize($param["File"]);
+        }
+
+        if (array_key_exists("McpApp",$param) and $param["McpApp"] !== null) {
+            $this->McpApp = new ConversationMcpApp();
+            $this->McpApp->deserialize($param["McpApp"]);
         }
 
         if (array_key_exists("OptionCardList",$param) and $param["OptionCardList"] !== null) {
@@ -372,9 +389,9 @@ class ConversationContent extends AbstractModel
             $this->WorkflowInput = $param["WorkflowInput"];
         }
 
-        if (array_key_exists("McpApp",$param) and $param["McpApp"] !== null) {
-            $this->McpApp = new ConversationMcpApp();
-            $this->McpApp->deserialize($param["McpApp"]);
+        if (array_key_exists("SecureInput",$param) and $param["SecureInput"] !== null) {
+            $this->SecureInput = new ConversationSecureInput();
+            $this->SecureInput->deserialize($param["SecureInput"]);
         }
     }
 }

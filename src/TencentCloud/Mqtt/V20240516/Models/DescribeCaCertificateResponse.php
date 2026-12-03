@@ -20,101 +20,92 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeCaCertificate返回参数结构体
  *
- * @method integer getCreatedTime() 获取创建时间，毫秒级时间戳 。
- * @method void setCreatedTime(integer $CreatedTime) 设置创建时间，毫秒级时间戳 。
- * @method integer getUpdateTime() 获取上次更新时间，毫秒级时间戳 。
- * @method void setUpdateTime(integer $UpdateTime) 设置上次更新时间，毫秒级时间戳 。
- * @method integer getNotAfterTime() 获取失效日期，毫秒级时间戳 。
- * @method void setNotAfterTime(integer $NotAfterTime) 设置失效日期，毫秒级时间戳 。
- * @method integer getLastActivationTime() 获取上次激活时间，毫秒级时间戳 。
- * @method void setLastActivationTime(integer $LastActivationTime) 设置上次激活时间，毫秒级时间戳 。
- * @method integer getLastInactivationTime() 获取上次吊销时间，毫秒级时间戳 。
- * @method void setLastInactivationTime(integer $LastInactivationTime) 设置上次吊销时间，毫秒级时间戳 。
- * @method string getStatus() 获取CA证书状态
- ACTIVE：激活
-INACTIVE：未激活
-
- * @method void setStatus(string $Status) 设置CA证书状态
- ACTIVE：激活
-INACTIVE：未激活
-
- * @method string getCaSn() 获取证书序列号
- * @method void setCaSn(string $CaSn) 设置证书序列号
- * @method string getCaCn() 获取证书的CN（Common Name），证书中用于标识主体的名称，通常是域名或组织名称
- * @method void setCaCn(string $CaCn) 设置证书的CN（Common Name），证书中用于标识主体的名称，通常是域名或组织名称
- * @method string getCaCertificate() 获取证书内容
- * @method void setCaCertificate(string $CaCertificate) 设置证书内容
- * @method string getFormat() 获取证书格式，当仅支持PEM格式
- * @method void setFormat(string $Format) 设置证书格式，当仅支持PEM格式
- * @method string getCaIssuerCn() 获取Ca证书颁发者CN
- * @method void setCaIssuerCn(string $CaIssuerCn) 设置Ca证书颁发者CN
- * @method integer getNotBeforeTime() 获取生效开始时间，毫秒级时间戳 。
- * @method void setNotBeforeTime(integer $NotBeforeTime) 设置生效开始时间，毫秒级时间戳 。
+ * @method integer getCreatedTime() 获取<p>创建时间，毫秒级时间戳 。</p>
+ * @method void setCreatedTime(integer $CreatedTime) 设置<p>创建时间，毫秒级时间戳 。</p>
+ * @method integer getUpdateTime() 获取<p>上次更新时间，毫秒级时间戳 。</p>
+ * @method void setUpdateTime(integer $UpdateTime) 设置<p>上次更新时间，毫秒级时间戳 。</p>
+ * @method integer getNotAfterTime() 获取<p>失效日期，毫秒级时间戳 。</p>
+ * @method void setNotAfterTime(integer $NotAfterTime) 设置<p>失效日期，毫秒级时间戳 。</p>
+ * @method integer getLastActivationTime() 获取<p>上次激活时间，毫秒级时间戳 。</p>
+ * @method void setLastActivationTime(integer $LastActivationTime) 设置<p>上次激活时间，毫秒级时间戳 。</p>
+ * @method integer getLastInactivationTime() 获取<p>上次吊销时间，毫秒级时间戳 。</p>
+ * @method void setLastInactivationTime(integer $LastInactivationTime) 设置<p>上次吊销时间，毫秒级时间戳 。</p>
+ * @method string getStatus() 获取<p>CA证书状态<br> ACTIVE：激活<br>INACTIVE：未激活</p>
+ * @method void setStatus(string $Status) 设置<p>CA证书状态<br> ACTIVE：激活<br>INACTIVE：未激活</p>
+ * @method string getCaSn() 获取<p>CA证书ID号</p>
+ * @method void setCaSn(string $CaSn) 设置<p>CA证书ID号</p>
+ * @method string getCaCn() 获取<p>证书的CN（Common Name），证书中用于标识主体的名称，通常是域名或组织名称</p>
+ * @method void setCaCn(string $CaCn) 设置<p>证书的CN（Common Name），证书中用于标识主体的名称，通常是域名或组织名称</p>
+ * @method string getCaCertificate() 获取<p>证书内容</p>
+ * @method void setCaCertificate(string $CaCertificate) 设置<p>证书内容</p>
+ * @method string getFormat() 获取<p>证书格式，当仅支持PEM格式</p>
+ * @method void setFormat(string $Format) 设置<p>证书格式，当仅支持PEM格式</p>
+ * @method string getCaIssuerCn() 获取<p>Ca证书颁发者CN</p>
+ * @method void setCaIssuerCn(string $CaIssuerCn) 设置<p>Ca证书颁发者CN</p>
+ * @method integer getNotBeforeTime() 获取<p>生效开始时间，毫秒级时间戳 。</p>
+ * @method void setNotBeforeTime(integer $NotBeforeTime) 设置<p>生效开始时间，毫秒级时间戳 。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeCaCertificateResponse extends AbstractModel
 {
     /**
-     * @var integer 创建时间，毫秒级时间戳 。
+     * @var integer <p>创建时间，毫秒级时间戳 。</p>
      */
     public $CreatedTime;
 
     /**
-     * @var integer 上次更新时间，毫秒级时间戳 。
+     * @var integer <p>上次更新时间，毫秒级时间戳 。</p>
      */
     public $UpdateTime;
 
     /**
-     * @var integer 失效日期，毫秒级时间戳 。
+     * @var integer <p>失效日期，毫秒级时间戳 。</p>
      */
     public $NotAfterTime;
 
     /**
-     * @var integer 上次激活时间，毫秒级时间戳 。
+     * @var integer <p>上次激活时间，毫秒级时间戳 。</p>
      */
     public $LastActivationTime;
 
     /**
-     * @var integer 上次吊销时间，毫秒级时间戳 。
+     * @var integer <p>上次吊销时间，毫秒级时间戳 。</p>
      */
     public $LastInactivationTime;
 
     /**
-     * @var string CA证书状态
- ACTIVE：激活
-INACTIVE：未激活
-
+     * @var string <p>CA证书状态<br> ACTIVE：激活<br>INACTIVE：未激活</p>
      */
     public $Status;
 
     /**
-     * @var string 证书序列号
+     * @var string <p>CA证书ID号</p>
      */
     public $CaSn;
 
     /**
-     * @var string 证书的CN（Common Name），证书中用于标识主体的名称，通常是域名或组织名称
+     * @var string <p>证书的CN（Common Name），证书中用于标识主体的名称，通常是域名或组织名称</p>
      */
     public $CaCn;
 
     /**
-     * @var string 证书内容
+     * @var string <p>证书内容</p>
      */
     public $CaCertificate;
 
     /**
-     * @var string 证书格式，当仅支持PEM格式
+     * @var string <p>证书格式，当仅支持PEM格式</p>
      */
     public $Format;
 
     /**
-     * @var string Ca证书颁发者CN
+     * @var string <p>Ca证书颁发者CN</p>
      */
     public $CaIssuerCn;
 
     /**
-     * @var integer 生效开始时间，毫秒级时间戳 。
+     * @var integer <p>生效开始时间，毫秒级时间戳 。</p>
      */
     public $NotBeforeTime;
 
@@ -124,21 +115,18 @@ INACTIVE：未激活
     public $RequestId;
 
     /**
-     * @param integer $CreatedTime 创建时间，毫秒级时间戳 。
-     * @param integer $UpdateTime 上次更新时间，毫秒级时间戳 。
-     * @param integer $NotAfterTime 失效日期，毫秒级时间戳 。
-     * @param integer $LastActivationTime 上次激活时间，毫秒级时间戳 。
-     * @param integer $LastInactivationTime 上次吊销时间，毫秒级时间戳 。
-     * @param string $Status CA证书状态
- ACTIVE：激活
-INACTIVE：未激活
-
-     * @param string $CaSn 证书序列号
-     * @param string $CaCn 证书的CN（Common Name），证书中用于标识主体的名称，通常是域名或组织名称
-     * @param string $CaCertificate 证书内容
-     * @param string $Format 证书格式，当仅支持PEM格式
-     * @param string $CaIssuerCn Ca证书颁发者CN
-     * @param integer $NotBeforeTime 生效开始时间，毫秒级时间戳 。
+     * @param integer $CreatedTime <p>创建时间，毫秒级时间戳 。</p>
+     * @param integer $UpdateTime <p>上次更新时间，毫秒级时间戳 。</p>
+     * @param integer $NotAfterTime <p>失效日期，毫秒级时间戳 。</p>
+     * @param integer $LastActivationTime <p>上次激活时间，毫秒级时间戳 。</p>
+     * @param integer $LastInactivationTime <p>上次吊销时间，毫秒级时间戳 。</p>
+     * @param string $Status <p>CA证书状态<br> ACTIVE：激活<br>INACTIVE：未激活</p>
+     * @param string $CaSn <p>CA证书ID号</p>
+     * @param string $CaCn <p>证书的CN（Common Name），证书中用于标识主体的名称，通常是域名或组织名称</p>
+     * @param string $CaCertificate <p>证书内容</p>
+     * @param string $Format <p>证书格式，当仅支持PEM格式</p>
+     * @param string $CaIssuerCn <p>Ca证书颁发者CN</p>
+     * @param integer $NotBeforeTime <p>生效开始时间，毫秒级时间戳 。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

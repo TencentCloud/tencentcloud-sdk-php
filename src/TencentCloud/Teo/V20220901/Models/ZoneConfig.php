@@ -112,6 +112,10 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setStandardDebug(StandardDebugParameters $StandardDebug) 设置<p>标准 Debug 配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method URLNormalizationParameters getURLNormalization() 获取<p>URL 规范化配置。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setURLNormalization(URLNormalizationParameters $URLNormalization) 设置<p>URL 规范化配置。</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class ZoneConfig extends AbstractModel
 {
@@ -254,6 +258,12 @@ class ZoneConfig extends AbstractModel
     public $StandardDebug;
 
     /**
+     * @var URLNormalizationParameters <p>URL 规范化配置。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $URLNormalization;
+
+    /**
      * @param SmartRoutingParameters $SmartRouting <p>智能加速配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param CacheConfigParameters $Cache <p>缓存过期时间配置。</p>
@@ -299,6 +309,8 @@ class ZoneConfig extends AbstractModel
      * @param AccelerateMainlandParameters $AccelerateMainland <p>中国大陆加速优化配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param StandardDebugParameters $StandardDebug <p>标准 Debug 配置。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param URLNormalizationParameters $URLNormalization <p>URL 规范化配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -427,6 +439,11 @@ class ZoneConfig extends AbstractModel
         if (array_key_exists("StandardDebug",$param) and $param["StandardDebug"] !== null) {
             $this->StandardDebug = new StandardDebugParameters();
             $this->StandardDebug->deserialize($param["StandardDebug"]);
+        }
+
+        if (array_key_exists("URLNormalization",$param) and $param["URLNormalization"] !== null) {
+            $this->URLNormalization = new URLNormalizationParameters();
+            $this->URLNormalization->deserialize($param["URLNormalization"]);
         }
     }
 }

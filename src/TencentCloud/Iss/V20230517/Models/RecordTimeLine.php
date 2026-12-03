@@ -20,34 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 云录像时间片段
  *
- * @method integer getBegin() 获取时间片段开始时间，UTC秒数，例如：1662114146
- * @method void setBegin(integer $Begin) 设置时间片段开始时间，UTC秒数，例如：1662114146
- * @method integer getEnd() 获取时间片段结束时间，UTC秒数，例如：1662114146
- * @method void setEnd(integer $End) 设置时间片段结束时间，UTC秒数，例如：1662114146
- * @method string getHlsUrl() 获取对应时间片段的播放url
- * @method void setHlsUrl(string $HlsUrl) 设置对应时间片段的播放url
+ * @method integer getBegin() 获取<p>时间片段开始时间，UTC秒数，例如：1662114146</p>
+ * @method void setBegin(integer $Begin) 设置<p>时间片段开始时间，UTC秒数，例如：1662114146</p>
+ * @method integer getEnd() 获取<p>时间片段结束时间，UTC秒数，例如：1662114146</p>
+ * @method void setEnd(integer $End) 设置<p>时间片段结束时间，UTC秒数，例如：1662114146</p>
+ * @method string getHlsUrl() 获取<p>对应时间片段的hls播放url</p>
+ * @method void setHlsUrl(string $HlsUrl) 设置<p>对应时间片段的hls播放url</p>
+ * @method string getFlvUrl() 获取<p>对应时间片段的flv播放url</p>
+ * @method void setFlvUrl(string $FlvUrl) 设置<p>对应时间片段的flv播放url</p>
  */
 class RecordTimeLine extends AbstractModel
 {
     /**
-     * @var integer 时间片段开始时间，UTC秒数，例如：1662114146
+     * @var integer <p>时间片段开始时间，UTC秒数，例如：1662114146</p>
      */
     public $Begin;
 
     /**
-     * @var integer 时间片段结束时间，UTC秒数，例如：1662114146
+     * @var integer <p>时间片段结束时间，UTC秒数，例如：1662114146</p>
      */
     public $End;
 
     /**
-     * @var string 对应时间片段的播放url
+     * @var string <p>对应时间片段的hls播放url</p>
      */
     public $HlsUrl;
 
     /**
-     * @param integer $Begin 时间片段开始时间，UTC秒数，例如：1662114146
-     * @param integer $End 时间片段结束时间，UTC秒数，例如：1662114146
-     * @param string $HlsUrl 对应时间片段的播放url
+     * @var string <p>对应时间片段的flv播放url</p>
+     */
+    public $FlvUrl;
+
+    /**
+     * @param integer $Begin <p>时间片段开始时间，UTC秒数，例如：1662114146</p>
+     * @param integer $End <p>时间片段结束时间，UTC秒数，例如：1662114146</p>
+     * @param string $HlsUrl <p>对应时间片段的hls播放url</p>
+     * @param string $FlvUrl <p>对应时间片段的flv播放url</p>
      */
     function __construct()
     {
@@ -72,6 +80,10 @@ class RecordTimeLine extends AbstractModel
 
         if (array_key_exists("HlsUrl",$param) and $param["HlsUrl"] !== null) {
             $this->HlsUrl = $param["HlsUrl"];
+        }
+
+        if (array_key_exists("FlvUrl",$param) and $param["FlvUrl"] !== null) {
+            $this->FlvUrl = $param["FlvUrl"];
         }
     }
 }

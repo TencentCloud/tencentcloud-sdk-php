@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 时效性检索增强配置
  *
- * @method boolean getEnabled() 获取<p>是否启用时效性检索，开启后检索结果会结合知识的有效时间进行排序</p>
- * @method void setEnabled(boolean $Enabled) 设置<p>是否启用时效性检索，开启后检索结果会结合知识的有效时间进行排序</p>
+ * @method boolean getEnabled() 获取是否启用时效性检索，开启后检索结果会结合知识的有效时间进行排序
+ * @method void setEnabled(boolean $Enabled) 设置是否启用时效性检索，开启后检索结果会结合知识的有效时间进行排序
  */
 class ExpirationAwareness extends AbstractModel
 {
     /**
-     * @var boolean <p>是否启用时效性检索，开启后检索结果会结合知识的有效时间进行排序</p>
+     * @var boolean 是否启用时效性检索，开启后检索结果会结合知识的有效时间进行排序
      */
     public $Enabled;
 
     /**
-     * @param boolean $Enabled <p>是否启用时效性检索，开启后检索结果会结合知识的有效时间进行排序</p>
+     * @param boolean $Enabled 是否启用时效性检索，开启后检索结果会结合知识的有效时间进行排序
      */
     function __construct()
     {

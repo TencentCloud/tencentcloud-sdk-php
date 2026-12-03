@@ -20,45 +20,45 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 检索可选配置
  *
- * @method ExpirationAwareness getExpirationAwareness() 获取<p>时效性检索增强配置</p>
+ * @method ExpirationAwareness getExpirationAwareness() 获取时效性检索增强配置
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setExpirationAwareness(ExpirationAwareness $ExpirationAwareness) 设置<p>时效性检索增强配置</p>
+ * @method void setExpirationAwareness(ExpirationAwareness $ExpirationAwareness) 设置时效性检索增强配置
 注意：此字段可能返回 null，表示取不到有效值。
- * @method GraphRAG getGraphRag() 获取<p>GraphRAG配置</p>
+ * @method GraphRAG getGraphRag() 获取GraphRAG配置
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setGraphRag(GraphRAG $GraphRag) 设置<p>GraphRAG配置</p>
+ * @method void setGraphRag(GraphRAG $GraphRag) 设置GraphRAG配置
 注意：此字段可能返回 null，表示取不到有效值。
- * @method TableEnhancement getTableEnhancement() 获取<p>表格增强配置</p>
+ * @method TableEnhancement getTableEnhancement() 获取表格增强配置
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTableEnhancement(TableEnhancement $TableEnhancement) 设置<p>表格增强配置</p>
+ * @method void setTableEnhancement(TableEnhancement $TableEnhancement) 设置表格增强配置
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class RetrievalOption extends AbstractModel
 {
     /**
-     * @var ExpirationAwareness <p>时效性检索增强配置</p>
+     * @var ExpirationAwareness 时效性检索增强配置
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ExpirationAwareness;
 
     /**
-     * @var GraphRAG <p>GraphRAG配置</p>
+     * @var GraphRAG GraphRAG配置
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $GraphRag;
 
     /**
-     * @var TableEnhancement <p>表格增强配置</p>
+     * @var TableEnhancement 表格增强配置
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TableEnhancement;
 
     /**
-     * @param ExpirationAwareness $ExpirationAwareness <p>时效性检索增强配置</p>
+     * @param ExpirationAwareness $ExpirationAwareness 时效性检索增强配置
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param GraphRAG $GraphRag <p>GraphRAG配置</p>
+     * @param GraphRAG $GraphRag GraphRAG配置
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param TableEnhancement $TableEnhancement <p>表格增强配置</p>
+     * @param TableEnhancement $TableEnhancement 表格增强配置
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()

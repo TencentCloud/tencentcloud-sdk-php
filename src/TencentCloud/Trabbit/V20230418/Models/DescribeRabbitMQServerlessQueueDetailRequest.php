@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeRabbitMQServerlessQueueDetail请求参数结构体
  *
- * @method string getInstanceId() 获取实例Id
- * @method void setInstanceId(string $InstanceId) 设置实例Id
- * @method string getVirtualHost() 获取Vhost参数
- * @method void setVirtualHost(string $VirtualHost) 设置Vhost参数
- * @method string getQueueName() 获取队列名称
- * @method void setQueueName(string $QueueName) 设置队列名称
+ * @method string getInstanceId() 获取<p>实例Id</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>实例Id</p>
+ * @method string getVirtualHost() 获取<p>Vhost参数</p>
+ * @method void setVirtualHost(string $VirtualHost) 设置<p>Vhost参数</p>
+ * @method string getQueueName() 获取<p>队列名称</p>
+ * @method void setQueueName(string $QueueName) 设置<p>队列名称</p>
  */
 class DescribeRabbitMQServerlessQueueDetailRequest extends AbstractModel
 {
     /**
-     * @var string 实例Id
+     * @var string <p>实例Id</p>
      */
     public $InstanceId;
 
     /**
-     * @var string Vhost参数
+     * @var string <p>Vhost参数</p>
      */
     public $VirtualHost;
 
     /**
-     * @var string 队列名称
+     * @var string <p>队列名称</p>
      */
     public $QueueName;
 
     /**
-     * @param string $InstanceId 实例Id
-     * @param string $VirtualHost Vhost参数
-     * @param string $QueueName 队列名称
+     * @param string $InstanceId <p>实例Id</p>
+     * @param string $VirtualHost <p>Vhost参数</p>
+     * @param string $QueueName <p>队列名称</p>
      */
     function __construct()
     {

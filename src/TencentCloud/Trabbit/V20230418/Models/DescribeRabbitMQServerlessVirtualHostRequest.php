@@ -20,82 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeRabbitMQServerlessVirtualHost请求参数结构体
  *
- * @method string getInstanceId() 获取集群实例Id
- * @method void setInstanceId(string $InstanceId) 设置集群实例Id
- * @method string getVirtualHost() 获取vhost名,不传则查询全部
- * @method void setVirtualHost(string $VirtualHost) 设置vhost名,不传则查询全部
- * @method integer getOffset() 获取分页Offset
- * @method void setOffset(integer $Offset) 设置分页Offset
- * @method integer getLimit() 获取分页Limit
- * @method void setLimit(integer $Limit) 设置分页Limit
- * @method Filter getFilters() 获取search-virtual-host：vhost名称模糊查询，之前前缀和后缀匹配
- * @method void setFilters(Filter $Filters) 设置search-virtual-host：vhost名称模糊查询，之前前缀和后缀匹配
- * @method string getSortElement() 获取排序依据的字段：
-MessageHeapCount - 消息堆积数；
-MessageRateInOut - 生产消费速率之和；
-MessageRateIn - 生产速率；
-MessageRateOut - 消费速率；
- * @method void setSortElement(string $SortElement) 设置排序依据的字段：
-MessageHeapCount - 消息堆积数；
-MessageRateInOut - 生产消费速率之和；
-MessageRateIn - 生产速率；
-MessageRateOut - 消费速率；
- * @method string getSortOrder() 获取排序顺序，ascend 或 descend
- * @method void setSortOrder(string $SortOrder) 设置排序顺序，ascend 或 descend
+ * @method string getInstanceId() 获取<p>集群实例Id</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>集群实例Id</p>
+ * @method string getVirtualHost() 获取<p>vhost名,不传则查询全部</p>
+ * @method void setVirtualHost(string $VirtualHost) 设置<p>vhost名,不传则查询全部</p>
+ * @method integer getOffset() 获取<p>分页Offset</p>
+ * @method void setOffset(integer $Offset) 设置<p>分页Offset</p>
+ * @method integer getLimit() 获取<p>分页Limit</p>
+ * @method void setLimit(integer $Limit) 设置<p>分页Limit</p>
+ * @method Filter getFilters() 获取<p>search-virtual-host：vhost名称模糊查询，之前前缀和后缀匹配</p>
+ * @method void setFilters(Filter $Filters) 设置<p>search-virtual-host：vhost名称模糊查询，之前前缀和后缀匹配</p>
+ * @method string getSortElement() 获取<p>排序依据的字段：<br>MessageHeapCount - 消息堆积数；<br>MessageRateInOut - 生产消费速率之和；<br>MessageRateIn - 生产速率；<br>MessageRateOut - 消费速率；</p>
+ * @method void setSortElement(string $SortElement) 设置<p>排序依据的字段：<br>MessageHeapCount - 消息堆积数；<br>MessageRateInOut - 生产消费速率之和；<br>MessageRateIn - 生产速率；<br>MessageRateOut - 消费速率；</p>
+ * @method string getSortOrder() 获取<p>排序顺序，asc或 desc</p>
+ * @method void setSortOrder(string $SortOrder) 设置<p>排序顺序，asc或 desc</p>
  */
 class DescribeRabbitMQServerlessVirtualHostRequest extends AbstractModel
 {
     /**
-     * @var string 集群实例Id
+     * @var string <p>集群实例Id</p>
      */
     public $InstanceId;
 
     /**
-     * @var string vhost名,不传则查询全部
+     * @var string <p>vhost名,不传则查询全部</p>
      */
     public $VirtualHost;
 
     /**
-     * @var integer 分页Offset
+     * @var integer <p>分页Offset</p>
      */
     public $Offset;
 
     /**
-     * @var integer 分页Limit
+     * @var integer <p>分页Limit</p>
      */
     public $Limit;
 
     /**
-     * @var Filter search-virtual-host：vhost名称模糊查询，之前前缀和后缀匹配
+     * @var Filter <p>search-virtual-host：vhost名称模糊查询，之前前缀和后缀匹配</p>
      */
     public $Filters;
 
     /**
-     * @var string 排序依据的字段：
-MessageHeapCount - 消息堆积数；
-MessageRateInOut - 生产消费速率之和；
-MessageRateIn - 生产速率；
-MessageRateOut - 消费速率；
+     * @var string <p>排序依据的字段：<br>MessageHeapCount - 消息堆积数；<br>MessageRateInOut - 生产消费速率之和；<br>MessageRateIn - 生产速率；<br>MessageRateOut - 消费速率；</p>
      */
     public $SortElement;
 
     /**
-     * @var string 排序顺序，ascend 或 descend
+     * @var string <p>排序顺序，asc或 desc</p>
      */
     public $SortOrder;
 
     /**
-     * @param string $InstanceId 集群实例Id
-     * @param string $VirtualHost vhost名,不传则查询全部
-     * @param integer $Offset 分页Offset
-     * @param integer $Limit 分页Limit
-     * @param Filter $Filters search-virtual-host：vhost名称模糊查询，之前前缀和后缀匹配
-     * @param string $SortElement 排序依据的字段：
-MessageHeapCount - 消息堆积数；
-MessageRateInOut - 生产消费速率之和；
-MessageRateIn - 生产速率；
-MessageRateOut - 消费速率；
-     * @param string $SortOrder 排序顺序，ascend 或 descend
+     * @param string $InstanceId <p>集群实例Id</p>
+     * @param string $VirtualHost <p>vhost名,不传则查询全部</p>
+     * @param integer $Offset <p>分页Offset</p>
+     * @param integer $Limit <p>分页Limit</p>
+     * @param Filter $Filters <p>search-virtual-host：vhost名称模糊查询，之前前缀和后缀匹配</p>
+     * @param string $SortElement <p>排序依据的字段：<br>MessageHeapCount - 消息堆积数；<br>MessageRateInOut - 生产消费速率之和；<br>MessageRateIn - 生产速率；<br>MessageRateOut - 消费速率；</p>
+     * @param string $SortOrder <p>排序顺序，asc或 desc</p>
      */
     function __construct()
     {

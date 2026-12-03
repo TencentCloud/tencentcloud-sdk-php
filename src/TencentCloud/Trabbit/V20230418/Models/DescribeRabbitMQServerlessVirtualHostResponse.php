@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeRabbitMQServerlessVirtualHost返回参数结构体
  *
- * @method integer getTotalCount() 获取返回vhost数量
- * @method void setTotalCount(integer $TotalCount) 设置返回vhost数量
- * @method array getVirtualHostList() 获取vhost详情列表
- * @method void setVirtualHostList(array $VirtualHostList) 设置vhost详情列表
+ * @method integer getTotalCount() 获取<p>返回vhost数量</p>
+ * @method void setTotalCount(integer $TotalCount) 设置<p>返回vhost数量</p>
+ * @method array getVirtualHostList() 获取<p>vhost详情列表</p>
+ * @method void setVirtualHostList(array $VirtualHostList) 设置<p>vhost详情列表</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeRabbitMQServerlessVirtualHostResponse extends AbstractModel
 {
     /**
-     * @var integer 返回vhost数量
+     * @var integer <p>返回vhost数量</p>
      */
     public $TotalCount;
 
     /**
-     * @var array vhost详情列表
+     * @var array <p>vhost详情列表</p>
      */
     public $VirtualHostList;
 
@@ -45,8 +45,8 @@ class DescribeRabbitMQServerlessVirtualHostResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $TotalCount 返回vhost数量
-     * @param array $VirtualHostList vhost详情列表
+     * @param integer $TotalCount <p>返回vhost数量</p>
+     * @param array $VirtualHostList <p>vhost详情列表</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

@@ -446,17 +446,24 @@ use TencentCloud\Vod\V20180717\Models as Models;
  * @method Models\ModifyMediaInfoResponse ModifyMediaInfo(Models\ModifyMediaInfoRequest $req) 修改媒体文件的属性，包括分类、名称、描述、标签、过期时间、打点信息、视频封面、字幕信息等。
  * @method Models\ModifyMediaStorageClassResponse ModifyMediaStorageClass(Models\ModifyMediaStorageClassRequest $req) 修改媒体文件的存储类型。
 当媒体文件的存储类型为标准存储时，可以修改为以下类型：
-<li>低频存储</li>
-<li>归档存储</li>
-<li>深度归档存储</li>
+- 低频存储
+- 归档存储
+- 深度归档存储
 当媒体文件的当前存储类型为低频存储时，可以修改为以下类型：
-<li>标准存储</li>
-<li>归档存储</li>
-<li>深度归档存储</li>
+- 标准存储
+- 归档存储
+- 深度归档存储
 当媒体文件的当前存储类型为归档存储时，可以修改为以下类型：
-<li>标准存储</li>
+- 标准存储
 当媒体文件的当前存储类型为深度归档存储时，可以修改为以下类型：
-<li>标准存储</li>
+- 标准存储
+
+**配额说明：**自 2026 年 12 月 1 日起，存储类型转换将消耗相应的每日配额，超出配额将导致操作失败。每个 FileId 每次转换的配额消耗规则如下：
+
+- 从标准存储或低频存储转换为归档存储或深度归档存储时，消耗 1 个类型转换配额。
+- 从归档存储或深度归档存储转换为标准存储或低频存储时，消耗 1 个类型转换配额和 1 个取回配额。
+
+默认每日类型转换配额和取回配额均为 30,000。如需提高配额，请[提交工单](https://console.cloud.tencent.com/workorder/category?from=doc_266)联系我们。
  * @method Models\ModifyPersonSampleResponse ModifyPersonSample(Models\ModifyPersonSampleRequest $req) 该接口用于根据素材 ID，修改素材样本信息，包括名称、描述的修改，以及五官、标签的添加、删除、重置操作。五官删除操作需保证至少剩余 1 张图片，否则，请使用重置操作。
  * @method Models\ModifyProcessImageAsyncTemplateResponse ModifyProcessImageAsyncTemplate(Models\ModifyProcessImageAsyncTemplateRequest $req) 修改用户自定义图像异步处理模板。
 
@@ -568,6 +575,8 @@ use TencentCloud\Vod\V20180717\Models as Models;
  * @method Models\RemoveWatermarkResponse RemoveWatermark(Models\RemoveWatermarkRequest $req) 智能去除水印
  * @method Models\ResetProcedureTemplateResponse ResetProcedureTemplate(Models\ResetProcedureTemplateRequest $req) 重新设置用户自定义任务流模板的内容。
  * @method Models\RestoreMediaResponse RestoreMedia(Models\RestoreMediaRequest $req) 当媒体文件的存储类型是归档存储或深度归档存储时，是不可访问的。如需访问，则需要调用本接口进行解冻，解冻后可访问的媒体文件是临时的，在有效期过后，则不可访问。
+
+**配额说明：**自 2026 年 12 月 1 日起，文件解冻将消耗每日取回配额。每个 FileId 每次解冻消耗 1 个取回配额，超出每日配额将导致解冻失败。默认每日取回配额为 30,000。如需提高配额，请[提交工单](https://console.cloud.tencent.com/workorder/category?from=doc_266)联系我们。
  * @method Models\ReviewAudioVideoResponse ReviewAudioVideo(Models\ReviewAudioVideoRequest $req) 对点播中的音视频媒体发起审核任务，智能检测视频画面、画面中的文字、语音中的文字、声音出现的违规内容。
 
 如使用事件通知，事件通知的类型为 [音视频审核完成](https://cloud.tencent.com/document/product/266/81258)。

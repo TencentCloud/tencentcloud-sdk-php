@@ -74,6 +74,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPolicyBasedRoutingFlag(boolean $PolicyBasedRoutingFlag) 设置<p>是否支持策略路由</p>
  * @method integer getServiceLevelMode() 获取<p>服务等级模式</p><p>枚举值：</p><ul><li>0： 云联网模式</li><li>1： 地域间模式</li></ul>
  * @method void setServiceLevelMode(integer $ServiceLevelMode) 设置<p>服务等级模式</p><p>枚举值：</p><ul><li>0： 云联网模式</li><li>1： 地域间模式</li></ul>
+ * @method string getPostpaidBillingStatus() 获取<p>后付费计费状态</p><p>枚举值：</p><ul><li>NORMAL： 正常</li><li>ISOLATED： 隔离</li></ul>
+ * @method void setPostpaidBillingStatus(string $PostpaidBillingStatus) 设置<p>后付费计费状态</p><p>枚举值：</p><ul><li>NORMAL： 正常</li><li>ISOLATED： 隔离</li></ul>
  */
 class CCN extends AbstractModel
 {
@@ -213,6 +215,11 @@ class CCN extends AbstractModel
     public $ServiceLevelMode;
 
     /**
+     * @var string <p>后付费计费状态</p><p>枚举值：</p><ul><li>NORMAL： 正常</li><li>ISOLATED： 隔离</li></ul>
+     */
+    public $PostpaidBillingStatus;
+
+    /**
      * @param string $CcnId <p>云联网唯一ID</p>
      * @param string $CcnName <p>云联网名称</p>
      * @param string $CcnDescription <p>云联网描述信息</p>
@@ -240,6 +247,7 @@ class CCN extends AbstractModel
      * @param boolean $RouteTablePolicyValueCommunityFlag <p>是否支持Community策略值</p>
      * @param boolean $PolicyBasedRoutingFlag <p>是否支持策略路由</p>
      * @param integer $ServiceLevelMode <p>服务等级模式</p><p>枚举值：</p><ul><li>0： 云联网模式</li><li>1： 地域间模式</li></ul>
+     * @param string $PostpaidBillingStatus <p>后付费计费状态</p><p>枚举值：</p><ul><li>NORMAL： 正常</li><li>ISOLATED： 隔离</li></ul>
      */
     function __construct()
     {
@@ -365,6 +373,10 @@ class CCN extends AbstractModel
 
         if (array_key_exists("ServiceLevelMode",$param) and $param["ServiceLevelMode"] !== null) {
             $this->ServiceLevelMode = $param["ServiceLevelMode"];
+        }
+
+        if (array_key_exists("PostpaidBillingStatus",$param) and $param["PostpaidBillingStatus"] !== null) {
+            $this->PostpaidBillingStatus = $param["PostpaidBillingStatus"];
         }
     }
 }

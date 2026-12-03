@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteDeviceCertificate请求参数结构体
  *
- * @method string getInstanceId() 获取集群id
- * @method void setInstanceId(string $InstanceId) 设置集群id
- * @method string getDeviceCertificateSn() 获取设备证书序列号
- * @method void setDeviceCertificateSn(string $DeviceCertificateSn) 设置设备证书序列号
+ * @method string getInstanceId() 获取<p>集群id</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>集群id</p>
+ * @method string getDeviceCertificateSn() 获取<p>设备证书ID号</p>
+ * @method void setDeviceCertificateSn(string $DeviceCertificateSn) 设置<p>设备证书ID号</p>
  */
 class DeleteDeviceCertificateRequest extends AbstractModel
 {
     /**
-     * @var string 集群id
+     * @var string <p>集群id</p>
      */
     public $InstanceId;
 
     /**
-     * @var string 设备证书序列号
+     * @var string <p>设备证书ID号</p>
      */
     public $DeviceCertificateSn;
 
     /**
-     * @param string $InstanceId 集群id
-     * @param string $DeviceCertificateSn 设备证书序列号
+     * @param string $InstanceId <p>集群id</p>
+     * @param string $DeviceCertificateSn <p>设备证书ID号</p>
      */
     function __construct()
     {

@@ -30,6 +30,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setKnowledgeType(integer $KnowledgeType) 设置<p>检索知识类型：1=文档和问答，2=拒答<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SEARCH_KNOWLEDGE_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_KNOWLEDGE_TYPE_DOC_QA</td><td>1</td><td>文档和问答</td></tr><tr><td>SEARCH_KNOWLEDGE_TYPE_REJECTED_QUESTION</td><td>2</td><td>拒答</td></tr></tbody></table></p>
  * @method integer getRecallCount() 获取<p>最终返回结果数</p>
  * @method void setRecallCount(integer $RecallCount) 设置<p>最终返回结果数</p>
+ * @method ModelDetailInfo getGraphDecomposeModel() 获取<p>图谱问题分解模型</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setGraphDecomposeModel(ModelDetailInfo $GraphDecomposeModel) 设置<p>图谱问题分解模型</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class SearchAdvancedConfig extends AbstractModel
 {
@@ -55,11 +59,19 @@ class SearchAdvancedConfig extends AbstractModel
     public $RecallCount;
 
     /**
+     * @var ModelDetailInfo <p>图谱问题分解模型</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $GraphDecomposeModel;
+
+    /**
      * @param FinalRerankConfig $FinalRerankConfig <p>最终 rerank 配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param array $KbRetrievalList <p>各知识库的检索配置</p>
      * @param integer $KnowledgeType <p>检索知识类型：1=文档和问答，2=拒答<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SEARCH_KNOWLEDGE_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_KNOWLEDGE_TYPE_DOC_QA</td><td>1</td><td>文档和问答</td></tr><tr><td>SEARCH_KNOWLEDGE_TYPE_REJECTED_QUESTION</td><td>2</td><td>拒答</td></tr></tbody></table></p>
      * @param integer $RecallCount <p>最终返回结果数</p>
+     * @param ModelDetailInfo $GraphDecomposeModel <p>图谱问题分解模型</p>
+注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
     {
@@ -94,6 +106,11 @@ class SearchAdvancedConfig extends AbstractModel
 
         if (array_key_exists("RecallCount",$param) and $param["RecallCount"] !== null) {
             $this->RecallCount = $param["RecallCount"];
+        }
+
+        if (array_key_exists("GraphDecomposeModel",$param) and $param["GraphDecomposeModel"] !== null) {
+            $this->GraphDecomposeModel = new ModelDetailInfo();
+            $this->GraphDecomposeModel->deserialize($param["GraphDecomposeModel"]);
         }
     }
 }

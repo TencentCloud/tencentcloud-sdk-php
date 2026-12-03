@@ -20,42 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyProject请求参数结构体
  *
- * @method string getProjectId() 获取目标修改项目的项目ID
- * @method void setProjectId(string $ProjectId) 设置目标修改项目的项目ID
- * @method string getProjectName() 获取修改后的项目名称，不填则不修改
- * @method void setProjectName(string $ProjectName) 设置修改后的项目名称，不填则不修改
- * @method string getProjectDescription() 获取修改后的项目描述，不填则不修改
- * @method void setProjectDescription(string $ProjectDescription) 设置修改后的项目描述，不填则不修改
- * @method string getPolicyMode() 获取修改后的权限模式，black为黑名单，white为白名单,不填则不修改
- * @method void setPolicyMode(string $PolicyMode) 设置修改后的权限模式，black为黑名单，white为白名单,不填则不修改
+ * @method string getProjectId() 获取<p>项目ID</p>
+ * @method void setProjectId(string $ProjectId) 设置<p>项目ID</p>
+ * @method string getProjectName() 获取<p>修改后的项目名称，不填则不修改</p>
+ * @method void setProjectName(string $ProjectName) 设置<p>修改后的项目名称，不填则不修改</p>
+ * @method string getProjectDescription() 获取<p>修改后的项目描述，不填则不修改</p>
+ * @method void setProjectDescription(string $ProjectDescription) 设置<p>修改后的项目描述，不填则不修改</p>
+ * @method string getPolicyMode() 获取<p>修改后的权限模式，black为黑名单，white为白名单,不填则不修改</p>
+ * @method void setPolicyMode(string $PolicyMode) 设置<p>修改后的权限模式，black为黑名单，white为白名单,不填则不修改</p>
  */
 class ModifyProjectRequest extends AbstractModel
 {
     /**
-     * @var string 目标修改项目的项目ID
+     * @var string <p>项目ID</p>
      */
     public $ProjectId;
 
     /**
-     * @var string 修改后的项目名称，不填则不修改
+     * @var string <p>修改后的项目名称，不填则不修改</p>
      */
     public $ProjectName;
 
     /**
-     * @var string 修改后的项目描述，不填则不修改
+     * @var string <p>修改后的项目描述，不填则不修改</p>
      */
     public $ProjectDescription;
 
     /**
-     * @var string 修改后的权限模式，black为黑名单，white为白名单,不填则不修改
+     * @var string <p>修改后的权限模式，black为黑名单，white为白名单,不填则不修改</p>
      */
     public $PolicyMode;
 
     /**
-     * @param string $ProjectId 目标修改项目的项目ID
-     * @param string $ProjectName 修改后的项目名称，不填则不修改
-     * @param string $ProjectDescription 修改后的项目描述，不填则不修改
-     * @param string $PolicyMode 修改后的权限模式，black为黑名单，white为白名单,不填则不修改
+     * @param string $ProjectId <p>项目ID</p>
+     * @param string $ProjectName <p>修改后的项目名称，不填则不修改</p>
+     * @param string $ProjectDescription <p>修改后的项目描述，不填则不修改</p>
+     * @param string $PolicyMode <p>修改后的权限模式，black为黑名单，white为白名单,不填则不修改</p>
      */
     function __construct()
     {

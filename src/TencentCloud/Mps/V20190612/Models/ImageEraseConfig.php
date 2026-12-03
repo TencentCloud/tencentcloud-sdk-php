@@ -20,21 +20,33 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 图片擦除参数
  *
- * @method ImageEraseLogoConfig getImageEraseLogo() 获取图标擦除配置。
+ * @method ImageEraseLogoConfig getImageEraseLogo() 获取<p>图标擦除配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setImageEraseLogo(ImageEraseLogoConfig $ImageEraseLogo) 设置图标擦除配置。
+ * @method void setImageEraseLogo(ImageEraseLogoConfig $ImageEraseLogo) 设置<p>图标擦除配置。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method ImageEraseObjectConfig getImageEraseObject() 获取<p>通用图像物体擦除</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setImageEraseObject(ImageEraseObjectConfig $ImageEraseObject) 设置<p>通用图像物体擦除</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class ImageEraseConfig extends AbstractModel
 {
     /**
-     * @var ImageEraseLogoConfig 图标擦除配置。
+     * @var ImageEraseLogoConfig <p>图标擦除配置。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ImageEraseLogo;
 
     /**
-     * @param ImageEraseLogoConfig $ImageEraseLogo 图标擦除配置。
+     * @var ImageEraseObjectConfig <p>通用图像物体擦除</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $ImageEraseObject;
+
+    /**
+     * @param ImageEraseLogoConfig $ImageEraseLogo <p>图标擦除配置。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param ImageEraseObjectConfig $ImageEraseObject <p>通用图像物体擦除</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -53,6 +65,11 @@ class ImageEraseConfig extends AbstractModel
         if (array_key_exists("ImageEraseLogo",$param) and $param["ImageEraseLogo"] !== null) {
             $this->ImageEraseLogo = new ImageEraseLogoConfig();
             $this->ImageEraseLogo->deserialize($param["ImageEraseLogo"]);
+        }
+
+        if (array_key_exists("ImageEraseObject",$param) and $param["ImageEraseObject"] !== null) {
+            $this->ImageEraseObject = new ImageEraseObjectConfig();
+            $this->ImageEraseObject->deserialize($param["ImageEraseObject"]);
         }
     }
 }

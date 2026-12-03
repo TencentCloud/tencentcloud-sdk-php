@@ -20,29 +20,29 @@ use TencentCloud\Common\AbstractModel;
 /**
  * RegisterDeviceCertificate返回参数结构体
  *
- * @method string getInstanceId() 获取腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
- * @method void setInstanceId(string $InstanceId) 设置腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
- * @method string getCaSn() 获取关联的CA证书SN
- * @method void setCaSn(string $CaSn) 设置关联的CA证书SN
- * @method string getDeviceCertificateSn() 获取设备证书的SN
- * @method void setDeviceCertificateSn(string $DeviceCertificateSn) 设置设备证书的SN
+ * @method string getInstanceId() 获取<p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
+ * @method string getCaSn() 获取<p>关联的CA证书ID号</p>
+ * @method void setCaSn(string $CaSn) 设置<p>关联的CA证书ID号</p>
+ * @method string getDeviceCertificateSn() 获取<p>设备证书的ID号</p>
+ * @method void setDeviceCertificateSn(string $DeviceCertificateSn) 设置<p>设备证书的ID号</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class RegisterDeviceCertificateResponse extends AbstractModel
 {
     /**
-     * @var string 腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
+     * @var string <p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
      */
     public $InstanceId;
 
     /**
-     * @var string 关联的CA证书SN
+     * @var string <p>关联的CA证书ID号</p>
      */
     public $CaSn;
 
     /**
-     * @var string 设备证书的SN
+     * @var string <p>设备证书的ID号</p>
      */
     public $DeviceCertificateSn;
 
@@ -52,9 +52,9 @@ class RegisterDeviceCertificateResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $InstanceId 腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
-     * @param string $CaSn 关联的CA证书SN
-     * @param string $DeviceCertificateSn 设备证书的SN
+     * @param string $InstanceId <p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
+     * @param string $CaSn <p>关联的CA证书ID号</p>
+     * @param string $DeviceCertificateSn <p>设备证书的ID号</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

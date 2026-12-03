@@ -45,6 +45,8 @@ use TencentCloud\Ags\V20250920\Models as Models;
 为指定 Agent 和用户创建会话，创建成功后返回会话信息。
  * @method Models\CreateSessionSpaceResponse CreateSessionSpace(Models\CreateSessionSpaceRequest $req) 创建会话空间。
 为当前应用在指定地域创建会话空间，创建成功后返回会话空间信息。会话空间用于隔离不同业务场景下的用户、会话、事件及状态数据。
+ * @method Models\CreateVolumeResponse CreateVolume(Models\CreateVolumeRequest $req) 创建 Volume
+ * @method Models\CreateVolumeTemplateResponse CreateVolumeTemplate(Models\CreateVolumeTemplateRequest $req) 创建 VolumeTemplate
  * @method Models\DeleteAPIKeyResponse DeleteAPIKey(Models\DeleteAPIKeyRequest $req) 删除API密钥。注意区别于腾讯云Secret ID Secret Key，本接口删除的是Agent Sandbox专用API key。
  * @method Models\DeleteDeploymentResponse DeleteDeployment(Models\DeleteDeploymentRequest $req) 删除 Deployment
  * @method Models\DeleteGPUResourceGroupResponse DeleteGPUResourceGroup(Models\DeleteGPUResourceGroupRequest $req) 同步删除当前租户的空 GPU 资源组。资源组内不能存在交付中、已生效、已隔离、销毁中或其他未完成清理的 GPU 实例，也不能有剩余占用绑定或未删除的关联沙箱工具，否则返回 ResourceInUse。已销毁或补偿清理完成的历史记录不阻止删除。同租户重复删除已删除的资源组返回成功；资源组不存在或不属于当前租户时返回 ResourceNotFound。本接口仅软删除资源组，不执行退订退款、停止沙箱或释放底层 VM，历史计费记录保留。
@@ -58,6 +60,8 @@ use TencentCloud\Ags\V20250920\Models as Models;
  * @method Models\DeleteSessionResponse DeleteSession(Models\DeleteSessionRequest $req) 删除会话
  * @method Models\DeleteSessionSpaceResponse DeleteSessionSpace(Models\DeleteSessionSpaceRequest $req) 删除会话空间。
 删除指定的会话空间。仅允许删除不包含会话、事件或用户状态数据的非默认会话空间；系统默认会话空间不能删除。删除成功后不再返回会话空间信息。
+ * @method Models\DeleteVolumeResponse DeleteVolume(Models\DeleteVolumeRequest $req) 删除 Volume
+ * @method Models\DeleteVolumeTemplateResponse DeleteVolumeTemplate(Models\DeleteVolumeTemplateRequest $req) 删除 VolumeTemplate
  * @method Models\DescribeAPIKeyListResponse DescribeAPIKeyList(Models\DescribeAPIKeyListRequest $req) 获取API密钥列表，包含API密钥简略信息，包含名称、创建时间等。
  * @method Models\DescribeDeploymentResponse DescribeDeployment(Models\DescribeDeploymentRequest $req) 查询 Deployment 信息
  * @method Models\DescribeDeploymentListResponse DescribeDeploymentList(Models\DescribeDeploymentListRequest $req) 查询 Deployment 列表
@@ -90,6 +94,8 @@ use TencentCloud\Ags\V20250920\Models as Models;
 查询指定会话空间的详细信息，查询成功后返回会话空间的名称、描述、状态、所属地域及创建时间等信息。
  * @method Models\DescribeSessionSpacesResponse DescribeSessionSpaces(Models\DescribeSessionSpacesRequest $req) 分页查询当前应用和地域下的会话空间。
  * @method Models\DescribeSessionsResponse DescribeSessions(Models\DescribeSessionsRequest $req) 查询会话列表
+ * @method Models\DescribeVolumeListResponse DescribeVolumeList(Models\DescribeVolumeListRequest $req) 查询 Volume 列表
+ * @method Models\DescribeVolumeTemplateListResponse DescribeVolumeTemplateList(Models\DescribeVolumeTemplateListRequest $req) 查询 VolumeTemplate 列表
  * @method Models\GetSkillPackageDownloadURLResponse GetSkillPackageDownloadURL(Models\GetSkillPackageDownloadURLRequest $req) 获取 Skill 包下载 URL。VersionId 与 Label 互斥；均省略时使用 Stable。响应包含 ResolvedVersionId，便于调用方回填。
  * @method Models\GetSkillPackageUploadURLResponse GetSkillPackageUploadURL(Models\GetSkillPackageUploadURLRequest $req) 为 FAILED / EXPIRED 的 TAR Skill Version 生成新的上传尝试；VersionId 与 Revision 保持不变。
  * @method Models\ModifyDeploymentResponse ModifyDeployment(Models\ModifyDeploymentRequest $req) 修改 Deployment
@@ -109,6 +115,8 @@ use TencentCloud\Ags\V20250920\Models as Models;
  * @method Models\UpdateRegistryRecordResponse UpdateRegistryRecord(Models\UpdateRegistryRecordRequest $req) 更新 Registry Record。两种互斥模式：①Record 更新模式：不提交任何 Source / CustomDescriptors，可通过 Description、LabelMutations 修改元数据与 Label（至少提交一项）；②Version 创建模式：提交且仅提交一种与现有 DescriptorType 匹配的内容输入，可选 VersionName / ChangeLog / SupportedHarnessVersions / Metadata，禁止 Description / LabelMutations，服务端创建下一个 Revision。PLUGIN 使用 FileSource.Type=FILE 上传原始文件；FileSource.Type=VERSION 可为 Skill 或 Plugin 复用同一 Record 下未删除且 READY 的文件版本，填写 SourceVersionId，不复制来源版本的 Metadata 或 SupportedHarnessVersions。Metadata 以 Name/Value 字符串数组传输，所有层级 key 必须小写；两项版本属性省略时分别为空对象和空列表，不继承上一版本。取代原 ChangeRegistryRecordStableVersion / RollbackRegistryRecordVersion / Create*RegistryRecordVersion。
  * @method Models\UpdateSandboxInstanceResponse UpdateSandboxInstance(Models\UpdateSandboxInstanceRequest $req) 更新沙箱实例
  * @method Models\UpdateSandboxToolResponse UpdateSandboxTool(Models\UpdateSandboxToolRequest $req) 更新沙箱工具
+ * @method Models\UpdateVolumeResponse UpdateVolume(Models\UpdateVolumeRequest $req) 更新 Volume
+ * @method Models\UpdateVolumeTemplateResponse UpdateVolumeTemplate(Models\UpdateVolumeTemplateRequest $req) 更新 VolumeTemplate
  */
 
 class AgsClient extends AbstractClient

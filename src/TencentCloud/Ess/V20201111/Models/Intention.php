@@ -30,6 +30,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setIntentionActions(array $IntentionActions) 设置<p>意愿核身（点头确认模式）使用的文案，若未使用意愿核身（点头确认模式），则该字段无需传入。支持传入1～9轮点头确认文本，最多支持9轮。注：<code>选择点头模式时，此字段可不传，不传则使用默认语音文本：请问，您是否同意签署本协议？可点头同意。</code></p>
  * @method RuleIdConfig getRuleIdConfig() 获取<p>视频核身相关配置</p>
  * @method void setRuleIdConfig(RuleIdConfig $RuleIdConfig) 设置<p>视频核身相关配置</p>
+ * @method integer getVideoVerifyTimesLimit() 获取<p>视频核身认证失败次数上限</p><p>取值范围：[1, 10]</p><p>默认值：5</p><p>&lt;1（含 0、负数）或 &gt;10 → 回落默认 5，不报错</p>
+ * @method void setVideoVerifyTimesLimit(integer $VideoVerifyTimesLimit) 设置<p>视频核身认证失败次数上限</p><p>取值范围：[1, 10]</p><p>默认值：5</p><p>&lt;1（含 0、负数）或 &gt;10 → 回落默认 5，不报错</p>
  */
 class Intention extends AbstractModel
 {
@@ -54,10 +56,16 @@ class Intention extends AbstractModel
     public $RuleIdConfig;
 
     /**
+     * @var integer <p>视频核身认证失败次数上限</p><p>取值范围：[1, 10]</p><p>默认值：5</p><p>&lt;1（含 0、负数）或 &gt;10 → 回落默认 5，不报错</p>
+     */
+    public $VideoVerifyTimesLimit;
+
+    /**
      * @param integer $IntentionType <p>视频认证类型，支持以下类型</p><ul><li>1 : 问答模式</li><li>2 : 点头模式</li></ul><p>注: <code>视频认证为白名单功能，使用前请联系对接的客户经理沟通。</code></p>
      * @param array $IntentionQuestions <p>意愿核身语音问答模式（即语音播报+语音回答）使用的文案，包括：系统语音播报的文本、需要核验的标准文本。支持传入1～9轮问答，最多为9轮。注：<code>选择问答模式时，此字段可不传，不传则使用默认语音文本：请问，您是否同意签署本协议？可语音回复“同意”或“不同意”。</code></p>
      * @param array $IntentionActions <p>意愿核身（点头确认模式）使用的文案，若未使用意愿核身（点头确认模式），则该字段无需传入。支持传入1～9轮点头确认文本，最多支持9轮。注：<code>选择点头模式时，此字段可不传，不传则使用默认语音文本：请问，您是否同意签署本协议？可点头同意。</code></p>
      * @param RuleIdConfig $RuleIdConfig <p>视频核身相关配置</p>
+     * @param integer $VideoVerifyTimesLimit <p>视频核身认证失败次数上限</p><p>取值范围：[1, 10]</p><p>默认值：5</p><p>&lt;1（含 0、负数）或 &gt;10 → 回落默认 5，不报错</p>
      */
     function __construct()
     {
@@ -97,6 +105,10 @@ class Intention extends AbstractModel
         if (array_key_exists("RuleIdConfig",$param) and $param["RuleIdConfig"] !== null) {
             $this->RuleIdConfig = new RuleIdConfig();
             $this->RuleIdConfig->deserialize($param["RuleIdConfig"]);
+        }
+
+        if (array_key_exists("VideoVerifyTimesLimit",$param) and $param["VideoVerifyTimesLimit"] !== null) {
+            $this->VideoVerifyTimesLimit = $param["VideoVerifyTimesLimit"];
         }
     }
 }

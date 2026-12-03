@@ -20,106 +20,106 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetTotalDuration返回参数结构体
  *
- * @method integer getVoice() 获取语音:min
- * @method void setVoice(integer $Voice) 设置语音:min
- * @method integer getSD() 获取标清:min
- * @method void setSD(integer $SD) 设置标清:min
- * @method integer getHD() 获取高清:min
- * @method void setHD(integer $HD) 设置高清:min
- * @method integer getFHD() 获取超高清:min
- * @method void setFHD(integer $FHD) 设置超高清:min
- * @method integer getTwoK() 获取2k:min
- * @method void setTwoK(integer $TwoK) 设置2k:min
- * @method integer getFourK() 获取4k:min
- * @method void setFourK(integer $FourK) 设置4k:min
- * @method integer getOnline() 获取在线时长:min 
- * @method void setOnline(integer $Online) 设置在线时长:min 
- * @method integer getMultiSD() 获取多网标清:min
- * @method void setMultiSD(integer $MultiSD) 设置多网标清:min
- * @method integer getMultiHD() 获取多网高清:min
- * @method void setMultiHD(integer $MultiHD) 设置多网高清:min
- * @method integer getMultiFHD() 获取多网超高清:min
- * @method void setMultiFHD(integer $MultiFHD) 设置多网超高清:min
- * @method integer getMultiTwoK() 获取多网2k:min
- * @method void setMultiTwoK(integer $MultiTwoK) 设置多网2k:min
- * @method integer getMultiFourK() 获取多网4k:min
- * @method void setMultiFourK(integer $MultiFourK) 设置多网4k:min
- * @method integer getMultiOnline() 获取多网在线时长:min 
- * @method void setMultiOnline(integer $MultiOnline) 设置多网在线时长:min 
- * @method integer getDeductDuration() 获取总抵扣时长:min 
- * @method void setDeductDuration(integer $DeductDuration) 设置总抵扣时长:min 
+ * @method integer getVoice() 获取<p>语音:min</p>
+ * @method void setVoice(integer $Voice) 设置<p>语音:min</p>
+ * @method integer getSD() 获取<p>标清:min</p>
+ * @method void setSD(integer $SD) 设置<p>标清:min</p>
+ * @method integer getHD() 获取<p>高清:min</p>
+ * @method void setHD(integer $HD) 设置<p>高清:min</p>
+ * @method integer getFHD() 获取<p>超高清:min</p>
+ * @method void setFHD(integer $FHD) 设置<p>超高清:min</p>
+ * @method integer getTwoK() 获取<p>2k:min</p>
+ * @method void setTwoK(integer $TwoK) 设置<p>2k:min</p>
+ * @method integer getFourK() 获取<p>4k:min</p>
+ * @method void setFourK(integer $FourK) 设置<p>4k:min</p>
+ * @method integer getOnline() 获取<p>在线时长:min</p>
+ * @method void setOnline(integer $Online) 设置<p>在线时长:min</p>
+ * @method integer getMultiSD() 获取<p>多网标清:min</p>
+ * @method void setMultiSD(integer $MultiSD) 设置<p>多网标清:min</p>
+ * @method integer getMultiHD() 获取<p>多网高清:min</p>
+ * @method void setMultiHD(integer $MultiHD) 设置<p>多网高清:min</p>
+ * @method integer getMultiFHD() 获取<p>多网超高清:min</p>
+ * @method void setMultiFHD(integer $MultiFHD) 设置<p>多网超高清:min</p>
+ * @method integer getMultiTwoK() 获取<p>多网2k:min</p>
+ * @method void setMultiTwoK(integer $MultiTwoK) 设置<p>多网2k:min</p>
+ * @method integer getMultiFourK() 获取<p>多网4k:min</p>
+ * @method void setMultiFourK(integer $MultiFourK) 设置<p>多网4k:min</p>
+ * @method integer getMultiOnline() 获取<p>多网在线时长:min</p>
+ * @method void setMultiOnline(integer $MultiOnline) 设置<p>多网在线时长:min</p>
+ * @method integer getDeductDuration() 获取<p>总抵扣时长:min</p>
+ * @method void setDeductDuration(integer $DeductDuration) 设置<p>总抵扣时长:min</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class GetTotalDurationResponse extends AbstractModel
 {
     /**
-     * @var integer 语音:min
+     * @var integer <p>语音:min</p>
      */
     public $Voice;
 
     /**
-     * @var integer 标清:min
+     * @var integer <p>标清:min</p>
      */
     public $SD;
 
     /**
-     * @var integer 高清:min
+     * @var integer <p>高清:min</p>
      */
     public $HD;
 
     /**
-     * @var integer 超高清:min
+     * @var integer <p>超高清:min</p>
      */
     public $FHD;
 
     /**
-     * @var integer 2k:min
+     * @var integer <p>2k:min</p>
      */
     public $TwoK;
 
     /**
-     * @var integer 4k:min
+     * @var integer <p>4k:min</p>
      */
     public $FourK;
 
     /**
-     * @var integer 在线时长:min 
+     * @var integer <p>在线时长:min</p>
      */
     public $Online;
 
     /**
-     * @var integer 多网标清:min
+     * @var integer <p>多网标清:min</p>
      */
     public $MultiSD;
 
     /**
-     * @var integer 多网高清:min
+     * @var integer <p>多网高清:min</p>
      */
     public $MultiHD;
 
     /**
-     * @var integer 多网超高清:min
+     * @var integer <p>多网超高清:min</p>
      */
     public $MultiFHD;
 
     /**
-     * @var integer 多网2k:min
+     * @var integer <p>多网2k:min</p>
      */
     public $MultiTwoK;
 
     /**
-     * @var integer 多网4k:min
+     * @var integer <p>多网4k:min</p>
      */
     public $MultiFourK;
 
     /**
-     * @var integer 多网在线时长:min 
+     * @var integer <p>多网在线时长:min</p>
      */
     public $MultiOnline;
 
     /**
-     * @var integer 总抵扣时长:min 
+     * @var integer <p>总抵扣时长:min</p>
      */
     public $DeductDuration;
 
@@ -129,20 +129,20 @@ class GetTotalDurationResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $Voice 语音:min
-     * @param integer $SD 标清:min
-     * @param integer $HD 高清:min
-     * @param integer $FHD 超高清:min
-     * @param integer $TwoK 2k:min
-     * @param integer $FourK 4k:min
-     * @param integer $Online 在线时长:min 
-     * @param integer $MultiSD 多网标清:min
-     * @param integer $MultiHD 多网高清:min
-     * @param integer $MultiFHD 多网超高清:min
-     * @param integer $MultiTwoK 多网2k:min
-     * @param integer $MultiFourK 多网4k:min
-     * @param integer $MultiOnline 多网在线时长:min 
-     * @param integer $DeductDuration 总抵扣时长:min 
+     * @param integer $Voice <p>语音:min</p>
+     * @param integer $SD <p>标清:min</p>
+     * @param integer $HD <p>高清:min</p>
+     * @param integer $FHD <p>超高清:min</p>
+     * @param integer $TwoK <p>2k:min</p>
+     * @param integer $FourK <p>4k:min</p>
+     * @param integer $Online <p>在线时长:min</p>
+     * @param integer $MultiSD <p>多网标清:min</p>
+     * @param integer $MultiHD <p>多网高清:min</p>
+     * @param integer $MultiFHD <p>多网超高清:min</p>
+     * @param integer $MultiTwoK <p>多网2k:min</p>
+     * @param integer $MultiFourK <p>多网4k:min</p>
+     * @param integer $MultiOnline <p>多网在线时长:min</p>
+     * @param integer $DeductDuration <p>总抵扣时长:min</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

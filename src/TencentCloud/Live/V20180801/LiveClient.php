@@ -151,6 +151,7 @@ use TencentCloud\Live\V20180801\Models as Models;
  * @method Models\DeleteCasterMarkWordInfoResponse DeleteCasterMarkWordInfo(Models\DeleteCasterMarkWordInfoRequest $req) 该接口用来删除导播台的文本配置。
  * @method Models\DeleteCasterOutputInfoResponse DeleteCasterOutputInfo(Models\DeleteCasterOutputInfoRequest $req) 该接口用来删除导播台的推流信息。
 注：若删除推流到腾讯云直播源站配置，即OutputIndex为0，OutputType为1的推流配置，在重新启动主监后，系统会自动重新生成一个推流到腾讯云直播源站配置。
+ * @method Models\DeleteCustomDictTemplateResponse DeleteCustomDictTemplate(Models\DeleteCustomDictTemplateRequest $req) 删除字幕热词模板。
  * @method Models\DeleteLiveAvatarCloneFigureResponse DeleteLiveAvatarCloneFigure(Models\DeleteLiveAvatarCloneFigureRequest $req) 调用该接口，用于删除已有的数字人直播间里面的话术。
  * @method Models\DeleteLiveAvatarRoomResponse DeleteLiveAvatarRoom(Models\DeleteLiveAvatarRoomRequest $req) 调用该接口，用于删除已有的数字人直播间。
  * @method Models\DeleteLiveAvatarScriptResponse DeleteLiveAvatarScript(Models\DeleteLiveAvatarScriptRequest $req) 调用该接口，用于删除已有的数字人直播间里面的话术。
@@ -181,6 +182,7 @@ DomainName+AppName+StreamName+TemplateId唯一标识单个转码规则，如需�
  * @method Models\DeletePullStreamConfigResponse DeletePullStreamConfig(Models\DeletePullStreamConfigRequest $req) 删除直播拉流配置。该接口已下线,请使用新接口 DeleteLivePullStreamTask。
  * @method Models\DeleteRecordTaskResponse DeleteRecordTask(Models\DeleteRecordTaskRequest $req) 删除录制任务配置。删除操作不影响正在运行当中的任务，仅对删除之后新的推流有效。
  * @method Models\DeleteScreenshotTaskResponse DeleteScreenshotTask(Models\DeleteScreenshotTaskRequest $req) 删除截图任务配置。删除操作不影响正在运行当中的任务，仅对删除之后新的推流有效。
+ * @method Models\DeleteSubtitleTemplateResponse DeleteSubtitleTemplate(Models\DeleteSubtitleTemplateRequest $req) 删除字幕模板。
  * @method Models\DescribeAIGCTaskStatusResponse DescribeAIGCTaskStatus(Models\DescribeAIGCTaskStatusRequest $req) 查询视频转绘任务
  * @method Models\DescribeAllStreamPlayInfoListResponse DescribeAllStreamPlayInfoList(Models\DescribeAllStreamPlayInfoListRequest $req) 该接口为监控数据接口，数据采集及统计方式与计费数据不同，仅供运营分析使用，不能用于计费对账参考。
 输入某个时间点（1分钟维度），查询该时间点所有流的下行信息。

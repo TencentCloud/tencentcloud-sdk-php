@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * SubmitHunyuan3DTask请求参数结构体
  *
- * @method string getModelVersion() 获取<p>指定模型特定版本号。默认使用系统当前所支持的3.1稳定版本</p><p>枚举值：</p><ul><li>3.1： 混元v3.1</li><li>3.6： 混元v3.6</li></ul>
- * @method void setModelVersion(string $ModelVersion) 设置<p>指定模型特定版本号。默认使用系统当前所支持的3.1稳定版本</p><p>枚举值：</p><ul><li>3.1： 混元v3.1</li><li>3.6： 混元v3.6</li></ul>
+ * @method string getModelVersion() 获取<p>指定模型特定版本号。默认使用系统当前所支持的3.1稳定版本</p><p>枚举值：</p><ul><li>3.1： 混元v3.1</li></ul>
+ * @method void setModelVersion(string $ModelVersion) 设置<p>指定模型特定版本号。默认使用系统当前所支持的3.1稳定版本</p><p>枚举值：</p><ul><li>3.1： 混元v3.1</li></ul>
  * @method string getPrompt() 获取<p>文生 3D 的提示词</p><p>入参限制：最长 1024 utf-8 字符</p>
  * @method void setPrompt(string $Prompt) 设置<p>文生 3D 的提示词</p><p>入参限制：最长 1024 utf-8 字符</p>
  * @method string getImageUrl() 获取<p>图生 3D 的图片 URL（http/https）</p>
@@ -50,7 +50,7 @@ use TencentCloud\Common\AbstractModel;
 class SubmitHunyuan3DTaskRequest extends AbstractModel
 {
     /**
-     * @var string <p>指定模型特定版本号。默认使用系统当前所支持的3.1稳定版本</p><p>枚举值：</p><ul><li>3.1： 混元v3.1</li><li>3.6： 混元v3.6</li></ul>
+     * @var string <p>指定模型特定版本号。默认使用系统当前所支持的3.1稳定版本</p><p>枚举值：</p><ul><li>3.1： 混元v3.1</li></ul>
      */
     public $ModelVersion;
 
@@ -115,7 +115,7 @@ class SubmitHunyuan3DTaskRequest extends AbstractModel
     public $StoreCosParam;
 
     /**
-     * @param string $ModelVersion <p>指定模型特定版本号。默认使用系统当前所支持的3.1稳定版本</p><p>枚举值：</p><ul><li>3.1： 混元v3.1</li><li>3.6： 混元v3.6</li></ul>
+     * @param string $ModelVersion <p>指定模型特定版本号。默认使用系统当前所支持的3.1稳定版本</p><p>枚举值：</p><ul><li>3.1： 混元v3.1</li></ul>
      * @param string $Prompt <p>文生 3D 的提示词</p><p>入参限制：最长 1024 utf-8 字符</p>
      * @param string $ImageUrl <p>图生 3D 的图片 URL（http/https）</p>
      * @param array $MultiViewImages <p>多视角图生 3D，至少 2 张，且必须包含 front 视角</p>

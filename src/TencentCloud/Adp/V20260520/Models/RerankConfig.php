@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 重排配置
  *
- * @method boolean getEnabled() 获取<p>是否启用</p>
- * @method void setEnabled(boolean $Enabled) 设置<p>是否启用</p>
- * @method string getModelName() 获取<p>模型名称</p>
- * @method void setModelName(string $ModelName) 设置<p>模型名称</p>
+ * @method boolean getEnabled() 获取是否启用
+ * @method void setEnabled(boolean $Enabled) 设置是否启用
+ * @method string getModelName() 获取模型名称
+ * @method void setModelName(string $ModelName) 设置模型名称
  */
 class RerankConfig extends AbstractModel
 {
     /**
-     * @var boolean <p>是否启用</p>
+     * @var boolean 是否启用
      */
     public $Enabled;
 
     /**
-     * @var string <p>模型名称</p>
+     * @var string 模型名称
      */
     public $ModelName;
 
     /**
-     * @param boolean $Enabled <p>是否启用</p>
-     * @param string $ModelName <p>模型名称</p>
+     * @param boolean $Enabled 是否启用
+     * @param string $ModelName 模型名称
      */
     function __construct()
     {

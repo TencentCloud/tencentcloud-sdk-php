@@ -40,6 +40,8 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setTaskId(string $TaskId) 设置<p>如果该会话由任务触发，则携带触发其会话的任务ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getThinkingLevel() 获取<p>会话已记录的推理等级</p>
+ * @method void setThinkingLevel(string $ThinkingLevel) 设置<p>会话已记录的推理等级</p>
  */
 class SessionInfo extends AbstractModel
 {
@@ -74,6 +76,11 @@ class SessionInfo extends AbstractModel
     public $TaskId;
 
     /**
+     * @var string <p>会话已记录的推理等级</p>
+     */
+    public $ThinkingLevel;
+
+    /**
      * @param string $SessionId <p>会话 ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $AgentId <p>Agent ID</p>
@@ -84,6 +91,7 @@ class SessionInfo extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $TaskId <p>如果该会话由任务触发，则携带触发其会话的任务ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $ThinkingLevel <p>会话已记录的推理等级</p>
      */
     function __construct()
     {
@@ -116,6 +124,10 @@ class SessionInfo extends AbstractModel
 
         if (array_key_exists("TaskId",$param) and $param["TaskId"] !== null) {
             $this->TaskId = $param["TaskId"];
+        }
+
+        if (array_key_exists("ThinkingLevel",$param) and $param["ThinkingLevel"] !== null) {
+            $this->ThinkingLevel = $param["ThinkingLevel"];
         }
     }
 }

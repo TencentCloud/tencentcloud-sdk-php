@@ -20,29 +20,29 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 检索过滤配置
  *
- * @method boolean getOnlyRetrievalSelectedLabel() 获取<p>是否仅检索选中标签，true:仅检索带有选中标签的知识，false:同时检索带有选中标签和不带任何标签的知识</p>
- * @method void setOnlyRetrievalSelectedLabel(boolean $OnlyRetrievalSelectedLabel) 设置<p>是否仅检索选中标签，true:仅检索带有选中标签的知识，false:同时检索带有选中标签和不带任何标签的知识</p>
- * @method SearchFilter getSearchFilter() 获取<p>检索过滤</p>
+ * @method boolean getOnlyRetrievalSelectedLabel() 获取是否仅检索选中标签，true:仅检索带有选中标签的知识，false:同时检索带有选中标签和不带任何标签的知识
+ * @method void setOnlyRetrievalSelectedLabel(boolean $OnlyRetrievalSelectedLabel) 设置是否仅检索选中标签，true:仅检索带有选中标签的知识，false:同时检索带有选中标签和不带任何标签的知识
+ * @method SearchFilter getSearchFilter() 获取检索过滤
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setSearchFilter(SearchFilter $SearchFilter) 设置<p>检索过滤</p>
+ * @method void setSearchFilter(SearchFilter $SearchFilter) 设置检索过滤
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class SearchFilterConfig extends AbstractModel
 {
     /**
-     * @var boolean <p>是否仅检索选中标签，true:仅检索带有选中标签的知识，false:同时检索带有选中标签和不带任何标签的知识</p>
+     * @var boolean 是否仅检索选中标签，true:仅检索带有选中标签的知识，false:同时检索带有选中标签和不带任何标签的知识
      */
     public $OnlyRetrievalSelectedLabel;
 
     /**
-     * @var SearchFilter <p>检索过滤</p>
+     * @var SearchFilter 检索过滤
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $SearchFilter;
 
     /**
-     * @param boolean $OnlyRetrievalSelectedLabel <p>是否仅检索选中标签，true:仅检索带有选中标签的知识，false:同时检索带有选中标签和不带任何标签的知识</p>
-     * @param SearchFilter $SearchFilter <p>检索过滤</p>
+     * @param boolean $OnlyRetrievalSelectedLabel 是否仅检索选中标签，true:仅检索带有选中标签的知识，false:同时检索带有选中标签和不带任何标签的知识
+     * @param SearchFilter $SearchFilter 检索过滤
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()

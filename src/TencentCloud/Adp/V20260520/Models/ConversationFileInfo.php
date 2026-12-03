@@ -32,10 +32,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setFileType(string $FileType) 设置<p>文件类型</p>
  * @method string getFileUrl() 获取<p>文件下载链接</p>
  * @method void setFileUrl(string $FileUrl) 设置<p>文件下载链接</p>
- * @method string getLocalPath() 获取<p>文件在沙箱中的原始路径</p>
- * @method void setLocalPath(string $LocalPath) 设置<p>文件在沙箱中的原始路径</p>
  * @method integer getAuditStatus() 获取<p>文件审核状态</p><p>枚举值：</p><ul><li>1： 审核中</li><li>2： 审核通过</li><li>3： 审核不通过</li></ul>
  * @method void setAuditStatus(integer $AuditStatus) 设置<p>文件审核状态</p><p>枚举值：</p><ul><li>1： 审核中</li><li>2： 审核通过</li><li>3： 审核不通过</li></ul>
+ * @method string getLocalPath() 获取<p>文件在沙箱中的原始路径</p>
+ * @method void setLocalPath(string $LocalPath) 设置<p>文件在沙箱中的原始路径</p>
  */
 class ConversationFileInfo extends AbstractModel
 {
@@ -70,14 +70,14 @@ class ConversationFileInfo extends AbstractModel
     public $FileUrl;
 
     /**
-     * @var string <p>文件在沙箱中的原始路径</p>
-     */
-    public $LocalPath;
-
-    /**
      * @var integer <p>文件审核状态</p><p>枚举值：</p><ul><li>1： 审核中</li><li>2： 审核通过</li><li>3： 审核不通过</li></ul>
      */
     public $AuditStatus;
+
+    /**
+     * @var string <p>文件在沙箱中的原始路径</p>
+     */
+    public $LocalPath;
 
     /**
      * @param string $CreateTime <p>文件创建时间</p>
@@ -86,8 +86,8 @@ class ConversationFileInfo extends AbstractModel
      * @param string $FileSize <p>文件大小</p>
      * @param string $FileType <p>文件类型</p>
      * @param string $FileUrl <p>文件下载链接</p>
-     * @param string $LocalPath <p>文件在沙箱中的原始路径</p>
      * @param integer $AuditStatus <p>文件审核状态</p><p>枚举值：</p><ul><li>1： 审核中</li><li>2： 审核通过</li><li>3： 审核不通过</li></ul>
+     * @param string $LocalPath <p>文件在沙箱中的原始路径</p>
      */
     function __construct()
     {
@@ -126,12 +126,12 @@ class ConversationFileInfo extends AbstractModel
             $this->FileUrl = $param["FileUrl"];
         }
 
-        if (array_key_exists("LocalPath",$param) and $param["LocalPath"] !== null) {
-            $this->LocalPath = $param["LocalPath"];
-        }
-
         if (array_key_exists("AuditStatus",$param) and $param["AuditStatus"] !== null) {
             $this->AuditStatus = $param["AuditStatus"];
+        }
+
+        if (array_key_exists("LocalPath",$param) and $param["LocalPath"] !== null) {
+            $this->LocalPath = $param["LocalPath"];
         }
     }
 }

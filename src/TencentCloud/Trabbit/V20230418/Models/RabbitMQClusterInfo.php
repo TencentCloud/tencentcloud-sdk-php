@@ -84,6 +84,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setMaxRedeliverCount(integer $MaxRedeliverCount) 设置<p>最大重投次数</p>
  * @method integer getConsumerTimeout() 获取<p>消费超时时间，单位min</p>
  * @method void setConsumerTimeout(integer $ConsumerTimeout) 设置<p>消费超时时间，单位min</p>
+ * @method boolean getStoreEncryptEnabled() 获取<p>存储加密是否开启</p>
+ * @method void setStoreEncryptEnabled(boolean $StoreEncryptEnabled) 设置<p>存储加密是否开启</p>
+ * @method string getKmsKeyId() 获取<p>开启的情况下使用的kmskeyid</p>
+ * @method void setKmsKeyId(string $KmsKeyId) 设置<p>开启的情况下使用的kmskeyid</p>
  */
 class RabbitMQClusterInfo extends AbstractModel
 {
@@ -248,6 +252,16 @@ class RabbitMQClusterInfo extends AbstractModel
     public $ConsumerTimeout;
 
     /**
+     * @var boolean <p>存储加密是否开启</p>
+     */
+    public $StoreEncryptEnabled;
+
+    /**
+     * @var string <p>开启的情况下使用的kmskeyid</p>
+     */
+    public $KmsKeyId;
+
+    /**
      * @param string $ClusterId <p>集群ID</p>
      * @param string $ClusterName <p>集群名称</p>
      * @param string $Region <p>地域信息</p>
@@ -280,6 +294,8 @@ class RabbitMQClusterInfo extends AbstractModel
      * @param float $ElasticTpsRatio <p>弹性tps倍数，默认弹1倍</p>
      * @param integer $MaxRedeliverCount <p>最大重投次数</p>
      * @param integer $ConsumerTimeout <p>消费超时时间，单位min</p>
+     * @param boolean $StoreEncryptEnabled <p>存储加密是否开启</p>
+     * @param string $KmsKeyId <p>开启的情况下使用的kmskeyid</p>
      */
     function __construct()
     {
@@ -430,6 +446,14 @@ class RabbitMQClusterInfo extends AbstractModel
 
         if (array_key_exists("ConsumerTimeout",$param) and $param["ConsumerTimeout"] !== null) {
             $this->ConsumerTimeout = $param["ConsumerTimeout"];
+        }
+
+        if (array_key_exists("StoreEncryptEnabled",$param) and $param["StoreEncryptEnabled"] !== null) {
+            $this->StoreEncryptEnabled = $param["StoreEncryptEnabled"];
+        }
+
+        if (array_key_exists("KmsKeyId",$param) and $param["KmsKeyId"] !== null) {
+            $this->KmsKeyId = $param["KmsKeyId"];
         }
     }
 }

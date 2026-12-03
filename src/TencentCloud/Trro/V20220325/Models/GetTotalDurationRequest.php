@@ -20,42 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetTotalDuration请求参数结构体
  *
- * @method integer getStartTime() 获取开始时间
- * @method void setStartTime(integer $StartTime) 设置开始时间
- * @method integer getEndTime() 获取结束时间
- * @method void setEndTime(integer $EndTime) 设置结束时间
- * @method string getProjectId() 获取项目id
- * @method void setProjectId(string $ProjectId) 设置项目id
- * @method string getDeviceId() 获取设备id，不传查全部
- * @method void setDeviceId(string $DeviceId) 设置设备id，不传查全部
+ * @method integer getStartTime() 获取<p>开始时间</p>
+ * @method void setStartTime(integer $StartTime) 设置<p>开始时间</p>
+ * @method integer getEndTime() 获取<p>结束时间</p>
+ * @method void setEndTime(integer $EndTime) 设置<p>结束时间</p>
+ * @method string getProjectId() 获取<p>项目id</p>
+ * @method void setProjectId(string $ProjectId) 设置<p>项目id</p>
+ * @method string getDeviceId() 获取<p>设备id，不传查全部</p>
+ * @method void setDeviceId(string $DeviceId) 设置<p>设备id，不传查全部</p>
  */
 class GetTotalDurationRequest extends AbstractModel
 {
     /**
-     * @var integer 开始时间
+     * @var integer <p>开始时间</p>
      */
     public $StartTime;
 
     /**
-     * @var integer 结束时间
+     * @var integer <p>结束时间</p>
      */
     public $EndTime;
 
     /**
-     * @var string 项目id
+     * @var string <p>项目id</p>
      */
     public $ProjectId;
 
     /**
-     * @var string 设备id，不传查全部
+     * @var string <p>设备id，不传查全部</p>
      */
     public $DeviceId;
 
     /**
-     * @param integer $StartTime 开始时间
-     * @param integer $EndTime 结束时间
-     * @param string $ProjectId 项目id
-     * @param string $DeviceId 设备id，不传查全部
+     * @param integer $StartTime <p>开始时间</p>
+     * @param integer $EndTime <p>结束时间</p>
+     * @param string $ProjectId <p>项目id</p>
+     * @param string $DeviceId <p>设备id，不传查全部</p>
      */
     function __construct()
     {

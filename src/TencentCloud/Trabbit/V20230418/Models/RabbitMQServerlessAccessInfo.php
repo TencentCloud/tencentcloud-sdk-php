@@ -20,34 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 公网访问信息
  *
- * @method string getPublicAccessEndpoint() 获取公网域名
- * @method void setPublicAccessEndpoint(string $PublicAccessEndpoint) 设置公网域名
- * @method string getPublicDataStreamStatus() 获取公网状态
- * @method void setPublicDataStreamStatus(string $PublicDataStreamStatus) 设置公网状态
- * @method string getPublicClbId() 获取公网CLB实例ID
- * @method void setPublicClbId(string $PublicClbId) 设置公网CLB实例ID
+ * @method string getPublicAccessEndpoint() 获取<p>公网域名</p>
+ * @method void setPublicAccessEndpoint(string $PublicAccessEndpoint) 设置<p>公网域名</p>
+ * @method string getPublicDataStreamStatus() 获取<p>公网状态</p>
+ * @method void setPublicDataStreamStatus(string $PublicDataStreamStatus) 设置<p>公网状态</p>
+ * @method string getPublicClbId() 获取<p>公网CLB实例ID</p>
+ * @method void setPublicClbId(string $PublicClbId) 设置<p>公网CLB实例ID</p>
+ * @method string getTlsPublicClbId() 获取<p>tls端口绑定的clb</p>
+ * @method void setTlsPublicClbId(string $TlsPublicClbId) 设置<p>tls端口绑定的clb</p>
+ * @method string getTlsPublicAccessEndpoint() 获取<p>tls公网接入点</p>
+ * @method void setTlsPublicAccessEndpoint(string $TlsPublicAccessEndpoint) 设置<p>tls公网接入点</p>
+ * @method string getTlsPublicDataStreamStatus() 获取<p>tls公网接入点状态</p>
+ * @method void setTlsPublicDataStreamStatus(string $TlsPublicDataStreamStatus) 设置<p>tls公网接入点状态</p>
  */
 class RabbitMQServerlessAccessInfo extends AbstractModel
 {
     /**
-     * @var string 公网域名
+     * @var string <p>公网域名</p>
      */
     public $PublicAccessEndpoint;
 
     /**
-     * @var string 公网状态
+     * @var string <p>公网状态</p>
      */
     public $PublicDataStreamStatus;
 
     /**
-     * @var string 公网CLB实例ID
+     * @var string <p>公网CLB实例ID</p>
      */
     public $PublicClbId;
 
     /**
-     * @param string $PublicAccessEndpoint 公网域名
-     * @param string $PublicDataStreamStatus 公网状态
-     * @param string $PublicClbId 公网CLB实例ID
+     * @var string <p>tls端口绑定的clb</p>
+     */
+    public $TlsPublicClbId;
+
+    /**
+     * @var string <p>tls公网接入点</p>
+     */
+    public $TlsPublicAccessEndpoint;
+
+    /**
+     * @var string <p>tls公网接入点状态</p>
+     */
+    public $TlsPublicDataStreamStatus;
+
+    /**
+     * @param string $PublicAccessEndpoint <p>公网域名</p>
+     * @param string $PublicDataStreamStatus <p>公网状态</p>
+     * @param string $PublicClbId <p>公网CLB实例ID</p>
+     * @param string $TlsPublicClbId <p>tls端口绑定的clb</p>
+     * @param string $TlsPublicAccessEndpoint <p>tls公网接入点</p>
+     * @param string $TlsPublicDataStreamStatus <p>tls公网接入点状态</p>
      */
     function __construct()
     {
@@ -72,6 +96,18 @@ class RabbitMQServerlessAccessInfo extends AbstractModel
 
         if (array_key_exists("PublicClbId",$param) and $param["PublicClbId"] !== null) {
             $this->PublicClbId = $param["PublicClbId"];
+        }
+
+        if (array_key_exists("TlsPublicClbId",$param) and $param["TlsPublicClbId"] !== null) {
+            $this->TlsPublicClbId = $param["TlsPublicClbId"];
+        }
+
+        if (array_key_exists("TlsPublicAccessEndpoint",$param) and $param["TlsPublicAccessEndpoint"] !== null) {
+            $this->TlsPublicAccessEndpoint = $param["TlsPublicAccessEndpoint"];
+        }
+
+        if (array_key_exists("TlsPublicDataStreamStatus",$param) and $param["TlsPublicDataStreamStatus"] !== null) {
+            $this->TlsPublicDataStreamStatus = $param["TlsPublicDataStreamStatus"];
         }
     }
 }

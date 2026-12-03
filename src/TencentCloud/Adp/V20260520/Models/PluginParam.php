@@ -20,42 +20,54 @@ use TencentCloud\Common\AbstractModel;
 /**
  * MCP插件参数信息
  *
- * @method boolean getIsGlobalHidden() 获取参数配置是否隐藏不可见
- * @method void setIsGlobalHidden(boolean $IsGlobalHidden) 设置参数配置是否隐藏不可见
- * @method boolean getIsRequired() 获取参数是否必填
- * @method void setIsRequired(boolean $IsRequired) 设置参数是否必填
- * @method string getName() 获取参数名称
- * @method void setName(string $Name) 设置参数名称
- * @method string getValue() 获取参数值
- * @method void setValue(string $Value) 设置参数值
+ * @method boolean getIsGlobalHidden() 获取<p>参数配置是否隐藏不可见</p>
+ * @method void setIsGlobalHidden(boolean $IsGlobalHidden) 设置<p>参数配置是否隐藏不可见</p>
+ * @method boolean getIsRequired() 获取<p>参数是否必填</p>
+ * @method void setIsRequired(boolean $IsRequired) 设置<p>参数是否必填</p>
+ * @method string getName() 获取<p>参数名称</p>
+ * @method void setName(string $Name) 设置<p>参数名称</p>
+ * @method string getValue() 获取<p>参数值</p>
+ * @method void setValue(string $Value) 设置<p>参数值</p>
+ * @method ParamValueConfig getDefaultValueConfig() 获取<p>默认值配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setDefaultValueConfig(ParamValueConfig $DefaultValueConfig) 设置<p>默认值配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class PluginParam extends AbstractModel
 {
     /**
-     * @var boolean 参数配置是否隐藏不可见
+     * @var boolean <p>参数配置是否隐藏不可见</p>
      */
     public $IsGlobalHidden;
 
     /**
-     * @var boolean 参数是否必填
+     * @var boolean <p>参数是否必填</p>
      */
     public $IsRequired;
 
     /**
-     * @var string 参数名称
+     * @var string <p>参数名称</p>
      */
     public $Name;
 
     /**
-     * @var string 参数值
+     * @var string <p>参数值</p>
      */
     public $Value;
 
     /**
-     * @param boolean $IsGlobalHidden 参数配置是否隐藏不可见
-     * @param boolean $IsRequired 参数是否必填
-     * @param string $Name 参数名称
-     * @param string $Value 参数值
+     * @var ParamValueConfig <p>默认值配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $DefaultValueConfig;
+
+    /**
+     * @param boolean $IsGlobalHidden <p>参数配置是否隐藏不可见</p>
+     * @param boolean $IsRequired <p>参数是否必填</p>
+     * @param string $Name <p>参数名称</p>
+     * @param string $Value <p>参数值</p>
+     * @param ParamValueConfig $DefaultValueConfig <p>默认值配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
     {
@@ -84,6 +96,11 @@ class PluginParam extends AbstractModel
 
         if (array_key_exists("Value",$param) and $param["Value"] !== null) {
             $this->Value = $param["Value"];
+        }
+
+        if (array_key_exists("DefaultValueConfig",$param) and $param["DefaultValueConfig"] !== null) {
+            $this->DefaultValueConfig = new ParamValueConfig();
+            $this->DefaultValueConfig->deserialize($param["DefaultValueConfig"]);
         }
     }
 }

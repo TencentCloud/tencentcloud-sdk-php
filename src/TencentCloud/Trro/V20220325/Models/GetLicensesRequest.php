@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetLicenses请求参数结构体
  *
- * @method integer getPageNum() 获取页码
- * @method void setPageNum(integer $PageNum) 设置页码
- * @method integer getPageSize() 获取页面数量
- * @method void setPageSize(integer $PageSize) 设置页面数量
- * @method string getProjectId() 获取projectId
- * @method void setProjectId(string $ProjectId) 设置projectId
- * @method string getDeviceId() 获取DeviceId
- * @method void setDeviceId(string $DeviceId) 设置DeviceId
- * @method integer getStatus() 获取license状态：0:未绑定；1:已绑定；2:已停服；3:已退费
- * @method void setStatus(integer $Status) 设置license状态：0:未绑定；1:已绑定；2:已停服；3:已退费
+ * @method integer getPageNum() 获取<p>页码</p>
+ * @method void setPageNum(integer $PageNum) 设置<p>页码</p>
+ * @method integer getPageSize() 获取<p>页面数量</p>
+ * @method void setPageSize(integer $PageSize) 设置<p>页面数量</p>
+ * @method string getProjectId() 获取<p>项目id</p>
+ * @method void setProjectId(string $ProjectId) 设置<p>项目id</p>
+ * @method string getDeviceId() 获取<p>设备id</p>
+ * @method void setDeviceId(string $DeviceId) 设置<p>设备id</p>
+ * @method integer getStatus() 获取<p>license状态：0:未绑定；1:已绑定；2:已停服；3:已退费</p>
+ * @method void setStatus(integer $Status) 设置<p>license状态：0:未绑定；1:已绑定；2:已停服；3:已退费</p>
  */
 class GetLicensesRequest extends AbstractModel
 {
     /**
-     * @var integer 页码
+     * @var integer <p>页码</p>
      */
     public $PageNum;
 
     /**
-     * @var integer 页面数量
+     * @var integer <p>页面数量</p>
      */
     public $PageSize;
 
     /**
-     * @var string projectId
+     * @var string <p>项目id</p>
      */
     public $ProjectId;
 
     /**
-     * @var string DeviceId
+     * @var string <p>设备id</p>
      */
     public $DeviceId;
 
     /**
-     * @var integer license状态：0:未绑定；1:已绑定；2:已停服；3:已退费
+     * @var integer <p>license状态：0:未绑定；1:已绑定；2:已停服；3:已退费</p>
      */
     public $Status;
 
     /**
-     * @param integer $PageNum 页码
-     * @param integer $PageSize 页面数量
-     * @param string $ProjectId projectId
-     * @param string $DeviceId DeviceId
-     * @param integer $Status license状态：0:未绑定；1:已绑定；2:已停服；3:已退费
+     * @param integer $PageNum <p>页码</p>
+     * @param integer $PageSize <p>页面数量</p>
+     * @param string $ProjectId <p>项目id</p>
+     * @param string $DeviceId <p>设备id</p>
+     * @param integer $Status <p>license状态：0:未绑定；1:已绑定；2:已停服；3:已退费</p>
      */
     function __construct()
     {

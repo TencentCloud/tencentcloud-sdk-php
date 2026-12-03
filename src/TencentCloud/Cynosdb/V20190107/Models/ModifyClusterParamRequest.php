@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyClusterParam请求参数结构体
  *
- * @method string getClusterId() 获取集群ID
- * @method void setClusterId(string $ClusterId) 设置集群ID
- * @method array getParamList() 获取要修改的参数列表。每一个元素是ParamName、CurrentValue和OldValue的组合。ParamName是参数名称，CurrentValue是当前值，OldValue是之前值且不做校验
- * @method void setParamList(array $ParamList) 设置要修改的参数列表。每一个元素是ParamName、CurrentValue和OldValue的组合。ParamName是参数名称，CurrentValue是当前值，OldValue是之前值且不做校验
- * @method string getIsInMaintainPeriod() 获取维护期间执行-yes,立即执行-no
- * @method void setIsInMaintainPeriod(string $IsInMaintainPeriod) 设置维护期间执行-yes,立即执行-no
+ * @method string getClusterId() 获取<p>集群ID</p>
+ * @method void setClusterId(string $ClusterId) 设置<p>集群ID</p>
+ * @method array getParamList() 获取<p>要修改的参数列表。每一个元素是ParamName、CurrentValue和OldValue的组合。ParamName是参数名称，CurrentValue是当前值，OldValue是之前值且不做校验</p>
+ * @method void setParamList(array $ParamList) 设置<p>要修改的参数列表。每一个元素是ParamName、CurrentValue和OldValue的组合。ParamName是参数名称，CurrentValue是当前值，OldValue是之前值且不做校验</p>
+ * @method string getIsInMaintainPeriod() 获取<p>维护期间执行-yes,立即执行-no</p>
+ * @method void setIsInMaintainPeriod(string $IsInMaintainPeriod) 设置<p>维护期间执行-yes,立即执行-no</p>
  */
 class ModifyClusterParamRequest extends AbstractModel
 {
     /**
-     * @var string 集群ID
+     * @var string <p>集群ID</p>
      */
     public $ClusterId;
 
     /**
-     * @var array 要修改的参数列表。每一个元素是ParamName、CurrentValue和OldValue的组合。ParamName是参数名称，CurrentValue是当前值，OldValue是之前值且不做校验
+     * @var array <p>要修改的参数列表。每一个元素是ParamName、CurrentValue和OldValue的组合。ParamName是参数名称，CurrentValue是当前值，OldValue是之前值且不做校验</p>
      */
     public $ParamList;
 
     /**
-     * @var string 维护期间执行-yes,立即执行-no
+     * @var string <p>维护期间执行-yes,立即执行-no</p>
      */
     public $IsInMaintainPeriod;
 
     /**
-     * @param string $ClusterId 集群ID
-     * @param array $ParamList 要修改的参数列表。每一个元素是ParamName、CurrentValue和OldValue的组合。ParamName是参数名称，CurrentValue是当前值，OldValue是之前值且不做校验
-     * @param string $IsInMaintainPeriod 维护期间执行-yes,立即执行-no
+     * @param string $ClusterId <p>集群ID</p>
+     * @param array $ParamList <p>要修改的参数列表。每一个元素是ParamName、CurrentValue和OldValue的组合。ParamName是参数名称，CurrentValue是当前值，OldValue是之前值且不做校验</p>
+     * @param string $IsInMaintainPeriod <p>维护期间执行-yes,立即执行-no</p>
      */
     function __construct()
     {

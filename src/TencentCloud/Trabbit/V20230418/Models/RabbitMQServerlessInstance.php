@@ -20,190 +20,194 @@ use TencentCloud\Common\AbstractModel;
 /**
  * rabbitmq serverless 实例
  *
- * @method string getInstanceId() 获取实例Id
- * @method void setInstanceId(string $InstanceId) 设置实例Id
- * @method string getInstanceName() 获取实例名称
- * @method void setInstanceName(string $InstanceName) 设置实例名称
- * @method string getInstanceVersion() 获取实例版本号
- * @method void setInstanceVersion(string $InstanceVersion) 设置实例版本号
- * @method integer getStatus() 获取实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败
- * @method void setStatus(integer $Status) 设置实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败
- * @method integer getMaxTps() 获取TPS
- * @method void setMaxTps(integer $MaxTps) 设置TPS
- * @method integer getMaxBandWidth() 获取带宽
- * @method void setMaxBandWidth(integer $MaxBandWidth) 设置带宽
- * @method integer getExpireTime() 获取集群过期时间
- * @method void setExpireTime(integer $ExpireTime) 设置集群过期时间
- * @method integer getAutoRenewFlag() 获取自动续费标记，0表示默认状态(用户未设置，即初始状态即手动续费)， 1表示自动续费，2表示明确不自动续费(用户设置)
- * @method void setAutoRenewFlag(integer $AutoRenewFlag) 设置自动续费标记，0表示默认状态(用户未设置，即初始状态即手动续费)， 1表示自动续费，2表示明确不自动续费(用户设置)
- * @method integer getPayMode() 获取0-后付费，1-预付费
- * @method void setPayMode(integer $PayMode) 设置0-后付费，1-预付费
- * @method string getRemark() 获取备注
- * @method void setRemark(string $Remark) 设置备注
- * @method string getSpecName() 获取集群规格
- * @method void setSpecName(string $SpecName) 设置集群规格
- * @method string getExceptionInformation() 获取异常信息
- * @method void setExceptionInformation(string $ExceptionInformation) 设置异常信息
- * @method string getPublicAccessEndpoint() 获取公网接入点
- * @method void setPublicAccessEndpoint(string $PublicAccessEndpoint) 设置公网接入点
- * @method array getVpcs() 获取私有网络接入点
- * @method void setVpcs(array $Vpcs) 设置私有网络接入点
- * @method integer getClusterStatus() 获取实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败
-
- * @method void setClusterStatus(integer $ClusterStatus) 设置实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败
-
- * @method integer getInstanceType() 获取集群类型：1
- * @method void setInstanceType(integer $InstanceType) 设置集群类型：1
- * @method integer getCreateTime() 获取过期时间
- * @method void setCreateTime(integer $CreateTime) 设置过期时间
- * @method integer getNodeCount() 获取为了兼容托管版，固定值 0
- * @method void setNodeCount(integer $NodeCount) 设置为了兼容托管版，固定值 0
- * @method integer getMaxStorage() 获取为了兼容托管版，固定值 0
- * @method void setMaxStorage(integer $MaxStorage) 设置为了兼容托管版，固定值 0
- * @method integer getIsolatedTime() 获取隔离时间
- * @method void setIsolatedTime(integer $IsolatedTime) 设置隔离时间
- * @method string getServerlessExt() 获取Serverless 扩展字段
- * @method void setServerlessExt(string $ServerlessExt) 设置Serverless 扩展字段
- * @method array getTags() 获取实例标签列表
- * @method void setTags(array $Tags) 设置实例标签列表
+ * @method string getInstanceId() 获取<p>实例Id</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>实例Id</p>
+ * @method string getInstanceName() 获取<p>实例名称</p>
+ * @method void setInstanceName(string $InstanceName) 设置<p>实例名称</p>
+ * @method string getInstanceVersion() 获取<p>实例版本号</p>
+ * @method void setInstanceVersion(string $InstanceVersion) 设置<p>实例版本号</p>
+ * @method integer getStatus() 获取<p>实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败</p>
+ * @method void setStatus(integer $Status) 设置<p>实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败</p>
+ * @method integer getMaxTps() 获取<p>TPS</p>
+ * @method void setMaxTps(integer $MaxTps) 设置<p>TPS</p>
+ * @method integer getMaxBandWidth() 获取<p>带宽</p>
+ * @method void setMaxBandWidth(integer $MaxBandWidth) 设置<p>带宽</p>
+ * @method integer getExpireTime() 获取<p>集群过期时间</p>
+ * @method void setExpireTime(integer $ExpireTime) 设置<p>集群过期时间</p>
+ * @method integer getAutoRenewFlag() 获取<p>自动续费标记，0表示默认状态(用户未设置，即初始状态即手动续费)， 1表示自动续费，2表示明确不自动续费(用户设置)</p>
+ * @method void setAutoRenewFlag(integer $AutoRenewFlag) 设置<p>自动续费标记，0表示默认状态(用户未设置，即初始状态即手动续费)， 1表示自动续费，2表示明确不自动续费(用户设置)</p>
+ * @method integer getPayMode() 获取<p>0-后付费，1-预付费</p>
+ * @method void setPayMode(integer $PayMode) 设置<p>0-后付费，1-预付费</p>
+ * @method string getRemark() 获取<p>备注</p>
+ * @method void setRemark(string $Remark) 设置<p>备注</p>
+ * @method string getSpecName() 获取<p>集群规格</p>
+ * @method void setSpecName(string $SpecName) 设置<p>集群规格</p>
+ * @method string getExceptionInformation() 获取<p>异常信息</p>
+ * @method void setExceptionInformation(string $ExceptionInformation) 设置<p>异常信息</p>
+ * @method string getPublicAccessEndpoint() 获取<p>公网接入点</p>
+ * @method void setPublicAccessEndpoint(string $PublicAccessEndpoint) 设置<p>公网接入点</p>
+ * @method array getVpcs() 获取<p>私有网络接入点</p>
+ * @method void setVpcs(array $Vpcs) 设置<p>私有网络接入点</p>
+ * @method integer getClusterStatus() 获取<p>实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败</p>
+ * @method void setClusterStatus(integer $ClusterStatus) 设置<p>实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败</p>
+ * @method integer getInstanceType() 获取<p>集群类型：1</p>
+ * @method void setInstanceType(integer $InstanceType) 设置<p>集群类型：1</p>
+ * @method integer getCreateTime() 获取<p>过期时间</p>
+ * @method void setCreateTime(integer $CreateTime) 设置<p>过期时间</p>
+ * @method integer getNodeCount() 获取<p>为了兼容托管版，固定值 0</p>
+ * @method void setNodeCount(integer $NodeCount) 设置<p>为了兼容托管版，固定值 0</p>
+ * @method integer getMaxStorage() 获取<p>为了兼容托管版，固定值 0</p>
+ * @method void setMaxStorage(integer $MaxStorage) 设置<p>为了兼容托管版，固定值 0</p>
+ * @method integer getIsolatedTime() 获取<p>隔离时间</p>
+ * @method void setIsolatedTime(integer $IsolatedTime) 设置<p>隔离时间</p>
+ * @method string getServerlessExt() 获取<p>Serverless 扩展字段</p>
+ * @method void setServerlessExt(string $ServerlessExt) 设置<p>Serverless 扩展字段</p>
+ * @method array getTags() 获取<p>实例标签列表</p>
+ * @method void setTags(array $Tags) 设置<p>实例标签列表</p>
+ * @method string getTlsPublicAccessEndpoint() 获取<p>公网TLS接入点</p>
+ * @method void setTlsPublicAccessEndpoint(string $TlsPublicAccessEndpoint) 设置<p>公网TLS接入点</p>
  */
 class RabbitMQServerlessInstance extends AbstractModel
 {
     /**
-     * @var string 实例Id
+     * @var string <p>实例Id</p>
      */
     public $InstanceId;
 
     /**
-     * @var string 实例名称
+     * @var string <p>实例名称</p>
      */
     public $InstanceName;
 
     /**
-     * @var string 实例版本号
+     * @var string <p>实例版本号</p>
      */
     public $InstanceVersion;
 
     /**
-     * @var integer 实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败
+     * @var integer <p>实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败</p>
      */
     public $Status;
 
     /**
-     * @var integer TPS
+     * @var integer <p>TPS</p>
      */
     public $MaxTps;
 
     /**
-     * @var integer 带宽
+     * @var integer <p>带宽</p>
      */
     public $MaxBandWidth;
 
     /**
-     * @var integer 集群过期时间
+     * @var integer <p>集群过期时间</p>
      */
     public $ExpireTime;
 
     /**
-     * @var integer 自动续费标记，0表示默认状态(用户未设置，即初始状态即手动续费)， 1表示自动续费，2表示明确不自动续费(用户设置)
+     * @var integer <p>自动续费标记，0表示默认状态(用户未设置，即初始状态即手动续费)， 1表示自动续费，2表示明确不自动续费(用户设置)</p>
      */
     public $AutoRenewFlag;
 
     /**
-     * @var integer 0-后付费，1-预付费
+     * @var integer <p>0-后付费，1-预付费</p>
      */
     public $PayMode;
 
     /**
-     * @var string 备注
+     * @var string <p>备注</p>
      */
     public $Remark;
 
     /**
-     * @var string 集群规格
+     * @var string <p>集群规格</p>
      */
     public $SpecName;
 
     /**
-     * @var string 异常信息
+     * @var string <p>异常信息</p>
      */
     public $ExceptionInformation;
 
     /**
-     * @var string 公网接入点
+     * @var string <p>公网接入点</p>
      */
     public $PublicAccessEndpoint;
 
     /**
-     * @var array 私有网络接入点
+     * @var array <p>私有网络接入点</p>
      */
     public $Vpcs;
 
     /**
-     * @var integer 实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败
-
+     * @var integer <p>实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败</p>
      */
     public $ClusterStatus;
 
     /**
-     * @var integer 集群类型：1
+     * @var integer <p>集群类型：1</p>
      */
     public $InstanceType;
 
     /**
-     * @var integer 过期时间
+     * @var integer <p>过期时间</p>
      */
     public $CreateTime;
 
     /**
-     * @var integer 为了兼容托管版，固定值 0
+     * @var integer <p>为了兼容托管版，固定值 0</p>
      */
     public $NodeCount;
 
     /**
-     * @var integer 为了兼容托管版，固定值 0
+     * @var integer <p>为了兼容托管版，固定值 0</p>
      */
     public $MaxStorage;
 
     /**
-     * @var integer 隔离时间
+     * @var integer <p>隔离时间</p>
      */
     public $IsolatedTime;
 
     /**
-     * @var string Serverless 扩展字段
+     * @var string <p>Serverless 扩展字段</p>
      */
     public $ServerlessExt;
 
     /**
-     * @var array 实例标签列表
+     * @var array <p>实例标签列表</p>
      */
     public $Tags;
 
     /**
-     * @param string $InstanceId 实例Id
-     * @param string $InstanceName 实例名称
-     * @param string $InstanceVersion 实例版本号
-     * @param integer $Status 实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败
-     * @param integer $MaxTps TPS
-     * @param integer $MaxBandWidth 带宽
-     * @param integer $ExpireTime 集群过期时间
-     * @param integer $AutoRenewFlag 自动续费标记，0表示默认状态(用户未设置，即初始状态即手动续费)， 1表示自动续费，2表示明确不自动续费(用户设置)
-     * @param integer $PayMode 0-后付费，1-预付费
-     * @param string $Remark 备注
-     * @param string $SpecName 集群规格
-     * @param string $ExceptionInformation 异常信息
-     * @param string $PublicAccessEndpoint 公网接入点
-     * @param array $Vpcs 私有网络接入点
-     * @param integer $ClusterStatus 实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败
+     * @var string <p>公网TLS接入点</p>
+     */
+    public $TlsPublicAccessEndpoint;
 
-     * @param integer $InstanceType 集群类型：1
-     * @param integer $CreateTime 过期时间
-     * @param integer $NodeCount 为了兼容托管版，固定值 0
-     * @param integer $MaxStorage 为了兼容托管版，固定值 0
-     * @param integer $IsolatedTime 隔离时间
-     * @param string $ServerlessExt Serverless 扩展字段
-     * @param array $Tags 实例标签列表
+    /**
+     * @param string $InstanceId <p>实例Id</p>
+     * @param string $InstanceName <p>实例名称</p>
+     * @param string $InstanceVersion <p>实例版本号</p>
+     * @param integer $Status <p>实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败</p>
+     * @param integer $MaxTps <p>TPS</p>
+     * @param integer $MaxBandWidth <p>带宽</p>
+     * @param integer $ExpireTime <p>集群过期时间</p>
+     * @param integer $AutoRenewFlag <p>自动续费标记，0表示默认状态(用户未设置，即初始状态即手动续费)， 1表示自动续费，2表示明确不自动续费(用户设置)</p>
+     * @param integer $PayMode <p>0-后付费，1-预付费</p>
+     * @param string $Remark <p>备注</p>
+     * @param string $SpecName <p>集群规格</p>
+     * @param string $ExceptionInformation <p>异常信息</p>
+     * @param string $PublicAccessEndpoint <p>公网接入点</p>
+     * @param array $Vpcs <p>私有网络接入点</p>
+     * @param integer $ClusterStatus <p>实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败</p>
+     * @param integer $InstanceType <p>集群类型：1</p>
+     * @param integer $CreateTime <p>过期时间</p>
+     * @param integer $NodeCount <p>为了兼容托管版，固定值 0</p>
+     * @param integer $MaxStorage <p>为了兼容托管版，固定值 0</p>
+     * @param integer $IsolatedTime <p>隔离时间</p>
+     * @param string $ServerlessExt <p>Serverless 扩展字段</p>
+     * @param array $Tags <p>实例标签列表</p>
+     * @param string $TlsPublicAccessEndpoint <p>公网TLS接入点</p>
      */
     function __construct()
     {
@@ -314,6 +318,10 @@ class RabbitMQServerlessInstance extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->Tags, $obj);
             }
+        }
+
+        if (array_key_exists("TlsPublicAccessEndpoint",$param) and $param["TlsPublicAccessEndpoint"] !== null) {
+            $this->TlsPublicAccessEndpoint = $param["TlsPublicAccessEndpoint"];
         }
     }
 }

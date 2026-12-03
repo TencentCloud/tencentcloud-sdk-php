@@ -24,10 +24,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setInstanceId(string $InstanceId) 设置<p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
  * @method string getDestination() 获取<p>目标集群的集群ID</p>
  * @method void setDestination(string $Destination) 设置<p>目标集群的集群ID</p>
- * @method string getCaSn() 获取<p>CA证书的SN</p>
- * @method void setCaSn(string $CaSn) 设置<p>CA证书的SN</p>
- * @method string getDeviceCertificateSn() 获取<p>设备证书的SN</p>
- * @method void setDeviceCertificateSn(string $DeviceCertificateSn) 设置<p>设备证书的SN</p>
+ * @method string getCaSn() 获取<p>CA证书的ID号</p>
+ * @method void setCaSn(string $CaSn) 设置<p>CA证书的ID号</p>
+ * @method string getDeviceCertificateSn() 获取<p>设备证书的ID号</p>
+ * @method void setDeviceCertificateSn(string $DeviceCertificateSn) 设置<p>设备证书的ID号</p>
  * @method integer getModificationTimeStart() 获取<p>同步发生开始时间（毫秒级时间戳）</p>
  * @method void setModificationTimeStart(integer $ModificationTimeStart) 设置<p>同步发生开始时间（毫秒级时间戳）</p>
  * @method integer getModificationTimeEnd() 获取<p>同步结束时间（毫秒级时间戳）</p>
@@ -48,12 +48,12 @@ class DescribeDeviceCertificateBackupHistoryRequest extends AbstractModel
     public $Destination;
 
     /**
-     * @var string <p>CA证书的SN</p>
+     * @var string <p>CA证书的ID号</p>
      */
     public $CaSn;
 
     /**
-     * @var string <p>设备证书的SN</p>
+     * @var string <p>设备证书的ID号</p>
      */
     public $DeviceCertificateSn;
 
@@ -75,8 +75,8 @@ class DescribeDeviceCertificateBackupHistoryRequest extends AbstractModel
     /**
      * @param string $InstanceId <p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
      * @param string $Destination <p>目标集群的集群ID</p>
-     * @param string $CaSn <p>CA证书的SN</p>
-     * @param string $DeviceCertificateSn <p>设备证书的SN</p>
+     * @param string $CaSn <p>CA证书的ID号</p>
+     * @param string $DeviceCertificateSn <p>设备证书的ID号</p>
      * @param integer $ModificationTimeStart <p>同步发生开始时间（毫秒级时间戳）</p>
      * @param integer $ModificationTimeEnd <p>同步结束时间（毫秒级时间戳）</p>
      * @param integer $Limit <p>查询条数，默认20，最大1024</p>

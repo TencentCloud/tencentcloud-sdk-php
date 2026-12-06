@@ -20,154 +20,170 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Token Plan 企业版套餐调用明细项（字段与 CLS 日志对齐）
  *
- * @method string getUin() 获取主账号 UIN。
- * @method void setUin(string $Uin) 设置主账号 UIN。
- * @method string getModelName() 获取模型名称。
- * @method void setModelName(string $ModelName) 设置模型名称。
- * @method string getApiKeyId() 获取APIKey ID。
- * @method void setApiKeyId(string $ApiKeyId) 设置APIKey ID。
- * @method string getApiKeyName() 获取APIKey 名称。
- * @method void setApiKeyName(string $ApiKeyName) 设置APIKey 名称。
- * @method string getRequestId() 获取请求 ID。
- * @method void setRequestId(string $RequestId) 设置请求 ID。
- * @method string getRequestTime() 获取请求时间（RFC3339 格式）。
- * @method void setRequestTime(string $RequestTime) 设置请求时间（RFC3339 格式）。
- * @method integer getInputToken() 获取输入 token 数。
- * @method void setInputToken(integer $InputToken) 设置输入 token 数。
- * @method integer getCacheToken() 获取缓存 token 数。
- * @method void setCacheToken(integer $CacheToken) 设置缓存 token 数。
- * @method integer getOutputToken() 获取输出 token 数。
- * @method void setOutputToken(integer $OutputToken) 设置输出 token 数。
- * @method integer getTotalToken() 获取总 token 数。
- * @method void setTotalToken(integer $TotalToken) 设置总 token 数。
- * @method string getInputQuota() 获取未命中缓存输入消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
- * @method void setInputQuota(string $InputQuota) 设置未命中缓存输入消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
- * @method string getCacheQuota() 获取缓存消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
- * @method void setCacheQuota(string $CacheQuota) 设置缓存消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
- * @method string getOutputQuota() 获取输出消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
- * @method void setOutputQuota(string $OutputQuota) 设置输出消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
- * @method string getTotalQuota() 获取总消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
- * @method void setTotalQuota(string $TotalQuota) 设置总消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
+ * @method string getUin() 获取<p>主账号 UIN。</p>
+ * @method void setUin(string $Uin) 设置<p>主账号 UIN。</p>
+ * @method string getModelName() 获取<p>模型名称。</p>
+ * @method void setModelName(string $ModelName) 设置<p>模型名称。</p>
+ * @method string getApiKeyId() 获取<p>APIKey ID。</p>
+ * @method void setApiKeyId(string $ApiKeyId) 设置<p>APIKey ID。</p>
+ * @method string getApiKeyName() 获取<p>APIKey 名称。</p>
+ * @method void setApiKeyName(string $ApiKeyName) 设置<p>APIKey 名称。</p>
+ * @method string getRequestId() 获取<p>请求 ID。</p>
+ * @method void setRequestId(string $RequestId) 设置<p>请求 ID。</p>
+ * @method string getRequestTime() 获取<p>请求时间（RFC3339 格式）。</p>
+ * @method void setRequestTime(string $RequestTime) 设置<p>请求时间（RFC3339 格式）。</p>
+ * @method integer getInputToken() 获取<p>输入 token 数。</p>
+ * @method void setInputToken(integer $InputToken) 设置<p>输入 token 数。</p>
+ * @method integer getCacheToken() 获取<p>缓存 token 数。</p>
+ * @method void setCacheToken(integer $CacheToken) 设置<p>缓存 token 数。</p>
+ * @method integer getOutputToken() 获取<p>输出 token 数。</p>
+ * @method void setOutputToken(integer $OutputToken) 设置<p>输出 token 数。</p>
+ * @method integer getTotalToken() 获取<p>总 token 数。</p>
+ * @method void setTotalToken(integer $TotalToken) 设置<p>总 token 数。</p>
+ * @method string getInputQuota() 获取<p>未命中缓存输入消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
+ * @method void setInputQuota(string $InputQuota) 设置<p>未命中缓存输入消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
+ * @method string getCacheQuota() 获取<p>缓存消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
+ * @method void setCacheQuota(string $CacheQuota) 设置<p>缓存消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
+ * @method string getOutputQuota() 获取<p>输出消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
+ * @method void setOutputQuota(string $OutputQuota) 设置<p>输出消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
+ * @method string getTotalQuota() 获取<p>总消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
+ * @method void setTotalQuota(string $TotalQuota) 设置<p>总消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
+ * @method string getProtocol() 获取<p>协议类型，如 /plan/v3/chat/completions</p>
+ * @method void setProtocol(string $Protocol) 设置<p>协议类型，如 /plan/v3/chat/completions</p>
+ * @method string getSessionId() 获取<p>客户端会话标识（X-Session-ID 原值，≤256 字节）</p>
+ * @method void setSessionId(string $SessionId) 设置<p>客户端会话标识（X-Session-ID 原值，≤256 字节）</p>
+ * @method string getCacheWrite5mQuota() 获取<p>写缓存（5 分钟 TTL）积分</p>
+ * @method void setCacheWrite5mQuota(string $CacheWrite5mQuota) 设置<p>写缓存（5 分钟 TTL）积分</p>
+ * @method string getCacheWrite1hQuota() 获取<p>写缓存（1 小时 TTL）积分</p>
+ * @method void setCacheWrite1hQuota(string $CacheWrite1hQuota) 设置<p>写缓存（1 小时 TTL）积分</p>
+ * @method integer getCacheWrite5mToken() 获取<p>写缓存（5 分钟 TTL）token 数。</p>
+ * @method void setCacheWrite5mToken(integer $CacheWrite5mToken) 设置<p>写缓存（5 分钟 TTL）token 数。</p>
+ * @method integer getCacheWrite1hToken() 获取<p>写缓存（1 小时 TTL）token 数。</p>
+ * @method void setCacheWrite1hToken(integer $CacheWrite1hToken) 设置<p>写缓存（1 小时 TTL）token 数。</p>
  */
 class UsageDetailItem extends AbstractModel
 {
     /**
-     * @var string 主账号 UIN。
+     * @var string <p>主账号 UIN。</p>
      */
     public $Uin;
 
     /**
-     * @var string 模型名称。
+     * @var string <p>模型名称。</p>
      */
     public $ModelName;
 
     /**
-     * @var string APIKey ID。
+     * @var string <p>APIKey ID。</p>
      */
     public $ApiKeyId;
 
     /**
-     * @var string APIKey 名称。
+     * @var string <p>APIKey 名称。</p>
      */
     public $ApiKeyName;
 
     /**
-     * @var string 请求 ID。
+     * @var string <p>请求 ID。</p>
      */
     public $RequestId;
 
     /**
-     * @var string 请求时间（RFC3339 格式）。
+     * @var string <p>请求时间（RFC3339 格式）。</p>
      */
     public $RequestTime;
 
     /**
-     * @var integer 输入 token 数。
+     * @var integer <p>输入 token 数。</p>
      */
     public $InputToken;
 
     /**
-     * @var integer 缓存 token 数。
+     * @var integer <p>缓存 token 数。</p>
      */
     public $CacheToken;
 
     /**
-     * @var integer 输出 token 数。
+     * @var integer <p>输出 token 数。</p>
      */
     public $OutputToken;
 
     /**
-     * @var integer 总 token 数。
+     * @var integer <p>总 token 数。</p>
      */
     public $TotalToken;
 
     /**
-     * @var string 未命中缓存输入消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
+     * @var string <p>未命中缓存输入消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
      */
     public $InputQuota;
 
     /**
-     * @var string 缓存消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
+     * @var string <p>缓存消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
      */
     public $CacheQuota;
 
     /**
-     * @var string 输出消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
+     * @var string <p>输出消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
      */
     public $OutputQuota;
 
     /**
-     * @var string 总消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
+     * @var string <p>总消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
      */
     public $TotalQuota;
 
     /**
-     * @param string $Uin 主账号 UIN。
-     * @param string $ModelName 模型名称。
-     * @param string $ApiKeyId APIKey ID。
-     * @param string $ApiKeyName APIKey 名称。
-     * @param string $RequestId 请求 ID。
-     * @param string $RequestTime 请求时间（RFC3339 格式）。
-     * @param integer $InputToken 输入 token 数。
-     * @param integer $CacheToken 缓存 token 数。
-     * @param integer $OutputToken 输出 token 数。
-     * @param integer $TotalToken 总 token 数。
-     * @param string $InputQuota 未命中缓存输入消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
-     * @param string $CacheQuota 缓存消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
-     * @param string $OutputQuota 输出消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
-     * @param string $TotalQuota 总消耗额度。单位说明如下：
-- 套餐类型为专业套餐（enterprise），单位取值为积分；
-- 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
+     * @var string <p>协议类型，如 /plan/v3/chat/completions</p>
+     */
+    public $Protocol;
+
+    /**
+     * @var string <p>客户端会话标识（X-Session-ID 原值，≤256 字节）</p>
+     */
+    public $SessionId;
+
+    /**
+     * @var string <p>写缓存（5 分钟 TTL）积分</p>
+     */
+    public $CacheWrite5mQuota;
+
+    /**
+     * @var string <p>写缓存（1 小时 TTL）积分</p>
+     */
+    public $CacheWrite1hQuota;
+
+    /**
+     * @var integer <p>写缓存（5 分钟 TTL）token 数。</p>
+     */
+    public $CacheWrite5mToken;
+
+    /**
+     * @var integer <p>写缓存（1 小时 TTL）token 数。</p>
+     */
+    public $CacheWrite1hToken;
+
+    /**
+     * @param string $Uin <p>主账号 UIN。</p>
+     * @param string $ModelName <p>模型名称。</p>
+     * @param string $ApiKeyId <p>APIKey ID。</p>
+     * @param string $ApiKeyName <p>APIKey 名称。</p>
+     * @param string $RequestId <p>请求 ID。</p>
+     * @param string $RequestTime <p>请求时间（RFC3339 格式）。</p>
+     * @param integer $InputToken <p>输入 token 数。</p>
+     * @param integer $CacheToken <p>缓存 token 数。</p>
+     * @param integer $OutputToken <p>输出 token 数。</p>
+     * @param integer $TotalToken <p>总 token 数。</p>
+     * @param string $InputQuota <p>未命中缓存输入消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
+     * @param string $CacheQuota <p>缓存消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
+     * @param string $OutputQuota <p>输出消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
+     * @param string $TotalQuota <p>总消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
+     * @param string $Protocol <p>协议类型，如 /plan/v3/chat/completions</p>
+     * @param string $SessionId <p>客户端会话标识（X-Session-ID 原值，≤256 字节）</p>
+     * @param string $CacheWrite5mQuota <p>写缓存（5 分钟 TTL）积分</p>
+     * @param string $CacheWrite1hQuota <p>写缓存（1 小时 TTL）积分</p>
+     * @param integer $CacheWrite5mToken <p>写缓存（5 分钟 TTL）token 数。</p>
+     * @param integer $CacheWrite1hToken <p>写缓存（1 小时 TTL）token 数。</p>
      */
     function __construct()
     {
@@ -236,6 +252,30 @@ class UsageDetailItem extends AbstractModel
 
         if (array_key_exists("TotalQuota",$param) and $param["TotalQuota"] !== null) {
             $this->TotalQuota = $param["TotalQuota"];
+        }
+
+        if (array_key_exists("Protocol",$param) and $param["Protocol"] !== null) {
+            $this->Protocol = $param["Protocol"];
+        }
+
+        if (array_key_exists("SessionId",$param) and $param["SessionId"] !== null) {
+            $this->SessionId = $param["SessionId"];
+        }
+
+        if (array_key_exists("CacheWrite5mQuota",$param) and $param["CacheWrite5mQuota"] !== null) {
+            $this->CacheWrite5mQuota = $param["CacheWrite5mQuota"];
+        }
+
+        if (array_key_exists("CacheWrite1hQuota",$param) and $param["CacheWrite1hQuota"] !== null) {
+            $this->CacheWrite1hQuota = $param["CacheWrite1hQuota"];
+        }
+
+        if (array_key_exists("CacheWrite5mToken",$param) and $param["CacheWrite5mToken"] !== null) {
+            $this->CacheWrite5mToken = $param["CacheWrite5mToken"];
+        }
+
+        if (array_key_exists("CacheWrite1hToken",$param) and $param["CacheWrite1hToken"] !== null) {
+            $this->CacheWrite1hToken = $param["CacheWrite1hToken"];
         }
     }
 }

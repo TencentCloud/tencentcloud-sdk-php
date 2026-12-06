@@ -42,6 +42,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setIsDefault(integer $IsDefault) 设置<p>是否为默认队列</p>
  * @method integer getQueueType() 获取<p>队列类型：1-独占型，2-共享型</p>
  * @method void setQueueType(integer $QueueType) 设置<p>队列类型：1-独占型，2-共享型</p>
+ * @method string getHybridElasticStatus() 获取<p>队列混合计费弹性状态（由队列开关与分区按量身份状态派生）</p><p>枚举值：</p><ul><li>NONE：未开通</li><li>PENDING：已提交开通，等待分区按量身份创建完成</li><li>ENABLED：已开通，分区按量身份运行中</li><li>FROZEN：已开通，但分区按量身份非运行中（欠费冻结等），弹性量已清零，恢复前不可扩容</li></ul>
+ * @method void setHybridElasticStatus(string $HybridElasticStatus) 设置<p>队列混合计费弹性状态（由队列开关与分区按量身份状态派生）</p><p>枚举值：</p><ul><li>NONE：未开通</li><li>PENDING：已提交开通，等待分区按量身份创建完成</li><li>ENABLED：已开通，分区按量身份运行中</li><li>FROZEN：已开通，但分区按量身份非运行中（欠费冻结等），弹性量已清零，恢复前不可扩容</li></ul>
+ * @method integer getMaxElasticCu() 获取<p>队列级混合弹性上限（CU），开通（HybridElasticEnabled=true）/修改（MaxElasticCu）时指定</p><p>仅 PENDING / ENABLED / FROZEN 状态的队列返回；未开通（NONE）或已关闭（自然回落中）时省略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setMaxElasticCu(integer $MaxElasticCu) 设置<p>队列级混合弹性上限（CU），开通（HybridElasticEnabled=true）/修改（MaxElasticCu）时指定</p><p>仅 PENDING / ENABLED / FROZEN 状态的队列返回；未开通（NONE）或已关闭（自然回落中）时省略</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class QueueInfo extends AbstractModel
 {
@@ -89,6 +95,17 @@ class QueueInfo extends AbstractModel
     public $QueueType;
 
     /**
+     * @var string <p>队列混合计费弹性状态（由队列开关与分区按量身份状态派生）</p><p>枚举值：</p><ul><li>NONE：未开通</li><li>PENDING：已提交开通，等待分区按量身份创建完成</li><li>ENABLED：已开通，分区按量身份运行中</li><li>FROZEN：已开通，但分区按量身份非运行中（欠费冻结等），弹性量已清零，恢复前不可扩容</li></ul>
+     */
+    public $HybridElasticStatus;
+
+    /**
+     * @var integer <p>队列级混合弹性上限（CU），开通（HybridElasticEnabled=true）/修改（MaxElasticCu）时指定</p><p>仅 PENDING / ENABLED / FROZEN 状态的队列返回；未开通（NONE）或已关闭（自然回落中）时省略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $MaxElasticCu;
+
+    /**
      * @param integer $Id <p>队列ID</p>
      * @param string $QueueName <p>不可变的Code</p>
      * @param string $Alias <p>队列别名（用户可改显示名）；alias 为空时回落为 QueueName</p>
@@ -100,6 +117,9 @@ class QueueInfo extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param integer $IsDefault <p>是否为默认队列</p>
      * @param integer $QueueType <p>队列类型：1-独占型，2-共享型</p>
+     * @param string $HybridElasticStatus <p>队列混合计费弹性状态（由队列开关与分区按量身份状态派生）</p><p>枚举值：</p><ul><li>NONE：未开通</li><li>PENDING：已提交开通，等待分区按量身份创建完成</li><li>ENABLED：已开通，分区按量身份运行中</li><li>FROZEN：已开通，但分区按量身份非运行中（欠费冻结等），弹性量已清零，恢复前不可扩容</li></ul>
+     * @param integer $MaxElasticCu <p>队列级混合弹性上限（CU），开通（HybridElasticEnabled=true）/修改（MaxElasticCu）时指定</p><p>仅 PENDING / ENABLED / FROZEN 状态的队列返回；未开通（NONE）或已关闭（自然回落中）时省略</p>
+注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
     {
@@ -154,6 +174,14 @@ class QueueInfo extends AbstractModel
 
         if (array_key_exists("QueueType",$param) and $param["QueueType"] !== null) {
             $this->QueueType = $param["QueueType"];
+        }
+
+        if (array_key_exists("HybridElasticStatus",$param) and $param["HybridElasticStatus"] !== null) {
+            $this->HybridElasticStatus = $param["HybridElasticStatus"];
+        }
+
+        if (array_key_exists("MaxElasticCu",$param) and $param["MaxElasticCu"] !== null) {
+            $this->MaxElasticCu = $param["MaxElasticCu"];
         }
     }
 }

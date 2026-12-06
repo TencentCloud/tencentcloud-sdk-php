@@ -34,6 +34,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setLimit(integer $Limit) 设置<p>返回的记录条数，默认值：20。</p><p>取值范围：[1, 100]</p>
  * @method array getCategories() 获取<p>文件类型。匹配集合中的任意元素： <li>Video: 视频文件</li> <li>Audio: 音频文件</li> <li>Image: 图片文件</li></p>
  * @method void setCategories(array $Categories) 设置<p>文件类型。匹配集合中的任意元素： <li>Video: 视频文件</li> <li>Audio: 音频文件</li> <li>Image: 图片文件</li></p>
+ * @method array getClassIds() 获取<p>分类 ID 集合，匹配集合指定 ID 的分类及其所有子类。</p><li>数组长度限制：10。</li>
+ * @method void setClassIds(array $ClassIds) 设置<p>分类 ID 集合，匹配集合指定 ID 的分类及其所有子类。</p><li>数组长度限制：10。</li>
  * @method array getTags() 获取<p>标签集合，匹配集合中任意元素。</p><p>入参限制：单个标签长度限制：32个字符。数组长度限制：16。</p>
  * @method void setTags(array $Tags) 设置<p>标签集合，匹配集合中任意元素。</p><p>入参限制：单个标签长度限制：32个字符。数组长度限制：16。</p>
  * @method array getPersons() 获取<p>人物集合，匹配出现了所有传入人物的片段</p><p>入参限制：数组长度限制：16</p>
@@ -79,6 +81,11 @@ class SearchMediaBySemanticsRequest extends AbstractModel
     public $Categories;
 
     /**
+     * @var array <p>分类 ID 集合，匹配集合指定 ID 的分类及其所有子类。</p><li>数组长度限制：10。</li>
+     */
+    public $ClassIds;
+
+    /**
      * @var array <p>标签集合，匹配集合中任意元素。</p><p>入参限制：单个标签长度限制：32个字符。数组长度限制：16。</p>
      */
     public $Tags;
@@ -101,6 +108,7 @@ class SearchMediaBySemanticsRequest extends AbstractModel
      * @param string $KnowledgeBaseId <p>知识库ID，留空时将使用默认知识库。<br>当输入为图片时，必须选择MediaType=Image的知识库。</p>
      * @param integer $Limit <p>返回的记录条数，默认值：20。</p><p>取值范围：[1, 100]</p>
      * @param array $Categories <p>文件类型。匹配集合中的任意元素： <li>Video: 视频文件</li> <li>Audio: 音频文件</li> <li>Image: 图片文件</li></p>
+     * @param array $ClassIds <p>分类 ID 集合，匹配集合指定 ID 的分类及其所有子类。</p><li>数组长度限制：10。</li>
      * @param array $Tags <p>标签集合，匹配集合中任意元素。</p><p>入参限制：单个标签长度限制：32个字符。数组长度限制：16。</p>
      * @param array $Persons <p>人物集合，匹配出现了所有传入人物的片段</p><p>入参限制：数组长度限制：16</p>
      * @param array $TaskTypes <p>搜索的任务类型，可选值有： </p><ul><li>AiAnalysis.DescriptionTask </li><li>SmartSubtitle.AsrFullTextTask</li></ul>
@@ -144,6 +152,10 @@ class SearchMediaBySemanticsRequest extends AbstractModel
 
         if (array_key_exists("Categories",$param) and $param["Categories"] !== null) {
             $this->Categories = $param["Categories"];
+        }
+
+        if (array_key_exists("ClassIds",$param) and $param["ClassIds"] !== null) {
+            $this->ClassIds = $param["ClassIds"];
         }
 
         if (array_key_exists("Tags",$param) and $param["Tags"] !== null) {

@@ -30,6 +30,8 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setResults(array $Results) 设置<p>批量结果，Queries 非空时返回</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method boolean getMaybeUncollected() 获取<p>是否可能尚未采集该子类型的指标。单项查询中已知可能未接入采集的子类型计数为 0 时返回 true，其余情况省略。</p>
+ * @method void setMaybeUncollected(boolean $MaybeUncollected) 设置<p>是否可能尚未采集该子类型的指标。单项查询中已知可能未接入采集的子类型计数为 0 时返回 true，其余情况省略。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
@@ -53,6 +55,11 @@ class DescribeTDEMMetricTrendResponse extends AbstractModel
     public $Results;
 
     /**
+     * @var boolean <p>是否可能尚未采集该子类型的指标。单项查询中已知可能未接入采集的子类型计数为 0 时返回 true，其余情况省略。</p>
+     */
+    public $MaybeUncollected;
+
+    /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     public $RequestId;
@@ -63,6 +70,7 @@ class DescribeTDEMMetricTrendResponse extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param array $Results <p>批量结果，Queries 非空时返回</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param boolean $MaybeUncollected <p>是否可能尚未采集该子类型的指标。单项查询中已知可能未接入采集的子类型计数为 0 时返回 true，其余情况省略。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -98,6 +106,10 @@ class DescribeTDEMMetricTrendResponse extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->Results, $obj);
             }
+        }
+
+        if (array_key_exists("MaybeUncollected",$param) and $param["MaybeUncollected"] !== null) {
+            $this->MaybeUncollected = $param["MaybeUncollected"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

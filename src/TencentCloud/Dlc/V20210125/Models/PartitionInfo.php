@@ -58,6 +58,10 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setExpireTime(string $ExpireTime) 设置<p>过期时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getIsolatedTime() 获取<p>资源隔离时间，格式：yyyy-MM-dd HH:mm:ss。仅分区处于隔离中时返回该字段，用于展示分区被隔离后多久会被自动删除；未隔离或已恢复的分区不返回该字段</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setIsolatedTime(string $IsolatedTime) 设置<p>资源隔离时间，格式：yyyy-MM-dd HH:mm:ss。仅分区处于隔离中时返回该字段，用于展示分区被隔离后多久会被自动删除；未隔离或已恢复的分区不返回该字段</p>
+注意：此字段可能返回 null，表示取不到有效值。
  * @method string getResourcePoolKind() 获取<p>资源池形态：SYSTEM（系统）/ USER（用户）/ EXTERNAL_TKE（纳管外部 TKE 集群）</p>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setResourcePoolKind(string $ResourcePoolKind) 设置<p>资源池形态：SYSTEM（系统）/ USER（用户）/ EXTERNAL_TKE（纳管外部 TKE 集群）</p>
@@ -141,6 +145,12 @@ class PartitionInfo extends AbstractModel
     public $ExpireTime;
 
     /**
+     * @var string <p>资源隔离时间，格式：yyyy-MM-dd HH:mm:ss。仅分区处于隔离中时返回该字段，用于展示分区被隔离后多久会被自动删除；未隔离或已恢复的分区不返回该字段</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $IsolatedTime;
+
+    /**
      * @var string <p>资源池形态：SYSTEM（系统）/ USER（用户）/ EXTERNAL_TKE（纳管外部 TKE 集群）</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
@@ -177,6 +187,8 @@ class PartitionInfo extends AbstractModel
      * @param string $UpdateTime <p>更新时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $ExpireTime <p>过期时间</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $IsolatedTime <p>资源隔离时间，格式：yyyy-MM-dd HH:mm:ss。仅分区处于隔离中时返回该字段，用于展示分区被隔离后多久会被自动删除；未隔离或已恢复的分区不返回该字段</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $ResourcePoolKind <p>资源池形态：SYSTEM（系统）/ USER（用户）/ EXTERNAL_TKE（纳管外部 TKE 集群）</p>
 注意：此字段可能返回 null，表示取不到有效值。
@@ -254,6 +266,10 @@ class PartitionInfo extends AbstractModel
 
         if (array_key_exists("ExpireTime",$param) and $param["ExpireTime"] !== null) {
             $this->ExpireTime = $param["ExpireTime"];
+        }
+
+        if (array_key_exists("IsolatedTime",$param) and $param["IsolatedTime"] !== null) {
+            $this->IsolatedTime = $param["IsolatedTime"];
         }
 
         if (array_key_exists("ResourcePoolKind",$param) and $param["ResourcePoolKind"] !== null) {

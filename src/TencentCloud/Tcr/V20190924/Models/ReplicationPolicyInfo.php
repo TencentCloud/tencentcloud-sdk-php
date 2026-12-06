@@ -20,129 +20,137 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 实例复制/实例同步策略信息ID
  *
- * @method integer getID() 获取策略ID
+ * @method integer getID() 获取<p>策略ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setID(integer $ID) 设置策略ID
+ * @method void setID(integer $ID) 设置<p>策略ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getName() 获取策略名字
+ * @method string getName() 获取<p>策略名字</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setName(string $Name) 设置策略名字
+ * @method void setName(string $Name) 设置<p>策略名字</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getDescription() 获取策略描述信息
+ * @method string getDescription() 获取<p>策略描述信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setDescription(string $Description) 设置策略描述信息
+ * @method void setDescription(string $Description) 设置<p>策略描述信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method array getFilters() 获取策略过滤条件
+ * @method array getFilters() 获取<p>策略过滤条件</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setFilters(array $Filters) 设置策略过滤条件
+ * @method void setFilters(array $Filters) 设置<p>策略过滤条件</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method boolean getOverride() 获取是否覆盖对端同名镜像
+ * @method boolean getOverride() 获取<p>是否覆盖对端同名镜像</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setOverride(boolean $Override) 设置是否覆盖对端同名镜像
+ * @method void setOverride(boolean $Override) 设置<p>是否覆盖对端同名镜像</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method boolean getEnabled() 获取是否开启
+ * @method boolean getDeletion() 获取<p>是否删除对端同名镜像</p>
+ * @method void setDeletion(boolean $Deletion) 设置<p>是否删除对端同名镜像</p>
+ * @method boolean getEnabled() 获取<p>是否开启</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setEnabled(boolean $Enabled) 设置是否开启
+ * @method void setEnabled(boolean $Enabled) 设置<p>是否开启</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getSrcResource() 获取源信息
+ * @method string getSrcResource() 获取<p>源信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setSrcResource(string $SrcResource) 设置源信息
+ * @method void setSrcResource(string $SrcResource) 设置<p>源信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getDestResource() 获取目的资源
+ * @method string getDestResource() 获取<p>目的资源</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setDestResource(string $DestResource) 设置目的资源
+ * @method void setDestResource(string $DestResource) 设置<p>目的资源</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getCreationTime() 获取创建时间
+ * @method string getCreationTime() 获取<p>创建时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setCreationTime(string $CreationTime) 设置创建时间
+ * @method void setCreationTime(string $CreationTime) 设置<p>创建时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getUpdateTime() 获取更新时间
+ * @method string getUpdateTime() 获取<p>更新时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setUpdateTime(string $UpdateTime) 设置更新时间
+ * @method void setUpdateTime(string $UpdateTime) 设置<p>更新时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class ReplicationPolicyInfo extends AbstractModel
 {
     /**
-     * @var integer 策略ID
+     * @var integer <p>策略ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ID;
 
     /**
-     * @var string 策略名字
+     * @var string <p>策略名字</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Name;
 
     /**
-     * @var string 策略描述信息
+     * @var string <p>策略描述信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Description;
 
     /**
-     * @var array 策略过滤条件
+     * @var array <p>策略过滤条件</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Filters;
 
     /**
-     * @var boolean 是否覆盖对端同名镜像
+     * @var boolean <p>是否覆盖对端同名镜像</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Override;
 
     /**
-     * @var boolean 是否开启
+     * @var boolean <p>是否删除对端同名镜像</p>
+     */
+    public $Deletion;
+
+    /**
+     * @var boolean <p>是否开启</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Enabled;
 
     /**
-     * @var string 源信息
+     * @var string <p>源信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $SrcResource;
 
     /**
-     * @var string 目的资源
+     * @var string <p>目的资源</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $DestResource;
 
     /**
-     * @var string 创建时间
+     * @var string <p>创建时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $CreationTime;
 
     /**
-     * @var string 更新时间
+     * @var string <p>更新时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $UpdateTime;
 
     /**
-     * @param integer $ID 策略ID
+     * @param integer $ID <p>策略ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $Name 策略名字
+     * @param string $Name <p>策略名字</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $Description 策略描述信息
+     * @param string $Description <p>策略描述信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param array $Filters 策略过滤条件
+     * @param array $Filters <p>策略过滤条件</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param boolean $Override 是否覆盖对端同名镜像
+     * @param boolean $Override <p>是否覆盖对端同名镜像</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param boolean $Enabled 是否开启
+     * @param boolean $Deletion <p>是否删除对端同名镜像</p>
+     * @param boolean $Enabled <p>是否开启</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $SrcResource 源信息
+     * @param string $SrcResource <p>源信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $DestResource 目的资源
+     * @param string $DestResource <p>目的资源</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $CreationTime 创建时间
+     * @param string $CreationTime <p>创建时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $UpdateTime 更新时间
+     * @param string $UpdateTime <p>更新时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -181,6 +189,10 @@ class ReplicationPolicyInfo extends AbstractModel
 
         if (array_key_exists("Override",$param) and $param["Override"] !== null) {
             $this->Override = $param["Override"];
+        }
+
+        if (array_key_exists("Deletion",$param) and $param["Deletion"] !== null) {
+            $this->Deletion = $param["Deletion"];
         }
 
         if (array_key_exists("Enabled",$param) and $param["Enabled"] !== null) {

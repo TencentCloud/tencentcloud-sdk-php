@@ -36,8 +36,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSource(string $Source) 设置<p>连接器来源：ENTERPRISE_AGENT / ASSISTANT</p>
  * @method string getEnterpriseId() 获取<p>归属企业 ID</p>
  * @method void setEnterpriseId(string $EnterpriseId) 设置<p>归属企业 ID</p>
- * @method string getType() 获取<p>连接器类型：MCP_SERVER / A2A / API_SERVICE</p>
- * @method void setType(string $Type) 设置<p>连接器类型：MCP_SERVER / A2A / API_SERVICE</p>
+ * @method string getType() 获取<p>连接器类型：MCP_SERVER / A2A / API_SERVICE / CUSTOM</p>
+ * @method void setType(string $Type) 设置<p>连接器类型：MCP_SERVER / A2A / API_SERVICE / CUSTOM</p>
  * @method string getServiceUrl() 获取<p>上游服务地址</p>
  * @method void setServiceUrl(string $ServiceUrl) 设置<p>上游服务地址</p>
  * @method array getAuthModes() 获取<p>授权方式列表：NONE / ONEID / OAUTH2_IDP / API_KEY / DYNAMIC_API_KEY。DYNAMIC_API_KEY 表示按每轮请求提供的动态字段，通过 HeaderMappings 注入出站 HTTP Header。</p>
@@ -102,7 +102,7 @@ class ConnectorInfo extends AbstractModel
     public $EnterpriseId;
 
     /**
-     * @var string <p>连接器类型：MCP_SERVER / A2A / API_SERVICE</p>
+     * @var string <p>连接器类型：MCP_SERVER / A2A / API_SERVICE / CUSTOM</p>
      */
     public $Type;
 
@@ -161,7 +161,7 @@ class ConnectorInfo extends AbstractModel
      * @param string $AvatarUrl <p>头像 URL</p>
      * @param string $Source <p>连接器来源：ENTERPRISE_AGENT / ASSISTANT</p>
      * @param string $EnterpriseId <p>归属企业 ID</p>
-     * @param string $Type <p>连接器类型：MCP_SERVER / A2A / API_SERVICE</p>
+     * @param string $Type <p>连接器类型：MCP_SERVER / A2A / API_SERVICE / CUSTOM</p>
      * @param string $ServiceUrl <p>上游服务地址</p>
      * @param array $AuthModes <p>授权方式列表：NONE / ONEID / OAUTH2_IDP / API_KEY / DYNAMIC_API_KEY。DYNAMIC_API_KEY 表示按每轮请求提供的动态字段，通过 HeaderMappings 注入出站 HTTP Header。</p>
      * @param integer $LatestVersionNo <p>最新版本号</p>

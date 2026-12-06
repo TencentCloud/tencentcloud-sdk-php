@@ -20,186 +20,186 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 防勒索诱饵篡改事件
  *
- * @method integer getId() 获取事件id
- * @method void setId(integer $Id) 设置事件id
- * @method string getUuid() 获取主机uuid
- * @method void setUuid(string $Uuid) 设置主机uuid
- * @method string getQuuid() 获取cvm uuid
- * @method void setQuuid(string $Quuid) 设置cvm uuid
- * @method string getHostName() 获取主机名称
- * @method void setHostName(string $HostName) 设置主机名称
- * @method integer getStatus() 获取事件状态 0待处理，1已处理，2已信任，3处理中，4已恢复备份
- * @method void setStatus(integer $Status) 设置事件状态 0待处理，1已处理，2已信任，3处理中，4已恢复备份
- * @method string getBaitFilePath() 获取被篡改文件路径
- * @method void setBaitFilePath(string $BaitFilePath) 设置被篡改文件路径
- * @method string getFilePath() 获取恶意文件路径
- * @method void setFilePath(string $FilePath) 设置恶意文件路径
- * @method integer getPid() 获取恶意进程id
- * @method void setPid(integer $Pid) 设置恶意进程id
- * @method string getPidParam() 获取恶意进程参数
- * @method void setPidParam(string $PidParam) 设置恶意进程参数
- * @method integer getFileSize() 获取恶意文件大小
- * @method void setFileSize(integer $FileSize) 设置恶意文件大小
- * @method string getFileMd5() 获取恶意文件md5
- * @method void setFileMd5(string $FileMd5) 设置恶意文件md5
- * @method integer getType() 获取事件类型：0加密勒索，1文件篡改
- * @method void setType(integer $Type) 设置事件类型：0加密勒索，1文件篡改
- * @method string getCreateTime() 获取事件发送时间
- * @method void setCreateTime(string $CreateTime) 设置事件发送时间
- * @method string getInstanceId() 获取cvm 实例id
- * @method void setInstanceId(string $InstanceId) 设置cvm 实例id
- * @method string getModifyTime() 获取事件修改事件
- * @method void setModifyTime(string $ModifyTime) 设置事件修改事件
- * @method integer getStrategyId() 获取策略id
- * @method void setStrategyId(integer $StrategyId) 设置策略id
- * @method string getStrategyName() 获取策略名称
- * @method void setStrategyName(string $StrategyName) 设置策略名称
- * @method string getHostIp() 获取主机外网ip
- * @method void setHostIp(string $HostIp) 设置主机外网ip
- * @method string getWanIp() 获取主机内网ip
- * @method void setWanIp(string $WanIp) 设置主机内网ip
- * @method string getPsTree() 获取进程树 base64 json
- * @method void setPsTree(string $PsTree) 设置进程树 base64 json
- * @method string getProcessStartTime() 获取进程启动时间
- * @method void setProcessStartTime(string $ProcessStartTime) 设置进程启动时间
- * @method integer getSnapshotNum() 获取主机拥有快照备份数
- * @method void setSnapshotNum(integer $SnapshotNum) 设置主机拥有快照备份数
+ * @method integer getId() 获取<p>事件id</p>
+ * @method void setId(integer $Id) 设置<p>事件id</p>
+ * @method string getUuid() 获取<p>主机uuid</p>
+ * @method void setUuid(string $Uuid) 设置<p>主机uuid</p>
+ * @method string getQuuid() 获取<p>cvm uuid</p>
+ * @method void setQuuid(string $Quuid) 设置<p>cvm uuid</p>
+ * @method string getHostName() 获取<p>主机名称</p>
+ * @method void setHostName(string $HostName) 设置<p>主机名称</p>
+ * @method integer getStatus() 获取<p>事件状态 0待处理，1已处理，2已信任，3处理中，4已恢复备份</p>
+ * @method void setStatus(integer $Status) 设置<p>事件状态 0待处理，1已处理，2已信任，3处理中，4已恢复备份</p>
+ * @method string getBaitFilePath() 获取<p>被篡改文件路径</p>
+ * @method void setBaitFilePath(string $BaitFilePath) 设置<p>被篡改文件路径</p>
+ * @method string getFilePath() 获取<p>恶意文件路径</p>
+ * @method void setFilePath(string $FilePath) 设置<p>恶意文件路径</p>
+ * @method integer getPid() 获取<p>恶意进程id</p>
+ * @method void setPid(integer $Pid) 设置<p>恶意进程id</p>
+ * @method string getPidParam() 获取<p>恶意进程参数</p>
+ * @method void setPidParam(string $PidParam) 设置<p>恶意进程参数</p>
+ * @method integer getFileSize() 获取<p>恶意文件大小</p>
+ * @method void setFileSize(integer $FileSize) 设置<p>恶意文件大小</p>
+ * @method string getFileMd5() 获取<p>恶意文件md5</p>
+ * @method void setFileMd5(string $FileMd5) 设置<p>恶意文件md5</p>
+ * @method integer getType() 获取<p>事件类型：0加密勒索，1文件篡改</p>
+ * @method void setType(integer $Type) 设置<p>事件类型：0加密勒索，1文件篡改</p>
+ * @method string getCreateTime() 获取<p>事件发送时间</p>
+ * @method void setCreateTime(string $CreateTime) 设置<p>事件发送时间</p>
+ * @method string getInstanceId() 获取<p>cvm 实例id</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>cvm 实例id</p>
+ * @method string getModifyTime() 获取<p>事件修改事件</p>
+ * @method void setModifyTime(string $ModifyTime) 设置<p>事件修改事件</p>
+ * @method integer getStrategyId() 获取<p>策略id</p>
+ * @method void setStrategyId(integer $StrategyId) 设置<p>策略id</p>
+ * @method string getStrategyName() 获取<p>策略名称</p>
+ * @method void setStrategyName(string $StrategyName) 设置<p>策略名称</p>
+ * @method string getHostIp() 获取<p>主机外网ip</p>
+ * @method void setHostIp(string $HostIp) 设置<p>主机外网ip</p>
+ * @method string getWanIp() 获取<p>主机内网ip</p>
+ * @method void setWanIp(string $WanIp) 设置<p>主机内网ip</p>
+ * @method string getPsTree() 获取<p>进程树 base64 json</p>
+ * @method void setPsTree(string $PsTree) 设置<p>进程树 base64 json</p>
+ * @method string getProcessStartTime() 获取<p>进程启动时间</p>
+ * @method void setProcessStartTime(string $ProcessStartTime) 设置<p>进程启动时间</p>
+ * @method integer getSnapshotNum() 获取<p>主机拥有快照备份数</p>
+ * @method void setSnapshotNum(integer $SnapshotNum) 设置<p>主机拥有快照备份数</p>
  */
 class RansomDefenseEvent extends AbstractModel
 {
     /**
-     * @var integer 事件id
+     * @var integer <p>事件id</p>
      */
     public $Id;
 
     /**
-     * @var string 主机uuid
+     * @var string <p>主机uuid</p>
      */
     public $Uuid;
 
     /**
-     * @var string cvm uuid
+     * @var string <p>cvm uuid</p>
      */
     public $Quuid;
 
     /**
-     * @var string 主机名称
+     * @var string <p>主机名称</p>
      */
     public $HostName;
 
     /**
-     * @var integer 事件状态 0待处理，1已处理，2已信任，3处理中，4已恢复备份
+     * @var integer <p>事件状态 0待处理，1已处理，2已信任，3处理中，4已恢复备份</p>
      */
     public $Status;
 
     /**
-     * @var string 被篡改文件路径
+     * @var string <p>被篡改文件路径</p>
      */
     public $BaitFilePath;
 
     /**
-     * @var string 恶意文件路径
+     * @var string <p>恶意文件路径</p>
      */
     public $FilePath;
 
     /**
-     * @var integer 恶意进程id
+     * @var integer <p>恶意进程id</p>
      */
     public $Pid;
 
     /**
-     * @var string 恶意进程参数
+     * @var string <p>恶意进程参数</p>
      */
     public $PidParam;
 
     /**
-     * @var integer 恶意文件大小
+     * @var integer <p>恶意文件大小</p>
      */
     public $FileSize;
 
     /**
-     * @var string 恶意文件md5
+     * @var string <p>恶意文件md5</p>
      */
     public $FileMd5;
 
     /**
-     * @var integer 事件类型：0加密勒索，1文件篡改
+     * @var integer <p>事件类型：0加密勒索，1文件篡改</p>
      */
     public $Type;
 
     /**
-     * @var string 事件发送时间
+     * @var string <p>事件发送时间</p>
      */
     public $CreateTime;
 
     /**
-     * @var string cvm 实例id
+     * @var string <p>cvm 实例id</p>
      */
     public $InstanceId;
 
     /**
-     * @var string 事件修改事件
+     * @var string <p>事件修改事件</p>
      */
     public $ModifyTime;
 
     /**
-     * @var integer 策略id
+     * @var integer <p>策略id</p>
      */
     public $StrategyId;
 
     /**
-     * @var string 策略名称
+     * @var string <p>策略名称</p>
      */
     public $StrategyName;
 
     /**
-     * @var string 主机外网ip
+     * @var string <p>主机外网ip</p>
      */
     public $HostIp;
 
     /**
-     * @var string 主机内网ip
+     * @var string <p>主机内网ip</p>
      */
     public $WanIp;
 
     /**
-     * @var string 进程树 base64 json
+     * @var string <p>进程树 base64 json</p>
      */
     public $PsTree;
 
     /**
-     * @var string 进程启动时间
+     * @var string <p>进程启动时间</p>
      */
     public $ProcessStartTime;
 
     /**
-     * @var integer 主机拥有快照备份数
+     * @var integer <p>主机拥有快照备份数</p>
      */
     public $SnapshotNum;
 
     /**
-     * @param integer $Id 事件id
-     * @param string $Uuid 主机uuid
-     * @param string $Quuid cvm uuid
-     * @param string $HostName 主机名称
-     * @param integer $Status 事件状态 0待处理，1已处理，2已信任，3处理中，4已恢复备份
-     * @param string $BaitFilePath 被篡改文件路径
-     * @param string $FilePath 恶意文件路径
-     * @param integer $Pid 恶意进程id
-     * @param string $PidParam 恶意进程参数
-     * @param integer $FileSize 恶意文件大小
-     * @param string $FileMd5 恶意文件md5
-     * @param integer $Type 事件类型：0加密勒索，1文件篡改
-     * @param string $CreateTime 事件发送时间
-     * @param string $InstanceId cvm 实例id
-     * @param string $ModifyTime 事件修改事件
-     * @param integer $StrategyId 策略id
-     * @param string $StrategyName 策略名称
-     * @param string $HostIp 主机外网ip
-     * @param string $WanIp 主机内网ip
-     * @param string $PsTree 进程树 base64 json
-     * @param string $ProcessStartTime 进程启动时间
-     * @param integer $SnapshotNum 主机拥有快照备份数
+     * @param integer $Id <p>事件id</p>
+     * @param string $Uuid <p>主机uuid</p>
+     * @param string $Quuid <p>cvm uuid</p>
+     * @param string $HostName <p>主机名称</p>
+     * @param integer $Status <p>事件状态 0待处理，1已处理，2已信任，3处理中，4已恢复备份</p>
+     * @param string $BaitFilePath <p>被篡改文件路径</p>
+     * @param string $FilePath <p>恶意文件路径</p>
+     * @param integer $Pid <p>恶意进程id</p>
+     * @param string $PidParam <p>恶意进程参数</p>
+     * @param integer $FileSize <p>恶意文件大小</p>
+     * @param string $FileMd5 <p>恶意文件md5</p>
+     * @param integer $Type <p>事件类型：0加密勒索，1文件篡改</p>
+     * @param string $CreateTime <p>事件发送时间</p>
+     * @param string $InstanceId <p>cvm 实例id</p>
+     * @param string $ModifyTime <p>事件修改事件</p>
+     * @param integer $StrategyId <p>策略id</p>
+     * @param string $StrategyName <p>策略名称</p>
+     * @param string $HostIp <p>主机外网ip</p>
+     * @param string $WanIp <p>主机内网ip</p>
+     * @param string $PsTree <p>进程树 base64 json</p>
+     * @param string $ProcessStartTime <p>进程启动时间</p>
+     * @param integer $SnapshotNum <p>主机拥有快照备份数</p>
      */
     function __construct()
     {

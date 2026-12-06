@@ -32,8 +32,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRouterSetting(RouterSettingWithFallBack $RouterSetting) 设置<p>路由配置</p>
  * @method integer getBandwidth() 获取<p>带宽</p><p>取值范围：[1, 2048]</p><p>单位：Mbps</p>
  * @method void setBandwidth(integer $Bandwidth) 设置<p>带宽</p><p>取值范围：[1, 2048]</p><p>单位：Mbps</p>
- * @method string getCapability() 获取<p>模型输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>video： 视频</li><li>rerank： 重排序</li></ul>
- * @method void setCapability(string $Capability) 设置<p>模型输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>video： 视频</li><li>rerank： 重排序</li></ul>
+ * @method string getCapability() 获取<p>模型输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>video： 视频</li><li>rerank： 重排序</li><li>realtime： 实时语音；选择此能力时需要提供 RealtimeConfig</li></ul>
+ * @method void setCapability(string $Capability) 设置<p>模型输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>video： 视频</li><li>rerank： 重排序</li><li>realtime： 实时语音；选择此能力时需要提供 RealtimeConfig</li></ul>
  * @method EmbeddingConfig getEmbeddingConfig() 获取<p>Embedding 调度配置</p><p>传入该参数时，必须传Capability为embedding</p>
  * @method void setEmbeddingConfig(EmbeddingConfig $EmbeddingConfig) 设置<p>Embedding 调度配置</p><p>传入该参数时，必须传Capability为embedding</p>
  * @method VideoConfig getVideoConfig() 获取<p>Video 调度配置</p>
@@ -50,6 +50,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSchema(string $Schema) 设置<p>网络协议</p>
  * @method integer getPort() 获取<p>监听端口</p><p>取值范围：[1, 65535]</p>
  * @method void setPort(integer $Port) 设置<p>监听端口</p><p>取值范围：[1, 65535]</p>
+ * @method RealtimeConfig getRealtimeConfig() 获取<p>Realtime 路由配置。Capability=realtime 时需要提供，用于局部更新 realtime 能力配置。</p><p>入参限制：仅 Capability=realtime 时允许设置；不能与其他能力配置、ModelRouterName、RateLimitConfig、RouterSetting、Schema、Port、CertId、Bandwidth 或 RedirectConfig 同时修改。</p><p>未提供的子字段保留旧值；切换策略时清理旧策略参数，显式 0 生效。不接受 null。</p>
+ * @method void setRealtimeConfig(RealtimeConfig $RealtimeConfig) 设置<p>Realtime 路由配置。Capability=realtime 时需要提供，用于局部更新 realtime 能力配置。</p><p>入参限制：仅 Capability=realtime 时允许设置；不能与其他能力配置、ModelRouterName、RateLimitConfig、RouterSetting、Schema、Port、CertId、Bandwidth 或 RedirectConfig 同时修改。</p><p>未提供的子字段保留旧值；切换策略时清理旧策略参数，显式 0 生效。不接受 null。</p>
+ * @method QoSConfig getQoSConfig() 获取<p>QoS配置</p>
+ * @method void setQoSConfig(QoSConfig $QoSConfig) 设置<p>QoS配置</p>
  */
 class ModifyModelRouterAttributesRequest extends AbstractModel
 {
@@ -84,7 +88,7 @@ class ModifyModelRouterAttributesRequest extends AbstractModel
     public $Bandwidth;
 
     /**
-     * @var string <p>模型输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>video： 视频</li><li>rerank： 重排序</li></ul>
+     * @var string <p>模型输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>video： 视频</li><li>rerank： 重排序</li><li>realtime： 实时语音；选择此能力时需要提供 RealtimeConfig</li></ul>
      */
     public $Capability;
 
@@ -129,13 +133,23 @@ class ModifyModelRouterAttributesRequest extends AbstractModel
     public $Port;
 
     /**
+     * @var RealtimeConfig <p>Realtime 路由配置。Capability=realtime 时需要提供，用于局部更新 realtime 能力配置。</p><p>入参限制：仅 Capability=realtime 时允许设置；不能与其他能力配置、ModelRouterName、RateLimitConfig、RouterSetting、Schema、Port、CertId、Bandwidth 或 RedirectConfig 同时修改。</p><p>未提供的子字段保留旧值；切换策略时清理旧策略参数，显式 0 生效。不接受 null。</p>
+     */
+    public $RealtimeConfig;
+
+    /**
+     * @var QoSConfig <p>QoS配置</p>
+     */
+    public $QoSConfig;
+
+    /**
      * @param string $ModelRouterId <p>模型路由ID</p>
      * @param string $CertId <p>新的 HTTPS 证书ID，用于替换实例 HTTPS 服务端点当前绑定的证书。常用于证书到期前的更换场景。</p><p>使用限制：</p><ul><li>仅企业型（Enterprise）且服务端点协议为 HTTPS 的实例支持修改证书。</li><li>证书须为 SSL 证书控制台中状态为“已签发”（可用）且未过期的服务器证书（SVR 类型）。可在 <a href="https://console.cloud.tencent.com/ssl">SSL 证书控制台</a> 查看证书ID。</li><li>替换后新证书立即生效，过程中不会中断业务流量。</li><li>若传入的证书与当前绑定的证书相同，接口直接返回成功，不做任何变更。</li></ul><p>不传则证书保持不变。可通过 <code>DescribeModelRouterDetail</code> 接口的 <code>ServiceEndPoints.CertId</code> 字段查询当前绑定的证书。</p>
      * @param string $ModelRouterName <p>模型路由名称</p>
      * @param RateLimitConfigForModelRouter $RateLimitConfig <p>限速配置</p>
      * @param RouterSettingWithFallBack $RouterSetting <p>路由配置</p>
      * @param integer $Bandwidth <p>带宽</p><p>取值范围：[1, 2048]</p><p>单位：Mbps</p>
-     * @param string $Capability <p>模型输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>video： 视频</li><li>rerank： 重排序</li></ul>
+     * @param string $Capability <p>模型输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>video： 视频</li><li>rerank： 重排序</li><li>realtime： 实时语音；选择此能力时需要提供 RealtimeConfig</li></ul>
      * @param EmbeddingConfig $EmbeddingConfig <p>Embedding 调度配置</p><p>传入该参数时，必须传Capability为embedding</p>
      * @param VideoConfig $VideoConfig <p>Video 调度配置</p>
      * @param RerankConfig $RerankConfig <p>Rerank 调度配置</p><p>传入该参数时，必须传Capability为rerank</p>
@@ -144,6 +158,8 @@ class ModifyModelRouterAttributesRequest extends AbstractModel
      * @param RedirectConfig $RedirectConfig <p>实例重定向配置</p>
      * @param string $Schema <p>网络协议</p>
      * @param integer $Port <p>监听端口</p><p>取值范围：[1, 65535]</p>
+     * @param RealtimeConfig $RealtimeConfig <p>Realtime 路由配置。Capability=realtime 时需要提供，用于局部更新 realtime 能力配置。</p><p>入参限制：仅 Capability=realtime 时允许设置；不能与其他能力配置、ModelRouterName、RateLimitConfig、RouterSetting、Schema、Port、CertId、Bandwidth 或 RedirectConfig 同时修改。</p><p>未提供的子字段保留旧值；切换策略时清理旧策略参数，显式 0 生效。不接受 null。</p>
+     * @param QoSConfig $QoSConfig <p>QoS配置</p>
      */
     function __construct()
     {
@@ -224,6 +240,16 @@ class ModifyModelRouterAttributesRequest extends AbstractModel
 
         if (array_key_exists("Port",$param) and $param["Port"] !== null) {
             $this->Port = $param["Port"];
+        }
+
+        if (array_key_exists("RealtimeConfig",$param) and $param["RealtimeConfig"] !== null) {
+            $this->RealtimeConfig = new RealtimeConfig();
+            $this->RealtimeConfig->deserialize($param["RealtimeConfig"]);
+        }
+
+        if (array_key_exists("QoSConfig",$param) and $param["QoSConfig"] !== null) {
+            $this->QoSConfig = new QoSConfig();
+            $this->QoSConfig->deserialize($param["QoSConfig"]);
         }
     }
 }

@@ -20,78 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeBaselineItemDetectList请求参数结构体
  *
- * @method array getFilters() 获取<li>HostId - string - 是否必填：否 - 主机Id</li>
-<li>RuleId - int64 - 是否必填：否 - 规则Id</li>
-<li>PolicyId - int64 - 是否必填：否 - 规则Id</li>
-<li>ItemName - string - 是否必填：否 - 项名称</li>
-<li>DetectStatus - int - 是否必填：否 - 检测状态</li>
-<li>Level - int - 是否必填：否 - 风险等级</li>
-<li>StartTime - string - 是否必填：否 - 开始时间</li>
-<li>EndTime - string - 是否必填：否 - 结束时间</li>
- * @method void setFilters(array $Filters) 设置<li>HostId - string - 是否必填：否 - 主机Id</li>
-<li>RuleId - int64 - 是否必填：否 - 规则Id</li>
-<li>PolicyId - int64 - 是否必填：否 - 规则Id</li>
-<li>ItemName - string - 是否必填：否 - 项名称</li>
-<li>DetectStatus - int - 是否必填：否 - 检测状态</li>
-<li>Level - int - 是否必填：否 - 风险等级</li>
-<li>StartTime - string - 是否必填：否 - 开始时间</li>
-<li>EndTime - string - 是否必填：否 - 结束时间</li>
- * @method integer getLimit() 获取限制条数,默认10,最大100
- * @method void setLimit(integer $Limit) 设置限制条数,默认10,最大100
- * @method integer getOffset() 获取偏移量,默认0
- * @method void setOffset(integer $Offset) 设置偏移量,默认0
- * @method string getOrder() 获取排序方式: [ASC:升序|DESC:降序]
- * @method void setOrder(string $Order) 设置排序方式: [ASC:升序|DESC:降序]
- * @method string getBy() 获取可选排序列: [HostCount|FirstTime|LastTime]
- * @method void setBy(string $By) 设置可选排序列: [HostCount|FirstTime|LastTime]
+ * @method array getFilters() 获取<li>HostId - string - 是否必填：否 - 主机Id</li><li>RuleId - int64 - 是否必填：否 - 规则Id</li><li>PolicyId - int64 - 是否必填：否 - 规则Id</li><li>ItemName - string - 是否必填：否 - 项名称</li><li>DetectStatus - int - 是否必填：否 - 检测状态</li><li>Level - int - 是否必填：否 - 风险等级</li><li>StartTime - string - 是否必填：否 - 开始时间</li><li>EndTime - string - 是否必填：否 - 结束时间</li>
+ * @method void setFilters(array $Filters) 设置<li>HostId - string - 是否必填：否 - 主机Id</li><li>RuleId - int64 - 是否必填：否 - 规则Id</li><li>PolicyId - int64 - 是否必填：否 - 规则Id</li><li>ItemName - string - 是否必填：否 - 项名称</li><li>DetectStatus - int - 是否必填：否 - 检测状态</li><li>Level - int - 是否必填：否 - 风险等级</li><li>StartTime - string - 是否必填：否 - 开始时间</li><li>EndTime - string - 是否必填：否 - 结束时间</li>
+ * @method integer getLimit() 获取<p>限制条数,默认10,最大100</p>
+ * @method void setLimit(integer $Limit) 设置<p>限制条数,默认10,最大100</p>
+ * @method integer getOffset() 获取<p>偏移量,默认0</p>
+ * @method void setOffset(integer $Offset) 设置<p>偏移量,默认0</p>
+ * @method string getOrder() 获取<p>排序方式: [ASC:升序|DESC:降序]</p>
+ * @method void setOrder(string $Order) 设置<p>排序方式: [ASC:升序|DESC:降序]</p>
+ * @method string getBy() 获取<p>可选排序列: [HostCount|FirstTime|LastTime]</p>
+ * @method void setBy(string $By) 设置<p>可选排序列: [HostCount|FirstTime|LastTime]</p>
  */
 class DescribeBaselineItemDetectListRequest extends AbstractModel
 {
     /**
-     * @var array <li>HostId - string - 是否必填：否 - 主机Id</li>
-<li>RuleId - int64 - 是否必填：否 - 规则Id</li>
-<li>PolicyId - int64 - 是否必填：否 - 规则Id</li>
-<li>ItemName - string - 是否必填：否 - 项名称</li>
-<li>DetectStatus - int - 是否必填：否 - 检测状态</li>
-<li>Level - int - 是否必填：否 - 风险等级</li>
-<li>StartTime - string - 是否必填：否 - 开始时间</li>
-<li>EndTime - string - 是否必填：否 - 结束时间</li>
+     * @var array <li>HostId - string - 是否必填：否 - 主机Id</li><li>RuleId - int64 - 是否必填：否 - 规则Id</li><li>PolicyId - int64 - 是否必填：否 - 规则Id</li><li>ItemName - string - 是否必填：否 - 项名称</li><li>DetectStatus - int - 是否必填：否 - 检测状态</li><li>Level - int - 是否必填：否 - 风险等级</li><li>StartTime - string - 是否必填：否 - 开始时间</li><li>EndTime - string - 是否必填：否 - 结束时间</li>
      */
     public $Filters;
 
     /**
-     * @var integer 限制条数,默认10,最大100
+     * @var integer <p>限制条数,默认10,最大100</p>
      */
     public $Limit;
 
     /**
-     * @var integer 偏移量,默认0
+     * @var integer <p>偏移量,默认0</p>
      */
     public $Offset;
 
     /**
-     * @var string 排序方式: [ASC:升序|DESC:降序]
+     * @var string <p>排序方式: [ASC:升序|DESC:降序]</p>
      */
     public $Order;
 
     /**
-     * @var string 可选排序列: [HostCount|FirstTime|LastTime]
+     * @var string <p>可选排序列: [HostCount|FirstTime|LastTime]</p>
      */
     public $By;
 
     /**
-     * @param array $Filters <li>HostId - string - 是否必填：否 - 主机Id</li>
-<li>RuleId - int64 - 是否必填：否 - 规则Id</li>
-<li>PolicyId - int64 - 是否必填：否 - 规则Id</li>
-<li>ItemName - string - 是否必填：否 - 项名称</li>
-<li>DetectStatus - int - 是否必填：否 - 检测状态</li>
-<li>Level - int - 是否必填：否 - 风险等级</li>
-<li>StartTime - string - 是否必填：否 - 开始时间</li>
-<li>EndTime - string - 是否必填：否 - 结束时间</li>
-     * @param integer $Limit 限制条数,默认10,最大100
-     * @param integer $Offset 偏移量,默认0
-     * @param string $Order 排序方式: [ASC:升序|DESC:降序]
-     * @param string $By 可选排序列: [HostCount|FirstTime|LastTime]
+     * @param array $Filters <li>HostId - string - 是否必填：否 - 主机Id</li><li>RuleId - int64 - 是否必填：否 - 规则Id</li><li>PolicyId - int64 - 是否必填：否 - 规则Id</li><li>ItemName - string - 是否必填：否 - 项名称</li><li>DetectStatus - int - 是否必填：否 - 检测状态</li><li>Level - int - 是否必填：否 - 风险等级</li><li>StartTime - string - 是否必填：否 - 开始时间</li><li>EndTime - string - 是否必填：否 - 结束时间</li>
+     * @param integer $Limit <p>限制条数,默认10,最大100</p>
+     * @param integer $Offset <p>偏移量,默认0</p>
+     * @param string $Order <p>排序方式: [ASC:升序|DESC:降序]</p>
+     * @param string $By <p>可选排序列: [HostCount|FirstTime|LastTime]</p>
      */
     function __construct()
     {

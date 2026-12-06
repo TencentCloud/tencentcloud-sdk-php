@@ -28,12 +28,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setIsPdf(boolean $IsPdf) 设置<p>是否开启PDF识别，默认值为false，开启后可同时支持图片和PDF的识别。</p>
  * @method integer getPdfPageNumber() 获取<p>需要识别的PDF页面的对应页码，仅支持PDF单页识别，当上传文件为PDF且IsPdf参数值为true时有效，默认值为1。</p>
  * @method void setPdfPageNumber(integer $PdfPageNumber) 设置<p>需要识别的PDF页面的对应页码，仅支持PDF单页识别，当上传文件为PDF且IsPdf参数值为true时有效，默认值为1。</p>
- * @method boolean getEnableImageCrop() 获取<p>是否开启切边增强和弯曲矫正,默认为false不开启</p>
- * @method void setEnableImageCrop(boolean $EnableImageCrop) 设置<p>是否开启切边增强和弯曲矫正,默认为false不开启</p>
+ * @method boolean getEnableImageCrop() 获取<p>是否开启切边增强和弯曲矫正【<strong>更新大模型版图像切边矫正，效果强劲</strong>】,默认为false不开启</p>
+ * @method void setEnableImageCrop(boolean $EnableImageCrop) 设置<p>是否开启切边增强和弯曲矫正【<strong>更新大模型版图像切边矫正，效果强劲</strong>】,默认为false不开启</p>
  * @method boolean getEnableOnlyDetectBorder() 获取<p>是否只返回检测框，默认false</p>
  * @method void setEnableOnlyDetectBorder(boolean $EnableOnlyDetectBorder) 设置<p>是否只返回检测框，默认false</p>
- * @method boolean getUseNewModel() 获取<p>false: 使用当前默认模型(结构化信息更全面，但手写答案坐标精度一般)<br>true:  使用多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）</p><p>API默认false, demo默认使用的是true</p>
- * @method void setUseNewModel(boolean $UseNewModel) 设置<p>false: 使用当前默认模型(结构化信息更全面，但手写答案坐标精度一般)<br>true:  使用多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）</p><p>API默认false, demo默认使用的是true</p>
+ * @method boolean getUseNewModel() 获取<p>false: 使用当前默认模型(结构化信息更全面，但手写答案坐标精度一般)<br>true:  使用多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）</p><p>默认true</p>
+ * @method void setUseNewModel(boolean $UseNewModel) 设置<p>false: 使用当前默认模型(结构化信息更全面，但手写答案坐标精度一般)<br>true:  使用多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）</p><p>默认true</p>
  * @method boolean getAllowCrossColumn() 获取<p>是否开启单题跨栏检测，默认false</p><p>true:开启，跨栏检测耗时更长（+10s）<br>false:关闭</p>
  * @method void setAllowCrossColumn(boolean $AllowCrossColumn) 设置<p>是否开启单题跨栏检测，默认false</p><p>true:开启，跨栏检测耗时更长（+10s）<br>false:关闭</p>
  */
@@ -60,7 +60,7 @@ class QuestionSplitOCRRequest extends AbstractModel
     public $PdfPageNumber;
 
     /**
-     * @var boolean <p>是否开启切边增强和弯曲矫正,默认为false不开启</p>
+     * @var boolean <p>是否开启切边增强和弯曲矫正【<strong>更新大模型版图像切边矫正，效果强劲</strong>】,默认为false不开启</p>
      */
     public $EnableImageCrop;
 
@@ -70,7 +70,7 @@ class QuestionSplitOCRRequest extends AbstractModel
     public $EnableOnlyDetectBorder;
 
     /**
-     * @var boolean <p>false: 使用当前默认模型(结构化信息更全面，但手写答案坐标精度一般)<br>true:  使用多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）</p><p>API默认false, demo默认使用的是true</p>
+     * @var boolean <p>false: 使用当前默认模型(结构化信息更全面，但手写答案坐标精度一般)<br>true:  使用多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）</p><p>默认true</p>
      */
     public $UseNewModel;
 
@@ -84,9 +84,9 @@ class QuestionSplitOCRRequest extends AbstractModel
      * @param string $ImageBase64 <p>图片/PDF的 Base64 值。要求Base64不超过10M，分辨率建议600*800以上，支持PNG、JPG、JPEG、BMP、PDF格式。图片的 ImageUrl、ImageBase64 必须提供一个，如果都提供，只使用 ImageUrl。</p>
      * @param boolean $IsPdf <p>是否开启PDF识别，默认值为false，开启后可同时支持图片和PDF的识别。</p>
      * @param integer $PdfPageNumber <p>需要识别的PDF页面的对应页码，仅支持PDF单页识别，当上传文件为PDF且IsPdf参数值为true时有效，默认值为1。</p>
-     * @param boolean $EnableImageCrop <p>是否开启切边增强和弯曲矫正,默认为false不开启</p>
+     * @param boolean $EnableImageCrop <p>是否开启切边增强和弯曲矫正【<strong>更新大模型版图像切边矫正，效果强劲</strong>】,默认为false不开启</p>
      * @param boolean $EnableOnlyDetectBorder <p>是否只返回检测框，默认false</p>
-     * @param boolean $UseNewModel <p>false: 使用当前默认模型(结构化信息更全面，但手写答案坐标精度一般)<br>true:  使用多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）</p><p>API默认false, demo默认使用的是true</p>
+     * @param boolean $UseNewModel <p>false: 使用当前默认模型(结构化信息更全面，但手写答案坐标精度一般)<br>true:  使用多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）</p><p>默认true</p>
      * @param boolean $AllowCrossColumn <p>是否开启单题跨栏检测，默认false</p><p>true:开启，跨栏检测耗时更长（+10s）<br>false:关闭</p>
      */
     function __construct()

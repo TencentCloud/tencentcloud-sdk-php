@@ -84,7 +84,7 @@ use TencentCloud\Dlc\V20210125\Models as Models;
  * @method Models\CreateNotebookSessionStatementResponse CreateNotebookSessionStatement(Models\CreateNotebookSessionStatementRequest $req) 本接口（CreateNotebookSessionStatement）用于在session中执行代码片段
  * @method Models\CreateNotebookSessionStatementSupportBatchSQLResponse CreateNotebookSessionStatementSupportBatchSQL(Models\CreateNotebookSessionStatementSupportBatchSQLRequest $req) 本接口（CreateNotebookSessionStatementSupportBatchSQL）用于创建交互式session并执行SQL任务
  * @method Models\CreatePartitionResponse CreatePartition(Models\CreatePartitionRequest $req) 新增资源包（预付费 / 后付费）
- * @method Models\CreatePartitionQueueResponse CreatePartitionQueue(Models\CreatePartitionQueueRequest $req) 新增资源队列：在指定分区下创建一个新的资源队列，支持设置队列编码、别名、描述、资源规格列表和队列类型。
+ * @method Models\CreatePartitionQueueResponse CreatePartitionQueue(Models\CreatePartitionQueueRequest $req) 新增资源队列：在指定分区下创建一个新的资源队列，支持设置队列编码、别名、描述、资源规格列表、队列类型，以及创建同时开通混合弹性（HybridElasticEnabled + MaxElasticCu，仅独占型单标准 CU 计费项队列可用）。
  * @method Models\CreateRayClusterResponse CreateRayCluster(Models\CreateRayClusterRequest $req) 创建集群
  * @method Models\CreateResourceConfigResponse CreateResourceConfig(Models\CreateResourceConfigRequest $req) 创建资源配置模板
  * @method Models\CreateResultDownloadResponse CreateResultDownload(Models\CreateResultDownloadRequest $req) 创建查询结果下载任务
@@ -341,7 +341,7 @@ RunID, ExperimentID 对应MLflow 实验追踪用的参数 RunID, ExperimentID
  * @method Models\ModifyJobDefinitionResponse ModifyJobDefinition(Models\ModifyJobDefinitionRequest $req) 修改作业定义。
  * @method Models\ModifyLabPriorityResponse ModifyLabPriority(Models\ModifyLabPriorityRequest $req) 修改实验室的调度优先级（1-9，数字越大优先级越高）
  * @method Models\ModifyPartitionDescriptionResponse ModifyPartitionDescription(Models\ModifyPartitionDescriptionRequest $req) 修改分区描述
- * @method Models\ModifyPartitionQueueResponse ModifyPartitionQueue(Models\ModifyPartitionQueueRequest $req) 编辑资源队列：根据队列ID修改指定资源队列的别名（显示名）、描述、资源规格列表和队列类型等信息。队列编码（QueueName）不可变，仅作为一致性校验键。
+ * @method Models\ModifyPartitionQueueResponse ModifyPartitionQueue(Models\ModifyPartitionQueueRequest $req) 编辑资源队列：根据队列ID修改指定资源队列的别名（显示名）、描述、资源规格列表、队列类型以及混合弹性（HybridElasticEnabled 开关与 MaxElasticCu 上限）等信息。队列编码（QueueName）可选：传入时作为与 Id 的一致性校验键（不可变、不参与更新）；携带混合弹性参数时必传。混合弹性开关操作为纯弹性请求（不得与配额/展示字段同传）：true 开通、false 关闭（停止扩容信号，弹性量自然回落）。
  * @method Models\ModifySparkAppResponse ModifySparkApp(Models\ModifySparkAppRequest $req) 更新spark作业
  * @method Models\ModifySparkAppBatchResponse ModifySparkAppBatch(Models\ModifySparkAppBatchRequest $req) 本接口（ModifySparkAppBatch）用于批量修改Spark作业参数配置
  * @method Models\ModifySparkAppForTDLCResponse ModifySparkAppForTDLC(Models\ModifySparkAppForTDLCRequest $req) 更新tdlc spark作业

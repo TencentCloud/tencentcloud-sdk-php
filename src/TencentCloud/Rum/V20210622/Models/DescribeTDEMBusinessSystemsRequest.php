@@ -26,6 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setLimit(integer $Limit) 设置<p>每页数量，默认 20，上限 100</p>
  * @method boolean getDemoMode() 获取<p>演示模式开关</p>
  * @method void setDemoMode(boolean $DemoMode) 设置<p>演示模式开关</p>
+ * @method string getKeyword() 获取<p>搜索关键词</p>
+ * @method void setKeyword(string $Keyword) 设置<p>搜索关键词</p>
  */
 class DescribeTDEMBusinessSystemsRequest extends AbstractModel
 {
@@ -45,9 +47,15 @@ class DescribeTDEMBusinessSystemsRequest extends AbstractModel
     public $DemoMode;
 
     /**
+     * @var string <p>搜索关键词</p>
+     */
+    public $Keyword;
+
+    /**
      * @param integer $Offset <p>分页偏移，默认 0</p>
      * @param integer $Limit <p>每页数量，默认 20，上限 100</p>
      * @param boolean $DemoMode <p>演示模式开关</p>
+     * @param string $Keyword <p>搜索关键词</p>
      */
     function __construct()
     {
@@ -72,6 +80,10 @@ class DescribeTDEMBusinessSystemsRequest extends AbstractModel
 
         if (array_key_exists("DemoMode",$param) and $param["DemoMode"] !== null) {
             $this->DemoMode = $param["DemoMode"];
+        }
+
+        if (array_key_exists("Keyword",$param) and $param["Keyword"] !== null) {
+            $this->Keyword = $param["Keyword"];
         }
     }
 }

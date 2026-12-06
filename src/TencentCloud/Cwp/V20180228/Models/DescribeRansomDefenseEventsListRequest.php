@@ -20,78 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeRansomDefenseEventsList请求参数结构体
  *
- * @method integer getLimit() 获取分页参数 最大100条
- * @method void setLimit(integer $Limit) 设置分页参数 最大100条
- * @method integer getOffset() 获取分页参数
- * @method void setOffset(integer $Offset) 设置分页参数
- * @method array getFilters() 获取过滤条件。
-<li>HostName- string- 主机名称</li>
-<li>Status - Uint64 - 0待处理，1已处理，2已信任</li>
-<li>HostIp- String - 主机ip</li>
- * @method void setFilters(array $Filters) 设置过滤条件。
-<li>HostName- string- 主机名称</li>
-<li>Status - Uint64 - 0待处理，1已处理，2已信任</li>
-<li>HostIp- String - 主机ip</li>
- * @method string getOrder() 获取排序方法 ASC DESC
- * @method void setOrder(string $Order) 设置排序方法 ASC DESC
- * @method string getBy() 获取排序字段支持CreateTime
- * @method void setBy(string $By) 设置排序字段支持CreateTime
- * @method string getCreateBeginTime() 获取事件创建起始时间
- * @method void setCreateBeginTime(string $CreateBeginTime) 设置事件创建起始时间
- * @method string getCreateEndTime() 获取事件创建结束时间
- * @method void setCreateEndTime(string $CreateEndTime) 设置事件创建结束时间
+ * @method integer getLimit() 获取<p>分页参数 最大100条</p>
+ * @method void setLimit(integer $Limit) 设置<p>分页参数 最大100条</p>
+ * @method integer getOffset() 获取<p>分页参数</p>
+ * @method void setOffset(integer $Offset) 设置<p>分页参数</p>
+ * @method array getFilters() 获取<p>过滤条件。</p><li>HostName- string- 主机名称</li><li>Status - Uint64 - 0待处理，1已处理，2已信任</li><li>HostIp- String - 主机ip</li>
+ * @method void setFilters(array $Filters) 设置<p>过滤条件。</p><li>HostName- string- 主机名称</li><li>Status - Uint64 - 0待处理，1已处理，2已信任</li><li>HostIp- String - 主机ip</li>
+ * @method string getOrder() 获取<p>排序方法 ASC DESC</p>
+ * @method void setOrder(string $Order) 设置<p>排序方法 ASC DESC</p>
+ * @method string getBy() 获取<p>排序字段支持CreateTime</p>
+ * @method void setBy(string $By) 设置<p>排序字段支持CreateTime</p>
+ * @method string getCreateBeginTime() 获取<p>事件创建起始时间</p>
+ * @method void setCreateBeginTime(string $CreateBeginTime) 设置<p>事件创建起始时间</p>
+ * @method string getCreateEndTime() 获取<p>事件创建结束时间</p>
+ * @method void setCreateEndTime(string $CreateEndTime) 设置<p>事件创建结束时间</p>
  */
 class DescribeRansomDefenseEventsListRequest extends AbstractModel
 {
     /**
-     * @var integer 分页参数 最大100条
+     * @var integer <p>分页参数 最大100条</p>
      */
     public $Limit;
 
     /**
-     * @var integer 分页参数
+     * @var integer <p>分页参数</p>
      */
     public $Offset;
 
     /**
-     * @var array 过滤条件。
-<li>HostName- string- 主机名称</li>
-<li>Status - Uint64 - 0待处理，1已处理，2已信任</li>
-<li>HostIp- String - 主机ip</li>
+     * @var array <p>过滤条件。</p><li>HostName- string- 主机名称</li><li>Status - Uint64 - 0待处理，1已处理，2已信任</li><li>HostIp- String - 主机ip</li>
      */
     public $Filters;
 
     /**
-     * @var string 排序方法 ASC DESC
+     * @var string <p>排序方法 ASC DESC</p>
      */
     public $Order;
 
     /**
-     * @var string 排序字段支持CreateTime
+     * @var string <p>排序字段支持CreateTime</p>
      */
     public $By;
 
     /**
-     * @var string 事件创建起始时间
+     * @var string <p>事件创建起始时间</p>
      */
     public $CreateBeginTime;
 
     /**
-     * @var string 事件创建结束时间
+     * @var string <p>事件创建结束时间</p>
      */
     public $CreateEndTime;
 
     /**
-     * @param integer $Limit 分页参数 最大100条
-     * @param integer $Offset 分页参数
-     * @param array $Filters 过滤条件。
-<li>HostName- string- 主机名称</li>
-<li>Status - Uint64 - 0待处理，1已处理，2已信任</li>
-<li>HostIp- String - 主机ip</li>
-     * @param string $Order 排序方法 ASC DESC
-     * @param string $By 排序字段支持CreateTime
-     * @param string $CreateBeginTime 事件创建起始时间
-     * @param string $CreateEndTime 事件创建结束时间
+     * @param integer $Limit <p>分页参数 最大100条</p>
+     * @param integer $Offset <p>分页参数</p>
+     * @param array $Filters <p>过滤条件。</p><li>HostName- string- 主机名称</li><li>Status - Uint64 - 0待处理，1已处理，2已信任</li><li>HostIp- String - 主机ip</li>
+     * @param string $Order <p>排序方法 ASC DESC</p>
+     * @param string $By <p>排序字段支持CreateTime</p>
+     * @param string $CreateBeginTime <p>事件创建起始时间</p>
+     * @param string $CreateEndTime <p>事件创建结束时间</p>
      */
     function __construct()
     {

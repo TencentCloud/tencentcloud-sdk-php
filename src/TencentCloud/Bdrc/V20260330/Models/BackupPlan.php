@@ -20,81 +20,93 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 整机备份计划
  *
- * @method string getInstanceId() 获取实例ID
- * @method void setInstanceId(string $InstanceId) 设置实例ID
- * @method string getAutoBackupPolicyId() 获取备份策略ID
- * @method void setAutoBackupPolicyId(string $AutoBackupPolicyId) 设置备份策略ID
- * @method string getModifyTime() 获取修改时间
- * @method void setModifyTime(string $ModifyTime) 设置修改时间
- * @method string getCreateTime() 获取创建时间
- * @method void setCreateTime(string $CreateTime) 设置创建时间
- * @method integer getAppId() 获取APP ID
- * @method void setAppId(integer $AppId) 设置APP ID
- * @method integer getBackupCount() 获取备份数量
- * @method void setBackupCount(integer $BackupCount) 设置备份数量
- * @method string getLastTriggerTime() 获取上次执行时间
+ * @method string getInstanceId() 获取<p>实例ID</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>实例ID</p>
+ * @method string getAutoBackupPolicyId() 获取<p>备份策略ID</p>
+ * @method void setAutoBackupPolicyId(string $AutoBackupPolicyId) 设置<p>备份策略ID</p>
+ * @method string getModifyTime() 获取<p>修改时间</p>
+ * @method void setModifyTime(string $ModifyTime) 设置<p>修改时间</p>
+ * @method string getCreateTime() 获取<p>创建时间</p>
+ * @method void setCreateTime(string $CreateTime) 设置<p>创建时间</p>
+ * @method integer getAppId() 获取<p>APP ID。<b>仅运营端查询（AppId=1）时返回</b>；普通租户查询的响应中不包含该字段。</p>
+ * @method void setAppId(integer $AppId) 设置<p>APP ID。<b>仅运营端查询（AppId=1）时返回</b>；普通租户查询的响应中不包含该字段。</p>
+ * @method integer getBackupCount() 获取<p>备份数量</p>
+ * @method void setBackupCount(integer $BackupCount) 设置<p>备份数量</p>
+ * @method string getLastTriggerTime() 获取<p>上次执行时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setLastTriggerTime(string $LastTriggerTime) 设置上次执行时间
+ * @method void setLastTriggerTime(string $LastTriggerTime) 设置<p>上次执行时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getLastTriggerError() 获取上次执行错误信息，如果为空表示上次执行成功。
+ * @method string getLastTriggerError() 获取<p>上次执行错误信息，如果为空表示上次执行成功。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setLastTriggerError(string $LastTriggerError) 设置上次执行错误信息，如果为空表示上次执行成功。
+ * @method void setLastTriggerError(string $LastTriggerError) 设置<p>上次执行错误信息，如果为空表示上次执行成功。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getLatestBackupState() 获取<p>备份计划最近一次备份的执行状态。该字段反映最近一次备份动作的结果，而非当前备份组的状态；备份点被删除不会改变该结果。若该备份计划从未触发过备份，则返回 null。</p><p>枚举值：</p><ul><li>SUCCESS： 最近一次备份成功</li><li>CREATING： 最近一次备份进行中</li><li>FAILED： 最近一次备份失败</li></ul><p>默认值：null</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setLatestBackupState(string $LatestBackupState) 设置<p>备份计划最近一次备份的执行状态。该字段反映最近一次备份动作的结果，而非当前备份组的状态；备份点被删除不会改变该结果。若该备份计划从未触发过备份，则返回 null。</p><p>枚举值：</p><ul><li>SUCCESS： 最近一次备份成功</li><li>CREATING： 最近一次备份进行中</li><li>FAILED： 最近一次备份失败</li></ul><p>默认值：null</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class BackupPlan extends AbstractModel
 {
     /**
-     * @var string 实例ID
+     * @var string <p>实例ID</p>
      */
     public $InstanceId;
 
     /**
-     * @var string 备份策略ID
+     * @var string <p>备份策略ID</p>
      */
     public $AutoBackupPolicyId;
 
     /**
-     * @var string 修改时间
+     * @var string <p>修改时间</p>
      */
     public $ModifyTime;
 
     /**
-     * @var string 创建时间
+     * @var string <p>创建时间</p>
      */
     public $CreateTime;
 
     /**
-     * @var integer APP ID
+     * @var integer <p>APP ID。<b>仅运营端查询（AppId=1）时返回</b>；普通租户查询的响应中不包含该字段。</p>
      */
     public $AppId;
 
     /**
-     * @var integer 备份数量
+     * @var integer <p>备份数量</p>
      */
     public $BackupCount;
 
     /**
-     * @var string 上次执行时间
+     * @var string <p>上次执行时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $LastTriggerTime;
 
     /**
-     * @var string 上次执行错误信息，如果为空表示上次执行成功。
+     * @var string <p>上次执行错误信息，如果为空表示上次执行成功。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $LastTriggerError;
 
     /**
-     * @param string $InstanceId 实例ID
-     * @param string $AutoBackupPolicyId 备份策略ID
-     * @param string $ModifyTime 修改时间
-     * @param string $CreateTime 创建时间
-     * @param integer $AppId APP ID
-     * @param integer $BackupCount 备份数量
-     * @param string $LastTriggerTime 上次执行时间
+     * @var string <p>备份计划最近一次备份的执行状态。该字段反映最近一次备份动作的结果，而非当前备份组的状态；备份点被删除不会改变该结果。若该备份计划从未触发过备份，则返回 null。</p><p>枚举值：</p><ul><li>SUCCESS： 最近一次备份成功</li><li>CREATING： 最近一次备份进行中</li><li>FAILED： 最近一次备份失败</li></ul><p>默认值：null</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $LastTriggerError 上次执行错误信息，如果为空表示上次执行成功。
+     */
+    public $LatestBackupState;
+
+    /**
+     * @param string $InstanceId <p>实例ID</p>
+     * @param string $AutoBackupPolicyId <p>备份策略ID</p>
+     * @param string $ModifyTime <p>修改时间</p>
+     * @param string $CreateTime <p>创建时间</p>
+     * @param integer $AppId <p>APP ID。<b>仅运营端查询（AppId=1）时返回</b>；普通租户查询的响应中不包含该字段。</p>
+     * @param integer $BackupCount <p>备份数量</p>
+     * @param string $LastTriggerTime <p>上次执行时间</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $LastTriggerError <p>上次执行错误信息，如果为空表示上次执行成功。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $LatestBackupState <p>备份计划最近一次备份的执行状态。该字段反映最近一次备份动作的结果，而非当前备份组的状态；备份点被删除不会改变该结果。若该备份计划从未触发过备份，则返回 null。</p><p>枚举值：</p><ul><li>SUCCESS： 最近一次备份成功</li><li>CREATING： 最近一次备份进行中</li><li>FAILED： 最近一次备份失败</li></ul><p>默认值：null</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -140,6 +152,10 @@ class BackupPlan extends AbstractModel
 
         if (array_key_exists("LastTriggerError",$param) and $param["LastTriggerError"] !== null) {
             $this->LastTriggerError = $param["LastTriggerError"];
+        }
+
+        if (array_key_exists("LatestBackupState",$param) and $param["LatestBackupState"] !== null) {
+            $this->LatestBackupState = $param["LatestBackupState"];
         }
     }
 }

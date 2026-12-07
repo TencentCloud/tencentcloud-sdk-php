@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRegion(string $Region) 设置<p>地域英文名，如：ap-guangzhou</p>
  * @method string getRole() 获取<p>节点类型，proxy表示节点类型为主机，set表示节点类型为节点。proxy类型必须填在数组第一项。tdsqlmysql类型的源/目标配置必填</p>
  * @method void setRole(string $Role) 设置<p>节点类型，proxy表示节点类型为主机，set表示节点类型为节点。proxy类型必须填在数组第一项。tdsqlmysql类型的源/目标配置必填</p>
- * @method string getDbKernel() 获取<p>数据库内核类型，tdsql中用于区分不同内核：percona,mariadb,mysql。注意TDSQL-C MySQL、TDSQL PostgreSQL无需填写此项值。</p>
- * @method void setDbKernel(string $DbKernel) 设置<p>数据库内核类型，tdsql中用于区分不同内核：percona,mariadb,mysql。注意TDSQL-C MySQL、TDSQL PostgreSQL无需填写此项值。</p>
+ * @method string getDbKernel() 获取<p>数据库内核类型，tdsql中用于区分不同内核：percona,mariadb,mysql。注意TDSQL-C MySQL、TDSQL PostgreSQL无需填写此项值。<br>特别强调，通过API调用创建配置任务时，对于tdsql需要根据所选的内核版本选择对应的内核类型，mariadb、percona、mysql，对应mariadb10.1，percona 5.7，mysql 8.0</p>
+ * @method void setDbKernel(string $DbKernel) 设置<p>数据库内核类型，tdsql中用于区分不同内核：percona,mariadb,mysql。注意TDSQL-C MySQL、TDSQL PostgreSQL无需填写此项值。<br>特别强调，通过API调用创建配置任务时，对于tdsql需要根据所选的内核版本选择对应的内核类型，mariadb、percona、mysql，对应mariadb10.1，percona 5.7，mysql 8.0</p>
  * @method string getInstanceId() 获取<p>数据库实例ID，格式如：cdb-powiqx8q</p>
  * @method void setInstanceId(string $InstanceId) 设置<p>数据库实例ID，格式如：cdb-powiqx8q</p>
  * @method string getIp() 获取<p>实例的IP地址，接入类型为非cdb时此项必填</p>
@@ -94,7 +94,7 @@ class Endpoint extends AbstractModel
     public $Role;
 
     /**
-     * @var string <p>数据库内核类型，tdsql中用于区分不同内核：percona,mariadb,mysql。注意TDSQL-C MySQL、TDSQL PostgreSQL无需填写此项值。</p>
+     * @var string <p>数据库内核类型，tdsql中用于区分不同内核：percona,mariadb,mysql。注意TDSQL-C MySQL、TDSQL PostgreSQL无需填写此项值。<br>特别强调，通过API调用创建配置任务时，对于tdsql需要根据所选的内核版本选择对应的内核类型，mariadb、percona、mysql，对应mariadb10.1，percona 5.7，mysql 8.0</p>
      */
     public $DbKernel;
 
@@ -236,7 +236,7 @@ class Endpoint extends AbstractModel
     /**
      * @param string $Region <p>地域英文名，如：ap-guangzhou</p>
      * @param string $Role <p>节点类型，proxy表示节点类型为主机，set表示节点类型为节点。proxy类型必须填在数组第一项。tdsqlmysql类型的源/目标配置必填</p>
-     * @param string $DbKernel <p>数据库内核类型，tdsql中用于区分不同内核：percona,mariadb,mysql。注意TDSQL-C MySQL、TDSQL PostgreSQL无需填写此项值。</p>
+     * @param string $DbKernel <p>数据库内核类型，tdsql中用于区分不同内核：percona,mariadb,mysql。注意TDSQL-C MySQL、TDSQL PostgreSQL无需填写此项值。<br>特别强调，通过API调用创建配置任务时，对于tdsql需要根据所选的内核版本选择对应的内核类型，mariadb、percona、mysql，对应mariadb10.1，percona 5.7，mysql 8.0</p>
      * @param string $InstanceId <p>数据库实例ID，格式如：cdb-powiqx8q</p>
      * @param string $Ip <p>实例的IP地址，接入类型为非cdb时此项必填</p>
      * @param integer $Port <p>实例端口，接入类型为非cdb时此项必填</p>

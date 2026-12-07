@@ -20,18 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeAsyncRequestInfo请求参数结构体
  *
- * @method integer getFlowID() 获取异步任务ID号
- * @method void setFlowID(integer $FlowID) 设置异步任务ID号
+ * @method integer getFlowID() 获取<p>异步任务ID号</p>
+ * @method void setFlowID(integer $FlowID) 设置<p>异步任务ID号</p>
+ * @method string getOwnerUin() 获取<p>异步任务所属凭据的腾讯云主账号 UIN。</p><p>参数格式：规范的十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，查询当前账号的任务；查询其他账号的任务时，需指定任务所属账号，并满足集团账号关系、管理角色及权限校验。</p>
+ * @method void setOwnerUin(string $OwnerUin) 设置<p>异步任务所属凭据的腾讯云主账号 UIN。</p><p>参数格式：规范的十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，查询当前账号的任务；查询其他账号的任务时，需指定任务所属账号，并满足集团账号关系、管理角色及权限校验。</p>
  */
 class DescribeAsyncRequestInfoRequest extends AbstractModel
 {
     /**
-     * @var integer 异步任务ID号
+     * @var integer <p>异步任务ID号</p>
      */
     public $FlowID;
 
     /**
-     * @param integer $FlowID 异步任务ID号
+     * @var string <p>异步任务所属凭据的腾讯云主账号 UIN。</p><p>参数格式：规范的十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，查询当前账号的任务；查询其他账号的任务时，需指定任务所属账号，并满足集团账号关系、管理角色及权限校验。</p>
+     */
+    public $OwnerUin;
+
+    /**
+     * @param integer $FlowID <p>异步任务ID号</p>
+     * @param string $OwnerUin <p>异步任务所属凭据的腾讯云主账号 UIN。</p><p>参数格式：规范的十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，查询当前账号的任务；查询其他账号的任务时，需指定任务所属账号，并满足集团账号关系、管理角色及权限校验。</p>
      */
     function __construct()
     {
@@ -48,6 +56,10 @@ class DescribeAsyncRequestInfoRequest extends AbstractModel
         }
         if (array_key_exists("FlowID",$param) and $param["FlowID"] !== null) {
             $this->FlowID = $param["FlowID"];
+        }
+
+        if (array_key_exists("OwnerUin",$param) and $param["OwnerUin"] !== null) {
+            $this->OwnerUin = $param["OwnerUin"];
         }
     }
 }

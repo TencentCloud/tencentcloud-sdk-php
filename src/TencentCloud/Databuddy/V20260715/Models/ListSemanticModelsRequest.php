@@ -24,8 +24,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setWorkspaceId(string $WorkspaceId) 设置<p>工作空间ID</p>
  * @method array getIdList() 获取<p>模型ID列表，通过ListSemanticModels接口获取</p>
  * @method void setIdList(array $IdList) 设置<p>模型ID列表，通过ListSemanticModels接口获取</p>
- * @method string getKeyWord() 获取<p>关键词</p>
- * @method void setKeyWord(string $KeyWord) 设置<p>关键词</p>
+ * @method string getKeyWord() 获取<p>【已废弃，请改用 Keyword】为兼容存量调用方保留，与 Keyword 同时传时以 Keyword 为准</p><p>关键词</p>
+ * @method void setKeyWord(string $KeyWord) 设置<p>【已废弃，请改用 Keyword】为兼容存量调用方保留，与 Keyword 同时传时以 Keyword 为准</p><p>关键词</p>
+ * @method string getKeyword() 获取<p>关键词</p><p>规范拼写，替代 KeyWord；与 KeyWord 同时传时以本字段为准</p>
+ * @method void setKeyword(string $Keyword) 设置<p>关键词</p><p>规范拼写，替代 KeyWord；与 KeyWord 同时传时以本字段为准</p>
  * @method array getOwnerList() 获取<p>负责人列表</p>
  * @method void setOwnerList(array $OwnerList) 设置<p>负责人列表</p>
  * @method array getUpdateUserList() 获取<p>更新人列表</p>
@@ -52,6 +54,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setOrphanOnly(boolean $OrphanOnly) 设置<p>仅筛选未关联任何业务域的语义模型，默认 false。模型标签未命中任何存活业务域标签。true 时忽略 DomainIdList（两者互斥）</p>
  * @method array getDomainIdList() 获取<p>业务域 ID 列表，按业务域筛选。传入后通过业务域关联的标签反查命中的语义模型 ID 集合，与入参的 IdList 取并集进行查询。业务域 ID 可通过 wedata 云 API 的 ListOntologyDomains 接口获取</p>
  * @method void setDomainIdList(array $DomainIdList) 设置<p>业务域 ID 列表，按业务域筛选。传入后通过业务域关联的标签反查命中的语义模型 ID 集合，与入参的 IdList 取并集进行查询。业务域 ID 可通过 wedata 云 API 的 ListOntologyDomains 接口获取</p>
+ * @method array getOrderBys() 获取<p>多字段排序参数列表，数组顺序即排序优先级，同一个 Name 不得重复。Name 当前仅支持 UpdateTime-按更新时间排序；Direction 取值：Asc-升序，Desc-降序。与 OrderByUpdateTime 同时传入时以 OrderBys 为准</p>
+ * @method void setOrderBys(array $OrderBys) 设置<p>多字段排序参数列表，数组顺序即排序优先级，同一个 Name 不得重复。Name 当前仅支持 UpdateTime-按更新时间排序；Direction 取值：Asc-升序，Desc-降序。与 OrderByUpdateTime 同时传入时以 OrderBys 为准</p>
  */
 class ListSemanticModelsRequest extends AbstractModel
 {
@@ -66,9 +70,14 @@ class ListSemanticModelsRequest extends AbstractModel
     public $IdList;
 
     /**
-     * @var string <p>关键词</p>
+     * @var string <p>【已废弃，请改用 Keyword】为兼容存量调用方保留，与 Keyword 同时传时以 Keyword 为准</p><p>关键词</p>
      */
     public $KeyWord;
+
+    /**
+     * @var string <p>关键词</p><p>规范拼写，替代 KeyWord；与 KeyWord 同时传时以本字段为准</p>
+     */
+    public $Keyword;
 
     /**
      * @var array <p>负责人列表</p>
@@ -136,9 +145,15 @@ class ListSemanticModelsRequest extends AbstractModel
     public $DomainIdList;
 
     /**
+     * @var array <p>多字段排序参数列表，数组顺序即排序优先级，同一个 Name 不得重复。Name 当前仅支持 UpdateTime-按更新时间排序；Direction 取值：Asc-升序，Desc-降序。与 OrderByUpdateTime 同时传入时以 OrderBys 为准</p>
+     */
+    public $OrderBys;
+
+    /**
      * @param string $WorkspaceId <p>工作空间ID</p>
      * @param array $IdList <p>模型ID列表，通过ListSemanticModels接口获取</p>
-     * @param string $KeyWord <p>关键词</p>
+     * @param string $KeyWord <p>【已废弃，请改用 Keyword】为兼容存量调用方保留，与 Keyword 同时传时以 Keyword 为准</p><p>关键词</p>
+     * @param string $Keyword <p>关键词</p><p>规范拼写，替代 KeyWord；与 KeyWord 同时传时以本字段为准</p>
      * @param array $OwnerList <p>负责人列表</p>
      * @param array $UpdateUserList <p>更新人列表</p>
      * @param string $StartUpdateTime <p>开始更新时间</p>
@@ -152,6 +167,7 @@ class ListSemanticModelsRequest extends AbstractModel
      * @param string $CatalogSource <p>目录来源筛选，可选，取值: METALAKE / SETATS（非法取值报 InvalidParameterValue）。按语义模型主表（main_source_id 对应 t_source 行）的 table_type 过滤，与 SemanticModelVO.CatalogSource 归一规则一致：SETATS 仅匹配主表非直连且 table_type = 'SETATS' 的模型；METALAKE 匹配主表非直连且 table_type 非 'SETATS'（含存量空/脏 table_type 兜底）的模型；直连主表 / 无主表（含主表为逻辑视图）的模型不匹配任何 CatalogSource 筛选值。不传或空串表示不参与筛选</p>
      * @param boolean $OrphanOnly <p>仅筛选未关联任何业务域的语义模型，默认 false。模型标签未命中任何存活业务域标签。true 时忽略 DomainIdList（两者互斥）</p>
      * @param array $DomainIdList <p>业务域 ID 列表，按业务域筛选。传入后通过业务域关联的标签反查命中的语义模型 ID 集合，与入参的 IdList 取并集进行查询。业务域 ID 可通过 wedata 云 API 的 ListOntologyDomains 接口获取</p>
+     * @param array $OrderBys <p>多字段排序参数列表，数组顺序即排序优先级，同一个 Name 不得重复。Name 当前仅支持 UpdateTime-按更新时间排序；Direction 取值：Asc-升序，Desc-降序。与 OrderByUpdateTime 同时传入时以 OrderBys 为准</p>
      */
     function __construct()
     {
@@ -176,6 +192,10 @@ class ListSemanticModelsRequest extends AbstractModel
 
         if (array_key_exists("KeyWord",$param) and $param["KeyWord"] !== null) {
             $this->KeyWord = $param["KeyWord"];
+        }
+
+        if (array_key_exists("Keyword",$param) and $param["Keyword"] !== null) {
+            $this->Keyword = $param["Keyword"];
         }
 
         if (array_key_exists("OwnerList",$param) and $param["OwnerList"] !== null) {
@@ -228,6 +248,15 @@ class ListSemanticModelsRequest extends AbstractModel
 
         if (array_key_exists("DomainIdList",$param) and $param["DomainIdList"] !== null) {
             $this->DomainIdList = $param["DomainIdList"];
+        }
+
+        if (array_key_exists("OrderBys",$param) and $param["OrderBys"] !== null) {
+            $this->OrderBys = [];
+            foreach ($param["OrderBys"] as $key => $value){
+                $obj = new OrderBy();
+                $obj->deserialize($value);
+                array_push($this->OrderBys, $obj);
+            }
         }
     }
 }

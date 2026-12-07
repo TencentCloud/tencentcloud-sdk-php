@@ -48,6 +48,10 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setTotalPageNumber(integer $TotalPageNumber) 设置满足查询条件的数据总页数
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method array getItems() 获取模型列表，与 Models 字段内容相同
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setItems(array $Items) 设置模型列表，与 Models 字段内容相同
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class ListSemanticModelsRsp extends AbstractModel
 {
@@ -94,6 +98,12 @@ class ListSemanticModelsRsp extends AbstractModel
     public $TotalPageNumber;
 
     /**
+     * @var array 模型列表，与 Models 字段内容相同
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $Items;
+
+    /**
      * @param array $Models 模型列表
 注意：此字段可能返回 null，表示取不到有效值。
      * @param integer $TotalCount 总数
@@ -107,6 +117,8 @@ class ListSemanticModelsRsp extends AbstractModel
      * @param integer $DisableTotalCount 已下线总数
 注意：此字段可能返回 null，表示取不到有效值。
      * @param integer $TotalPageNumber 满足查询条件的数据总页数
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $Items 模型列表，与 Models 字段内容相同
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -153,6 +165,15 @@ class ListSemanticModelsRsp extends AbstractModel
 
         if (array_key_exists("TotalPageNumber",$param) and $param["TotalPageNumber"] !== null) {
             $this->TotalPageNumber = $param["TotalPageNumber"];
+        }
+
+        if (array_key_exists("Items",$param) and $param["Items"] !== null) {
+            $this->Items = [];
+            foreach ($param["Items"] as $key => $value){
+                $obj = new SemanticModelVO();
+                $obj->deserialize($value);
+                array_push($this->Items, $obj);
+            }
         }
     }
 }

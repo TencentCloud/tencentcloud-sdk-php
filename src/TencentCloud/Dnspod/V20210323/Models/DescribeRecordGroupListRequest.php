@@ -20,42 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeRecordGroupList请求参数结构体
  *
- * @method string getDomain() 获取域名
- * @method void setDomain(string $Domain) 设置域名
- * @method integer getDomainId() 获取域名 ID 。参数 DomainId 优先级比参数 Domain 高，如果传递参数 DomainId 将忽略参数 Domain 。可以通过接口DescribeDomainList查到所有的Domain以及DomainId
- * @method void setDomainId(integer $DomainId) 设置域名 ID 。参数 DomainId 优先级比参数 Domain 高，如果传递参数 DomainId 将忽略参数 Domain 。可以通过接口DescribeDomainList查到所有的Domain以及DomainId
- * @method integer getOffset() 获取分页开始位置
- * @method void setOffset(integer $Offset) 设置分页开始位置
- * @method integer getLimit() 获取分页每页数
- * @method void setLimit(integer $Limit) 设置分页每页数
+ * @method string getDomain() 获取<p>域名</p>
+ * @method void setDomain(string $Domain) 设置<p>域名</p>
+ * @method integer getDomainId() 获取<p>域名 ID 。参数 DomainId 优先级比参数 Domain 高，如果传递参数 DomainId 将忽略参数 Domain 。可以通过接口DescribeDomainList查到所有的Domain以及DomainId</p>
+ * @method void setDomainId(integer $DomainId) 设置<p>域名 ID 。参数 DomainId 优先级比参数 Domain 高，如果传递参数 DomainId 将忽略参数 Domain 。可以通过接口DescribeDomainList查到所有的Domain以及DomainId</p>
+ * @method integer getOffset() 获取<p>分页开始位置</p><p>默认值：0</p>
+ * @method void setOffset(integer $Offset) 设置<p>分页开始位置</p><p>默认值：0</p>
+ * @method integer getLimit() 获取<p>分页每页数</p><p>默认值：10</p>
+ * @method void setLimit(integer $Limit) 设置<p>分页每页数</p><p>默认值：10</p>
  */
 class DescribeRecordGroupListRequest extends AbstractModel
 {
     /**
-     * @var string 域名
+     * @var string <p>域名</p>
      */
     public $Domain;
 
     /**
-     * @var integer 域名 ID 。参数 DomainId 优先级比参数 Domain 高，如果传递参数 DomainId 将忽略参数 Domain 。可以通过接口DescribeDomainList查到所有的Domain以及DomainId
+     * @var integer <p>域名 ID 。参数 DomainId 优先级比参数 Domain 高，如果传递参数 DomainId 将忽略参数 Domain 。可以通过接口DescribeDomainList查到所有的Domain以及DomainId</p>
      */
     public $DomainId;
 
     /**
-     * @var integer 分页开始位置
+     * @var integer <p>分页开始位置</p><p>默认值：0</p>
      */
     public $Offset;
 
     /**
-     * @var integer 分页每页数
+     * @var integer <p>分页每页数</p><p>默认值：10</p>
      */
     public $Limit;
 
     /**
-     * @param string $Domain 域名
-     * @param integer $DomainId 域名 ID 。参数 DomainId 优先级比参数 Domain 高，如果传递参数 DomainId 将忽略参数 Domain 。可以通过接口DescribeDomainList查到所有的Domain以及DomainId
-     * @param integer $Offset 分页开始位置
-     * @param integer $Limit 分页每页数
+     * @param string $Domain <p>域名</p>
+     * @param integer $DomainId <p>域名 ID 。参数 DomainId 优先级比参数 Domain 高，如果传递参数 DomainId 将忽略参数 Domain 。可以通过接口DescribeDomainList查到所有的Domain以及DomainId</p>
+     * @param integer $Offset <p>分页开始位置</p><p>默认值：0</p>
+     * @param integer $Limit <p>分页每页数</p><p>默认值：10</p>
      */
     function __construct()
     {

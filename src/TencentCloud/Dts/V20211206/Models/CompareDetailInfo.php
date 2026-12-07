@@ -38,6 +38,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setFullProgress(CompareTableInfo $FullProgress) 设置<p>全量阶段表的校验进度。该字段后续逐步取代Difference</p>
  * @method CompareTableInfo getIncDifference() 获取<p>增量阶段表的校验进度</p>
  * @method void setIncDifference(CompareTableInfo $IncDifference) 设置<p>增量阶段表的校验进度</p>
+ * @method CompareTableInfo getInFlight() 获取<p>增量阶段同步中表的信息</p>
+ * @method void setInFlight(CompareTableInfo $InFlight) 设置<p>增量阶段同步中表的信息</p>
  */
 class CompareDetailInfo extends AbstractModel
 {
@@ -87,6 +89,11 @@ class CompareDetailInfo extends AbstractModel
     public $IncDifference;
 
     /**
+     * @var CompareTableInfo <p>增量阶段同步中表的信息</p>
+     */
+    public $InFlight;
+
+    /**
      * @param DifferenceDetail $Difference <p>数据不一致的表详情</p>
      * @param SkippedDetail $Skipped <p>跳过校验的表详情</p>
      * @param DifferenceAdvancedObjectsDetail $DifferenceAdvancedObjects <p>数据库不一致的详情，mongodb业务用到</p>
@@ -96,6 +103,7 @@ class CompareDetailInfo extends AbstractModel
      * @param DifferenceOwnerDetail $DifferenceOwner <p>对象owner不一致详情，pg用</p>
      * @param CompareTableInfo $FullProgress <p>全量阶段表的校验进度。该字段后续逐步取代Difference</p>
      * @param CompareTableInfo $IncDifference <p>增量阶段表的校验进度</p>
+     * @param CompareTableInfo $InFlight <p>增量阶段同步中表的信息</p>
      */
     function __construct()
     {
@@ -153,6 +161,11 @@ class CompareDetailInfo extends AbstractModel
         if (array_key_exists("IncDifference",$param) and $param["IncDifference"] !== null) {
             $this->IncDifference = new CompareTableInfo();
             $this->IncDifference->deserialize($param["IncDifference"]);
+        }
+
+        if (array_key_exists("InFlight",$param) and $param["InFlight"] !== null) {
+            $this->InFlight = new CompareTableInfo();
+            $this->InFlight->deserialize($param["InFlight"]);
         }
     }
 }

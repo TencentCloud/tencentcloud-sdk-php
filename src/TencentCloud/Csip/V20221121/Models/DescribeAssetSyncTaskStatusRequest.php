@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeAssetSyncTaskStatus请求参数结构体
  *
- * @method array getTaskIDs() 获取["csip-xsjdjss"]
- * @method void setTaskIDs(array $TaskIDs) 设置["csip-xsjdjss"]
+ * @method array getTaskIDs() 获取<p>[&quot;csip-xsjdjss&quot;]</p>
+ * @method void setTaskIDs(array $TaskIDs) 设置<p>[&quot;csip-xsjdjss&quot;]</p>
  * @method array getMemberId() 获取<p>集团账号的成员id</p>
  * @method void setMemberId(array $MemberId) 设置<p>集团账号的成员id</p>
  */
 class DescribeAssetSyncTaskStatusRequest extends AbstractModel
 {
     /**
-     * @var array ["csip-xsjdjss"]
+     * @var array <p>[&quot;csip-xsjdjss&quot;]</p>
      */
     public $TaskIDs;
 
@@ -38,7 +38,7 @@ class DescribeAssetSyncTaskStatusRequest extends AbstractModel
     public $MemberId;
 
     /**
-     * @param array $TaskIDs ["csip-xsjdjss"]
+     * @param array $TaskIDs <p>[&quot;csip-xsjdjss&quot;]</p>
      * @param array $MemberId <p>集团账号的成员id</p>
      */
     function __construct()

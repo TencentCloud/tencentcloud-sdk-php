@@ -24,6 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setModelRouterId(string $ModelRouterId) 设置<p>模型路由实例ID</p>
  * @method array getKeyIds() 获取<p>Key的ID列表</p>
  * @method void setKeyIds(array $KeyIds) 设置<p>Key的ID列表</p>
+ * @method integer getOldKeyRetentionPeriod() 获取<p>旧Key到期时间</p><p>取值范围：[0, 720]</p><p>单位：小时</p>
+ * @method void setOldKeyRetentionPeriod(integer $OldKeyRetentionPeriod) 设置<p>旧Key到期时间</p><p>取值范围：[0, 720]</p><p>单位：小时</p>
  */
 class RegenerateKeysRequest extends AbstractModel
 {
@@ -38,8 +40,14 @@ class RegenerateKeysRequest extends AbstractModel
     public $KeyIds;
 
     /**
+     * @var integer <p>旧Key到期时间</p><p>取值范围：[0, 720]</p><p>单位：小时</p>
+     */
+    public $OldKeyRetentionPeriod;
+
+    /**
      * @param string $ModelRouterId <p>模型路由实例ID</p>
      * @param array $KeyIds <p>Key的ID列表</p>
+     * @param integer $OldKeyRetentionPeriod <p>旧Key到期时间</p><p>取值范围：[0, 720]</p><p>单位：小时</p>
      */
     function __construct()
     {
@@ -60,6 +68,10 @@ class RegenerateKeysRequest extends AbstractModel
 
         if (array_key_exists("KeyIds",$param) and $param["KeyIds"] !== null) {
             $this->KeyIds = $param["KeyIds"];
+        }
+
+        if (array_key_exists("OldKeyRetentionPeriod",$param) and $param["OldKeyRetentionPeriod"] !== null) {
+            $this->OldKeyRetentionPeriod = $param["OldKeyRetentionPeriod"];
         }
     }
 }

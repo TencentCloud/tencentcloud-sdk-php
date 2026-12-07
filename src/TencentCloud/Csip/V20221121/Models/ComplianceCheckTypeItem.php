@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 云资源配置检测检查类型统计
  *
- * @method string getCheckType() 获取<p>检查类型</p>
- * @method void setCheckType(string $CheckType) 设置<p>检查类型</p>
+ * @method string getCheckType() 获取<p>检查类型</p><p>枚举值：</p><ul><li>network_security： 网络安全</li><li>data_security： 数据安全</li><li>account_security： 账号安全</li><li>basic_security： 基础安全</li><li>security_audit： 安全审计</li><li>config_security： 配置安全</li><li>auth_control： 鉴权管控</li><li>permission_control： 权限管控</li></ul>
+ * @method void setCheckType(string $CheckType) 设置<p>检查类型</p><p>枚举值：</p><ul><li>network_security： 网络安全</li><li>data_security： 数据安全</li><li>account_security： 账号安全</li><li>basic_security： 基础安全</li><li>security_audit： 安全审计</li><li>config_security： 配置安全</li><li>auth_control： 鉴权管控</li><li>permission_control： 权限管控</li></ul>
  * @method integer getCount() 获取<p>关联检查项数量</p>
  * @method void setCount(integer $Count) 设置<p>关联检查项数量</p>
  */
 class ComplianceCheckTypeItem extends AbstractModel
 {
     /**
-     * @var string <p>检查类型</p>
+     * @var string <p>检查类型</p><p>枚举值：</p><ul><li>network_security： 网络安全</li><li>data_security： 数据安全</li><li>account_security： 账号安全</li><li>basic_security： 基础安全</li><li>security_audit： 安全审计</li><li>config_security： 配置安全</li><li>auth_control： 鉴权管控</li><li>permission_control： 权限管控</li></ul>
      */
     public $CheckType;
 
@@ -38,7 +38,7 @@ class ComplianceCheckTypeItem extends AbstractModel
     public $Count;
 
     /**
-     * @param string $CheckType <p>检查类型</p>
+     * @param string $CheckType <p>检查类型</p><p>枚举值：</p><ul><li>network_security： 网络安全</li><li>data_security： 数据安全</li><li>account_security： 账号安全</li><li>basic_security： 基础安全</li><li>security_audit： 安全审计</li><li>config_security： 配置安全</li><li>auth_control： 鉴权管控</li><li>permission_control： 权限管控</li></ul>
      * @param integer $Count <p>关联检查项数量</p>
      */
     function __construct()

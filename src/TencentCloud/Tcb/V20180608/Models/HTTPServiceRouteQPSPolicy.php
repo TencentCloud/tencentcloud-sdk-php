@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 云开发路由限频策略
  *
- * @method integer getQPSTotal() 获取QPS值，每秒请求次数
- * @method void setQPSTotal(integer $QPSTotal) 设置QPS值，每秒请求次数
- * @method HTTPServiceQPSPerClient getQPSPerClient() 获取客户端限频配置
- * @method void setQPSPerClient(HTTPServiceQPSPerClient $QPSPerClient) 设置客户端限频配置
+ * @method integer getQPSTotal() 获取<p>总QPS限制，0 或者-1 表示不限制</p><p>取值范围：[100, 100000]</p><p>默认值：0</p>
+ * @method void setQPSTotal(integer $QPSTotal) 设置<p>总QPS限制，0 或者-1 表示不限制</p><p>取值范围：[100, 100000]</p><p>默认值：0</p>
+ * @method HTTPServiceQPSPerClient getQPSPerClient() 获取<p>客户端限频配置</p>
+ * @method void setQPSPerClient(HTTPServiceQPSPerClient $QPSPerClient) 设置<p>客户端限频配置</p>
  */
 class HTTPServiceRouteQPSPolicy extends AbstractModel
 {
     /**
-     * @var integer QPS值，每秒请求次数
+     * @var integer <p>总QPS限制，0 或者-1 表示不限制</p><p>取值范围：[100, 100000]</p><p>默认值：0</p>
      */
     public $QPSTotal;
 
     /**
-     * @var HTTPServiceQPSPerClient 客户端限频配置
+     * @var HTTPServiceQPSPerClient <p>客户端限频配置</p>
      */
     public $QPSPerClient;
 
     /**
-     * @param integer $QPSTotal QPS值，每秒请求次数
-     * @param HTTPServiceQPSPerClient $QPSPerClient 客户端限频配置
+     * @param integer $QPSTotal <p>总QPS限制，0 或者-1 表示不限制</p><p>取值范围：[100, 100000]</p><p>默认值：0</p>
+     * @param HTTPServiceQPSPerClient $QPSPerClient <p>客户端限频配置</p>
      */
     function __construct()
     {

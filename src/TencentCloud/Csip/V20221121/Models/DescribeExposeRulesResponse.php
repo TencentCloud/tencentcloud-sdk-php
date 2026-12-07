@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeExposeRules返回参数结构体
  *
- * @method array getExposeRuleList() 获取边界规则列表
- * @method void setExposeRuleList(array $ExposeRuleList) 设置边界规则列表
+ * @method array getExposeRuleList() 获取<p>边界规则列表</p>
+ * @method void setExposeRuleList(array $ExposeRuleList) 设置<p>边界规则列表</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeExposeRulesResponse extends AbstractModel
 {
     /**
-     * @var array 边界规则列表
+     * @var array <p>边界规则列表</p>
      */
     public $ExposeRuleList;
 
@@ -38,7 +38,7 @@ class DescribeExposeRulesResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param array $ExposeRuleList 边界规则列表
+     * @param array $ExposeRuleList <p>边界规则列表</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

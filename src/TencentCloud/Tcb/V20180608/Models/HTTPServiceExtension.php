@@ -18,12 +18,14 @@ namespace TencentCloud\Tcb\V20180608\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * HTTPService 路由扩展字段
+ * HTTPService 路由扩展字段，支持自定义headers、缓存配置、安全防护配置
  *
  * @method HTTPServiceHeadersHandler getHeadersHandler() 获取<p>添加请求头列表</p>
  * @method void setHeadersHandler(HTTPServiceHeadersHandler $HeadersHandler) 设置<p>添加请求头列表</p>
  * @method HTTPServiceCacheSet getCache() 获取<p>HTTPService 缓存配置，仅限自定义域名配置。包含Cache 节点缓存 / MaxAge 浏览器缓存 / CacheKey 自定义缓存键</p>
  * @method void setCache(HTTPServiceCacheSet $Cache) 设置<p>HTTPService 缓存配置，仅限自定义域名配置。包含Cache 节点缓存 / MaxAge 浏览器缓存 / CacheKey 自定义缓存键</p>
+ * @method HTTPServiceSecuritySet getSecurity() 获取<p>安全防控配置，支持 RefererControl 防盗链、IPControl IP 黑白名单、UAControl UA 过滤三个模块</p>
+ * @method void setSecurity(HTTPServiceSecuritySet $Security) 设置<p>安全防控配置，支持 RefererControl 防盗链、IPControl IP 黑白名单、UAControl UA 过滤三个模块</p>
  */
 class HTTPServiceExtension extends AbstractModel
 {
@@ -38,8 +40,14 @@ class HTTPServiceExtension extends AbstractModel
     public $Cache;
 
     /**
+     * @var HTTPServiceSecuritySet <p>安全防控配置，支持 RefererControl 防盗链、IPControl IP 黑白名单、UAControl UA 过滤三个模块</p>
+     */
+    public $Security;
+
+    /**
      * @param HTTPServiceHeadersHandler $HeadersHandler <p>添加请求头列表</p>
      * @param HTTPServiceCacheSet $Cache <p>HTTPService 缓存配置，仅限自定义域名配置。包含Cache 节点缓存 / MaxAge 浏览器缓存 / CacheKey 自定义缓存键</p>
+     * @param HTTPServiceSecuritySet $Security <p>安全防控配置，支持 RefererControl 防盗链、IPControl IP 黑白名单、UAControl UA 过滤三个模块</p>
      */
     function __construct()
     {
@@ -62,6 +70,11 @@ class HTTPServiceExtension extends AbstractModel
         if (array_key_exists("Cache",$param) and $param["Cache"] !== null) {
             $this->Cache = new HTTPServiceCacheSet();
             $this->Cache->deserialize($param["Cache"]);
+        }
+
+        if (array_key_exists("Security",$param) and $param["Security"] !== null) {
+            $this->Security = new HTTPServiceSecuritySet();
+            $this->Security->deserialize($param["Security"]);
         }
     }
 }

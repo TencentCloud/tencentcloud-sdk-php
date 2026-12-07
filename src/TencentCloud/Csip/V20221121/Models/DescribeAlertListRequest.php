@@ -20,24 +20,24 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeAlertList请求参数结构体
  *
- * @method Filter getFilter() 获取标签搜索筛选
- * @method void setFilter(Filter $Filter) 设置标签搜索筛选
- * @method array getMemberId() 获取集团账号的成员id
- * @method void setMemberId(array $MemberId) 设置集团账号的成员id
+ * @method Filter getFilter() 获取<p>标签搜索筛选</p>
+ * @method void setFilter(Filter $Filter) 设置<p>标签搜索筛选</p>
+ * @method array getMemberId() 获取<p>集团账号的成员id</p>
+ * @method void setMemberId(array $MemberId) 设置<p>集团账号的成员id</p>
  * @method array getOperatedMemberId() 获取被调用的集团账号的成员id
  * @method void setOperatedMemberId(array $OperatedMemberId) 设置被调用的集团账号的成员id
- * @method integer getAssetType() 获取0:默认全部 1:资产ID 2:域名
- * @method void setAssetType(integer $AssetType) 设置0:默认全部 1:资产ID 2:域名
+ * @method integer getAssetType() 获取<p>0:默认全部 1:资产ID 2:域名</p>
+ * @method void setAssetType(integer $AssetType) 设置<p>0:默认全部 1:资产ID 2:域名</p>
  */
 class DescribeAlertListRequest extends AbstractModel
 {
     /**
-     * @var Filter 标签搜索筛选
+     * @var Filter <p>标签搜索筛选</p>
      */
     public $Filter;
 
     /**
-     * @var array 集团账号的成员id
+     * @var array <p>集团账号的成员id</p>
      */
     public $MemberId;
 
@@ -47,15 +47,15 @@ class DescribeAlertListRequest extends AbstractModel
     public $OperatedMemberId;
 
     /**
-     * @var integer 0:默认全部 1:资产ID 2:域名
+     * @var integer <p>0:默认全部 1:资产ID 2:域名</p>
      */
     public $AssetType;
 
     /**
-     * @param Filter $Filter 标签搜索筛选
-     * @param array $MemberId 集团账号的成员id
+     * @param Filter $Filter <p>标签搜索筛选</p>
+     * @param array $MemberId <p>集团账号的成员id</p>
      * @param array $OperatedMemberId 被调用的集团账号的成员id
-     * @param integer $AssetType 0:默认全部 1:资产ID 2:域名
+     * @param integer $AssetType <p>0:默认全部 1:资产ID 2:域名</p>
      */
     function __construct()
     {

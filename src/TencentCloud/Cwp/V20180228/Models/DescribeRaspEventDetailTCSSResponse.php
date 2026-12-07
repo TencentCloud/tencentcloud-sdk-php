@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeRaspEventDetailTCSS返回参数结构体
  *
- * @method RaspEventDetail getData() 获取应用防护事件详情
- * @method void setData(RaspEventDetail $Data) 设置应用防护事件详情
+ * @method RaspEventDetail getData() 获取<p>应用防护事件详情</p>
+ * @method void setData(RaspEventDetail $Data) 设置<p>应用防护事件详情</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeRaspEventDetailTCSSResponse extends AbstractModel
 {
     /**
-     * @var RaspEventDetail 应用防护事件详情
+     * @var RaspEventDetail <p>应用防护事件详情</p>
      */
     public $Data;
 
@@ -38,7 +38,7 @@ class DescribeRaspEventDetailTCSSResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param RaspEventDetail $Data 应用防护事件详情
+     * @param RaspEventDetail $Data <p>应用防护事件详情</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

@@ -65,11 +65,13 @@ class ImageRepository extends AbstractModel
 {
     /**
      * @var string 仓库名,含命名空间,如tsf/nginx
+     * @deprecated
      */
     public $Reponame;
 
     /**
      * @var string 仓库类型
+     * @deprecated
      */
     public $Repotype;
 

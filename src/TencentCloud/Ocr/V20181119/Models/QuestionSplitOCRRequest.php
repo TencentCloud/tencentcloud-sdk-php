@@ -32,8 +32,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setEnableImageCrop(boolean $EnableImageCrop) 设置<p>是否开启切边增强和弯曲矫正【<strong>更新大模型版图像切边矫正，效果强劲</strong>】,默认为false不开启</p>
  * @method boolean getEnableOnlyDetectBorder() 获取<p>是否只返回检测框，默认false</p>
  * @method void setEnableOnlyDetectBorder(boolean $EnableOnlyDetectBorder) 设置<p>是否只返回检测框，默认false</p>
- * @method boolean getUseNewModel() 获取<p>false: 使用当前默认模型(结构化信息更全面，但手写答案坐标精度一般)<br>true:  使用多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）</p><p>默认true</p>
- * @method void setUseNewModel(boolean $UseNewModel) 设置<p>false: 使用当前默认模型(结构化信息更全面，但手写答案坐标精度一般)<br>true:  使用多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）</p><p>默认true</p>
+ * @method boolean getUseNewModel() 获取<p>模型选择，默认true<br>true:  使用hunyuan多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）<br>false: 使用youtu模型(结构化信息更全面，但手写答案坐标精度一般)</p>
+ * @method void setUseNewModel(boolean $UseNewModel) 设置<p>模型选择，默认true<br>true:  使用hunyuan多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）<br>false: 使用youtu模型(结构化信息更全面，但手写答案坐标精度一般)</p>
  * @method boolean getAllowCrossColumn() 获取<p>是否开启单题跨栏检测，默认false</p><p>true:开启，跨栏检测耗时更长（+10s）<br>false:关闭</p>
  * @method void setAllowCrossColumn(boolean $AllowCrossColumn) 设置<p>是否开启单题跨栏检测，默认false</p><p>true:开启，跨栏检测耗时更长（+10s）<br>false:关闭</p>
  */
@@ -70,7 +70,7 @@ class QuestionSplitOCRRequest extends AbstractModel
     public $EnableOnlyDetectBorder;
 
     /**
-     * @var boolean <p>false: 使用当前默认模型(结构化信息更全面，但手写答案坐标精度一般)<br>true:  使用多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）</p><p>默认true</p>
+     * @var boolean <p>模型选择，默认true<br>true:  使用hunyuan多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）<br>false: 使用youtu模型(结构化信息更全面，但手写答案坐标精度一般)</p>
      */
     public $UseNewModel;
 
@@ -86,7 +86,7 @@ class QuestionSplitOCRRequest extends AbstractModel
      * @param integer $PdfPageNumber <p>需要识别的PDF页面的对应页码，仅支持PDF单页识别，当上传文件为PDF且IsPdf参数值为true时有效，默认值为1。</p>
      * @param boolean $EnableImageCrop <p>是否开启切边增强和弯曲矫正【<strong>更新大模型版图像切边矫正，效果强劲</strong>】,默认为false不开启</p>
      * @param boolean $EnableOnlyDetectBorder <p>是否只返回检测框，默认false</p>
-     * @param boolean $UseNewModel <p>false: 使用当前默认模型(结构化信息更全面，但手写答案坐标精度一般)<br>true:  使用多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）</p><p>默认true</p>
+     * @param boolean $UseNewModel <p>模型选择，默认true<br>true:  使用hunyuan多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）<br>false: 使用youtu模型(结构化信息更全面，但手写答案坐标精度一般)</p>
      * @param boolean $AllowCrossColumn <p>是否开启单题跨栏检测，默认false</p><p>true:开启，跨栏检测耗时更长（+10s）<br>false:关闭</p>
      */
     function __construct()

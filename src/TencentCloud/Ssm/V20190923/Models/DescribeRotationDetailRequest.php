@@ -20,18 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeRotationDetail请求参数结构体
  *
- * @method string getSecretName() 获取指定需要获取凭据轮转详细信息的凭据名称。
- * @method void setSecretName(string $SecretName) 设置指定需要获取凭据轮转详细信息的凭据名称。
+ * @method string getSecretName() 获取<p>指定需要获取凭据轮转详细信息的凭据名称。</p>
+ * @method void setSecretName(string $SecretName) 设置<p>指定需要获取凭据轮转详细信息的凭据名称。</p>
+ * @method string getOwnerUin() 获取<p>凭据所属腾讯云主账号 UIN。</p><p>参数格式：十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，查询当前账号的凭据；查询其他账号的凭据时，需满足相应的账号关系、角色和权限要求。</p>
+ * @method void setOwnerUin(string $OwnerUin) 设置<p>凭据所属腾讯云主账号 UIN。</p><p>参数格式：十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，查询当前账号的凭据；查询其他账号的凭据时，需满足相应的账号关系、角色和权限要求。</p>
  */
 class DescribeRotationDetailRequest extends AbstractModel
 {
     /**
-     * @var string 指定需要获取凭据轮转详细信息的凭据名称。
+     * @var string <p>指定需要获取凭据轮转详细信息的凭据名称。</p>
      */
     public $SecretName;
 
     /**
-     * @param string $SecretName 指定需要获取凭据轮转详细信息的凭据名称。
+     * @var string <p>凭据所属腾讯云主账号 UIN。</p><p>参数格式：十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，查询当前账号的凭据；查询其他账号的凭据时，需满足相应的账号关系、角色和权限要求。</p>
+     */
+    public $OwnerUin;
+
+    /**
+     * @param string $SecretName <p>指定需要获取凭据轮转详细信息的凭据名称。</p>
+     * @param string $OwnerUin <p>凭据所属腾讯云主账号 UIN。</p><p>参数格式：十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，查询当前账号的凭据；查询其他账号的凭据时，需满足相应的账号关系、角色和权限要求。</p>
      */
     function __construct()
     {
@@ -48,6 +56,10 @@ class DescribeRotationDetailRequest extends AbstractModel
         }
         if (array_key_exists("SecretName",$param) and $param["SecretName"] !== null) {
             $this->SecretName = $param["SecretName"];
+        }
+
+        if (array_key_exists("OwnerUin",$param) and $param["OwnerUin"] !== null) {
+            $this->OwnerUin = $param["OwnerUin"];
         }
     }
 }

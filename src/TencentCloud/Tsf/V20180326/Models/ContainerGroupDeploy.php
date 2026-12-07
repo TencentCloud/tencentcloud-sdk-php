@@ -20,458 +20,723 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 获取部署组
  *
- * @method string getGroupId() 获取部署组id
- * @method void setGroupId(string $GroupId) 设置部署组id
- * @method string getGroupName() 获取分组名称
- * @method void setGroupName(string $GroupName) 设置分组名称
- * @method integer getInstanceNum() 获取实例总数
- * @method void setInstanceNum(integer $InstanceNum) 设置实例总数
- * @method integer getCurrentNum() 获取已启动实例总数
- * @method void setCurrentNum(integer $CurrentNum) 设置已启动实例总数
- * @method string getServer() 获取镜像server
+ * @method string getGroupId() 获取<p>部署组id</p>
+ * @method void setGroupId(string $GroupId) 设置<p>部署组id</p>
+ * @method string getGroupName() 获取<p>分组名称</p>
+ * @method void setGroupName(string $GroupName) 设置<p>分组名称</p>
+ * @method integer getInstanceNum() 获取<p>实例总数</p>
+ * @method void setInstanceNum(integer $InstanceNum) 设置<p>实例总数</p>
+ * @method integer getCurrentNum() 获取<p>已启动实例总数</p>
+ * @method void setCurrentNum(integer $CurrentNum) 设置<p>已启动实例总数</p>
+ * @method string getServer() 获取<p>镜像server</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setServer(string $Server) 设置镜像server
+ * @method void setServer(string $Server) 设置<p>镜像server</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getReponame() 获取镜像名，如/tsf/nginx
+ * @method string getReponame() 获取<p>无</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setReponame(string $Reponame) 设置镜像名，如/tsf/nginx
+ * @method void setReponame(string $Reponame) 设置<p>无</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getTagName() 获取镜像版本名称
+ * @method string getTagName() 获取<p>镜像版本名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTagName(string $TagName) 设置镜像版本名称
+ * @method void setTagName(string $TagName) 设置<p>镜像版本名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getCpuRequest() 获取业务容器初始分配的 CPU 核数，对应 K8S request
+ * @method string getCpuRequest() 获取<p>业务容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setCpuRequest(string $CpuRequest) 设置业务容器初始分配的 CPU 核数，对应 K8S request
+ * @method void setCpuRequest(string $CpuRequest) 设置<p>业务容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getCpuLimit() 获取业务容器最大分配的 CPU 核数，对应 K8S limit
+ * @method string getCpuLimit() 获取<p>业务容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setCpuLimit(string $CpuLimit) 设置业务容器最大分配的 CPU 核数，对应 K8S limit
+ * @method void setCpuLimit(string $CpuLimit) 设置<p>业务容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getMemRequest() 获取业务容器初始分配的内存 MiB 数，对应 K8S request
+ * @method string getMemRequest() 获取<p>业务容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setMemRequest(string $MemRequest) 设置业务容器初始分配的内存 MiB 数，对应 K8S request
+ * @method void setMemRequest(string $MemRequest) 设置<p>业务容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getMemLimit() 获取业务容器最大分配的内存 MiB 数，对应 K8S limit
+ * @method string getMemLimit() 获取<p>业务容器最大分配的内存 MiB 数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setMemLimit(string $MemLimit) 设置业务容器最大分配的内存 MiB 数，对应 K8S limit
+ * @method void setMemLimit(string $MemLimit) 设置<p>业务容器最大分配的内存 MiB 数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getAccessType() 获取0:公网 1:集群内访问 2：NodePort
+ * @method integer getAccessType() 获取<p>0:公网 1:集群内访问 2：NodePort</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setAccessType(integer $AccessType) 设置0:公网 1:集群内访问 2：NodePort
+ * @method void setAccessType(integer $AccessType) 设置<p>0:公网 1:集群内访问 2：NodePort</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method array getProtocolPorts() 获取端口映射
- * @method void setProtocolPorts(array $ProtocolPorts) 设置端口映射
- * @method integer getUpdateType() 获取更新方式：0:快速更新 1:滚动更新
+ * @method array getProtocolPorts() 获取<p>端口映射</p>
+ * @method void setProtocolPorts(array $ProtocolPorts) 设置<p>端口映射</p>
+ * @method integer getUpdateType() 获取<p>更新方式：0:快速更新 1:滚动更新</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setUpdateType(integer $UpdateType) 设置更新方式：0:快速更新 1:滚动更新
+ * @method void setUpdateType(integer $UpdateType) 设置<p>更新方式：0:快速更新 1:滚动更新</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getUpdateIvl() 获取更新间隔,单位秒
+ * @method integer getUpdateIvl() 获取<p>更新间隔,单位秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setUpdateIvl(integer $UpdateIvl) 设置更新间隔,单位秒
+ * @method void setUpdateIvl(integer $UpdateIvl) 设置<p>更新间隔,单位秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getJvmOpts() 获取jvm参数
+ * @method string getJvmOpts() 获取<p>jvm参数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setJvmOpts(string $JvmOpts) 设置jvm参数
+ * @method void setJvmOpts(string $JvmOpts) 设置<p>jvm参数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getSubnetId() 获取子网id
+ * @method string getSubnetId() 获取<p>子网id</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setSubnetId(string $SubnetId) 设置子网id
+ * @method void setSubnetId(string $SubnetId) 设置<p>子网id</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getAgentCpuRequest() 获取agent容器初始分配的 CPU 核数，对应 K8S request
+ * @method string getAgentCpuRequest() 获取<p>agent容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setAgentCpuRequest(string $AgentCpuRequest) 设置agent容器初始分配的 CPU 核数，对应 K8S request
+ * @method void setAgentCpuRequest(string $AgentCpuRequest) 设置<p>agent容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getAgentCpuLimit() 获取agent容器最大分配的 CPU 核数，对应 K8S limit
+ * @method string getAgentCpuLimit() 获取<p>agent容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setAgentCpuLimit(string $AgentCpuLimit) 设置agent容器最大分配的 CPU 核数，对应 K8S limit
+ * @method void setAgentCpuLimit(string $AgentCpuLimit) 设置<p>agent容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getAgentMemRequest() 获取agent容器初始分配的内存 MiB 数，对应 K8S request
+ * @method string getAgentMemRequest() 获取<p>agent容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setAgentMemRequest(string $AgentMemRequest) 设置agent容器初始分配的内存 MiB 数，对应 K8S request
+ * @method void setAgentMemRequest(string $AgentMemRequest) 设置<p>agent容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getAgentMemLimit() 获取agent容器最大分配的内存 MiB 数，对应 K8S limit
+ * @method string getAgentMemLimit() 获取<p>agent容器最大分配的内存 MiB 数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setAgentMemLimit(string $AgentMemLimit) 设置agent容器最大分配的内存 MiB 数，对应 K8S limit
+ * @method void setAgentMemLimit(string $AgentMemLimit) 设置<p>agent容器最大分配的内存 MiB 数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getIstioCpuRequest() 获取istioproxy容器初始分配的 CPU 核数，对应 K8S request
+ * @method string getIstioCpuRequest() 获取<p>istioproxy容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setIstioCpuRequest(string $IstioCpuRequest) 设置istioproxy容器初始分配的 CPU 核数，对应 K8S request
+ * @method void setIstioCpuRequest(string $IstioCpuRequest) 设置<p>istioproxy容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getIstioCpuLimit() 获取istioproxy容器最大分配的 CPU 核数，对应 K8S limit
+ * @method string getIstioCpuLimit() 获取<p>istioproxy容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setIstioCpuLimit(string $IstioCpuLimit) 设置istioproxy容器最大分配的 CPU 核数，对应 K8S limit
+ * @method void setIstioCpuLimit(string $IstioCpuLimit) 设置<p>istioproxy容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getIstioMemRequest() 获取istioproxy容器初始分配的内存 MiB 数，对应 K8S request
+ * @method string getIstioMemRequest() 获取<p>istioproxy容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setIstioMemRequest(string $IstioMemRequest) 设置istioproxy容器初始分配的内存 MiB 数，对应 K8S request
+ * @method void setIstioMemRequest(string $IstioMemRequest) 设置<p>istioproxy容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getIstioMemLimit() 获取istioproxy容器最大分配的内存 MiB 数，对应 K8S limit
+ * @method string getIstioMemLimit() 获取<p>istioproxy容器最大分配的内存 MiB 数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setIstioMemLimit(string $IstioMemLimit) 设置istioproxy容器最大分配的内存 MiB 数，对应 K8S limit
+ * @method void setIstioMemLimit(string $IstioMemLimit) 设置<p>istioproxy容器最大分配的内存 MiB 数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method array getEnvs() 获取部署组的环境变量数组，这里没有展示 tsf 使用的环境变量，只展示了用户设置的环境变量。
+ * @method array getEnvs() 获取<p>部署组的环境变量数组，这里没有展示 tsf 使用的环境变量，只展示了用户设置的环境变量。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setEnvs(array $Envs) 设置部署组的环境变量数组，这里没有展示 tsf 使用的环境变量，只展示了用户设置的环境变量。
+ * @method void setEnvs(array $Envs) 设置<p>部署组的环境变量数组，这里没有展示 tsf 使用的环境变量，只展示了用户设置的环境变量。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method HealthCheckSettings getHealthCheckSettings() 获取健康检查配置信息，若不指定该参数，则默认不设置健康检查。
+ * @method HealthCheckSettings getHealthCheckSettings() 获取<p>健康检查配置信息，若不指定该参数，则默认不设置健康检查。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setHealthCheckSettings(HealthCheckSettings $HealthCheckSettings) 设置健康检查配置信息，若不指定该参数，则默认不设置健康检查。
+ * @method void setHealthCheckSettings(HealthCheckSettings $HealthCheckSettings) 设置<p>健康检查配置信息，若不指定该参数，则默认不设置健康检查。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method boolean getDeployAgent() 获取是否部署Agent容器
- * @method void setDeployAgent(boolean $DeployAgent) 设置是否部署Agent容器
- * @method string getAlias() 获取部署组备注
+ * @method boolean getDeployAgent() 获取<p>是否部署Agent容器</p>
+ * @method void setDeployAgent(boolean $DeployAgent) 设置<p>是否部署Agent容器</p>
+ * @method string getAlias() 获取<p>部署组备注</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setAlias(string $Alias) 设置部署组备注
+ * @method void setAlias(string $Alias) 设置<p>部署组备注</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method boolean getDisableService() 获取是否创建 k8s service
- * @method void setDisableService(boolean $DisableService) 设置是否创建 k8s service
- * @method boolean getHeadlessService() 获取service 是否为 headless 类型
- * @method void setHeadlessService(boolean $HeadlessService) 设置service 是否为 headless 类型
- * @method TcrRepoInfo getTcrRepoInfo() 获取TcrRepoInfo值
+ * @method boolean getDisableService() 获取<p>是否创建 k8s service</p>
+ * @method void setDisableService(boolean $DisableService) 设置<p>是否创建 k8s service</p>
+ * @method boolean getHeadlessService() 获取<p>service 是否为 headless 类型</p>
+ * @method void setHeadlessService(boolean $HeadlessService) 设置<p>service 是否为 headless 类型</p>
+ * @method TcrRepoInfo getTcrRepoInfo() 获取<p>TcrRepoInfo值</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTcrRepoInfo(TcrRepoInfo $TcrRepoInfo) 设置TcrRepoInfo值
+ * @method void setTcrRepoInfo(TcrRepoInfo $TcrRepoInfo) 设置<p>TcrRepoInfo值</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method array getVolumeInfos() 获取数据卷信息，数组结构
+ * @method array getVolumeInfos() 获取<p>数据卷信息，数组结构</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setVolumeInfos(array $VolumeInfos) 设置数据卷信息，数组结构
+ * @method void setVolumeInfos(array $VolumeInfos) 设置<p>数据卷信息，数组结构</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method array getVolumeMountInfos() 获取数据卷挂载信息，list
+ * @method array getVolumeMountInfos() 获取<p>数据卷挂载信息，list</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setVolumeMountInfos(array $VolumeMountInfos) 设置数据卷挂载信息，list
+ * @method void setVolumeMountInfos(array $VolumeMountInfos) 设置<p>数据卷挂载信息，list</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method boolean getKubeInjectEnable() 获取KubeInjectEnable值
+ * @method boolean getKubeInjectEnable() 获取<p>KubeInjectEnable值</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setKubeInjectEnable(boolean $KubeInjectEnable) 设置KubeInjectEnable值
+ * @method void setKubeInjectEnable(boolean $KubeInjectEnable) 设置<p>KubeInjectEnable值</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getRepoType() 获取仓库类型 (person, tcr)
- * @method void setRepoType(string $RepoType) 设置仓库类型 (person, tcr)
- * @method WarmupSetting getWarmupSetting() 获取预热配置设置
- * @method void setWarmupSetting(WarmupSetting $WarmupSetting) 设置预热配置设置
- * @method GatewayConfig getGatewayConfig() 获取Envoy网关服务配置
+ * @method string getRepoType() 获取<p>仓库类型 (person, tcr)</p>
+ * @method void setRepoType(string $RepoType) 设置<p>仓库类型 (person, tcr)</p>
+ * @method WarmupSetting getWarmupSetting() 获取<p>预热配置设置</p>
+ * @method void setWarmupSetting(WarmupSetting $WarmupSetting) 设置<p>预热配置设置</p>
+ * @method GatewayConfig getGatewayConfig() 获取<p>Envoy网关服务配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setGatewayConfig(GatewayConfig $GatewayConfig) 设置Envoy网关服务配置
+ * @method void setGatewayConfig(GatewayConfig $GatewayConfig) 设置<p>Envoy网关服务配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getContainerName() 获取容器名称
- * @method void setContainerName(string $ContainerName) 设置容器名称
- * @method array getAdditionalContainerList() 获取附加容器列表
- * @method void setAdditionalContainerList(array $AdditionalContainerList) 设置附加容器列表
- * @method array getInternalContainerList() 获取内部容器列表
- * @method void setInternalContainerList(array $InternalContainerList) 设置内部容器列表
- * @method array getServiceSettingList() 获取service列表
- * @method void setServiceSettingList(array $ServiceSettingList) 设置service列表
+ * @method string getContainerName() 获取<p>容器名称</p>
+ * @method void setContainerName(string $ContainerName) 设置<p>容器名称</p>
+ * @method array getAdditionalContainerList() 获取<p>附加容器列表</p>
+ * @method void setAdditionalContainerList(array $AdditionalContainerList) 设置<p>附加容器列表</p>
+ * @method array getInternalContainerList() 获取<p>内部容器列表</p>
+ * @method void setInternalContainerList(array $InternalContainerList) 设置<p>内部容器列表</p>
+ * @method array getServiceSettingList() 获取<p>service列表</p>
+ * @method void setServiceSettingList(array $ServiceSettingList) 设置<p>service列表</p>
+ * @method string getMeshSidecarVersion() 获取<p>mesh版本选择</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setMeshSidecarVersion(string $MeshSidecarVersion) 设置<p>mesh版本选择</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getContainerKind() 获取<p>工作负载类型</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setContainerKind(string $ContainerKind) 设置<p>工作负载类型</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getCpClusterId() 获取<p>容器平台集群 ID；空则回落为 ClusterId</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setCpClusterId(string $CpClusterId) 设置<p>容器平台集群 ID；空则回落为 ClusterId</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getDeployDesc() 获取<p>部署描述</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setDeployDesc(string $DeployDesc) 设置<p>部署描述</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method array getImagePullSecretList() 获取<p>镜像拉取 Secret 名称列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setImagePullSecretList(array $ImagePullSecretList) 设置<p>镜像拉取 Secret 名称列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getK8sNamespaceName() 获取<p>实际使用的 K8s 命名空间</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setK8sNamespaceName(string $K8sNamespaceName) 设置<p>实际使用的 K8s 命名空间</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method ObservabilityConfig getObservabilityConfig() 获取<p>可观测配置（agent 资源、业务日志配置等）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setObservabilityConfig(ObservabilityConfig $ObservabilityConfig) 设置<p>可观测配置（agent 资源、业务日志配置等）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method integer getPartition() 获取<p>StatefulSet 滚动更新 partition</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setPartition(integer $Partition) 设置<p>StatefulSet 滚动更新 partition</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getPodManagementPolicyType() 获取<p>StatefulSet Pod 管理策略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setPodManagementPolicyType(string $PodManagementPolicyType) 设置<p>StatefulSet Pod 管理策略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getRepoNameFromDB() 获取<p>DB 中镜像仓库名</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setRepoNameFromDB(string $RepoNameFromDB) 设置<p>DB 中镜像仓库名</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getRestartPolicy() 获取<p>Pod 重启策略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setRestartPolicy(string $RestartPolicy) 设置<p>Pod 重启策略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getRunArg() 获取<p>容器启动参数</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setRunArg(string $RunArg) 设置<p>容器启动参数</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getRunCommand() 获取<p>容器启动命令</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setRunCommand(string $RunCommand) 设置<p>容器启动命令</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method ServiceGovernanceConfig getServiceGovernanceConfig() 获取<p>服务治理配置（开关、类型、Mesh/Istio 等）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setServiceGovernanceConfig(ServiceGovernanceConfig $ServiceGovernanceConfig) 设置<p>服务治理配置（开关、类型、Mesh/Istio 等）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method boolean getStaticIpEnabled() 获取<p>是否开启静态 IP</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setStaticIpEnabled(boolean $StaticIpEnabled) 设置<p>是否开启静态 IP</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getTagNameFromDB() 获取<p>DB 中镜像 tag</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setTagNameFromDB(string $TagNameFromDB) 设置<p>DB 中镜像 tag</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method array getTsfDefaultEnvs() 获取<p>TSF 内置环境变量名列表（展示用）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setTsfDefaultEnvs(array $TsfDefaultEnvs) 设置<p>TSF 内置环境变量名列表（展示用）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method integer getUpdatedNum() 获取<p>已更新实例数</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setUpdatedNum(integer $UpdatedNum) 设置<p>已更新实例数</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method array getVolumeInfoList() 获取<p>数据卷定义列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setVolumeInfoList(array $VolumeInfoList) 设置<p>数据卷定义列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method array getVolumeMountInfoList() 获取<p>数据卷挂载列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setVolumeMountInfoList(array $VolumeMountInfoList) 设置<p>数据卷挂载列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method array getLifeCycleHookList() 获取<p>生命周期钩子</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setLifeCycleHookList(array $LifeCycleHookList) 设置<p>生命周期钩子</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method boolean getPrivilegeContainerEnable() 获取<p>是否特权容器</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setPrivilegeContainerEnable(boolean $PrivilegeContainerEnable) 设置<p>是否特权容器</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class ContainerGroupDeploy extends AbstractModel
 {
     /**
-     * @var string 部署组id
+     * @var string <p>部署组id</p>
      */
     public $GroupId;
 
     /**
-     * @var string 分组名称
+     * @var string <p>分组名称</p>
      */
     public $GroupName;
 
     /**
-     * @var integer 实例总数
+     * @var integer <p>实例总数</p>
      */
     public $InstanceNum;
 
     /**
-     * @var integer 已启动实例总数
+     * @var integer <p>已启动实例总数</p>
      */
     public $CurrentNum;
 
     /**
-     * @var string 镜像server
+     * @var string <p>镜像server</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Server;
 
     /**
-     * @var string 镜像名，如/tsf/nginx
+     * @var string <p>无</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @deprecated
      */
     public $Reponame;
 
     /**
-     * @var string 镜像版本名称
+     * @var string <p>镜像版本名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TagName;
 
     /**
-     * @var string 业务容器初始分配的 CPU 核数，对应 K8S request
+     * @var string <p>业务容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $CpuRequest;
 
     /**
-     * @var string 业务容器最大分配的 CPU 核数，对应 K8S limit
+     * @var string <p>业务容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $CpuLimit;
 
     /**
-     * @var string 业务容器初始分配的内存 MiB 数，对应 K8S request
+     * @var string <p>业务容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $MemRequest;
 
     /**
-     * @var string 业务容器最大分配的内存 MiB 数，对应 K8S limit
+     * @var string <p>业务容器最大分配的内存 MiB 数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $MemLimit;
 
     /**
-     * @var integer 0:公网 1:集群内访问 2：NodePort
+     * @var integer <p>0:公网 1:集群内访问 2：NodePort</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $AccessType;
 
     /**
-     * @var array 端口映射
+     * @var array <p>端口映射</p>
      */
     public $ProtocolPorts;
 
     /**
-     * @var integer 更新方式：0:快速更新 1:滚动更新
+     * @var integer <p>更新方式：0:快速更新 1:滚动更新</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $UpdateType;
 
     /**
-     * @var integer 更新间隔,单位秒
+     * @var integer <p>更新间隔,单位秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $UpdateIvl;
 
     /**
-     * @var string jvm参数
+     * @var string <p>jvm参数</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $JvmOpts;
 
     /**
-     * @var string 子网id
+     * @var string <p>子网id</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $SubnetId;
 
     /**
-     * @var string agent容器初始分配的 CPU 核数，对应 K8S request
+     * @var string <p>agent容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $AgentCpuRequest;
 
     /**
-     * @var string agent容器最大分配的 CPU 核数，对应 K8S limit
+     * @var string <p>agent容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $AgentCpuLimit;
 
     /**
-     * @var string agent容器初始分配的内存 MiB 数，对应 K8S request
+     * @var string <p>agent容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $AgentMemRequest;
 
     /**
-     * @var string agent容器最大分配的内存 MiB 数，对应 K8S limit
+     * @var string <p>agent容器最大分配的内存 MiB 数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $AgentMemLimit;
 
     /**
-     * @var string istioproxy容器初始分配的 CPU 核数，对应 K8S request
+     * @var string <p>istioproxy容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $IstioCpuRequest;
 
     /**
-     * @var string istioproxy容器最大分配的 CPU 核数，对应 K8S limit
+     * @var string <p>istioproxy容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $IstioCpuLimit;
 
     /**
-     * @var string istioproxy容器初始分配的内存 MiB 数，对应 K8S request
+     * @var string <p>istioproxy容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $IstioMemRequest;
 
     /**
-     * @var string istioproxy容器最大分配的内存 MiB 数，对应 K8S limit
+     * @var string <p>istioproxy容器最大分配的内存 MiB 数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $IstioMemLimit;
 
     /**
-     * @var array 部署组的环境变量数组，这里没有展示 tsf 使用的环境变量，只展示了用户设置的环境变量。
+     * @var array <p>部署组的环境变量数组，这里没有展示 tsf 使用的环境变量，只展示了用户设置的环境变量。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Envs;
 
     /**
-     * @var HealthCheckSettings 健康检查配置信息，若不指定该参数，则默认不设置健康检查。
+     * @var HealthCheckSettings <p>健康检查配置信息，若不指定该参数，则默认不设置健康检查。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $HealthCheckSettings;
 
     /**
-     * @var boolean 是否部署Agent容器
+     * @var boolean <p>是否部署Agent容器</p>
      */
     public $DeployAgent;
 
     /**
-     * @var string 部署组备注
+     * @var string <p>部署组备注</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Alias;
 
     /**
-     * @var boolean 是否创建 k8s service
+     * @var boolean <p>是否创建 k8s service</p>
      */
     public $DisableService;
 
     /**
-     * @var boolean service 是否为 headless 类型
+     * @var boolean <p>service 是否为 headless 类型</p>
      */
     public $HeadlessService;
 
     /**
-     * @var TcrRepoInfo TcrRepoInfo值
+     * @var TcrRepoInfo <p>TcrRepoInfo值</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TcrRepoInfo;
 
     /**
-     * @var array 数据卷信息，数组结构
+     * @var array <p>数据卷信息，数组结构</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $VolumeInfos;
 
     /**
-     * @var array 数据卷挂载信息，list
+     * @var array <p>数据卷挂载信息，list</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $VolumeMountInfos;
 
     /**
-     * @var boolean KubeInjectEnable值
+     * @var boolean <p>KubeInjectEnable值</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $KubeInjectEnable;
 
     /**
-     * @var string 仓库类型 (person, tcr)
+     * @var string <p>仓库类型 (person, tcr)</p>
      */
     public $RepoType;
 
     /**
-     * @var WarmupSetting 预热配置设置
+     * @var WarmupSetting <p>预热配置设置</p>
      */
     public $WarmupSetting;
 
     /**
-     * @var GatewayConfig Envoy网关服务配置
+     * @var GatewayConfig <p>Envoy网关服务配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $GatewayConfig;
 
     /**
-     * @var string 容器名称
+     * @var string <p>容器名称</p>
      */
     public $ContainerName;
 
     /**
-     * @var array 附加容器列表
+     * @var array <p>附加容器列表</p>
      */
     public $AdditionalContainerList;
 
     /**
-     * @var array 内部容器列表
+     * @var array <p>内部容器列表</p>
      */
     public $InternalContainerList;
 
     /**
-     * @var array service列表
+     * @var array <p>service列表</p>
      */
     public $ServiceSettingList;
 
     /**
-     * @param string $GroupId 部署组id
-     * @param string $GroupName 分组名称
-     * @param integer $InstanceNum 实例总数
-     * @param integer $CurrentNum 已启动实例总数
-     * @param string $Server 镜像server
+     * @var string <p>mesh版本选择</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $Reponame 镜像名，如/tsf/nginx
+     */
+    public $MeshSidecarVersion;
+
+    /**
+     * @var string <p>工作负载类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $TagName 镜像版本名称
+     */
+    public $ContainerKind;
+
+    /**
+     * @var string <p>容器平台集群 ID；空则回落为 ClusterId</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $CpuRequest 业务容器初始分配的 CPU 核数，对应 K8S request
+     */
+    public $CpClusterId;
+
+    /**
+     * @var string <p>部署描述</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $CpuLimit 业务容器最大分配的 CPU 核数，对应 K8S limit
+     */
+    public $DeployDesc;
+
+    /**
+     * @var array <p>镜像拉取 Secret 名称列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $MemRequest 业务容器初始分配的内存 MiB 数，对应 K8S request
+     */
+    public $ImagePullSecretList;
+
+    /**
+     * @var string <p>实际使用的 K8s 命名空间</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $MemLimit 业务容器最大分配的内存 MiB 数，对应 K8S limit
+     */
+    public $K8sNamespaceName;
+
+    /**
+     * @var ObservabilityConfig <p>可观测配置（agent 资源、业务日志配置等）</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $AccessType 0:公网 1:集群内访问 2：NodePort
+     */
+    public $ObservabilityConfig;
+
+    /**
+     * @var integer <p>StatefulSet 滚动更新 partition</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param array $ProtocolPorts 端口映射
-     * @param integer $UpdateType 更新方式：0:快速更新 1:滚动更新
+     */
+    public $Partition;
+
+    /**
+     * @var string <p>StatefulSet Pod 管理策略</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $UpdateIvl 更新间隔,单位秒
+     */
+    public $PodManagementPolicyType;
+
+    /**
+     * @var string <p>DB 中镜像仓库名</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $JvmOpts jvm参数
+     */
+    public $RepoNameFromDB;
+
+    /**
+     * @var string <p>Pod 重启策略</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $SubnetId 子网id
+     */
+    public $RestartPolicy;
+
+    /**
+     * @var string <p>容器启动参数</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $AgentCpuRequest agent容器初始分配的 CPU 核数，对应 K8S request
+     */
+    public $RunArg;
+
+    /**
+     * @var string <p>容器启动命令</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $AgentCpuLimit agent容器最大分配的 CPU 核数，对应 K8S limit
+     */
+    public $RunCommand;
+
+    /**
+     * @var ServiceGovernanceConfig <p>服务治理配置（开关、类型、Mesh/Istio 等）</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $AgentMemRequest agent容器初始分配的内存 MiB 数，对应 K8S request
+     */
+    public $ServiceGovernanceConfig;
+
+    /**
+     * @var boolean <p>是否开启静态 IP</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $AgentMemLimit agent容器最大分配的内存 MiB 数，对应 K8S limit
+     */
+    public $StaticIpEnabled;
+
+    /**
+     * @var string <p>DB 中镜像 tag</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $IstioCpuRequest istioproxy容器初始分配的 CPU 核数，对应 K8S request
+     */
+    public $TagNameFromDB;
+
+    /**
+     * @var array <p>TSF 内置环境变量名列表（展示用）</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $IstioCpuLimit istioproxy容器最大分配的 CPU 核数，对应 K8S limit
+     */
+    public $TsfDefaultEnvs;
+
+    /**
+     * @var integer <p>已更新实例数</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $IstioMemRequest istioproxy容器初始分配的内存 MiB 数，对应 K8S request
+     */
+    public $UpdatedNum;
+
+    /**
+     * @var array <p>数据卷定义列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $IstioMemLimit istioproxy容器最大分配的内存 MiB 数，对应 K8S limit
+     */
+    public $VolumeInfoList;
+
+    /**
+     * @var array <p>数据卷挂载列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param array $Envs 部署组的环境变量数组，这里没有展示 tsf 使用的环境变量，只展示了用户设置的环境变量。
+     */
+    public $VolumeMountInfoList;
+
+    /**
+     * @var array <p>生命周期钩子</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param HealthCheckSettings $HealthCheckSettings 健康检查配置信息，若不指定该参数，则默认不设置健康检查。
+     */
+    public $LifeCycleHookList;
+
+    /**
+     * @var boolean <p>是否特权容器</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param boolean $DeployAgent 是否部署Agent容器
-     * @param string $Alias 部署组备注
+     */
+    public $PrivilegeContainerEnable;
+
+    /**
+     * @param string $GroupId <p>部署组id</p>
+     * @param string $GroupName <p>分组名称</p>
+     * @param integer $InstanceNum <p>实例总数</p>
+     * @param integer $CurrentNum <p>已启动实例总数</p>
+     * @param string $Server <p>镜像server</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param boolean $DisableService 是否创建 k8s service
-     * @param boolean $HeadlessService service 是否为 headless 类型
-     * @param TcrRepoInfo $TcrRepoInfo TcrRepoInfo值
+     * @param string $Reponame <p>无</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param array $VolumeInfos 数据卷信息，数组结构
+     * @param string $TagName <p>镜像版本名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param array $VolumeMountInfos 数据卷挂载信息，list
+     * @param string $CpuRequest <p>业务容器初始分配的 CPU 核数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param boolean $KubeInjectEnable KubeInjectEnable值
+     * @param string $CpuLimit <p>业务容器最大分配的 CPU 核数，对应 K8S limit</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $RepoType 仓库类型 (person, tcr)
-     * @param WarmupSetting $WarmupSetting 预热配置设置
-     * @param GatewayConfig $GatewayConfig Envoy网关服务配置
+     * @param string $MemRequest <p>业务容器初始分配的内存 MiB 数，对应 K8S request</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $ContainerName 容器名称
-     * @param array $AdditionalContainerList 附加容器列表
-     * @param array $InternalContainerList 内部容器列表
-     * @param array $ServiceSettingList service列表
+     * @param string $MemLimit <p>业务容器最大分配的内存 MiB 数，对应 K8S limit</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $AccessType <p>0:公网 1:集群内访问 2：NodePort</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $ProtocolPorts <p>端口映射</p>
+     * @param integer $UpdateType <p>更新方式：0:快速更新 1:滚动更新</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $UpdateIvl <p>更新间隔,单位秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $JvmOpts <p>jvm参数</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $SubnetId <p>子网id</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $AgentCpuRequest <p>agent容器初始分配的 CPU 核数，对应 K8S request</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $AgentCpuLimit <p>agent容器最大分配的 CPU 核数，对应 K8S limit</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $AgentMemRequest <p>agent容器初始分配的内存 MiB 数，对应 K8S request</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $AgentMemLimit <p>agent容器最大分配的内存 MiB 数，对应 K8S limit</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $IstioCpuRequest <p>istioproxy容器初始分配的 CPU 核数，对应 K8S request</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $IstioCpuLimit <p>istioproxy容器最大分配的 CPU 核数，对应 K8S limit</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $IstioMemRequest <p>istioproxy容器初始分配的内存 MiB 数，对应 K8S request</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $IstioMemLimit <p>istioproxy容器最大分配的内存 MiB 数，对应 K8S limit</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $Envs <p>部署组的环境变量数组，这里没有展示 tsf 使用的环境变量，只展示了用户设置的环境变量。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param HealthCheckSettings $HealthCheckSettings <p>健康检查配置信息，若不指定该参数，则默认不设置健康检查。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param boolean $DeployAgent <p>是否部署Agent容器</p>
+     * @param string $Alias <p>部署组备注</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param boolean $DisableService <p>是否创建 k8s service</p>
+     * @param boolean $HeadlessService <p>service 是否为 headless 类型</p>
+     * @param TcrRepoInfo $TcrRepoInfo <p>TcrRepoInfo值</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $VolumeInfos <p>数据卷信息，数组结构</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $VolumeMountInfos <p>数据卷挂载信息，list</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param boolean $KubeInjectEnable <p>KubeInjectEnable值</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $RepoType <p>仓库类型 (person, tcr)</p>
+     * @param WarmupSetting $WarmupSetting <p>预热配置设置</p>
+     * @param GatewayConfig $GatewayConfig <p>Envoy网关服务配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $ContainerName <p>容器名称</p>
+     * @param array $AdditionalContainerList <p>附加容器列表</p>
+     * @param array $InternalContainerList <p>内部容器列表</p>
+     * @param array $ServiceSettingList <p>service列表</p>
+     * @param string $MeshSidecarVersion <p>mesh版本选择</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $ContainerKind <p>工作负载类型</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $CpClusterId <p>容器平台集群 ID；空则回落为 ClusterId</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $DeployDesc <p>部署描述</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $ImagePullSecretList <p>镜像拉取 Secret 名称列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $K8sNamespaceName <p>实际使用的 K8s 命名空间</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param ObservabilityConfig $ObservabilityConfig <p>可观测配置（agent 资源、业务日志配置等）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $Partition <p>StatefulSet 滚动更新 partition</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $PodManagementPolicyType <p>StatefulSet Pod 管理策略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $RepoNameFromDB <p>DB 中镜像仓库名</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $RestartPolicy <p>Pod 重启策略</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $RunArg <p>容器启动参数</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $RunCommand <p>容器启动命令</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param ServiceGovernanceConfig $ServiceGovernanceConfig <p>服务治理配置（开关、类型、Mesh/Istio 等）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param boolean $StaticIpEnabled <p>是否开启静态 IP</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $TagNameFromDB <p>DB 中镜像 tag</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $TsfDefaultEnvs <p>TSF 内置环境变量名列表（展示用）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $UpdatedNum <p>已更新实例数</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $VolumeInfoList <p>数据卷定义列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $VolumeMountInfoList <p>数据卷挂载列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $LifeCycleHookList <p>生命周期钩子</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param boolean $PrivilegeContainerEnable <p>是否特权容器</p>
+注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
     {
@@ -691,6 +956,111 @@ class ContainerGroupDeploy extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->ServiceSettingList, $obj);
             }
+        }
+
+        if (array_key_exists("MeshSidecarVersion",$param) and $param["MeshSidecarVersion"] !== null) {
+            $this->MeshSidecarVersion = $param["MeshSidecarVersion"];
+        }
+
+        if (array_key_exists("ContainerKind",$param) and $param["ContainerKind"] !== null) {
+            $this->ContainerKind = $param["ContainerKind"];
+        }
+
+        if (array_key_exists("CpClusterId",$param) and $param["CpClusterId"] !== null) {
+            $this->CpClusterId = $param["CpClusterId"];
+        }
+
+        if (array_key_exists("DeployDesc",$param) and $param["DeployDesc"] !== null) {
+            $this->DeployDesc = $param["DeployDesc"];
+        }
+
+        if (array_key_exists("ImagePullSecretList",$param) and $param["ImagePullSecretList"] !== null) {
+            $this->ImagePullSecretList = $param["ImagePullSecretList"];
+        }
+
+        if (array_key_exists("K8sNamespaceName",$param) and $param["K8sNamespaceName"] !== null) {
+            $this->K8sNamespaceName = $param["K8sNamespaceName"];
+        }
+
+        if (array_key_exists("ObservabilityConfig",$param) and $param["ObservabilityConfig"] !== null) {
+            $this->ObservabilityConfig = new ObservabilityConfig();
+            $this->ObservabilityConfig->deserialize($param["ObservabilityConfig"]);
+        }
+
+        if (array_key_exists("Partition",$param) and $param["Partition"] !== null) {
+            $this->Partition = $param["Partition"];
+        }
+
+        if (array_key_exists("PodManagementPolicyType",$param) and $param["PodManagementPolicyType"] !== null) {
+            $this->PodManagementPolicyType = $param["PodManagementPolicyType"];
+        }
+
+        if (array_key_exists("RepoNameFromDB",$param) and $param["RepoNameFromDB"] !== null) {
+            $this->RepoNameFromDB = $param["RepoNameFromDB"];
+        }
+
+        if (array_key_exists("RestartPolicy",$param) and $param["RestartPolicy"] !== null) {
+            $this->RestartPolicy = $param["RestartPolicy"];
+        }
+
+        if (array_key_exists("RunArg",$param) and $param["RunArg"] !== null) {
+            $this->RunArg = $param["RunArg"];
+        }
+
+        if (array_key_exists("RunCommand",$param) and $param["RunCommand"] !== null) {
+            $this->RunCommand = $param["RunCommand"];
+        }
+
+        if (array_key_exists("ServiceGovernanceConfig",$param) and $param["ServiceGovernanceConfig"] !== null) {
+            $this->ServiceGovernanceConfig = new ServiceGovernanceConfig();
+            $this->ServiceGovernanceConfig->deserialize($param["ServiceGovernanceConfig"]);
+        }
+
+        if (array_key_exists("StaticIpEnabled",$param) and $param["StaticIpEnabled"] !== null) {
+            $this->StaticIpEnabled = $param["StaticIpEnabled"];
+        }
+
+        if (array_key_exists("TagNameFromDB",$param) and $param["TagNameFromDB"] !== null) {
+            $this->TagNameFromDB = $param["TagNameFromDB"];
+        }
+
+        if (array_key_exists("TsfDefaultEnvs",$param) and $param["TsfDefaultEnvs"] !== null) {
+            $this->TsfDefaultEnvs = $param["TsfDefaultEnvs"];
+        }
+
+        if (array_key_exists("UpdatedNum",$param) and $param["UpdatedNum"] !== null) {
+            $this->UpdatedNum = $param["UpdatedNum"];
+        }
+
+        if (array_key_exists("VolumeInfoList",$param) and $param["VolumeInfoList"] !== null) {
+            $this->VolumeInfoList = [];
+            foreach ($param["VolumeInfoList"] as $key => $value){
+                $obj = new VolumeInfo();
+                $obj->deserialize($value);
+                array_push($this->VolumeInfoList, $obj);
+            }
+        }
+
+        if (array_key_exists("VolumeMountInfoList",$param) and $param["VolumeMountInfoList"] !== null) {
+            $this->VolumeMountInfoList = [];
+            foreach ($param["VolumeMountInfoList"] as $key => $value){
+                $obj = new VolumeMountInfo();
+                $obj->deserialize($value);
+                array_push($this->VolumeMountInfoList, $obj);
+            }
+        }
+
+        if (array_key_exists("LifeCycleHookList",$param) and $param["LifeCycleHookList"] !== null) {
+            $this->LifeCycleHookList = [];
+            foreach ($param["LifeCycleHookList"] as $key => $value){
+                $obj = new LifeCycleHook();
+                $obj->deserialize($value);
+                array_push($this->LifeCycleHookList, $obj);
+            }
+        }
+
+        if (array_key_exists("PrivilegeContainerEnable",$param) and $param["PrivilegeContainerEnable"] !== null) {
+            $this->PrivilegeContainerEnable = $param["PrivilegeContainerEnable"];
         }
     }
 }

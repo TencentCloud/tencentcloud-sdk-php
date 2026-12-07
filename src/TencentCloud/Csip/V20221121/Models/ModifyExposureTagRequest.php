@@ -20,24 +20,24 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyExposureTag请求参数结构体
  *
- * @method array getExposureIDs() 获取云边界分析ID集合
- * @method void setExposureIDs(array $ExposureIDs) 设置云边界分析ID集合
- * @method string getTag() 获取标签
- * @method void setTag(string $Tag) 设置标签
+ * @method array getExposureIDs() 获取<p>云边界分析ID集合</p>
+ * @method void setExposureIDs(array $ExposureIDs) 设置<p>云边界分析ID集合</p>
+ * @method string getTag() 获取<p>标签</p>
+ * @method void setTag(string $Tag) 设置<p>标签</p>
  * @method array getMemberId() 获取<p>集团账号的成员id</p>
  * @method void setMemberId(array $MemberId) 设置<p>集团账号的成员id</p>
- * @method string getComment() 获取备注
- * @method void setComment(string $Comment) 设置备注
+ * @method string getComment() 获取<p>备注</p>
+ * @method void setComment(string $Comment) 设置<p>备注</p>
  */
 class ModifyExposureTagRequest extends AbstractModel
 {
     /**
-     * @var array 云边界分析ID集合
+     * @var array <p>云边界分析ID集合</p>
      */
     public $ExposureIDs;
 
     /**
-     * @var string 标签
+     * @var string <p>标签</p>
      */
     public $Tag;
 
@@ -47,15 +47,15 @@ class ModifyExposureTagRequest extends AbstractModel
     public $MemberId;
 
     /**
-     * @var string 备注
+     * @var string <p>备注</p>
      */
     public $Comment;
 
     /**
-     * @param array $ExposureIDs 云边界分析ID集合
-     * @param string $Tag 标签
+     * @param array $ExposureIDs <p>云边界分析ID集合</p>
+     * @param string $Tag <p>标签</p>
      * @param array $MemberId <p>集团账号的成员id</p>
-     * @param string $Comment 备注
+     * @param string $Comment <p>备注</p>
      */
     function __construct()
     {

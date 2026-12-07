@@ -24,6 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setKey(string $Key) 设置<p>重新生成的明文Key</p>
  * @method string getKeyId() 获取<p>Key的ID</p>
  * @method void setKeyId(string $KeyId) 设置<p>Key的ID</p>
+ * @method string getOldKeyExpireTime() 获取<p>旧Key过期时间</p>
+ * @method void setOldKeyExpireTime(string $OldKeyExpireTime) 设置<p>旧Key过期时间</p>
  */
 class RegeneratedKey extends AbstractModel
 {
@@ -38,8 +40,14 @@ class RegeneratedKey extends AbstractModel
     public $KeyId;
 
     /**
+     * @var string <p>旧Key过期时间</p>
+     */
+    public $OldKeyExpireTime;
+
+    /**
      * @param string $Key <p>重新生成的明文Key</p>
      * @param string $KeyId <p>Key的ID</p>
+     * @param string $OldKeyExpireTime <p>旧Key过期时间</p>
      */
     function __construct()
     {
@@ -60,6 +68,10 @@ class RegeneratedKey extends AbstractModel
 
         if (array_key_exists("KeyId",$param) and $param["KeyId"] !== null) {
             $this->KeyId = $param["KeyId"];
+        }
+
+        if (array_key_exists("OldKeyExpireTime",$param) and $param["OldKeyExpireTime"] !== null) {
+            $this->OldKeyExpireTime = $param["OldKeyExpireTime"];
         }
     }
 }

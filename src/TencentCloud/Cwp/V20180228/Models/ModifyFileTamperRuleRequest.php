@@ -20,82 +20,74 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyFileTamperRule请求参数结构体
  *
- * @method string getName() 获取规则名称
- * @method void setName(string $Name) 设置规则名称
- * @method array getRules() 获取规则内容
- * @method void setRules(array $Rules) 设置规则内容
- * @method integer getIsGlobal() 获取是否全局规则(默认否) 0：否 ，1：是，全局是Uuids 可为空
- * @method void setIsGlobal(integer $IsGlobal) 设置是否全局规则(默认否) 0：否 ，1：是，全局是Uuids 可为空
- * @method integer getStatus() 获取启用状态 0: 启用 1: 已关闭
- * @method void setStatus(integer $Status) 设置启用状态 0: 启用 1: 已关闭
- * @method integer getId() 获取规则id  不填或者0表示新增
- * @method void setId(integer $Id) 设置规则id  不填或者0表示新增
- * @method array getUuids() 获取影响的主机uuid集合
- * @method void setUuids(array $Uuids) 设置影响的主机uuid集合
- * @method integer getLevel() 获取风险等级 0：无， 1: 高危， 2:中危， 3: 低危
- * @method void setLevel(integer $Level) 设置风险等级 0：无， 1: 高危， 2:中危， 3: 低危
- * @method string getAddWhiteType() 获取加白处理类型
-<li>cur 仅对当前加白</li>
-<li>all 所有符合条件加白</li>
- * @method void setAddWhiteType(string $AddWhiteType) 设置加白处理类型
-<li>cur 仅对当前加白</li>
-<li>all 所有符合条件加白</li>
+ * @method string getName() 获取<p>规则名称</p>
+ * @method void setName(string $Name) 设置<p>规则名称</p>
+ * @method array getRules() 获取<p>规则内容</p>
+ * @method void setRules(array $Rules) 设置<p>规则内容</p>
+ * @method integer getIsGlobal() 获取<p>是否全局规则(默认否) 0：否 ，1：是，全局是Uuids 可为空</p>
+ * @method void setIsGlobal(integer $IsGlobal) 设置<p>是否全局规则(默认否) 0：否 ，1：是，全局是Uuids 可为空</p>
+ * @method integer getStatus() 获取<p>启用状态 0: 启用 1: 已关闭</p>
+ * @method void setStatus(integer $Status) 设置<p>启用状态 0: 启用 1: 已关闭</p>
+ * @method integer getId() 获取<p>规则id  不填或者0表示新增</p>
+ * @method void setId(integer $Id) 设置<p>规则id  不填或者0表示新增</p>
+ * @method array getUuids() 获取<p>影响的主机uuid集合</p>
+ * @method void setUuids(array $Uuids) 设置<p>影响的主机uuid集合</p>
+ * @method integer getLevel() 获取<p>风险等级 0：无， 1: 高危， 2:中危， 3: 低危</p>
+ * @method void setLevel(integer $Level) 设置<p>风险等级 0：无， 1: 高危， 2:中危， 3: 低危</p>
+ * @method string getAddWhiteType() 获取<p>加白处理类型</p><li>cur 仅对当前加白</li><li>all 所有符合条件加白</li>
+ * @method void setAddWhiteType(string $AddWhiteType) 设置<p>加白处理类型</p><li>cur 仅对当前加白</li><li>all 所有符合条件加白</li>
  */
 class ModifyFileTamperRuleRequest extends AbstractModel
 {
     /**
-     * @var string 规则名称
+     * @var string <p>规则名称</p>
      */
     public $Name;
 
     /**
-     * @var array 规则内容
+     * @var array <p>规则内容</p>
      */
     public $Rules;
 
     /**
-     * @var integer 是否全局规则(默认否) 0：否 ，1：是，全局是Uuids 可为空
+     * @var integer <p>是否全局规则(默认否) 0：否 ，1：是，全局是Uuids 可为空</p>
      */
     public $IsGlobal;
 
     /**
-     * @var integer 启用状态 0: 启用 1: 已关闭
+     * @var integer <p>启用状态 0: 启用 1: 已关闭</p>
      */
     public $Status;
 
     /**
-     * @var integer 规则id  不填或者0表示新增
+     * @var integer <p>规则id  不填或者0表示新增</p>
      */
     public $Id;
 
     /**
-     * @var array 影响的主机uuid集合
+     * @var array <p>影响的主机uuid集合</p>
      */
     public $Uuids;
 
     /**
-     * @var integer 风险等级 0：无， 1: 高危， 2:中危， 3: 低危
+     * @var integer <p>风险等级 0：无， 1: 高危， 2:中危， 3: 低危</p>
      */
     public $Level;
 
     /**
-     * @var string 加白处理类型
-<li>cur 仅对当前加白</li>
-<li>all 所有符合条件加白</li>
+     * @var string <p>加白处理类型</p><li>cur 仅对当前加白</li><li>all 所有符合条件加白</li>
      */
     public $AddWhiteType;
 
     /**
-     * @param string $Name 规则名称
-     * @param array $Rules 规则内容
-     * @param integer $IsGlobal 是否全局规则(默认否) 0：否 ，1：是，全局是Uuids 可为空
-     * @param integer $Status 启用状态 0: 启用 1: 已关闭
-     * @param integer $Id 规则id  不填或者0表示新增
-     * @param array $Uuids 影响的主机uuid集合
-     * @param integer $Level 风险等级 0：无， 1: 高危， 2:中危， 3: 低危
-     * @param string $AddWhiteType 加白处理类型
-<li>cur 仅对当前加白</li>
-<li>all 所有符合条件加白</li>
+     * @param string $Name <p>规则名称</p>
+     * @param array $Rules <p>规则内容</p>
+     * @param integer $IsGlobal <p>是否全局规则(默认否) 0：否 ，1：是，全局是Uuids 可为空</p>
+     * @param integer $Status <p>启用状态 0: 启用 1: 已关闭</p>
+     * @param integer $Id <p>规则id  不填或者0表示新增</p>
+     * @param array $Uuids <p>影响的主机uuid集合</p>
+     * @param integer $Level <p>风险等级 0：无， 1: 高危， 2:中危， 3: 低危</p>
+     * @param string $AddWhiteType <p>加白处理类型</p><li>cur 仅对当前加白</li><li>all 所有符合条件加白</li>
      */
     function __construct()
     {

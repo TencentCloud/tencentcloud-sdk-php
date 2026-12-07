@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateRecordBatch请求参数结构体
  *
- * @method array getDomainIdList() 获取域名ID，多个域名ID用英文逗号进行分割。可以通过接口DescribeDomainList查到所有的Domain以及DomainId
- * @method void setDomainIdList(array $DomainIdList) 设置域名ID，多个域名ID用英文逗号进行分割。可以通过接口DescribeDomainList查到所有的Domain以及DomainId
- * @method array getRecordList() 获取记录数组
- * @method void setRecordList(array $RecordList) 设置记录数组
+ * @method array getDomainIdList() 获取<p>域名ID，多个域名ID用英文逗号进行分割。可以通过接口DescribeDomainList查到所有的Domain以及DomainId</p>
+ * @method void setDomainIdList(array $DomainIdList) 设置<p>域名ID，多个域名ID用英文逗号进行分割。可以通过接口DescribeDomainList查到所有的Domain以及DomainId</p>
+ * @method array getRecordList() 获取<p>记录数组</p>
+ * @method void setRecordList(array $RecordList) 设置<p>记录数组</p>
  */
 class CreateRecordBatchRequest extends AbstractModel
 {
     /**
-     * @var array 域名ID，多个域名ID用英文逗号进行分割。可以通过接口DescribeDomainList查到所有的Domain以及DomainId
+     * @var array <p>域名ID，多个域名ID用英文逗号进行分割。可以通过接口DescribeDomainList查到所有的Domain以及DomainId</p>
      */
     public $DomainIdList;
 
     /**
-     * @var array 记录数组
+     * @var array <p>记录数组</p>
      */
     public $RecordList;
 
     /**
-     * @param array $DomainIdList 域名ID，多个域名ID用英文逗号进行分割。可以通过接口DescribeDomainList查到所有的Domain以及DomainId
-     * @param array $RecordList 记录数组
+     * @param array $DomainIdList <p>域名ID，多个域名ID用英文逗号进行分割。可以通过接口DescribeDomainList查到所有的Domain以及DomainId</p>
+     * @param array $RecordList <p>记录数组</p>
      */
     function __construct()
     {

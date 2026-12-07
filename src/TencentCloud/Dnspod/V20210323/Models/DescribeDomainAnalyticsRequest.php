@@ -26,8 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setStartDate(string $StartDate) 设置<p>查询的开始时间，格式：YYYY-MM-DD</p>
  * @method string getEndDate() 获取<p>查询的结束时间，格式：YYYY-MM-DD</p>
  * @method void setEndDate(string $EndDate) 设置<p>查询的结束时间，格式：YYYY-MM-DD</p>
- * @method string getDnsFormat() 获取<p>DATE:按天维度统计 HOUR:按小时维度统计</p>
- * @method void setDnsFormat(string $DnsFormat) 设置<p>DATE:按天维度统计 HOUR:按小时维度统计</p>
+ * @method string getDnsFormat() 获取<p>解析量数据格式</p><p>枚举值：</p><ul><li>DATE： 按天维度统计</li><li>HOUR： 按小时维度统计</li></ul><p>新增规范参数，同时传递DNSFormat和DnsFormat参数时，后端优先使用DNSFormat参数</p>
+ * @method void setDnsFormat(string $DnsFormat) 设置<p>解析量数据格式</p><p>枚举值：</p><ul><li>DATE： 按天维度统计</li><li>HOUR： 按小时维度统计</li></ul><p>新增规范参数，同时传递DNSFormat和DnsFormat参数时，后端优先使用DNSFormat参数</p>
  * @method integer getDomainId() 获取<p>域名 ID 。参数 DomainId 优先级比参数 Domain 高，如果传递参数 DomainId 将忽略参数 Domain 。</p>
  * @method void setDomainId(integer $DomainId) 设置<p>域名 ID 。参数 DomainId 优先级比参数 Domain 高，如果传递参数 DomainId 将忽略参数 Domain 。</p>
  * @method string getDNSFormat() 获取<p>解析量数据格式</p><p>枚举值：</p><ul><li>DATE： 按天维度统计</li><li>HOUR： 按小时维度统计</li></ul><p>新增规范参数，同时传递DNSFormat和DnsFormat参数时，后端优先使用DNSFormat参数</p>
@@ -51,7 +51,7 @@ class DescribeDomainAnalyticsRequest extends AbstractModel
     public $EndDate;
 
     /**
-     * @var string <p>DATE:按天维度统计 HOUR:按小时维度统计</p>
+     * @var string <p>解析量数据格式</p><p>枚举值：</p><ul><li>DATE： 按天维度统计</li><li>HOUR： 按小时维度统计</li></ul><p>新增规范参数，同时传递DNSFormat和DnsFormat参数时，后端优先使用DNSFormat参数</p>
      * @deprecated
      */
     public $DnsFormat;
@@ -70,7 +70,7 @@ class DescribeDomainAnalyticsRequest extends AbstractModel
      * @param string $Domain <p>要查询解析量的域名</p>
      * @param string $StartDate <p>查询的开始时间，格式：YYYY-MM-DD</p>
      * @param string $EndDate <p>查询的结束时间，格式：YYYY-MM-DD</p>
-     * @param string $DnsFormat <p>DATE:按天维度统计 HOUR:按小时维度统计</p>
+     * @param string $DnsFormat <p>解析量数据格式</p><p>枚举值：</p><ul><li>DATE： 按天维度统计</li><li>HOUR： 按小时维度统计</li></ul><p>新增规范参数，同时传递DNSFormat和DnsFormat参数时，后端优先使用DNSFormat参数</p>
      * @param integer $DomainId <p>域名 ID 。参数 DomainId 优先级比参数 Domain 高，如果传递参数 DomainId 将忽略参数 Domain 。</p>
      * @param string $DNSFormat <p>解析量数据格式</p><p>枚举值：</p><ul><li>DATE： 按天维度统计</li><li>HOUR： 按小时维度统计</li></ul><p>新增规范参数，同时传递DNSFormat和DnsFormat参数时，后端优先使用DNSFormat参数</p>
      */

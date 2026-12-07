@@ -32,10 +32,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setIp(string $Ip) 设置<p>IP</p>
  * @method string getPort() 获取<p>端口或者端口范围</p>
  * @method void setPort(string $Port) 设置<p>端口或者端口范围</p>
- * @method string getStatus() 获取<p>开放</p>
- * @method void setStatus(string $Status) 设置<p>开放</p>
- * @method string getRiskType() 获取<p>风险类型</p>
- * @method void setRiskType(string $RiskType) 设置<p>风险类型</p>
+ * @method string getStatus() 获取<p>开放</p><p>枚举值：</p><ul><li>close： 无法访问</li><li>open： 完全开放</li><li>acl： 受限访问</li></ul>
+ * @method void setStatus(string $Status) 设置<p>开放</p><p>枚举值：</p><ul><li>close： 无法访问</li><li>open： 完全开放</li><li>acl： 受限访问</li></ul>
+ * @method string getRiskType() 获取<p>风险类型</p><p>枚举值：</p><ul><li>high_risk_port： 高危端口</li><li>no_standard_port： 非标端口</li><li>no_waf_protection： 未接入WAF防护</li><li>other： 其他</li></ul>
+ * @method void setRiskType(string $RiskType) 设置<p>风险类型</p><p>枚举值：</p><ul><li>high_risk_port： 高危端口</li><li>no_standard_port： 非标端口</li><li>no_waf_protection： 未接入WAF防护</li><li>other： 其他</li></ul>
  * @method string getAclType() 获取<p>acl类型</p>
  * @method void setAclType(string $AclType) 设置<p>acl类型</p>
  * @method string getAclList() 获取<p>acl列表</p>
@@ -68,8 +68,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDisplayStatus(string $DisplayStatus) 设置<p>开放状态</p>
  * @method string getDisplayRiskType() 获取<p>端口状态</p>
  * @method void setDisplayRiskType(string $DisplayRiskType) 设置<p>端口状态</p>
- * @method string getScanTaskStatus() 获取<p>扫描任务状态</p>
- * @method void setScanTaskStatus(string $ScanTaskStatus) 设置<p>扫描任务状态</p>
+ * @method string getScanTaskStatus() 获取<p>扫描任务状态</p><p>枚举值：</p><ul><li>running： 任务运行中</li><li>finish： 任务已完成</li><li>fail： 任务已失败</li><li>stop： 任务已停止</li><li>unknown： 未知</li></ul>
+ * @method void setScanTaskStatus(string $ScanTaskStatus) 设置<p>扫描任务状态</p><p>枚举值：</p><ul><li>running： 任务运行中</li><li>finish： 任务已完成</li><li>fail： 任务已失败</li><li>stop： 任务已停止</li><li>unknown： 未知</li></ul>
  * @method string getUuid() 获取<p>uuid</p>
  * @method void setUuid(string $Uuid) 设置<p>uuid</p>
  * @method string getHasScan() 获取<p>是否进行过安全体检</p>
@@ -84,8 +84,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPortDetectCount(integer $PortDetectCount) 设置<p>端口开放数量</p>
  * @method string getPortDetectResult() 获取<p>端口开放结果</p>
  * @method void setPortDetectResult(string $PortDetectResult) 设置<p>端口开放结果</p>
- * @method string getTag() 获取<p>标签</p>
- * @method void setTag(string $Tag) 设置<p>标签</p>
+ * @method string getTag() 获取<p>标签</p><p>枚举值：</p><ul><li>legit_business： 合理业务</li><li>to_governance： 需要治理</li><li>temporary_open： 临时开放</li></ul>
+ * @method void setTag(string $Tag) 设置<p>标签</p><p>枚举值：</p><ul><li>legit_business： 合理业务</li><li>to_governance： 需要治理</li><li>temporary_open： 临时开放</li></ul>
  * @method string getComment() 获取<p>备注</p>
  * @method void setComment(string $Comment) 设置<p>备注</p>
  * @method integer getToGovernedRiskCount() 获取<p>待治理风险数量</p>
@@ -130,12 +130,12 @@ class ExposesItem extends AbstractModel
     public $Port;
 
     /**
-     * @var string <p>开放</p>
+     * @var string <p>开放</p><p>枚举值：</p><ul><li>close： 无法访问</li><li>open： 完全开放</li><li>acl： 受限访问</li></ul>
      */
     public $Status;
 
     /**
-     * @var string <p>风险类型</p>
+     * @var string <p>风险类型</p><p>枚举值：</p><ul><li>high_risk_port： 高危端口</li><li>no_standard_port： 非标端口</li><li>no_waf_protection： 未接入WAF防护</li><li>other： 其他</li></ul>
      */
     public $RiskType;
 
@@ -220,7 +220,7 @@ class ExposesItem extends AbstractModel
     public $DisplayRiskType;
 
     /**
-     * @var string <p>扫描任务状态</p>
+     * @var string <p>扫描任务状态</p><p>枚举值：</p><ul><li>running： 任务运行中</li><li>finish： 任务已完成</li><li>fail： 任务已失败</li><li>stop： 任务已停止</li><li>unknown： 未知</li></ul>
      */
     public $ScanTaskStatus;
 
@@ -260,7 +260,7 @@ class ExposesItem extends AbstractModel
     public $PortDetectResult;
 
     /**
-     * @var string <p>标签</p>
+     * @var string <p>标签</p><p>枚举值：</p><ul><li>legit_business： 合理业务</li><li>to_governance： 需要治理</li><li>temporary_open： 临时开放</li></ul>
      */
     public $Tag;
 
@@ -296,8 +296,8 @@ class ExposesItem extends AbstractModel
      * @param string $Domain <p>域名</p>
      * @param string $Ip <p>IP</p>
      * @param string $Port <p>端口或者端口范围</p>
-     * @param string $Status <p>开放</p>
-     * @param string $RiskType <p>风险类型</p>
+     * @param string $Status <p>开放</p><p>枚举值：</p><ul><li>close： 无法访问</li><li>open： 完全开放</li><li>acl： 受限访问</li></ul>
+     * @param string $RiskType <p>风险类型</p><p>枚举值：</p><ul><li>high_risk_port： 高危端口</li><li>no_standard_port： 非标端口</li><li>no_waf_protection： 未接入WAF防护</li><li>other： 其他</li></ul>
      * @param string $AclType <p>acl类型</p>
      * @param string $AclList <p>acl列表</p>
      * @param string $AssetId <p>资产ID</p>
@@ -314,7 +314,7 @@ class ExposesItem extends AbstractModel
      * @param string $AssetTypeName <p>实例类型名称</p>
      * @param string $DisplayStatus <p>开放状态</p>
      * @param string $DisplayRiskType <p>端口状态</p>
-     * @param string $ScanTaskStatus <p>扫描任务状态</p>
+     * @param string $ScanTaskStatus <p>扫描任务状态</p><p>枚举值：</p><ul><li>running： 任务运行中</li><li>finish： 任务已完成</li><li>fail： 任务已失败</li><li>stop： 任务已停止</li><li>unknown： 未知</li></ul>
      * @param string $Uuid <p>uuid</p>
      * @param string $HasScan <p>是否进行过安全体检</p>
      * @param integer $AppId <p>租户ID</p>
@@ -322,7 +322,7 @@ class ExposesItem extends AbstractModel
      * @param integer $ExposureID <p>记录ID</p>
      * @param integer $PortDetectCount <p>端口开放数量</p>
      * @param string $PortDetectResult <p>端口开放结果</p>
-     * @param string $Tag <p>标签</p>
+     * @param string $Tag <p>标签</p><p>枚举值：</p><ul><li>legit_business： 合理业务</li><li>to_governance： 需要治理</li><li>temporary_open： 临时开放</li></ul>
      * @param string $Comment <p>备注</p>
      * @param integer $ToGovernedRiskCount <p>待治理风险数量</p>
      * @param string $ToGovernedRiskContent <p>待治理风险内容</p>

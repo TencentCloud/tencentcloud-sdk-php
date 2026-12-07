@@ -152,6 +152,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDescribeAigcFaceInfoAsyncCompleteEvent(DescribeAigcFaceInfoAsyncTask $DescribeAigcFaceInfoAsyncCompleteEvent) 设置<p>异步获取 AIGC 人脸信息，仅当 EventType 为 DescribeAigcFaceInfoAsyncComplete，该字段有值。</p>
  * @method AigcHunyuan3DTask getAigcHunyuan3DCompleteEvent() 获取<p>AIGC 混元 3D 任务信息，仅当 EventType 为 AigcHunyuan3DTaskComplete，该字段有值。</p>
  * @method void setAigcHunyuan3DCompleteEvent(AigcHunyuan3DTask $AigcHunyuan3DCompleteEvent) 设置<p>AIGC 混元 3D 任务信息，仅当 EventType 为 AigcHunyuan3DTaskComplete，该字段有值。</p>
+ * @method CloneViralTask getCloneViralCompleteEvent() 获取<p>爆款复刻任务信息，仅当 EventType 为CloneViralComplete，该字段有值。</p>
+ * @method void setCloneViralCompleteEvent(CloneViralTask $CloneViralCompleteEvent) 设置<p>爆款复刻任务信息，仅当 EventType 为CloneViralComplete，该字段有值。</p>
  */
 class EventContent extends AbstractModel
 {
@@ -378,6 +380,11 @@ class EventContent extends AbstractModel
     public $AigcHunyuan3DCompleteEvent;
 
     /**
+     * @var CloneViralTask <p>爆款复刻任务信息，仅当 EventType 为CloneViralComplete，该字段有值。</p>
+     */
+    public $CloneViralCompleteEvent;
+
+    /**
      * @param string $EventHandle <p>事件句柄，调用方必须调用 ConfirmEvents 来确认消息已经收到，确认有效时间 30 秒。失效后，事件可重新被获取。</p>
      * @param string $EventType <p><b>支持事件类型：</b></p><li>NewFileUpload：视频上传完成；</li><li>ProcedureStateChanged：任务流状态变更；</li><li>FileDeleted：视频删除完成；</li><li>RestoreMediaComplete：视频取回完成；</li><li>PullComplete：视频转拉完成；</li><li>EditMediaComplete：视频编辑完成；</li><li>SplitMediaComplete：视频拆分完成；</li><li>ComposeMediaComplete：制作媒体文件完成；</li><li>WechatMiniProgramPublishComplete：微信小程序发布完成。</li><li>RemoveWatermark：智能去除水印完成。</li><li>RebuildMediaComplete：音画质重生完成事件（不推荐使用）。</li><li>ReviewAudioVideoComplete：音视频审核完成；</li><li>ExtractTraceWatermarkComplete：提取溯源水印完成；</li><li>ExtractCopyRightWatermarkComplete：提取版权水印完成；</li><li>DescribeFileAttributesComplete：获取文件属性完成；</li><li>QualityInspectComplete：音画质检测完成；</li><li>QualityEnhanceComplete：音画质重生任务完成；</li><li>PersistenceComplete：剪辑固化完成；</li><li>ComplexAdaptiveDynamicStreamingComplete：复杂自适应码流任务完成。</li><li>ProcessMediaByMPSComplete：MPS视频处理完成。</li><li>AigcImageTaskComplete：AIGC 生图任务完成。</li><li>AigcVideoTaskComplete：AIGC 生视频任务完成。</li><li>AigcHunyuan3DTaskComplete：AIGC 混元 3D 任务完成。</li><li>DescribeAigcFaceInfoAsyncComplete：异步获取 AIGC 人脸信息任务完成。</li><b>兼容 2017 版的事件类型：</b><li>TranscodeComplete：视频转码完成；</li><li>ConcatComplete：视频拼接完成；</li><li>ClipComplete：视频剪辑完成；</li><li>CreateImageSpriteComplete：视频截取雪碧图完成；</li><li>CreateSnapshotByTimeOffsetComplete：视频按时间点截图完成。</li>
      * @param FileUploadTask $FileUploadEvent <p>视频上传完成事件，当事件类型为 NewFileUpload 时有效。</p>
@@ -444,6 +451,7 @@ class EventContent extends AbstractModel
      * @param CreateAigcCustomVoiceTask $CreateAigcCustomVoiceCompleteEvent <p>AIGC 自定义音色信息，仅当 EventType 为 CreateAigcCustomVoiceCompleteEvent，该字段有值。</p>
      * @param DescribeAigcFaceInfoAsyncTask $DescribeAigcFaceInfoAsyncCompleteEvent <p>异步获取 AIGC 人脸信息，仅当 EventType 为 DescribeAigcFaceInfoAsyncComplete，该字段有值。</p>
      * @param AigcHunyuan3DTask $AigcHunyuan3DCompleteEvent <p>AIGC 混元 3D 任务信息，仅当 EventType 为 AigcHunyuan3DTaskComplete，该字段有值。</p>
+     * @param CloneViralTask $CloneViralCompleteEvent <p>爆款复刻任务信息，仅当 EventType 为CloneViralComplete，该字段有值。</p>
      */
     function __construct()
     {
@@ -649,6 +657,11 @@ class EventContent extends AbstractModel
         if (array_key_exists("AigcHunyuan3DCompleteEvent",$param) and $param["AigcHunyuan3DCompleteEvent"] !== null) {
             $this->AigcHunyuan3DCompleteEvent = new AigcHunyuan3DTask();
             $this->AigcHunyuan3DCompleteEvent->deserialize($param["AigcHunyuan3DCompleteEvent"]);
+        }
+
+        if (array_key_exists("CloneViralCompleteEvent",$param) and $param["CloneViralCompleteEvent"] !== null) {
+            $this->CloneViralCompleteEvent = new CloneViralTask();
+            $this->CloneViralCompleteEvent->deserialize($param["CloneViralCompleteEvent"]);
         }
     }
 }

@@ -80,6 +80,13 @@ use TencentCloud\Cvm\V20170312\Models as Models;
 
 * 可以根据实例`ID`、实例名称或者设备类型等信息来查询实例的详细信息。过滤信息详细请见过滤器`Filter`。
 * 如果参数为空，返回当前用户一定数量（`Limit`所指定的数量，默认为20）的实例。
+ * @method Models\DescribeChcImportTaskResponse DescribeChcImportTask(Models\DescribeChcImportTaskRequest $req) 本接口 (DescribeChcImportTask) 用于查询 CHC 物理服务器导入任务的执行结果。
+
+- 调用 ImportChcHosts 后，可通过本接口轮询任务状态及每台设备的导入详情。
+- 任务状态包括：RUNNING（执行中）、SUCCESS（全部成功）、FAILED（全部失败）、PARTIALLY_FAILED（部分失败）。
+- 任务执行中时，TaskResultSet 为空数组；任务结束后，返回每台设备 SN 粒度的导入结果。
+- 导入成功的设备会返回分配的 CHC 物理服务器 ID（如 chc-xxxxxxxx）。
+- 导入失败的设备会返回错误码（ErrorCode）和错误描述（ErrorMsg），便于定位具体原因（如 SN 重复、SN 在 CMDB 中不存在等）。
  * @method Models\DescribeDisasterRecoverGroupQuotaResponse DescribeDisasterRecoverGroupQuota(Models\DescribeDisasterRecoverGroupQuotaRequest $req) 本接口 (DescribeDisasterRecoverGroupQuota)用于查询[分散置放群组](https://cloud.tencent.com/document/product/213/15486)配额。
  * @method Models\DescribeDisasterRecoverGroupsResponse DescribeDisasterRecoverGroups(Models\DescribeDisasterRecoverGroupsRequest $req) 本接口 (DescribeDisasterRecoverGroups)用于查询[分散置放群组](https://cloud.tencent.com/document/product/213/15486)信息。
  * @method Models\DescribeHostsResponse DescribeHosts(Models\DescribeHostsRequest $req) 本接口 (DescribeHosts) 用于获取一个或多个CDH实例的详细信息。
@@ -162,6 +169,15 @@ https://img.qcloud.com/qcloud/app/active_vnc/index.html?InstanceVncUrl=wss%3A%2F
  * @method Models\EnterRescueModeResponse EnterRescueMode(Models\EnterRescueModeRequest $req) 本接口（EnterRescueMode）用于进入救援模式。
  * @method Models\ExitRescueModeResponse ExitRescueMode(Models\ExitRescueModeRequest $req) 本接口（ExitRescueMode）用于退出救援模式。
  * @method Models\ExportImagesResponse ExportImages(Models\ExportImagesRequest $req) 提供导出自定义镜像到指定COS存储桶的能力
+ * @method Models\ImportChcHostsResponse ImportChcHosts(Models\ImportChcHostsRequest $req) 本接口 (ImportChcHosts) 用于批量导入 CHC 物理服务器。
+
+- 客户机架上架完成后，可通过本接口将设备信息批量导入到 CHC 平台。
+- 导入为异步流程，调用成功后返回任务 ID，可通过 DescribeChcImportTask 接口轮询每台设备的导入结果。
+- 单次请求最多导入 100 台设备，超过请分批提交。
+- 需传入每台设备的序列号（SN）、CPU 核数、内存大小、磁盘规格、网卡带宽、硬件架构、启动模式、机型名称、BMC 账号及密码。
+- 网卡带宽支持 1G、10G、25G、50G、100G、200G；架构支持 X86 和 ARM；启动模式支持 LEGACY（Legacy BIOS）和 UEFI。
+- 若设备无带外，则 BMC 账号及密码可传空字符串。
+- 若某台设备的 SN 在 CMDB 中不存在，或导入的 SN 已存在于 CHC 平台（重复导入），或业务模块不正确，该设备导入失败，不影响同批次其他设备的导入。
  * @method Models\ImportImageResponse ImportImage(Models\ImportImageRequest $req) 本接口(ImportImage)用于导入镜像，导入后的镜像可用于创建实例。目前支持RAW、VHD、QCOW2、VMDK镜像格式。
  * @method Models\ImportInstancesActionTimerResponse ImportInstancesActionTimer(Models\ImportInstancesActionTimerRequest $req) 本接口（ImportInstancesActionTimer）用于导入定时任务
  * @method Models\ImportKeyPairResponse ImportKeyPair(Models\ImportKeyPairRequest $req) 本接口 (ImportKeyPair) 用于导入密钥对。

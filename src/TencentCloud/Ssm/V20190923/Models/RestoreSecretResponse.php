@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * RestoreSecret返回参数结构体
  *
- * @method string getSecretName() 获取凭据名称。
- * @method void setSecretName(string $SecretName) 设置凭据名称。
+ * @method string getSecretName() 获取<p>凭据名称。</p>
+ * @method void setSecretName(string $SecretName) 设置<p>凭据名称。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class RestoreSecretResponse extends AbstractModel
 {
     /**
-     * @var string 凭据名称。
+     * @var string <p>凭据名称。</p>
      */
     public $SecretName;
 
@@ -38,7 +38,7 @@ class RestoreSecretResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $SecretName 凭据名称。
+     * @param string $SecretName <p>凭据名称。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

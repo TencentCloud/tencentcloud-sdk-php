@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeRiskDetailList返回参数结构体
  *
- * @method integer getTotalCount() 获取资产视角下风险详情数量
- * @method void setTotalCount(integer $TotalCount) 设置资产视角下风险详情数量
- * @method array getAssetRiskDetailList() 获取资产视角下风险详情列表
- * @method void setAssetRiskDetailList(array $AssetRiskDetailList) 设置资产视角下风险详情列表
+ * @method integer getTotalCount() 获取<p>资产视角下风险详情数量</p>
+ * @method void setTotalCount(integer $TotalCount) 设置<p>资产视角下风险详情数量</p>
+ * @method array getAssetRiskDetailList() 获取<p>资产视角下风险详情列表</p>
+ * @method void setAssetRiskDetailList(array $AssetRiskDetailList) 设置<p>资产视角下风险详情列表</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeRiskDetailListResponse extends AbstractModel
 {
     /**
-     * @var integer 资产视角下风险详情数量
+     * @var integer <p>资产视角下风险详情数量</p>
      */
     public $TotalCount;
 
     /**
-     * @var array 资产视角下风险详情列表
+     * @var array <p>资产视角下风险详情列表</p>
      */
     public $AssetRiskDetailList;
 
@@ -45,8 +45,8 @@ class DescribeRiskDetailListResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $TotalCount 资产视角下风险详情数量
-     * @param array $AssetRiskDetailList 资产视角下风险详情列表
+     * @param integer $TotalCount <p>资产视角下风险详情数量</p>
+     * @param array $AssetRiskDetailList <p>资产视角下风险详情列表</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

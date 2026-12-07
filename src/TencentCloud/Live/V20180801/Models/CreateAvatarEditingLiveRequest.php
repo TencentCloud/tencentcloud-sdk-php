@@ -26,6 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setImageUrl(string $ImageUrl) 设置<p>各种编辑场景的参考图</p>
  * @method string getEditingType() 获取<p>支持的编辑类型</p><p>枚举值：</p><ul><li>style_transfer： 整体风格迁移</li><li>virtual_tryon： 虚拟试穿</li><li>subject_replacement： 主体替换</li><li>background_replacement： 背景替换</li></ul><p>默认值：style_transfer</p>
  * @method void setEditingType(string $EditingType) 设置<p>支持的编辑类型</p><p>枚举值：</p><ul><li>style_transfer： 整体风格迁移</li><li>virtual_tryon： 虚拟试穿</li><li>subject_replacement： 主体替换</li><li>background_replacement： 背景替换</li></ul><p>默认值：style_transfer</p>
+ * @method string getPublishCdnUrl() 获取<p>转推给cdn的url地址</p>
+ * @method void setPublishCdnUrl(string $PublishCdnUrl) 设置<p>转推给cdn的url地址</p>
  */
 class CreateAvatarEditingLiveRequest extends AbstractModel
 {
@@ -45,9 +47,15 @@ class CreateAvatarEditingLiveRequest extends AbstractModel
     public $EditingType;
 
     /**
+     * @var string <p>转推给cdn的url地址</p>
+     */
+    public $PublishCdnUrl;
+
+    /**
      * @param string $ChannelId <p>通道ID，这里是待编辑的直播流的源ID</p>
      * @param string $ImageUrl <p>各种编辑场景的参考图</p>
      * @param string $EditingType <p>支持的编辑类型</p><p>枚举值：</p><ul><li>style_transfer： 整体风格迁移</li><li>virtual_tryon： 虚拟试穿</li><li>subject_replacement： 主体替换</li><li>background_replacement： 背景替换</li></ul><p>默认值：style_transfer</p>
+     * @param string $PublishCdnUrl <p>转推给cdn的url地址</p>
      */
     function __construct()
     {
@@ -72,6 +80,10 @@ class CreateAvatarEditingLiveRequest extends AbstractModel
 
         if (array_key_exists("EditingType",$param) and $param["EditingType"] !== null) {
             $this->EditingType = $param["EditingType"];
+        }
+
+        if (array_key_exists("PublishCdnUrl",$param) and $param["PublishCdnUrl"] !== null) {
+            $this->PublishCdnUrl = $param["PublishCdnUrl"];
         }
     }
 }

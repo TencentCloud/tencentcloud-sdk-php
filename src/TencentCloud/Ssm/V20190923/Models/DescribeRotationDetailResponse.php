@@ -20,36 +20,36 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeRotationDetail返回参数结构体
  *
- * @method boolean getEnableRotation() 获取否允许轮转，true表示开启轮转，false表示禁止轮转。
- * @method void setEnableRotation(boolean $EnableRotation) 设置否允许轮转，true表示开启轮转，false表示禁止轮转。
- * @method integer getFrequency() 获取轮转的频率，以天为单位，默认为1天。
- * @method void setFrequency(integer $Frequency) 设置轮转的频率，以天为单位，默认为1天。
- * @method string getLatestRotateTime() 获取最近一次轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。
- * @method void setLatestRotateTime(string $LatestRotateTime) 设置最近一次轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。
- * @method string getNextRotateBeginTime() 获取下一次开始轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。
- * @method void setNextRotateBeginTime(string $NextRotateBeginTime) 设置下一次开始轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。
+ * @method boolean getEnableRotation() 获取<p>否允许轮转，true表示开启轮转，false表示禁止轮转。</p>
+ * @method void setEnableRotation(boolean $EnableRotation) 设置<p>否允许轮转，true表示开启轮转，false表示禁止轮转。</p>
+ * @method integer getFrequency() 获取<p>凭据配置的轮转周期。云产品凭据和访问密钥凭据以天为单位。</p>
+ * @method void setFrequency(integer $Frequency) 设置<p>凭据配置的轮转周期。云产品凭据和访问密钥凭据以天为单位。</p>
+ * @method string getLatestRotateTime() 获取<p>最近一次轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。</p>
+ * @method void setLatestRotateTime(string $LatestRotateTime) 设置<p>最近一次轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。</p>
+ * @method string getNextRotateBeginTime() 获取<p>下一次开始轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。</p>
+ * @method void setNextRotateBeginTime(string $NextRotateBeginTime) 设置<p>下一次开始轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeRotationDetailResponse extends AbstractModel
 {
     /**
-     * @var boolean 否允许轮转，true表示开启轮转，false表示禁止轮转。
+     * @var boolean <p>否允许轮转，true表示开启轮转，false表示禁止轮转。</p>
      */
     public $EnableRotation;
 
     /**
-     * @var integer 轮转的频率，以天为单位，默认为1天。
+     * @var integer <p>凭据配置的轮转周期。云产品凭据和访问密钥凭据以天为单位。</p>
      */
     public $Frequency;
 
     /**
-     * @var string 最近一次轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。
+     * @var string <p>最近一次轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。</p>
      */
     public $LatestRotateTime;
 
     /**
-     * @var string 下一次开始轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。
+     * @var string <p>下一次开始轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。</p>
      */
     public $NextRotateBeginTime;
 
@@ -59,10 +59,10 @@ class DescribeRotationDetailResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param boolean $EnableRotation 否允许轮转，true表示开启轮转，false表示禁止轮转。
-     * @param integer $Frequency 轮转的频率，以天为单位，默认为1天。
-     * @param string $LatestRotateTime 最近一次轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。
-     * @param string $NextRotateBeginTime 下一次开始轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。
+     * @param boolean $EnableRotation <p>否允许轮转，true表示开启轮转，false表示禁止轮转。</p>
+     * @param integer $Frequency <p>凭据配置的轮转周期。云产品凭据和访问密钥凭据以天为单位。</p>
+     * @param string $LatestRotateTime <p>最近一次轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。</p>
+     * @param string $NextRotateBeginTime <p>下一次开始轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

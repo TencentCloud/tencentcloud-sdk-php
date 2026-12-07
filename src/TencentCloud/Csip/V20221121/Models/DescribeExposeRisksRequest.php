@@ -22,10 +22,10 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method array getMemberId() 获取<p>集团账号的成员id</p>
  * @method void setMemberId(array $MemberId) 设置<p>集团账号的成员id</p>
- * @method integer getExposureID() 获取边界资产ID
- * @method void setExposureID(integer $ExposureID) 设置边界资产ID
- * @method array getFilters() 获取过滤条件
- * @method void setFilters(array $Filters) 设置过滤条件
+ * @method integer getExposureID() 获取<p>边界资产ID</p>
+ * @method void setExposureID(integer $ExposureID) 设置<p>边界资产ID</p>
+ * @method array getFilters() 获取<p>过滤条件</p>
+ * @method void setFilters(array $Filters) 设置<p>过滤条件</p>
  */
 class DescribeExposeRisksRequest extends AbstractModel
 {
@@ -35,19 +35,19 @@ class DescribeExposeRisksRequest extends AbstractModel
     public $MemberId;
 
     /**
-     * @var integer 边界资产ID
+     * @var integer <p>边界资产ID</p>
      */
     public $ExposureID;
 
     /**
-     * @var array 过滤条件
+     * @var array <p>过滤条件</p>
      */
     public $Filters;
 
     /**
      * @param array $MemberId <p>集团账号的成员id</p>
-     * @param integer $ExposureID 边界资产ID
-     * @param array $Filters 过滤条件
+     * @param integer $ExposureID <p>边界资产ID</p>
+     * @param array $Filters <p>过滤条件</p>
      */
     function __construct()
     {

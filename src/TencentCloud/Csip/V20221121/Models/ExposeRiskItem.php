@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 云边界待处理风险信息
  *
- * @method string getRuleType() 获取规则类型
- * @method void setRuleType(string $RuleType) 设置规则类型
- * @method string getSeverity() 获取风险等级
- * @method void setSeverity(string $Severity) 设置风险等级
- * @method string getTitle() 获取规则名称
- * @method void setTitle(string $Title) 设置规则名称
+ * @method string getRuleType() 获取<p>规则类型</p><p>枚举值：</p><ul><li>backendhost_high_baseline_risk： 边界后端主机存在弱口令或未授权访问</li><li>all_port_open： 全端口对公网开放</li><li>use_high_risk_port： 使用了高危的端口号</li><li>port_range_open： 按端口范围对公网开放</li><li>waf_access_no_acl： 已接入Waf,未配置回源ACL</li><li>use_unstandard_port： 使用了非标的端口号</li><li>unknown_asset： 发现影子资产</li><li>unaccess_asset： 资产当前无法访问</li></ul>
+ * @method void setRuleType(string $RuleType) 设置<p>规则类型</p><p>枚举值：</p><ul><li>backendhost_high_baseline_risk： 边界后端主机存在弱口令或未授权访问</li><li>all_port_open： 全端口对公网开放</li><li>use_high_risk_port： 使用了高危的端口号</li><li>port_range_open： 按端口范围对公网开放</li><li>waf_access_no_acl： 已接入Waf,未配置回源ACL</li><li>use_unstandard_port： 使用了非标的端口号</li><li>unknown_asset： 发现影子资产</li><li>unaccess_asset： 资产当前无法访问</li></ul>
+ * @method string getSeverity() 获取<p>风险等级</p><p>枚举值：</p><ul><li>emergency： 紧急</li><li>high： 高</li><li>medium： 中</li><li>low： 低</li></ul>
+ * @method void setSeverity(string $Severity) 设置<p>风险等级</p><p>枚举值：</p><ul><li>emergency： 紧急</li><li>high： 高</li><li>medium： 中</li><li>low： 低</li></ul>
+ * @method string getTitle() 获取<p>规则名称</p>
+ * @method void setTitle(string $Title) 设置<p>规则名称</p>
  */
 class ExposeRiskItem extends AbstractModel
 {
     /**
-     * @var string 规则类型
+     * @var string <p>规则类型</p><p>枚举值：</p><ul><li>backendhost_high_baseline_risk： 边界后端主机存在弱口令或未授权访问</li><li>all_port_open： 全端口对公网开放</li><li>use_high_risk_port： 使用了高危的端口号</li><li>port_range_open： 按端口范围对公网开放</li><li>waf_access_no_acl： 已接入Waf,未配置回源ACL</li><li>use_unstandard_port： 使用了非标的端口号</li><li>unknown_asset： 发现影子资产</li><li>unaccess_asset： 资产当前无法访问</li></ul>
      */
     public $RuleType;
 
     /**
-     * @var string 风险等级
+     * @var string <p>风险等级</p><p>枚举值：</p><ul><li>emergency： 紧急</li><li>high： 高</li><li>medium： 中</li><li>low： 低</li></ul>
      */
     public $Severity;
 
     /**
-     * @var string 规则名称
+     * @var string <p>规则名称</p>
      */
     public $Title;
 
     /**
-     * @param string $RuleType 规则类型
-     * @param string $Severity 风险等级
-     * @param string $Title 规则名称
+     * @param string $RuleType <p>规则类型</p><p>枚举值：</p><ul><li>backendhost_high_baseline_risk： 边界后端主机存在弱口令或未授权访问</li><li>all_port_open： 全端口对公网开放</li><li>use_high_risk_port： 使用了高危的端口号</li><li>port_range_open： 按端口范围对公网开放</li><li>waf_access_no_acl： 已接入Waf,未配置回源ACL</li><li>use_unstandard_port： 使用了非标的端口号</li><li>unknown_asset： 发现影子资产</li><li>unaccess_asset： 资产当前无法访问</li></ul>
+     * @param string $Severity <p>风险等级</p><p>枚举值：</p><ul><li>emergency： 紧急</li><li>high： 高</li><li>medium： 中</li><li>low： 低</li></ul>
+     * @param string $Title <p>规则名称</p>
      */
     function __construct()
     {

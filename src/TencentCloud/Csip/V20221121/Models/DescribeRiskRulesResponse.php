@@ -20,29 +20,29 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeRiskRules返回参数结构体
  *
- * @method integer getTotalCount() 获取风险规则数量
- * @method void setTotalCount(integer $TotalCount) 设置风险规则数量
- * @method array getRiskRuleList() 获取风险规则列表
- * @method void setRiskRuleList(array $RiskRuleList) 设置风险规则列表
- * @method array getInstanceTypeList() 获取实例类型选项
- * @method void setInstanceTypeList(array $InstanceTypeList) 设置实例类型选项
+ * @method integer getTotalCount() 获取<p>风险规则数量</p>
+ * @method void setTotalCount(integer $TotalCount) 设置<p>风险规则数量</p>
+ * @method array getRiskRuleList() 获取<p>风险规则列表</p>
+ * @method void setRiskRuleList(array $RiskRuleList) 设置<p>风险规则列表</p>
+ * @method array getInstanceTypeList() 获取<p>实例类型选项</p>
+ * @method void setInstanceTypeList(array $InstanceTypeList) 设置<p>实例类型选项</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeRiskRulesResponse extends AbstractModel
 {
     /**
-     * @var integer 风险规则数量
+     * @var integer <p>风险规则数量</p>
      */
     public $TotalCount;
 
     /**
-     * @var array 风险规则列表
+     * @var array <p>风险规则列表</p>
      */
     public $RiskRuleList;
 
     /**
-     * @var array 实例类型选项
+     * @var array <p>实例类型选项</p>
      */
     public $InstanceTypeList;
 
@@ -52,9 +52,9 @@ class DescribeRiskRulesResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $TotalCount 风险规则数量
-     * @param array $RiskRuleList 风险规则列表
-     * @param array $InstanceTypeList 实例类型选项
+     * @param integer $TotalCount <p>风险规则数量</p>
+     * @param array $RiskRuleList <p>风险规则列表</p>
+     * @param array $InstanceTypeList <p>实例类型选项</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

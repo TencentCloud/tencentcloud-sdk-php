@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateDomainBatch返回参数结构体
  *
- * @method array getDetailList() 获取批量添加域名信息
- * @method void setDetailList(array $DetailList) 设置批量添加域名信息
- * @method integer getJobId() 获取批量任务的ID
- * @method void setJobId(integer $JobId) 设置批量任务的ID
+ * @method array getDetailList() 获取<p>批量添加域名信息</p>
+ * @method void setDetailList(array $DetailList) 设置<p>批量添加域名信息</p>
+ * @method integer getJobId() 获取<p>批量任务的ID</p>
+ * @method void setJobId(integer $JobId) 设置<p>批量任务的ID</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class CreateDomainBatchResponse extends AbstractModel
 {
     /**
-     * @var array 批量添加域名信息
+     * @var array <p>批量添加域名信息</p>
      */
     public $DetailList;
 
     /**
-     * @var integer 批量任务的ID
+     * @var integer <p>批量任务的ID</p>
      */
     public $JobId;
 
@@ -45,8 +45,8 @@ class CreateDomainBatchResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param array $DetailList 批量添加域名信息
-     * @param integer $JobId 批量任务的ID
+     * @param array $DetailList <p>批量添加域名信息</p>
+     * @param integer $JobId <p>批量任务的ID</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

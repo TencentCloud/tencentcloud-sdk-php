@@ -20,26 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetSSHKeyPairValue请求参数结构体
  *
- * @method string getSecretName() 获取凭据名称，此凭据只能为SSH密钥对凭据类型。
- * @method void setSecretName(string $SecretName) 设置凭据名称，此凭据只能为SSH密钥对凭据类型。
- * @method string getSSHKeyId() 获取密钥对ID，是云服务器中密钥对的唯一标识。
- * @method void setSSHKeyId(string $SSHKeyId) 设置密钥对ID，是云服务器中密钥对的唯一标识。
+ * @method string getSecretName() 获取<p>凭据名称，此凭据只能为SSH密钥对凭据类型。</p><p>读取本人凭据时，SecretName 与 SSHKeyId 至少填写一项；读取其他账号分享的凭据时，必须填写 SecretName。两者同时填写时须对应同一凭据。</p>
+ * @method void setSecretName(string $SecretName) 设置<p>凭据名称，此凭据只能为SSH密钥对凭据类型。</p><p>读取本人凭据时，SecretName 与 SSHKeyId 至少填写一项；读取其他账号分享的凭据时，必须填写 SecretName。两者同时填写时须对应同一凭据。</p>
+ * @method string getSSHKeyId() 获取<p>密钥对ID，是云服务器中密钥对的唯一标识。</p>
+ * @method void setSSHKeyId(string $SSHKeyId) 设置<p>密钥对ID，是云服务器中密钥对的唯一标识。</p>
+ * @method integer getSecretOwnerAppId() 获取<p>凭据所属账号的 AppId。</p><p>默认值：0</p><p>读取其他账号分享的凭据时，填写分享方的 AppId，并同时传入 SecretName；需满足分享授权及相关账号关系要求。不传、传 0 或传入当前账号 AppId 时，读取当前账号的凭据。</p>
+ * @method void setSecretOwnerAppId(integer $SecretOwnerAppId) 设置<p>凭据所属账号的 AppId。</p><p>默认值：0</p><p>读取其他账号分享的凭据时，填写分享方的 AppId，并同时传入 SecretName；需满足分享授权及相关账号关系要求。不传、传 0 或传入当前账号 AppId 时，读取当前账号的凭据。</p>
  */
 class GetSSHKeyPairValueRequest extends AbstractModel
 {
     /**
-     * @var string 凭据名称，此凭据只能为SSH密钥对凭据类型。
+     * @var string <p>凭据名称，此凭据只能为SSH密钥对凭据类型。</p><p>读取本人凭据时，SecretName 与 SSHKeyId 至少填写一项；读取其他账号分享的凭据时，必须填写 SecretName。两者同时填写时须对应同一凭据。</p>
      */
     public $SecretName;
 
     /**
-     * @var string 密钥对ID，是云服务器中密钥对的唯一标识。
+     * @var string <p>密钥对ID，是云服务器中密钥对的唯一标识。</p>
      */
     public $SSHKeyId;
 
     /**
-     * @param string $SecretName 凭据名称，此凭据只能为SSH密钥对凭据类型。
-     * @param string $SSHKeyId 密钥对ID，是云服务器中密钥对的唯一标识。
+     * @var integer <p>凭据所属账号的 AppId。</p><p>默认值：0</p><p>读取其他账号分享的凭据时，填写分享方的 AppId，并同时传入 SecretName；需满足分享授权及相关账号关系要求。不传、传 0 或传入当前账号 AppId 时，读取当前账号的凭据。</p>
+     */
+    public $SecretOwnerAppId;
+
+    /**
+     * @param string $SecretName <p>凭据名称，此凭据只能为SSH密钥对凭据类型。</p><p>读取本人凭据时，SecretName 与 SSHKeyId 至少填写一项；读取其他账号分享的凭据时，必须填写 SecretName。两者同时填写时须对应同一凭据。</p>
+     * @param string $SSHKeyId <p>密钥对ID，是云服务器中密钥对的唯一标识。</p>
+     * @param integer $SecretOwnerAppId <p>凭据所属账号的 AppId。</p><p>默认值：0</p><p>读取其他账号分享的凭据时，填写分享方的 AppId，并同时传入 SecretName；需满足分享授权及相关账号关系要求。不传、传 0 或传入当前账号 AppId 时，读取当前账号的凭据。</p>
      */
     function __construct()
     {
@@ -60,6 +68,10 @@ class GetSSHKeyPairValueRequest extends AbstractModel
 
         if (array_key_exists("SSHKeyId",$param) and $param["SSHKeyId"] !== null) {
             $this->SSHKeyId = $param["SSHKeyId"];
+        }
+
+        if (array_key_exists("SecretOwnerAppId",$param) and $param["SecretOwnerAppId"] !== null) {
+            $this->SecretOwnerAppId = $param["SecretOwnerAppId"];
         }
     }
 }

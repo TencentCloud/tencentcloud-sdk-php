@@ -34,8 +34,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPayType(integer $PayType) 设置<p>计费模式筛选，可能的值：0-包年包月，1-按量计费</p>
  * @method string getProduct() 获取<p>订阅的数据库产品，目前支持 cynosdbmysql,mariadb,mongodb,mysql,percona,tdpg,tdsqlpercona(tdsqlmysql)</p>
  * @method void setProduct(string $Product) 设置<p>订阅的数据库产品，目前支持 cynosdbmysql,mariadb,mongodb,mysql,percona,tdpg,tdsqlpercona(tdsqlmysql)</p>
- * @method array getStatus() 获取<p>数据订阅生命周期状态，可能的值为：正常 normal, 隔离中 isolating, 已隔离 isolated, 下线中 offlining，按量转包年包月中 post2PrePayIng</p>
- * @method void setStatus(array $Status) 设置<p>数据订阅生命周期状态，可能的值为：正常 normal, 隔离中 isolating, 已隔离 isolated, 下线中 offlining，按量转包年包月中 post2PrePayIng</p>
+ * @method array getStatus() 获取<p>数据订阅生命周期状态，可能的值为：正常 normal, 隔离中 isolating, 已隔离 isolated, 下线中 offlining，按量转包年包月中 post2PrePayIng, 待支付 pendingPayment</p>
+ * @method void setStatus(array $Status) 设置<p>数据订阅生命周期状态，可能的值为：正常 normal, 隔离中 isolating, 已隔离 isolated, 下线中 offlining，按量转包年包月中 post2PrePayIng, 待支付 pendingPayment</p>
  * @method array getSubsStatus() 获取<p>数据订阅状态，可能的值为：未启动 notStarted, 校验中 checking, 校验不通过 checkNotPass, 校验通过 checkPass, 启动中 starting, 运行中 running, 异常出错 error</p>
  * @method void setSubsStatus(array $SubsStatus) 设置<p>数据订阅状态，可能的值为：未启动 notStarted, 校验中 checking, 校验不通过 checkNotPass, 校验通过 checkPass, 启动中 starting, 运行中 running, 异常出错 error</p>
  * @method integer getOffset() 获取<p>返回记录的起始偏移量。默认0</p>
@@ -85,7 +85,7 @@ class DescribeSubscribeJobsRequest extends AbstractModel
     public $Product;
 
     /**
-     * @var array <p>数据订阅生命周期状态，可能的值为：正常 normal, 隔离中 isolating, 已隔离 isolated, 下线中 offlining，按量转包年包月中 post2PrePayIng</p>
+     * @var array <p>数据订阅生命周期状态，可能的值为：正常 normal, 隔离中 isolating, 已隔离 isolated, 下线中 offlining，按量转包年包月中 post2PrePayIng, 待支付 pendingPayment</p>
      */
     public $Status;
 
@@ -122,7 +122,7 @@ class DescribeSubscribeJobsRequest extends AbstractModel
      * @param string $Topic <p>订阅的topicName</p>
      * @param integer $PayType <p>计费模式筛选，可能的值：0-包年包月，1-按量计费</p>
      * @param string $Product <p>订阅的数据库产品，目前支持 cynosdbmysql,mariadb,mongodb,mysql,percona,tdpg,tdsqlpercona(tdsqlmysql)</p>
-     * @param array $Status <p>数据订阅生命周期状态，可能的值为：正常 normal, 隔离中 isolating, 已隔离 isolated, 下线中 offlining，按量转包年包月中 post2PrePayIng</p>
+     * @param array $Status <p>数据订阅生命周期状态，可能的值为：正常 normal, 隔离中 isolating, 已隔离 isolated, 下线中 offlining，按量转包年包月中 post2PrePayIng, 待支付 pendingPayment</p>
      * @param array $SubsStatus <p>数据订阅状态，可能的值为：未启动 notStarted, 校验中 checking, 校验不通过 checkNotPass, 校验通过 checkPass, 启动中 starting, 运行中 running, 异常出错 error</p>
      * @param integer $Offset <p>返回记录的起始偏移量。默认0</p>
      * @param integer $Limit <p>单次返回的记录数量。默认20，最大100</p>

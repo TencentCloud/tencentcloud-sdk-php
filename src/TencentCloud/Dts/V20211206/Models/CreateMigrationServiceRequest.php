@@ -36,6 +36,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setJobName(string $JobName) 设置<p>迁移服务名称，最大长度128</p>
  * @method array getTags() 获取<p>标签信息</p>
  * @method void setTags(array $Tags) 设置<p>标签信息</p>
+ * @method string getPurchaseMode() 获取<p>购买模式，默认为buyFirst。取值为configFirst时不产生费用，仅创建一个待支付的迁移任务并返回任务id，规格、标签等在确认购买时再指定。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置，默认值</li></ul>
+ * @method void setPurchaseMode(string $PurchaseMode) 设置<p>购买模式，默认为buyFirst。取值为configFirst时不产生费用，仅创建一个待支付的迁移任务并返回任务id，规格、标签等在确认购买时再指定。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置，默认值</li></ul>
+ * @method integer getSrcShardCount() 获取<p>源端实例的已购分片数，取值范围为[1,128]。源端为TDSQL MySQL版且按分片计费时必填，其他情况无需传入</p>
+ * @method void setSrcShardCount(integer $SrcShardCount) 设置<p>源端实例的已购分片数，取值范围为[1,128]。源端为TDSQL MySQL版且按分片计费时必填，其他情况无需传入</p>
  */
 class CreateMigrationServiceRequest extends AbstractModel
 {
@@ -80,6 +84,16 @@ class CreateMigrationServiceRequest extends AbstractModel
     public $Tags;
 
     /**
+     * @var string <p>购买模式，默认为buyFirst。取值为configFirst时不产生费用，仅创建一个待支付的迁移任务并返回任务id，规格、标签等在确认购买时再指定。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置，默认值</li></ul>
+     */
+    public $PurchaseMode;
+
+    /**
+     * @var integer <p>源端实例的已购分片数，取值范围为[1,128]。源端为TDSQL MySQL版且按分片计费时必填，其他情况无需传入</p>
+     */
+    public $SrcShardCount;
+
+    /**
      * @param string $SrcDatabaseType <p>源实例数据库类型，如mysql,redis,percona,mongodb,postgresql,sqlserver,mariadb,cynosdbmysql(表示TDSQL-C MySQL数据库)tdsqlmysql,keewidb,tdstore</p><p>枚举值：</p><ul><li>mysql： MySQL数据库</li></ul>
      * @param string $DstDatabaseType <p>目标实例数据库类型，如mysql,redis,percona,mongodb,postgresql,sqlserver,mariadb,cynosdbmysql(表示TDSQL-C MySQL数据库)tdsqlmysql,keewidb,tdstore,tendis</p><p>枚举值：</p><ul><li>mysql： MySQL数据库</li></ul>
      * @param string $SrcRegion <p>源实例地域，如：ap-guangzhou</p>
@@ -88,6 +102,8 @@ class CreateMigrationServiceRequest extends AbstractModel
      * @param integer $Count <p>购买数量，范围为[1,15]，默认为1</p>
      * @param string $JobName <p>迁移服务名称，最大长度128</p>
      * @param array $Tags <p>标签信息</p>
+     * @param string $PurchaseMode <p>购买模式，默认为buyFirst。取值为configFirst时不产生费用，仅创建一个待支付的迁移任务并返回任务id，规格、标签等在确认购买时再指定。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置，默认值</li></ul>
+     * @param integer $SrcShardCount <p>源端实例的已购分片数，取值范围为[1,128]。源端为TDSQL MySQL版且按分片计费时必填，其他情况无需传入</p>
      */
     function __construct()
     {
@@ -137,6 +153,14 @@ class CreateMigrationServiceRequest extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->Tags, $obj);
             }
+        }
+
+        if (array_key_exists("PurchaseMode",$param) and $param["PurchaseMode"] !== null) {
+            $this->PurchaseMode = $param["PurchaseMode"];
+        }
+
+        if (array_key_exists("SrcShardCount",$param) and $param["SrcShardCount"] !== null) {
+            $this->SrcShardCount = $param["SrcShardCount"];
         }
     }
 }

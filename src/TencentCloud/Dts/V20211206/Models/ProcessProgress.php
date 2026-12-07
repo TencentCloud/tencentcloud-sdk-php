@@ -20,58 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 任务步骤信息
  *
- * @method string getStatus() 获取步骤的状态， 包括：notStarted(未开始)、running(运行中)、success(成功)、failed(失败)等
- * @method void setStatus(string $Status) 设置步骤的状态， 包括：notStarted(未开始)、running(运行中)、success(成功)、failed(失败)等
- * @method integer getPercent() 获取进度信息
- * @method void setPercent(integer $Percent) 设置进度信息
- * @method integer getStepAll() 获取总的步骤数
- * @method void setStepAll(integer $StepAll) 设置总的步骤数
- * @method integer getStepNow() 获取当前进行的步骤
- * @method void setStepNow(integer $StepNow) 设置当前进行的步骤
- * @method string getMessage() 获取当前步骤输出提示信息
- * @method void setMessage(string $Message) 设置当前步骤输出提示信息
- * @method array getSteps() 获取步骤信息
- * @method void setSteps(array $Steps) 设置步骤信息
+ * @method string getStatus() 获取<p>步骤的状态， 包括：notStarted(未开始)、running(运行中)、success(成功)、failed(失败)等</p>
+ * @method void setStatus(string $Status) 设置<p>步骤的状态， 包括：notStarted(未开始)、running(运行中)、success(成功)、failed(失败)等</p>
+ * @method integer getPercent() 获取<p>进度信息</p>
+ * @method void setPercent(integer $Percent) 设置<p>进度信息</p>
+ * @method integer getStepAll() 获取<p>总的步骤数</p>
+ * @method void setStepAll(integer $StepAll) 设置<p>总的步骤数</p>
+ * @method integer getStepNow() 获取<p>当前进行的步骤</p>
+ * @method void setStepNow(integer $StepNow) 设置<p>当前进行的步骤</p>
+ * @method string getMessage() 获取<p>当前步骤输出提示信息</p>
+ * @method void setMessage(string $Message) 设置<p>当前步骤输出提示信息</p>
+ * @method array getSteps() 获取<p>步骤信息</p>
+ * @method void setSteps(array $Steps) 设置<p>步骤信息</p>
  */
 class ProcessProgress extends AbstractModel
 {
     /**
-     * @var string 步骤的状态， 包括：notStarted(未开始)、running(运行中)、success(成功)、failed(失败)等
+     * @var string <p>步骤的状态， 包括：notStarted(未开始)、running(运行中)、success(成功)、failed(失败)等</p>
      */
     public $Status;
 
     /**
-     * @var integer 进度信息
+     * @var integer <p>进度信息</p>
      */
     public $Percent;
 
     /**
-     * @var integer 总的步骤数
+     * @var integer <p>总的步骤数</p>
      */
     public $StepAll;
 
     /**
-     * @var integer 当前进行的步骤
+     * @var integer <p>当前进行的步骤</p>
      */
     public $StepNow;
 
     /**
-     * @var string 当前步骤输出提示信息
+     * @var string <p>当前步骤输出提示信息</p>
      */
     public $Message;
 
     /**
-     * @var array 步骤信息
+     * @var array <p>步骤信息</p>
      */
     public $Steps;
 
     /**
-     * @param string $Status 步骤的状态， 包括：notStarted(未开始)、running(运行中)、success(成功)、failed(失败)等
-     * @param integer $Percent 进度信息
-     * @param integer $StepAll 总的步骤数
-     * @param integer $StepNow 当前进行的步骤
-     * @param string $Message 当前步骤输出提示信息
-     * @param array $Steps 步骤信息
+     * @param string $Status <p>步骤的状态， 包括：notStarted(未开始)、running(运行中)、success(成功)、failed(失败)等</p>
+     * @param integer $Percent <p>进度信息</p>
+     * @param integer $StepAll <p>总的步骤数</p>
+     * @param integer $StepNow <p>当前进行的步骤</p>
+     * @param string $Message <p>当前步骤输出提示信息</p>
+     * @param array $Steps <p>步骤信息</p>
      */
     function __construct()
     {

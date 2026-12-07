@@ -24,10 +24,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRiskRuleId(string $RiskRuleId) 设置<p>检查项规则ID</p>
  * @method string getRiskTitle() 获取<p>风险名称</p>
  * @method void setRiskTitle(string $RiskTitle) 设置<p>风险名称</p>
- * @method string getCheckType() 获取<p>检查类型</p>
- * @method void setCheckType(string $CheckType) 设置<p>检查类型</p>
- * @method string getSeverity() 获取<p>风险等级</p>
- * @method void setSeverity(string $Severity) 设置<p>风险等级</p>
+ * @method string getCheckType() 获取<p>检查类型</p><p>枚举值：</p><ul><li>network_security： 网络安全</li><li>data_security： 数据安全</li><li>account_security： 账号安全</li><li>basic_security： 基础安全</li><li>security_audit： 安全审计</li><li>config_security： 配置安全</li><li>auth_control： 鉴权管控</li><li>permission_control： 权限管控</li></ul>
+ * @method void setCheckType(string $CheckType) 设置<p>检查类型</p><p>枚举值：</p><ul><li>network_security： 网络安全</li><li>data_security： 数据安全</li><li>account_security： 账号安全</li><li>basic_security： 基础安全</li><li>security_audit： 安全审计</li><li>config_security： 配置安全</li><li>auth_control： 鉴权管控</li><li>permission_control： 权限管控</li></ul>
+ * @method string getSeverity() 获取<p>风险等级</p><p>枚举值：</p><ul><li>critical： 严重</li><li>high： 高</li><li>medium： 中</li><li>low： 低</li></ul>
+ * @method void setSeverity(string $Severity) 设置<p>风险等级</p><p>枚举值：</p><ul><li>critical： 严重</li><li>high： 高</li><li>medium： 中</li><li>low： 低</li></ul>
  * @method string getRiskDesc() 获取<p>存在1个风险项</p>
  * @method void setRiskDesc(string $RiskDesc) 设置<p>存在1个风险项</p>
  * @method string getCreateTime() 获取<p>首次发现时间</p>
@@ -36,8 +36,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setUpdateTime(string $UpdateTime) 设置<p>风险更新时间</p>
  * @method string getProvider() 获取<p>云厂商</p>
  * @method void setProvider(string $Provider) 设置<p>云厂商</p>
- * @method integer getRiskStatus() 获取<p>风险状态</p>
- * @method void setRiskStatus(integer $RiskStatus) 设置<p>风险状态</p>
+ * @method integer getRiskStatus() 获取<p>风险状态</p><p>枚举值：</p><ul><li>0： 未修复</li><li>1： 已忽略</li><li>2： 已修复</li><li>3： 已标记处置</li><li>4： 无风险</li></ul>
+ * @method void setRiskStatus(integer $RiskStatus) 设置<p>风险状态</p><p>枚举值：</p><ul><li>0： 未修复</li><li>1： 已忽略</li><li>2： 已修复</li><li>3： 已标记处置</li><li>4： 无风险</li></ul>
  * @method integer getAssetCount() 获取<p>受影响资产数量</p>
  * @method void setAssetCount(integer $AssetCount) 设置<p>受影响资产数量</p>
  * @method integer getRiskCount() 获取<p>风险数量</p>
@@ -46,8 +46,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAssetType(string $AssetType) 设置<p>资产类型</p>
  * @method string getEventType() 获取<p>事件类型</p>
  * @method void setEventType(string $EventType) 设置<p>事件类型</p>
- * @method string getClassify() 获取<p>处置分类</p>
- * @method void setClassify(string $Classify) 设置<p>处置分类</p>
+ * @method string getClassify() 获取<p>处置分类</p><p>枚举值：</p><ul><li>emergency： 紧急风险治理</li><li>expose： 边界管控</li><li>asset_weakness： 云资产加固</li><li>safety_protection： 安全防护提升</li><li>optimize： 深度优化</li></ul>
+ * @method void setClassify(string $Classify) 设置<p>处置分类</p><p>枚举值：</p><ul><li>emergency： 紧急风险治理</li><li>expose： 边界管控</li><li>asset_weakness： 云资产加固</li><li>safety_protection： 安全防护提升</li><li>optimize： 深度优化</li></ul>
  * @method array getStandardTerms() 获取<p>cspm规范条款</p>
  * @method void setStandardTerms(array $StandardTerms) 设置<p>cspm规范条款</p>
  * @method string getAssetTypeIconURL() 获取<p>资产类型图标</p>
@@ -66,12 +66,12 @@ class CheckViewRiskItem extends AbstractModel
     public $RiskTitle;
 
     /**
-     * @var string <p>检查类型</p>
+     * @var string <p>检查类型</p><p>枚举值：</p><ul><li>network_security： 网络安全</li><li>data_security： 数据安全</li><li>account_security： 账号安全</li><li>basic_security： 基础安全</li><li>security_audit： 安全审计</li><li>config_security： 配置安全</li><li>auth_control： 鉴权管控</li><li>permission_control： 权限管控</li></ul>
      */
     public $CheckType;
 
     /**
-     * @var string <p>风险等级</p>
+     * @var string <p>风险等级</p><p>枚举值：</p><ul><li>critical： 严重</li><li>high： 高</li><li>medium： 中</li><li>low： 低</li></ul>
      */
     public $Severity;
 
@@ -96,7 +96,7 @@ class CheckViewRiskItem extends AbstractModel
     public $Provider;
 
     /**
-     * @var integer <p>风险状态</p>
+     * @var integer <p>风险状态</p><p>枚举值：</p><ul><li>0： 未修复</li><li>1： 已忽略</li><li>2： 已修复</li><li>3： 已标记处置</li><li>4： 无风险</li></ul>
      */
     public $RiskStatus;
 
@@ -121,7 +121,7 @@ class CheckViewRiskItem extends AbstractModel
     public $EventType;
 
     /**
-     * @var string <p>处置分类</p>
+     * @var string <p>处置分类</p><p>枚举值：</p><ul><li>emergency： 紧急风险治理</li><li>expose： 边界管控</li><li>asset_weakness： 云资产加固</li><li>safety_protection： 安全防护提升</li><li>optimize： 深度优化</li></ul>
      */
     public $Classify;
 
@@ -138,18 +138,18 @@ class CheckViewRiskItem extends AbstractModel
     /**
      * @param string $RiskRuleId <p>检查项规则ID</p>
      * @param string $RiskTitle <p>风险名称</p>
-     * @param string $CheckType <p>检查类型</p>
-     * @param string $Severity <p>风险等级</p>
+     * @param string $CheckType <p>检查类型</p><p>枚举值：</p><ul><li>network_security： 网络安全</li><li>data_security： 数据安全</li><li>account_security： 账号安全</li><li>basic_security： 基础安全</li><li>security_audit： 安全审计</li><li>config_security： 配置安全</li><li>auth_control： 鉴权管控</li><li>permission_control： 权限管控</li></ul>
+     * @param string $Severity <p>风险等级</p><p>枚举值：</p><ul><li>critical： 严重</li><li>high： 高</li><li>medium： 中</li><li>low： 低</li></ul>
      * @param string $RiskDesc <p>存在1个风险项</p>
      * @param string $CreateTime <p>首次发现时间</p>
      * @param string $UpdateTime <p>风险更新时间</p>
      * @param string $Provider <p>云厂商</p>
-     * @param integer $RiskStatus <p>风险状态</p>
+     * @param integer $RiskStatus <p>风险状态</p><p>枚举值：</p><ul><li>0： 未修复</li><li>1： 已忽略</li><li>2： 已修复</li><li>3： 已标记处置</li><li>4： 无风险</li></ul>
      * @param integer $AssetCount <p>受影响资产数量</p>
      * @param integer $RiskCount <p>风险数量</p>
      * @param string $AssetType <p>资产类型</p>
      * @param string $EventType <p>事件类型</p>
-     * @param string $Classify <p>处置分类</p>
+     * @param string $Classify <p>处置分类</p><p>枚举值：</p><ul><li>emergency： 紧急风险治理</li><li>expose： 边界管控</li><li>asset_weakness： 云资产加固</li><li>safety_protection： 安全防护提升</li><li>optimize： 深度优化</li></ul>
      * @param array $StandardTerms <p>cspm规范条款</p>
      * @param string $AssetTypeIconURL <p>资产类型图标</p>
      */

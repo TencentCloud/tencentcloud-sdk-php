@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeConfigCheckRules返回参数结构体
  *
- * @method integer getTotalCount() 获取风险规则数量
- * @method void setTotalCount(integer $TotalCount) 设置风险规则数量
- * @method array getRuleList() 获取风险规则列表
- * @method void setRuleList(array $RuleList) 设置风险规则列表
- * @method array getProviderList() 获取云厂商类型选项
- * @method void setProviderList(array $ProviderList) 设置云厂商类型选项
- * @method array getRiskLevelList() 获取风险等级类型选项
- * @method void setRiskLevelList(array $RiskLevelList) 设置风险等级类型选项
- * @method array getDispositionTypeList() 获取处置分类选项
- * @method void setDispositionTypeList(array $DispositionTypeList) 设置处置分类选项
- * @method array getCheckTypeList() 获取检查类型选项
- * @method void setCheckTypeList(array $CheckTypeList) 设置检查类型选项
+ * @method integer getTotalCount() 获取<p>风险规则数量</p>
+ * @method void setTotalCount(integer $TotalCount) 设置<p>风险规则数量</p>
+ * @method array getRuleList() 获取<p>风险规则列表</p>
+ * @method void setRuleList(array $RuleList) 设置<p>风险规则列表</p>
+ * @method array getProviderList() 获取<p>云厂商类型选项</p>
+ * @method void setProviderList(array $ProviderList) 设置<p>云厂商类型选项</p>
+ * @method array getRiskLevelList() 获取<p>风险等级类型选项</p>
+ * @method void setRiskLevelList(array $RiskLevelList) 设置<p>风险等级类型选项</p>
+ * @method array getDispositionTypeList() 获取<p>处置分类选项</p>
+ * @method void setDispositionTypeList(array $DispositionTypeList) 设置<p>处置分类选项</p>
+ * @method array getCheckTypeList() 获取<p>检查类型选项</p>
+ * @method void setCheckTypeList(array $CheckTypeList) 设置<p>检查类型选项</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeConfigCheckRulesResponse extends AbstractModel
 {
     /**
-     * @var integer 风险规则数量
+     * @var integer <p>风险规则数量</p>
      */
     public $TotalCount;
 
     /**
-     * @var array 风险规则列表
+     * @var array <p>风险规则列表</p>
      */
     public $RuleList;
 
     /**
-     * @var array 云厂商类型选项
+     * @var array <p>云厂商类型选项</p>
      */
     public $ProviderList;
 
     /**
-     * @var array 风险等级类型选项
+     * @var array <p>风险等级类型选项</p>
      */
     public $RiskLevelList;
 
     /**
-     * @var array 处置分类选项
+     * @var array <p>处置分类选项</p>
      */
     public $DispositionTypeList;
 
     /**
-     * @var array 检查类型选项
+     * @var array <p>检查类型选项</p>
      */
     public $CheckTypeList;
 
@@ -73,12 +73,12 @@ class DescribeConfigCheckRulesResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $TotalCount 风险规则数量
-     * @param array $RuleList 风险规则列表
-     * @param array $ProviderList 云厂商类型选项
-     * @param array $RiskLevelList 风险等级类型选项
-     * @param array $DispositionTypeList 处置分类选项
-     * @param array $CheckTypeList 检查类型选项
+     * @param integer $TotalCount <p>风险规则数量</p>
+     * @param array $RuleList <p>风险规则列表</p>
+     * @param array $ProviderList <p>云厂商类型选项</p>
+     * @param array $RiskLevelList <p>风险等级类型选项</p>
+     * @param array $DispositionTypeList <p>处置分类选项</p>
+     * @param array $CheckTypeList <p>检查类型选项</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

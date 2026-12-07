@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ListSecretVersionIds返回参数结构体
  *
- * @method string getSecretName() 获取凭据名称。
- * @method void setSecretName(string $SecretName) 设置凭据名称。
- * @method array getVersions() 获取VersionId列表。
- * @method void setVersions(array $Versions) 设置VersionId列表。
+ * @method string getSecretName() 获取<p>凭据名称。</p>
+ * @method void setSecretName(string $SecretName) 设置<p>凭据名称。</p>
+ * @method array getVersions() 获取<p>凭据版本信息列表，包含版本号、创建时间及支持类型的版本标签。</p><p>自定义、云产品及 Redis/MongoDB 凭据的每个版本返回 VersionStages，用于查看 Stage_Current 的绑定。仅返回 Stage_Current。</p>
+ * @method void setVersions(array $Versions) 设置<p>凭据版本信息列表，包含版本号、创建时间及支持类型的版本标签。</p><p>自定义、云产品及 Redis/MongoDB 凭据的每个版本返回 VersionStages，用于查看 Stage_Current 的绑定。仅返回 Stage_Current。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class ListSecretVersionIdsResponse extends AbstractModel
 {
     /**
-     * @var string 凭据名称。
+     * @var string <p>凭据名称。</p>
      */
     public $SecretName;
 
     /**
-     * @var array VersionId列表。
+     * @var array <p>凭据版本信息列表，包含版本号、创建时间及支持类型的版本标签。</p><p>自定义、云产品及 Redis/MongoDB 凭据的每个版本返回 VersionStages，用于查看 Stage_Current 的绑定。仅返回 Stage_Current。</p>
      */
     public $Versions;
 
@@ -45,8 +45,8 @@ class ListSecretVersionIdsResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $SecretName 凭据名称。
-     * @param array $Versions VersionId列表。
+     * @param string $SecretName <p>凭据名称。</p>
+     * @param array $Versions <p>凭据版本信息列表，包含版本号、创建时间及支持类型的版本标签。</p><p>自定义、云产品及 Redis/MongoDB 凭据的每个版本返回 VersionStages，用于查看 Stage_Current 的绑定。仅返回 Stage_Current。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

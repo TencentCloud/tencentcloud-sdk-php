@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateDomainBatch请求参数结构体
  *
- * @method array getDomainList() 获取域名数组
- * @method void setDomainList(array $DomainList) 设置域名数组
- * @method string getRecordValue() 获取每个域名添加 @ 和 www 的 A 记录值，记录值为IP，如果不传此参数或者传空，将只添加域名，不添加记录。
- * @method void setRecordValue(string $RecordValue) 设置每个域名添加 @ 和 www 的 A 记录值，记录值为IP，如果不传此参数或者传空，将只添加域名，不添加记录。
+ * @method array getDomainList() 获取<p>域名数组</p>
+ * @method void setDomainList(array $DomainList) 设置<p>域名数组</p>
+ * @method string getRecordValue() 获取<p>每个域名添加 @ 和 www 的 A 记录值，记录值为IP，如果不传此参数或者传空，将只添加域名，不添加记录。</p>
+ * @method void setRecordValue(string $RecordValue) 设置<p>每个域名添加 @ 和 www 的 A 记录值，记录值为IP，如果不传此参数或者传空，将只添加域名，不添加记录。</p>
  */
 class CreateDomainBatchRequest extends AbstractModel
 {
     /**
-     * @var array 域名数组
+     * @var array <p>域名数组</p>
      */
     public $DomainList;
 
     /**
-     * @var string 每个域名添加 @ 和 www 的 A 记录值，记录值为IP，如果不传此参数或者传空，将只添加域名，不添加记录。
+     * @var string <p>每个域名添加 @ 和 www 的 A 记录值，记录值为IP，如果不传此参数或者传空，将只添加域名，不添加记录。</p>
      */
     public $RecordValue;
 
     /**
-     * @param array $DomainList 域名数组
-     * @param string $RecordValue 每个域名添加 @ 和 www 的 A 记录值，记录值为IP，如果不传此参数或者传空，将只添加域名，不添加记录。
+     * @param array $DomainList <p>域名数组</p>
+     * @param string $RecordValue <p>每个域名添加 @ 和 www 的 A 记录值，记录值为IP，如果不传此参数或者传空，将只添加域名，不添加记录。</p>
      */
     function __construct()
     {

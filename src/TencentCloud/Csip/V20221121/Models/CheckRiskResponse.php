@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CheckRisk返回参数结构体
  *
- * @method string getMessage() 获取风险操作返回信息
- * @method void setMessage(string $Message) 设置风险操作返回信息
+ * @method string getMessage() 获取<p>风险操作返回信息</p><p>枚举值：</p><ul><li>Success： 操作成功</li><li>Failed： 操作失败</li></ul>
+ * @method void setMessage(string $Message) 设置<p>风险操作返回信息</p><p>枚举值：</p><ul><li>Success： 操作成功</li><li>Failed： 操作失败</li></ul>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class CheckRiskResponse extends AbstractModel
 {
     /**
-     * @var string 风险操作返回信息
+     * @var string <p>风险操作返回信息</p><p>枚举值：</p><ul><li>Success： 操作成功</li><li>Failed： 操作失败</li></ul>
      */
     public $Message;
 
@@ -38,7 +38,7 @@ class CheckRiskResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $Message 风险操作返回信息
+     * @param string $Message <p>风险操作返回信息</p><p>枚举值：</p><ul><li>Success： 操作成功</li><li>Failed： 操作失败</li></ul>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

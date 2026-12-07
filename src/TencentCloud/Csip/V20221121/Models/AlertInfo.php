@@ -98,6 +98,8 @@ CSIP:云安全中心
  * @method void setLogType(string $LogType) 设置日志类型
  * @method string getLogSearch() 获取语句检索
  * @method void setLogSearch(string $LogSearch) 设置语句检索
+ * @method string getNameEn() 获取告警名称英文（临时支持中国站英文版）
+ * @method void setNameEn(string $NameEn) 设置告警名称英文（临时支持中国站英文版）
  */
 class AlertInfo extends AbstractModel
 {
@@ -257,6 +259,11 @@ CSIP:云安全中心
     public $LogSearch;
 
     /**
+     * @var string 告警名称英文（临时支持中国站英文版）
+     */
+    public $NameEn;
+
+    /**
      * @param string $ID 告警ID
      * @param string $Name 告警名称
      * @param string $Source 告警来源
@@ -296,6 +303,7 @@ CSIP:云安全中心
      * @param string $RiskTreatment 风险处置
      * @param string $LogType 日志类型
      * @param string $LogSearch 语句检索
+     * @param string $NameEn 告警名称英文（临时支持中国站英文版）
      */
     function __construct()
     {
@@ -427,6 +435,10 @@ CSIP:云安全中心
 
         if (array_key_exists("LogSearch",$param) and $param["LogSearch"] !== null) {
             $this->LogSearch = $param["LogSearch"];
+        }
+
+        if (array_key_exists("NameEn",$param) and $param["NameEn"] !== null) {
+            $this->NameEn = $param["NameEn"];
         }
     }
 }

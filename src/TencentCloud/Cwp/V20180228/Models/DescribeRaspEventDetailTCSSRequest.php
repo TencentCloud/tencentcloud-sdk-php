@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeRaspEventDetailTCSS请求参数结构体
  *
- * @method integer getId() 获取漏洞事件id
- * @method void setId(integer $Id) 设置漏洞事件id
+ * @method integer getId() 获取<p>漏洞事件id</p>
+ * @method void setId(integer $Id) 设置<p>漏洞事件id</p>
  */
 class DescribeRaspEventDetailTCSSRequest extends AbstractModel
 {
     /**
-     * @var integer 漏洞事件id
+     * @var integer <p>漏洞事件id</p>
      */
     public $Id;
 
     /**
-     * @param integer $Id 漏洞事件id
+     * @param integer $Id <p>漏洞事件id</p>
      */
     function __construct()
     {

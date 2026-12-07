@@ -14,24 +14,32 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-namespace TencentCloud\Mps\V20190612\Models;
+namespace TencentCloud\Cls\V20201016\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * QueryHunyuan3DTask请求参数结构体
+ * DescribeApiKey请求参数结构体
  *
- * @method string getTaskId() 获取<p>任务ID</p>
- * @method void setTaskId(string $TaskId) 设置<p>任务ID</p>
+ * @method string getApplicationId() 获取<p>应用ID</p>
+ * @method void setApplicationId(string $ApplicationId) 设置<p>应用ID</p>
+ * @method string getApiKeyId() 获取<p>API Key ID</p>
+ * @method void setApiKeyId(string $ApiKeyId) 设置<p>API Key ID</p>
  */
-class QueryHunyuan3DTaskRequest extends AbstractModel
+class DescribeApiKeyRequest extends AbstractModel
 {
     /**
-     * @var string <p>任务ID</p>
+     * @var string <p>应用ID</p>
      */
-    public $TaskId;
+    public $ApplicationId;
 
     /**
-     * @param string $TaskId <p>任务ID</p>
+     * @var string <p>API Key ID</p>
+     */
+    public $ApiKeyId;
+
+    /**
+     * @param string $ApplicationId <p>应用ID</p>
+     * @param string $ApiKeyId <p>API Key ID</p>
      */
     function __construct()
     {
@@ -46,8 +54,12 @@ class QueryHunyuan3DTaskRequest extends AbstractModel
         if ($param === null) {
             return;
         }
-        if (array_key_exists("TaskId",$param) and $param["TaskId"] !== null) {
-            $this->TaskId = $param["TaskId"];
+        if (array_key_exists("ApplicationId",$param) and $param["ApplicationId"] !== null) {
+            $this->ApplicationId = $param["ApplicationId"];
+        }
+
+        if (array_key_exists("ApiKeyId",$param) and $param["ApiKeyId"] !== null) {
+            $this->ApiKeyId = $param["ApiKeyId"];
         }
     }
 }

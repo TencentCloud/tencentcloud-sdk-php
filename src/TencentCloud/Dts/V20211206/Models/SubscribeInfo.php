@@ -32,8 +32,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setInstanceId(string $InstanceId) 设置<p>订阅的数据库实例ID（如果订阅的是云数据库）如果实例不是腾讯云上的，此值为空。</p>
  * @method string getInstanceStatus() 获取<p>云数据库状态：running 运行中，isolated 已隔离，offline 已下线。如果不是云上，此值为空</p>
  * @method void setInstanceStatus(string $InstanceStatus) 设置<p>云数据库状态：running 运行中，isolated 已隔离，offline 已下线。如果不是云上，此值为空</p>
- * @method string getStatus() 获取<p>数据订阅生命周期状态，可能的值为：正常 normal, 隔离中 isolating, 已隔离 isolated, 下线中 offlining, 按量转包年包月中 post2PrePayIng</p>
- * @method void setStatus(string $Status) 设置<p>数据订阅生命周期状态，可能的值为：正常 normal, 隔离中 isolating, 已隔离 isolated, 下线中 offlining, 按量转包年包月中 post2PrePayIng</p>
+ * @method string getStatus() 获取<p>数据订阅生命周期状态，可能的值为：正常 normal, 隔离中 isolating, 已隔离 isolated, 下线中 offlining, 按量转包年包月中 post2PrePayIng, 待支付 pendingPayment</p>
+ * @method void setStatus(string $Status) 设置<p>数据订阅生命周期状态，可能的值为：正常 normal, 隔离中 isolating, 已隔离 isolated, 下线中 offlining, 按量转包年包月中 post2PrePayIng, 待支付 pendingPayment</p>
  * @method string getSubsStatus() 获取<p>数据订阅状态，可能的值为：未启动 notStarted, 校验中 checking, 校验不通过 checkNotPass, 校验通过 checkPass, 启动中 starting, 运行中 running, 异常出错 error</p>
  * @method void setSubsStatus(string $SubsStatus) 设置<p>数据订阅状态，可能的值为：未启动 notStarted, 校验中 checking, 校验不通过 checkNotPass, 校验通过 checkPass, 启动中 starting, 运行中 running, 异常出错 error</p>
  * @method string getModifyTime() 获取<p>上次修改时间，时间格式如：Y-m-d h:m:s</p>
@@ -70,6 +70,34 @@ use TencentCloud\Common\AbstractModel;
  * @method void setInstanceClass(string $InstanceClass) 设置<p>订阅实例规格</p>
  * @method string getConsumerRoutePhase() 获取<p>新版订阅消费端路由阶段</p>
  * @method void setConsumerRoutePhase(string $ConsumerRoutePhase) 设置<p>新版订阅消费端路由阶段</p>
+ * @method integer getSrcShardCount() 获取<p>源端实例的实际分片数，仅源端为TDSQL MySQL版且分片数大于1时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setSrcShardCount(integer $SrcShardCount) 设置<p>源端实例的实际分片数，仅源端为TDSQL MySQL版且分片数大于1时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method integer getBilledShardCount() 获取<p>当前生效的计费分片数，返回条件同SrcShardCount</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setBilledShardCount(integer $BilledShardCount) 设置<p>当前生效的计费分片数，返回条件同SrcShardCount</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method integer getNextBilledShardCount() 获取<p>下一计费周期生效的分片数，仅与当前生效值不同时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setNextBilledShardCount(integer $NextBilledShardCount) 设置<p>下一计费周期生效的分片数，仅与当前生效值不同时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getNextBilledShardTime() 获取<p>下一计费周期分片数的生效时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setNextBilledShardTime(string $NextBilledShardTime) 设置<p>下一计费周期分片数的生效时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getPurchaseMode() 获取<p>购买模式，仅待支付任务有意义。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setPurchaseMode(string $PurchaseMode) 设置<p>购买模式，仅待支付任务有意义。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getPendingPaymentExpireTime() 获取<p>待支付任务的自动释放时间，仅待支付任务返回。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setPendingPaymentExpireTime(string $PendingPaymentExpireTime) 设置<p>待支付任务的自动释放时间，仅待支付任务返回。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method boolean getHasUnpaidOrder() 获取<p>是否存在有效期内的未支付订单</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setHasUnpaidOrder(boolean $HasUnpaidOrder) 设置<p>是否存在有效期内的未支付订单</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class SubscribeInfo extends AbstractModel
 {
@@ -104,7 +132,7 @@ class SubscribeInfo extends AbstractModel
     public $InstanceStatus;
 
     /**
-     * @var string <p>数据订阅生命周期状态，可能的值为：正常 normal, 隔离中 isolating, 已隔离 isolated, 下线中 offlining, 按量转包年包月中 post2PrePayIng</p>
+     * @var string <p>数据订阅生命周期状态，可能的值为：正常 normal, 隔离中 isolating, 已隔离 isolated, 下线中 offlining, 按量转包年包月中 post2PrePayIng, 待支付 pendingPayment</p>
      */
     public $Status;
 
@@ -191,13 +219,55 @@ class SubscribeInfo extends AbstractModel
     public $ConsumerRoutePhase;
 
     /**
+     * @var integer <p>源端实例的实际分片数，仅源端为TDSQL MySQL版且分片数大于1时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $SrcShardCount;
+
+    /**
+     * @var integer <p>当前生效的计费分片数，返回条件同SrcShardCount</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $BilledShardCount;
+
+    /**
+     * @var integer <p>下一计费周期生效的分片数，仅与当前生效值不同时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $NextBilledShardCount;
+
+    /**
+     * @var string <p>下一计费周期分片数的生效时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $NextBilledShardTime;
+
+    /**
+     * @var string <p>购买模式，仅待支付任务有意义。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $PurchaseMode;
+
+    /**
+     * @var string <p>待支付任务的自动释放时间，仅待支付任务返回。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $PendingPaymentExpireTime;
+
+    /**
+     * @var boolean <p>是否存在有效期内的未支付订单</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $HasUnpaidOrder;
+
+    /**
      * @param string $SubscribeId <p>数据订阅的实例ID</p>
      * @param string $SubscribeName <p>数据订阅实例的名称</p>
      * @param string $Topic <p>订阅实例发送数据的kafka topic</p>
      * @param string $Product <p>订阅实例的类型，目前支持 cynosdbmysql,mariadb,mongodb,mysql,percona,tdpg,tdsqlpercona(tdsqlmysql)</p>
      * @param string $InstanceId <p>订阅的数据库实例ID（如果订阅的是云数据库）如果实例不是腾讯云上的，此值为空。</p>
      * @param string $InstanceStatus <p>云数据库状态：running 运行中，isolated 已隔离，offline 已下线。如果不是云上，此值为空</p>
-     * @param string $Status <p>数据订阅生命周期状态，可能的值为：正常 normal, 隔离中 isolating, 已隔离 isolated, 下线中 offlining, 按量转包年包月中 post2PrePayIng</p>
+     * @param string $Status <p>数据订阅生命周期状态，可能的值为：正常 normal, 隔离中 isolating, 已隔离 isolated, 下线中 offlining, 按量转包年包月中 post2PrePayIng, 待支付 pendingPayment</p>
      * @param string $SubsStatus <p>数据订阅状态，可能的值为：未启动 notStarted, 校验中 checking, 校验不通过 checkNotPass, 校验通过 checkPass, 启动中 starting, 运行中 running, 异常出错 error</p>
      * @param string $ModifyTime <p>上次修改时间，时间格式如：Y-m-d h:m:s</p>
      * @param string $CreateTime <p>创建时间，时间格式如：Y-m-d h:m:s</p>
@@ -216,6 +286,20 @@ class SubscribeInfo extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $InstanceClass <p>订阅实例规格</p>
      * @param string $ConsumerRoutePhase <p>新版订阅消费端路由阶段</p>
+     * @param integer $SrcShardCount <p>源端实例的实际分片数，仅源端为TDSQL MySQL版且分片数大于1时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $BilledShardCount <p>当前生效的计费分片数，返回条件同SrcShardCount</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $NextBilledShardCount <p>下一计费周期生效的分片数，仅与当前生效值不同时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $NextBilledShardTime <p>下一计费周期分片数的生效时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $PurchaseMode <p>购买模式，仅待支付任务有意义。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $PendingPaymentExpireTime <p>待支付任务的自动释放时间，仅待支付任务返回。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param boolean $HasUnpaidOrder <p>是否存在有效期内的未支付订单</p>
+注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
     {
@@ -335,6 +419,34 @@ class SubscribeInfo extends AbstractModel
 
         if (array_key_exists("ConsumerRoutePhase",$param) and $param["ConsumerRoutePhase"] !== null) {
             $this->ConsumerRoutePhase = $param["ConsumerRoutePhase"];
+        }
+
+        if (array_key_exists("SrcShardCount",$param) and $param["SrcShardCount"] !== null) {
+            $this->SrcShardCount = $param["SrcShardCount"];
+        }
+
+        if (array_key_exists("BilledShardCount",$param) and $param["BilledShardCount"] !== null) {
+            $this->BilledShardCount = $param["BilledShardCount"];
+        }
+
+        if (array_key_exists("NextBilledShardCount",$param) and $param["NextBilledShardCount"] !== null) {
+            $this->NextBilledShardCount = $param["NextBilledShardCount"];
+        }
+
+        if (array_key_exists("NextBilledShardTime",$param) and $param["NextBilledShardTime"] !== null) {
+            $this->NextBilledShardTime = $param["NextBilledShardTime"];
+        }
+
+        if (array_key_exists("PurchaseMode",$param) and $param["PurchaseMode"] !== null) {
+            $this->PurchaseMode = $param["PurchaseMode"];
+        }
+
+        if (array_key_exists("PendingPaymentExpireTime",$param) and $param["PendingPaymentExpireTime"] !== null) {
+            $this->PendingPaymentExpireTime = $param["PendingPaymentExpireTime"];
+        }
+
+        if (array_key_exists("HasUnpaidOrder",$param) and $param["HasUnpaidOrder"] !== null) {
+            $this->HasUnpaidOrder = $param["HasUnpaidOrder"];
         }
     }
 }

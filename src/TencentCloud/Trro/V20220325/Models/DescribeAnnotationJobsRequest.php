@@ -28,6 +28,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setStatus(integer $Status) 设置<p>按任务状态过滤：1 处理中，2 异常，3 成功。不传查全部</p><p>枚举值：</p><ul><li>1： 处理中</li><li>2： 异常</li><li>3： 成功</li></ul>
  * @method string getInputPath() 获取<p>按输入路径前缀过滤，不传不过滤</p>
  * @method void setInputPath(string $InputPath) 设置<p>按输入路径前缀过滤，不传不过滤</p>
+ * @method array getJobIds() 获取<p>任务 ID 列表</p>
+ * @method void setJobIds(array $JobIds) 设置<p>任务 ID 列表</p>
  */
 class DescribeAnnotationJobsRequest extends AbstractModel
 {
@@ -52,10 +54,16 @@ class DescribeAnnotationJobsRequest extends AbstractModel
     public $InputPath;
 
     /**
+     * @var array <p>任务 ID 列表</p>
+     */
+    public $JobIds;
+
+    /**
      * @param integer $Offset <p>分页偏移，默认 0</p>
      * @param integer $Limit <p>每页数量，默认 20，最大 100</p><p>取值范围：[10, 100]</p>
      * @param integer $Status <p>按任务状态过滤：1 处理中，2 异常，3 成功。不传查全部</p><p>枚举值：</p><ul><li>1： 处理中</li><li>2： 异常</li><li>3： 成功</li></ul>
      * @param string $InputPath <p>按输入路径前缀过滤，不传不过滤</p>
+     * @param array $JobIds <p>任务 ID 列表</p>
      */
     function __construct()
     {
@@ -84,6 +92,10 @@ class DescribeAnnotationJobsRequest extends AbstractModel
 
         if (array_key_exists("InputPath",$param) and $param["InputPath"] !== null) {
             $this->InputPath = $param["InputPath"];
+        }
+
+        if (array_key_exists("JobIds",$param) and $param["JobIds"] !== null) {
+            $this->JobIds = $param["JobIds"];
         }
     }
 }

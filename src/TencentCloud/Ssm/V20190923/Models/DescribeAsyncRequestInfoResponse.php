@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeAsyncRequestInfo返回参数结构体
  *
- * @method integer getTaskStatus() 获取0:处理中，1:处理成功，2:处理失败
- * @method void setTaskStatus(integer $TaskStatus) 设置0:处理中，1:处理成功，2:处理失败
- * @method string getDescription() 获取任务描述信息。
- * @method void setDescription(string $Description) 设置任务描述信息。
+ * @method integer getTaskStatus() 获取<p>0:处理中，1:处理成功，2:处理失败</p>
+ * @method void setTaskStatus(integer $TaskStatus) 设置<p>0:处理中，1:处理成功，2:处理失败</p>
+ * @method string getDescription() 获取<p>任务描述信息。</p>
+ * @method void setDescription(string $Description) 设置<p>任务描述信息。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeAsyncRequestInfoResponse extends AbstractModel
 {
     /**
-     * @var integer 0:处理中，1:处理成功，2:处理失败
+     * @var integer <p>0:处理中，1:处理成功，2:处理失败</p>
      */
     public $TaskStatus;
 
     /**
-     * @var string 任务描述信息。
+     * @var string <p>任务描述信息。</p>
      */
     public $Description;
 
@@ -45,8 +45,8 @@ class DescribeAsyncRequestInfoResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $TaskStatus 0:处理中，1:处理成功，2:处理失败
-     * @param string $Description 任务描述信息。
+     * @param integer $TaskStatus <p>0:处理中，1:处理成功，2:处理失败</p>
+     * @param string $Description <p>任务描述信息。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

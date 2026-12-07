@@ -20,42 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 检测任务信息
  *
- * @method string getScanTime() 获取检测时间
- * @method void setScanTime(string $ScanTime) 设置检测时间
- * @method string getTaskID() 获取任务ID
- * @method void setTaskID(string $TaskID) 设置任务ID
- * @method string getStatus() 获取任务状态
- * @method void setStatus(string $Status) 设置任务状态
- * @method integer getProgress() 获取任务进度
- * @method void setProgress(integer $Progress) 设置任务进度
+ * @method string getScanTime() 获取<p>检测时间</p>
+ * @method void setScanTime(string $ScanTime) 设置<p>检测时间</p>
+ * @method string getTaskID() 获取<p>任务ID</p>
+ * @method void setTaskID(string $TaskID) 设置<p>任务ID</p>
+ * @method string getStatus() 获取<p>任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务进行中</li></ul>
+ * @method void setStatus(string $Status) 设置<p>任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务进行中</li></ul>
+ * @method integer getProgress() 获取<p>任务进度</p>
+ * @method void setProgress(integer $Progress) 设置<p>任务进度</p>
+ * @method integer getSubTaskTotal() 获取<p>子任务总数量</p>
+ * @method void setSubTaskTotal(integer $SubTaskTotal) 设置<p>子任务总数量</p>
+ * @method integer getSubTaskFinished() 获取<p>已完成的子任务数量</p>
+ * @method void setSubTaskFinished(integer $SubTaskFinished) 设置<p>已完成的子任务数量</p>
  */
 class TaskInfo extends AbstractModel
 {
     /**
-     * @var string 检测时间
+     * @var string <p>检测时间</p>
      */
     public $ScanTime;
 
     /**
-     * @var string 任务ID
+     * @var string <p>任务ID</p>
      */
     public $TaskID;
 
     /**
-     * @var string 任务状态
+     * @var string <p>任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务进行中</li></ul>
      */
     public $Status;
 
     /**
-     * @var integer 任务进度
+     * @var integer <p>任务进度</p>
      */
     public $Progress;
 
     /**
-     * @param string $ScanTime 检测时间
-     * @param string $TaskID 任务ID
-     * @param string $Status 任务状态
-     * @param integer $Progress 任务进度
+     * @var integer <p>子任务总数量</p>
+     */
+    public $SubTaskTotal;
+
+    /**
+     * @var integer <p>已完成的子任务数量</p>
+     */
+    public $SubTaskFinished;
+
+    /**
+     * @param string $ScanTime <p>检测时间</p>
+     * @param string $TaskID <p>任务ID</p>
+     * @param string $Status <p>任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务进行中</li></ul>
+     * @param integer $Progress <p>任务进度</p>
+     * @param integer $SubTaskTotal <p>子任务总数量</p>
+     * @param integer $SubTaskFinished <p>已完成的子任务数量</p>
      */
     function __construct()
     {
@@ -84,6 +100,14 @@ class TaskInfo extends AbstractModel
 
         if (array_key_exists("Progress",$param) and $param["Progress"] !== null) {
             $this->Progress = $param["Progress"];
+        }
+
+        if (array_key_exists("SubTaskTotal",$param) and $param["SubTaskTotal"] !== null) {
+            $this->SubTaskTotal = $param["SubTaskTotal"];
+        }
+
+        if (array_key_exists("SubTaskFinished",$param) and $param["SubTaskFinished"] !== null) {
+            $this->SubTaskFinished = $param["SubTaskFinished"];
         }
     }
 }

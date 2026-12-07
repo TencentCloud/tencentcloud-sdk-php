@@ -20,54 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * UpdateRotationStatus请求参数结构体
  *
- * @method string getSecretName() 获取云产品凭据名称。
- * @method void setSecretName(string $SecretName) 设置云产品凭据名称。
- * @method boolean getEnableRotation() 获取是否开启轮转。
-true -- 开启轮转；
-false -- 禁止轮转。
- * @method void setEnableRotation(boolean $EnableRotation) 设置是否开启轮转。
-true -- 开启轮转；
-false -- 禁止轮转。
- * @method integer getFrequency() 获取轮转周期，以天为单位，最小为30天，最大为365天。
- * @method void setFrequency(integer $Frequency) 设置轮转周期，以天为单位，最小为30天，最大为365天。
- * @method string getRotationBeginTime() 获取用户设置的期望开始轮转时间，格式为：2006-01-02 15:04:05。
-当EnableRotation为true时，如果不填RotationBeginTime，则默认填充为当前时间。
- * @method void setRotationBeginTime(string $RotationBeginTime) 设置用户设置的期望开始轮转时间，格式为：2006-01-02 15:04:05。
-当EnableRotation为true时，如果不填RotationBeginTime，则默认填充为当前时间。
+ * @method string getSecretName() 获取<p>云产品凭据名称。</p>
+ * @method void setSecretName(string $SecretName) 设置<p>云产品凭据名称。</p>
+ * @method boolean getEnableRotation() 获取<p>是否开启轮转。<br>true -- 开启轮转；<br>false -- 禁止轮转。</p>
+ * @method void setEnableRotation(boolean $EnableRotation) 设置<p>是否开启轮转。<br>true -- 开启轮转；<br>false -- 禁止轮转。</p>
+ * @method integer getFrequency() 获取<p>轮转周期，以天为单位。开启轮转时需传入符合该凭据类型要求的周期。</p>
+ * @method void setFrequency(integer $Frequency) 设置<p>轮转周期，以天为单位。开启轮转时需传入符合该凭据类型要求的周期。</p>
+ * @method string getRotationBeginTime() 获取<p>用户设置的期望开始轮转时间。开启轮转时，不填则使用当前时间。</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p><p>入参限制：传入时须晚于当前时间。</p>
+ * @method void setRotationBeginTime(string $RotationBeginTime) 设置<p>用户设置的期望开始轮转时间。开启轮转时，不填则使用当前时间。</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p><p>入参限制：传入时须晚于当前时间。</p>
+ * @method string getOwnerUin() 获取<p>凭据所属腾讯云主账号 UIN。</p><p>参数格式：十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，操作当前账号的凭据；操作其他账号的凭据时，需满足相应的账号关系、角色和权限要求。</p>
+ * @method void setOwnerUin(string $OwnerUin) 设置<p>凭据所属腾讯云主账号 UIN。</p><p>参数格式：十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，操作当前账号的凭据；操作其他账号的凭据时，需满足相应的账号关系、角色和权限要求。</p>
  */
 class UpdateRotationStatusRequest extends AbstractModel
 {
     /**
-     * @var string 云产品凭据名称。
+     * @var string <p>云产品凭据名称。</p>
      */
     public $SecretName;
 
     /**
-     * @var boolean 是否开启轮转。
-true -- 开启轮转；
-false -- 禁止轮转。
+     * @var boolean <p>是否开启轮转。<br>true -- 开启轮转；<br>false -- 禁止轮转。</p>
      */
     public $EnableRotation;
 
     /**
-     * @var integer 轮转周期，以天为单位，最小为30天，最大为365天。
+     * @var integer <p>轮转周期，以天为单位。开启轮转时需传入符合该凭据类型要求的周期。</p>
      */
     public $Frequency;
 
     /**
-     * @var string 用户设置的期望开始轮转时间，格式为：2006-01-02 15:04:05。
-当EnableRotation为true时，如果不填RotationBeginTime，则默认填充为当前时间。
+     * @var string <p>用户设置的期望开始轮转时间。开启轮转时，不填则使用当前时间。</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p><p>入参限制：传入时须晚于当前时间。</p>
      */
     public $RotationBeginTime;
 
     /**
-     * @param string $SecretName 云产品凭据名称。
-     * @param boolean $EnableRotation 是否开启轮转。
-true -- 开启轮转；
-false -- 禁止轮转。
-     * @param integer $Frequency 轮转周期，以天为单位，最小为30天，最大为365天。
-     * @param string $RotationBeginTime 用户设置的期望开始轮转时间，格式为：2006-01-02 15:04:05。
-当EnableRotation为true时，如果不填RotationBeginTime，则默认填充为当前时间。
+     * @var string <p>凭据所属腾讯云主账号 UIN。</p><p>参数格式：十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，操作当前账号的凭据；操作其他账号的凭据时，需满足相应的账号关系、角色和权限要求。</p>
+     */
+    public $OwnerUin;
+
+    /**
+     * @param string $SecretName <p>云产品凭据名称。</p>
+     * @param boolean $EnableRotation <p>是否开启轮转。<br>true -- 开启轮转；<br>false -- 禁止轮转。</p>
+     * @param integer $Frequency <p>轮转周期，以天为单位。开启轮转时需传入符合该凭据类型要求的周期。</p>
+     * @param string $RotationBeginTime <p>用户设置的期望开始轮转时间。开启轮转时，不填则使用当前时间。</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p><p>入参限制：传入时须晚于当前时间。</p>
+     * @param string $OwnerUin <p>凭据所属腾讯云主账号 UIN。</p><p>参数格式：十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，操作当前账号的凭据；操作其他账号的凭据时，需满足相应的账号关系、角色和权限要求。</p>
      */
     function __construct()
     {
@@ -96,6 +92,10 @@ false -- 禁止轮转。
 
         if (array_key_exists("RotationBeginTime",$param) and $param["RotationBeginTime"] !== null) {
             $this->RotationBeginTime = $param["RotationBeginTime"];
+        }
+
+        if (array_key_exists("OwnerUin",$param) and $param["OwnerUin"] !== null) {
+            $this->OwnerUin = $param["OwnerUin"];
         }
     }
 }

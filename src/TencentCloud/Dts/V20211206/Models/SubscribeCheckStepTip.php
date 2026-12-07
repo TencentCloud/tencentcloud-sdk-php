@@ -20,26 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 订阅校验任务的提示信息
  *
- * @method string getMessage() 获取错误或告警的详细信息
- * @method void setMessage(string $Message) 设置错误或告警的详细信息
- * @method string getHelpDoc() 获取帮助文档
- * @method void setHelpDoc(string $HelpDoc) 设置帮助文档
+ * @method string getCode() 获取<p>错误码</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setCode(string $Code) 设置<p>错误码</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getMessage() 获取<p>错误或告警的详细信息</p>
+ * @method void setMessage(string $Message) 设置<p>错误或告警的详细信息</p>
+ * @method string getSolution() 获取<p>解决方式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setSolution(string $Solution) 设置<p>解决方式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getHelpDoc() 获取<p>帮助文档</p>
+ * @method void setHelpDoc(string $HelpDoc) 设置<p>帮助文档</p>
  */
 class SubscribeCheckStepTip extends AbstractModel
 {
     /**
-     * @var string 错误或告警的详细信息
+     * @var string <p>错误码</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $Code;
+
+    /**
+     * @var string <p>错误或告警的详细信息</p>
      */
     public $Message;
 
     /**
-     * @var string 帮助文档
+     * @var string <p>解决方式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $Solution;
+
+    /**
+     * @var string <p>帮助文档</p>
      */
     public $HelpDoc;
 
     /**
-     * @param string $Message 错误或告警的详细信息
-     * @param string $HelpDoc 帮助文档
+     * @param string $Code <p>错误码</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $Message <p>错误或告警的详细信息</p>
+     * @param string $Solution <p>解决方式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $HelpDoc <p>帮助文档</p>
      */
     function __construct()
     {
@@ -54,8 +78,16 @@ class SubscribeCheckStepTip extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("Code",$param) and $param["Code"] !== null) {
+            $this->Code = $param["Code"];
+        }
+
         if (array_key_exists("Message",$param) and $param["Message"] !== null) {
             $this->Message = $param["Message"];
+        }
+
+        if (array_key_exists("Solution",$param) and $param["Solution"] !== null) {
+            $this->Solution = $param["Solution"];
         }
 
         if (array_key_exists("HelpDoc",$param) and $param["HelpDoc"] !== null) {

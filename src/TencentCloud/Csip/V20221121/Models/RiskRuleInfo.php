@@ -20,82 +20,82 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 风险规则
  *
- * @method string getRuleID() 获取风险检查项ID
- * @method void setRuleID(string $RuleID) 设置风险检查项ID
- * @method string getProvider() 获取云厂商名称
- * @method void setProvider(string $Provider) 设置云厂商名称
- * @method string getInstanceType() 获取实例类型
- * @method void setInstanceType(string $InstanceType) 设置实例类型
- * @method string getRiskTitle() 获取风险名称
- * @method void setRiskTitle(string $RiskTitle) 设置风险名称
- * @method string getCheckType() 获取检查类型
- * @method void setCheckType(string $CheckType) 设置检查类型
- * @method string getRiskLevel() 获取风险等级
- * @method void setRiskLevel(string $RiskLevel) 设置风险等级
- * @method string getRiskInfluence() 获取风险危害
- * @method void setRiskInfluence(string $RiskInfluence) 设置风险危害
- * @method string getRiskFixAdvance() 获取风险修复指引报告链接
- * @method void setRiskFixAdvance(string $RiskFixAdvance) 设置风险修复指引报告链接
- * @method string getDispositionType() 获取边界管控
- * @method void setDispositionType(string $DispositionType) 设置边界管控
+ * @method string getRuleID() 获取<p>风险检查项ID</p>
+ * @method void setRuleID(string $RuleID) 设置<p>风险检查项ID</p>
+ * @method string getProvider() 获取<p>云厂商名称</p>
+ * @method void setProvider(string $Provider) 设置<p>云厂商名称</p>
+ * @method string getInstanceType() 获取<p>实例类型</p>
+ * @method void setInstanceType(string $InstanceType) 设置<p>实例类型</p>
+ * @method string getRiskTitle() 获取<p>风险名称</p>
+ * @method void setRiskTitle(string $RiskTitle) 设置<p>风险名称</p>
+ * @method string getCheckType() 获取<p>检查类型</p><p>枚举值：</p><ul><li>network_security： 网络安全</li><li>data_security： 数据安全</li><li>account_security： 账号安全</li><li>basic_security： 基础安全</li><li>security_audit： 安全审计</li><li>config_security： 配置安全</li><li>auth_control： 鉴权管控</li><li>permission_control： 权限管控</li></ul>
+ * @method void setCheckType(string $CheckType) 设置<p>检查类型</p><p>枚举值：</p><ul><li>network_security： 网络安全</li><li>data_security： 数据安全</li><li>account_security： 账号安全</li><li>basic_security： 基础安全</li><li>security_audit： 安全审计</li><li>config_security： 配置安全</li><li>auth_control： 鉴权管控</li><li>permission_control： 权限管控</li></ul>
+ * @method string getRiskLevel() 获取<p>风险等级</p><p>枚举值：</p><ul><li>critical： 严重</li><li>high： 高</li><li>medium： 中</li><li>low： 低</li></ul>
+ * @method void setRiskLevel(string $RiskLevel) 设置<p>风险等级</p><p>枚举值：</p><ul><li>critical： 严重</li><li>high： 高</li><li>medium： 中</li><li>low： 低</li></ul>
+ * @method string getRiskInfluence() 获取<p>风险危害</p>
+ * @method void setRiskInfluence(string $RiskInfluence) 设置<p>风险危害</p>
+ * @method string getRiskFixAdvance() 获取<p>风险修复指引报告链接</p>
+ * @method void setRiskFixAdvance(string $RiskFixAdvance) 设置<p>风险修复指引报告链接</p>
+ * @method string getDispositionType() 获取<p>边界管控</p><p>枚举值：</p><ul><li>emergency： 紧急风险治理</li><li>expose： 边界管控</li><li>asset_weakness： 云资产加固</li><li>safety_protection： 安全防护提升</li><li>optimize： 深度优化</li></ul>
+ * @method void setDispositionType(string $DispositionType) 设置<p>边界管控</p><p>枚举值：</p><ul><li>emergency： 紧急风险治理</li><li>expose： 边界管控</li><li>asset_weakness： 云资产加固</li><li>safety_protection： 安全防护提升</li><li>optimize： 深度优化</li></ul>
  */
 class RiskRuleInfo extends AbstractModel
 {
     /**
-     * @var string 风险检查项ID
+     * @var string <p>风险检查项ID</p>
      */
     public $RuleID;
 
     /**
-     * @var string 云厂商名称
+     * @var string <p>云厂商名称</p>
      */
     public $Provider;
 
     /**
-     * @var string 实例类型
+     * @var string <p>实例类型</p>
      */
     public $InstanceType;
 
     /**
-     * @var string 风险名称
+     * @var string <p>风险名称</p>
      */
     public $RiskTitle;
 
     /**
-     * @var string 检查类型
+     * @var string <p>检查类型</p><p>枚举值：</p><ul><li>network_security： 网络安全</li><li>data_security： 数据安全</li><li>account_security： 账号安全</li><li>basic_security： 基础安全</li><li>security_audit： 安全审计</li><li>config_security： 配置安全</li><li>auth_control： 鉴权管控</li><li>permission_control： 权限管控</li></ul>
      */
     public $CheckType;
 
     /**
-     * @var string 风险等级
+     * @var string <p>风险等级</p><p>枚举值：</p><ul><li>critical： 严重</li><li>high： 高</li><li>medium： 中</li><li>low： 低</li></ul>
      */
     public $RiskLevel;
 
     /**
-     * @var string 风险危害
+     * @var string <p>风险危害</p>
      */
     public $RiskInfluence;
 
     /**
-     * @var string 风险修复指引报告链接
+     * @var string <p>风险修复指引报告链接</p>
      */
     public $RiskFixAdvance;
 
     /**
-     * @var string 边界管控
+     * @var string <p>边界管控</p><p>枚举值：</p><ul><li>emergency： 紧急风险治理</li><li>expose： 边界管控</li><li>asset_weakness： 云资产加固</li><li>safety_protection： 安全防护提升</li><li>optimize： 深度优化</li></ul>
      */
     public $DispositionType;
 
     /**
-     * @param string $RuleID 风险检查项ID
-     * @param string $Provider 云厂商名称
-     * @param string $InstanceType 实例类型
-     * @param string $RiskTitle 风险名称
-     * @param string $CheckType 检查类型
-     * @param string $RiskLevel 风险等级
-     * @param string $RiskInfluence 风险危害
-     * @param string $RiskFixAdvance 风险修复指引报告链接
-     * @param string $DispositionType 边界管控
+     * @param string $RuleID <p>风险检查项ID</p>
+     * @param string $Provider <p>云厂商名称</p>
+     * @param string $InstanceType <p>实例类型</p>
+     * @param string $RiskTitle <p>风险名称</p>
+     * @param string $CheckType <p>检查类型</p><p>枚举值：</p><ul><li>network_security： 网络安全</li><li>data_security： 数据安全</li><li>account_security： 账号安全</li><li>basic_security： 基础安全</li><li>security_audit： 安全审计</li><li>config_security： 配置安全</li><li>auth_control： 鉴权管控</li><li>permission_control： 权限管控</li></ul>
+     * @param string $RiskLevel <p>风险等级</p><p>枚举值：</p><ul><li>critical： 严重</li><li>high： 高</li><li>medium： 中</li><li>low： 低</li></ul>
+     * @param string $RiskInfluence <p>风险危害</p>
+     * @param string $RiskFixAdvance <p>风险修复指引报告链接</p>
+     * @param string $DispositionType <p>边界管控</p><p>枚举值：</p><ul><li>emergency： 紧急风险治理</li><li>expose： 边界管控</li><li>asset_weakness： 云资产加固</li><li>safety_protection： 安全防护提升</li><li>optimize： 深度优化</li></ul>
      */
     function __construct()
     {

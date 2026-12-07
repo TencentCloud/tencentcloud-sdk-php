@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCreateAppID(integer $CreateAppID) 设置<p>周期任务创建者appid</p>
  * @method string getPlanContent() 获取<p>周期计划</p>
  * @method void setPlanContent(string $PlanContent) 设置<p>周期计划</p>
- * @method integer getCronStatus() 获取<p>周期扫描开启状态</p>
- * @method void setCronStatus(integer $CronStatus) 设置<p>周期扫描开启状态</p>
+ * @method integer getCronStatus() 获取<p>周期扫描开启状态</p><p>枚举值：</p><ul><li>0： 未开启</li><li>1： 已开启</li><li>2： 已关闭</li></ul>
+ * @method void setCronStatus(integer $CronStatus) 设置<p>周期扫描开启状态</p><p>枚举值：</p><ul><li>0： 未开启</li><li>1： 已开启</li><li>2： 已关闭</li></ul>
  * @method boolean getAddRuleEnableStatus() 获取<p>新增规则是否自动加入扫描</p>
  * @method void setAddRuleEnableStatus(boolean $AddRuleEnableStatus) 设置<p>新增规则是否自动加入扫描</p>
  * @method string getScanPlanTimezone() 获取<p>时区</p>
@@ -46,7 +46,7 @@ class RiskCronConfig extends AbstractModel
     public $PlanContent;
 
     /**
-     * @var integer <p>周期扫描开启状态</p>
+     * @var integer <p>周期扫描开启状态</p><p>枚举值：</p><ul><li>0： 未开启</li><li>1： 已开启</li><li>2： 已关闭</li></ul>
      */
     public $CronStatus;
 
@@ -68,7 +68,7 @@ class RiskCronConfig extends AbstractModel
     /**
      * @param integer $CreateAppID <p>周期任务创建者appid</p>
      * @param string $PlanContent <p>周期计划</p>
-     * @param integer $CronStatus <p>周期扫描开启状态</p>
+     * @param integer $CronStatus <p>周期扫描开启状态</p><p>枚举值：</p><ul><li>0： 未开启</li><li>1： 已开启</li><li>2： 已关闭</li></ul>
      * @param boolean $AddRuleEnableStatus <p>新增规则是否自动加入扫描</p>
      * @param string $ScanPlanTimezone <p>时区</p>
      * @param boolean $IncrementAssetScanRisk <p>增量资产开启风险扫描</p>

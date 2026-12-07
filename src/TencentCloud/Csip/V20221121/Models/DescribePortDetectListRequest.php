@@ -20,19 +20,19 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribePortDetectList请求参数结构体
  *
- * @method integer getExposureID() 获取边界分析ID
- * @method void setExposureID(integer $ExposureID) 设置边界分析ID
+ * @method integer getExposureID() 获取<p>边界分析ID</p>
+ * @method void setExposureID(integer $ExposureID) 设置<p>边界分析ID</p>
  * @method array getMemberId() 获取<p>集团账号的成员id</p>
  * @method void setMemberId(array $MemberId) 设置<p>集团账号的成员id</p>
- * @method integer getLimit() 获取分页大小
- * @method void setLimit(integer $Limit) 设置分页大小
- * @method integer getOffset() 获取偏移量
- * @method void setOffset(integer $Offset) 设置偏移量
+ * @method integer getLimit() 获取<p>分页大小</p>
+ * @method void setLimit(integer $Limit) 设置<p>分页大小</p>
+ * @method integer getOffset() 获取<p>偏移量</p>
+ * @method void setOffset(integer $Offset) 设置<p>偏移量</p>
  */
 class DescribePortDetectListRequest extends AbstractModel
 {
     /**
-     * @var integer 边界分析ID
+     * @var integer <p>边界分析ID</p>
      */
     public $ExposureID;
 
@@ -42,20 +42,20 @@ class DescribePortDetectListRequest extends AbstractModel
     public $MemberId;
 
     /**
-     * @var integer 分页大小
+     * @var integer <p>分页大小</p>
      */
     public $Limit;
 
     /**
-     * @var integer 偏移量
+     * @var integer <p>偏移量</p>
      */
     public $Offset;
 
     /**
-     * @param integer $ExposureID 边界分析ID
+     * @param integer $ExposureID <p>边界分析ID</p>
      * @param array $MemberId <p>集团账号的成员id</p>
-     * @param integer $Limit 分页大小
-     * @param integer $Offset 偏移量
+     * @param integer $Limit <p>分页大小</p>
+     * @param integer $Offset <p>偏移量</p>
      */
     function __construct()
     {

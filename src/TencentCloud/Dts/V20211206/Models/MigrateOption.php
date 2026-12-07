@@ -42,6 +42,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRateLimit(RateLimit $RateLimit) 设置<p>迁移配置阶段限速相关参数</p>
  * @method SkipDdlOnError getSkipDdlOnError() 获取<p>跳过报错的DDL策略</p>
  * @method void setSkipDdlOnError(SkipDdlOnError $SkipDdlOnError) 设置<p>跳过报错的DDL策略</p>
+ * @method array getAccountList() 获取<p>账号列表</p>
+ * @method void setAccountList(array $AccountList) 设置<p>账号列表</p>
  */
 class MigrateOption extends AbstractModel
 {
@@ -97,6 +99,11 @@ class MigrateOption extends AbstractModel
     public $SkipDdlOnError;
 
     /**
+     * @var array <p>账号列表</p>
+     */
+    public $AccountList;
+
+    /**
      * @param DatabaseTableObject $DatabaseTable <p>迁移对象选项，需要告知迁移服务迁移哪些库表对象</p>
      * @param string $MigrateType <p>迁移类型，full(全量迁移)，structure(结构迁移)，fullAndIncrement(全量加增量迁移)， 默认为fullAndIncrement;注意redis,keewidb产品只支持fullAndIncrement类型。</p>
      * @param ConsistencyOption $Consistency <p>数据一致性校验选项， 默认为不开启一致性校验</p>
@@ -108,6 +115,7 @@ class MigrateOption extends AbstractModel
      * @param string $MigrateWay <p>pgsql迁移分类：logical(逻辑迁移)、physical(物理迁移)</p>
      * @param RateLimit $RateLimit <p>迁移配置阶段限速相关参数</p>
      * @param SkipDdlOnError $SkipDdlOnError <p>跳过报错的DDL策略</p>
+     * @param array $AccountList <p>账号列表</p>
      */
     function __construct()
     {
@@ -169,6 +177,15 @@ class MigrateOption extends AbstractModel
         if (array_key_exists("SkipDdlOnError",$param) and $param["SkipDdlOnError"] !== null) {
             $this->SkipDdlOnError = new SkipDdlOnError();
             $this->SkipDdlOnError->deserialize($param["SkipDdlOnError"]);
+        }
+
+        if (array_key_exists("AccountList",$param) and $param["AccountList"] !== null) {
+            $this->AccountList = [];
+            foreach ($param["AccountList"] as $key => $value){
+                $obj = new AccountOption();
+                $obj->deserialize($value);
+                array_push($this->AccountList, $obj);
+            }
         }
     }
 }

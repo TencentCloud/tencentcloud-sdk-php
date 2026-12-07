@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeAssetSyncTaskStatus返回参数结构体
  *
- * @method string getTaskStatus() 获取资产同步任务状态
- * @method void setTaskStatus(string $TaskStatus) 设置资产同步任务状态
+ * @method string getTaskStatus() 获取<p>资产同步任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务进行中</li></ul>
+ * @method void setTaskStatus(string $TaskStatus) 设置<p>资产同步任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务进行中</li></ul>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeAssetSyncTaskStatusResponse extends AbstractModel
 {
     /**
-     * @var string 资产同步任务状态
+     * @var string <p>资产同步任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务进行中</li></ul>
      */
     public $TaskStatus;
 
@@ -38,7 +38,7 @@ class DescribeAssetSyncTaskStatusResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $TaskStatus 资产同步任务状态
+     * @param string $TaskStatus <p>资产同步任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务进行中</li></ul>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

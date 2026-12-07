@@ -110,6 +110,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAutoArchive(string $AutoArchive) 设置<p>是否自动归档</p><p>枚举值：</p><ul><li>yes： 是</li><li>no： 否</li></ul><p>默认值：no</p><p>仅当前集群主实例为SERVERLESS时，该参数生效</p>
  * @method integer getAutoArchiveDelayHours() 获取<p>暂停后的归档处理时间</p><p>单位：时</p><p>默认值：12</p><p>仅当前集群主实例为SERVERLESS时，该参数生效</p>
  * @method void setAutoArchiveDelayHours(integer $AutoArchiveDelayHours) 设置<p>暂停后的归档处理时间</p><p>单位：时</p><p>默认值：12</p><p>仅当前集群主实例为SERVERLESS时，该参数生效</p>
+ * @method string getStorageVersion() 获取<p>存储架构类型。 </p><p>枚举值：</p><ul><li>1.0： 1.0版本，默认值</li><li>2.0： 2.0版本</li></ul>
+ * @method void setStorageVersion(string $StorageVersion) 设置<p>存储架构类型。 </p><p>枚举值：</p><ul><li>1.0： 1.0版本，默认值</li><li>2.0： 2.0版本</li></ul>
  * @method string getClusterLevel() 获取<p>集群级别，可空。例如 P0, P1。（可忽略该字段）</p>
  * @method void setClusterLevel(string $ClusterLevel) 设置<p>集群级别，可空。例如 P0, P1。（可忽略该字段）</p>
  * @method string getCynosVersion() 获取<p>内核小版本号</p>
@@ -349,6 +351,11 @@ class CreateClustersRequest extends AbstractModel
     public $AutoArchiveDelayHours;
 
     /**
+     * @var string <p>存储架构类型。 </p><p>枚举值：</p><ul><li>1.0： 1.0版本，默认值</li><li>2.0： 2.0版本</li></ul>
+     */
+    public $StorageVersion;
+
+    /**
      * @var string <p>集群级别，可空。例如 P0, P1。（可忽略该字段）</p>
      */
     public $ClusterLevel;
@@ -419,6 +426,7 @@ class CreateClustersRequest extends AbstractModel
      * @param ProxyConfig $ProxyConfig <p>数据库代理配置</p>
      * @param string $AutoArchive <p>是否自动归档</p><p>枚举值：</p><ul><li>yes： 是</li><li>no： 否</li></ul><p>默认值：no</p><p>仅当前集群主实例为SERVERLESS时，该参数生效</p>
      * @param integer $AutoArchiveDelayHours <p>暂停后的归档处理时间</p><p>单位：时</p><p>默认值：12</p><p>仅当前集群主实例为SERVERLESS时，该参数生效</p>
+     * @param string $StorageVersion <p>存储架构类型。 </p><p>枚举值：</p><ul><li>1.0： 1.0版本，默认值</li><li>2.0： 2.0版本</li></ul>
      * @param string $ClusterLevel <p>集群级别，可空。例如 P0, P1。（可忽略该字段）</p>
      * @param string $CynosVersion <p>内核小版本号</p>
      * @param string $SyncWay <p>同步方式。可选值：async、semisync、sync。</p>
@@ -632,6 +640,10 @@ class CreateClustersRequest extends AbstractModel
 
         if (array_key_exists("AutoArchiveDelayHours",$param) and $param["AutoArchiveDelayHours"] !== null) {
             $this->AutoArchiveDelayHours = $param["AutoArchiveDelayHours"];
+        }
+
+        if (array_key_exists("StorageVersion",$param) and $param["StorageVersion"] !== null) {
+            $this->StorageVersion = $param["StorageVersion"];
         }
 
         if (array_key_exists("ClusterLevel",$param) and $param["ClusterLevel"] !== null) {

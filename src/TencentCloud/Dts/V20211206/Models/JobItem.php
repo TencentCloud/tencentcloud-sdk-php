@@ -58,6 +58,26 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAutoRetryTimeRangeMinutes(integer $AutoRetryTimeRangeMinutes) 设置<p>自动重试时间段信息</p>
  * @method string getDumperResumeCtrl() 获取<p>全量导出可重入标识：enum::&quot;yes&quot;/&quot;no&quot;。yes表示当前任务可重入、no表示当前任务处于全量导出且不可重入阶段；如果在该值为no时重启任务导出流程不支持断点续传</p>
  * @method void setDumperResumeCtrl(string $DumperResumeCtrl) 设置<p>全量导出可重入标识：enum::&quot;yes&quot;/&quot;no&quot;。yes表示当前任务可重入、no表示当前任务处于全量导出且不可重入阶段；如果在该值为no时重启任务导出流程不支持断点续传</p>
+ * @method integer getSrcShardCount() 获取<p>源端实例的实际分片数，仅源端为TDSQL MySQL版且分片数大于1时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setSrcShardCount(integer $SrcShardCount) 设置<p>源端实例的实际分片数，仅源端为TDSQL MySQL版且分片数大于1时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method integer getBilledShardCount() 获取<p>当前生效的计费分片数，返回条件同SrcShardCount</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setBilledShardCount(integer $BilledShardCount) 设置<p>当前生效的计费分片数，返回条件同SrcShardCount</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getPurchaseMode() 获取<p>购买模式，仅待支付任务有意义。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setPurchaseMode(string $PurchaseMode) 设置<p>购买模式，仅待支付任务有意义。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getPendingPaymentExpireTime() 获取<p>待支付任务的自动释放时间，仅待支付任务返回。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setPendingPaymentExpireTime(string $PendingPaymentExpireTime) 设置<p>待支付任务的自动释放时间，仅待支付任务返回。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method boolean getHasUnpaidOrder() 获取<p>是否存在有效期内的未支付订单</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setHasUnpaidOrder(boolean $HasUnpaidOrder) 设置<p>是否存在有效期内的未支付订单</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class JobItem extends AbstractModel
 {
@@ -157,6 +177,36 @@ class JobItem extends AbstractModel
     public $DumperResumeCtrl;
 
     /**
+     * @var integer <p>源端实例的实际分片数，仅源端为TDSQL MySQL版且分片数大于1时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $SrcShardCount;
+
+    /**
+     * @var integer <p>当前生效的计费分片数，返回条件同SrcShardCount</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $BilledShardCount;
+
+    /**
+     * @var string <p>购买模式，仅待支付任务有意义。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $PurchaseMode;
+
+    /**
+     * @var string <p>待支付任务的自动释放时间，仅待支付任务返回。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $PendingPaymentExpireTime;
+
+    /**
+     * @var boolean <p>是否存在有效期内的未支付订单</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $HasUnpaidOrder;
+
+    /**
      * @param string $JobId <p>数据迁移任务ID</p>
      * @param string $JobName <p>数据迁移任务名称</p>
      * @param string $CreateTime <p>任务创建(提交)时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
@@ -176,6 +226,16 @@ class JobItem extends AbstractModel
      * @param array $Tags <p>标签信息</p>
      * @param integer $AutoRetryTimeRangeMinutes <p>自动重试时间段信息</p>
      * @param string $DumperResumeCtrl <p>全量导出可重入标识：enum::&quot;yes&quot;/&quot;no&quot;。yes表示当前任务可重入、no表示当前任务处于全量导出且不可重入阶段；如果在该值为no时重启任务导出流程不支持断点续传</p>
+     * @param integer $SrcShardCount <p>源端实例的实际分片数，仅源端为TDSQL MySQL版且分片数大于1时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $BilledShardCount <p>当前生效的计费分片数，返回条件同SrcShardCount</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $PurchaseMode <p>购买模式，仅待支付任务有意义。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $PendingPaymentExpireTime <p>待支付任务的自动释放时间，仅待支付任务返回。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param boolean $HasUnpaidOrder <p>是否存在有效期内的未支付订单</p>
+注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
     {
@@ -275,6 +335,26 @@ class JobItem extends AbstractModel
 
         if (array_key_exists("DumperResumeCtrl",$param) and $param["DumperResumeCtrl"] !== null) {
             $this->DumperResumeCtrl = $param["DumperResumeCtrl"];
+        }
+
+        if (array_key_exists("SrcShardCount",$param) and $param["SrcShardCount"] !== null) {
+            $this->SrcShardCount = $param["SrcShardCount"];
+        }
+
+        if (array_key_exists("BilledShardCount",$param) and $param["BilledShardCount"] !== null) {
+            $this->BilledShardCount = $param["BilledShardCount"];
+        }
+
+        if (array_key_exists("PurchaseMode",$param) and $param["PurchaseMode"] !== null) {
+            $this->PurchaseMode = $param["PurchaseMode"];
+        }
+
+        if (array_key_exists("PendingPaymentExpireTime",$param) and $param["PendingPaymentExpireTime"] !== null) {
+            $this->PendingPaymentExpireTime = $param["PendingPaymentExpireTime"];
+        }
+
+        if (array_key_exists("HasUnpaidOrder",$param) and $param["HasUnpaidOrder"] !== null) {
+            $this->HasUnpaidOrder = $param["HasUnpaidOrder"];
         }
     }
 }

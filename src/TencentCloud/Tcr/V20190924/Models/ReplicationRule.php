@@ -20,50 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 同步规则
  *
- * @method string getName() 获取同步规则名称
- * @method void setName(string $Name) 设置同步规则名称
- * @method string getDestNamespace() 获取目标命名空间
- * @method void setDestNamespace(string $DestNamespace) 设置目标命名空间
- * @method boolean getOverride() 获取是否覆盖
- * @method void setOverride(boolean $Override) 设置是否覆盖
- * @method array getFilters() 获取同步过滤条件
- * @method void setFilters(array $Filters) 设置同步过滤条件
- * @method boolean getDeletion() 获取是否同步删除事件
- * @method void setDeletion(boolean $Deletion) 设置是否同步删除事件
+ * @method string getName() 获取<p>同步规则名称</p>
+ * @method void setName(string $Name) 设置<p>同步规则名称</p>
+ * @method string getDestNamespace() 获取<p>目标命名空间</p>
+ * @method void setDestNamespace(string $DestNamespace) 设置<p>目标命名空间</p>
+ * @method boolean getOverride() 获取<p>是否覆盖</p>
+ * @method void setOverride(boolean $Override) 设置<p>是否覆盖</p>
+ * @method array getFilters() 获取<p>同步过滤条件</p>
+ * @method void setFilters(array $Filters) 设置<p>同步过滤条件</p>
+ * @method boolean getDeletion() 获取<p>是否同步删除事件</p>
+ * @method void setDeletion(boolean $Deletion) 设置<p>是否同步删除事件</p>
+ * @method boolean getEnabled() 获取<p>是否开启配置</p>
+ * @method void setEnabled(boolean $Enabled) 设置<p>是否开启配置</p>
  */
 class ReplicationRule extends AbstractModel
 {
     /**
-     * @var string 同步规则名称
+     * @var string <p>同步规则名称</p>
      */
     public $Name;
 
     /**
-     * @var string 目标命名空间
+     * @var string <p>目标命名空间</p>
      */
     public $DestNamespace;
 
     /**
-     * @var boolean 是否覆盖
+     * @var boolean <p>是否覆盖</p>
      */
     public $Override;
 
     /**
-     * @var array 同步过滤条件
+     * @var array <p>同步过滤条件</p>
      */
     public $Filters;
 
     /**
-     * @var boolean 是否同步删除事件
+     * @var boolean <p>是否同步删除事件</p>
      */
     public $Deletion;
 
     /**
-     * @param string $Name 同步规则名称
-     * @param string $DestNamespace 目标命名空间
-     * @param boolean $Override 是否覆盖
-     * @param array $Filters 同步过滤条件
-     * @param boolean $Deletion 是否同步删除事件
+     * @var boolean <p>是否开启配置</p>
+     */
+    public $Enabled;
+
+    /**
+     * @param string $Name <p>同步规则名称</p>
+     * @param string $DestNamespace <p>目标命名空间</p>
+     * @param boolean $Override <p>是否覆盖</p>
+     * @param array $Filters <p>同步过滤条件</p>
+     * @param boolean $Deletion <p>是否同步删除事件</p>
+     * @param boolean $Enabled <p>是否开启配置</p>
      */
     function __construct()
     {
@@ -101,6 +109,10 @@ class ReplicationRule extends AbstractModel
 
         if (array_key_exists("Deletion",$param) and $param["Deletion"] !== null) {
             $this->Deletion = $param["Deletion"];
+        }
+
+        if (array_key_exists("Enabled",$param) and $param["Enabled"] !== null) {
+            $this->Enabled = $param["Enabled"];
         }
     }
 }

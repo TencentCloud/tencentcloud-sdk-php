@@ -20,100 +20,90 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeDomainAndRecordList请求参数结构体
  *
- * @method string getAllDomain() 获取搜索所有域名。AllDomain、GroupIdList、DomainList、DomainIdList 参数传任一个即可。优先级为：AllDomain > GroupIdList  > DomainList > DomainIdList。
- * @method void setAllDomain(string $AllDomain) 设置搜索所有域名。AllDomain、GroupIdList、DomainList、DomainIdList 参数传任一个即可。优先级为：AllDomain > GroupIdList  > DomainList > DomainIdList。
- * @method array getDomainList() 获取要搜索的域名列表。
- * @method void setDomainList(array $DomainList) 设置要搜索的域名列表。
- * @method array getDomainIdList() 获取要搜索的域名 ID 列表。
- * @method void setDomainIdList(array $DomainIdList) 设置要搜索的域名 ID 列表。
- * @method array getGroupIdList() 获取要搜索的域名分组 ID 列表。
- * @method void setGroupIdList(array $GroupIdList) 设置要搜索的域名分组 ID 列表。
- * @method string getRecordType() 获取记录类型筛选
- * @method void setRecordType(string $RecordType) 设置记录类型筛选
- * @method string getSubKeyword() 获取子域名筛选
- * @method void setSubKeyword(string $SubKeyword) 设置子域名筛选
- * @method string getValueKeyword() 获取记录值筛选
- * @method void setValueKeyword(string $ValueKeyword) 设置记录值筛选
- * @method string getArea() 获取线路筛选
- * @method void setArea(string $Area) 设置线路筛选
- * @method string getRemark() 获取备注筛选
- * @method void setRemark(string $Remark) 设置备注筛选
- * @method string getEnabled() 获取记录状态筛选
-1：正常
-0：暂停
-
- * @method void setEnabled(string $Enabled) 设置记录状态筛选
-1：正常
-0：暂停
+ * @method string getAllDomain() 获取<p>搜索所有域名。AllDomain、GroupIdList、DomainList、DomainIdList 参数传任一个即可。优先级为：AllDomain &gt; GroupIdList  &gt; DomainList &gt; DomainIdList。</p>
+ * @method void setAllDomain(string $AllDomain) 设置<p>搜索所有域名。AllDomain、GroupIdList、DomainList、DomainIdList 参数传任一个即可。优先级为：AllDomain &gt; GroupIdList  &gt; DomainList &gt; DomainIdList。</p>
+ * @method array getDomainList() 获取<p>要搜索的域名列表。</p>
+ * @method void setDomainList(array $DomainList) 设置<p>要搜索的域名列表。</p>
+ * @method array getDomainIdList() 获取<p>要搜索的域名 ID 列表。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/56173">DescribeDomain</a></p>
+ * @method void setDomainIdList(array $DomainIdList) 设置<p>要搜索的域名 ID 列表。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/56173">DescribeDomain</a></p>
+ * @method array getGroupIdList() 获取<p>要搜索的域名分组 ID 列表。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/80523">DescribeDomainGroupList</a></p>
+ * @method void setGroupIdList(array $GroupIdList) 设置<p>要搜索的域名分组 ID 列表。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/80523">DescribeDomainGroupList</a></p>
+ * @method string getRecordType() 获取<p>记录类型筛选</p>
+ * @method void setRecordType(string $RecordType) 设置<p>记录类型筛选</p>
+ * @method string getSubKeyword() 获取<p>子域名筛选</p>
+ * @method void setSubKeyword(string $SubKeyword) 设置<p>子域名筛选</p>
+ * @method string getValueKeyword() 获取<p>记录值筛选</p>
+ * @method void setValueKeyword(string $ValueKeyword) 设置<p>记录值筛选</p>
+ * @method string getArea() 获取<p>线路筛选</p>
+ * @method void setArea(string $Area) 设置<p>线路筛选</p>
+ * @method string getRemark() 获取<p>备注筛选</p>
+ * @method void setRemark(string $Remark) 设置<p>备注筛选</p>
+ * @method string getEnabled() 获取<p>记录状态筛选<br>1：正常<br>0：暂停</p>
+ * @method void setEnabled(string $Enabled) 设置<p>记录状态筛选<br>1：正常<br>0：暂停</p>
  */
 class DescribeDomainAndRecordListRequest extends AbstractModel
 {
     /**
-     * @var string 搜索所有域名。AllDomain、GroupIdList、DomainList、DomainIdList 参数传任一个即可。优先级为：AllDomain > GroupIdList  > DomainList > DomainIdList。
+     * @var string <p>搜索所有域名。AllDomain、GroupIdList、DomainList、DomainIdList 参数传任一个即可。优先级为：AllDomain &gt; GroupIdList  &gt; DomainList &gt; DomainIdList。</p>
      */
     public $AllDomain;
 
     /**
-     * @var array 要搜索的域名列表。
+     * @var array <p>要搜索的域名列表。</p>
      */
     public $DomainList;
 
     /**
-     * @var array 要搜索的域名 ID 列表。
+     * @var array <p>要搜索的域名 ID 列表。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/56173">DescribeDomain</a></p>
      */
     public $DomainIdList;
 
     /**
-     * @var array 要搜索的域名分组 ID 列表。
+     * @var array <p>要搜索的域名分组 ID 列表。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/80523">DescribeDomainGroupList</a></p>
      */
     public $GroupIdList;
 
     /**
-     * @var string 记录类型筛选
+     * @var string <p>记录类型筛选</p>
      */
     public $RecordType;
 
     /**
-     * @var string 子域名筛选
+     * @var string <p>子域名筛选</p>
      */
     public $SubKeyword;
 
     /**
-     * @var string 记录值筛选
+     * @var string <p>记录值筛选</p>
      */
     public $ValueKeyword;
 
     /**
-     * @var string 线路筛选
+     * @var string <p>线路筛选</p>
      */
     public $Area;
 
     /**
-     * @var string 备注筛选
+     * @var string <p>备注筛选</p>
      */
     public $Remark;
 
     /**
-     * @var string 记录状态筛选
-1：正常
-0：暂停
-
+     * @var string <p>记录状态筛选<br>1：正常<br>0：暂停</p>
      */
     public $Enabled;
 
     /**
-     * @param string $AllDomain 搜索所有域名。AllDomain、GroupIdList、DomainList、DomainIdList 参数传任一个即可。优先级为：AllDomain > GroupIdList  > DomainList > DomainIdList。
-     * @param array $DomainList 要搜索的域名列表。
-     * @param array $DomainIdList 要搜索的域名 ID 列表。
-     * @param array $GroupIdList 要搜索的域名分组 ID 列表。
-     * @param string $RecordType 记录类型筛选
-     * @param string $SubKeyword 子域名筛选
-     * @param string $ValueKeyword 记录值筛选
-     * @param string $Area 线路筛选
-     * @param string $Remark 备注筛选
-     * @param string $Enabled 记录状态筛选
-1：正常
-0：暂停
+     * @param string $AllDomain <p>搜索所有域名。AllDomain、GroupIdList、DomainList、DomainIdList 参数传任一个即可。优先级为：AllDomain &gt; GroupIdList  &gt; DomainList &gt; DomainIdList。</p>
+     * @param array $DomainList <p>要搜索的域名列表。</p>
+     * @param array $DomainIdList <p>要搜索的域名 ID 列表。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/56173">DescribeDomain</a></p>
+     * @param array $GroupIdList <p>要搜索的域名分组 ID 列表。</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/1427/80523">DescribeDomainGroupList</a></p>
+     * @param string $RecordType <p>记录类型筛选</p>
+     * @param string $SubKeyword <p>子域名筛选</p>
+     * @param string $ValueKeyword <p>记录值筛选</p>
+     * @param string $Area <p>线路筛选</p>
+     * @param string $Remark <p>备注筛选</p>
+     * @param string $Enabled <p>记录状态筛选<br>1：正常<br>0：暂停</p>
      */
     function __construct()
     {

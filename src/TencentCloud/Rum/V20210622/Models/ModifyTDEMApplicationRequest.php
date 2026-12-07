@@ -30,6 +30,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setExcludeIgnoredErrors(boolean $ExcludeIgnoredErrors) 设置<p>是否排除已忽略错误</p>
  * @method array getApmInstanceIds() 获取<p>APM 实例 ID 列表</p>
  * @method void setApmInstanceIds(array $ApmInstanceIds) 设置<p>APM 实例 ID 列表</p>
+ * @method array getApmBindings() 获取<p>apm实例绑定，传空数组则认为解绑</p>
+ * @method void setApmBindings(array $ApmBindings) 设置<p>apm实例绑定，传空数组则认为解绑</p>
  */
 class ModifyTDEMApplicationRequest extends AbstractModel
 {
@@ -59,11 +61,17 @@ class ModifyTDEMApplicationRequest extends AbstractModel
     public $ApmInstanceIds;
 
     /**
+     * @var array <p>apm实例绑定，传空数组则认为解绑</p>
+     */
+    public $ApmBindings;
+
+    /**
      * @param string $AppId <p>应用 ID（必填）</p>
      * @param string $Name <p>应用名称（可选）</p>
      * @param string $Desc <p>应用描述（可选）</p>
      * @param boolean $ExcludeIgnoredErrors <p>是否排除已忽略错误</p>
      * @param array $ApmInstanceIds <p>APM 实例 ID 列表</p>
+     * @param array $ApmBindings <p>apm实例绑定，传空数组则认为解绑</p>
      */
     function __construct()
     {
@@ -96,6 +104,15 @@ class ModifyTDEMApplicationRequest extends AbstractModel
 
         if (array_key_exists("ApmInstanceIds",$param) and $param["ApmInstanceIds"] !== null) {
             $this->ApmInstanceIds = $param["ApmInstanceIds"];
+        }
+
+        if (array_key_exists("ApmBindings",$param) and $param["ApmBindings"] !== null) {
+            $this->ApmBindings = [];
+            foreach ($param["ApmBindings"] as $key => $value){
+                $obj = new TDEMApmBinding();
+                $obj->deserialize($value);
+                array_push($this->ApmBindings, $obj);
+            }
         }
     }
 }

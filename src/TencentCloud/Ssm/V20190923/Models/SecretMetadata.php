@@ -66,6 +66,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCreateUinString(string $CreateUinString) 设置<p>创建者 UIN 字符串</p>
  * @method string getTargetUinString() 获取<p>所属者 UIN 字符串</p><p>用以兼容uint64,防止精度丢失</p>
  * @method void setTargetUinString(string $TargetUinString) 设置<p>所属者 UIN 字符串</p><p>用以兼容uint64,防止精度丢失</p>
+ * @method SecretAccount getOwner() 获取
+ * @method void setOwner(SecretAccount $Owner) 设置
  */
 class SecretMetadata extends AbstractModel
 {
@@ -185,6 +187,11 @@ class SecretMetadata extends AbstractModel
     public $TargetUinString;
 
     /**
+     * @var SecretAccount 
+     */
+    public $Owner;
+
+    /**
      * @param string $SecretName <p>凭据名称</p>
      * @param string $Description <p>凭据的描述信息</p>
      * @param string $KmsKeyId <p>用于加密凭据的KMS KeyId</p>
@@ -208,6 +215,7 @@ class SecretMetadata extends AbstractModel
      * @param boolean $EncryptSwitching <p>凭据密钥加密切换中</p>
      * @param string $CreateUinString <p>创建者 UIN 字符串</p>
      * @param string $TargetUinString <p>所属者 UIN 字符串</p><p>用以兼容uint64,防止精度丢失</p>
+     * @param SecretAccount $Owner 
      */
     function __construct()
     {
@@ -312,6 +320,11 @@ class SecretMetadata extends AbstractModel
 
         if (array_key_exists("TargetUinString",$param) and $param["TargetUinString"] !== null) {
             $this->TargetUinString = $param["TargetUinString"];
+        }
+
+        if (array_key_exists("Owner",$param) and $param["Owner"] !== null) {
+            $this->Owner = new SecretAccount();
+            $this->Owner->deserialize($param["Owner"]);
         }
     }
 }

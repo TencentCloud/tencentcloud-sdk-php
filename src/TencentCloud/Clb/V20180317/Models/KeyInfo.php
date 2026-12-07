@@ -44,14 +44,24 @@ use TencentCloud\Common\AbstractModel;
  * @method void setModifiedTime(string $ModifiedTime) 设置<p>修改时间</p>
  * @method RateLimitConfigForKey getRateLimitConfig() 获取<p>限速信息</p>
  * @method void setRateLimitConfig(RateLimitConfigForKey $RateLimitConfig) 设置<p>限速信息</p>
- * @method string getStatus() 获取<p>Key状态</p><p>枚举值：</p><ul><li>Active： 正常</li></ul>
- * @method void setStatus(string $Status) 设置<p>Key状态</p><p>枚举值：</p><ul><li>Active： 正常</li></ul>
+ * @method string getStatus() 获取<p>Key状态</p><p>枚举值：</p><ul><li>Active： 正常</li><li>Disabled： 禁用</li></ul>
+ * @method void setStatus(string $Status) 设置<p>Key状态</p><p>枚举值：</p><ul><li>Active： 正常</li><li>Disabled： 禁用</li></ul>
  * @method array getTags() 获取<p>标签</p>
  * @method void setTags(array $Tags) 设置<p>标签</p>
  * @method string getUserGroupId() 获取<p>所属的用户组ID</p>
  * @method void setUserGroupId(string $UserGroupId) 设置<p>所属的用户组ID</p>
  * @method string getUserGroupName() 获取<p>所属的用户组名称</p>
  * @method void setUserGroupName(string $UserGroupName) 设置<p>所属的用户组名称</p>
+ * @method array getCredentials() 获取<p>Key信息</p>
+ * @method void setCredentials(array $Credentials) 设置<p>Key信息</p>
+ * @method boolean getIsExternal() 获取<p>是否为导入的Key，导入的Key不支持轮换</p>
+ * @method void setIsExternal(boolean $IsExternal) 设置<p>是否为导入的Key，导入的Key不支持轮换</p>
+ * @method string getLastRotationTime() 获取<p>上次轮换时间</p>
+ * @method void setLastRotationTime(string $LastRotationTime) 设置<p>上次轮换时间</p>
+ * @method string getLastRotationResult() 获取<p>上次轮换结果</p>
+ * @method void setLastRotationResult(string $LastRotationResult) 设置<p>上次轮换结果</p>
+ * @method string getNextRotationTime() 获取<p>下次轮换时间</p>
+ * @method void setNextRotationTime(string $NextRotationTime) 设置<p>下次轮换时间</p>
  */
 class KeyInfo extends AbstractModel
 {
@@ -108,7 +118,7 @@ class KeyInfo extends AbstractModel
     public $RateLimitConfig;
 
     /**
-     * @var string <p>Key状态</p><p>枚举值：</p><ul><li>Active： 正常</li></ul>
+     * @var string <p>Key状态</p><p>枚举值：</p><ul><li>Active： 正常</li><li>Disabled： 禁用</li></ul>
      */
     public $Status;
 
@@ -128,6 +138,31 @@ class KeyInfo extends AbstractModel
     public $UserGroupName;
 
     /**
+     * @var array <p>Key信息</p>
+     */
+    public $Credentials;
+
+    /**
+     * @var boolean <p>是否为导入的Key，导入的Key不支持轮换</p>
+     */
+    public $IsExternal;
+
+    /**
+     * @var string <p>上次轮换时间</p>
+     */
+    public $LastRotationTime;
+
+    /**
+     * @var string <p>上次轮换结果</p>
+     */
+    public $LastRotationResult;
+
+    /**
+     * @var string <p>下次轮换时间</p>
+     */
+    public $NextRotationTime;
+
+    /**
      * @param boolean $Blocked <p>是否禁用Key</p>
      * @param string $BudgetId <p>Key关联的Budget ID。</p><p>未关联Budget时返回空字符串。</p>
 注意：此字段可能返回 null，表示取不到有效值。
@@ -140,10 +175,15 @@ class KeyInfo extends AbstractModel
      * @param string $KeyName <p>Key名称</p>
      * @param string $ModifiedTime <p>修改时间</p>
      * @param RateLimitConfigForKey $RateLimitConfig <p>限速信息</p>
-     * @param string $Status <p>Key状态</p><p>枚举值：</p><ul><li>Active： 正常</li></ul>
+     * @param string $Status <p>Key状态</p><p>枚举值：</p><ul><li>Active： 正常</li><li>Disabled： 禁用</li></ul>
      * @param array $Tags <p>标签</p>
      * @param string $UserGroupId <p>所属的用户组ID</p>
      * @param string $UserGroupName <p>所属的用户组名称</p>
+     * @param array $Credentials <p>Key信息</p>
+     * @param boolean $IsExternal <p>是否为导入的Key，导入的Key不支持轮换</p>
+     * @param string $LastRotationTime <p>上次轮换时间</p>
+     * @param string $LastRotationResult <p>上次轮换结果</p>
+     * @param string $NextRotationTime <p>下次轮换时间</p>
      */
     function __construct()
     {
@@ -223,6 +263,31 @@ class KeyInfo extends AbstractModel
 
         if (array_key_exists("UserGroupName",$param) and $param["UserGroupName"] !== null) {
             $this->UserGroupName = $param["UserGroupName"];
+        }
+
+        if (array_key_exists("Credentials",$param) and $param["Credentials"] !== null) {
+            $this->Credentials = [];
+            foreach ($param["Credentials"] as $key => $value){
+                $obj = new Credential();
+                $obj->deserialize($value);
+                array_push($this->Credentials, $obj);
+            }
+        }
+
+        if (array_key_exists("IsExternal",$param) and $param["IsExternal"] !== null) {
+            $this->IsExternal = $param["IsExternal"];
+        }
+
+        if (array_key_exists("LastRotationTime",$param) and $param["LastRotationTime"] !== null) {
+            $this->LastRotationTime = $param["LastRotationTime"];
+        }
+
+        if (array_key_exists("LastRotationResult",$param) and $param["LastRotationResult"] !== null) {
+            $this->LastRotationResult = $param["LastRotationResult"];
+        }
+
+        if (array_key_exists("NextRotationTime",$param) and $param["NextRotationTime"] !== null) {
+            $this->NextRotationTime = $param["NextRotationTime"];
         }
     }
 }

@@ -68,6 +68,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAlarmStatus(string $AlarmStatus) 设置<p>发送时的告警状态。控制台「告警状态」请使用 TriggerStatus。无数据、失效通知不返回该字段。</p><p>枚举值：</p><ul><li>ALARM： 未恢复</li><li>OK： 已恢复</li></ul>
  * @method string getNotifyType() 获取<p>通知类型，无数据、失效通知不返回该字段。</p><p>枚举值：</p><ul><li>Recovery： 恢复</li><li>FirstTrigger： 首次触发</li><li>ContinueTrigger： 持续触发</li></ul>
  * @method void setNotifyType(string $NotifyType) 设置<p>通知类型，无数据、失效通知不返回该字段。</p><p>枚举值：</p><ul><li>Recovery： 恢复</li><li>FirstTrigger： 首次触发</li><li>ContinueTrigger： 持续触发</li></ul>
+ * @method integer getPolicyExists() 获取<p>1=存在或无法判定，0=按策略库查不到</p>
+ * @method void setPolicyExists(integer $PolicyExists) 设置<p>1=存在或无法判定，0=按策略库查不到</p>
  */
 class AlarmNotifyHistory extends AbstractModel
 {
@@ -184,6 +186,11 @@ class AlarmNotifyHistory extends AbstractModel
     public $NotifyType;
 
     /**
+     * @var integer <p>1=存在或无法判定，0=按策略库查不到</p>
+     */
+    public $PolicyExists;
+
+    /**
      * @param string $NotifyId <p>通知的唯一ID</p>
      * @param string $PolicyId <p>告警策略ID</p>
      * @param string $SessionId <p>告警周期iD</p>
@@ -208,6 +215,7 @@ class AlarmNotifyHistory extends AbstractModel
      * @param string $AlarmName <p>发送时的告警内容，不含产品名前缀，按请求语言返回。用于列表「告警历史」的展示文案。</p>
      * @param string $AlarmStatus <p>发送时的告警状态。控制台「告警状态」请使用 TriggerStatus。无数据、失效通知不返回该字段。</p><p>枚举值：</p><ul><li>ALARM： 未恢复</li><li>OK： 已恢复</li></ul>
      * @param string $NotifyType <p>通知类型，无数据、失效通知不返回该字段。</p><p>枚举值：</p><ul><li>Recovery： 恢复</li><li>FirstTrigger： 首次触发</li><li>ContinueTrigger： 持续触发</li></ul>
+     * @param integer $PolicyExists <p>1=存在或无法判定，0=按策略库查不到</p>
      */
     function __construct()
     {
@@ -328,6 +336,10 @@ class AlarmNotifyHistory extends AbstractModel
 
         if (array_key_exists("NotifyType",$param) and $param["NotifyType"] !== null) {
             $this->NotifyType = $param["NotifyType"];
+        }
+
+        if (array_key_exists("PolicyExists",$param) and $param["PolicyExists"] !== null) {
+            $this->PolicyExists = $param["PolicyExists"];
         }
     }
 }

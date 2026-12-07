@@ -51,6 +51,7 @@ use TencentCloud\Dts\V20211206\Models as Models;
  * @method Models\DescribeCompareReportResponse DescribeCompareReport(Models\DescribeCompareReportRequest $req) 查询一致性校验任务详情
  * @method Models\DescribeCompareTasksResponse DescribeCompareTasks(Models\DescribeCompareTasksRequest $req) 查询一致性校验任务列表。
  * @method Models\DescribeConsumerGroupsResponse DescribeConsumerGroups(Models\DescribeConsumerGroupsRequest $req) 本接口(DescribeConsumerGroups)用于获取订阅实例配置的消费者组详情。
+ * @method Models\DescribeMigrateAccountListResponse DescribeMigrateAccountList(Models\DescribeMigrateAccountListRequest $req) 查询实例所有的账号以及权限
  * @method Models\DescribeMigrateDBInstancesResponse DescribeMigrateDBInstances(Models\DescribeMigrateDBInstancesRequest $req) 本接口用于查询支持迁移的云数据库实例
  * @method Models\DescribeMigrateGtidCompareReportResponse DescribeMigrateGtidCompareReport(Models\DescribeMigrateGtidCompareReportRequest $req) gtid校验
  * @method Models\DescribeMigrationCheckJobResponse DescribeMigrationCheckJob(Models\DescribeMigrationCheckJobRequest $req) 本接口用于创建校验后，获取校验的结果，能查询到当前校验的状态和进度。

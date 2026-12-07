@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CheckBashRuleParams请求参数结构体
  *
- * @method string getCheckField() 获取校验内容 Name或Rule ，两个都要校验时逗号分割
- * @method void setCheckField(string $CheckField) 设置校验内容 Name或Rule ，两个都要校验时逗号分割
- * @method integer getEventId() 获取在事件列表中新增白名时需要提交事件ID
- * @method void setEventId(integer $EventId) 设置在事件列表中新增白名时需要提交事件ID
- * @method string getName() 获取填入的规则名称
- * @method void setName(string $Name) 设置填入的规则名称
- * @method string getRule() 获取用户填入的正则表达式："正则表达式" 需与 "提交EventId对应的命令内容" 相匹配
- * @method void setRule(string $Rule) 设置用户填入的正则表达式："正则表达式" 需与 "提交EventId对应的命令内容" 相匹配
- * @method integer getId() 获取编辑时传的规则id
- * @method void setId(integer $Id) 设置编辑时传的规则id
+ * @method string getCheckField() 获取<p>校验内容 Name或Rule ，两个都要校验时逗号分割</p>
+ * @method void setCheckField(string $CheckField) 设置<p>校验内容 Name或Rule ，两个都要校验时逗号分割</p>
+ * @method integer getEventId() 获取<p>在事件列表中新增白名时需要提交事件ID</p>
+ * @method void setEventId(integer $EventId) 设置<p>在事件列表中新增白名时需要提交事件ID</p>
+ * @method string getName() 获取<p>填入的规则名称</p>
+ * @method void setName(string $Name) 设置<p>填入的规则名称</p>
+ * @method string getRule() 获取<p>用户填入的正则表达式：&quot;正则表达式&quot; 需与 &quot;提交EventId对应的命令内容&quot; 相匹配</p>
+ * @method void setRule(string $Rule) 设置<p>用户填入的正则表达式：&quot;正则表达式&quot; 需与 &quot;提交EventId对应的命令内容&quot; 相匹配</p>
+ * @method integer getId() 获取<p>编辑时传的规则id</p>
+ * @method void setId(integer $Id) 设置<p>编辑时传的规则id</p>
  */
 class CheckBashRuleParamsRequest extends AbstractModel
 {
     /**
-     * @var string 校验内容 Name或Rule ，两个都要校验时逗号分割
+     * @var string <p>校验内容 Name或Rule ，两个都要校验时逗号分割</p>
      */
     public $CheckField;
 
     /**
-     * @var integer 在事件列表中新增白名时需要提交事件ID
+     * @var integer <p>在事件列表中新增白名时需要提交事件ID</p>
      */
     public $EventId;
 
     /**
-     * @var string 填入的规则名称
+     * @var string <p>填入的规则名称</p>
      */
     public $Name;
 
     /**
-     * @var string 用户填入的正则表达式："正则表达式" 需与 "提交EventId对应的命令内容" 相匹配
+     * @var string <p>用户填入的正则表达式：&quot;正则表达式&quot; 需与 &quot;提交EventId对应的命令内容&quot; 相匹配</p>
      */
     public $Rule;
 
     /**
-     * @var integer 编辑时传的规则id
+     * @var integer <p>编辑时传的规则id</p>
      */
     public $Id;
 
     /**
-     * @param string $CheckField 校验内容 Name或Rule ，两个都要校验时逗号分割
-     * @param integer $EventId 在事件列表中新增白名时需要提交事件ID
-     * @param string $Name 填入的规则名称
-     * @param string $Rule 用户填入的正则表达式："正则表达式" 需与 "提交EventId对应的命令内容" 相匹配
-     * @param integer $Id 编辑时传的规则id
+     * @param string $CheckField <p>校验内容 Name或Rule ，两个都要校验时逗号分割</p>
+     * @param integer $EventId <p>在事件列表中新增白名时需要提交事件ID</p>
+     * @param string $Name <p>填入的规则名称</p>
+     * @param string $Rule <p>用户填入的正则表达式：&quot;正则表达式&quot; 需与 &quot;提交EventId对应的命令内容&quot; 相匹配</p>
+     * @param integer $Id <p>编辑时传的规则id</p>
      */
     function __construct()
     {

@@ -42,6 +42,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCauseOfCompareDisable(string $CauseOfCompareDisable) 设置<p>不能发起内置校验的原因</p>
  * @method ErrInfo getErrInfo() 获取<p>任务的错误和解决方案信息</p>
  * @method void setErrInfo(ErrInfo $ErrInfo) 设置<p>任务的错误和解决方案信息</p>
+ * @method string getCauseOfSwapDisable() 获取<p>不能发起调反操作的原因，仅双向同步任务的组记录在不可调反时返回</p>
+ * @method void setCauseOfSwapDisable(string $CauseOfSwapDisable) 设置<p>不能发起调反操作的原因，仅双向同步任务的组记录在不可调反时返回</p>
  */
 class SyncDetailInfo extends AbstractModel
 {
@@ -97,6 +99,11 @@ class SyncDetailInfo extends AbstractModel
     public $ErrInfo;
 
     /**
+     * @var string <p>不能发起调反操作的原因，仅双向同步任务的组记录在不可调反时返回</p>
+     */
+    public $CauseOfSwapDisable;
+
+    /**
      * @param integer $StepAll <p>总步骤数</p>
      * @param integer $StepNow <p>当前步骤</p>
      * @param integer $Progress <p>总体进度</p>
@@ -108,6 +115,7 @@ class SyncDetailInfo extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $CauseOfCompareDisable <p>不能发起内置校验的原因</p>
      * @param ErrInfo $ErrInfo <p>任务的错误和解决方案信息</p>
+     * @param string $CauseOfSwapDisable <p>不能发起调反操作的原因，仅双向同步任务的组记录在不可调反时返回</p>
      */
     function __construct()
     {
@@ -166,6 +174,10 @@ class SyncDetailInfo extends AbstractModel
         if (array_key_exists("ErrInfo",$param) and $param["ErrInfo"] !== null) {
             $this->ErrInfo = new ErrInfo();
             $this->ErrInfo->deserialize($param["ErrInfo"]);
+        }
+
+        if (array_key_exists("CauseOfSwapDisable",$param) and $param["CauseOfSwapDisable"] !== null) {
+            $this->CauseOfSwapDisable = $param["CauseOfSwapDisable"];
         }
     }
 }

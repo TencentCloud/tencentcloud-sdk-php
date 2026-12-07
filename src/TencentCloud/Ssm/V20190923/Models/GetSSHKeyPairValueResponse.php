@@ -20,56 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetSSHKeyPairValue返回参数结构体
  *
- * @method string getSSHKeyID() 获取SSH密钥对ID。
- * @method void setSSHKeyID(string $SSHKeyID) 设置SSH密钥对ID。
- * @method string getPublicKey() 获取公钥明文，使用base64编码。
- * @method void setPublicKey(string $PublicKey) 设置公钥明文，使用base64编码。
- * @method string getPrivateKey() 获取私钥明文，使用base64编码
- * @method void setPrivateKey(string $PrivateKey) 设置私钥明文，使用base64编码
- * @method integer getProjectID() 获取此密钥对所属的项目ID。
- * @method void setProjectID(integer $ProjectID) 设置此密钥对所属的项目ID。
- * @method string getSSHKeyDescription() 获取SSH密钥对的描述信息。
-用户可以在CVM侧控制台对密钥对的描述信息进行修改。
- * @method void setSSHKeyDescription(string $SSHKeyDescription) 设置SSH密钥对的描述信息。
-用户可以在CVM侧控制台对密钥对的描述信息进行修改。
- * @method string getSSHKeyName() 获取SSH密钥对的名称。
-用户可以在CVM侧控制台对密钥对的名称进行修改。
- * @method void setSSHKeyName(string $SSHKeyName) 设置SSH密钥对的名称。
-用户可以在CVM侧控制台对密钥对的名称进行修改。
+ * @method string getSSHKeyID() 获取<p>SSH密钥对ID。</p>
+ * @method void setSSHKeyID(string $SSHKeyID) 设置<p>SSH密钥对ID。</p>
+ * @method string getPublicKey() 获取<p>公钥明文，使用base64编码。</p>
+ * @method void setPublicKey(string $PublicKey) 设置<p>公钥明文，使用base64编码。</p>
+ * @method string getPrivateKey() 获取<p>私钥明文，使用base64编码</p>
+ * @method void setPrivateKey(string $PrivateKey) 设置<p>私钥明文，使用base64编码</p>
+ * @method integer getProjectID() 获取<p>此密钥对所属的项目ID。</p>
+ * @method void setProjectID(integer $ProjectID) 设置<p>此密钥对所属的项目ID。</p>
+ * @method string getSSHKeyDescription() 获取<p>SSH密钥对的描述信息。<br>用户可以在CVM侧控制台对密钥对的描述信息进行修改。</p>
+ * @method void setSSHKeyDescription(string $SSHKeyDescription) 设置<p>SSH密钥对的描述信息。<br>用户可以在CVM侧控制台对密钥对的描述信息进行修改。</p>
+ * @method string getSSHKeyName() 获取<p>SSH密钥对的名称。<br>用户可以在CVM侧控制台对密钥对的名称进行修改。</p>
+ * @method void setSSHKeyName(string $SSHKeyName) 设置<p>SSH密钥对的名称。<br>用户可以在CVM侧控制台对密钥对的名称进行修改。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class GetSSHKeyPairValueResponse extends AbstractModel
 {
     /**
-     * @var string SSH密钥对ID。
+     * @var string <p>SSH密钥对ID。</p>
      */
     public $SSHKeyID;
 
     /**
-     * @var string 公钥明文，使用base64编码。
+     * @var string <p>公钥明文，使用base64编码。</p>
      */
     public $PublicKey;
 
     /**
-     * @var string 私钥明文，使用base64编码
+     * @var string <p>私钥明文，使用base64编码</p>
      */
     public $PrivateKey;
 
     /**
-     * @var integer 此密钥对所属的项目ID。
+     * @var integer <p>此密钥对所属的项目ID。</p>
      */
     public $ProjectID;
 
     /**
-     * @var string SSH密钥对的描述信息。
-用户可以在CVM侧控制台对密钥对的描述信息进行修改。
+     * @var string <p>SSH密钥对的描述信息。<br>用户可以在CVM侧控制台对密钥对的描述信息进行修改。</p>
      */
     public $SSHKeyDescription;
 
     /**
-     * @var string SSH密钥对的名称。
-用户可以在CVM侧控制台对密钥对的名称进行修改。
+     * @var string <p>SSH密钥对的名称。<br>用户可以在CVM侧控制台对密钥对的名称进行修改。</p>
      */
     public $SSHKeyName;
 
@@ -79,14 +73,12 @@ class GetSSHKeyPairValueResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $SSHKeyID SSH密钥对ID。
-     * @param string $PublicKey 公钥明文，使用base64编码。
-     * @param string $PrivateKey 私钥明文，使用base64编码
-     * @param integer $ProjectID 此密钥对所属的项目ID。
-     * @param string $SSHKeyDescription SSH密钥对的描述信息。
-用户可以在CVM侧控制台对密钥对的描述信息进行修改。
-     * @param string $SSHKeyName SSH密钥对的名称。
-用户可以在CVM侧控制台对密钥对的名称进行修改。
+     * @param string $SSHKeyID <p>SSH密钥对ID。</p>
+     * @param string $PublicKey <p>公钥明文，使用base64编码。</p>
+     * @param string $PrivateKey <p>私钥明文，使用base64编码</p>
+     * @param integer $ProjectID <p>此密钥对所属的项目ID。</p>
+     * @param string $SSHKeyDescription <p>SSH密钥对的描述信息。<br>用户可以在CVM侧控制台对密钥对的描述信息进行修改。</p>
+     * @param string $SSHKeyName <p>SSH密钥对的名称。<br>用户可以在CVM侧控制台对密钥对的名称进行修改。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

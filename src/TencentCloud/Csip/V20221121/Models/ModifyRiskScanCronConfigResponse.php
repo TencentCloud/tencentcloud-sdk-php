@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyRiskScanCronConfig返回参数结构体
  *
- * @method string getMessage() 获取<p>操作返回</p>
- * @method void setMessage(string $Message) 设置<p>操作返回</p>
+ * @method string getMessage() 获取<p>操作返回</p><p>枚举值：</p><ul><li>Success： 操作成功</li><li>Failed： 操作失败</li></ul>
+ * @method void setMessage(string $Message) 设置<p>操作返回</p><p>枚举值：</p><ul><li>Success： 操作成功</li><li>Failed： 操作失败</li></ul>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class ModifyRiskScanCronConfigResponse extends AbstractModel
 {
     /**
-     * @var string <p>操作返回</p>
+     * @var string <p>操作返回</p><p>枚举值：</p><ul><li>Success： 操作成功</li><li>Failed： 操作失败</li></ul>
      */
     public $Message;
 
@@ -38,7 +38,7 @@ class ModifyRiskScanCronConfigResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $Message <p>操作返回</p>
+     * @param string $Message <p>操作返回</p><p>枚举值：</p><ul><li>Success： 操作成功</li><li>Failed： 操作失败</li></ul>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

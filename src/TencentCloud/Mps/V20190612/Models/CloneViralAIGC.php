@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 爆款复刻 AIGC 生视频相关参数
  *
- * @method integer getDuration() 获取<p>视频时长</p><p>取值范围：[4, 30]</p><p>指定时取值范围随档位不同：flash 为 2-15, pro 为 4-30。</p>
- * @method void setDuration(integer $Duration) 设置<p>视频时长</p><p>取值范围：[4, 30]</p><p>指定时取值范围随档位不同：flash 为 2-15, pro 为 4-30。</p>
+ * @method integer getDuration() 获取<p>视频时长</p><p>取值范围：[4, 30]</p><p>指定时取值范围随档位不同：flash 为 4-15, pro 为 4-30。</p>
+ * @method void setDuration(integer $Duration) 设置<p>视频时长</p><p>取值范围：[4, 30]</p><p>指定时取值范围随档位不同：flash 为 4-15, pro 为 4-30。</p>
  * @method string getAspectRatio() 获取<p>宽高比。可选 9:16、16:9、3:4、4:3、1:1、21:9、adaptive（自适应参考视频，flash 档不支持）。</p>
  * @method void setAspectRatio(string $AspectRatio) 设置<p>宽高比。可选 9:16、16:9、3:4、4:3、1:1、21:9、adaptive（自适应参考视频，flash 档不支持）。</p>
  * @method string getResolution() 获取<p>分辨率。支持720p（默认）/1080p</p>
@@ -34,7 +34,7 @@ use TencentCloud\Common\AbstractModel;
 class CloneViralAIGC extends AbstractModel
 {
     /**
-     * @var integer <p>视频时长</p><p>取值范围：[4, 30]</p><p>指定时取值范围随档位不同：flash 为 2-15, pro 为 4-30。</p>
+     * @var integer <p>视频时长</p><p>取值范围：[4, 30]</p><p>指定时取值范围随档位不同：flash 为 4-15, pro 为 4-30。</p>
      */
     public $Duration;
 
@@ -59,7 +59,7 @@ class CloneViralAIGC extends AbstractModel
     public $DepthWithAudio;
 
     /**
-     * @param integer $Duration <p>视频时长</p><p>取值范围：[4, 30]</p><p>指定时取值范围随档位不同：flash 为 2-15, pro 为 4-30。</p>
+     * @param integer $Duration <p>视频时长</p><p>取值范围：[4, 30]</p><p>指定时取值范围随档位不同：flash 为 4-15, pro 为 4-30。</p>
      * @param string $AspectRatio <p>宽高比。可选 9:16、16:9、3:4、4:3、1:1、21:9、adaptive（自适应参考视频，flash 档不支持）。</p>
      * @param string $Resolution <p>分辨率。支持720p（默认）/1080p</p>
      * @param string $ModelTier <p>模式。可选 pro（专业版）、 flash（高级版，默认）</p>

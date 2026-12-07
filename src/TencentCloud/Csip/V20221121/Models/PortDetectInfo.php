@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 端口探测信息
  *
- * @method string getHost() 获取主机地址(ip或者域名)
- * @method void setHost(string $Host) 设置主机地址(ip或者域名)
- * @method integer getPort() 获取端口
- * @method void setPort(integer $Port) 设置端口
- * @method string getProtocol() 获取协议
- * @method void setProtocol(string $Protocol) 设置协议
- * @method string getStatus() 获取状态
- * @method void setStatus(string $Status) 设置状态
- * @method string getUpdateTime() 获取最近发现时间
- * @method void setUpdateTime(string $UpdateTime) 设置最近发现时间
+ * @method string getHost() 获取<p>主机地址(ip或者域名)</p>
+ * @method void setHost(string $Host) 设置<p>主机地址(ip或者域名)</p>
+ * @method integer getPort() 获取<p>端口</p>
+ * @method void setPort(integer $Port) 设置<p>端口</p>
+ * @method string getProtocol() 获取<p>协议</p>
+ * @method void setProtocol(string $Protocol) 设置<p>协议</p>
+ * @method string getStatus() 获取<p>状态</p><p>枚举值：</p><ul><li>open： 开放</li><li>acl： 限制访问</li><li>close： 无法访问</li></ul>
+ * @method void setStatus(string $Status) 设置<p>状态</p><p>枚举值：</p><ul><li>open： 开放</li><li>acl： 限制访问</li><li>close： 无法访问</li></ul>
+ * @method string getUpdateTime() 获取<p>最近发现时间</p>
+ * @method void setUpdateTime(string $UpdateTime) 设置<p>最近发现时间</p>
  */
 class PortDetectInfo extends AbstractModel
 {
     /**
-     * @var string 主机地址(ip或者域名)
+     * @var string <p>主机地址(ip或者域名)</p>
      */
     public $Host;
 
     /**
-     * @var integer 端口
+     * @var integer <p>端口</p>
      */
     public $Port;
 
     /**
-     * @var string 协议
+     * @var string <p>协议</p>
      */
     public $Protocol;
 
     /**
-     * @var string 状态
+     * @var string <p>状态</p><p>枚举值：</p><ul><li>open： 开放</li><li>acl： 限制访问</li><li>close： 无法访问</li></ul>
      */
     public $Status;
 
     /**
-     * @var string 最近发现时间
+     * @var string <p>最近发现时间</p>
      */
     public $UpdateTime;
 
     /**
-     * @param string $Host 主机地址(ip或者域名)
-     * @param integer $Port 端口
-     * @param string $Protocol 协议
-     * @param string $Status 状态
-     * @param string $UpdateTime 最近发现时间
+     * @param string $Host <p>主机地址(ip或者域名)</p>
+     * @param integer $Port <p>端口</p>
+     * @param string $Protocol <p>协议</p>
+     * @param string $Status <p>状态</p><p>枚举值：</p><ul><li>open： 开放</li><li>acl： 限制访问</li><li>close： 无法访问</li></ul>
+     * @param string $UpdateTime <p>最近发现时间</p>
      */
     function __construct()
     {

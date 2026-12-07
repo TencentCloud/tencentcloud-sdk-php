@@ -42,6 +42,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCreatedAt(string $CreatedAt) 设置<p>创建时间</p>
  * @method array getApmInstanceIds() 获取<p>该应用绑定的腾讯云 APM 实例 ID 列表。空数组表示未绑定。</p>
  * @method void setApmInstanceIds(array $ApmInstanceIds) 设置<p>该应用绑定的腾讯云 APM 实例 ID 列表。空数组表示未绑定。</p>
+ * @method array getApmBindings() 获取<p>绑定的apm实例列表</p>
+ * @method void setApmBindings(array $ApmBindings) 设置<p>绑定的apm实例列表</p>
  */
 class ApplicationItem extends AbstractModel
 {
@@ -101,6 +103,11 @@ class ApplicationItem extends AbstractModel
     public $ApmInstanceIds;
 
     /**
+     * @var array <p>绑定的apm实例列表</p>
+     */
+    public $ApmBindings;
+
+    /**
      * @param string $AppId <p>应用 ID</p>
      * @param string $ProjectKey <p>应用 Key</p>
      * @param string $InstanceId <p>业务系统 ID</p>
@@ -112,6 +119,7 @@ class ApplicationItem extends AbstractModel
      * @param integer $Status <p>状态：2 运行 / 6 停止 / 7 删除</p>
      * @param string $CreatedAt <p>创建时间</p>
      * @param array $ApmInstanceIds <p>该应用绑定的腾讯云 APM 实例 ID 列表。空数组表示未绑定。</p>
+     * @param array $ApmBindings <p>绑定的apm实例列表</p>
      */
     function __construct()
     {
@@ -168,6 +176,15 @@ class ApplicationItem extends AbstractModel
 
         if (array_key_exists("ApmInstanceIds",$param) and $param["ApmInstanceIds"] !== null) {
             $this->ApmInstanceIds = $param["ApmInstanceIds"];
+        }
+
+        if (array_key_exists("ApmBindings",$param) and $param["ApmBindings"] !== null) {
+            $this->ApmBindings = [];
+            foreach ($param["ApmBindings"] as $key => $value){
+                $obj = new TDEMApmBinding();
+                $obj->deserialize($value);
+                array_push($this->ApmBindings, $obj);
+            }
         }
     }
 }

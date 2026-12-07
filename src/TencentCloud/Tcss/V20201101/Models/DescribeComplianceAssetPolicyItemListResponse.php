@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeComplianceAssetPolicyItemList返回参数结构体
  *
- * @method integer getTotalCount() 获取返回检测项的总数。如果用户未启用基线检查，此处返回0。
- * @method void setTotalCount(integer $TotalCount) 设置返回检测项的总数。如果用户未启用基线检查，此处返回0。
- * @method array getAssetPolicyItemList() 获取返回某个资产下的检测项的列表。
- * @method void setAssetPolicyItemList(array $AssetPolicyItemList) 设置返回某个资产下的检测项的列表。
+ * @method integer getTotalCount() 获取<p>返回检测项的总数。如果用户未启用基线检查，此处返回0。</p>
+ * @method void setTotalCount(integer $TotalCount) 设置<p>返回检测项的总数。如果用户未启用基线检查，此处返回0。</p>
+ * @method array getAssetPolicyItemList() 获取<p>返回某个资产下的检测项的列表。</p>
+ * @method void setAssetPolicyItemList(array $AssetPolicyItemList) 设置<p>返回某个资产下的检测项的列表。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeComplianceAssetPolicyItemListResponse extends AbstractModel
 {
     /**
-     * @var integer 返回检测项的总数。如果用户未启用基线检查，此处返回0。
+     * @var integer <p>返回检测项的总数。如果用户未启用基线检查，此处返回0。</p>
      */
     public $TotalCount;
 
     /**
-     * @var array 返回某个资产下的检测项的列表。
+     * @var array <p>返回某个资产下的检测项的列表。</p>
      */
     public $AssetPolicyItemList;
 
@@ -45,8 +45,8 @@ class DescribeComplianceAssetPolicyItemListResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $TotalCount 返回检测项的总数。如果用户未启用基线检查，此处返回0。
-     * @param array $AssetPolicyItemList 返回某个资产下的检测项的列表。
+     * @param integer $TotalCount <p>返回检测项的总数。如果用户未启用基线检查，此处返回0。</p>
+     * @param array $AssetPolicyItemList <p>返回某个资产下的检测项的列表。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

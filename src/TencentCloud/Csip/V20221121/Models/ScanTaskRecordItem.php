@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getTaskID() 获取<p>任务ID</p>
  * @method void setTaskID(string $TaskID) 设置<p>任务ID</p>
- * @method string getStatus() 获取<p>任务状态</p>
- * @method void setStatus(string $Status) 设置<p>任务状态</p>
+ * @method string getStatus() 获取<p>任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务运行中</li></ul>
+ * @method void setStatus(string $Status) 设置<p>任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务运行中</li></ul>
  * @method integer getProgress() 获取<p>任务进度</p>
  * @method void setProgress(integer $Progress) 设置<p>任务进度</p>
  * @method integer getCostQuota() 获取<p>消耗配额</p>
@@ -32,8 +32,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCreateTime(string $CreateTime) 设置<p>任务创建时间</p>
  * @method string getEndTime() 获取<p>任务结束时间</p>
  * @method void setEndTime(string $EndTime) 设置<p>任务结束时间</p>
- * @method string getTaskSource() 获取<p>任务来源</p>
- * @method void setTaskSource(string $TaskSource) 设置<p>任务来源</p>
+ * @method string getTaskSource() 获取<p>任务来源</p><p>枚举值：</p><ul><li>cspm_cron： 周期检测任务</li><li>cspm_manual： 手动检测任务</li><li>cspm_increment_asset： 增量资产检测任务</li></ul>
+ * @method void setTaskSource(string $TaskSource) 设置<p>任务来源</p><p>枚举值：</p><ul><li>cspm_cron： 周期检测任务</li><li>cspm_manual： 手动检测任务</li><li>cspm_increment_asset： 增量资产检测任务</li></ul>
  */
 class ScanTaskRecordItem extends AbstractModel
 {
@@ -43,7 +43,7 @@ class ScanTaskRecordItem extends AbstractModel
     public $TaskID;
 
     /**
-     * @var string <p>任务状态</p>
+     * @var string <p>任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务运行中</li></ul>
      */
     public $Status;
 
@@ -68,18 +68,18 @@ class ScanTaskRecordItem extends AbstractModel
     public $EndTime;
 
     /**
-     * @var string <p>任务来源</p>
+     * @var string <p>任务来源</p><p>枚举值：</p><ul><li>cspm_cron： 周期检测任务</li><li>cspm_manual： 手动检测任务</li><li>cspm_increment_asset： 增量资产检测任务</li></ul>
      */
     public $TaskSource;
 
     /**
      * @param string $TaskID <p>任务ID</p>
-     * @param string $Status <p>任务状态</p>
+     * @param string $Status <p>任务状态</p><p>枚举值：</p><ul><li>completed： 任务完成</li><li>failed： 任务失败</li><li>running： 任务运行中</li></ul>
      * @param integer $Progress <p>任务进度</p>
      * @param integer $CostQuota <p>消耗配额</p>
      * @param string $CreateTime <p>任务创建时间</p>
      * @param string $EndTime <p>任务结束时间</p>
-     * @param string $TaskSource <p>任务来源</p>
+     * @param string $TaskSource <p>任务来源</p><p>枚举值：</p><ul><li>cspm_cron： 周期检测任务</li><li>cspm_manual： 手动检测任务</li><li>cspm_increment_asset： 增量资产检测任务</li></ul>
      */
     function __construct()
     {

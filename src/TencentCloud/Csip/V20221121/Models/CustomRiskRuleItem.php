@@ -48,6 +48,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAssetTypeIconURL(string $AssetTypeIconURL) 设置<p>资产类型图标</p>
  * @method integer getEnableDefault() 获取<p>规则默认开启状态</p>
  * @method void setEnableDefault(integer $EnableDefault) 设置<p>规则默认开启状态</p>
+ * @method integer getSupportParams() 获取<p>规则是否支持自定义</p><p>枚举值：</p><ul><li>0： 不支持</li><li>1： 支持</li></ul>
+ * @method void setSupportParams(integer $SupportParams) 设置<p>规则是否支持自定义</p><p>枚举值：</p><ul><li>0： 不支持</li><li>1： 支持</li></ul>
  */
 class CustomRiskRuleItem extends AbstractModel
 {
@@ -122,6 +124,11 @@ class CustomRiskRuleItem extends AbstractModel
     public $EnableDefault;
 
     /**
+     * @var integer <p>规则是否支持自定义</p><p>枚举值：</p><ul><li>0： 不支持</li><li>1： 支持</li></ul>
+     */
+    public $SupportParams;
+
+    /**
      * @param string $RuleID <p>风险规则ID</p>
      * @param string $Provider <p>腾讯云</p>
      * @param string $RiskTitle <p>风险标题</p>
@@ -136,6 +143,7 @@ class CustomRiskRuleItem extends AbstractModel
      * @param array $StandardTerms <p>安全条款规范</p>
      * @param string $AssetTypeIconURL <p>资产类型图标</p>
      * @param integer $EnableDefault <p>规则默认开启状态</p>
+     * @param integer $SupportParams <p>规则是否支持自定义</p><p>枚举值：</p><ul><li>0： 不支持</li><li>1： 支持</li></ul>
      */
     function __construct()
     {
@@ -209,6 +217,10 @@ class CustomRiskRuleItem extends AbstractModel
 
         if (array_key_exists("EnableDefault",$param) and $param["EnableDefault"] !== null) {
             $this->EnableDefault = $param["EnableDefault"];
+        }
+
+        if (array_key_exists("SupportParams",$param) and $param["SupportParams"] !== null) {
+            $this->SupportParams = $param["SupportParams"];
         }
     }
 }

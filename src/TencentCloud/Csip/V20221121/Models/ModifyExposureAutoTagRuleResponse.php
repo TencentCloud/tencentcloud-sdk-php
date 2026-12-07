@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyExposureAutoTagRule返回参数结构体
  *
- * @method string getMessage() 获取<p>操作结果</p>
- * @method void setMessage(string $Message) 设置<p>操作结果</p>
+ * @method string getMessage() 获取<p>操作结果</p><p>枚举值：</p><ul><li>Success： 操作成功</li><li>Failed： 操作失败</li></ul>
+ * @method void setMessage(string $Message) 设置<p>操作结果</p><p>枚举值：</p><ul><li>Success： 操作成功</li><li>Failed： 操作失败</li></ul>
  * @method boolean getHasRunningApply() 获取<p>当前是否有正在运行的打标任务</p>
  * @method void setHasRunningApply(boolean $HasRunningApply) 设置<p>当前是否有正在运行的打标任务</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -30,7 +30,7 @@ use TencentCloud\Common\AbstractModel;
 class ModifyExposureAutoTagRuleResponse extends AbstractModel
 {
     /**
-     * @var string <p>操作结果</p>
+     * @var string <p>操作结果</p><p>枚举值：</p><ul><li>Success： 操作成功</li><li>Failed： 操作失败</li></ul>
      */
     public $Message;
 
@@ -45,7 +45,7 @@ class ModifyExposureAutoTagRuleResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $Message <p>操作结果</p>
+     * @param string $Message <p>操作结果</p><p>枚举值：</p><ul><li>Success： 操作成功</li><li>Failed： 操作失败</li></ul>
      * @param boolean $HasRunningApply <p>当前是否有正在运行的打标任务</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */

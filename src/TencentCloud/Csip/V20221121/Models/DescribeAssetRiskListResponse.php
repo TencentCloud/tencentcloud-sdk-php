@@ -20,36 +20,36 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeAssetRiskList返回参数结构体
  *
- * @method integer getTotalCount() 获取资产视角下风险数量
- * @method void setTotalCount(integer $TotalCount) 设置资产视角下风险数量
- * @method array getAssetRiskList() 获取资产视角下风险列表
- * @method void setAssetRiskList(array $AssetRiskList) 设置资产视角下风险列表
- * @method array getStandardNameList() 获取等保规范名称集合
- * @method void setStandardNameList(array $StandardNameList) 设置等保规范名称集合
- * @method array getAssetTypeList() 获取资产类型集合
- * @method void setAssetTypeList(array $AssetTypeList) 设置资产类型集合
+ * @method integer getTotalCount() 获取<p>资产视角下风险数量</p>
+ * @method void setTotalCount(integer $TotalCount) 设置<p>资产视角下风险数量</p>
+ * @method array getAssetRiskList() 获取<p>资产视角下风险列表</p>
+ * @method void setAssetRiskList(array $AssetRiskList) 设置<p>资产视角下风险列表</p>
+ * @method array getStandardNameList() 获取<p>等保规范名称集合</p>
+ * @method void setStandardNameList(array $StandardNameList) 设置<p>等保规范名称集合</p>
+ * @method array getAssetTypeList() 获取<p>资产类型集合</p>
+ * @method void setAssetTypeList(array $AssetTypeList) 设置<p>资产类型集合</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeAssetRiskListResponse extends AbstractModel
 {
     /**
-     * @var integer 资产视角下风险数量
+     * @var integer <p>资产视角下风险数量</p>
      */
     public $TotalCount;
 
     /**
-     * @var array 资产视角下风险列表
+     * @var array <p>资产视角下风险列表</p>
      */
     public $AssetRiskList;
 
     /**
-     * @var array 等保规范名称集合
+     * @var array <p>等保规范名称集合</p>
      */
     public $StandardNameList;
 
     /**
-     * @var array 资产类型集合
+     * @var array <p>资产类型集合</p>
      */
     public $AssetTypeList;
 
@@ -59,10 +59,10 @@ class DescribeAssetRiskListResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $TotalCount 资产视角下风险数量
-     * @param array $AssetRiskList 资产视角下风险列表
-     * @param array $StandardNameList 等保规范名称集合
-     * @param array $AssetTypeList 资产类型集合
+     * @param integer $TotalCount <p>资产视角下风险数量</p>
+     * @param array $AssetRiskList <p>资产视角下风险列表</p>
+     * @param array $StandardNameList <p>等保规范名称集合</p>
+     * @param array $AssetTypeList <p>资产类型集合</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

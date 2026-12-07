@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getInstanceId() 获取<p>ckafka集群实例Id</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/597/40835">DescribeInstances</a></p>
  * @method void setInstanceId(string $InstanceId) 设置<p>ckafka集群实例Id</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/597/40835">DescribeInstances</a></p>
- * @method string getTopicName() 获取<p>主题名</p>
- * @method void setTopicName(string $TopicName) 设置<p>主题名</p>
+ * @method string getTopicName() 获取<p>主题名</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/597/40847">DescribeTopic</a></p>
+ * @method void setTopicName(string $TopicName) 设置<p>主题名</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/597/40847">DescribeTopic</a></p>
  * @method string getNote() 获取<p>主题备注</p><p>入参限制：不超过64个字符</p><p>默认值：&quot;&quot;</p>
  * @method void setNote(string $Note) 设置<p>主题备注</p><p>入参限制：不超过64个字符</p><p>默认值：&quot;&quot;</p>
  * @method integer getEnableWhiteList() 获取<p>IP 白名单开关，1：打开；0：关闭。</p>
@@ -46,8 +46,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setEnableAclRule(integer $EnableAclRule) 设置<p>预设ACL规则, 1:打开  0:关闭，默认不打开</p>
  * @method string getAclRuleName() 获取<p>ACL规则名</p>
  * @method void setAclRuleName(string $AclRuleName) 设置<p>ACL规则名</p>
- * @method integer getRetentionBytes() 获取<p>可选, 保留文件大小</p><p>取值范围：[1073741824, 1099511627776]</p><p>单位：Bytes</p><p>默认值：-1</p><p>特殊值：-1表示无限制</p>
- * @method void setRetentionBytes(integer $RetentionBytes) 设置<p>可选, 保留文件大小</p><p>取值范围：[1073741824, 1099511627776]</p><p>单位：Bytes</p><p>默认值：-1</p><p>特殊值：-1表示无限制</p>
+ * @method integer getRetentionBytes() 获取<p>可选, 保留文件大小</p><p>取值范围：[1073741824, 1099511627776]</p><p>单位：Bytes</p><p>特殊值：-1表示无限制</p>
+ * @method void setRetentionBytes(integer $RetentionBytes) 设置<p>可选, 保留文件大小</p><p>取值范围：[1073741824, 1099511627776]</p><p>单位：Bytes</p><p>特殊值：-1表示无限制</p>
  * @method array getTags() 获取<p>标签列表</p>
  * @method void setTags(array $Tags) 设置<p>标签列表</p>
  * @method integer getQuotaProducerByteRate() 获取<p>生产限流，单位 MB/s；设置为-1，则生产不限流</p>
@@ -67,7 +67,7 @@ class ModifyTopicAttributesRequest extends AbstractModel
     public $InstanceId;
 
     /**
-     * @var string <p>主题名</p>
+     * @var string <p>主题名</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/597/40847">DescribeTopic</a></p>
      */
     public $TopicName;
 
@@ -127,7 +127,7 @@ class ModifyTopicAttributesRequest extends AbstractModel
     public $AclRuleName;
 
     /**
-     * @var integer <p>可选, 保留文件大小</p><p>取值范围：[1073741824, 1099511627776]</p><p>单位：Bytes</p><p>默认值：-1</p><p>特殊值：-1表示无限制</p>
+     * @var integer <p>可选, 保留文件大小</p><p>取值范围：[1073741824, 1099511627776]</p><p>单位：Bytes</p><p>特殊值：-1表示无限制</p>
      */
     public $RetentionBytes;
 
@@ -158,7 +158,7 @@ class ModifyTopicAttributesRequest extends AbstractModel
 
     /**
      * @param string $InstanceId <p>ckafka集群实例Id</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/597/40835">DescribeInstances</a></p>
-     * @param string $TopicName <p>主题名</p>
+     * @param string $TopicName <p>主题名</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/597/40847">DescribeTopic</a></p>
      * @param string $Note <p>主题备注</p><p>入参限制：不超过64个字符</p><p>默认值：&quot;&quot;</p>
      * @param integer $EnableWhiteList <p>IP 白名单开关，1：打开；0：关闭。</p>
      * @param integer $MinInsyncReplicas <p>最小同步副本数</p><p>默认值：1</p><p>最小值为1</p>
@@ -170,7 +170,7 @@ class ModifyTopicAttributesRequest extends AbstractModel
      * @param array $IpWhiteList <p>Ip白名单列表，配额限制，enableWhileList=1时必选</p>
      * @param integer $EnableAclRule <p>预设ACL规则, 1:打开  0:关闭，默认不打开</p>
      * @param string $AclRuleName <p>ACL规则名</p>
-     * @param integer $RetentionBytes <p>可选, 保留文件大小</p><p>取值范围：[1073741824, 1099511627776]</p><p>单位：Bytes</p><p>默认值：-1</p><p>特殊值：-1表示无限制</p>
+     * @param integer $RetentionBytes <p>可选, 保留文件大小</p><p>取值范围：[1073741824, 1099511627776]</p><p>单位：Bytes</p><p>特殊值：-1表示无限制</p>
      * @param array $Tags <p>标签列表</p>
      * @param integer $QuotaProducerByteRate <p>生产限流，单位 MB/s；设置为-1，则生产不限流</p>
      * @param integer $QuotaConsumerByteRate <p>消费限流，单位 MB/s；设置为-1，则消费不限流</p>

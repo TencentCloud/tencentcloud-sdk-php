@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 指定策略详情配置
  *
- * @method string getStatus() 获取规则开启状态
- * @method void setStatus(string $Status) 设置规则开启状态
- * @method integer getAppID() 获取租户ID
- * @method void setAppID(integer $AppID) 设置租户ID
+ * @method string getStatus() 获取<p>规则开启状态</p><p>枚举值：</p><ul><li>enable： 已开启</li><li>disable： 已关闭</li></ul>
+ * @method void setStatus(string $Status) 设置<p>规则开启状态</p><p>枚举值：</p><ul><li>enable： 已开启</li><li>disable： 已关闭</li></ul>
+ * @method integer getAppID() 获取<p>租户ID</p>
+ * @method void setAppID(integer $AppID) 设置<p>租户ID</p>
  */
 class CustomRiskRuleDetailItem extends AbstractModel
 {
     /**
-     * @var string 规则开启状态
+     * @var string <p>规则开启状态</p><p>枚举值：</p><ul><li>enable： 已开启</li><li>disable： 已关闭</li></ul>
      */
     public $Status;
 
     /**
-     * @var integer 租户ID
+     * @var integer <p>租户ID</p>
      */
     public $AppID;
 
     /**
-     * @param string $Status 规则开启状态
-     * @param integer $AppID 租户ID
+     * @param string $Status <p>规则开启状态</p><p>枚举值：</p><ul><li>enable： 已开启</li><li>disable： 已关闭</li></ul>
+     * @param integer $AppID <p>租户ID</p>
      */
     function __construct()
     {

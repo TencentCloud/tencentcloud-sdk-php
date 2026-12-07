@@ -30,11 +30,11 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRunMode(string $RunMode) 设置<p>运行模式，Immediate(表示立即运行，默认为此项值)、Timed(表示定时运行)</p>
  * @method string getExpectRunTime() 获取<p>期待运行时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
  * @method void setExpectRunTime(string $ExpectRunTime) 设置<p>期待运行时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
- * @method array getAllActions() 获取<p>支持的所有操作</p>
- * @method void setAllActions(array $AllActions) 设置<p>支持的所有操作</p>
- * @method array getActions() 获取<p>当前状态能进行的操作</p>
+ * @method array getAllActions() 获取<p>支持的所有操作，待支付任务可返回PayEvent（去支付）</p>
+ * @method void setAllActions(array $AllActions) 设置<p>支持的所有操作，待支付任务可返回PayEvent（去支付）</p>
+ * @method array getActions() 获取<p>当前状态能进行的操作，待支付任务可返回PayEvent（去支付）</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setActions(array $Actions) 设置<p>当前状态能进行的操作</p>
+ * @method void setActions(array $Actions) 设置<p>当前状态能进行的操作，待支付任务可返回PayEvent（去支付）</p>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method Options getOptions() 获取<p>同步选项</p>
  * @method void setOptions(Options $Options) 设置<p>同步选项</p>
@@ -72,16 +72,16 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCreateTime(string $CreateTime) 设置<p>创建时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
  * @method string getStartTime() 获取<p>开始时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
  * @method void setStartTime(string $StartTime) 设置<p>开始时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
- * @method string getStatus() 获取<p>任务状态，UnInitialized(未初始化)、Initialized(已初始化)、Checking(校验中)、CheckPass(校验通过)、CheckNotPass(校验不通过)、ReadyRunning(准备运行)、Running(运行中)、Pausing(暂停中)、Paused(已暂停)、Stopping(停止中)、Stopped(已结束)、ResumableErr(任务错误)、Resuming(恢复中)、Failed(失败)、Released(已释放)、Resetting(重置中)、Unknown(未知)</p>
- * @method void setStatus(string $Status) 设置<p>任务状态，UnInitialized(未初始化)、Initialized(已初始化)、Checking(校验中)、CheckPass(校验通过)、CheckNotPass(校验不通过)、ReadyRunning(准备运行)、Running(运行中)、Pausing(暂停中)、Paused(已暂停)、Stopping(停止中)、Stopped(已结束)、ResumableErr(任务错误)、Resuming(恢复中)、Failed(失败)、Released(已释放)、Resetting(重置中)、Unknown(未知)</p>
+ * @method string getStatus() 获取<p>任务状态，UnInitialized(未初始化)、Initialized(已初始化)、Checking(校验中)、CheckPass(校验通过)、CheckNotPass(校验不通过)、ReadyRunning(准备运行)、Running(运行中)、Pausing(暂停中)、Paused(已暂停)、Stopping(停止中)、Stopped(已结束)、ResumableErr(任务错误)、Resuming(恢复中)、Failed(失败)、Released(已释放)、Resetting(重置中)、SwappingDirection(调反中)、Unknown(未知)</p>
+ * @method void setStatus(string $Status) 设置<p>任务状态，UnInitialized(未初始化)、Initialized(已初始化)、Checking(校验中)、CheckPass(校验通过)、CheckNotPass(校验不通过)、ReadyRunning(准备运行)、Running(运行中)、Pausing(暂停中)、Paused(已暂停)、Stopping(停止中)、Stopped(已结束)、ResumableErr(任务错误)、Resuming(恢复中)、Failed(失败)、Released(已释放)、Resetting(重置中)、SwappingDirection(调反中)、Unknown(未知)</p>
  * @method string getEndTime() 获取<p>结束时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
  * @method void setEndTime(string $EndTime) 设置<p>结束时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
  * @method array getTags() 获取<p>标签相关信息</p>
  * @method void setTags(array $Tags) 设置<p>标签相关信息</p>
  * @method SyncDetailInfo getDetail() 获取<p>同步任务运行步骤信息</p>
  * @method void setDetail(SyncDetailInfo $Detail) 设置<p>同步任务运行步骤信息</p>
- * @method string getTradeStatus() 获取<p>用于计费的状态，可能取值有：Normal(正常状态)、Resizing(变配中)、Renewing(续费中)、Isolating(隔离中)、Isolated(已隔离)、Offlining(下线中)、Offlined(已下线)、NotBilled(未计费)、Recovering(解隔离)、PostPay2Prepaying(按量计费转包年包月中)、PrePay2Postpaying(包年包月转按量计费中)</p>
- * @method void setTradeStatus(string $TradeStatus) 设置<p>用于计费的状态，可能取值有：Normal(正常状态)、Resizing(变配中)、Renewing(续费中)、Isolating(隔离中)、Isolated(已隔离)、Offlining(下线中)、Offlined(已下线)、NotBilled(未计费)、Recovering(解隔离)、PostPay2Prepaying(按量计费转包年包月中)、PrePay2Postpaying(包年包月转按量计费中)</p>
+ * @method string getTradeStatus() 获取<p>用于计费的状态，可能取值有：Normal(正常状态)、Resizing(变配中)、Renewing(续费中)、Isolating(隔离中)、Isolated(已隔离)、Offlining(下线中)、Offlined(已下线)、NotBilled(未计费)、Recovering(解隔离)、PostPay2Prepaying(按量计费转包年包月中)、PrePay2Postpaying(包年包月转按量计费中)、PendingPayment(待支付)</p>
+ * @method void setTradeStatus(string $TradeStatus) 设置<p>用于计费的状态，可能取值有：Normal(正常状态)、Resizing(变配中)、Renewing(续费中)、Isolating(隔离中)、Isolated(已隔离)、Offlining(下线中)、Offlined(已下线)、NotBilled(未计费)、Recovering(解隔离)、PostPay2Prepaying(按量计费转包年包月中)、PrePay2Postpaying(包年包月转按量计费中)、PendingPayment(待支付)</p>
  * @method string getInstanceClass() 获取<p>同步链路规格，如micro,small,medium,large</p>
  * @method void setInstanceClass(string $InstanceClass) 设置<p>同步链路规格，如micro,small,medium,large</p>
  * @method integer getAutoRenew() 获取<p>自动续费标识，当PayMode值为PrePay则此项配置有意义，取值为：1（表示自动续费）、0（不自动续费）</p>
@@ -94,6 +94,42 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAutoRetryTimeRangeMinutes(integer $AutoRetryTimeRangeMinutes) 设置<p>自动重试时间段设置</p>
  * @method string getDumperResumeCtrl() 获取<p>全量导出可重入标识：enum::&quot;yes&quot;/&quot;no&quot;。yes表示当前任务可重入、no表示当前任务处于全量导出且不可重入阶段；如果在该值为no时重启任务导出流程不支持断点续传</p>
  * @method void setDumperResumeCtrl(string $DumperResumeCtrl) 设置<p>全量导出可重入标识：enum::&quot;yes&quot;/&quot;no&quot;。yes表示当前任务可重入、no表示当前任务处于全量导出且不可重入阶段；如果在该值为no时重启任务导出流程不支持断点续传</p>
+ * @method string getSyncTopology() 获取<p>同步拓扑。单向同步任务不返回该字段。</p><p>枚举值：</p><ul><li>oneWay： 单向同步</li><li>twoWay： 双向同步</li></ul>
+ * @method void setSyncTopology(string $SyncTopology) 设置<p>同步拓扑。单向同步任务不返回该字段。</p><p>枚举值：</p><ul><li>oneWay： 单向同步</li><li>twoWay： 双向同步</li></ul>
+ * @method string getGroupId() 获取<p>任务组id，组内正向、反向链路共用同一个值。单向同步任务不返回该字段</p>
+ * @method void setGroupId(string $GroupId) 设置<p>任务组id，组内正向、反向链路共用同一个值。单向同步任务不返回该字段</p>
+ * @method array getGroupMembers() 获取<p>任务组内各链路的信息，仅双向同步任务的组记录返回该字段</p>
+ * @method void setGroupMembers(array $GroupMembers) 设置<p>任务组内各链路的信息，仅双向同步任务的组记录返回该字段</p>
+ * @method string getGroupMemberType() 获取<p>链路在任务组内的角色，仅GroupMembers内的成员记录返回该字段。</p><p>枚举值：</p><ul><li>forward： 正向链路</li><li>reverse： 反向链路</li></ul>
+ * @method void setGroupMemberType(string $GroupMemberType) 设置<p>链路在任务组内的角色，仅GroupMembers内的成员记录返回该字段。</p><p>枚举值：</p><ul><li>forward： 正向链路</li><li>reverse： 反向链路</li></ul>
+ * @method integer getSrcShardCount() 获取<p>源端实例的实际分片数，仅源端为TDSQL MySQL版且分片数大于1时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setSrcShardCount(integer $SrcShardCount) 设置<p>源端实例的实际分片数，仅源端为TDSQL MySQL版且分片数大于1时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method integer getBilledShardCount() 获取<p>当前生效的计费分片数，返回条件同SrcShardCount</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setBilledShardCount(integer $BilledShardCount) 设置<p>当前生效的计费分片数，返回条件同SrcShardCount</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method integer getNextBilledShardCount() 获取<p>下一计费周期生效的分片数，仅与当前生效值不同时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setNextBilledShardCount(integer $NextBilledShardCount) 设置<p>下一计费周期生效的分片数，仅与当前生效值不同时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getNextBilledShardTime() 获取<p>下一计费周期分片数的生效时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setNextBilledShardTime(string $NextBilledShardTime) 设置<p>下一计费周期分片数的生效时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getPurchaseMode() 获取<p>购买模式，仅待支付任务有意义。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setPurchaseMode(string $PurchaseMode) 设置<p>购买模式，仅待支付任务有意义。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getPendingPaymentExpireTime() 获取<p>待支付任务的自动释放时间，仅待支付任务返回。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setPendingPaymentExpireTime(string $PendingPaymentExpireTime) 设置<p>待支付任务的自动释放时间，仅待支付任务返回。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method boolean getHasUnpaidOrder() 获取<p>是否存在有效期内的未支付订单</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setHasUnpaidOrder(boolean $HasUnpaidOrder) 设置<p>是否存在有效期内的未支付订单</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class SyncJobInfo extends AbstractModel
 {
@@ -123,12 +159,12 @@ class SyncJobInfo extends AbstractModel
     public $ExpectRunTime;
 
     /**
-     * @var array <p>支持的所有操作</p>
+     * @var array <p>支持的所有操作，待支付任务可返回PayEvent（去支付）</p>
      */
     public $AllActions;
 
     /**
-     * @var array <p>当前状态能进行的操作</p>
+     * @var array <p>当前状态能进行的操作，待支付任务可返回PayEvent（去支付）</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Actions;
@@ -224,7 +260,7 @@ class SyncJobInfo extends AbstractModel
     public $StartTime;
 
     /**
-     * @var string <p>任务状态，UnInitialized(未初始化)、Initialized(已初始化)、Checking(校验中)、CheckPass(校验通过)、CheckNotPass(校验不通过)、ReadyRunning(准备运行)、Running(运行中)、Pausing(暂停中)、Paused(已暂停)、Stopping(停止中)、Stopped(已结束)、ResumableErr(任务错误)、Resuming(恢复中)、Failed(失败)、Released(已释放)、Resetting(重置中)、Unknown(未知)</p>
+     * @var string <p>任务状态，UnInitialized(未初始化)、Initialized(已初始化)、Checking(校验中)、CheckPass(校验通过)、CheckNotPass(校验不通过)、ReadyRunning(准备运行)、Running(运行中)、Pausing(暂停中)、Paused(已暂停)、Stopping(停止中)、Stopped(已结束)、ResumableErr(任务错误)、Resuming(恢复中)、Failed(失败)、Released(已释放)、Resetting(重置中)、SwappingDirection(调反中)、Unknown(未知)</p>
      */
     public $Status;
 
@@ -244,7 +280,7 @@ class SyncJobInfo extends AbstractModel
     public $Detail;
 
     /**
-     * @var string <p>用于计费的状态，可能取值有：Normal(正常状态)、Resizing(变配中)、Renewing(续费中)、Isolating(隔离中)、Isolated(已隔离)、Offlining(下线中)、Offlined(已下线)、NotBilled(未计费)、Recovering(解隔离)、PostPay2Prepaying(按量计费转包年包月中)、PrePay2Postpaying(包年包月转按量计费中)</p>
+     * @var string <p>用于计费的状态，可能取值有：Normal(正常状态)、Resizing(变配中)、Renewing(续费中)、Isolating(隔离中)、Isolated(已隔离)、Offlining(下线中)、Offlined(已下线)、NotBilled(未计费)、Recovering(解隔离)、PostPay2Prepaying(按量计费转包年包月中)、PrePay2Postpaying(包年包月转按量计费中)、PendingPayment(待支付)</p>
      */
     public $TradeStatus;
 
@@ -279,13 +315,75 @@ class SyncJobInfo extends AbstractModel
     public $DumperResumeCtrl;
 
     /**
+     * @var string <p>同步拓扑。单向同步任务不返回该字段。</p><p>枚举值：</p><ul><li>oneWay： 单向同步</li><li>twoWay： 双向同步</li></ul>
+     */
+    public $SyncTopology;
+
+    /**
+     * @var string <p>任务组id，组内正向、反向链路共用同一个值。单向同步任务不返回该字段</p>
+     */
+    public $GroupId;
+
+    /**
+     * @var array <p>任务组内各链路的信息，仅双向同步任务的组记录返回该字段</p>
+     */
+    public $GroupMembers;
+
+    /**
+     * @var string <p>链路在任务组内的角色，仅GroupMembers内的成员记录返回该字段。</p><p>枚举值：</p><ul><li>forward： 正向链路</li><li>reverse： 反向链路</li></ul>
+     */
+    public $GroupMemberType;
+
+    /**
+     * @var integer <p>源端实例的实际分片数，仅源端为TDSQL MySQL版且分片数大于1时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $SrcShardCount;
+
+    /**
+     * @var integer <p>当前生效的计费分片数，返回条件同SrcShardCount</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $BilledShardCount;
+
+    /**
+     * @var integer <p>下一计费周期生效的分片数，仅与当前生效值不同时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $NextBilledShardCount;
+
+    /**
+     * @var string <p>下一计费周期分片数的生效时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $NextBilledShardTime;
+
+    /**
+     * @var string <p>购买模式，仅待支付任务有意义。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $PurchaseMode;
+
+    /**
+     * @var string <p>待支付任务的自动释放时间，仅待支付任务返回。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $PendingPaymentExpireTime;
+
+    /**
+     * @var boolean <p>是否存在有效期内的未支付订单</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $HasUnpaidOrder;
+
+    /**
      * @param string $JobId <p>同步任务id，如：sync-btso140</p>
      * @param string $JobName <p>同步任务名</p>
      * @param string $PayMode <p>付款方式，PostPay(按量付费)、PrePay(包年包月)</p>
      * @param string $RunMode <p>运行模式，Immediate(表示立即运行，默认为此项值)、Timed(表示定时运行)</p>
      * @param string $ExpectRunTime <p>期待运行时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
-     * @param array $AllActions <p>支持的所有操作</p>
-     * @param array $Actions <p>当前状态能进行的操作</p>
+     * @param array $AllActions <p>支持的所有操作，待支付任务可返回PayEvent（去支付）</p>
+     * @param array $Actions <p>当前状态能进行的操作，待支付任务可返回PayEvent（去支付）</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param Options $Options <p>同步选项</p>
      * @param Objects $Objects <p>同步库表对象</p>
@@ -305,17 +403,35 @@ class SyncJobInfo extends AbstractModel
      * @param SyncDBEndpointInfos $DstInfos <p>目标端信息，若SrcNodeType=cluster，则源端信息在这个字段里，mongodb链路使用此参数透传。</p>
      * @param string $CreateTime <p>创建时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
      * @param string $StartTime <p>开始时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
-     * @param string $Status <p>任务状态，UnInitialized(未初始化)、Initialized(已初始化)、Checking(校验中)、CheckPass(校验通过)、CheckNotPass(校验不通过)、ReadyRunning(准备运行)、Running(运行中)、Pausing(暂停中)、Paused(已暂停)、Stopping(停止中)、Stopped(已结束)、ResumableErr(任务错误)、Resuming(恢复中)、Failed(失败)、Released(已释放)、Resetting(重置中)、Unknown(未知)</p>
+     * @param string $Status <p>任务状态，UnInitialized(未初始化)、Initialized(已初始化)、Checking(校验中)、CheckPass(校验通过)、CheckNotPass(校验不通过)、ReadyRunning(准备运行)、Running(运行中)、Pausing(暂停中)、Paused(已暂停)、Stopping(停止中)、Stopped(已结束)、ResumableErr(任务错误)、Resuming(恢复中)、Failed(失败)、Released(已释放)、Resetting(重置中)、SwappingDirection(调反中)、Unknown(未知)</p>
      * @param string $EndTime <p>结束时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
      * @param array $Tags <p>标签相关信息</p>
      * @param SyncDetailInfo $Detail <p>同步任务运行步骤信息</p>
-     * @param string $TradeStatus <p>用于计费的状态，可能取值有：Normal(正常状态)、Resizing(变配中)、Renewing(续费中)、Isolating(隔离中)、Isolated(已隔离)、Offlining(下线中)、Offlined(已下线)、NotBilled(未计费)、Recovering(解隔离)、PostPay2Prepaying(按量计费转包年包月中)、PrePay2Postpaying(包年包月转按量计费中)</p>
+     * @param string $TradeStatus <p>用于计费的状态，可能取值有：Normal(正常状态)、Resizing(变配中)、Renewing(续费中)、Isolating(隔离中)、Isolated(已隔离)、Offlining(下线中)、Offlined(已下线)、NotBilled(未计费)、Recovering(解隔离)、PostPay2Prepaying(按量计费转包年包月中)、PrePay2Postpaying(包年包月转按量计费中)、PendingPayment(待支付)</p>
      * @param string $InstanceClass <p>同步链路规格，如micro,small,medium,large</p>
      * @param integer $AutoRenew <p>自动续费标识，当PayMode值为PrePay则此项配置有意义，取值为：1（表示自动续费）、0（不自动续费）</p>
      * @param string $OfflineTime <p>下线时间，格式为 yyyy-mm-dd hh:mm:ss</p>
      * @param string $OptObjStatus <p>动态修改对象，修改任务的状态等</p>
      * @param integer $AutoRetryTimeRangeMinutes <p>自动重试时间段设置</p>
      * @param string $DumperResumeCtrl <p>全量导出可重入标识：enum::&quot;yes&quot;/&quot;no&quot;。yes表示当前任务可重入、no表示当前任务处于全量导出且不可重入阶段；如果在该值为no时重启任务导出流程不支持断点续传</p>
+     * @param string $SyncTopology <p>同步拓扑。单向同步任务不返回该字段。</p><p>枚举值：</p><ul><li>oneWay： 单向同步</li><li>twoWay： 双向同步</li></ul>
+     * @param string $GroupId <p>任务组id，组内正向、反向链路共用同一个值。单向同步任务不返回该字段</p>
+     * @param array $GroupMembers <p>任务组内各链路的信息，仅双向同步任务的组记录返回该字段</p>
+     * @param string $GroupMemberType <p>链路在任务组内的角色，仅GroupMembers内的成员记录返回该字段。</p><p>枚举值：</p><ul><li>forward： 正向链路</li><li>reverse： 反向链路</li></ul>
+     * @param integer $SrcShardCount <p>源端实例的实际分片数，仅源端为TDSQL MySQL版且分片数大于1时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $BilledShardCount <p>当前生效的计费分片数，返回条件同SrcShardCount</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $NextBilledShardCount <p>下一计费周期生效的分片数，仅与当前生效值不同时返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $NextBilledShardTime <p>下一计费周期分片数的生效时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $PurchaseMode <p>购买模式，仅待支付任务有意义。</p><p>枚举值：</p><ul><li>configFirst： 先配置后购买</li><li>buyFirst： 先购买后配置</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $PendingPaymentExpireTime <p>待支付任务的自动释放时间，仅待支付任务返回。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式，否则返回 <code>yyyy-mm-dd hh:mm:ss</code>（北京时间）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param boolean $HasUnpaidOrder <p>是否存在有效期内的未支付订单</p>
+注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
     {
@@ -484,6 +600,55 @@ class SyncJobInfo extends AbstractModel
 
         if (array_key_exists("DumperResumeCtrl",$param) and $param["DumperResumeCtrl"] !== null) {
             $this->DumperResumeCtrl = $param["DumperResumeCtrl"];
+        }
+
+        if (array_key_exists("SyncTopology",$param) and $param["SyncTopology"] !== null) {
+            $this->SyncTopology = $param["SyncTopology"];
+        }
+
+        if (array_key_exists("GroupId",$param) and $param["GroupId"] !== null) {
+            $this->GroupId = $param["GroupId"];
+        }
+
+        if (array_key_exists("GroupMembers",$param) and $param["GroupMembers"] !== null) {
+            $this->GroupMembers = [];
+            foreach ($param["GroupMembers"] as $key => $value){
+                $obj = new SyncJobInfo();
+                $obj->deserialize($value);
+                array_push($this->GroupMembers, $obj);
+            }
+        }
+
+        if (array_key_exists("GroupMemberType",$param) and $param["GroupMemberType"] !== null) {
+            $this->GroupMemberType = $param["GroupMemberType"];
+        }
+
+        if (array_key_exists("SrcShardCount",$param) and $param["SrcShardCount"] !== null) {
+            $this->SrcShardCount = $param["SrcShardCount"];
+        }
+
+        if (array_key_exists("BilledShardCount",$param) and $param["BilledShardCount"] !== null) {
+            $this->BilledShardCount = $param["BilledShardCount"];
+        }
+
+        if (array_key_exists("NextBilledShardCount",$param) and $param["NextBilledShardCount"] !== null) {
+            $this->NextBilledShardCount = $param["NextBilledShardCount"];
+        }
+
+        if (array_key_exists("NextBilledShardTime",$param) and $param["NextBilledShardTime"] !== null) {
+            $this->NextBilledShardTime = $param["NextBilledShardTime"];
+        }
+
+        if (array_key_exists("PurchaseMode",$param) and $param["PurchaseMode"] !== null) {
+            $this->PurchaseMode = $param["PurchaseMode"];
+        }
+
+        if (array_key_exists("PendingPaymentExpireTime",$param) and $param["PendingPaymentExpireTime"] !== null) {
+            $this->PendingPaymentExpireTime = $param["PendingPaymentExpireTime"];
+        }
+
+        if (array_key_exists("HasUnpaidOrder",$param) and $param["HasUnpaidOrder"] !== null) {
+            $this->HasUnpaidOrder = $param["HasUnpaidOrder"];
         }
     }
 }

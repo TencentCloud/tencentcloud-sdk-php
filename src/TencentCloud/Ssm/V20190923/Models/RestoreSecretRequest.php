@@ -20,18 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * RestoreSecret请求参数结构体
  *
- * @method string getSecretName() 获取指定需要恢复的凭据名称。
- * @method void setSecretName(string $SecretName) 设置指定需要恢复的凭据名称。
+ * @method string getSecretName() 获取<p>指定需要恢复的凭据名称。</p>
+ * @method void setSecretName(string $SecretName) 设置<p>指定需要恢复的凭据名称。</p>
+ * @method string getOwnerUin() 获取<p>凭据所属腾讯云主账号 UIN。指定其他账号时，恢复该账号下计划删除中的凭据。</p><p>参数格式：规范的十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，操作当前账号的凭据；指定其他账号时，需满足集团账号关系、管理角色及权限校验。</p>
+ * @method void setOwnerUin(string $OwnerUin) 设置<p>凭据所属腾讯云主账号 UIN。指定其他账号时，恢复该账号下计划删除中的凭据。</p><p>参数格式：规范的十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，操作当前账号的凭据；指定其他账号时，需满足集团账号关系、管理角色及权限校验。</p>
  */
 class RestoreSecretRequest extends AbstractModel
 {
     /**
-     * @var string 指定需要恢复的凭据名称。
+     * @var string <p>指定需要恢复的凭据名称。</p>
      */
     public $SecretName;
 
     /**
-     * @param string $SecretName 指定需要恢复的凭据名称。
+     * @var string <p>凭据所属腾讯云主账号 UIN。指定其他账号时，恢复该账号下计划删除中的凭据。</p><p>参数格式：规范的十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，操作当前账号的凭据；指定其他账号时，需满足集团账号关系、管理角色及权限校验。</p>
+     */
+    public $OwnerUin;
+
+    /**
+     * @param string $SecretName <p>指定需要恢复的凭据名称。</p>
+     * @param string $OwnerUin <p>凭据所属腾讯云主账号 UIN。指定其他账号时，恢复该账号下计划删除中的凭据。</p><p>参数格式：规范的十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，操作当前账号的凭据；指定其他账号时，需满足集团账号关系、管理角色及权限校验。</p>
      */
     function __construct()
     {
@@ -48,6 +56,10 @@ class RestoreSecretRequest extends AbstractModel
         }
         if (array_key_exists("SecretName",$param) and $param["SecretName"] !== null) {
             $this->SecretName = $param["SecretName"];
+        }
+
+        if (array_key_exists("OwnerUin",$param) and $param["OwnerUin"] !== null) {
+            $this->OwnerUin = $param["OwnerUin"];
         }
     }
 }

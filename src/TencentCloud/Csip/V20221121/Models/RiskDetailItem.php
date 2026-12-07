@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCreateTime(string $CreateTime) 设置<p>首次发现时间</p>
  * @method string getUpdateTime() 获取<p>更新时间</p>
  * @method void setUpdateTime(string $UpdateTime) 设置<p>更新时间</p>
- * @method integer getRiskStatus() 获取<p>风险状态</p>
- * @method void setRiskStatus(integer $RiskStatus) 设置<p>风险状态</p>
+ * @method integer getRiskStatus() 获取<p>风险状态</p><p>枚举值：</p><ul><li>0： 未修复</li><li>1： 已忽略</li><li>2： 已修复</li><li>3： 已标记处置</li><li>4： 无风险</li></ul>
+ * @method void setRiskStatus(integer $RiskStatus) 设置<p>风险状态</p><p>枚举值：</p><ul><li>0： 未修复</li><li>1： 已忽略</li><li>2： 已修复</li><li>3： 已标记处置</li><li>4： 无风险</li></ul>
  * @method string getRiskContent() 获取<p>风险内容</p>
  * @method void setRiskContent(string $RiskContent) 设置<p>风险内容</p>
  * @method string getProvider() 获取<p>云厂商</p>
@@ -44,8 +44,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRiskId(integer $RiskId) 设置<p>风险ID</p>
  * @method string getRiskRuleId() 获取<p>风险规则ID</p>
  * @method void setRiskRuleId(string $RiskRuleId) 设置<p>风险规则ID</p>
- * @method string getCheckStatus() 获取<p>风险验证状态</p>
- * @method void setCheckStatus(string $CheckStatus) 设置<p>风险验证状态</p>
+ * @method string getCheckStatus() 获取<p>风险验证状态</p><p>枚举值：</p><ul><li>completed： 已完成</li><li>failed： 已失败</li><li>running： 验证中</li></ul>
+ * @method void setCheckStatus(string $CheckStatus) 设置<p>风险验证状态</p><p>枚举值：</p><ul><li>completed： 已完成</li><li>failed： 已失败</li><li>running： 验证中</li></ul>
  * @method integer getAppID() 获取<p>用户AppID</p>
  * @method void setAppID(integer $AppID) 设置<p>用户AppID</p>
  * @method string getAssetType() 获取<p>资产类型</p>
@@ -66,7 +66,7 @@ class RiskDetailItem extends AbstractModel
     public $UpdateTime;
 
     /**
-     * @var integer <p>风险状态</p>
+     * @var integer <p>风险状态</p><p>枚举值：</p><ul><li>0： 未修复</li><li>1： 已忽略</li><li>2： 已修复</li><li>3： 已标记处置</li><li>4： 无风险</li></ul>
      */
     public $RiskStatus;
 
@@ -116,7 +116,7 @@ class RiskDetailItem extends AbstractModel
     public $RiskRuleId;
 
     /**
-     * @var string <p>风险验证状态</p>
+     * @var string <p>风险验证状态</p><p>枚举值：</p><ul><li>completed： 已完成</li><li>failed： 已失败</li><li>running： 验证中</li></ul>
      */
     public $CheckStatus;
 
@@ -138,7 +138,7 @@ class RiskDetailItem extends AbstractModel
     /**
      * @param string $CreateTime <p>首次发现时间</p>
      * @param string $UpdateTime <p>更新时间</p>
-     * @param integer $RiskStatus <p>风险状态</p>
+     * @param integer $RiskStatus <p>风险状态</p><p>枚举值：</p><ul><li>0： 未修复</li><li>1： 已忽略</li><li>2： 已修复</li><li>3： 已标记处置</li><li>4： 无风险</li></ul>
      * @param string $RiskContent <p>风险内容</p>
      * @param string $Provider <p>云厂商</p>
      * @param string $ProviderName <p>云厂商名称</p>
@@ -148,7 +148,7 @@ class RiskDetailItem extends AbstractModel
      * @param string $InstanceName <p>实例名称</p>
      * @param integer $RiskId <p>风险ID</p>
      * @param string $RiskRuleId <p>风险规则ID</p>
-     * @param string $CheckStatus <p>风险验证状态</p>
+     * @param string $CheckStatus <p>风险验证状态</p><p>枚举值：</p><ul><li>completed： 已完成</li><li>failed： 已失败</li><li>running： 验证中</li></ul>
      * @param integer $AppID <p>用户AppID</p>
      * @param string $AssetType <p>资产类型</p>
      * @param string $Reason <p>风险忽略原因</p>

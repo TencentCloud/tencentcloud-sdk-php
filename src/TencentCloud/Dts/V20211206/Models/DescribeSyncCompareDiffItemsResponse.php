@@ -26,6 +26,10 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setItems(array $Items) 设置<p>查询结果详情</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getDownloadUrl() 获取<p>完整不一致详情下载URL，仅前端下载使用。</p>
+ * @method void setDownloadUrl(string $DownloadUrl) 设置<p>完整不一致详情下载URL，仅前端下载使用。</p>
+ * @method integer getFullCount() 获取<p>完整不一致行数</p>
+ * @method void setFullCount(integer $FullCount) 设置<p>完整不一致行数</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
@@ -43,6 +47,16 @@ class DescribeSyncCompareDiffItemsResponse extends AbstractModel
     public $Items;
 
     /**
+     * @var string <p>完整不一致详情下载URL，仅前端下载使用。</p>
+     */
+    public $DownloadUrl;
+
+    /**
+     * @var integer <p>完整不一致行数</p>
+     */
+    public $FullCount;
+
+    /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     public $RequestId;
@@ -51,6 +65,8 @@ class DescribeSyncCompareDiffItemsResponse extends AbstractModel
      * @param integer $TotalCount <p>查询结果的数量</p>
      * @param array $Items <p>查询结果详情</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $DownloadUrl <p>完整不一致详情下载URL，仅前端下载使用。</p>
+     * @param integer $FullCount <p>完整不一致行数</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -77,6 +93,14 @@ class DescribeSyncCompareDiffItemsResponse extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->Items, $obj);
             }
+        }
+
+        if (array_key_exists("DownloadUrl",$param) and $param["DownloadUrl"] !== null) {
+            $this->DownloadUrl = $param["DownloadUrl"];
+        }
+
+        if (array_key_exists("FullCount",$param) and $param["FullCount"] !== null) {
+            $this->FullCount = $param["FullCount"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

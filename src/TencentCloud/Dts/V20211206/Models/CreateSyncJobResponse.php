@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateSyncJob返回参数结构体
  *
- * @method array getJobIds() 获取同步任务ids
- * @method void setJobIds(array $JobIds) 设置同步任务ids
+ * @method array getJobIds() 获取<p>同步任务ids</p>
+ * @method void setJobIds(array $JobIds) 设置<p>同步任务ids</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class CreateSyncJobResponse extends AbstractModel
 {
     /**
-     * @var array 同步任务ids
+     * @var array <p>同步任务ids</p>
      */
     public $JobIds;
 
@@ -38,7 +38,7 @@ class CreateSyncJobResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param array $JobIds 同步任务ids
+     * @param array $JobIds <p>同步任务ids</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

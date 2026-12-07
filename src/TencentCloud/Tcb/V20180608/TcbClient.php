@@ -224,6 +224,7 @@ use TencentCloud\Tcb\V20180608\Models as Models;
 流量类指标（如 Flux、Outflow、CDN/CI 流量等）中，云存储、CDN 流量多按天结算，云函数外网出流量按小时，均存在最多约 1 天的对账延迟。
 资源点（Credits）不是独立实时计数，而是由原始用量按 CreditsScale 换算而来，折算随底层原始指标一起更新；免费额度内的消耗通常显示为 0。
 按天用量明细（DailyUsageList）只返回已结算的完整日数据，当前进行中的当日一般不会完整出现在列表中；而指标层级的汇总字段 UsageValue 可能已包含当日实时累计，二者统计口径不同，不能简单相加比对。
+ * @method Models\DescribePlatformHTTPServiceCachePurgeTaskResponse DescribePlatformHTTPServiceCachePurgeTask(Models\DescribePlatformHTTPServiceCachePurgeTaskRequest $req) 本接口DescribePlatformHTTPServiceCachePurgeTask为只读查询，不修改任何缓存或平台资源，仅返回指定平台下域名缓存刷新任务的状态与时间等信息。通过PurgePlatformHTTPServiceCache清除域名缓存后，可通过此接口传入任务id可查询清除任务状态、时间、缓存类型等信息。也可通过此接口查询历史任务记录。
  * @method Models\DescribePlatformHTTPServiceRouteResponse DescribePlatformHTTPServiceRoute(Models\DescribePlatformHTTPServiceRouteRequest $req) 本接口DescribeHTTPServiceRoute用于查询平台版下HTTP访问服务路由信息。可通过Filters过滤。如果不存在不会返回错误。HTTP访问服务提供了默认域名，通过本接口可直接获取默认域名。前置需已开通 HTTP 访问服务；调用CreateHTTPServiceRoute或者ModifyHTTPServiceRoute后可使用本接口查询创建或者修改结果
  * @method Models\DescribePlatformsResponse DescribePlatforms(Models\DescribePlatformsRequest $req) 查询平台版资源信息列表，返回信息包括
 
@@ -310,6 +311,7 @@ Id、Secret、CreatedAt、Meta 等字段在该接口中不可修改，当客户�
  * @method Models\ModifyUserResponse ModifyUser(Models\ModifyUserRequest $req) 修改tcb用户
  * @method Models\PreviewPGUserMigrationsResponse PreviewPGUserMigrations(Models\PreviewPGUserMigrationsRequest $req) 本接口（PreviewPGUserMigrations）用于预览SQL migrations 在远端的执行计划，不实际执行SQL。
  * @method Models\PurgeHTTPServiceCacheResponse PurgeHTTPServiceCache(Models\PurgeHTTPServiceCacheRequest $req) 本接口PurgeHTTPServiceCache为异步操作，清除指定环境下 HTTPService 域名的缓存，操作不可逆，仅影响指定 Domain 的缓存命中，不影响源站数据。用于清除HTTP访问服务域名缓存。支持刷新CDN和EO两种类型。清除缓存后会生成任务id，通过DescribeHTTPServiceCachePurgeTask传入任务id可查询任务进度和详细信息。
+ * @method Models\PurgePlatformHTTPServiceCacheResponse PurgePlatformHTTPServiceCache(Models\PurgePlatformHTTPServiceCacheRequest $req) 本接口PurgePlatformHTTPServiceCache为异步操作，清除指定平台下 HTTPService 域名的缓存，操作不可逆，仅影响指定 Domain 的缓存命中，不影响源站数据。用于清除HTTP访问服务域名缓存。支持刷新CDN和EO两种类型。清除缓存后会生成任务id，通过DescribePlatformHTTPServiceCachePurgeTask传入任务id可查询任务进度和详细信息。
  * @method Models\PushPGUserMigrationsResponse PushPGUserMigrations(Models\PushPGUserMigrationsRequest $req) 本接口（PushPGUserMigrations）用于批量应用Migrations。
  * @method Models\ReleaseEnvResponse ReleaseEnv(Models\ReleaseEnvRequest $req) 从环境池里立即取出1个环境
  * @method Models\RenewEnvResponse RenewEnv(Models\RenewEnvRequest $req) 本接口用于云开发环境套餐续费。

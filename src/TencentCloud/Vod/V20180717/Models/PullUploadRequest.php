@@ -50,6 +50,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSourceContext(string $SourceContext) 设置<p>来源上下文，用于透传用户请求信息，<a href="/document/product/266/7830">上传完成回调</a> 将返回该字段值，最长 250 个字符。</p>
  * @method string getMediaStoragePath() 获取<p>媒体存储路径，以/开头。<br>只有<a href="https://cloud.tencent.com/document/product/266/126825">FileID + Path 模式</a>的子应用可以指定存储路径。</p>
  * @method void setMediaStoragePath(string $MediaStoragePath) 设置<p>媒体存储路径，以/开头。<br>只有<a href="https://cloud.tencent.com/document/product/266/126825">FileID + Path 模式</a>的子应用可以指定存储路径。</p>
+ * @method array getTags() 获取<p>标签。</p>
+ * @method void setTags(array $Tags) 设置<p>标签。</p>
  */
 class PullUploadRequest extends AbstractModel
 {
@@ -129,6 +131,11 @@ class PullUploadRequest extends AbstractModel
     public $MediaStoragePath;
 
     /**
+     * @var array <p>标签。</p>
+     */
+    public $Tags;
+
+    /**
      * @param string $MediaUrl <p>要拉取的媒体 URL，暂不支持拉取 Dash 格式（可以支持 HLS）。<br>支持的扩展名详见<a href="https://cloud.tencent.com/document/product/266/9760#.E5.AA.92.E4.BD.93.E7.B1.BB.E5.9E.8B">媒体类型</a>。请确保媒体 URL 可以访问。</p>
      * @param string $MediaType <p>媒体文件类型（扩展名），支持的类型详见<a href="https://cloud.tencent.com/document/product/266/9760#.E5.AA.92.E4.BD.93.E7.B1.BB.E5.9E.8B">媒体类型</a>。<br>如果 MediaType 不填或取值为空字符串，将根据 MediaUrl 自动获取文件类型。</p>
      * @param integer $SubAppId <p><b>点播<a href="/document/product/266/14574">应用</a> ID。从2023年12月25日起开通点播的客户，如访问点播应用中的资源（无论是默认应用还是新创建的应用），必须将该字段填写为应用 ID。</b></p>
@@ -144,6 +151,7 @@ class PullUploadRequest extends AbstractModel
      * @param string $ExtInfo <p>保留字段，特殊用途时使用。</p>
      * @param string $SourceContext <p>来源上下文，用于透传用户请求信息，<a href="/document/product/266/7830">上传完成回调</a> 将返回该字段值，最长 250 个字符。</p>
      * @param string $MediaStoragePath <p>媒体存储路径，以/开头。<br>只有<a href="https://cloud.tencent.com/document/product/266/126825">FileID + Path 模式</a>的子应用可以指定存储路径。</p>
+     * @param array $Tags <p>标签。</p>
      */
     function __construct()
     {
@@ -216,6 +224,10 @@ class PullUploadRequest extends AbstractModel
 
         if (array_key_exists("MediaStoragePath",$param) and $param["MediaStoragePath"] !== null) {
             $this->MediaStoragePath = $param["MediaStoragePath"];
+        }
+
+        if (array_key_exists("Tags",$param) and $param["Tags"] !== null) {
+            $this->Tags = $param["Tags"];
         }
     }
 }

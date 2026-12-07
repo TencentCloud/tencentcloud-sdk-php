@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeReverseShellEventInfo请求参数结构体
  *
- * @method integer getId() 获取事件id
- * @method void setId(integer $Id) 设置事件id
+ * @method integer getId() 获取<p>事件id</p>
+ * @method void setId(integer $Id) 设置<p>事件id</p>
  */
 class DescribeReverseShellEventInfoRequest extends AbstractModel
 {
     /**
-     * @var integer 事件id
+     * @var integer <p>事件id</p>
      */
     public $Id;
 
     /**
-     * @param integer $Id 事件id
+     * @param integer $Id <p>事件id</p>
      */
     function __construct()
     {

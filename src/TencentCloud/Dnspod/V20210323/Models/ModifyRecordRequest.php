@@ -38,8 +38,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRecordLineId(string $RecordLineId) 设置<p>线路的 ID，可以通过接口DescribeRecordLineList查看当前域名允许的线路信息，比如：10=1。参数RecordLineId优先级高于RecordLine，如果同时传递二者，优先使用RecordLineId参数。</p>
  * @method integer getMX() 获取<p>MX 优先级，当记录类型是 MX、HTTPS、SVCB 时必填，范围0-65535。</p><p>取值范围：[0, 65535]</p>
  * @method void setMX(integer $MX) 设置<p>MX 优先级，当记录类型是 MX、HTTPS、SVCB 时必填，范围0-65535。</p><p>取值范围：[0, 65535]</p>
- * @method integer getTTL() 获取<p>TTL，范围1-604800，不同等级域名最小值不同。</p>
- * @method void setTTL(integer $TTL) 设置<p>TTL，范围1-604800，不同等级域名最小值不同。</p>
+ * @method integer getTTL() 获取<p>TTL，范围1-604800（单位：秒），不同等级域名最小值不同。</p>
+ * @method void setTTL(integer $TTL) 设置<p>TTL，范围1-604800（单位：秒），不同等级域名最小值不同。</p>
  * @method integer getWeight() 获取<p>权重信息，0到100的整数。0 表示关闭，不传该参数，表示不设置权重信息。</p>
  * @method void setWeight(integer $Weight) 设置<p>权重信息，0到100的整数。0 表示关闭，不传该参数，表示不设置权重信息。</p>
  * @method string getStatus() 获取<p>记录初始状态，取值范围为 ENABLE 和 DISABLE 。默认为 ENABLE ，如果传入 DISABLE，解析不会生效，也不会验证负载均衡的限制。</p>
@@ -97,7 +97,7 @@ class ModifyRecordRequest extends AbstractModel
     public $MX;
 
     /**
-     * @var integer <p>TTL，范围1-604800，不同等级域名最小值不同。</p>
+     * @var integer <p>TTL，范围1-604800（单位：秒），不同等级域名最小值不同。</p>
      */
     public $TTL;
 
@@ -131,7 +131,7 @@ class ModifyRecordRequest extends AbstractModel
      * @param string $SubDomain <p>主机记录，如 www，如果不传，默认为 @。</p>
      * @param string $RecordLineId <p>线路的 ID，可以通过接口DescribeRecordLineList查看当前域名允许的线路信息，比如：10=1。参数RecordLineId优先级高于RecordLine，如果同时传递二者，优先使用RecordLineId参数。</p>
      * @param integer $MX <p>MX 优先级，当记录类型是 MX、HTTPS、SVCB 时必填，范围0-65535。</p><p>取值范围：[0, 65535]</p>
-     * @param integer $TTL <p>TTL，范围1-604800，不同等级域名最小值不同。</p>
+     * @param integer $TTL <p>TTL，范围1-604800（单位：秒），不同等级域名最小值不同。</p>
      * @param integer $Weight <p>权重信息，0到100的整数。0 表示关闭，不传该参数，表示不设置权重信息。</p>
      * @param string $Status <p>记录初始状态，取值范围为 ENABLE 和 DISABLE 。默认为 ENABLE ，如果传入 DISABLE，解析不会生效，也不会验证负载均衡的限制。</p>
      * @param string $Remark <p>记录的备注信息。传空删除备注。</p>

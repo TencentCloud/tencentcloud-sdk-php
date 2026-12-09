@@ -36,8 +36,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setBasePath(string $BasePath) 设置<p>统一前缀路径（可选）。例如 /v1/openai。</p>
  * @method string getDescription() 获取<p>模型 API 描述。最长 200 字符。</p>
  * @method void setDescription(string $Description) 设置<p>模型 API 描述。最长 200 字符。</p>
- * @method CloudNativeAPIGatewayLLMModelServiceRoute getModelServiceRoute() 获取<p>多模型服务路由策略。ListModelServiceId 多于 1 项时必填。</p>
- * @method void setModelServiceRoute(CloudNativeAPIGatewayLLMModelServiceRoute $ModelServiceRoute) 设置<p>多模型服务路由策略。ListModelServiceId 多于 1 项时必填。</p>
+ * @method CloudNativeAPIGatewayLLMModelServiceRoute getModelServiceRoute() 获取多模型服务路由策略。AUTO 智能压缩通过 AutoRouteConfig.CompressionEnabled 控制；修改路由为整体替换，不传此开关视为关闭智能压缩。
+ * @method void setModelServiceRoute(CloudNativeAPIGatewayLLMModelServiceRoute $ModelServiceRoute) 设置多模型服务路由策略。AUTO 智能压缩通过 AutoRouteConfig.CompressionEnabled 控制；修改路由为整体替换，不传此开关视为关闭智能压缩。
  * @method array getMatchHeaders() 获取<p>Header 路由匹配规则。当前仅支持 Operator=exact。</p>
  * @method void setMatchHeaders(array $MatchHeaders) 设置<p>Header 路由匹配规则。当前仅支持 Operator=exact。</p>
  * @method boolean getEnableCrossServiceFallback() 获取<p>是否启用跨服务 Fallback。开启后需提供 CrossServiceFallbackConfig。</p>
@@ -50,8 +50,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setLogConfig(AIGWLogConfig $LogConfig) 设置<p>日志输出配置（请求/响应 payload 落 LLM Log）。需要网关版本 ≥ 3.9.4。</p>
  * @method AIGWRerankMaxDocumentsConfig getMaxDocumentsConfig() 获取<p>Rerank场景最大文档数高级配置</p>
  * @method void setMaxDocumentsConfig(AIGWRerankMaxDocumentsConfig $MaxDocumentsConfig) 设置<p>Rerank场景最大文档数高级配置</p>
- * @method AIGWSensitiveWordRoute getSensitiveWordRoute() 获取<p>敏感词路由配置</p>
- * @method void setSensitiveWordRoute(AIGWSensitiveWordRoute $SensitiveWordRoute) 设置<p>敏感词路由配置</p>
+ * @method AIGWSensitiveWordRoute getSensitiveWordRoute() 获取敏感信息路由配置。PolicyIds 可选择已启用且生效范围覆盖本模型 API 的内容安全策略，最多 10 个，不得重复。
+ * @method void setSensitiveWordRoute(AIGWSensitiveWordRoute $SensitiveWordRoute) 设置敏感信息路由配置。PolicyIds 可选择已启用且生效范围覆盖本模型 API 的内容安全策略，最多 10 个，不得重复。
  * @method AIGWPriorityScheduleConfig getPriorityScheduleConfig() 获取<p>请求优先级调度配置</p>
  * @method void setPriorityScheduleConfig(AIGWPriorityScheduleConfig $PriorityScheduleConfig) 设置<p>请求优先级调度配置</p>
  * @method AIGWModelNameRoute getModelNameRoute() 获取<p>按请求体顶层 model 字段选择模型 API 的入口路由配置。传入对象即启用，ModelNames 须为非空列表；不传表示不启用。仅用于 Chat 场景下受支持的 POST 路由：openai 协议的 /v1/chat/completions、/v1/responses，或 anthropic 协议的 /v1/messages。公有云要求网关版本不低于 3.9.8，TCS 要求不低于 3.9.6。</p>
@@ -102,7 +102,7 @@ class CreateCloudNativeAPIGatewayLLMModelAPIRequest extends AbstractModel
     public $Description;
 
     /**
-     * @var CloudNativeAPIGatewayLLMModelServiceRoute <p>多模型服务路由策略。ListModelServiceId 多于 1 项时必填。</p>
+     * @var CloudNativeAPIGatewayLLMModelServiceRoute 多模型服务路由策略。AUTO 智能压缩通过 AutoRouteConfig.CompressionEnabled 控制；修改路由为整体替换，不传此开关视为关闭智能压缩。
      */
     public $ModelServiceRoute;
 
@@ -137,7 +137,7 @@ class CreateCloudNativeAPIGatewayLLMModelAPIRequest extends AbstractModel
     public $MaxDocumentsConfig;
 
     /**
-     * @var AIGWSensitiveWordRoute <p>敏感词路由配置</p>
+     * @var AIGWSensitiveWordRoute 敏感信息路由配置。PolicyIds 可选择已启用且生效范围覆盖本模型 API 的内容安全策略，最多 10 个，不得重复。
      */
     public $SensitiveWordRoute;
 
@@ -165,14 +165,14 @@ class CreateCloudNativeAPIGatewayLLMModelAPIRequest extends AbstractModel
      * @param array $RouteList <p>路由列表，至少 1 条。每条包含 Methods/Paths/Hosts 等 Kong 路由属性。</p>
      * @param string $BasePath <p>统一前缀路径（可选）。例如 /v1/openai。</p>
      * @param string $Description <p>模型 API 描述。最长 200 字符。</p>
-     * @param CloudNativeAPIGatewayLLMModelServiceRoute $ModelServiceRoute <p>多模型服务路由策略。ListModelServiceId 多于 1 项时必填。</p>
+     * @param CloudNativeAPIGatewayLLMModelServiceRoute $ModelServiceRoute 多模型服务路由策略。AUTO 智能压缩通过 AutoRouteConfig.CompressionEnabled 控制；修改路由为整体替换，不传此开关视为关闭智能压缩。
      * @param array $MatchHeaders <p>Header 路由匹配规则。当前仅支持 Operator=exact。</p>
      * @param boolean $EnableCrossServiceFallback <p>是否启用跨服务 Fallback。开启后需提供 CrossServiceFallbackConfig。</p>
      * @param AIGWCrossServiceFallbackConfig $CrossServiceFallbackConfig <p>跨服务 Fallback 配置。EnableCrossServiceFallback=true 时必填。</p>
      * @param AIGWTagFilter $TagFilter <p>标签过滤策略。需要网关版本 ≥ 3.9.4。</p>
      * @param AIGWLogConfig $LogConfig <p>日志输出配置（请求/响应 payload 落 LLM Log）。需要网关版本 ≥ 3.9.4。</p>
      * @param AIGWRerankMaxDocumentsConfig $MaxDocumentsConfig <p>Rerank场景最大文档数高级配置</p>
-     * @param AIGWSensitiveWordRoute $SensitiveWordRoute <p>敏感词路由配置</p>
+     * @param AIGWSensitiveWordRoute $SensitiveWordRoute 敏感信息路由配置。PolicyIds 可选择已启用且生效范围覆盖本模型 API 的内容安全策略，最多 10 个，不得重复。
      * @param AIGWPriorityScheduleConfig $PriorityScheduleConfig <p>请求优先级调度配置</p>
      * @param AIGWModelNameRoute $ModelNameRoute <p>按请求体顶层 model 字段选择模型 API 的入口路由配置。传入对象即启用，ModelNames 须为非空列表；不传表示不启用。仅用于 Chat 场景下受支持的 POST 路由：openai 协议的 /v1/chat/completions、/v1/responses，或 anthropic 协议的 /v1/messages。公有云要求网关版本不低于 3.9.8，TCS 要求不低于 3.9.6。</p>
      * @param string $StandardModelName <p>单模型 API 的顶层标准模型名称。仅当 ListModelServiceId 包含一个模型服务且未配置 ModelServiceRoute 时可设置；多模型场景应在对应路由或降级条目中配置。仅对应 TIONE 模型服务时可配置。非空值最长 256 字节，支持中文、英文、数字、下划线和短横线，须以中文、英文或数字开头。同一网关内不同模型 API 不得使用相同的标准模型名称；同一模型 API 内同一模型服务在多处配置时须保持一致。</p>

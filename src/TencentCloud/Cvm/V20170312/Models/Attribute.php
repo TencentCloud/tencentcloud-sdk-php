@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 属性信息
  *
- * @method string getUserData() 获取实例的自定义数据。
- * @method void setUserData(string $UserData) 设置实例的自定义数据。
+ * @method string getUserData() 获取<p>实例的自定义数据。</p>
+ * @method void setUserData(string $UserData) 设置<p>实例的自定义数据。</p>
  */
 class Attribute extends AbstractModel
 {
     /**
-     * @var string 实例的自定义数据。
+     * @var string <p>实例的自定义数据。</p>
      */
     public $UserData;
 
     /**
-     * @param string $UserData 实例的自定义数据。
+     * @param string $UserData <p>实例的自定义数据。</p>
      */
     function __construct()
     {

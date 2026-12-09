@@ -32,6 +32,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setVideoList(array $VideoList) 设置<p>视频相关信息</p>
  * @method boolean getIsStaticEvent() 获取<p>是否为图片事件</p><p>枚举值：</p><ul><li>true： 图片事件</li><li>false： 视频事件</li></ul>
  * @method void setIsStaticEvent(boolean $IsStaticEvent) 设置<p>是否为图片事件</p><p>枚举值：</p><ul><li>true： 图片事件</li><li>false： 视频事件</li></ul>
+ * @method string getData() 获取<p>事件自定义参数</p>
+ * @method void setData(string $Data) 设置<p>事件自定义参数</p>
+ * @method string getUploadStatus() 获取<p>事件录像上传状态，Finished: 全部上传成功 Partial: 部分上传成功 Failed: 上传失败</p>
+ * @method void setUploadStatus(string $UploadStatus) 设置<p>事件录像上传状态，Finished: 全部上传成功 Partial: 部分上传成功 Failed: 上传失败</p>
  */
 class VodCloudStorageEvent extends AbstractModel
 {
@@ -66,12 +70,24 @@ class VodCloudStorageEvent extends AbstractModel
     public $IsStaticEvent;
 
     /**
+     * @var string <p>事件自定义参数</p>
+     */
+    public $Data;
+
+    /**
+     * @var string <p>事件录像上传状态，Finished: 全部上传成功 Partial: 部分上传成功 Failed: 上传失败</p>
+     */
+    public $UploadStatus;
+
+    /**
      * @param string $EventId <p>事件id</p>
      * @param string $ThumbnailUrl <p>缩略图url</p>
      * @param integer $EventStartTime <p>事件开始时间</p>
      * @param integer $EventEndTime <p>事件结束时间</p>
      * @param array $VideoList <p>视频相关信息</p>
      * @param boolean $IsStaticEvent <p>是否为图片事件</p><p>枚举值：</p><ul><li>true： 图片事件</li><li>false： 视频事件</li></ul>
+     * @param string $Data <p>事件自定义参数</p>
+     * @param string $UploadStatus <p>事件录像上传状态，Finished: 全部上传成功 Partial: 部分上传成功 Failed: 上传失败</p>
      */
     function __construct()
     {
@@ -113,6 +129,14 @@ class VodCloudStorageEvent extends AbstractModel
 
         if (array_key_exists("IsStaticEvent",$param) and $param["IsStaticEvent"] !== null) {
             $this->IsStaticEvent = $param["IsStaticEvent"];
+        }
+
+        if (array_key_exists("Data",$param) and $param["Data"] !== null) {
+            $this->Data = $param["Data"];
+        }
+
+        if (array_key_exists("UploadStatus",$param) and $param["UploadStatus"] !== null) {
+            $this->UploadStatus = $param["UploadStatus"];
         }
     }
 }

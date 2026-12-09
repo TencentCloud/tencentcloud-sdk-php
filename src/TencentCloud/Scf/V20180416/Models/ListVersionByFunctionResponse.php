@@ -20,29 +20,29 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ListVersionByFunction返回参数结构体
  *
- * @method array getFunctionVersion() 获取函数版本。
- * @method void setFunctionVersion(array $FunctionVersion) 设置函数版本。
- * @method array getVersions() 获取函数版本列表。
- * @method void setVersions(array $Versions) 设置函数版本列表。
- * @method integer getTotalCount() 获取函数版本总数。
- * @method void setTotalCount(integer $TotalCount) 设置函数版本总数。
+ * @method array getFunctionVersion() 获取<p>函数版本。</p>
+ * @method void setFunctionVersion(array $FunctionVersion) 设置<p>函数版本。</p>
+ * @method array getVersions() 获取<p>函数版本列表。</p>
+ * @method void setVersions(array $Versions) 设置<p>函数版本列表。</p>
+ * @method integer getTotalCount() 获取<p>函数版本总数。</p>
+ * @method void setTotalCount(integer $TotalCount) 设置<p>函数版本总数。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class ListVersionByFunctionResponse extends AbstractModel
 {
     /**
-     * @var array 函数版本。
+     * @var array <p>函数版本。</p>
      */
     public $FunctionVersion;
 
     /**
-     * @var array 函数版本列表。
+     * @var array <p>函数版本列表。</p>
      */
     public $Versions;
 
     /**
-     * @var integer 函数版本总数。
+     * @var integer <p>函数版本总数。</p>
      */
     public $TotalCount;
 
@@ -52,9 +52,9 @@ class ListVersionByFunctionResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param array $FunctionVersion 函数版本。
-     * @param array $Versions 函数版本列表。
-     * @param integer $TotalCount 函数版本总数。
+     * @param array $FunctionVersion <p>函数版本。</p>
+     * @param array $Versions <p>函数版本列表。</p>
+     * @param integer $TotalCount <p>函数版本总数。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

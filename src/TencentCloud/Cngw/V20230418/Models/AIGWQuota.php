@@ -42,14 +42,14 @@ use TencentCloud\Common\AbstractModel;
  * @method void setModifyTime(string $ModifyTime) 设置<p>更新时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
  * @method string getSource() 获取<p>配额类型，手动配额还是默认配额</p>
  * @method void setSource(string $Source) 设置<p>配额类型，手动配额还是默认配额</p>
- * @method string getExceedAction() 获取<p>配额超限行为</p><p>枚举值：</p><ul><li>Reject： 拒绝消费者请求</li><li>AllowOverage： 允许超限</li></ul>
- * @method void setExceedAction(string $ExceedAction) 设置<p>配额超限行为</p><p>枚举值：</p><ul><li>Reject： 拒绝消费者请求</li><li>AllowOverage： 允许超限</li></ul>
+ * @method string getExceedAction() 获取<p>配额超限行为</p><p>枚举值：</p><ul><li>Reject： 拒绝请求</li><li>AllowOverage： 允许超支</li></ul>
+ * @method void setExceedAction(string $ExceedAction) 设置<p>配额超限行为</p><p>枚举值：</p><ul><li>Reject： 拒绝请求</li><li>AllowOverage： 允许超支</li></ul>
  * @method string getCacheHitStat() 获取<p>缓存是否计入限额</p><p>枚举值：</p><ul><li>Full： 全量计入</li><li>Exclude： 不计入网关缓存命中部分</li></ul>
  * @method void setCacheHitStat(string $CacheHitStat) 设置<p>缓存是否计入限额</p><p>枚举值：</p><ul><li>Full： 全量计入</li><li>Exclude： 不计入网关缓存命中部分</li></ul>
- * @method integer getExceedPercentage() 获取<p>超限百分比</p><p>默认值：0</p><p>Consumer 的超量百分比，指定模型服务配额默认为 0；ConsumerGroup 固定为 0。</p><p>举例：20，超出设置额度的20%，可用额度为（1+20%）*QuotaLimit。当SetExceedPercentage=true时，条件必选。</p>
- * @method void setExceedPercentage(integer $ExceedPercentage) 设置<p>超限百分比</p><p>默认值：0</p><p>Consumer 的超量百分比，指定模型服务配额默认为 0；ConsumerGroup 固定为 0。</p><p>举例：20，超出设置额度的20%，可用额度为（1+20%）*QuotaLimit。当SetExceedPercentage=true时，条件必选。</p>
- * @method boolean getSetExceedPercentage() 获取<p>是否设置超限百分比</p><p>仅 Consumer 的 AllowOverage 场景可用，指定模型服务的配额必须为 false；ConsumerGroup 必须为 false。</p><p>枚举值：</p><ul><li>true： 设置超限百分比</li><li>false： 不设置超限百分比，即不设上限</li></ul><p>默认值：false</p><p>当ExceedAction=AllowOverage时，条件必选。</p>
- * @method void setSetExceedPercentage(boolean $SetExceedPercentage) 设置<p>是否设置超限百分比</p><p>仅 Consumer 的 AllowOverage 场景可用，指定模型服务的配额必须为 false；ConsumerGroup 必须为 false。</p><p>枚举值：</p><ul><li>true： 设置超限百分比</li><li>false： 不设置超限百分比，即不设上限</li></ul><p>默认值：false</p><p>当ExceedAction=AllowOverage时，条件必选。</p>
+ * @method integer getExceedPercentage() 获取<p>超限比例</p><p>Consumer 的超量百分比，指定模型服务配额默认为0；ConsumerGroup 固定为 0。</p>
+ * @method void setExceedPercentage(integer $ExceedPercentage) 设置<p>超限比例</p><p>Consumer 的超量百分比，指定模型服务配额默认为0；ConsumerGroup 固定为 0。</p>
+ * @method boolean getSetExceedPercentage() 获取<p>设置超限</p><p>是否设置超量百分比，仅 Consumer 的 AllowOverage 场景可用，指定模型服务的配额必须为false；ConsumerGroup 必须为 false。</p>
+ * @method void setSetExceedPercentage(boolean $SetExceedPercentage) 设置<p>设置超限</p><p>是否设置超量百分比，仅 Consumer 的 AllowOverage 场景可用，指定模型服务的配额必须为false；ConsumerGroup 必须为 false。</p>
  * @method string getScope() 获取<p>Consumer粒度某资源对象的配额范围，支持：全部模型服务（all）、指定模型服务（specified）</p><p>枚举值：</p><ul><li>All： 全部</li><li>Specified： 指定</li></ul><p>默认值：All</p>
  * @method void setScope(string $Scope) 设置<p>Consumer粒度某资源对象的配额范围，支持：全部模型服务（all）、指定模型服务（specified）</p><p>枚举值：</p><ul><li>All： 全部</li><li>Specified： 指定</li></ul><p>默认值：All</p>
  * @method string getSubResourceType() 获取<p>Consumer粒度配额的资源类型，如“模型服务”</p><p>枚举值：</p><ul><li>ModelService： 模型服务</li></ul><p>默认值：ModelService</p>
@@ -72,6 +72,20 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAlarmLevel(string $AlarmLevel) 设置<p>预警级别</p><p>枚举值：</p><ul><li>Normal： 正常</li><li>Warning： 预警</li><li>NearLimit： 临近超限</li><li>Exceeded： 超限</li></ul> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
  * @method integer getSecretKeyCount() 获取<p>关联消费者密钥数量。ConsumerGroup 规则固定为 0。</p>
  * @method void setSecretKeyCount(integer $SecretKeyCount) 设置<p>关联消费者密钥数量。ConsumerGroup 规则固定为 0。</p>
+ * @method boolean getQuotaCarryOverEnabled() 获取<p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+ * @method void setQuotaCarryOverEnabled(boolean $QuotaCarryOverEnabled) 设置<p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+ * @method integer getQuotaCarryOverLimit() 获取<p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+ * @method void setQuotaCarryOverLimit(integer $QuotaCarryOverLimit) 设置<p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+ * @method integer getQuotaCarryInAmount() 获取<p>本期结转转入额度，未开启/本期无转入/维度不支持结转时为 0</p>
+ * @method void setQuotaCarryInAmount(integer $QuotaCarryInAmount) 设置<p>本期结转转入额度，未开启/本期无转入/维度不支持结转时为 0</p>
+ * @method integer getEffectiveLimit() 获取<p>本期有效额度，= QuotaLimit + QuotaCarryInAmount（AllowOverage 场景叠加超支百分比）。未开启结转时 EffectiveLimit 退化为现状逻辑下的有效硬上限，不受影响</p>
+ * @method void setEffectiveLimit(integer $EffectiveLimit) 设置<p>本期有效额度，= QuotaLimit + QuotaCarryInAmount（AllowOverage 场景叠加超支百分比）。未开启结转时 EffectiveLimit 退化为现状逻辑下的有效硬上限，不受影响</p>
+ * @method string getUsageStatus() 获取<p>用户配额的用量状态。Available 表示指定用户的用量可读，Unavailable 表示暂时无法读取，NotApplicable 表示每个用户模板没有单一用量。仅用户配额返回。</p>
+ * @method void setUsageStatus(string $UsageStatus) 设置<p>用户配额的用量状态。Available 表示指定用户的用量可读，Unavailable 表示暂时无法读取，NotApplicable 表示每个用户模板没有单一用量。仅用户配额返回。</p>
+ * @method string getUserScope() 获取<p>用户范围。Each 表示每个用户独立计量，Specified 表示指定用户。仅用户配额返回。</p>
+ * @method void setUserScope(string $UserScope) 设置<p>用户范围。Each 表示每个用户独立计量，Specified 表示指定用户。仅用户配额返回。</p>
+ * @method string getUserId() 获取<p>规范化后的用户 ID，区分大小写。仅指定用户配额返回。</p>
+ * @method void setUserId(string $UserId) 设置<p>规范化后的用户 ID，区分大小写。仅指定用户配额返回。</p>
  */
 class AIGWQuota extends AbstractModel
 {
@@ -131,7 +145,7 @@ class AIGWQuota extends AbstractModel
     public $Source;
 
     /**
-     * @var string <p>配额超限行为</p><p>枚举值：</p><ul><li>Reject： 拒绝消费者请求</li><li>AllowOverage： 允许超限</li></ul>
+     * @var string <p>配额超限行为</p><p>枚举值：</p><ul><li>Reject： 拒绝请求</li><li>AllowOverage： 允许超支</li></ul>
      */
     public $ExceedAction;
 
@@ -141,12 +155,12 @@ class AIGWQuota extends AbstractModel
     public $CacheHitStat;
 
     /**
-     * @var integer <p>超限百分比</p><p>默认值：0</p><p>Consumer 的超量百分比，指定模型服务配额默认为 0；ConsumerGroup 固定为 0。</p><p>举例：20，超出设置额度的20%，可用额度为（1+20%）*QuotaLimit。当SetExceedPercentage=true时，条件必选。</p>
+     * @var integer <p>超限比例</p><p>Consumer 的超量百分比，指定模型服务配额默认为0；ConsumerGroup 固定为 0。</p>
      */
     public $ExceedPercentage;
 
     /**
-     * @var boolean <p>是否设置超限百分比</p><p>仅 Consumer 的 AllowOverage 场景可用，指定模型服务的配额必须为 false；ConsumerGroup 必须为 false。</p><p>枚举值：</p><ul><li>true： 设置超限百分比</li><li>false： 不设置超限百分比，即不设上限</li></ul><p>默认值：false</p><p>当ExceedAction=AllowOverage时，条件必选。</p>
+     * @var boolean <p>设置超限</p><p>是否设置超量百分比，仅 Consumer 的 AllowOverage 场景可用，指定模型服务的配额必须为false；ConsumerGroup 必须为 false。</p>
      */
     public $SetExceedPercentage;
 
@@ -202,6 +216,41 @@ class AIGWQuota extends AbstractModel
     public $SecretKeyCount;
 
     /**
+     * @var boolean <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+     */
+    public $QuotaCarryOverEnabled;
+
+    /**
+     * @var integer <p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+     */
+    public $QuotaCarryOverLimit;
+
+    /**
+     * @var integer <p>本期结转转入额度，未开启/本期无转入/维度不支持结转时为 0</p>
+     */
+    public $QuotaCarryInAmount;
+
+    /**
+     * @var integer <p>本期有效额度，= QuotaLimit + QuotaCarryInAmount（AllowOverage 场景叠加超支百分比）。未开启结转时 EffectiveLimit 退化为现状逻辑下的有效硬上限，不受影响</p>
+     */
+    public $EffectiveLimit;
+
+    /**
+     * @var string <p>用户配额的用量状态。Available 表示指定用户的用量可读，Unavailable 表示暂时无法读取，NotApplicable 表示每个用户模板没有单一用量。仅用户配额返回。</p>
+     */
+    public $UsageStatus;
+
+    /**
+     * @var string <p>用户范围。Each 表示每个用户独立计量，Specified 表示指定用户。仅用户配额返回。</p>
+     */
+    public $UserScope;
+
+    /**
+     * @var string <p>规范化后的用户 ID，区分大小写。仅指定用户配额返回。</p>
+     */
+    public $UserId;
+
+    /**
      * @param string $Id <p>Id</p>
      * @param string $ResourceType <p>资源类型</p><p>枚举值：</p><ul><li>Consumer： 消费者</li></ul>
      * @param string $ResourceId <p>资源 id</p>
@@ -213,10 +262,10 @@ class AIGWQuota extends AbstractModel
      * @param string $CreateTime <p>创建时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
      * @param string $ModifyTime <p>更新时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
      * @param string $Source <p>配额类型，手动配额还是默认配额</p>
-     * @param string $ExceedAction <p>配额超限行为</p><p>枚举值：</p><ul><li>Reject： 拒绝消费者请求</li><li>AllowOverage： 允许超限</li></ul>
+     * @param string $ExceedAction <p>配额超限行为</p><p>枚举值：</p><ul><li>Reject： 拒绝请求</li><li>AllowOverage： 允许超支</li></ul>
      * @param string $CacheHitStat <p>缓存是否计入限额</p><p>枚举值：</p><ul><li>Full： 全量计入</li><li>Exclude： 不计入网关缓存命中部分</li></ul>
-     * @param integer $ExceedPercentage <p>超限百分比</p><p>默认值：0</p><p>Consumer 的超量百分比，指定模型服务配额默认为 0；ConsumerGroup 固定为 0。</p><p>举例：20，超出设置额度的20%，可用额度为（1+20%）*QuotaLimit。当SetExceedPercentage=true时，条件必选。</p>
-     * @param boolean $SetExceedPercentage <p>是否设置超限百分比</p><p>仅 Consumer 的 AllowOverage 场景可用，指定模型服务的配额必须为 false；ConsumerGroup 必须为 false。</p><p>枚举值：</p><ul><li>true： 设置超限百分比</li><li>false： 不设置超限百分比，即不设上限</li></ul><p>默认值：false</p><p>当ExceedAction=AllowOverage时，条件必选。</p>
+     * @param integer $ExceedPercentage <p>超限比例</p><p>Consumer 的超量百分比，指定模型服务配额默认为0；ConsumerGroup 固定为 0。</p>
+     * @param boolean $SetExceedPercentage <p>设置超限</p><p>是否设置超量百分比，仅 Consumer 的 AllowOverage 场景可用，指定模型服务的配额必须为false；ConsumerGroup 必须为 false。</p>
      * @param string $Scope <p>Consumer粒度某资源对象的配额范围，支持：全部模型服务（all）、指定模型服务（specified）</p><p>枚举值：</p><ul><li>All： 全部</li><li>Specified： 指定</li></ul><p>默认值：All</p>
      * @param string $SubResourceType <p>Consumer粒度配额的资源类型，如“模型服务”</p><p>枚举值：</p><ul><li>ModelService： 模型服务</li></ul><p>默认值：ModelService</p>
      * @param integer $SubResourceCount <p>Consumer粒度配额若支持指定子资源配额，则该项为子资源配额个数</p>
@@ -228,6 +277,13 @@ class AIGWQuota extends AbstractModel
      * @param float $UsageRate <p>使用率</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
      * @param string $AlarmLevel <p>预警级别</p><p>枚举值：</p><ul><li>Normal： 正常</li><li>Warning： 预警</li><li>NearLimit： 临近超限</li><li>Exceeded： 超限</li></ul> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
      * @param integer $SecretKeyCount <p>关联消费者密钥数量。ConsumerGroup 规则固定为 0。</p>
+     * @param boolean $QuotaCarryOverEnabled <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+     * @param integer $QuotaCarryOverLimit <p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+     * @param integer $QuotaCarryInAmount <p>本期结转转入额度，未开启/本期无转入/维度不支持结转时为 0</p>
+     * @param integer $EffectiveLimit <p>本期有效额度，= QuotaLimit + QuotaCarryInAmount（AllowOverage 场景叠加超支百分比）。未开启结转时 EffectiveLimit 退化为现状逻辑下的有效硬上限，不受影响</p>
+     * @param string $UsageStatus <p>用户配额的用量状态。Available 表示指定用户的用量可读，Unavailable 表示暂时无法读取，NotApplicable 表示每个用户模板没有单一用量。仅用户配额返回。</p>
+     * @param string $UserScope <p>用户范围。Each 表示每个用户独立计量，Specified 表示指定用户。仅用户配额返回。</p>
+     * @param string $UserId <p>规范化后的用户 ID，区分大小写。仅指定用户配额返回。</p>
      */
     function __construct()
     {
@@ -340,6 +396,34 @@ class AIGWQuota extends AbstractModel
 
         if (array_key_exists("SecretKeyCount",$param) and $param["SecretKeyCount"] !== null) {
             $this->SecretKeyCount = $param["SecretKeyCount"];
+        }
+
+        if (array_key_exists("QuotaCarryOverEnabled",$param) and $param["QuotaCarryOverEnabled"] !== null) {
+            $this->QuotaCarryOverEnabled = $param["QuotaCarryOverEnabled"];
+        }
+
+        if (array_key_exists("QuotaCarryOverLimit",$param) and $param["QuotaCarryOverLimit"] !== null) {
+            $this->QuotaCarryOverLimit = $param["QuotaCarryOverLimit"];
+        }
+
+        if (array_key_exists("QuotaCarryInAmount",$param) and $param["QuotaCarryInAmount"] !== null) {
+            $this->QuotaCarryInAmount = $param["QuotaCarryInAmount"];
+        }
+
+        if (array_key_exists("EffectiveLimit",$param) and $param["EffectiveLimit"] !== null) {
+            $this->EffectiveLimit = $param["EffectiveLimit"];
+        }
+
+        if (array_key_exists("UsageStatus",$param) and $param["UsageStatus"] !== null) {
+            $this->UsageStatus = $param["UsageStatus"];
+        }
+
+        if (array_key_exists("UserScope",$param) and $param["UserScope"] !== null) {
+            $this->UserScope = $param["UserScope"];
+        }
+
+        if (array_key_exists("UserId",$param) and $param["UserId"] !== null) {
+            $this->UserId = $param["UserId"];
         }
     }
 }

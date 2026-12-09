@@ -20,42 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * FetchSqlGatewayStatementResult请求参数结构体
  *
- * @method string getClusterId() 获取集群ID
- * @method void setClusterId(string $ClusterId) 设置集群ID
- * @method string getSessionId() 获取Sql Gateway会话ID
- * @method void setSessionId(string $SessionId) 设置Sql Gateway会话ID
- * @method string getOperationHandleId() 获取sql的查询id
- * @method void setOperationHandleId(string $OperationHandleId) 设置sql的查询id
- * @method string getResultUri() 获取下一条结果的获取url，首次获取执行结果时可以为空，当获取下一批查询结果时需要传递
- * @method void setResultUri(string $ResultUri) 设置下一条结果的获取url，首次获取执行结果时可以为空，当获取下一批查询结果时需要传递
+ * @method string getClusterId() 获取<p>集群ID</p>
+ * @method void setClusterId(string $ClusterId) 设置<p>集群ID</p>
+ * @method string getSessionId() 获取<p>Sql Gateway会话ID</p>
+ * @method void setSessionId(string $SessionId) 设置<p>Sql Gateway会话ID</p>
+ * @method string getOperationHandleId() 获取<p>sql的查询id</p>
+ * @method void setOperationHandleId(string $OperationHandleId) 设置<p>sql的查询id</p>
+ * @method string getResultUri() 获取<p>下一条结果的获取url，首次获取执行结果时可以为空，当获取下一批查询结果时需要传递</p>
+ * @method void setResultUri(string $ResultUri) 设置<p>下一条结果的获取url，首次获取执行结果时可以为空，当获取下一批查询结果时需要传递</p>
+ * @method string getFlinkVersion() 获取<p>flink version</p>
+ * @method void setFlinkVersion(string $FlinkVersion) 设置<p>flink version</p>
  */
 class FetchSqlGatewayStatementResultRequest extends AbstractModel
 {
     /**
-     * @var string 集群ID
+     * @var string <p>集群ID</p>
      */
     public $ClusterId;
 
     /**
-     * @var string Sql Gateway会话ID
+     * @var string <p>Sql Gateway会话ID</p>
      */
     public $SessionId;
 
     /**
-     * @var string sql的查询id
+     * @var string <p>sql的查询id</p>
      */
     public $OperationHandleId;
 
     /**
-     * @var string 下一条结果的获取url，首次获取执行结果时可以为空，当获取下一批查询结果时需要传递
+     * @var string <p>下一条结果的获取url，首次获取执行结果时可以为空，当获取下一批查询结果时需要传递</p>
      */
     public $ResultUri;
 
     /**
-     * @param string $ClusterId 集群ID
-     * @param string $SessionId Sql Gateway会话ID
-     * @param string $OperationHandleId sql的查询id
-     * @param string $ResultUri 下一条结果的获取url，首次获取执行结果时可以为空，当获取下一批查询结果时需要传递
+     * @var string <p>flink version</p>
+     */
+    public $FlinkVersion;
+
+    /**
+     * @param string $ClusterId <p>集群ID</p>
+     * @param string $SessionId <p>Sql Gateway会话ID</p>
+     * @param string $OperationHandleId <p>sql的查询id</p>
+     * @param string $ResultUri <p>下一条结果的获取url，首次获取执行结果时可以为空，当获取下一批查询结果时需要传递</p>
+     * @param string $FlinkVersion <p>flink version</p>
      */
     function __construct()
     {
@@ -84,6 +92,10 @@ class FetchSqlGatewayStatementResultRequest extends AbstractModel
 
         if (array_key_exists("ResultUri",$param) and $param["ResultUri"] !== null) {
             $this->ResultUri = $param["ResultUri"];
+        }
+
+        if (array_key_exists("FlinkVersion",$param) and $param["FlinkVersion"] !== null) {
+            $this->FlinkVersion = $param["FlinkVersion"];
         }
     }
 }

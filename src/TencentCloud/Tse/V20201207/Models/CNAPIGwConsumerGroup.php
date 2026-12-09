@@ -36,12 +36,18 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setBindCount(integer $BindCount) 设置<p>绑定的消费者数量</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getSyncStatus() 获取<p>同步状态</p><p>枚举值：</p><ul><li>Fail： 失败</li></ul>
- * @method void setSyncStatus(string $SyncStatus) 设置<p>同步状态</p><p>枚举值：</p><ul><li>Fail： 失败</li></ul>
- * @method string getSourceType() 获取<p>资源类型</p><p>枚举值：</p><ul><li>Public： 公有</li></ul>
- * @method void setSourceType(string $SourceType) 设置<p>资源类型</p><p>枚举值：</p><ul><li>Public： 公有</li></ul>
+ * @method string getSyncStatus() 获取<p>同步状态</p><p>枚举值：</p><ul><li>Fail： 失败</li><li>Succes： 成功</li></ul>
+ * @method void setSyncStatus(string $SyncStatus) 设置<p>同步状态</p><p>枚举值：</p><ul><li>Fail： 失败</li><li>Succes： 成功</li></ul>
+ * @method string getSourceType() 获取<p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDeleted： 资源已删除</li></ul>
+ * @method void setSourceType(string $SourceType) 设置<p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDeleted： 资源已删除</li></ul>
  * @method string getSyncedVersion() 获取<p>同步版本</p>
  * @method void setSyncedVersion(string $SyncedVersion) 设置<p>同步版本</p>
+ * @method string getExternalId() 获取<p>只读保留的组织部门外部标识，仅 SoftDeleted 对象返回；用于后续删除检查，不在基础信息页面展示。</p>
+ * @method void setExternalId(string $ExternalId) 设置<p>只读保留的组织部门外部标识，仅 SoftDeleted 对象返回；用于后续删除检查，不在基础信息页面展示。</p>
+ * @method AIGWModelScope getModelScope() 获取<p>组的模型可用范围</p>
+ * @method void setModelScope(AIGWModelScope $ModelScope) 设置<p>组的模型可用范围</p>
+ * @method array getEffectiveAllowedModels() 获取<p>生效的模型 + 供应商明细</p>
+ * @method void setEffectiveAllowedModels(array $EffectiveAllowedModels) 设置<p>生效的模型 + 供应商明细</p>
  */
 class CNAPIGwConsumerGroup extends AbstractModel
 {
@@ -82,12 +88,12 @@ class CNAPIGwConsumerGroup extends AbstractModel
     public $BindCount;
 
     /**
-     * @var string <p>同步状态</p><p>枚举值：</p><ul><li>Fail： 失败</li></ul>
+     * @var string <p>同步状态</p><p>枚举值：</p><ul><li>Fail： 失败</li><li>Succes： 成功</li></ul>
      */
     public $SyncStatus;
 
     /**
-     * @var string <p>资源类型</p><p>枚举值：</p><ul><li>Public： 公有</li></ul>
+     * @var string <p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDeleted： 资源已删除</li></ul>
      */
     public $SourceType;
 
@@ -95,6 +101,21 @@ class CNAPIGwConsumerGroup extends AbstractModel
      * @var string <p>同步版本</p>
      */
     public $SyncedVersion;
+
+    /**
+     * @var string <p>只读保留的组织部门外部标识，仅 SoftDeleted 对象返回；用于后续删除检查，不在基础信息页面展示。</p>
+     */
+    public $ExternalId;
+
+    /**
+     * @var AIGWModelScope <p>组的模型可用范围</p>
+     */
+    public $ModelScope;
+
+    /**
+     * @var array <p>生效的模型 + 供应商明细</p>
+     */
+    public $EffectiveAllowedModels;
 
     /**
      * @param string $ConsumerGroupId <p>分组id</p>
@@ -105,9 +126,12 @@ class CNAPIGwConsumerGroup extends AbstractModel
      * @param string $ModifyTime <p>更新时间 yyyy-MM-dd hh:mm:ss</p>
      * @param integer $BindCount <p>绑定的消费者数量</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $SyncStatus <p>同步状态</p><p>枚举值：</p><ul><li>Fail： 失败</li></ul>
-     * @param string $SourceType <p>资源类型</p><p>枚举值：</p><ul><li>Public： 公有</li></ul>
+     * @param string $SyncStatus <p>同步状态</p><p>枚举值：</p><ul><li>Fail： 失败</li><li>Succes： 成功</li></ul>
+     * @param string $SourceType <p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDeleted： 资源已删除</li></ul>
      * @param string $SyncedVersion <p>同步版本</p>
+     * @param string $ExternalId <p>只读保留的组织部门外部标识，仅 SoftDeleted 对象返回；用于后续删除检查，不在基础信息页面展示。</p>
+     * @param AIGWModelScope $ModelScope <p>组的模型可用范围</p>
+     * @param array $EffectiveAllowedModels <p>生效的模型 + 供应商明细</p>
      */
     function __construct()
     {
@@ -160,6 +184,24 @@ class CNAPIGwConsumerGroup extends AbstractModel
 
         if (array_key_exists("SyncedVersion",$param) and $param["SyncedVersion"] !== null) {
             $this->SyncedVersion = $param["SyncedVersion"];
+        }
+
+        if (array_key_exists("ExternalId",$param) and $param["ExternalId"] !== null) {
+            $this->ExternalId = $param["ExternalId"];
+        }
+
+        if (array_key_exists("ModelScope",$param) and $param["ModelScope"] !== null) {
+            $this->ModelScope = new AIGWModelScope();
+            $this->ModelScope->deserialize($param["ModelScope"]);
+        }
+
+        if (array_key_exists("EffectiveAllowedModels",$param) and $param["EffectiveAllowedModels"] !== null) {
+            $this->EffectiveAllowedModels = [];
+            foreach ($param["EffectiveAllowedModels"] as $key => $value){
+                $obj = new AIGWAllowedModel();
+                $obj->deserialize($value);
+                array_push($this->EffectiveAllowedModels, $obj);
+            }
         }
     }
 }

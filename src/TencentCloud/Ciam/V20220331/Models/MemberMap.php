@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Map数据类型
  *
- * @method string getName() 获取健
- * @method void setName(string $Name) 设置健
+ * @method string getName() 获取<p>键</p>
+ * @method void setName(string $Name) 设置<p>键</p>
  * @method string getValue() 获取值
  * @method void setValue(string $Value) 设置值
  * @method string getType() 获取类型
@@ -30,7 +30,7 @@ use TencentCloud\Common\AbstractModel;
 class MemberMap extends AbstractModel
 {
     /**
-     * @var string 健
+     * @var string <p>键</p>
      */
     public $Name;
 
@@ -45,7 +45,7 @@ class MemberMap extends AbstractModel
     public $Type;
 
     /**
-     * @param string $Name 健
+     * @param string $Name <p>键</p>
      * @param string $Value 值
      * @param string $Type 类型
      */

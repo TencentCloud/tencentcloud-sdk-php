@@ -20,19 +20,19 @@ use TencentCloud\Common\AbstractModel;
 /**
  * TriggerJobSavepoint返回参数结构体
  *
- * @method boolean getSavepointTrigger() 获取是否成功
- * @method void setSavepointTrigger(boolean $SavepointTrigger) 设置是否成功
- * @method string getErrorMsg() 获取错误消息
+ * @method boolean getSavepointTrigger() 获取<p>是否成功</p>
+ * @method void setSavepointTrigger(boolean $SavepointTrigger) 设置<p>是否成功</p>
+ * @method string getErrorMsg() 获取<p>错误消息</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setErrorMsg(string $ErrorMsg) 设置错误消息
+ * @method void setErrorMsg(string $ErrorMsg) 设置<p>错误消息</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getFinalSavepointPath() 获取快照路径
+ * @method string getFinalSavepointPath() 获取<p>快照路径</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setFinalSavepointPath(string $FinalSavepointPath) 设置快照路径
+ * @method void setFinalSavepointPath(string $FinalSavepointPath) 设置<p>快照路径</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getSavepointId() 获取快照 ID
+ * @method string getSavepointId() 获取<p>快照 ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setSavepointId(string $SavepointId) 设置快照 ID
+ * @method void setSavepointId(string $SavepointId) 设置<p>快照 ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -40,24 +40,24 @@ use TencentCloud\Common\AbstractModel;
 class TriggerJobSavepointResponse extends AbstractModel
 {
     /**
-     * @var boolean 是否成功
+     * @var boolean <p>是否成功</p>
      */
     public $SavepointTrigger;
 
     /**
-     * @var string 错误消息
+     * @var string <p>错误消息</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ErrorMsg;
 
     /**
-     * @var string 快照路径
+     * @var string <p>快照路径</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $FinalSavepointPath;
 
     /**
-     * @var string 快照 ID
+     * @var string <p>快照 ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $SavepointId;
@@ -68,12 +68,12 @@ class TriggerJobSavepointResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param boolean $SavepointTrigger 是否成功
-     * @param string $ErrorMsg 错误消息
+     * @param boolean $SavepointTrigger <p>是否成功</p>
+     * @param string $ErrorMsg <p>错误消息</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $FinalSavepointPath 快照路径
+     * @param string $FinalSavepointPath <p>快照路径</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $SavepointId 快照 ID
+     * @param string $SavepointId <p>快照 ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */

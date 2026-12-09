@@ -54,6 +54,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setBillingItemName(string $BillingItemName) 设置<p>计费细项名称</p>
  * @method string getSubProductName() 获取<p>子产品名称</p>
  * @method void setSubProductName(string $SubProductName) 设置<p>子产品名称</p>
+ * @method string getActionType() 获取<p>交易类型编码</p>
+ * @method void setActionType(string $ActionType) 设置<p>交易类型编码</p>
+ * @method string getActionName() 获取<p>交易类型名称</p>
+ * @method void setActionName(string $ActionName) 设置<p>交易类型名称</p>
  */
 class SavingPlanCoverageDetail extends AbstractModel
 {
@@ -143,6 +147,16 @@ class SavingPlanCoverageDetail extends AbstractModel
     public $SubProductName;
 
     /**
+     * @var string <p>交易类型编码</p>
+     */
+    public $ActionType;
+
+    /**
+     * @var string <p>交易类型名称</p>
+     */
+    public $ActionName;
+
+    /**
      * @param string $ResourceId <p>资源 ID：账单中出账对象 ID，不同产品因资源形态不同，资源内容不完全相同，如云服务器 CVM 为对应的实例 ID</p>
      * @param integer $RegionId <p>地域ID</p>
      * @param string $ProductCode <p>产品编码</p>
@@ -160,6 +174,8 @@ class SavingPlanCoverageDetail extends AbstractModel
      * @param string $SubBillingItemName <p>计费项名称</p>
      * @param string $BillingItemName <p>计费细项名称</p>
      * @param string $SubProductName <p>子产品名称</p>
+     * @param string $ActionType <p>交易类型编码</p>
+     * @param string $ActionName <p>交易类型名称</p>
      */
     function __construct()
     {
@@ -240,6 +256,14 @@ class SavingPlanCoverageDetail extends AbstractModel
 
         if (array_key_exists("SubProductName",$param) and $param["SubProductName"] !== null) {
             $this->SubProductName = $param["SubProductName"];
+        }
+
+        if (array_key_exists("ActionType",$param) and $param["ActionType"] !== null) {
+            $this->ActionType = $param["ActionType"];
+        }
+
+        if (array_key_exists("ActionName",$param) and $param["ActionName"] !== null) {
+            $this->ActionName = $param["ActionName"];
         }
     }
 }

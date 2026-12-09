@@ -32,6 +32,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setQuery(QAQuery $Query) 设置<p>查询条件（关键词 + 查询范围）</p>
  * @method SummaryListSwitch getSummaryListSwitch() 获取<p>开关配置</p>
  * @method void setSummaryListSwitch(SummaryListSwitch $SummaryListSwitch) 设置<p>开关配置</p>
+ * @method string getSpaceId() 获取<p>空间ID</p>
+ * @method void setSpaceId(string $SpaceId) 设置<p>空间ID</p>
  */
 class DescribeQASummaryListRequest extends AbstractModel
 {
@@ -66,12 +68,18 @@ class DescribeQASummaryListRequest extends AbstractModel
     public $SummaryListSwitch;
 
     /**
+     * @var string <p>空间ID</p>
+     */
+    public $SpaceId;
+
+    /**
      * @param string $KbId <p>所属知识库 ID</p>
      * @param array $FilterList <p>过滤条件（多个 Filter 之间为 AND 关系，同一 Filter 的多个 Values 为 OR 关系）：Status-QA状态,枚举值,精确匹配; CategoryId-分类ID,精确匹配; SourceType-QA来源类型,枚举值,精确匹配; EffectiveDomain-生效作用域,精确匹配; DocId-关联文档ID,精确匹配;  CreateTime-创建时间,Unix秒,BETWEEN 传 [起始秒,结束秒]; UpdateTime-更新时间,Unix秒,BETWEEN 传 [起始秒,结束秒]</p>
      * @param integer $PageNumber <p>分页页码，从 0 开始</p>
      * @param integer $PageSize <p>每页数量，默认 10，最大 100</p>
      * @param QAQuery $Query <p>查询条件（关键词 + 查询范围）</p>
      * @param SummaryListSwitch $SummaryListSwitch <p>开关配置</p>
+     * @param string $SpaceId <p>空间ID</p>
      */
     function __construct()
     {
@@ -115,6 +123,10 @@ class DescribeQASummaryListRequest extends AbstractModel
         if (array_key_exists("SummaryListSwitch",$param) and $param["SummaryListSwitch"] !== null) {
             $this->SummaryListSwitch = new SummaryListSwitch();
             $this->SummaryListSwitch->deserialize($param["SummaryListSwitch"]);
+        }
+
+        if (array_key_exists("SpaceId",$param) and $param["SpaceId"] !== null) {
+            $this->SpaceId = $param["SpaceId"];
         }
     }
 }

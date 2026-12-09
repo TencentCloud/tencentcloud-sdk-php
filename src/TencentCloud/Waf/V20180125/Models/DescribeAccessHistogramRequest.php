@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeAccessHistogram请求参数结构体
  *
- * @method string getTopicId() 获取老版本查询的日志主题ID，新版本传空字符串即可
- * @method void setTopicId(string $TopicId) 设置老版本查询的日志主题ID，新版本传空字符串即可
- * @method integer getFrom() 获取要查询的日志的起始时间，Unix时间戳，单位ms
- * @method void setFrom(integer $From) 设置要查询的日志的起始时间，Unix时间戳，单位ms
- * @method integer getTo() 获取要查询的日志的结束时间，Unix时间戳，单位ms
- * @method void setTo(integer $To) 设置要查询的日志的结束时间，Unix时间戳，单位ms
- * @method string getQuery() 获取查询语句，语句长度最大为4096
- * @method void setQuery(string $Query) 设置查询语句，语句长度最大为4096
- * @method integer getInterval() 获取柱状图间隔时间差，单位ms
- * @method void setInterval(integer $Interval) 设置柱状图间隔时间差，单位ms
+ * @method string getTopicId() 获取<p>老版本查询的日志主题ID，新版本传空字符串即可</p><p>可通过查询日志主题列表接口 DescribeTopics 获取或在控制台查看</p>
+ * @method void setTopicId(string $TopicId) 设置<p>老版本查询的日志主题ID，新版本传空字符串即可</p><p>可通过查询日志主题列表接口 DescribeTopics 获取或在控制台查看</p>
+ * @method integer getFrom() 获取<p>要查询的日志的起始时间，Unix时间戳，单位ms</p>
+ * @method void setFrom(integer $From) 设置<p>要查询的日志的起始时间，Unix时间戳，单位ms</p>
+ * @method integer getTo() 获取<p>要查询的日志的结束时间，Unix时间戳，单位ms</p>
+ * @method void setTo(integer $To) 设置<p>要查询的日志的结束时间，Unix时间戳，单位ms</p>
+ * @method string getQuery() 获取<p>查询语句，语句长度最大为4096</p>
+ * @method void setQuery(string $Query) 设置<p>查询语句，语句长度最大为4096</p>
+ * @method integer getInterval() 获取<p>柱状图间隔时间差，单位ms</p>
+ * @method void setInterval(integer $Interval) 设置<p>柱状图间隔时间差，单位ms</p>
  */
 class DescribeAccessHistogramRequest extends AbstractModel
 {
     /**
-     * @var string 老版本查询的日志主题ID，新版本传空字符串即可
+     * @var string <p>老版本查询的日志主题ID，新版本传空字符串即可</p><p>可通过查询日志主题列表接口 DescribeTopics 获取或在控制台查看</p>
      */
     public $TopicId;
 
     /**
-     * @var integer 要查询的日志的起始时间，Unix时间戳，单位ms
+     * @var integer <p>要查询的日志的起始时间，Unix时间戳，单位ms</p>
      */
     public $From;
 
     /**
-     * @var integer 要查询的日志的结束时间，Unix时间戳，单位ms
+     * @var integer <p>要查询的日志的结束时间，Unix时间戳，单位ms</p>
      */
     public $To;
 
     /**
-     * @var string 查询语句，语句长度最大为4096
+     * @var string <p>查询语句，语句长度最大为4096</p>
      */
     public $Query;
 
     /**
-     * @var integer 柱状图间隔时间差，单位ms
+     * @var integer <p>柱状图间隔时间差，单位ms</p>
      */
     public $Interval;
 
     /**
-     * @param string $TopicId 老版本查询的日志主题ID，新版本传空字符串即可
-     * @param integer $From 要查询的日志的起始时间，Unix时间戳，单位ms
-     * @param integer $To 要查询的日志的结束时间，Unix时间戳，单位ms
-     * @param string $Query 查询语句，语句长度最大为4096
-     * @param integer $Interval 柱状图间隔时间差，单位ms
+     * @param string $TopicId <p>老版本查询的日志主题ID，新版本传空字符串即可</p><p>可通过查询日志主题列表接口 DescribeTopics 获取或在控制台查看</p>
+     * @param integer $From <p>要查询的日志的起始时间，Unix时间戳，单位ms</p>
+     * @param integer $To <p>要查询的日志的结束时间，Unix时间戳，单位ms</p>
+     * @param string $Query <p>查询语句，语句长度最大为4096</p>
+     * @param integer $Interval <p>柱状图间隔时间差，单位ms</p>
      */
     function __construct()
     {

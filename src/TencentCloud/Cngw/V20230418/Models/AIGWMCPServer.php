@@ -74,6 +74,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setParamRewriteConfig(AIGWMCPServerParamRewriteConfig $ParamRewriteConfig) 设置<p>服务级参数重写规则</p>
  * @method AIGWGatewayVerifyConfig getGatewayVerifyConfig() 获取<p>网关验签配置</p>
  * @method void setGatewayVerifyConfig(AIGWGatewayVerifyConfig $GatewayVerifyConfig) 设置<p>网关验签配置</p>
+ * @method string getResponseContentType() 获取<p>Rest2MCP类型的服务，响应格式</p><p>枚举值：</p><ul><li>application/json： json格式</li><li>text/event-stream： 流式传输</li></ul>
+ * @method void setResponseContentType(string $ResponseContentType) 设置<p>Rest2MCP类型的服务，响应格式</p><p>枚举值：</p><ul><li>application/json： json格式</li><li>text/event-stream： 流式传输</li></ul>
+ * @method AIGWDBMappingConfig getMappingConfig() 获取<p>数据库映射配置</p>
+ * @method void setMappingConfig(AIGWDBMappingConfig $MappingConfig) 设置<p>数据库映射配置</p>
  */
 class AIGWMCPServer extends AbstractModel
 {
@@ -201,6 +205,16 @@ class AIGWMCPServer extends AbstractModel
     public $GatewayVerifyConfig;
 
     /**
+     * @var string <p>Rest2MCP类型的服务，响应格式</p><p>枚举值：</p><ul><li>application/json： json格式</li><li>text/event-stream： 流式传输</li></ul>
+     */
+    public $ResponseContentType;
+
+    /**
+     * @var AIGWDBMappingConfig <p>数据库映射配置</p>
+     */
+    public $MappingConfig;
+
+    /**
      * @param string $ServerId <p>MCP Server ID</p>
      * @param string $Name <p>MCP Server名称</p>
      * @param string $ServerType <p>MCP Server类型，取值：MCP/Rest2MCP</p>
@@ -228,6 +242,8 @@ class AIGWMCPServer extends AbstractModel
      * @param AIGWLogConfig $LogConfig <p>日志采集配置</p>
      * @param AIGWMCPServerParamRewriteConfig $ParamRewriteConfig <p>服务级参数重写规则</p>
      * @param AIGWGatewayVerifyConfig $GatewayVerifyConfig <p>网关验签配置</p>
+     * @param string $ResponseContentType <p>Rest2MCP类型的服务，响应格式</p><p>枚举值：</p><ul><li>application/json： json格式</li><li>text/event-stream： 流式传输</li></ul>
+     * @param AIGWDBMappingConfig $MappingConfig <p>数据库映射配置</p>
      */
     function __construct()
     {
@@ -342,6 +358,15 @@ class AIGWMCPServer extends AbstractModel
         if (array_key_exists("GatewayVerifyConfig",$param) and $param["GatewayVerifyConfig"] !== null) {
             $this->GatewayVerifyConfig = new AIGWGatewayVerifyConfig();
             $this->GatewayVerifyConfig->deserialize($param["GatewayVerifyConfig"]);
+        }
+
+        if (array_key_exists("ResponseContentType",$param) and $param["ResponseContentType"] !== null) {
+            $this->ResponseContentType = $param["ResponseContentType"];
+        }
+
+        if (array_key_exists("MappingConfig",$param) and $param["MappingConfig"] !== null) {
+            $this->MappingConfig = new AIGWDBMappingConfig();
+            $this->MappingConfig->deserialize($param["MappingConfig"]);
         }
     }
 }

@@ -110,6 +110,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setLengthLimitConfig(AIGWLengthLimitConfig $LengthLimitConfig) 设置<p>内容长度限制配置</p>
  * @method AIGWSmartBalanceConfig getSmartBalance() 获取<p>智能负载均衡配置。</p>
  * @method void setSmartBalance(AIGWSmartBalanceConfig $SmartBalance) 设置<p>智能负载均衡配置。</p>
+ * @method string getCustomProviderId() 获取<p>模型自定义供应商 ID</p>
+ * @method void setCustomProviderId(string $CustomProviderId) 设置<p>模型自定义供应商 ID</p>
  */
 class CloudNativeAPIGatewayLLMModelService extends AbstractModel
 {
@@ -339,6 +341,11 @@ class CloudNativeAPIGatewayLLMModelService extends AbstractModel
     public $SmartBalance;
 
     /**
+     * @var string <p>模型自定义供应商 ID</p>
+     */
+    public $CustomProviderId;
+
+    /**
      * @param string $Id <p>模型服务 ID。</p>
      * @param string $Name <p>模型服务名称。</p>
      * @param string $CreateTime <p>创建时间。</p>
@@ -384,6 +391,7 @@ class CloudNativeAPIGatewayLLMModelService extends AbstractModel
      * @param AIGWLLMHealthCheckSetting $HealthCheck <p>健康检查配置</p>
      * @param AIGWLengthLimitConfig $LengthLimitConfig <p>内容长度限制配置</p>
      * @param AIGWSmartBalanceConfig $SmartBalance <p>智能负载均衡配置。</p>
+     * @param string $CustomProviderId <p>模型自定义供应商 ID</p>
      */
     function __construct()
     {
@@ -593,6 +601,10 @@ class CloudNativeAPIGatewayLLMModelService extends AbstractModel
         if (array_key_exists("SmartBalance",$param) and $param["SmartBalance"] !== null) {
             $this->SmartBalance = new AIGWSmartBalanceConfig();
             $this->SmartBalance->deserialize($param["SmartBalance"]);
+        }
+
+        if (array_key_exists("CustomProviderId",$param) and $param["CustomProviderId"] !== null) {
+            $this->CustomProviderId = $param["CustomProviderId"];
         }
     }
 }

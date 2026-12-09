@@ -54,6 +54,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRealtimeConfig(RealtimeConfig $RealtimeConfig) 设置<p>Realtime 路由配置。Capability=realtime 时需要提供，用于局部更新 realtime 能力配置。</p><p>入参限制：仅 Capability=realtime 时允许设置；不能与其他能力配置、ModelRouterName、RateLimitConfig、RouterSetting、Schema、Port、CertId、Bandwidth 或 RedirectConfig 同时修改。</p><p>未提供的子字段保留旧值；切换策略时清理旧策略参数，显式 0 生效。不接受 null。</p>
  * @method QoSConfig getQoSConfig() 获取<p>QoS配置</p>
  * @method void setQoSConfig(QoSConfig $QoSConfig) 设置<p>QoS配置</p>
+ * @method integer getInferenceTimeoutSeconds() 获取<p>修改推理总时限（秒），取值 30～900，不传表示不修改。修改是异步任务，任务成功后才生效。</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
+ * @method void setInferenceTimeoutSeconds(integer $InferenceTimeoutSeconds) 设置<p>修改推理总时限（秒），取值 30～900，不传表示不修改。修改是异步任务，任务成功后才生效。</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
  */
 class ModifyModelRouterAttributesRequest extends AbstractModel
 {
@@ -143,6 +145,11 @@ class ModifyModelRouterAttributesRequest extends AbstractModel
     public $QoSConfig;
 
     /**
+     * @var integer <p>修改推理总时限（秒），取值 30～900，不传表示不修改。修改是异步任务，任务成功后才生效。</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
+     */
+    public $InferenceTimeoutSeconds;
+
+    /**
      * @param string $ModelRouterId <p>模型路由ID</p>
      * @param string $CertId <p>新的 HTTPS 证书ID，用于替换实例 HTTPS 服务端点当前绑定的证书。常用于证书到期前的更换场景。</p><p>使用限制：</p><ul><li>仅企业型（Enterprise）且服务端点协议为 HTTPS 的实例支持修改证书。</li><li>证书须为 SSL 证书控制台中状态为“已签发”（可用）且未过期的服务器证书（SVR 类型）。可在 <a href="https://console.cloud.tencent.com/ssl">SSL 证书控制台</a> 查看证书ID。</li><li>替换后新证书立即生效，过程中不会中断业务流量。</li><li>若传入的证书与当前绑定的证书相同，接口直接返回成功，不做任何变更。</li></ul><p>不传则证书保持不变。可通过 <code>DescribeModelRouterDetail</code> 接口的 <code>ServiceEndPoints.CertId</code> 字段查询当前绑定的证书。</p>
      * @param string $ModelRouterName <p>模型路由名称</p>
@@ -160,6 +167,7 @@ class ModifyModelRouterAttributesRequest extends AbstractModel
      * @param integer $Port <p>监听端口</p><p>取值范围：[1, 65535]</p>
      * @param RealtimeConfig $RealtimeConfig <p>Realtime 路由配置。Capability=realtime 时需要提供，用于局部更新 realtime 能力配置。</p><p>入参限制：仅 Capability=realtime 时允许设置；不能与其他能力配置、ModelRouterName、RateLimitConfig、RouterSetting、Schema、Port、CertId、Bandwidth 或 RedirectConfig 同时修改。</p><p>未提供的子字段保留旧值；切换策略时清理旧策略参数，显式 0 生效。不接受 null。</p>
      * @param QoSConfig $QoSConfig <p>QoS配置</p>
+     * @param integer $InferenceTimeoutSeconds <p>修改推理总时限（秒），取值 30～900，不传表示不修改。修改是异步任务，任务成功后才生效。</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
      */
     function __construct()
     {
@@ -250,6 +258,10 @@ class ModifyModelRouterAttributesRequest extends AbstractModel
         if (array_key_exists("QoSConfig",$param) and $param["QoSConfig"] !== null) {
             $this->QoSConfig = new QoSConfig();
             $this->QoSConfig->deserialize($param["QoSConfig"]);
+        }
+
+        if (array_key_exists("InferenceTimeoutSeconds",$param) and $param["InferenceTimeoutSeconds"] !== null) {
+            $this->InferenceTimeoutSeconds = $param["InferenceTimeoutSeconds"];
         }
     }
 }

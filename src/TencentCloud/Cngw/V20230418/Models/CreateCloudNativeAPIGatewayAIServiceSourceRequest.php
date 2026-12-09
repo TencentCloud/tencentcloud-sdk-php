@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getGatewayId() 获取<p>实例 ID</p>
  * @method void setGatewayId(string $GatewayId) 设置<p>实例 ID</p>
- * @method string getSourceType() 获取<p>来源类型:</p><ul><li>MCPRegistry:  mcp 注册中心</li></ul>
- * @method void setSourceType(string $SourceType) 设置<p>来源类型:</p><ul><li>MCPRegistry:  mcp 注册中心</li></ul>
+ * @method string getSourceType() 获取<p>来源类型</p><p>枚举值：</p><ul><li>MCPRegistry： mcp 注册中心</li><li>Database： 数据库</li></ul>
+ * @method void setSourceType(string $SourceType) 设置<p>来源类型</p><p>枚举值：</p><ul><li>MCPRegistry： mcp 注册中心</li><li>Database： 数据库</li></ul>
  * @method string getSourceName() 获取<p>服务来源名字</p>
  * @method void setSourceName(string $SourceName) 设置<p>服务来源名字</p>
  * @method string getSourceProduct() 获取<p>来源产品：- TSFNacos：TSF Nacos</p>
@@ -41,7 +41,7 @@ class CreateCloudNativeAPIGatewayAIServiceSourceRequest extends AbstractModel
     public $GatewayId;
 
     /**
-     * @var string <p>来源类型:</p><ul><li>MCPRegistry:  mcp 注册中心</li></ul>
+     * @var string <p>来源类型</p><p>枚举值：</p><ul><li>MCPRegistry： mcp 注册中心</li><li>Database： 数据库</li></ul>
      */
     public $SourceType;
 
@@ -67,7 +67,7 @@ class CreateCloudNativeAPIGatewayAIServiceSourceRequest extends AbstractModel
 
     /**
      * @param string $GatewayId <p>实例 ID</p>
-     * @param string $SourceType <p>来源类型:</p><ul><li>MCPRegistry:  mcp 注册中心</li></ul>
+     * @param string $SourceType <p>来源类型</p><p>枚举值：</p><ul><li>MCPRegistry： mcp 注册中心</li><li>Database： 数据库</li></ul>
      * @param string $SourceName <p>服务来源名字</p>
      * @param string $SourceProduct <p>来源产品：- TSFNacos：TSF Nacos</p>
      * @param CNAPIGwAIServiceSourceInfo $SourceInfo <p>来源详情</p>

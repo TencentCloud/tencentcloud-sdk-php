@@ -20,50 +20,82 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeSavingPlanCoverage请求参数结构体
  *
- * @method string getStartDate() 获取费用起始日期，格式yyyy-MM-dd
- * @method void setStartDate(string $StartDate) 设置费用起始日期，格式yyyy-MM-dd
- * @method string getEndDate() 获取费用结束日期，格式yyyy-MM-dd
- * @method void setEndDate(string $EndDate) 设置费用结束日期，格式yyyy-MM-dd
- * @method integer getOffset() 获取分页偏移量，Offset=0表示第一页，如果Limit=100，则Offset=100表示第二页，Offset=200表示第三页，以此类推
- * @method void setOffset(integer $Offset) 设置分页偏移量，Offset=0表示第一页，如果Limit=100，则Offset=100表示第二页，Offset=200表示第三页，以此类推
- * @method integer getLimit() 获取数量，最大值为200
- * @method void setLimit(integer $Limit) 设置数量，最大值为200
- * @method integer getPeriodType() 获取取值包括1（缺省值）和2，1表示按天统计覆盖率，2表示按月统计覆盖率，此参数仅影响返回的RateSet聚合粒度，不影响返回的DetailSet
- * @method void setPeriodType(integer $PeriodType) 设置取值包括1（缺省值）和2，1表示按天统计覆盖率，2表示按月统计覆盖率，此参数仅影响返回的RateSet聚合粒度，不影响返回的DetailSet
+ * @method string getStartDate() 获取<p>费用起始日期，格式yyyy-MM-dd</p>
+ * @method void setStartDate(string $StartDate) 设置<p>费用起始日期，格式yyyy-MM-dd</p>
+ * @method string getEndDate() 获取<p>费用结束日期，格式yyyy-MM-dd</p>
+ * @method void setEndDate(string $EndDate) 设置<p>费用结束日期，格式yyyy-MM-dd</p>
+ * @method integer getOffset() 获取<p>分页偏移量，Offset=0表示第一页，如果Limit=100，则Offset=100表示第二页，Offset=200表示第三页，以此类推</p>
+ * @method void setOffset(integer $Offset) 设置<p>分页偏移量，Offset=0表示第一页，如果Limit=100，则Offset=100表示第二页，Offset=200表示第三页，以此类推</p>
+ * @method integer getLimit() 获取<p>数量，最大值为200</p>
+ * @method void setLimit(integer $Limit) 设置<p>数量，最大值为200</p>
+ * @method integer getPeriodType() 获取<p>取值包括1（缺省值）和2，1表示按天统计覆盖率，2表示按月统计覆盖率，此参数仅影响返回的RateSet聚合粒度，不影响返回的DetailSet</p>
+ * @method void setPeriodType(integer $PeriodType) 设置<p>取值包括1（缺省值）和2，1表示按天统计覆盖率，2表示按月统计覆盖率，此参数仅影响返回的RateSet聚合粒度，不影响返回的DetailSet</p>
+ * @method string getProductCode() 获取<p>产品编码</p>
+ * @method void setProductCode(string $ProductCode) 设置<p>产品编码</p>
+ * @method string getSubProductCode() 获取<p>子产品编码</p>
+ * @method void setSubProductCode(string $SubProductCode) 设置<p>子产品编码</p>
+ * @method integer getRegionId() 获取<p>地域id</p>
+ * @method void setRegionId(integer $RegionId) 设置<p>地域id</p>
+ * @method string getActionType() 获取<p>交易类型编码</p><p>枚举值：</p><ul><li>postpay_deduct_h： 小时结</li><li>postpay_deduct_d： 日结</li><li>postpay_deduct_m： 月结</li></ul>
+ * @method void setActionType(string $ActionType) 设置<p>交易类型编码</p><p>枚举值：</p><ul><li>postpay_deduct_h： 小时结</li><li>postpay_deduct_d： 日结</li><li>postpay_deduct_m： 月结</li></ul>
  */
 class DescribeSavingPlanCoverageRequest extends AbstractModel
 {
     /**
-     * @var string 费用起始日期，格式yyyy-MM-dd
+     * @var string <p>费用起始日期，格式yyyy-MM-dd</p>
      */
     public $StartDate;
 
     /**
-     * @var string 费用结束日期，格式yyyy-MM-dd
+     * @var string <p>费用结束日期，格式yyyy-MM-dd</p>
      */
     public $EndDate;
 
     /**
-     * @var integer 分页偏移量，Offset=0表示第一页，如果Limit=100，则Offset=100表示第二页，Offset=200表示第三页，以此类推
+     * @var integer <p>分页偏移量，Offset=0表示第一页，如果Limit=100，则Offset=100表示第二页，Offset=200表示第三页，以此类推</p>
      */
     public $Offset;
 
     /**
-     * @var integer 数量，最大值为200
+     * @var integer <p>数量，最大值为200</p>
      */
     public $Limit;
 
     /**
-     * @var integer 取值包括1（缺省值）和2，1表示按天统计覆盖率，2表示按月统计覆盖率，此参数仅影响返回的RateSet聚合粒度，不影响返回的DetailSet
+     * @var integer <p>取值包括1（缺省值）和2，1表示按天统计覆盖率，2表示按月统计覆盖率，此参数仅影响返回的RateSet聚合粒度，不影响返回的DetailSet</p>
      */
     public $PeriodType;
 
     /**
-     * @param string $StartDate 费用起始日期，格式yyyy-MM-dd
-     * @param string $EndDate 费用结束日期，格式yyyy-MM-dd
-     * @param integer $Offset 分页偏移量，Offset=0表示第一页，如果Limit=100，则Offset=100表示第二页，Offset=200表示第三页，以此类推
-     * @param integer $Limit 数量，最大值为200
-     * @param integer $PeriodType 取值包括1（缺省值）和2，1表示按天统计覆盖率，2表示按月统计覆盖率，此参数仅影响返回的RateSet聚合粒度，不影响返回的DetailSet
+     * @var string <p>产品编码</p>
+     */
+    public $ProductCode;
+
+    /**
+     * @var string <p>子产品编码</p>
+     */
+    public $SubProductCode;
+
+    /**
+     * @var integer <p>地域id</p>
+     */
+    public $RegionId;
+
+    /**
+     * @var string <p>交易类型编码</p><p>枚举值：</p><ul><li>postpay_deduct_h： 小时结</li><li>postpay_deduct_d： 日结</li><li>postpay_deduct_m： 月结</li></ul>
+     */
+    public $ActionType;
+
+    /**
+     * @param string $StartDate <p>费用起始日期，格式yyyy-MM-dd</p>
+     * @param string $EndDate <p>费用结束日期，格式yyyy-MM-dd</p>
+     * @param integer $Offset <p>分页偏移量，Offset=0表示第一页，如果Limit=100，则Offset=100表示第二页，Offset=200表示第三页，以此类推</p>
+     * @param integer $Limit <p>数量，最大值为200</p>
+     * @param integer $PeriodType <p>取值包括1（缺省值）和2，1表示按天统计覆盖率，2表示按月统计覆盖率，此参数仅影响返回的RateSet聚合粒度，不影响返回的DetailSet</p>
+     * @param string $ProductCode <p>产品编码</p>
+     * @param string $SubProductCode <p>子产品编码</p>
+     * @param integer $RegionId <p>地域id</p>
+     * @param string $ActionType <p>交易类型编码</p><p>枚举值：</p><ul><li>postpay_deduct_h： 小时结</li><li>postpay_deduct_d： 日结</li><li>postpay_deduct_m： 月结</li></ul>
      */
     function __construct()
     {
@@ -96,6 +128,22 @@ class DescribeSavingPlanCoverageRequest extends AbstractModel
 
         if (array_key_exists("PeriodType",$param) and $param["PeriodType"] !== null) {
             $this->PeriodType = $param["PeriodType"];
+        }
+
+        if (array_key_exists("ProductCode",$param) and $param["ProductCode"] !== null) {
+            $this->ProductCode = $param["ProductCode"];
+        }
+
+        if (array_key_exists("SubProductCode",$param) and $param["SubProductCode"] !== null) {
+            $this->SubProductCode = $param["SubProductCode"];
+        }
+
+        if (array_key_exists("RegionId",$param) and $param["RegionId"] !== null) {
+            $this->RegionId = $param["RegionId"];
+        }
+
+        if (array_key_exists("ActionType",$param) and $param["ActionType"] !== null) {
+            $this->ActionType = $param["ActionType"];
         }
     }
 }

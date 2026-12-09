@@ -24,6 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setID(string $ID) 设置<p>对应的id 值</p>
  * @method boolean getSuccess() 获取<p>是否成功</p>
  * @method void setSuccess(boolean $Success) 设置<p>是否成功</p>
+ * @method AIGWAISourceProbeInfo getProbe() 获取<p>数据库来源创建/修改时的连通性复测结果</p>
+ * @method void setProbe(AIGWAISourceProbeInfo $Probe) 设置<p>数据库来源创建/修改时的连通性复测结果</p>
  */
 class CNAPIGwCreateCommonResult extends AbstractModel
 {
@@ -38,8 +40,14 @@ class CNAPIGwCreateCommonResult extends AbstractModel
     public $Success;
 
     /**
+     * @var AIGWAISourceProbeInfo <p>数据库来源创建/修改时的连通性复测结果</p>
+     */
+    public $Probe;
+
+    /**
      * @param string $ID <p>对应的id 值</p>
      * @param boolean $Success <p>是否成功</p>
+     * @param AIGWAISourceProbeInfo $Probe <p>数据库来源创建/修改时的连通性复测结果</p>
      */
     function __construct()
     {
@@ -60,6 +68,11 @@ class CNAPIGwCreateCommonResult extends AbstractModel
 
         if (array_key_exists("Success",$param) and $param["Success"] !== null) {
             $this->Success = $param["Success"];
+        }
+
+        if (array_key_exists("Probe",$param) and $param["Probe"] !== null) {
+            $this->Probe = new AIGWAISourceProbeInfo();
+            $this->Probe->deserialize($param["Probe"]);
         }
     }
 }

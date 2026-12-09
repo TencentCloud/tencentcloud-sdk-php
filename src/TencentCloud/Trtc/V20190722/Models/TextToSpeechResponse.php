@@ -26,6 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAlignments(array $Alignments) 设置<p>字幕对齐数据</p>
  * @method integer getTotalDurationMs() 获取<p>音频时长</p>
  * @method void setTotalDurationMs(integer $TotalDurationMs) 设置<p>音频时长</p>
+ * @method string getExtraInfo() 获取<p>&lt;p&gt;扩展信息&lt;p&gt;</p>
+ * @method void setExtraInfo(string $ExtraInfo) 设置<p>&lt;p&gt;扩展信息&lt;p&gt;</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
@@ -47,6 +49,11 @@ class TextToSpeechResponse extends AbstractModel
     public $TotalDurationMs;
 
     /**
+     * @var string <p>&lt;p&gt;扩展信息&lt;p&gt;</p>
+     */
+    public $ExtraInfo;
+
+    /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     public $RequestId;
@@ -55,6 +62,7 @@ class TextToSpeechResponse extends AbstractModel
      * @param string $Audio <p>Base64编码的音频数据</p>
      * @param array $Alignments <p>字幕对齐数据</p>
      * @param integer $TotalDurationMs <p>音频时长</p>
+     * @param string $ExtraInfo <p>&lt;p&gt;扩展信息&lt;p&gt;</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -85,6 +93,10 @@ class TextToSpeechResponse extends AbstractModel
 
         if (array_key_exists("TotalDurationMs",$param) and $param["TotalDurationMs"] !== null) {
             $this->TotalDurationMs = $param["TotalDurationMs"];
+        }
+
+        if (array_key_exists("ExtraInfo",$param) and $param["ExtraInfo"] !== null) {
+            $this->ExtraInfo = $param["ExtraInfo"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

@@ -40,6 +40,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setLiteTopic(string $LiteTopic) 设置<p>轻量主题</p>
  * @method string getDeadLetterTargetTopic() 获取<p>自定义死信 Topic</p><p>非必选，死信消息默认投递到系统死信 Topic</p>
  * @method void setDeadLetterTargetTopic(string $DeadLetterTargetTopic) 设置<p>自定义死信 Topic</p><p>非必选，死信消息默认投递到系统死信 Topic</p>
+ * @method boolean getLiteSubWildcard() 获取<p>是否开启通配符订阅</p><p>默认值：false</p>
+ * @method void setLiteSubWildcard(boolean $LiteSubWildcard) 设置<p>是否开启通配符订阅</p><p>默认值：false</p>
+ * @method string getLiteSubModel() 获取<p>轻量消息的订阅模式</p><p>枚举值：</p><ul><li>Shared： 共享模式</li><li>Exclusive： 排他模式</li></ul><p>默认值：Shared</p>
+ * @method void setLiteSubModel(string $LiteSubModel) 设置<p>轻量消息的订阅模式</p><p>枚举值：</p><ul><li>Shared： 共享模式</li><li>Exclusive： 排他模式</li></ul><p>默认值：Shared</p>
  */
 class CreateConsumerGroupRequest extends AbstractModel
 {
@@ -94,6 +98,16 @@ class CreateConsumerGroupRequest extends AbstractModel
     public $DeadLetterTargetTopic;
 
     /**
+     * @var boolean <p>是否开启通配符订阅</p><p>默认值：false</p>
+     */
+    public $LiteSubWildcard;
+
+    /**
+     * @var string <p>轻量消息的订阅模式</p><p>枚举值：</p><ul><li>Shared： 共享模式</li><li>Exclusive： 排他模式</li></ul><p>默认值：Shared</p>
+     */
+    public $LiteSubModel;
+
+    /**
      * @param string $InstanceId 腾讯云 RocketMQ 实例 ID，从 [DescribeFusionInstanceList](https://cloud.tencent.com/document/api/1493/106745) 接口或控制台获得。
      * @param integer $MaxRetryTimes <p>最大重试次数，取值范围0～1000</p>
      * @param boolean $ConsumeEnable <p>是否开启消费</p>
@@ -104,6 +118,8 @@ class CreateConsumerGroupRequest extends AbstractModel
      * @param RetryPolicy $RetryPolicy <p>重试策略</p>
      * @param string $LiteTopic <p>轻量主题</p>
      * @param string $DeadLetterTargetTopic <p>自定义死信 Topic</p><p>非必选，死信消息默认投递到系统死信 Topic</p>
+     * @param boolean $LiteSubWildcard <p>是否开启通配符订阅</p><p>默认值：false</p>
+     * @param string $LiteSubModel <p>轻量消息的订阅模式</p><p>枚举值：</p><ul><li>Shared： 共享模式</li><li>Exclusive： 排他模式</li></ul><p>默认值：Shared</p>
      */
     function __construct()
     {
@@ -162,6 +178,14 @@ class CreateConsumerGroupRequest extends AbstractModel
 
         if (array_key_exists("DeadLetterTargetTopic",$param) and $param["DeadLetterTargetTopic"] !== null) {
             $this->DeadLetterTargetTopic = $param["DeadLetterTargetTopic"];
+        }
+
+        if (array_key_exists("LiteSubWildcard",$param) and $param["LiteSubWildcard"] !== null) {
+            $this->LiteSubWildcard = $param["LiteSubWildcard"];
+        }
+
+        if (array_key_exists("LiteSubModel",$param) and $param["LiteSubModel"] !== null) {
+            $this->LiteSubModel = $param["LiteSubModel"];
         }
     }
 }

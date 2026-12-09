@@ -20,93 +20,117 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 角色信息
  *
- * @method string getRoleName() 获取角色名称
- * @method void setRoleName(string $RoleName) 设置角色名称
- * @method boolean getPermRead() 获取是否开启消费
- * @method void setPermRead(boolean $PermRead) 设置是否开启消费
- * @method boolean getPermWrite() 获取是否开启生产
- * @method void setPermWrite(boolean $PermWrite) 设置是否开启生产
- * @method string getAccessKey() 获取Access Key
- * @method void setAccessKey(string $AccessKey) 设置Access Key
- * @method string getSecretKey() 获取Secret Key
- * @method void setSecretKey(string $SecretKey) 设置Secret Key
- * @method string getRemark() 获取备注信息
- * @method void setRemark(string $Remark) 设置备注信息
- * @method integer getCreatedTime() 获取角色的创建时间，**Unix时间戳（毫秒）**
- * @method void setCreatedTime(integer $CreatedTime) 设置角色的创建时间，**Unix时间戳（毫秒）**
- * @method integer getModifiedTime() 获取角色的更新时间，**Unix时间戳（毫秒）**
- * @method void setModifiedTime(integer $ModifiedTime) 设置角色的更新时间，**Unix时间戳（毫秒）**
- * @method string getPermType() 获取权限类型，默认按集群授权（Cluster：集群级别；TopicAndGroup：主题&消费组级别）
- * @method void setPermType(string $PermType) 设置权限类型，默认按集群授权（Cluster：集群级别；TopicAndGroup：主题&消费组级别）
- * @method array getDetailedRolePerms() 获取Topic和Group维度权限配置
+ * @method string getRoleName() 获取<p>角色名称</p>
+ * @method void setRoleName(string $RoleName) 设置<p>角色名称</p>
+ * @method boolean getPermRead() 获取<p>是否开启消费</p>
+ * @method void setPermRead(boolean $PermRead) 设置<p>是否开启消费</p>
+ * @method boolean getPermWrite() 获取<p>是否开启生产</p>
+ * @method void setPermWrite(boolean $PermWrite) 设置<p>是否开启生产</p>
+ * @method string getAccessKey() 获取<p>Access Key</p>
+ * @method void setAccessKey(string $AccessKey) 设置<p>Access Key</p>
+ * @method string getSecretKey() 获取<p>Secret Key</p>
+ * @method void setSecretKey(string $SecretKey) 设置<p>Secret Key</p>
+ * @method string getRemark() 获取<p>备注信息</p>
+ * @method void setRemark(string $Remark) 设置<p>备注信息</p>
+ * @method integer getCreatedTime() 获取<p>角色的创建时间，<strong>Unix时间戳（毫秒）</strong></p>
+ * @method void setCreatedTime(integer $CreatedTime) 设置<p>角色的创建时间，<strong>Unix时间戳（毫秒）</strong></p>
+ * @method integer getModifiedTime() 获取<p>角色的更新时间，<strong>Unix时间戳（毫秒）</strong></p>
+ * @method void setModifiedTime(integer $ModifiedTime) 设置<p>角色的更新时间，<strong>Unix时间戳（毫秒）</strong></p>
+ * @method string getPermType() 获取<p>权限类型，默认按集群授权（Cluster：集群级别；TopicAndGroup：主题&amp;消费组级别）</p>
+ * @method void setPermType(string $PermType) 设置<p>权限类型，默认按集群授权（Cluster：集群级别；TopicAndGroup：主题&amp;消费组级别）</p>
+ * @method array getDetailedRolePerms() 获取<p>Topic和Group维度权限配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setDetailedRolePerms(array $DetailedRolePerms) 设置Topic和Group维度权限配置
+ * @method void setDetailedRolePerms(array $DetailedRolePerms) 设置<p>Topic和Group维度权限配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method ResourcePermVo getTopicPerm() 获取<p>此角色对相关Topic的权限明细</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setTopicPerm(ResourcePermVo $TopicPerm) 设置<p>此角色对相关Topic的权限明细</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method ResourcePermVo getGroupPerm() 获取<p>此角色对相关ConsumeGroup的权限明细</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setGroupPerm(ResourcePermVo $GroupPerm) 设置<p>此角色对相关ConsumeGroup的权限明细</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class RoleItem extends AbstractModel
 {
     /**
-     * @var string 角色名称
+     * @var string <p>角色名称</p>
      */
     public $RoleName;
 
     /**
-     * @var boolean 是否开启消费
+     * @var boolean <p>是否开启消费</p>
      */
     public $PermRead;
 
     /**
-     * @var boolean 是否开启生产
+     * @var boolean <p>是否开启生产</p>
      */
     public $PermWrite;
 
     /**
-     * @var string Access Key
+     * @var string <p>Access Key</p>
      */
     public $AccessKey;
 
     /**
-     * @var string Secret Key
+     * @var string <p>Secret Key</p>
      */
     public $SecretKey;
 
     /**
-     * @var string 备注信息
+     * @var string <p>备注信息</p>
      */
     public $Remark;
 
     /**
-     * @var integer 角色的创建时间，**Unix时间戳（毫秒）**
+     * @var integer <p>角色的创建时间，<strong>Unix时间戳（毫秒）</strong></p>
      */
     public $CreatedTime;
 
     /**
-     * @var integer 角色的更新时间，**Unix时间戳（毫秒）**
+     * @var integer <p>角色的更新时间，<strong>Unix时间戳（毫秒）</strong></p>
      */
     public $ModifiedTime;
 
     /**
-     * @var string 权限类型，默认按集群授权（Cluster：集群级别；TopicAndGroup：主题&消费组级别）
+     * @var string <p>权限类型，默认按集群授权（Cluster：集群级别；TopicAndGroup：主题&amp;消费组级别）</p>
      */
     public $PermType;
 
     /**
-     * @var array Topic和Group维度权限配置
+     * @var array <p>Topic和Group维度权限配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $DetailedRolePerms;
 
     /**
-     * @param string $RoleName 角色名称
-     * @param boolean $PermRead 是否开启消费
-     * @param boolean $PermWrite 是否开启生产
-     * @param string $AccessKey Access Key
-     * @param string $SecretKey Secret Key
-     * @param string $Remark 备注信息
-     * @param integer $CreatedTime 角色的创建时间，**Unix时间戳（毫秒）**
-     * @param integer $ModifiedTime 角色的更新时间，**Unix时间戳（毫秒）**
-     * @param string $PermType 权限类型，默认按集群授权（Cluster：集群级别；TopicAndGroup：主题&消费组级别）
-     * @param array $DetailedRolePerms Topic和Group维度权限配置
+     * @var ResourcePermVo <p>此角色对相关Topic的权限明细</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $TopicPerm;
+
+    /**
+     * @var ResourcePermVo <p>此角色对相关ConsumeGroup的权限明细</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $GroupPerm;
+
+    /**
+     * @param string $RoleName <p>角色名称</p>
+     * @param boolean $PermRead <p>是否开启消费</p>
+     * @param boolean $PermWrite <p>是否开启生产</p>
+     * @param string $AccessKey <p>Access Key</p>
+     * @param string $SecretKey <p>Secret Key</p>
+     * @param string $Remark <p>备注信息</p>
+     * @param integer $CreatedTime <p>角色的创建时间，<strong>Unix时间戳（毫秒）</strong></p>
+     * @param integer $ModifiedTime <p>角色的更新时间，<strong>Unix时间戳（毫秒）</strong></p>
+     * @param string $PermType <p>权限类型，默认按集群授权（Cluster：集群级别；TopicAndGroup：主题&amp;消费组级别）</p>
+     * @param array $DetailedRolePerms <p>Topic和Group维度权限配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param ResourcePermVo $TopicPerm <p>此角色对相关Topic的权限明细</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param ResourcePermVo $GroupPerm <p>此角色对相关ConsumeGroup的权限明细</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -165,6 +189,16 @@ class RoleItem extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->DetailedRolePerms, $obj);
             }
+        }
+
+        if (array_key_exists("TopicPerm",$param) and $param["TopicPerm"] !== null) {
+            $this->TopicPerm = new ResourcePermVo();
+            $this->TopicPerm->deserialize($param["TopicPerm"]);
+        }
+
+        if (array_key_exists("GroupPerm",$param) and $param["GroupPerm"] !== null) {
+            $this->GroupPerm = new ResourcePermVo();
+            $this->GroupPerm->deserialize($param["GroupPerm"]);
         }
     }
 }

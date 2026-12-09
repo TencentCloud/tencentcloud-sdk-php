@@ -20,34 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeJobDetail请求参数结构体
  *
- * @method string getPath() 获取flink rest api 路径
- * @method void setPath(string $Path) 设置flink rest api 路径
- * @method string getJobSerialId() 获取作业id
- * @method void setJobSerialId(string $JobSerialId) 设置作业id
- * @method string getMethod() 获取请求rest api 方法
- * @method void setMethod(string $Method) 设置请求rest api 方法
+ * @method string getPath() 获取<p>flink rest api 路径</p>
+ * @method void setPath(string $Path) 设置<p>flink rest api 路径</p>
+ * @method string getJobSerialId() 获取<p>作业id</p>
+ * @method void setJobSerialId(string $JobSerialId) 设置<p>作业id</p>
+ * @method string getMethod() 获取<p>请求rest api 方法</p>
+ * @method void setMethod(string $Method) 设置<p>请求rest api 方法</p>
+ * @method string getJobInstanceSerialId() 获取<p>作业实例id</p>
+ * @method void setJobInstanceSerialId(string $JobInstanceSerialId) 设置<p>作业实例id</p>
  */
 class DescribeJobDetailRequest extends AbstractModel
 {
     /**
-     * @var string flink rest api 路径
+     * @var string <p>flink rest api 路径</p>
      */
     public $Path;
 
     /**
-     * @var string 作业id
+     * @var string <p>作业id</p>
      */
     public $JobSerialId;
 
     /**
-     * @var string 请求rest api 方法
+     * @var string <p>请求rest api 方法</p>
      */
     public $Method;
 
     /**
-     * @param string $Path flink rest api 路径
-     * @param string $JobSerialId 作业id
-     * @param string $Method 请求rest api 方法
+     * @var string <p>作业实例id</p>
+     */
+    public $JobInstanceSerialId;
+
+    /**
+     * @param string $Path <p>flink rest api 路径</p>
+     * @param string $JobSerialId <p>作业id</p>
+     * @param string $Method <p>请求rest api 方法</p>
+     * @param string $JobInstanceSerialId <p>作业实例id</p>
      */
     function __construct()
     {
@@ -72,6 +80,10 @@ class DescribeJobDetailRequest extends AbstractModel
 
         if (array_key_exists("Method",$param) and $param["Method"] !== null) {
             $this->Method = $param["Method"];
+        }
+
+        if (array_key_exists("JobInstanceSerialId",$param) and $param["JobInstanceSerialId"] !== null) {
+            $this->JobInstanceSerialId = $param["JobInstanceSerialId"];
         }
     }
 }

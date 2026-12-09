@@ -32,6 +32,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setLimit(integer $Limit) 设置<p>每次加载数量，默认 10，最大 100</p>
  * @method string getQuery() 获取<p>关键词搜索</p>
  * @method void setQuery(string $Query) 设置<p>关键词搜索</p>
+ * @method string getSpaceId() 获取<p>空间ID</p>
+ * @method void setSpaceId(string $SpaceId) 设置<p>空间ID</p>
  */
 class DescribeLabelRequest extends AbstractModel
 {
@@ -66,12 +68,18 @@ class DescribeLabelRequest extends AbstractModel
     public $Query;
 
     /**
+     * @var string <p>空间ID</p>
+     */
+    public $SpaceId;
+
+    /**
      * @param string $KbId <p>所属知识库 ID</p>
      * @param string $LabelId <p>标签 ID</p>
      * @param array $FilterList <p>通用过滤</p>
      * @param string $LastTermId <p>滚动加载游标的标准词 ID（首次请求传 0，后续传上一页最后一条的 TermId）</p>
      * @param integer $Limit <p>每次加载数量，默认 10，最大 100</p>
      * @param string $Query <p>关键词搜索</p>
+     * @param string $SpaceId <p>空间ID</p>
      */
     function __construct()
     {
@@ -113,6 +121,10 @@ class DescribeLabelRequest extends AbstractModel
 
         if (array_key_exists("Query",$param) and $param["Query"] !== null) {
             $this->Query = $param["Query"];
+        }
+
+        if (array_key_exists("SpaceId",$param) and $param["SpaceId"] !== null) {
+            $this->SpaceId = $param["SpaceId"];
         }
     }
 }

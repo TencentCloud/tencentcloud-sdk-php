@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * TriggerJobSavepoint请求参数结构体
  *
- * @method string getJobId() 获取作业 SerialId
- * @method void setJobId(string $JobId) 设置作业 SerialId
- * @method string getDescription() 获取描述
- * @method void setDescription(string $Description) 设置描述
- * @method string getWorkSpaceId() 获取工作空间 SerialId
- * @method void setWorkSpaceId(string $WorkSpaceId) 设置工作空间 SerialId
+ * @method string getJobId() 获取<p>作业 SerialId</p>
+ * @method void setJobId(string $JobId) 设置<p>作业 SerialId</p>
+ * @method string getDescription() 获取<p>描述</p>
+ * @method void setDescription(string $Description) 设置<p>描述</p>
+ * @method string getWorkSpaceId() 获取<p>工作空间 SerialId</p>
+ * @method void setWorkSpaceId(string $WorkSpaceId) 设置<p>工作空间 SerialId</p>
  */
 class TriggerJobSavepointRequest extends AbstractModel
 {
     /**
-     * @var string 作业 SerialId
+     * @var string <p>作业 SerialId</p>
      */
     public $JobId;
 
     /**
-     * @var string 描述
+     * @var string <p>描述</p>
      */
     public $Description;
 
     /**
-     * @var string 工作空间 SerialId
+     * @var string <p>工作空间 SerialId</p>
      */
     public $WorkSpaceId;
 
     /**
-     * @param string $JobId 作业 SerialId
-     * @param string $Description 描述
-     * @param string $WorkSpaceId 工作空间 SerialId
+     * @param string $JobId <p>作业 SerialId</p>
+     * @param string $Description <p>描述</p>
+     * @param string $WorkSpaceId <p>工作空间 SerialId</p>
      */
     function __construct()
     {

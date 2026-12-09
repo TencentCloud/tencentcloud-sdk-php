@@ -20,26 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 停止作业的描述信息
  *
- * @method string getJobId() 获取作业Id
- * @method void setJobId(string $JobId) 设置作业Id
- * @method integer getStopType() 获取停止类型，1 停止 2 暂停
- * @method void setStopType(integer $StopType) 设置停止类型，1 停止 2 暂停
+ * @method string getJobId() 获取<p>作业Id</p>
+ * @method void setJobId(string $JobId) 设置<p>作业Id</p>
+ * @method integer getStopType() 获取<p>停止类型，1 停止 2 暂停</p>
+ * @method void setStopType(integer $StopType) 设置<p>停止类型，1 停止 2 暂停</p>
+ * @method string getJobInstanceSerialId() 获取<p>实例id</p>
+ * @method void setJobInstanceSerialId(string $JobInstanceSerialId) 设置<p>实例id</p>
  */
 class StopJobDescription extends AbstractModel
 {
     /**
-     * @var string 作业Id
+     * @var string <p>作业Id</p>
      */
     public $JobId;
 
     /**
-     * @var integer 停止类型，1 停止 2 暂停
+     * @var integer <p>停止类型，1 停止 2 暂停</p>
      */
     public $StopType;
 
     /**
-     * @param string $JobId 作业Id
-     * @param integer $StopType 停止类型，1 停止 2 暂停
+     * @var string <p>实例id</p>
+     */
+    public $JobInstanceSerialId;
+
+    /**
+     * @param string $JobId <p>作业Id</p>
+     * @param integer $StopType <p>停止类型，1 停止 2 暂停</p>
+     * @param string $JobInstanceSerialId <p>实例id</p>
      */
     function __construct()
     {
@@ -60,6 +68,10 @@ class StopJobDescription extends AbstractModel
 
         if (array_key_exists("StopType",$param) and $param["StopType"] !== null) {
             $this->StopType = $param["StopType"];
+        }
+
+        if (array_key_exists("JobInstanceSerialId",$param) and $param["JobInstanceSerialId"] !== null) {
+            $this->JobInstanceSerialId = $param["JobInstanceSerialId"];
         }
     }
 }

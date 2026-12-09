@@ -44,10 +44,14 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCreateTime(string $CreateTime) 设置<p>创建时间</p><p>参数格式：yyyy-MM-dd hh:mm:ss</p>
  * @method string getUpdateTime() 获取<p>更新时间</p><p>参数格式：yyyy-MM-dd hh:mm:ss</p>
  * @method void setUpdateTime(string $UpdateTime) 设置<p>更新时间</p><p>参数格式：yyyy-MM-dd hh:mm:ss</p>
- * @method string getStatus() 获取<p>tool状态</p><p>枚举值：</p><ul><li>Enable： 启用</li><li>Disable： 禁用</li></ul>
- * @method void setStatus(string $Status) 设置<p>tool状态</p><p>枚举值：</p><ul><li>Enable： 启用</li><li>Disable： 禁用</li></ul>
+ * @method string getStatus() 获取<p>tool状态</p><p>枚举值：</p><ul><li>Enable： 启用</li><li>Disable： 禁用</li><li>Frozen： 冻结，配额不足冻结</li></ul>
+ * @method void setStatus(string $Status) 设置<p>tool状态</p><p>枚举值：</p><ul><li>Enable： 启用</li><li>Disable： 禁用</li><li>Frozen： 冻结，配额不足冻结</li></ul>
  * @method string getCurrentVersion() 获取<p>当前版本号</p>
  * @method void setCurrentVersion(string $CurrentVersion) 设置<p>当前版本号</p>
+ * @method string getType() 获取<p>工具类型</p>
+ * @method void setType(string $Type) 设置<p>工具类型</p>
+ * @method AIGWMCPToolDBConfig getDatabaseConfig() 获取<p>数据库配置</p>
+ * @method void setDatabaseConfig(AIGWMCPToolDBConfig $DatabaseConfig) 设置<p>数据库配置</p>
  */
 class CNAPIGwMCPTool extends AbstractModel
 {
@@ -108,7 +112,7 @@ class CNAPIGwMCPTool extends AbstractModel
     public $UpdateTime;
 
     /**
-     * @var string <p>tool状态</p><p>枚举值：</p><ul><li>Enable： 启用</li><li>Disable： 禁用</li></ul>
+     * @var string <p>tool状态</p><p>枚举值：</p><ul><li>Enable： 启用</li><li>Disable： 禁用</li><li>Frozen： 冻结，配额不足冻结</li></ul>
      */
     public $Status;
 
@@ -116,6 +120,16 @@ class CNAPIGwMCPTool extends AbstractModel
      * @var string <p>当前版本号</p>
      */
     public $CurrentVersion;
+
+    /**
+     * @var string <p>工具类型</p>
+     */
+    public $Type;
+
+    /**
+     * @var AIGWMCPToolDBConfig <p>数据库配置</p>
+     */
+    public $DatabaseConfig;
 
     /**
      * @param string $Name <p>名字</p>
@@ -130,8 +144,10 @@ class CNAPIGwMCPTool extends AbstractModel
      * @param array $InputParams <p>参数</p>
      * @param string $CreateTime <p>创建时间</p><p>参数格式：yyyy-MM-dd hh:mm:ss</p>
      * @param string $UpdateTime <p>更新时间</p><p>参数格式：yyyy-MM-dd hh:mm:ss</p>
-     * @param string $Status <p>tool状态</p><p>枚举值：</p><ul><li>Enable： 启用</li><li>Disable： 禁用</li></ul>
+     * @param string $Status <p>tool状态</p><p>枚举值：</p><ul><li>Enable： 启用</li><li>Disable： 禁用</li><li>Frozen： 冻结，配额不足冻结</li></ul>
      * @param string $CurrentVersion <p>当前版本号</p>
+     * @param string $Type <p>工具类型</p>
+     * @param AIGWMCPToolDBConfig $DatabaseConfig <p>数据库配置</p>
      */
     function __construct()
     {
@@ -201,6 +217,15 @@ class CNAPIGwMCPTool extends AbstractModel
 
         if (array_key_exists("CurrentVersion",$param) and $param["CurrentVersion"] !== null) {
             $this->CurrentVersion = $param["CurrentVersion"];
+        }
+
+        if (array_key_exists("Type",$param) and $param["Type"] !== null) {
+            $this->Type = $param["Type"];
+        }
+
+        if (array_key_exists("DatabaseConfig",$param) and $param["DatabaseConfig"] !== null) {
+            $this->DatabaseConfig = new AIGWMCPToolDBConfig();
+            $this->DatabaseConfig->deserialize($param["DatabaseConfig"]);
         }
     }
 }

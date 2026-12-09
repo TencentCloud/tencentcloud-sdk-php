@@ -104,6 +104,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setConfigScope(integer $ConfigScope) 设置<p>配置更新范围 0=全量(默认) 1=仅开发 2=仅运维</p>
  * @method string getStateCOSBucket() 获取<p>状态桶名字</p>
  * @method void setStateCOSBucket(string $StateCOSBucket) 设置<p>状态桶名字</p>
+ * @method string getSessionClusterSerialId() 获取<p>Session集群SerialId</p>
+ * @method void setSessionClusterSerialId(string $SessionClusterSerialId) 设置<p>Session集群SerialId</p>
+ * @method integer getScheduleInterval() 获取<p>增量作业调度间隔(秒)</p>
+ * @method void setScheduleInterval(integer $ScheduleInterval) 设置<p>增量作业调度间隔(秒)</p>
  */
 class CreateJobConfigRequest extends AbstractModel
 {
@@ -318,6 +322,16 @@ class CreateJobConfigRequest extends AbstractModel
     public $StateCOSBucket;
 
     /**
+     * @var string <p>Session集群SerialId</p>
+     */
+    public $SessionClusterSerialId;
+
+    /**
+     * @var integer <p>增量作业调度间隔(秒)</p>
+     */
+    public $ScheduleInterval;
+
+    /**
      * @param string $JobId <p>作业Id</p>
      * @param string $EntrypointClass <p>主类</p>
      * @param string $ProgramArgs <p>主类入参，需要区分下Sql作业配置，Jar作业配置，Python作业配置，具体参考下面的示例值</p>
@@ -360,6 +374,8 @@ class CreateJobConfigRequest extends AbstractModel
      * @param string $OperatorName <p>user</p>
      * @param integer $ConfigScope <p>配置更新范围 0=全量(默认) 1=仅开发 2=仅运维</p>
      * @param string $StateCOSBucket <p>状态桶名字</p>
+     * @param string $SessionClusterSerialId <p>Session集群SerialId</p>
+     * @param integer $ScheduleInterval <p>增量作业调度间隔(秒)</p>
      */
     function __construct()
     {
@@ -558,6 +574,14 @@ class CreateJobConfigRequest extends AbstractModel
 
         if (array_key_exists("StateCOSBucket",$param) and $param["StateCOSBucket"] !== null) {
             $this->StateCOSBucket = $param["StateCOSBucket"];
+        }
+
+        if (array_key_exists("SessionClusterSerialId",$param) and $param["SessionClusterSerialId"] !== null) {
+            $this->SessionClusterSerialId = $param["SessionClusterSerialId"];
+        }
+
+        if (array_key_exists("ScheduleInterval",$param) and $param["ScheduleInterval"] !== null) {
+            $this->ScheduleInterval = $param["ScheduleInterval"];
         }
     }
 }

@@ -38,6 +38,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setModels(array $Models) 设置<p>用户组真实模型白名单。每一项须为该实例已关联的模型名。为空表示不在用户组层限制真实模型（按实例层白名单生效）。</p>
  * @method array getTags() 获取<p>标签列表，最多50个。</p>
  * @method void setTags(array $Tags) 设置<p>标签列表，最多50个。</p>
+ * @method RotationConfig getRotationConfig() 获取<p>Key轮转设置</p>
+ * @method void setRotationConfig(RotationConfig $RotationConfig) 设置<p>Key轮转设置</p>
+ * @method integer getQoSPriority() 获取<p>用户组的业务优先级，用于QoS功能。</p><p>取值范围：[0, 2]</p><p>优先级数值越小，优先级越高。例如0即对应P0优先级。支持3档优先级配置。未配置时，将继承实例配置的默认业务优先级。</p>
+ * @method void setQoSPriority(integer $QoSPriority) 设置<p>用户组的业务优先级，用于QoS功能。</p><p>取值范围：[0, 2]</p><p>优先级数值越小，优先级越高。例如0即对应P0优先级。支持3档优先级配置。未配置时，将继承实例配置的默认业务优先级。</p>
  */
 class CreateUserGroupRequest extends AbstractModel
 {
@@ -87,6 +91,16 @@ class CreateUserGroupRequest extends AbstractModel
     public $Tags;
 
     /**
+     * @var RotationConfig <p>Key轮转设置</p>
+     */
+    public $RotationConfig;
+
+    /**
+     * @var integer <p>用户组的业务优先级，用于QoS功能。</p><p>取值范围：[0, 2]</p><p>优先级数值越小，优先级越高。例如0即对应P0优先级。支持3档优先级配置。未配置时，将继承实例配置的默认业务优先级。</p>
+     */
+    public $QoSPriority;
+
+    /**
      * @param string $ModelRouterId <p>模型路由实例ID。用户组将创建在该实例下。</p>
      * @param string $UserGroupName <p>用户组名称。必填。同一模型路由实例下名称唯一，长度不超过255个字符。</p>
      * @param string $BudgetId <p>建组时直接关联的预算 ID（须为已存在的 Budget）。关联后由该 Budget 统一管理本组的消费上限与限速。不传表示不关联预算，可建组后再用 AssociateBudget 关联。</p>
@@ -96,6 +110,8 @@ class CreateUserGroupRequest extends AbstractModel
      * @param array $KeyIds <p>建组时同时绑定的已有 Key ID 列表，最多100个。每个 Key 须属于同一模型路由实例。建组与绑定为一个原子异步任务，任一 Key 失败则整组创建回滚。不传表示建空组。</p>
      * @param array $Models <p>用户组真实模型白名单。每一项须为该实例已关联的模型名。为空表示不在用户组层限制真实模型（按实例层白名单生效）。</p>
      * @param array $Tags <p>标签列表，最多50个。</p>
+     * @param RotationConfig $RotationConfig <p>Key轮转设置</p>
+     * @param integer $QoSPriority <p>用户组的业务优先级，用于QoS功能。</p><p>取值范围：[0, 2]</p><p>优先级数值越小，优先级越高。例如0即对应P0优先级。支持3档优先级配置。未配置时，将继承实例配置的默认业务优先级。</p>
      */
     function __construct()
     {
@@ -149,6 +165,15 @@ class CreateUserGroupRequest extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->Tags, $obj);
             }
+        }
+
+        if (array_key_exists("RotationConfig",$param) and $param["RotationConfig"] !== null) {
+            $this->RotationConfig = new RotationConfig();
+            $this->RotationConfig->deserialize($param["RotationConfig"]);
+        }
+
+        if (array_key_exists("QoSPriority",$param) and $param["QoSPriority"] !== null) {
+            $this->QoSPriority = $param["QoSPriority"];
         }
     }
 }

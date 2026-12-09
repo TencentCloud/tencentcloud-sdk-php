@@ -44,6 +44,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setStorageMounts(array $StorageMounts) 设置<p>启动沙箱实例时追加挂载规则，仅支持 volume、cfs、cos、image</p>
  * @method string getStartMode() 获取<p>实例启动模式。DEFAULT：使用原有同步创建流程，为默认值；WAIT_UNTIL_HEALTHY：使用持久化后台创建流程，受理后可能返回 STARTING，需查询实例状态确认最终结果，当前仅支持WAA沙箱和GPU沙箱。</p>
  * @method void setStartMode(string $StartMode) 设置<p>实例启动模式。DEFAULT：使用原有同步创建流程，为默认值；WAIT_UNTIL_HEALTHY：使用持久化后台创建流程，受理后可能返回 STARTING，需查询实例状态确认最终结果，当前仅支持WAA沙箱和GPU沙箱。</p>
+ * @method ComputerConfiguration getComputerConfiguration() 获取<p>桌面电脑环境类沙箱配置</p>
+ * @method void setComputerConfiguration(ComputerConfiguration $ComputerConfiguration) 设置<p>桌面电脑环境类沙箱配置</p>
  */
 class StartSandboxInstanceRequest extends AbstractModel
 {
@@ -108,6 +110,11 @@ class StartSandboxInstanceRequest extends AbstractModel
     public $StartMode;
 
     /**
+     * @var ComputerConfiguration <p>桌面电脑环境类沙箱配置</p>
+     */
+    public $ComputerConfiguration;
+
+    /**
      * @param string $ToolId <p>沙箱工具 ID，与 ToolName 至少有一个要填</p>
      * @param string $ToolName <p>沙箱工具名称，与 ToolId 至少有一个要填</p>
      * @param string $SourceInstanceId <p>待克隆的源沙箱 ID</p>
@@ -120,6 +127,7 @@ class StartSandboxInstanceRequest extends AbstractModel
      * @param array $Metadata <p>沙箱元数据</p>
      * @param array $StorageMounts <p>启动沙箱实例时追加挂载规则，仅支持 volume、cfs、cos、image</p>
      * @param string $StartMode <p>实例启动模式。DEFAULT：使用原有同步创建流程，为默认值；WAIT_UNTIL_HEALTHY：使用持久化后台创建流程，受理后可能返回 STARTING，需查询实例状态确认最终结果，当前仅支持WAA沙箱和GPU沙箱。</p>
+     * @param ComputerConfiguration $ComputerConfiguration <p>桌面电脑环境类沙箱配置</p>
      */
     function __construct()
     {
@@ -196,6 +204,11 @@ class StartSandboxInstanceRequest extends AbstractModel
 
         if (array_key_exists("StartMode",$param) and $param["StartMode"] !== null) {
             $this->StartMode = $param["StartMode"];
+        }
+
+        if (array_key_exists("ComputerConfiguration",$param) and $param["ComputerConfiguration"] !== null) {
+            $this->ComputerConfiguration = new ComputerConfiguration();
+            $this->ComputerConfiguration->deserialize($param["ComputerConfiguration"]);
         }
     }
 }

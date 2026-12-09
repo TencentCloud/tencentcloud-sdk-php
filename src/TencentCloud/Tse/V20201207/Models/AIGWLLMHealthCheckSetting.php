@@ -20,33 +20,28 @@ use TencentCloud\Common\AbstractModel;
 /**
  * AI网关LLM健康检查配置
  *
- * @method integer getHealthCheckIntervalSecond() 获取<p>检查间隔</p>
- * @method void setHealthCheckIntervalSecond(integer $HealthCheckIntervalSecond) 设置<p>检查间隔</p>
- * @method integer getHealthCheckTimeout() 获取<p>检查超时时间</p>
- * @method void setHealthCheckTimeout(integer $HealthCheckTimeout) 设置<p>检查超时时间</p>
  * @method integer getHealthCheckFailThreshold() 获取<p>检查失败阈值</p>
  * @method void setHealthCheckFailThreshold(integer $HealthCheckFailThreshold) 设置<p>检查失败阈值</p>
+ * @method integer getHealthCheckIntervalSecond() 获取<p>检查间隔</p>
+ * @method void setHealthCheckIntervalSecond(integer $HealthCheckIntervalSecond) 设置<p>检查间隔</p>
  * @method integer getHealthCheckRecoverThreshold() 获取<p>检查恢复阈值</p>
  * @method void setHealthCheckRecoverThreshold(integer $HealthCheckRecoverThreshold) 设置<p>检查恢复阈值</p>
+ * @method integer getHealthCheckTimeout() 获取<p>检查超时时间</p>
+ * @method void setHealthCheckTimeout(integer $HealthCheckTimeout) 设置<p>检查超时时间</p>
  * @method string getHealthCheckPath() 获取<p>检查路径</p>
  * @method void setHealthCheckPath(string $HealthCheckPath) 设置<p>检查路径</p>
  */
 class AIGWLLMHealthCheckSetting extends AbstractModel
 {
     /**
-     * @var integer <p>检查间隔</p>
-     */
-    public $HealthCheckIntervalSecond;
-
-    /**
-     * @var integer <p>检查超时时间</p>
-     */
-    public $HealthCheckTimeout;
-
-    /**
      * @var integer <p>检查失败阈值</p>
      */
     public $HealthCheckFailThreshold;
+
+    /**
+     * @var integer <p>检查间隔</p>
+     */
+    public $HealthCheckIntervalSecond;
 
     /**
      * @var integer <p>检查恢复阈值</p>
@@ -54,15 +49,20 @@ class AIGWLLMHealthCheckSetting extends AbstractModel
     public $HealthCheckRecoverThreshold;
 
     /**
+     * @var integer <p>检查超时时间</p>
+     */
+    public $HealthCheckTimeout;
+
+    /**
      * @var string <p>检查路径</p>
      */
     public $HealthCheckPath;
 
     /**
-     * @param integer $HealthCheckIntervalSecond <p>检查间隔</p>
-     * @param integer $HealthCheckTimeout <p>检查超时时间</p>
      * @param integer $HealthCheckFailThreshold <p>检查失败阈值</p>
+     * @param integer $HealthCheckIntervalSecond <p>检查间隔</p>
      * @param integer $HealthCheckRecoverThreshold <p>检查恢复阈值</p>
+     * @param integer $HealthCheckTimeout <p>检查超时时间</p>
      * @param string $HealthCheckPath <p>检查路径</p>
      */
     function __construct()
@@ -78,20 +78,20 @@ class AIGWLLMHealthCheckSetting extends AbstractModel
         if ($param === null) {
             return;
         }
-        if (array_key_exists("HealthCheckIntervalSecond",$param) and $param["HealthCheckIntervalSecond"] !== null) {
-            $this->HealthCheckIntervalSecond = $param["HealthCheckIntervalSecond"];
-        }
-
-        if (array_key_exists("HealthCheckTimeout",$param) and $param["HealthCheckTimeout"] !== null) {
-            $this->HealthCheckTimeout = $param["HealthCheckTimeout"];
-        }
-
         if (array_key_exists("HealthCheckFailThreshold",$param) and $param["HealthCheckFailThreshold"] !== null) {
             $this->HealthCheckFailThreshold = $param["HealthCheckFailThreshold"];
         }
 
+        if (array_key_exists("HealthCheckIntervalSecond",$param) and $param["HealthCheckIntervalSecond"] !== null) {
+            $this->HealthCheckIntervalSecond = $param["HealthCheckIntervalSecond"];
+        }
+
         if (array_key_exists("HealthCheckRecoverThreshold",$param) and $param["HealthCheckRecoverThreshold"] !== null) {
             $this->HealthCheckRecoverThreshold = $param["HealthCheckRecoverThreshold"];
+        }
+
+        if (array_key_exists("HealthCheckTimeout",$param) and $param["HealthCheckTimeout"] !== null) {
+            $this->HealthCheckTimeout = $param["HealthCheckTimeout"];
         }
 
         if (array_key_exists("HealthCheckPath",$param) and $param["HealthCheckPath"] !== null) {

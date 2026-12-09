@@ -764,6 +764,7 @@ capi 层处理流程：
  * @method Models\ModifyImageSensitiveWhitelistResponse ModifyImageSensitiveWhitelist(Models\ModifyImageSensitiveWhitelistRequest $req) 修改容器镜像敏感信息白名单
  * @method Models\ModifyImageVirusWhitelistResponse ModifyImageVirusWhitelist(Models\ModifyImageVirusWhitelistRequest $req) 查询资产数据库信息
  * @method Models\ModifyImageVulWhitelistResponse ModifyImageVulWhitelist(Models\ModifyImageVulWhitelistRequest $req) 修改容器镜像漏洞白名单
+ * @method Models\ModifyLogAnalysisCLSDeliveryDetailResponse ModifyLogAnalysisCLSDeliveryDetail(Models\ModifyLogAnalysisCLSDeliveryDetailRequest $req) 保存CLS投递规则
  * @method Models\ModifyLoginWhiteCustomEDRResponse ModifyLoginWhiteCustomEDR(Models\ModifyLoginWhiteCustomEDRRequest $req) 修改 CSC 异常登录自定义白名单，全量覆盖保存（未传字段视为清空）。本接口不触发历史告警回扫；查重时排除自身；规则不存在返回 ResourceNotFound。
  * @method Models\ModifyLoginWhiteLearnEDRResponse ModifyLoginWhiteLearnEDR(Models\ModifyLoginWhiteLearnEDRRequest $req) 修改 CSC 异常登录自学习白名单规则组，按 (AppId, 常用登录地) 定位整组。约束：不支持新建、不支持按标签生效（TagIDs 必须为空）；仅支持 Scope=0 直接选择 与 Scope=1 全部资产+剔除；规则组行数超过 5000 时拒绝；单事务先插后删；编辑后最长一个缓存周期（默认 120s）内生效。本接口不回扫历史告警。
  * @method Models\ModifyLoginWhiteRecordResponse ModifyLoginWhiteRecord(Models\ModifyLoginWhiteRecordRequest $req) 更新合并后登录审计白名单信息（服务器列表数目应小于1000）

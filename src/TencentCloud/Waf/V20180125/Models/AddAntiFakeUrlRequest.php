@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDomain(string $Domain) 设置域名
  * @method string getName() 获取名称
  * @method void setName(string $Name) 设置名称
- * @method string getUri() 获取uri
- * @method void setUri(string $Uri) 设置uri
+ * @method string getUri() 获取需要防护的 URL 路径
+ * @method void setUri(string $Uri) 设置需要防护的 URL 路径
  */
 class AddAntiFakeUrlRequest extends AbstractModel
 {
@@ -40,14 +40,14 @@ class AddAntiFakeUrlRequest extends AbstractModel
     public $Name;
 
     /**
-     * @var string uri
+     * @var string 需要防护的 URL 路径
      */
     public $Uri;
 
     /**
      * @param string $Domain 域名
      * @param string $Name 名称
-     * @param string $Uri uri
+     * @param string $Uri 需要防护的 URL 路径
      */
     function __construct()
     {

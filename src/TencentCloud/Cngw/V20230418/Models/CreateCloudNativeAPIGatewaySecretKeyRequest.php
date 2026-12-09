@@ -58,6 +58,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setQueryParamCredentialConfig(AIGWQueryParamCredentialConfig $QueryParamCredentialConfig) 设置<p>自定义Query参数凭证配置</p>
  * @method AIGWBasicCredentialConfig getBasicCredentialConfig() 获取<p>Basic Auth凭证配置</p>
  * @method void setBasicCredentialConfig(AIGWBasicCredentialConfig $BasicCredentialConfig) 设置<p>Basic Auth凭证配置</p>
+ * @method APIKeyValidity getValidity() 获取<p>消费者私有 API Key 有效期配置，仅网关版本 &gt;= 3.9.9 支持。省略时默认 90 天、Asia/Shanghai（可受服务端策略限制）；旧版本省略仍为永久，显式传入则拒绝。不可为 null；不接受客户端过期时间戳。 仅 ResourceType=Consumer 且 SecretType=ApiKey 可配置；KMS 有限期受服务端同步能力限制。</p>
+ * @method void setValidity(APIKeyValidity $Validity) 设置<p>消费者私有 API Key 有效期配置，仅网关版本 &gt;= 3.9.9 支持。省略时默认 90 天、Asia/Shanghai（可受服务端策略限制）；旧版本省略仍为永久，显式传入则拒绝。不可为 null；不接受客户端过期时间戳。 仅 ResourceType=Consumer 且 SecretType=ApiKey 可配置；KMS 有限期受服务端同步能力限制。</p>
  */
 class CreateCloudNativeAPIGatewaySecretKeyRequest extends AbstractModel
 {
@@ -157,6 +159,11 @@ class CreateCloudNativeAPIGatewaySecretKeyRequest extends AbstractModel
     public $BasicCredentialConfig;
 
     /**
+     * @var APIKeyValidity <p>消费者私有 API Key 有效期配置，仅网关版本 &gt;= 3.9.9 支持。省略时默认 90 天、Asia/Shanghai（可受服务端策略限制）；旧版本省略仍为永久，显式传入则拒绝。不可为 null；不接受客户端过期时间戳。 仅 ResourceType=Consumer 且 SecretType=ApiKey 可配置；KMS 有限期受服务端同步能力限制。</p>
+     */
+    public $Validity;
+
+    /**
      * @param string $GatewayId <p>实例 ID</p>
      * @param string $GenerateType <p>密钥生成方式。</p><p>枚举值：</p><ul><li>System：系统自动生成</li><li>Custom：用户自定义（需传 SecretValue）</li><li>KMS：使用 KMS 密钥（需传 KmsKeyName 与 KmsKeyVersion）</li></ul>
      * @param string $Name <p>密钥名称，2-60 字符。</p>
@@ -176,6 +183,7 @@ class CreateCloudNativeAPIGatewaySecretKeyRequest extends AbstractModel
      * @param AIGWCustomHeaderCredentialConfig $CustomHeaderCredentialConfig <p>自定义Header凭证配置</p>
      * @param AIGWQueryParamCredentialConfig $QueryParamCredentialConfig <p>自定义Query参数凭证配置</p>
      * @param AIGWBasicCredentialConfig $BasicCredentialConfig <p>Basic Auth凭证配置</p>
+     * @param APIKeyValidity $Validity <p>消费者私有 API Key 有效期配置，仅网关版本 &gt;= 3.9.9 支持。省略时默认 90 天、Asia/Shanghai（可受服务端策略限制）；旧版本省略仍为永久，显式传入则拒绝。不可为 null；不接受客户端过期时间戳。 仅 ResourceType=Consumer 且 SecretType=ApiKey 可配置；KMS 有限期受服务端同步能力限制。</p>
      */
     function __construct()
     {
@@ -273,6 +281,11 @@ class CreateCloudNativeAPIGatewaySecretKeyRequest extends AbstractModel
         if (array_key_exists("BasicCredentialConfig",$param) and $param["BasicCredentialConfig"] !== null) {
             $this->BasicCredentialConfig = new AIGWBasicCredentialConfig();
             $this->BasicCredentialConfig->deserialize($param["BasicCredentialConfig"]);
+        }
+
+        if (array_key_exists("Validity",$param) and $param["Validity"] !== null) {
+            $this->Validity = new APIKeyValidity();
+            $this->Validity->deserialize($param["Validity"]);
         }
     }
 }

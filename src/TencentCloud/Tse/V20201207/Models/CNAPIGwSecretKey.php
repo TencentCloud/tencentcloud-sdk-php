@@ -48,12 +48,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setModifyTime(string $ModifyTime) 设置<p>修改时间</p>
  * @method string getName() 获取<p>密钥名字</p>
  * @method void setName(string $Name) 设置<p>密钥名字</p>
- * @method AIGWOAuthCredentialConfig getOAuthCredentialConfig() 获取<p>OAuth2凭证配置</p>
- * @method void setOAuthCredentialConfig(AIGWOAuthCredentialConfig $OAuthCredentialConfig) 设置<p>OAuth2凭证配置</p>
+ * @method AIGWOAuthCredentialConfig getOAuthCredentialConfig() 获取<p>OAuth凭证配置</p>
+ * @method void setOAuthCredentialConfig(AIGWOAuthCredentialConfig $OAuthCredentialConfig) 设置<p>OAuth凭证配置</p>
  * @method AIGWOIDCCredentialConfig getOIDCCredentialConfig() 获取<p>OIDC凭证配置</p>
  * @method void setOIDCCredentialConfig(AIGWOIDCCredentialConfig $OIDCCredentialConfig) 设置<p>OIDC凭证配置</p>
- * @method string getProvider() 获取<p>Agent 密钥类型</p>
- * @method void setProvider(string $Provider) 设置<p>Agent 密钥类型</p>
+ * @method string getProvider() 获取<p>secret key provider方</p><p>枚举值：</p><ul><li>Dify： Dify</li></ul>
+ * @method void setProvider(string $Provider) 设置<p>secret key provider方</p><p>枚举值：</p><ul><li>Dify： Dify</li></ul>
  * @method string getResourceType() 获取<p>密钥归属资源类型。</p><p>枚举值：</p><ul><li>Consumer： 消费者</li><li>ModelService： 模型服务</li></ul>
  * @method void setResourceType(string $ResourceType) 设置<p>密钥归属资源类型。</p><p>枚举值：</p><ul><li>Consumer： 消费者</li><li>ModelService： 模型服务</li></ul>
  * @method string getSecretKeyId() 获取<p>密钥id</p>
@@ -64,12 +64,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSecretValue(string $SecretValue) 设置<p>密钥明文</p>
  * @method string getStatus() 获取<p>状态。</p><p>枚举值：</p><ul><li>Enable： 启用</li><li>Disable： 禁用</li></ul>
  * @method void setStatus(string $Status) 设置<p>状态。</p><p>枚举值：</p><ul><li>Enable： 启用</li><li>Disable： 禁用</li></ul>
- * @method string getSyncStatus() 获取<p>同步状态</p><p>枚举值：</p><ul><li>Fail： 失败</li><li>Success： 成功</li></ul>
- * @method void setSyncStatus(string $SyncStatus) 设置<p>同步状态</p><p>枚举值：</p><ul><li>Fail： 失败</li><li>Success： 成功</li></ul>
- * @method string getSourceType() 获取<p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDeleted： 资源删除</li></ul>
- * @method void setSourceType(string $SourceType) 设置<p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDeleted： 资源删除</li></ul>
- * @method string getSyncedVersion() 获取<p>同步版本</p>
- * @method void setSyncedVersion(string $SyncedVersion) 设置<p>同步版本</p>
+ * @method string getSyncStatus() 获取<p>同步状态</p>
+ * @method void setSyncStatus(string $SyncStatus) 设置<p>同步状态</p>
+ * @method string getSourceType() 获取<p>来源类型</p>
+ * @method void setSourceType(string $SourceType) 设置<p>来源类型</p>
+ * @method string getSyncedVersion() 获取<p>已同步版本</p>
+ * @method void setSyncedVersion(string $SyncedVersion) 设置<p>已同步版本</p>
  * @method AIGWAKSKCredentialConfig getAKSKCredentialConfig() 获取<p>AK/SK凭证配置</p>
  * @method void setAKSKCredentialConfig(AIGWAKSKCredentialConfig $AKSKCredentialConfig) 设置<p>AK/SK凭证配置</p>
  * @method AIGWCAMCredentialConfig getCAMCredentialConfig() 获取<p>CAM凭证配置</p>
@@ -92,6 +92,26 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCreationSource(string $CreationSource) 设置<p>可选返回字段，仅 IncludeCreationInfo=true 且 ResourceType=Consumer 时存在。创建来源：Manual 手动新建、AutoWithConsumer 随消费者自动新建、Batch 批量新建。按持久化 BatchId 和原 GenerateType 判定，不按名称前缀猜测。</p>
  * @method string getBatchId() 获取<p>可选返回字段，仅 IncludeCreationInfo=true 且 ResourceType=Consumer 时存在。批量创建填原批次 ID，非批量为空字符串。来源关联随密钥保留，不因批次结果过期而消失；此字段不表示批次结果或明文仍可读取。</p>
  * @method void setBatchId(string $BatchId) 设置<p>可选返回字段，仅 IncludeCreationInfo=true 且 ResourceType=Consumer 时存在。批量创建填原批次 ID，非批量为空字符串。来源关联随密钥保留，不因批次结果过期而消失；此字段不表示批次结果或明文仍可读取。</p>
+ * @method string getExpireTime() 获取<p>最后一个有效整数秒，UTC RFC3339；其后一秒起到期。永久或不适用时为空字符串。</p>
+ * @method void setExpireTime(string $ExpireTime) 设置<p>最后一个有效整数秒，UTC RFC3339；其后一秒起到期。永久或不适用时为空字符串。</p>
+ * @method string getExpireDate() 获取<p>到期日，按 ExpireTimeZone 返回 YYYY-MM-DD；永久或不适用时为空字符串。</p>
+ * @method void setExpireDate(string $ExpireDate) 设置<p>到期日，按 ExpireTimeZone 返回 YYYY-MM-DD；永久或不适用时为空字符串。</p>
+ * @method string getExpireTimeZone() 获取<p>到期时间的 IANA 时区，如 Asia/Shanghai；永久或不适用时为空字符串。</p>
+ * @method void setExpireTimeZone(string $ExpireTimeZone) 设置<p>到期时间的 IANA 时区，如 Asia/Shanghai；永久或不适用时为空字符串。</p>
+ * @method array getReminderDays() 获取<p>到期前提醒天数，降序排列；无提醒、永久或不适用时为空数组。</p>
+ * @method void setReminderDays(array $ReminderDays) 设置<p>到期前提醒天数，降序排列；无提醒、永久或不适用时为空数组。</p>
+ * @method integer getExpireVersion() 获取<p>有效期乐观锁版本，修改时作为 ExpectedExpireVersion 传回；不适用时为 0。</p>
+ * @method void setExpireVersion(integer $ExpireVersion) 设置<p>有效期乐观锁版本，修改时作为 ExpectedExpireVersion 传回；不适用时为 0。</p>
+ * @method string getExpirationStatus() 获取<p>有效期状态：NotApplicable、Permanent、Valid、ExpiringSoon、Expired；ExpiringSoon 表示剩余有效期不超过 7 天。</p>
+ * @method void setExpirationStatus(string $ExpirationStatus) 设置<p>有效期状态：NotApplicable、Permanent、Valid、ExpiringSoon、Expired；ExpiringSoon 表示剩余有效期不超过 7 天。</p>
+ * @method string getExpirationSyncStatus() 获取<p>有效期配置同步状态：NotApplicable、Pending、CPApplied、Failed。CPApplied 表示控制面应用完成，不代表全部数据面已确认。</p>
+ * @method void setExpirationSyncStatus(string $ExpirationSyncStatus) 设置<p>有效期配置同步状态：NotApplicable、Pending、CPApplied、Failed。CPApplied 表示控制面应用完成，不代表全部数据面已确认。</p>
+ * @method string getDisableReason() 获取<p>禁用原因：空字符串、Manual、Expired、Unknown。</p>
+ * @method void setDisableReason(string $DisableReason) 设置<p>禁用原因：空字符串、Manual、Expired、Unknown。</p>
+ * @method string getRecoveryTime() 获取<p>恢复启用时间，UTC RFC3339；无记录或不适用时为空字符串。</p>
+ * @method void setRecoveryTime(string $RecoveryTime) 设置<p>恢复启用时间，UTC RFC3339；无记录或不适用时为空字符串。</p>
+ * @method boolean getCanRevealSecretValue() 获取<p>是否允许通过专用查看接口读取 API Key 明文；综合密钥状态、到期状态与当前调用方权限判断。</p>
+ * @method void setCanRevealSecretValue(boolean $CanRevealSecretValue) 设置<p>是否允许通过专用查看接口读取 API Key 明文；综合密钥状态、到期状态与当前调用方权限判断。</p>
  */
 class CNAPIGwSecretKey extends AbstractModel
 {
@@ -150,7 +170,7 @@ class CNAPIGwSecretKey extends AbstractModel
     public $Name;
 
     /**
-     * @var AIGWOAuthCredentialConfig <p>OAuth2凭证配置</p>
+     * @var AIGWOAuthCredentialConfig <p>OAuth凭证配置</p>
      */
     public $OAuthCredentialConfig;
 
@@ -160,7 +180,7 @@ class CNAPIGwSecretKey extends AbstractModel
     public $OIDCCredentialConfig;
 
     /**
-     * @var string <p>Agent 密钥类型</p>
+     * @var string <p>secret key provider方</p><p>枚举值：</p><ul><li>Dify： Dify</li></ul>
      */
     public $Provider;
 
@@ -190,17 +210,17 @@ class CNAPIGwSecretKey extends AbstractModel
     public $Status;
 
     /**
-     * @var string <p>同步状态</p><p>枚举值：</p><ul><li>Fail： 失败</li><li>Success： 成功</li></ul>
+     * @var string <p>同步状态</p>
      */
     public $SyncStatus;
 
     /**
-     * @var string <p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDeleted： 资源删除</li></ul>
+     * @var string <p>来源类型</p>
      */
     public $SourceType;
 
     /**
-     * @var string <p>同步版本</p>
+     * @var string <p>已同步版本</p>
      */
     public $SyncedVersion;
 
@@ -260,6 +280,56 @@ class CNAPIGwSecretKey extends AbstractModel
     public $BatchId;
 
     /**
+     * @var string <p>最后一个有效整数秒，UTC RFC3339；其后一秒起到期。永久或不适用时为空字符串。</p>
+     */
+    public $ExpireTime;
+
+    /**
+     * @var string <p>到期日，按 ExpireTimeZone 返回 YYYY-MM-DD；永久或不适用时为空字符串。</p>
+     */
+    public $ExpireDate;
+
+    /**
+     * @var string <p>到期时间的 IANA 时区，如 Asia/Shanghai；永久或不适用时为空字符串。</p>
+     */
+    public $ExpireTimeZone;
+
+    /**
+     * @var array <p>到期前提醒天数，降序排列；无提醒、永久或不适用时为空数组。</p>
+     */
+    public $ReminderDays;
+
+    /**
+     * @var integer <p>有效期乐观锁版本，修改时作为 ExpectedExpireVersion 传回；不适用时为 0。</p>
+     */
+    public $ExpireVersion;
+
+    /**
+     * @var string <p>有效期状态：NotApplicable、Permanent、Valid、ExpiringSoon、Expired；ExpiringSoon 表示剩余有效期不超过 7 天。</p>
+     */
+    public $ExpirationStatus;
+
+    /**
+     * @var string <p>有效期配置同步状态：NotApplicable、Pending、CPApplied、Failed。CPApplied 表示控制面应用完成，不代表全部数据面已确认。</p>
+     */
+    public $ExpirationSyncStatus;
+
+    /**
+     * @var string <p>禁用原因：空字符串、Manual、Expired、Unknown。</p>
+     */
+    public $DisableReason;
+
+    /**
+     * @var string <p>恢复启用时间，UTC RFC3339；无记录或不适用时为空字符串。</p>
+     */
+    public $RecoveryTime;
+
+    /**
+     * @var boolean <p>是否允许通过专用查看接口读取 API Key 明文；综合密钥状态、到期状态与当前调用方权限判断。</p>
+     */
+    public $CanRevealSecretValue;
+
+    /**
      * @param integer $BindCount <p>绑定数</p>
      * @param boolean $CanBind <p>是否可以绑定</p>
 注意：此字段可能返回 null，表示取不到有效值。
@@ -274,17 +344,17 @@ class CNAPIGwSecretKey extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $ModifyTime <p>修改时间</p>
      * @param string $Name <p>密钥名字</p>
-     * @param AIGWOAuthCredentialConfig $OAuthCredentialConfig <p>OAuth2凭证配置</p>
+     * @param AIGWOAuthCredentialConfig $OAuthCredentialConfig <p>OAuth凭证配置</p>
      * @param AIGWOIDCCredentialConfig $OIDCCredentialConfig <p>OIDC凭证配置</p>
-     * @param string $Provider <p>Agent 密钥类型</p>
+     * @param string $Provider <p>secret key provider方</p><p>枚举值：</p><ul><li>Dify： Dify</li></ul>
      * @param string $ResourceType <p>密钥归属资源类型。</p><p>枚举值：</p><ul><li>Consumer： 消费者</li><li>ModelService： 模型服务</li></ul>
      * @param string $SecretKeyId <p>密钥id</p>
      * @param string $SecretType <p>密钥协议类型。</p>
      * @param string $SecretValue <p>密钥明文</p>
      * @param string $Status <p>状态。</p><p>枚举值：</p><ul><li>Enable： 启用</li><li>Disable： 禁用</li></ul>
-     * @param string $SyncStatus <p>同步状态</p><p>枚举值：</p><ul><li>Fail： 失败</li><li>Success： 成功</li></ul>
-     * @param string $SourceType <p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDeleted： 资源删除</li></ul>
-     * @param string $SyncedVersion <p>同步版本</p>
+     * @param string $SyncStatus <p>同步状态</p>
+     * @param string $SourceType <p>来源类型</p>
+     * @param string $SyncedVersion <p>已同步版本</p>
      * @param AIGWAKSKCredentialConfig $AKSKCredentialConfig <p>AK/SK凭证配置</p>
      * @param AIGWCAMCredentialConfig $CAMCredentialConfig <p>CAM凭证配置</p>
      * @param AIGWBearerTokenCredentialConfig $BearerTokenCredentialConfig <p>Bearer Token凭证配置</p>
@@ -296,6 +366,16 @@ class CNAPIGwSecretKey extends AbstractModel
      * @param string $CredentialGenerateType <p>可选返回字段，仅 IncludeCreationInfo=true 且 ResourceType=Consumer 时存在。凭证内容生成方式：System 自动生成、Custom 自定义、KMS。旧 GenerateType=AutoWithConsumer 映射为 System；其他值保持原 GenerateType，未知值由前端显示“未知”。不改写原 GenerateType。</p>
      * @param string $CreationSource <p>可选返回字段，仅 IncludeCreationInfo=true 且 ResourceType=Consumer 时存在。创建来源：Manual 手动新建、AutoWithConsumer 随消费者自动新建、Batch 批量新建。按持久化 BatchId 和原 GenerateType 判定，不按名称前缀猜测。</p>
      * @param string $BatchId <p>可选返回字段，仅 IncludeCreationInfo=true 且 ResourceType=Consumer 时存在。批量创建填原批次 ID，非批量为空字符串。来源关联随密钥保留，不因批次结果过期而消失；此字段不表示批次结果或明文仍可读取。</p>
+     * @param string $ExpireTime <p>最后一个有效整数秒，UTC RFC3339；其后一秒起到期。永久或不适用时为空字符串。</p>
+     * @param string $ExpireDate <p>到期日，按 ExpireTimeZone 返回 YYYY-MM-DD；永久或不适用时为空字符串。</p>
+     * @param string $ExpireTimeZone <p>到期时间的 IANA 时区，如 Asia/Shanghai；永久或不适用时为空字符串。</p>
+     * @param array $ReminderDays <p>到期前提醒天数，降序排列；无提醒、永久或不适用时为空数组。</p>
+     * @param integer $ExpireVersion <p>有效期乐观锁版本，修改时作为 ExpectedExpireVersion 传回；不适用时为 0。</p>
+     * @param string $ExpirationStatus <p>有效期状态：NotApplicable、Permanent、Valid、ExpiringSoon、Expired；ExpiringSoon 表示剩余有效期不超过 7 天。</p>
+     * @param string $ExpirationSyncStatus <p>有效期配置同步状态：NotApplicable、Pending、CPApplied、Failed。CPApplied 表示控制面应用完成，不代表全部数据面已确认。</p>
+     * @param string $DisableReason <p>禁用原因：空字符串、Manual、Expired、Unknown。</p>
+     * @param string $RecoveryTime <p>恢复启用时间，UTC RFC3339；无记录或不适用时为空字符串。</p>
+     * @param boolean $CanRevealSecretValue <p>是否允许通过专用查看接口读取 API Key 明文；综合密钥状态、到期状态与当前调用方权限判断。</p>
      */
     function __construct()
     {
@@ -455,6 +535,46 @@ class CNAPIGwSecretKey extends AbstractModel
 
         if (array_key_exists("BatchId",$param) and $param["BatchId"] !== null) {
             $this->BatchId = $param["BatchId"];
+        }
+
+        if (array_key_exists("ExpireTime",$param) and $param["ExpireTime"] !== null) {
+            $this->ExpireTime = $param["ExpireTime"];
+        }
+
+        if (array_key_exists("ExpireDate",$param) and $param["ExpireDate"] !== null) {
+            $this->ExpireDate = $param["ExpireDate"];
+        }
+
+        if (array_key_exists("ExpireTimeZone",$param) and $param["ExpireTimeZone"] !== null) {
+            $this->ExpireTimeZone = $param["ExpireTimeZone"];
+        }
+
+        if (array_key_exists("ReminderDays",$param) and $param["ReminderDays"] !== null) {
+            $this->ReminderDays = $param["ReminderDays"];
+        }
+
+        if (array_key_exists("ExpireVersion",$param) and $param["ExpireVersion"] !== null) {
+            $this->ExpireVersion = $param["ExpireVersion"];
+        }
+
+        if (array_key_exists("ExpirationStatus",$param) and $param["ExpirationStatus"] !== null) {
+            $this->ExpirationStatus = $param["ExpirationStatus"];
+        }
+
+        if (array_key_exists("ExpirationSyncStatus",$param) and $param["ExpirationSyncStatus"] !== null) {
+            $this->ExpirationSyncStatus = $param["ExpirationSyncStatus"];
+        }
+
+        if (array_key_exists("DisableReason",$param) and $param["DisableReason"] !== null) {
+            $this->DisableReason = $param["DisableReason"];
+        }
+
+        if (array_key_exists("RecoveryTime",$param) and $param["RecoveryTime"] !== null) {
+            $this->RecoveryTime = $param["RecoveryTime"];
+        }
+
+        if (array_key_exists("CanRevealSecretValue",$param) and $param["CanRevealSecretValue"] !== null) {
+            $this->CanRevealSecretValue = $param["CanRevealSecretValue"];
         }
     }
 }

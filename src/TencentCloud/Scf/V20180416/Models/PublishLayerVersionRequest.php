@@ -20,58 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * PublishLayerVersion请求参数结构体
  *
- * @method string getLayerName() 获取层名称，支持26个英文字母大小写、数字、连接符和下划线，第一个字符只能以字母开头，最后一个字符不能为连接符或者下划线，名称长度1-64
- * @method void setLayerName(string $LayerName) 设置层名称，支持26个英文字母大小写、数字、连接符和下划线，第一个字符只能以字母开头，最后一个字符不能为连接符或者下划线，名称长度1-64
- * @method array getCompatibleRuntimes() 获取层适用的运行时，可多选，可选的值对应函数的 Runtime 可选值。
- * @method void setCompatibleRuntimes(array $CompatibleRuntimes) 设置层适用的运行时，可多选，可选的值对应函数的 Runtime 可选值。
- * @method Code getContent() 获取层的文件来源或文件内容
- * @method void setContent(Code $Content) 设置层的文件来源或文件内容
- * @method string getDescription() 获取层的版本的描述
- * @method void setDescription(string $Description) 设置层的版本的描述
- * @method string getLicenseInfo() 获取层的软件许可证
- * @method void setLicenseInfo(string $LicenseInfo) 设置层的软件许可证
- * @method array getTags() 获取层Tag 参数，以键值对数组形式传入
- * @method void setTags(array $Tags) 设置层Tag 参数，以键值对数组形式传入
+ * @method string getLayerName() 获取<p>层名称，支持26个英文字母大小写、数字、连接符和下划线，第一个字符只能以字母开头，最后一个字符不能为连接符或者下划线，名称长度为 2–60 个字符</p>
+ * @method void setLayerName(string $LayerName) 设置<p>层名称，支持26个英文字母大小写、数字、连接符和下划线，第一个字符只能以字母开头，最后一个字符不能为连接符或者下划线，名称长度为 2–60 个字符</p>
+ * @method array getCompatibleRuntimes() 获取<p>层适用的运行时，可多选，可选的值对应函数的 Runtime 可选值。</p>
+ * @method void setCompatibleRuntimes(array $CompatibleRuntimes) 设置<p>层适用的运行时，可多选，可选的值对应函数的 Runtime 可选值。</p>
+ * @method Code getContent() 获取<p>层的文件来源或文件内容</p>
+ * @method void setContent(Code $Content) 设置<p>层的文件来源或文件内容</p>
+ * @method string getDescription() 获取<p>层的版本的描述</p>
+ * @method void setDescription(string $Description) 设置<p>层的版本的描述</p>
+ * @method string getLicenseInfo() 获取<p>层的软件许可证</p>
+ * @method void setLicenseInfo(string $LicenseInfo) 设置<p>层的软件许可证</p>
+ * @method array getTags() 获取<p>层Tag 参数，以键值对数组形式传入</p>
+ * @method void setTags(array $Tags) 设置<p>层Tag 参数，以键值对数组形式传入</p>
  */
 class PublishLayerVersionRequest extends AbstractModel
 {
     /**
-     * @var string 层名称，支持26个英文字母大小写、数字、连接符和下划线，第一个字符只能以字母开头，最后一个字符不能为连接符或者下划线，名称长度1-64
+     * @var string <p>层名称，支持26个英文字母大小写、数字、连接符和下划线，第一个字符只能以字母开头，最后一个字符不能为连接符或者下划线，名称长度为 2–60 个字符</p>
      */
     public $LayerName;
 
     /**
-     * @var array 层适用的运行时，可多选，可选的值对应函数的 Runtime 可选值。
+     * @var array <p>层适用的运行时，可多选，可选的值对应函数的 Runtime 可选值。</p>
      */
     public $CompatibleRuntimes;
 
     /**
-     * @var Code 层的文件来源或文件内容
+     * @var Code <p>层的文件来源或文件内容</p>
      */
     public $Content;
 
     /**
-     * @var string 层的版本的描述
+     * @var string <p>层的版本的描述</p>
      */
     public $Description;
 
     /**
-     * @var string 层的软件许可证
+     * @var string <p>层的软件许可证</p>
      */
     public $LicenseInfo;
 
     /**
-     * @var array 层Tag 参数，以键值对数组形式传入
+     * @var array <p>层Tag 参数，以键值对数组形式传入</p>
      */
     public $Tags;
 
     /**
-     * @param string $LayerName 层名称，支持26个英文字母大小写、数字、连接符和下划线，第一个字符只能以字母开头，最后一个字符不能为连接符或者下划线，名称长度1-64
-     * @param array $CompatibleRuntimes 层适用的运行时，可多选，可选的值对应函数的 Runtime 可选值。
-     * @param Code $Content 层的文件来源或文件内容
-     * @param string $Description 层的版本的描述
-     * @param string $LicenseInfo 层的软件许可证
-     * @param array $Tags 层Tag 参数，以键值对数组形式传入
+     * @param string $LayerName <p>层名称，支持26个英文字母大小写、数字、连接符和下划线，第一个字符只能以字母开头，最后一个字符不能为连接符或者下划线，名称长度为 2–60 个字符</p>
+     * @param array $CompatibleRuntimes <p>层适用的运行时，可多选，可选的值对应函数的 Runtime 可选值。</p>
+     * @param Code $Content <p>层的文件来源或文件内容</p>
+     * @param string $Description <p>层的版本的描述</p>
+     * @param string $LicenseInfo <p>层的软件许可证</p>
+     * @param array $Tags <p>层Tag 参数，以键值对数组形式传入</p>
      */
     function __construct()
     {

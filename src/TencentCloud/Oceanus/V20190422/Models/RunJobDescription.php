@@ -20,90 +20,90 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 作业启动详情
  *
- * @method string getJobId() 获取作业Id
- * @method void setJobId(string $JobId) 设置作业Id
- * @method integer getRunType() 获取运行类型，1：启动，2：恢复
- * @method void setRunType(integer $RunType) 设置运行类型，1：启动，2：恢复
- * @method string getStartMode() 获取兼容旧版 SQL 类型作业启动参数：指定数据源消费起始时间点（建议传值）
-保证参数为 LATEST、EARLIEST、T+Timestamp （例:T1557394288000）
- * @method void setStartMode(string $StartMode) 设置兼容旧版 SQL 类型作业启动参数：指定数据源消费起始时间点（建议传值）
-保证参数为 LATEST、EARLIEST、T+Timestamp （例:T1557394288000）
- * @method integer getJobConfigVersion() 获取当前作业的某个版本
-（不传默认为非草稿的作业版本）
- * @method void setJobConfigVersion(integer $JobConfigVersion) 设置当前作业的某个版本
-（不传默认为非草稿的作业版本）
- * @method string getSavepointPath() 获取Savepoint路径
- * @method void setSavepointPath(string $SavepointPath) 设置Savepoint路径
- * @method string getSavepointId() 获取Savepoint的Id
- * @method void setSavepointId(string $SavepointId) 设置Savepoint的Id
- * @method boolean getUseOldSystemConnector() 获取使用历史版本系统依赖
- * @method void setUseOldSystemConnector(boolean $UseOldSystemConnector) 设置使用历史版本系统依赖
- * @method integer getCustomTimestamp() 获取自定义时间戳
- * @method void setCustomTimestamp(integer $CustomTimestamp) 设置自定义时间戳
- * @method string getKafkaScanMode() 获取timestamp; latest-offset;  earliest-offset; 任选一种
- * @method void setKafkaScanMode(string $KafkaScanMode) 设置timestamp; latest-offset;  earliest-offset; 任选一种
+ * @method string getJobId() 获取<p>作业Id</p>
+ * @method void setJobId(string $JobId) 设置<p>作业Id</p>
+ * @method integer getRunType() 获取<p>运行类型，1：启动，2：恢复</p>
+ * @method void setRunType(integer $RunType) 设置<p>运行类型，1：启动，2：恢复</p>
+ * @method string getStartMode() 获取<p>兼容旧版 SQL 类型作业启动参数：指定数据源消费起始时间点（建议传值）<br>保证参数为 LATEST、EARLIEST、T+Timestamp （例:T1557394288000）</p>
+ * @method void setStartMode(string $StartMode) 设置<p>兼容旧版 SQL 类型作业启动参数：指定数据源消费起始时间点（建议传值）<br>保证参数为 LATEST、EARLIEST、T+Timestamp （例:T1557394288000）</p>
+ * @method integer getJobConfigVersion() 获取<p>当前作业的某个版本<br>（不传默认为非草稿的作业版本）</p>
+ * @method void setJobConfigVersion(integer $JobConfigVersion) 设置<p>当前作业的某个版本<br>（不传默认为非草稿的作业版本）</p>
+ * @method string getSavepointPath() 获取<p>Savepoint路径</p>
+ * @method void setSavepointPath(string $SavepointPath) 设置<p>Savepoint路径</p>
+ * @method string getSavepointId() 获取<p>Savepoint的Id</p>
+ * @method void setSavepointId(string $SavepointId) 设置<p>Savepoint的Id</p>
+ * @method boolean getUseOldSystemConnector() 获取<p>使用历史版本系统依赖</p>
+ * @method void setUseOldSystemConnector(boolean $UseOldSystemConnector) 设置<p>使用历史版本系统依赖</p>
+ * @method integer getCustomTimestamp() 获取<p>自定义时间戳</p>
+ * @method void setCustomTimestamp(integer $CustomTimestamp) 设置<p>自定义时间戳</p>
+ * @method string getKafkaScanMode() 获取<p>timestamp; latest-offset;  earliest-offset; 任选一种</p>
+ * @method void setKafkaScanMode(string $KafkaScanMode) 设置<p>timestamp; latest-offset;  earliest-offset; 任选一种</p>
+ * @method array getRuntimeVars() 获取<p>变量</p>
+ * @method void setRuntimeVars(array $RuntimeVars) 设置<p>变量</p>
  */
 class RunJobDescription extends AbstractModel
 {
     /**
-     * @var string 作业Id
+     * @var string <p>作业Id</p>
      */
     public $JobId;
 
     /**
-     * @var integer 运行类型，1：启动，2：恢复
+     * @var integer <p>运行类型，1：启动，2：恢复</p>
      */
     public $RunType;
 
     /**
-     * @var string 兼容旧版 SQL 类型作业启动参数：指定数据源消费起始时间点（建议传值）
-保证参数为 LATEST、EARLIEST、T+Timestamp （例:T1557394288000）
+     * @var string <p>兼容旧版 SQL 类型作业启动参数：指定数据源消费起始时间点（建议传值）<br>保证参数为 LATEST、EARLIEST、T+Timestamp （例:T1557394288000）</p>
      */
     public $StartMode;
 
     /**
-     * @var integer 当前作业的某个版本
-（不传默认为非草稿的作业版本）
+     * @var integer <p>当前作业的某个版本<br>（不传默认为非草稿的作业版本）</p>
      */
     public $JobConfigVersion;
 
     /**
-     * @var string Savepoint路径
+     * @var string <p>Savepoint路径</p>
      */
     public $SavepointPath;
 
     /**
-     * @var string Savepoint的Id
+     * @var string <p>Savepoint的Id</p>
      */
     public $SavepointId;
 
     /**
-     * @var boolean 使用历史版本系统依赖
+     * @var boolean <p>使用历史版本系统依赖</p>
      */
     public $UseOldSystemConnector;
 
     /**
-     * @var integer 自定义时间戳
+     * @var integer <p>自定义时间戳</p>
      */
     public $CustomTimestamp;
 
     /**
-     * @var string timestamp; latest-offset;  earliest-offset; 任选一种
+     * @var string <p>timestamp; latest-offset;  earliest-offset; 任选一种</p>
      */
     public $KafkaScanMode;
 
     /**
-     * @param string $JobId 作业Id
-     * @param integer $RunType 运行类型，1：启动，2：恢复
-     * @param string $StartMode 兼容旧版 SQL 类型作业启动参数：指定数据源消费起始时间点（建议传值）
-保证参数为 LATEST、EARLIEST、T+Timestamp （例:T1557394288000）
-     * @param integer $JobConfigVersion 当前作业的某个版本
-（不传默认为非草稿的作业版本）
-     * @param string $SavepointPath Savepoint路径
-     * @param string $SavepointId Savepoint的Id
-     * @param boolean $UseOldSystemConnector 使用历史版本系统依赖
-     * @param integer $CustomTimestamp 自定义时间戳
-     * @param string $KafkaScanMode timestamp; latest-offset;  earliest-offset; 任选一种
+     * @var array <p>变量</p>
+     */
+    public $RuntimeVars;
+
+    /**
+     * @param string $JobId <p>作业Id</p>
+     * @param integer $RunType <p>运行类型，1：启动，2：恢复</p>
+     * @param string $StartMode <p>兼容旧版 SQL 类型作业启动参数：指定数据源消费起始时间点（建议传值）<br>保证参数为 LATEST、EARLIEST、T+Timestamp （例:T1557394288000）</p>
+     * @param integer $JobConfigVersion <p>当前作业的某个版本<br>（不传默认为非草稿的作业版本）</p>
+     * @param string $SavepointPath <p>Savepoint路径</p>
+     * @param string $SavepointId <p>Savepoint的Id</p>
+     * @param boolean $UseOldSystemConnector <p>使用历史版本系统依赖</p>
+     * @param integer $CustomTimestamp <p>自定义时间戳</p>
+     * @param string $KafkaScanMode <p>timestamp; latest-offset;  earliest-offset; 任选一种</p>
+     * @param array $RuntimeVars <p>变量</p>
      */
     function __construct()
     {
@@ -152,6 +152,15 @@ class RunJobDescription extends AbstractModel
 
         if (array_key_exists("KafkaScanMode",$param) and $param["KafkaScanMode"] !== null) {
             $this->KafkaScanMode = $param["KafkaScanMode"];
+        }
+
+        if (array_key_exists("RuntimeVars",$param) and $param["RuntimeVars"] !== null) {
+            $this->RuntimeVars = [];
+            foreach ($param["RuntimeVars"] as $key => $value){
+                $obj = new RuntimeVar();
+                $obj->deserialize($value);
+                array_push($this->RuntimeVars, $obj);
+            }
         }
     }
 }

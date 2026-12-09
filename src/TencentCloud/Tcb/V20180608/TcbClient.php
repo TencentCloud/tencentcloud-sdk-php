@@ -52,6 +52,7 @@ use TencentCloud\Tcb\V20180608\Models as Models;
 
 注意⚠️
   安全域名绑定成功之后，需要几分钟时间逐步生效。
+ * @method Models\CreateAuthUserResponse CreateAuthUser(Models\CreateAuthUserRequest $req) [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-创建认证用户
  * @method Models\CreateBillDealResponse CreateBillDeal(Models\CreateBillDealRequest $req) 创建云开发产品计费订单，用于以下几种场景：
 1. 购买云开发环境
 2. 续费云开发环境
@@ -62,6 +63,8 @@ use TencentCloud\Tcb\V20180608\Models as Models;
 该接口支持下单并支付(CreateAndPay=true时)，此时会自动在腾讯云账户中扣除余额（余额不足会下单失败）。
 该接口支持自动扣除代金券（AutoVoucher=true时），符合条件的代金券会被自动扣除。
  * @method Models\CreateCloudAppResponse CreateCloudApp(Models\CreateCloudAppRequest $req) 创建云应用
+ * @method Models\CreateCustomAuthProviderResponse CreateCustomAuthProvider(Models\CreateCustomAuthProviderRequest $req) [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-创建自定义OAuth2/OIDC Provider(需先打开CustomOauthEnabled)。
+注：微信小程序、微信公众号、微信开放平台、钉钉和飞书的身份源使用AuthV3版本的[添加第三方身份源](https://cloud.tencent.com/document/api/876/129357)接口来创建。
  * @method Models\CreateCustomLoginKeyResponse CreateCustomLoginKey(Models\CreateCustomLoginKeyRequest $req) 创建自定义登录密钥。在指定云开发环境下生成一对 RSA 1024 位非对称密钥对，系统仅存储公钥，私钥仅在创建时返回一次且不可恢复，请妥善保存。创建新密钥后，该环境下原有未设置过期时间的旧密钥将被自动标记为 2 小时后过期，请确保客户端及时更新密钥配置。
 返回的 KeyID 和 PrivateKey 需与环境 ID 一起组装为 JSON 配置文件，供客户端 Admin SDK 初始化时使用，文件格式如下：
 {
@@ -110,8 +113,11 @@ use TencentCloud\Tcb\V20180608\Models as Models;
 
 注意⚠️
 安全域名被删除之后，可能会引起跨域问题，请谨慎操作。
+ * @method Models\DeleteAuthUserResponse DeleteAuthUser(Models\DeleteAuthUserRequest $req) [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-删除认证用户，支持批量Id及软删除
  * @method Models\DeleteCloudAppResponse DeleteCloudApp(Models\DeleteCloudAppRequest $req) 删除云应用服务
  * @method Models\DeleteCloudAppVersionResponse DeleteCloudAppVersion(Models\DeleteCloudAppVersionRequest $req) 删除云应用服务版本
+ * @method Models\DeleteCustomAuthProviderResponse DeleteCustomAuthProvider(Models\DeleteCustomAuthProviderRequest $req) [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-删除指定自定义OAuth Provider。
+注：微信小程序、微信公众号、微信开放平台、钉钉和飞书的身份源使用AuthV3版本的[删除第三方身份源](https://cloud.tencent.com/document/api/876/129356)接口来删除。
  * @method Models\DeleteFunctionResponse DeleteFunction(Models\DeleteFunctionRequest $req) 删除云函数。
 
 删除指定环境下的云函数。调用接口后，若通过 GetFunction 接口查询不到该函数，则表示删除成功。
@@ -132,9 +138,12 @@ use TencentCloud\Tcb\V20180608\Models as Models;
 
 业务集成：开发者查询可用模型列表，用于选择合适的模型接入 AI+ 功能。
  * @method Models\DescribeApiKeyListResponse DescribeApiKeyList(Models\DescribeApiKeyListRequest $req) 查询 API Key 列表。分页查询指定云开发环境下的 API Key 访问凭证列表。支持按类型过滤（api_key 或 publish_key）。未指定类型时，默认仅返回 api_key 类型的记录。列表查询中 api_key 类型的令牌值将进行脱敏处理（仅保留前后各 6 位字符）；publish_key 类型始终返回完整明文。接口需要管理员权限。
+ * @method Models\DescribeAuthConfigResponse DescribeAuthConfig(Models\DescribeAuthConfigRequest $req) [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-查询当前环境Auth服务配置(敏感字段掩码)
  * @method Models\DescribeAuthDomainsResponse DescribeAuthDomains(Models\DescribeAuthDomainsRequest $req) 本接口用于获取当前环境的安全域名列表。
 云开发会校验网页应用请求的来源域名，您需要将来源域名加入到WEB安全域名列表中。
 可以通过接口 [CreateAuthDomain](https://cloud.tencent.com/document/product/876/42764) 增加安全域名。
+ * @method Models\DescribeAuthUserResponse DescribeAuthUser(Models\DescribeAuthUserRequest $req) [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-查询认证用户详情，返回包含Factors/Identities的完整用户对象
+ * @method Models\DescribeAuthUsersResponse DescribeAuthUsers(Models\DescribeAuthUsersRequest $req) [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-用于查询某环境下的认证用户，常出现在用户管理列表场景
  * @method Models\DescribeBaasPackageListResponse DescribeBaasPackageList(Models\DescribeBaasPackageListRequest $req) 获取新套餐列表，含详情，如果传了PackageId，则只获取指定套餐详情
  * @method Models\DescribeBillingInfoResponse DescribeBillingInfo(Models\DescribeBillingInfoRequest $req) 获取云开发环境的计费相关信息。
 包括环境的 状态、当前套餐、购买时间、到期时间 等。
@@ -159,6 +168,9 @@ use TencentCloud\Tcb\V20180608\Models as Models;
 请求数、调用次数、流量、QPS、响应时间、错误数、并发与资源用量等运行类指标（如数据库读写、云函数调用、云托管服务、身份认证与网关调用、大模型 Token 消耗、环境总 QPS 等），均为运行时实时计数或采样，按 5 分钟粒度聚合上报，延迟通常为分钟级。
 容量类指标（如数据库容量、关系型数据库容量、内存使用量、存储容量、知识库容量等）为当前占用的准实时快照，反映的是周期内的资源占用情况。
 用户登录日活（DayActive* 系列）为按天聚合指标，当天数值随登录行为持续累积，跨天后趋于稳定，不以 5 分钟粒度细分为瞬时值。
+ * @method Models\DescribeCustomAuthProviderResponse DescribeCustomAuthProvider(Models\DescribeCustomAuthProviderRequest $req) [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-查询指定自定义OAuth Provider详情
+ * @method Models\DescribeCustomAuthProvidersResponse DescribeCustomAuthProviders(Models\DescribeCustomAuthProvidersRequest $req) [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-查询当前环境已配置的自定义OAuth Provider，可按Type过滤。
+注：微信小程序、微信公众号、微信开放平台、钉钉和飞书的身份源使用AuthV3版本的[获取第三方身份源列表](https://cloud.tencent.com/document/api/876/129353)接口查询。
  * @method Models\DescribeDatabaseACLResponse DescribeDatabaseACL(Models\DescribeDatabaseACLRequest $req) 本接口（DescribeDatabaseACL）获取文档型数据库权限。
  * @method Models\DescribeEnvAccessControlResponse DescribeEnvAccessControl(Models\DescribeEnvAccessControlRequest $req) 查询云开发域名访问限制配置，返回指定环境下公网、VPC 两种来源的当前访问策略
 （1）可以通过控制台调用查询域名访问控制。响应  Current 返回各来源（PUBLIC/VPC）当前生效的配置
@@ -276,9 +288,14 @@ use TencentCloud\Tcb\V20180608\Models as Models;
 
 该接口跟 [DescribeTables](https://cloud.tencent.com/document/api/876/127962) 接口功能一致，后续该接口可能会下线，请使用 [DescribeTable](https://cloud.tencent.com/document/api/876/127962)接口。
  * @method Models\ModifyAIModelStatusResponse ModifyAIModelStatus(Models\ModifyAIModelStatusRequest $req) 启停AI模型，只支持内置分组 cloudbase 和 hunyuan-image
+ * @method Models\ModifyAuthConfigResponse ModifyAuthConfig(Models\ModifyAuthConfigRequest $req) [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-增量修改当前环境Auth服务配置(PATCH语义，未传字段保持不变)
+ * @method Models\ModifyAuthEmailTemplateResponse ModifyAuthEmailTemplate(Models\ModifyAuthEmailTemplateRequest $req) [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-把指定Auth邮件模板正文置空以恢复内置默认模板
+ * @method Models\ModifyAuthUserResponse ModifyAuthUser(Models\ModifyAuthUserRequest $req) [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-更新认证用户，支持增量PATCH语义、封禁/解封
  * @method Models\ModifyClientResponse ModifyClient(Models\ModifyClientRequest $req) 修改客户端配置。采用增量更新策略，仅更新请求中传入的非空字段，未传入的字段保持原值不变。支持修改客户端基本信息（名称、图标、描述、主页地址）、安全域名、允许的 Scope 列表、Token 有效期、会话控制策略及启用状态等配置。
 Id、Secret、CreatedAt、Meta 等字段在该接口中不可修改，当客户端 ID 等于环境 ID 且客户端尚未创建时，将自动创建默认客户端配置。
  * @method Models\ModifyClsTopicResponse ModifyClsTopic(Models\ModifyClsTopicRequest $req) 修改日志主题
+ * @method Models\ModifyCustomAuthProviderResponse ModifyCustomAuthProvider(Models\ModifyCustomAuthProviderRequest $req) [身份认证v4](https://docs.cloudbase.net/authentication-v4/introduce)-增量修改自定义OAuth Provider(PATCH语义)。
+注：微信小程序、微信公众号、微信开放平台、钉钉和飞书的身份源可使用AuthV3版本的[修改第三方身份源](https://cloud.tencent.com/document/api/876/129350)接口来修改。
  * @method Models\ModifyDatabaseACLResponse ModifyDatabaseACL(Models\ModifyDatabaseACLRequest $req) 本接口（ModifyDatabaseACL）用于修改文档型数据库权限。
  * @method Models\ModifyEnvResponse ModifyEnv(Models\ModifyEnvRequest $req) 更新环境信息
  * @method Models\ModifyEnvAccessControlResponse ModifyEnvAccessControl(Models\ModifyEnvAccessControlRequest $req) 云开发域名访问限制配置

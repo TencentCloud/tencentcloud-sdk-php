@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * AI网关入口按模型名称路由
  *
- * @method array getModelNames() 获取<p>用于入口路由匹配的模型名称或别名列表。配置 ModelNameRoute 时须提供 1-50 项，每项为 1-128 个 Unicode 字符的合法 UTF-8 字符串，不允许空值或重复项。按原始模型名称精确匹配，区分大小写，不自动去除首尾空白。</p>
- * @method void setModelNames(array $ModelNames) 设置<p>用于入口路由匹配的模型名称或别名列表。配置 ModelNameRoute 时须提供 1-50 项，每项为 1-128 个 Unicode 字符的合法 UTF-8 字符串，不允许空值或重复项。按原始模型名称精确匹配，区分大小写，不自动去除首尾空白。</p>
+ * @method array getModelNames() 获取<p>模型名称和别名列表；对象存在即启用</p>
+ * @method void setModelNames(array $ModelNames) 设置<p>模型名称和别名列表；对象存在即启用</p>
  */
 class AIGWModelNameRoute extends AbstractModel
 {
     /**
-     * @var array <p>用于入口路由匹配的模型名称或别名列表。配置 ModelNameRoute 时须提供 1-50 项，每项为 1-128 个 Unicode 字符的合法 UTF-8 字符串，不允许空值或重复项。按原始模型名称精确匹配，区分大小写，不自动去除首尾空白。</p>
+     * @var array <p>模型名称和别名列表；对象存在即启用</p>
      */
     public $ModelNames;
 
     /**
-     * @param array $ModelNames <p>用于入口路由匹配的模型名称或别名列表。配置 ModelNameRoute 时须提供 1-50 项，每项为 1-128 个 Unicode 字符的合法 UTF-8 字符串，不允许空值或重复项。按原始模型名称精确匹配，区分大小写，不自动去除首尾空白。</p>
+     * @param array $ModelNames <p>模型名称和别名列表；对象存在即启用</p>
      */
     function __construct()
     {

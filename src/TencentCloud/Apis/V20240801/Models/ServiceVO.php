@@ -280,9 +280,9 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setCustomMatch(CustomMatch $CustomMatch) 设置<p>自定义匹配条件</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getTimeout() 获取<p>请求的超时时间</p>
+ * @method integer getTimeout() 获取<p>请求的超时时间，单位：秒</p><p>单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTimeout(integer $Timeout) 设置<p>请求的超时时间</p>
+ * @method void setTimeout(integer $Timeout) 设置<p>请求的超时时间，单位：秒</p><p>单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method integer getMcpServerNum() 获取<p>绑定的mcp server数量</p>
 注意：此字段可能返回 null，表示取不到有效值。
@@ -705,7 +705,7 @@ class ServiceVO extends AbstractModel
     public $CustomMatch;
 
     /**
-     * @var integer <p>请求的超时时间</p>
+     * @var integer <p>请求的超时时间，单位：秒</p><p>单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Timeout;
@@ -873,7 +873,7 @@ class ServiceVO extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param CustomMatch $CustomMatch <p>自定义匹配条件</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $Timeout <p>请求的超时时间</p>
+     * @param integer $Timeout <p>请求的超时时间，单位：秒</p><p>单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param integer $McpServerNum <p>绑定的mcp server数量</p>
 注意：此字段可能返回 null，表示取不到有效值。

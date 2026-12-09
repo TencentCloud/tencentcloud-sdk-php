@@ -22,10 +22,10 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getGatewayId() 获取<p>网关实例id</p>
  * @method void setGatewayId(string $GatewayId) 设置<p>网关实例id</p>
- * @method integer getLimit() 获取<p>每页条数，范围 [1, 100]，默认 10。</p>
- * @method void setLimit(integer $Limit) 设置<p>每页条数，范围 [1, 100]，默认 10。</p>
- * @method integer getOffset() 获取<p>起始位置，从 0 开始。</p>
- * @method void setOffset(integer $Offset) 设置<p>起始位置，从 0 开始。</p>
+ * @method integer getLimit() 获取<p>必填，每页条数范围 [1, 100]，作用于整个合并列表。</p>
+ * @method void setLimit(integer $Limit) 设置<p>必填，每页条数范围 [1, 100]，作用于整个合并列表。</p>
+ * @method integer getOffset() 获取<p>整个合并列表的起始位置，从 0 开始。</p>
+ * @method void setOffset(integer $Offset) 设置<p>整个合并列表的起始位置，从 0 开始。</p>
  */
 class DescribeCloudNativeAPIGatewayConsumerGroupListRequest extends AbstractModel
 {
@@ -35,19 +35,19 @@ class DescribeCloudNativeAPIGatewayConsumerGroupListRequest extends AbstractMode
     public $GatewayId;
 
     /**
-     * @var integer <p>每页条数，范围 [1, 100]，默认 10。</p>
+     * @var integer <p>必填，每页条数范围 [1, 100]，作用于整个合并列表。</p>
      */
     public $Limit;
 
     /**
-     * @var integer <p>起始位置，从 0 开始。</p>
+     * @var integer <p>整个合并列表的起始位置，从 0 开始。</p>
      */
     public $Offset;
 
     /**
      * @param string $GatewayId <p>网关实例id</p>
-     * @param integer $Limit <p>每页条数，范围 [1, 100]，默认 10。</p>
-     * @param integer $Offset <p>起始位置，从 0 开始。</p>
+     * @param integer $Limit <p>必填，每页条数范围 [1, 100]，作用于整个合并列表。</p>
+     * @param integer $Offset <p>整个合并列表的起始位置，从 0 开始。</p>
      */
     function __construct()
     {

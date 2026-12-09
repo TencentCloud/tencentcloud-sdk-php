@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * RunJobs请求参数结构体
  *
- * @method array getRunJobDescriptions() 获取批量启动作业的描述信息
- * @method void setRunJobDescriptions(array $RunJobDescriptions) 设置批量启动作业的描述信息
- * @method string getWorkSpaceId() 获取工作空间 SerialId
- * @method void setWorkSpaceId(string $WorkSpaceId) 设置工作空间 SerialId
+ * @method array getRunJobDescriptions() 获取<p>批量启动作业的描述信息</p>
+ * @method void setRunJobDescriptions(array $RunJobDescriptions) 设置<p>批量启动作业的描述信息</p>
+ * @method string getWorkSpaceId() 获取<p>工作空间 SerialId</p>
+ * @method void setWorkSpaceId(string $WorkSpaceId) 设置<p>工作空间 SerialId</p>
  */
 class RunJobsRequest extends AbstractModel
 {
     /**
-     * @var array 批量启动作业的描述信息
+     * @var array <p>批量启动作业的描述信息</p>
      */
     public $RunJobDescriptions;
 
     /**
-     * @var string 工作空间 SerialId
+     * @var string <p>工作空间 SerialId</p>
      */
     public $WorkSpaceId;
 
     /**
-     * @param array $RunJobDescriptions 批量启动作业的描述信息
-     * @param string $WorkSpaceId 工作空间 SerialId
+     * @param array $RunJobDescriptions <p>批量启动作业的描述信息</p>
+     * @param string $WorkSpaceId <p>工作空间 SerialId</p>
      */
     function __construct()
     {

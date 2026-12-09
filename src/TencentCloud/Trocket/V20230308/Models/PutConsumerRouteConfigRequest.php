@@ -26,8 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setInstanceId(string $InstanceId) 设置腾讯云 RocketMQ 实例 ID，从 [DescribeFusionInstanceList](https://cloud.tencent.com/document/api/1493/106745) 接口或控制台获得。
  * @method string getGroup() 获取<p>消费组</p>
  * @method void setGroup(string $Group) 设置<p>消费组</p>
- * @method array getRules() 获取<p>路由规则</p>
- * @method void setRules(array $Rules) 设置<p>路由规则</p>
+ * @method array getRules() 获取<p>路由规则</p><p>覆盖式写入</p>
+ * @method void setRules(array $Rules) 设置<p>路由规则</p><p>覆盖式写入</p>
  */
 class PutConsumerRouteConfigRequest extends AbstractModel
 {
@@ -47,7 +47,7 @@ class PutConsumerRouteConfigRequest extends AbstractModel
     public $Group;
 
     /**
-     * @var array <p>路由规则</p>
+     * @var array <p>路由规则</p><p>覆盖式写入</p>
      */
     public $Rules;
 
@@ -55,7 +55,7 @@ class PutConsumerRouteConfigRequest extends AbstractModel
      * @param string $Topic 主题名称，从 [DescribeTopicList](https://cloud.tencent.com/document/api/1493/96030) 接口返回的 [TopicItem](https://cloud.tencent.com/document/api/1493/96031#TopicItem) 或控制台获得。
      * @param string $InstanceId 腾讯云 RocketMQ 实例 ID，从 [DescribeFusionInstanceList](https://cloud.tencent.com/document/api/1493/106745) 接口或控制台获得。
      * @param string $Group <p>消费组</p>
-     * @param array $Rules <p>路由规则</p>
+     * @param array $Rules <p>路由规则</p><p>覆盖式写入</p>
      */
     function __construct()
     {

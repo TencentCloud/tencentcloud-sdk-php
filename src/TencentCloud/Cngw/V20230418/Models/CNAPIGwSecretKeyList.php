@@ -20,26 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 密钥列表
  *
- * @method array getSecretKeys() 获取密钥列表
- * @method void setSecretKeys(array $SecretKeys) 设置密钥列表
- * @method integer getTotalCount() 获取总数
- * @method void setTotalCount(integer $TotalCount) 设置总数
+ * @method array getSecretKeys() 获取<p>密钥列表</p>
+ * @method void setSecretKeys(array $SecretKeys) 设置<p>密钥列表</p>
+ * @method integer getTotalCount() 获取<p>总数</p>
+ * @method void setTotalCount(integer $TotalCount) 设置<p>总数</p>
+ * @method integer getExpiringSoonCount() 获取<p>当前可见且启用的、7 天内到期的消费者私有 API Key 数量；按基础筛选统计，不受分页及 ExpirationStatus 筛选影响。不适用时为 0。</p>
+ * @method void setExpiringSoonCount(integer $ExpiringSoonCount) 设置<p>当前可见且启用的、7 天内到期的消费者私有 API Key 数量；按基础筛选统计，不受分页及 ExpirationStatus 筛选影响。不适用时为 0。</p>
  */
 class CNAPIGwSecretKeyList extends AbstractModel
 {
     /**
-     * @var array 密钥列表
+     * @var array <p>密钥列表</p>
      */
     public $SecretKeys;
 
     /**
-     * @var integer 总数
+     * @var integer <p>总数</p>
      */
     public $TotalCount;
 
     /**
-     * @param array $SecretKeys 密钥列表
-     * @param integer $TotalCount 总数
+     * @var integer <p>当前可见且启用的、7 天内到期的消费者私有 API Key 数量；按基础筛选统计，不受分页及 ExpirationStatus 筛选影响。不适用时为 0。</p>
+     */
+    public $ExpiringSoonCount;
+
+    /**
+     * @param array $SecretKeys <p>密钥列表</p>
+     * @param integer $TotalCount <p>总数</p>
+     * @param integer $ExpiringSoonCount <p>当前可见且启用的、7 天内到期的消费者私有 API Key 数量；按基础筛选统计，不受分页及 ExpirationStatus 筛选影响。不适用时为 0。</p>
      */
     function __construct()
     {
@@ -65,6 +73,10 @@ class CNAPIGwSecretKeyList extends AbstractModel
 
         if (array_key_exists("TotalCount",$param) and $param["TotalCount"] !== null) {
             $this->TotalCount = $param["TotalCount"];
+        }
+
+        if (array_key_exists("ExpiringSoonCount",$param) and $param["ExpiringSoonCount"] !== null) {
+            $this->ExpiringSoonCount = $param["ExpiringSoonCount"];
         }
     }
 }

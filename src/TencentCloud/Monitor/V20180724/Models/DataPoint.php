@@ -20,69 +20,117 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 监控数据点
  *
- * @method array getDimensions() 获取实例对象维度组合
- * @method void setDimensions(array $Dimensions) 设置实例对象维度组合
- * @method array getTimestamps() 获取时间戳数组，表示那些时间点有数据，缺失的时间戳，没有数据点，可以理解为掉点了
- * @method void setTimestamps(array $Timestamps) 设置时间戳数组，表示那些时间点有数据，缺失的时间戳，没有数据点，可以理解为掉点了
- * @method array getValues() 获取监控值数组，该数组和Timestamps一一对应
- * @method void setValues(array $Values) 设置监控值数组，该数组和Timestamps一一对应
- * @method array getMaxValues() 获取监控值数组，该数组和Timestamps一一对应
+ * @method array getDimensions() 获取<p>实例对象维度组合</p>
+ * @method void setDimensions(array $Dimensions) 设置<p>实例对象维度组合</p>
+ * @method array getTimestamps() 获取<p>时间戳数组，表示那些时间点有数据，缺失的时间戳，没有数据点，可以理解为掉点了</p>
+ * @method void setTimestamps(array $Timestamps) 设置<p>时间戳数组，表示那些时间点有数据，缺失的时间戳，没有数据点，可以理解为掉点了</p>
+ * @method array getValues() 获取<p>监控值数组，该数组和Timestamps一一对应</p>
+ * @method void setValues(array $Values) 设置<p>监控值数组，该数组和Timestamps一一对应</p>
+ * @method array getMaxValues() 获取<p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setMaxValues(array $MaxValues) 设置监控值数组，该数组和Timestamps一一对应
+ * @method void setMaxValues(array $MaxValues) 设置<p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method array getMinValues() 获取监控值数组，该数组和Timestamps一一对应
+ * @method array getMinValues() 获取<p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setMinValues(array $MinValues) 设置监控值数组，该数组和Timestamps一一对应
+ * @method void setMinValues(array $MinValues) 设置<p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method array getAvgValues() 获取监控值数组，该数组和Timestamps一一对应
+ * @method array getAvgValues() 获取<p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setAvgValues(array $AvgValues) 设置监控值数组，该数组和Timestamps一一对应
+ * @method void setAvgValues(array $AvgValues) 设置<p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method array getP50Values() 获取<p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setP50Values(array $P50Values) 设置<p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method array getP90Values() 获取<p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setP90Values(array $P90Values) 设置<p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method array getP95Values() 获取<p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setP95Values(array $P95Values) 设置<p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method array getP99Values() 获取<p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setP99Values(array $P99Values) 设置<p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class DataPoint extends AbstractModel
 {
     /**
-     * @var array 实例对象维度组合
+     * @var array <p>实例对象维度组合</p>
      */
     public $Dimensions;
 
     /**
-     * @var array 时间戳数组，表示那些时间点有数据，缺失的时间戳，没有数据点，可以理解为掉点了
+     * @var array <p>时间戳数组，表示那些时间点有数据，缺失的时间戳，没有数据点，可以理解为掉点了</p>
      */
     public $Timestamps;
 
     /**
-     * @var array 监控值数组，该数组和Timestamps一一对应
+     * @var array <p>监控值数组，该数组和Timestamps一一对应</p>
      */
     public $Values;
 
     /**
-     * @var array 监控值数组，该数组和Timestamps一一对应
+     * @var array <p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $MaxValues;
 
     /**
-     * @var array 监控值数组，该数组和Timestamps一一对应
+     * @var array <p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $MinValues;
 
     /**
-     * @var array 监控值数组，该数组和Timestamps一一对应
+     * @var array <p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $AvgValues;
 
     /**
-     * @param array $Dimensions 实例对象维度组合
-     * @param array $Timestamps 时间戳数组，表示那些时间点有数据，缺失的时间戳，没有数据点，可以理解为掉点了
-     * @param array $Values 监控值数组，该数组和Timestamps一一对应
-     * @param array $MaxValues 监控值数组，该数组和Timestamps一一对应
+     * @var array <p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param array $MinValues 监控值数组，该数组和Timestamps一一对应
+     */
+    public $P50Values;
+
+    /**
+     * @var array <p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param array $AvgValues 监控值数组，该数组和Timestamps一一对应
+     */
+    public $P90Values;
+
+    /**
+     * @var array <p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $P95Values;
+
+    /**
+     * @var array <p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $P99Values;
+
+    /**
+     * @param array $Dimensions <p>实例对象维度组合</p>
+     * @param array $Timestamps <p>时间戳数组，表示那些时间点有数据，缺失的时间戳，没有数据点，可以理解为掉点了</p>
+     * @param array $Values <p>监控值数组，该数组和Timestamps一一对应</p>
+     * @param array $MaxValues <p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $MinValues <p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $AvgValues <p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $P50Values <p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $P90Values <p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $P95Values <p>监控值数组，该数组和Timestamps一一对应</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $P99Values <p>监控值数组，该数组和Timestamps一一对应</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -125,6 +173,22 @@ class DataPoint extends AbstractModel
 
         if (array_key_exists("AvgValues",$param) and $param["AvgValues"] !== null) {
             $this->AvgValues = $param["AvgValues"];
+        }
+
+        if (array_key_exists("P50Values",$param) and $param["P50Values"] !== null) {
+            $this->P50Values = $param["P50Values"];
+        }
+
+        if (array_key_exists("P90Values",$param) and $param["P90Values"] !== null) {
+            $this->P90Values = $param["P90Values"];
+        }
+
+        if (array_key_exists("P95Values",$param) and $param["P95Values"] !== null) {
+            $this->P95Values = $param["P95Values"];
+        }
+
+        if (array_key_exists("P99Values",$param) and $param["P99Values"] !== null) {
+            $this->P99Values = $param["P99Values"];
         }
     }
 }

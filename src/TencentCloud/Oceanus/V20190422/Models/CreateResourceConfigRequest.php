@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateResourceConfig请求参数结构体
  *
- * @method string getResourceId() 获取资源ID
- * @method void setResourceId(string $ResourceId) 设置资源ID
- * @method ResourceLoc getResourceLoc() 获取位置信息
- * @method void setResourceLoc(ResourceLoc $ResourceLoc) 设置位置信息
- * @method string getRemark() 获取资源描述信息
- * @method void setRemark(string $Remark) 设置资源描述信息
- * @method integer getAutoDelete() 获取1： 资源版本达到上限，自动删除最早可删除的版本
- * @method void setAutoDelete(integer $AutoDelete) 设置1： 资源版本达到上限，自动删除最早可删除的版本
- * @method string getWorkSpaceId() 获取工作空间 SerialId
- * @method void setWorkSpaceId(string $WorkSpaceId) 设置工作空间 SerialId
+ * @method string getResourceId() 获取<p>资源ID</p>
+ * @method void setResourceId(string $ResourceId) 设置<p>资源ID</p>
+ * @method ResourceLoc getResourceLoc() 获取<p>位置信息</p>
+ * @method void setResourceLoc(ResourceLoc $ResourceLoc) 设置<p>位置信息</p>
+ * @method string getRemark() 获取<p>资源描述信息</p>
+ * @method void setRemark(string $Remark) 设置<p>资源描述信息</p>
+ * @method integer getAutoDelete() 获取<p>1： 资源版本达到上限，自动删除最早可删除的版本</p>
+ * @method void setAutoDelete(integer $AutoDelete) 设置<p>1： 资源版本达到上限，自动删除最早可删除的版本</p>
+ * @method string getWorkSpaceId() 获取<p>工作空间 SerialId</p>
+ * @method void setWorkSpaceId(string $WorkSpaceId) 设置<p>工作空间 SerialId</p>
  */
 class CreateResourceConfigRequest extends AbstractModel
 {
     /**
-     * @var string 资源ID
+     * @var string <p>资源ID</p>
      */
     public $ResourceId;
 
     /**
-     * @var ResourceLoc 位置信息
+     * @var ResourceLoc <p>位置信息</p>
      */
     public $ResourceLoc;
 
     /**
-     * @var string 资源描述信息
+     * @var string <p>资源描述信息</p>
      */
     public $Remark;
 
     /**
-     * @var integer 1： 资源版本达到上限，自动删除最早可删除的版本
+     * @var integer <p>1： 资源版本达到上限，自动删除最早可删除的版本</p>
      */
     public $AutoDelete;
 
     /**
-     * @var string 工作空间 SerialId
+     * @var string <p>工作空间 SerialId</p>
      */
     public $WorkSpaceId;
 
     /**
-     * @param string $ResourceId 资源ID
-     * @param ResourceLoc $ResourceLoc 位置信息
-     * @param string $Remark 资源描述信息
-     * @param integer $AutoDelete 1： 资源版本达到上限，自动删除最早可删除的版本
-     * @param string $WorkSpaceId 工作空间 SerialId
+     * @param string $ResourceId <p>资源ID</p>
+     * @param ResourceLoc $ResourceLoc <p>位置信息</p>
+     * @param string $Remark <p>资源描述信息</p>
+     * @param integer $AutoDelete <p>1： 资源版本达到上限，自动删除最早可删除的版本</p>
+     * @param string $WorkSpaceId <p>工作空间 SerialId</p>
      */
     function __construct()
     {

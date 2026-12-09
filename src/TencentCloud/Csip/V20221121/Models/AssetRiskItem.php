@@ -48,8 +48,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSeverity(string $Severity) 设置<p>风险等级</p><p>枚举值：</p><ul><li>critical： 严重</li><li>high： 高</li><li>medium： 中</li><li>low： 低</li></ul>
  * @method string getRiskRuleId() 获取<p>风险规则ID</p>
  * @method void setRiskRuleId(string $RiskRuleId) 设置<p>风险规则ID</p>
- * @method string getClassify() 获取<p>处置分类</p><p>枚举值：</p><ul><li>emergency： 紧急风险治理</li><li>expose： 边界管控</li><li>asset_weakness： 云资产加固</li><li>safety_protection： 安全防护提升</li><li>optimize： 深度优</li></ul>
- * @method void setClassify(string $Classify) 设置<p>处置分类</p><p>枚举值：</p><ul><li>emergency： 紧急风险治理</li><li>expose： 边界管控</li><li>asset_weakness： 云资产加固</li><li>safety_protection： 安全防护提升</li><li>optimize： 深度优</li></ul>
+ * @method string getClassify() 获取<p>处置分类</p><p>枚举值：</p><ul><li>emergency： 紧急风险治理</li><li>expose： 边界管控</li><li>asset_weakness： 云资产加固</li><li>safety_protection： 安全防护提升</li><li>optimize： 深度优化</li></ul>
+ * @method void setClassify(string $Classify) 设置<p>处置分类</p><p>枚举值：</p><ul><li>emergency： 紧急风险治理</li><li>expose： 边界管控</li><li>asset_weakness： 云资产加固</li><li>safety_protection： 安全防护提升</li><li>optimize： 深度优化</li></ul>
  * @method array getStandardTerms() 获取<p>等保合规</p>
  * @method void setStandardTerms(array $StandardTerms) 设置<p>等保合规</p>
  * @method string getAssetType() 获取<p>资产类型</p>
@@ -132,7 +132,7 @@ class AssetRiskItem extends AbstractModel
     public $RiskRuleId;
 
     /**
-     * @var string <p>处置分类</p><p>枚举值：</p><ul><li>emergency： 紧急风险治理</li><li>expose： 边界管控</li><li>asset_weakness： 云资产加固</li><li>safety_protection： 安全防护提升</li><li>optimize： 深度优</li></ul>
+     * @var string <p>处置分类</p><p>枚举值：</p><ul><li>emergency： 紧急风险治理</li><li>expose： 边界管控</li><li>asset_weakness： 云资产加固</li><li>safety_protection： 安全防护提升</li><li>optimize： 深度优化</li></ul>
      */
     public $Classify;
 
@@ -171,7 +171,7 @@ class AssetRiskItem extends AbstractModel
      * @param string $CheckType <p>检查类型</p><p>枚举值：</p><ul><li>network_security： 网络安全</li><li>data_security： 数据安全</li><li>account_security： 账号安全</li><li>basic_security： 基础安全</li><li>security_audit： 安全审计</li><li>config_security： 配置安全</li><li>auth_control： 鉴权管控</li><li>permission_control： 权限管控</li></ul>
      * @param string $Severity <p>风险等级</p><p>枚举值：</p><ul><li>critical： 严重</li><li>high： 高</li><li>medium： 中</li><li>low： 低</li></ul>
      * @param string $RiskRuleId <p>风险规则ID</p>
-     * @param string $Classify <p>处置分类</p><p>枚举值：</p><ul><li>emergency： 紧急风险治理</li><li>expose： 边界管控</li><li>asset_weakness： 云资产加固</li><li>safety_protection： 安全防护提升</li><li>optimize： 深度优</li></ul>
+     * @param string $Classify <p>处置分类</p><p>枚举值：</p><ul><li>emergency： 紧急风险治理</li><li>expose： 边界管控</li><li>asset_weakness： 云资产加固</li><li>safety_protection： 安全防护提升</li><li>optimize： 深度优化</li></ul>
      * @param array $StandardTerms <p>等保合规</p>
      * @param string $AssetType <p>资产类型</p>
      * @param string $AssetTypeIconURL <p>资产类型图标</p>

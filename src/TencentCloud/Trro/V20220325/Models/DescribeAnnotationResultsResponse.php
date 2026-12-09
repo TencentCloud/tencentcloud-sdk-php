@@ -28,8 +28,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setStatus(integer $Status) 设置<p>处理项状态：1 未处理，2 处理中，3 超时，4 异常，5待确认，6 成功</p><p>枚举值：</p><ul><li>1： 未处理</li><li>2： 处理中</li><li>3： 超时</li><li>4： 异常</li><li>5： 待确认</li><li>6： 成功</li></ul>
  * @method string getErrorMsg() 获取<p>失败原因，成功为空</p>
  * @method void setErrorMsg(string $ErrorMsg) 设置<p>失败原因，成功为空</p>
- * @method string getResult() 获取<p>标注结果文件访问清单，非成功状态为空</p>
- * @method void setResult(string $Result) 设置<p>标注结果文件访问清单，非成功状态为空</p>
+ * @method string getResult() 获取<p>任务成功时返回 JSON 字符串，有两种形态：  标注结果内容：ego_semantic(默认模式)、ego_semantic_custom直接返回标注结果本身，无需额外下载； 结果文件预签名访问清单，按 url 下载，有效期 1 小时。</p>
+ * @method void setResult(string $Result) 设置<p>任务成功时返回 JSON 字符串，有两种形态：  标注结果内容：ego_semantic(默认模式)、ego_semantic_custom直接返回标注结果本身，无需额外下载； 结果文件预签名访问清单，按 url 下载，有效期 1 小时。</p>
  * @method integer getResultSize() 获取<p>标注结果字节数</p>
  * @method void setResultSize(integer $ResultSize) 设置<p>标注结果字节数</p>
  * @method string getCreateTime() 获取<p>创建时间，Unix 时间戳（秒）</p>
@@ -62,7 +62,7 @@ class DescribeAnnotationResultsResponse extends AbstractModel
     public $ErrorMsg;
 
     /**
-     * @var string <p>标注结果文件访问清单，非成功状态为空</p>
+     * @var string <p>任务成功时返回 JSON 字符串，有两种形态：  标注结果内容：ego_semantic(默认模式)、ego_semantic_custom直接返回标注结果本身，无需额外下载； 结果文件预签名访问清单，按 url 下载，有效期 1 小时。</p>
      */
     public $Result;
 
@@ -91,7 +91,7 @@ class DescribeAnnotationResultsResponse extends AbstractModel
      * @param string $FileName <p>视频文件名</p>
      * @param integer $Status <p>处理项状态：1 未处理，2 处理中，3 超时，4 异常，5待确认，6 成功</p><p>枚举值：</p><ul><li>1： 未处理</li><li>2： 处理中</li><li>3： 超时</li><li>4： 异常</li><li>5： 待确认</li><li>6： 成功</li></ul>
      * @param string $ErrorMsg <p>失败原因，成功为空</p>
-     * @param string $Result <p>标注结果文件访问清单，非成功状态为空</p>
+     * @param string $Result <p>任务成功时返回 JSON 字符串，有两种形态：  标注结果内容：ego_semantic(默认模式)、ego_semantic_custom直接返回标注结果本身，无需额外下载； 结果文件预签名访问清单，按 url 下载，有效期 1 小时。</p>
      * @param integer $ResultSize <p>标注结果字节数</p>
      * @param string $CreateTime <p>创建时间，Unix 时间戳（秒）</p>
      * @param string $FinishTime <p>完成时间，Unix 时间戳（秒），进行中为 0</p>

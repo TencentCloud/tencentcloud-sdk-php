@@ -24,6 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setConflictGroupId(string $ConflictGroupId) 设置<p>冲突组 ID</p>
  * @method string getKbId() 获取<p>所属知识库 ID</p>
  * @method void setKbId(string $KbId) 设置<p>所属知识库 ID</p>
+ * @method string getSpaceId() 获取<p>空间ID</p>
+ * @method void setSpaceId(string $SpaceId) 设置<p>空间ID</p>
  */
 class DescribeConflictQARequest extends AbstractModel
 {
@@ -38,8 +40,14 @@ class DescribeConflictQARequest extends AbstractModel
     public $KbId;
 
     /**
+     * @var string <p>空间ID</p>
+     */
+    public $SpaceId;
+
+    /**
      * @param string $ConflictGroupId <p>冲突组 ID</p>
      * @param string $KbId <p>所属知识库 ID</p>
+     * @param string $SpaceId <p>空间ID</p>
      */
     function __construct()
     {
@@ -60,6 +68,10 @@ class DescribeConflictQARequest extends AbstractModel
 
         if (array_key_exists("KbId",$param) and $param["KbId"] !== null) {
             $this->KbId = $param["KbId"];
+        }
+
+        if (array_key_exists("SpaceId",$param) and $param["SpaceId"] !== null) {
+            $this->SpaceId = $param["SpaceId"];
         }
     }
 }

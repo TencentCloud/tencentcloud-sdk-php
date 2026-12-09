@@ -20,60 +20,51 @@ use TencentCloud\Common\AbstractModel;
 /**
  * SearchAccessLog返回参数结构体
  *
- * @method string getContext() 获取新接口此字段失效，默认返回空字符串
- * @method void setContext(string $Context) 设置新接口此字段失效，默认返回空字符串
- * @method boolean getListOver() 获取日志查询结果是否全部返回，其中，“true”表示结果返回，“false”表示结果为返回
- * @method void setListOver(boolean $ListOver) 设置日志查询结果是否全部返回，其中，“true”表示结果返回，“false”表示结果为返回
- * @method boolean getAnalysis() 获取返回的是否为分析结果，其中，“true”表示返回分析结果，“false”表示未返回分析结果
- * @method void setAnalysis(boolean $Analysis) 设置返回的是否为分析结果，其中，“true”表示返回分析结果，“false”表示未返回分析结果
- * @method array getColNames() 获取如果Analysis为True，则返回分析结果的列名，否则为空
-注意：此字段可能返回 null，表示取不到有效值。
- * @method void setColNames(array $ColNames) 设置如果Analysis为True，则返回分析结果的列名，否则为空
-注意：此字段可能返回 null，表示取不到有效值。
- * @method array getResults() 获取日志查询结果；当Analysis为True时，可能返回为null
-注意：此字段可能返回 null，表示取不到有效值
- * @method void setResults(array $Results) 设置日志查询结果；当Analysis为True时，可能返回为null
-注意：此字段可能返回 null，表示取不到有效值
- * @method array getAnalysisResults() 获取日志分析结果；当Analysis为False时，可能返回为null
-注意：此字段可能返回 null，表示取不到有效值
- * @method void setAnalysisResults(array $AnalysisResults) 设置日志分析结果；当Analysis为False时，可能返回为null
-注意：此字段可能返回 null，表示取不到有效值
+ * @method string getContext() 获取<p>新接口此字段失效，默认返回空字符串</p>
+ * @method void setContext(string $Context) 设置<p>新接口此字段失效，默认返回空字符串</p>
+ * @method boolean getListOver() 获取<p>日志查询结果是否全部返回，其中，“true”表示结果返回，“false”表示结果为返回</p>
+ * @method void setListOver(boolean $ListOver) 设置<p>日志查询结果是否全部返回，其中，“true”表示结果返回，“false”表示结果为返回</p>
+ * @method boolean getAnalysis() 获取<p>返回的是否为分析结果，其中，“true”表示返回分析结果，“false”表示未返回分析结果</p>
+ * @method void setAnalysis(boolean $Analysis) 设置<p>返回的是否为分析结果，其中，“true”表示返回分析结果，“false”表示未返回分析结果</p>
+ * @method array getColNames() 获取<p>如果Analysis为True，则返回分析结果的列名，否则为空<br>注意：此字段可能返回 null，表示取不到有效值。</p>
+ * @method void setColNames(array $ColNames) 设置<p>如果Analysis为True，则返回分析结果的列名，否则为空<br>注意：此字段可能返回 null，表示取不到有效值。</p>
+ * @method array getResults() 获取<p>日志查询结果；当Analysis为True时，可能返回为null<br>注意：此字段可能返回 null，表示取不到有效值</p>
+ * @method void setResults(array $Results) 设置<p>日志查询结果；当Analysis为True时，可能返回为null<br>注意：此字段可能返回 null，表示取不到有效值</p>
+ * @method array getAnalysisResults() 获取<p>日志分析结果；当Analysis为False时，可能返回为null<br>注意：此字段可能返回 null，表示取不到有效值</p>
+ * @method void setAnalysisResults(array $AnalysisResults) 设置<p>日志分析结果；当Analysis为False时，可能返回为null<br>注意：此字段可能返回 null，表示取不到有效值</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class SearchAccessLogResponse extends AbstractModel
 {
     /**
-     * @var string 新接口此字段失效，默认返回空字符串
+     * @var string <p>新接口此字段失效，默认返回空字符串</p>
      */
     public $Context;
 
     /**
-     * @var boolean 日志查询结果是否全部返回，其中，“true”表示结果返回，“false”表示结果为返回
+     * @var boolean <p>日志查询结果是否全部返回，其中，“true”表示结果返回，“false”表示结果为返回</p>
      */
     public $ListOver;
 
     /**
-     * @var boolean 返回的是否为分析结果，其中，“true”表示返回分析结果，“false”表示未返回分析结果
+     * @var boolean <p>返回的是否为分析结果，其中，“true”表示返回分析结果，“false”表示未返回分析结果</p>
      */
     public $Analysis;
 
     /**
-     * @var array 如果Analysis为True，则返回分析结果的列名，否则为空
-注意：此字段可能返回 null，表示取不到有效值。
+     * @var array <p>如果Analysis为True，则返回分析结果的列名，否则为空<br>注意：此字段可能返回 null，表示取不到有效值。</p>
      * @deprecated
      */
     public $ColNames;
 
     /**
-     * @var array 日志查询结果；当Analysis为True时，可能返回为null
-注意：此字段可能返回 null，表示取不到有效值
+     * @var array <p>日志查询结果；当Analysis为True时，可能返回为null<br>注意：此字段可能返回 null，表示取不到有效值</p>
      */
     public $Results;
 
     /**
-     * @var array 日志分析结果；当Analysis为False时，可能返回为null
-注意：此字段可能返回 null，表示取不到有效值
+     * @var array <p>日志分析结果；当Analysis为False时，可能返回为null<br>注意：此字段可能返回 null，表示取不到有效值</p>
      * @deprecated
      */
     public $AnalysisResults;
@@ -84,15 +75,12 @@ class SearchAccessLogResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $Context 新接口此字段失效，默认返回空字符串
-     * @param boolean $ListOver 日志查询结果是否全部返回，其中，“true”表示结果返回，“false”表示结果为返回
-     * @param boolean $Analysis 返回的是否为分析结果，其中，“true”表示返回分析结果，“false”表示未返回分析结果
-     * @param array $ColNames 如果Analysis为True，则返回分析结果的列名，否则为空
-注意：此字段可能返回 null，表示取不到有效值。
-     * @param array $Results 日志查询结果；当Analysis为True时，可能返回为null
-注意：此字段可能返回 null，表示取不到有效值
-     * @param array $AnalysisResults 日志分析结果；当Analysis为False时，可能返回为null
-注意：此字段可能返回 null，表示取不到有效值
+     * @param string $Context <p>新接口此字段失效，默认返回空字符串</p>
+     * @param boolean $ListOver <p>日志查询结果是否全部返回，其中，“true”表示结果返回，“false”表示结果为返回</p>
+     * @param boolean $Analysis <p>返回的是否为分析结果，其中，“true”表示返回分析结果，“false”表示未返回分析结果</p>
+     * @param array $ColNames <p>如果Analysis为True，则返回分析结果的列名，否则为空<br>注意：此字段可能返回 null，表示取不到有效值。</p>
+     * @param array $Results <p>日志查询结果；当Analysis为True时，可能返回为null<br>注意：此字段可能返回 null，表示取不到有效值</p>
+     * @param array $AnalysisResults <p>日志分析结果；当Analysis为False时，可能返回为null<br>注意：此字段可能返回 null，表示取不到有效值</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

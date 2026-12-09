@@ -26,6 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAuth(CNAPIGwAIServiceSourceAuth $Auth) 设置<p>授权信息</p>
  * @method array getAddresses() 获取<p>地址列表</p>
  * @method void setAddresses(array $Addresses) 设置<p>地址列表</p>
+ * @method string getRegion() 获取<p>地域</p>
+ * @method void setRegion(string $Region) 设置<p>地域</p>
  */
 class CNAPIGwAIServiceSourceInfo extends AbstractModel
 {
@@ -45,9 +47,15 @@ class CNAPIGwAIServiceSourceInfo extends AbstractModel
     public $Addresses;
 
     /**
+     * @var string <p>地域</p>
+     */
+    public $Region;
+
+    /**
      * @param string $InstanceId <p>服务来源实例id</p>
      * @param CNAPIGwAIServiceSourceAuth $Auth <p>授权信息</p>
      * @param array $Addresses <p>地址列表</p>
+     * @param string $Region <p>地域</p>
      */
     function __construct()
     {
@@ -73,6 +81,10 @@ class CNAPIGwAIServiceSourceInfo extends AbstractModel
 
         if (array_key_exists("Addresses",$param) and $param["Addresses"] !== null) {
             $this->Addresses = $param["Addresses"];
+        }
+
+        if (array_key_exists("Region",$param) and $param["Region"] !== null) {
+            $this->Region = $param["Region"];
         }
     }
 }

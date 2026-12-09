@@ -20,66 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateResource请求参数结构体
  *
- * @method ResourceLoc getResourceLoc() 获取资源位置
- * @method void setResourceLoc(ResourceLoc $ResourceLoc) 设置资源位置
- * @method integer getResourceType() 获取资源类型。目前只支持 JAR，取值为 1
- * @method void setResourceType(integer $ResourceType) 设置资源类型。目前只支持 JAR，取值为 1
- * @method string getRemark() 获取资源描述
- * @method void setRemark(string $Remark) 设置资源描述
- * @method string getName() 获取资源名称
- * @method void setName(string $Name) 设置资源名称
- * @method string getResourceConfigRemark() 获取资源版本描述
- * @method void setResourceConfigRemark(string $ResourceConfigRemark) 设置资源版本描述
- * @method string getFolderId() 获取目录ID
- * @method void setFolderId(string $FolderId) 设置目录ID
- * @method string getWorkSpaceId() 获取工作空间 SerialId
- * @method void setWorkSpaceId(string $WorkSpaceId) 设置工作空间 SerialId
+ * @method ResourceLoc getResourceLoc() 获取<p>资源位置</p>
+ * @method void setResourceLoc(ResourceLoc $ResourceLoc) 设置<p>资源位置</p>
+ * @method integer getResourceType() 获取<p>资源类型。目前只支持 JAR，取值为 1</p>
+ * @method void setResourceType(integer $ResourceType) 设置<p>资源类型。目前只支持 JAR，取值为 1</p>
+ * @method string getRemark() 获取<p>资源描述</p>
+ * @method void setRemark(string $Remark) 设置<p>资源描述</p>
+ * @method string getName() 获取<p>资源名称</p>
+ * @method void setName(string $Name) 设置<p>资源名称</p>
+ * @method string getResourceConfigRemark() 获取<p>资源版本描述</p>
+ * @method void setResourceConfigRemark(string $ResourceConfigRemark) 设置<p>资源版本描述</p>
+ * @method string getFolderId() 获取<p>目录ID</p>
+ * @method void setFolderId(string $FolderId) 设置<p>目录ID</p>
+ * @method string getWorkSpaceId() 获取<p>工作空间 SerialId</p>
+ * @method void setWorkSpaceId(string $WorkSpaceId) 设置<p>工作空间 SerialId</p>
  */
 class CreateResourceRequest extends AbstractModel
 {
     /**
-     * @var ResourceLoc 资源位置
+     * @var ResourceLoc <p>资源位置</p>
      */
     public $ResourceLoc;
 
     /**
-     * @var integer 资源类型。目前只支持 JAR，取值为 1
+     * @var integer <p>资源类型。目前只支持 JAR，取值为 1</p>
      */
     public $ResourceType;
 
     /**
-     * @var string 资源描述
+     * @var string <p>资源描述</p>
      */
     public $Remark;
 
     /**
-     * @var string 资源名称
+     * @var string <p>资源名称</p>
      */
     public $Name;
 
     /**
-     * @var string 资源版本描述
+     * @var string <p>资源版本描述</p>
      */
     public $ResourceConfigRemark;
 
     /**
-     * @var string 目录ID
+     * @var string <p>目录ID</p>
      */
     public $FolderId;
 
     /**
-     * @var string 工作空间 SerialId
+     * @var string <p>工作空间 SerialId</p>
      */
     public $WorkSpaceId;
 
     /**
-     * @param ResourceLoc $ResourceLoc 资源位置
-     * @param integer $ResourceType 资源类型。目前只支持 JAR，取值为 1
-     * @param string $Remark 资源描述
-     * @param string $Name 资源名称
-     * @param string $ResourceConfigRemark 资源版本描述
-     * @param string $FolderId 目录ID
-     * @param string $WorkSpaceId 工作空间 SerialId
+     * @param ResourceLoc $ResourceLoc <p>资源位置</p>
+     * @param integer $ResourceType <p>资源类型。目前只支持 JAR，取值为 1</p>
+     * @param string $Remark <p>资源描述</p>
+     * @param string $Name <p>资源名称</p>
+     * @param string $ResourceConfigRemark <p>资源版本描述</p>
+     * @param string $FolderId <p>目录ID</p>
+     * @param string $WorkSpaceId <p>工作空间 SerialId</p>
      */
     function __construct()
     {

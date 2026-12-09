@@ -20,29 +20,29 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeAccessHistogram返回参数结构体
  *
- * @method integer getInterval() 获取柱状图间隔时间差，单位ms
- * @method void setInterval(integer $Interval) 设置柱状图间隔时间差，单位ms
- * @method integer getTotalCount() 获取满足条件的日志条数
- * @method void setTotalCount(integer $TotalCount) 设置满足条件的日志条数
- * @method array getHistogramInfos() 获取注意：此字段可能返回 null，表示取不到有效值
- * @method void setHistogramInfos(array $HistogramInfos) 设置注意：此字段可能返回 null，表示取不到有效值
+ * @method integer getInterval() 获取<p>柱状图间隔时间差，单位ms</p>
+ * @method void setInterval(integer $Interval) 设置<p>柱状图间隔时间差，单位ms</p>
+ * @method integer getTotalCount() 获取<p>满足条件的日志条数</p>
+ * @method void setTotalCount(integer $TotalCount) 设置<p>满足条件的日志条数</p>
+ * @method array getHistogramInfos() 获取<p>注意：此字段可能返回 null，表示取不到有效值</p>
+ * @method void setHistogramInfos(array $HistogramInfos) 设置<p>注意：此字段可能返回 null，表示取不到有效值</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeAccessHistogramResponse extends AbstractModel
 {
     /**
-     * @var integer 柱状图间隔时间差，单位ms
+     * @var integer <p>柱状图间隔时间差，单位ms</p>
      */
     public $Interval;
 
     /**
-     * @var integer 满足条件的日志条数
+     * @var integer <p>满足条件的日志条数</p>
      */
     public $TotalCount;
 
     /**
-     * @var array 注意：此字段可能返回 null，表示取不到有效值
+     * @var array <p>注意：此字段可能返回 null，表示取不到有效值</p>
      */
     public $HistogramInfos;
 
@@ -52,9 +52,9 @@ class DescribeAccessHistogramResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $Interval 柱状图间隔时间差，单位ms
-     * @param integer $TotalCount 满足条件的日志条数
-     * @param array $HistogramInfos 注意：此字段可能返回 null，表示取不到有效值
+     * @param integer $Interval <p>柱状图间隔时间差，单位ms</p>
+     * @param integer $TotalCount <p>满足条件的日志条数</p>
+     * @param array $HistogramInfos <p>注意：此字段可能返回 null，表示取不到有效值</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

@@ -22,12 +22,14 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getGatewayId() 获取<p>网关实例id</p>
  * @method void setGatewayId(string $GatewayId) 设置<p>网关实例id</p>
- * @method string getResourceType() 获取<p>授权资源类型。</p><p>枚举值：</p><ul><li>ModelAPI：模型 API</li><li>MCPServer：MCP Server</li></ul>
- * @method void setResourceType(string $ResourceType) 设置<p>授权资源类型。</p><p>枚举值：</p><ul><li>ModelAPI：模型 API</li><li>MCPServer：MCP Server</li></ul>
+ * @method string getResourceType() 获取<p>资源类型</p><p>枚举值：</p><ul><li>ModelAPI： 模型API</li></ul>
+ * @method void setResourceType(string $ResourceType) 设置<p>资源类型</p><p>枚举值：</p><ul><li>ModelAPI： 模型API</li></ul>
  * @method string getResourceId() 获取<p>对应资源的 ID。</p><ul><li>ResourceType=ModelAPI 时是模型 API ID</li><li>ResourceType=MCPServer 时是 MCP Server ID</li></ul>
  * @method void setResourceId(string $ResourceId) 设置<p>对应资源的 ID。</p><ul><li>ResourceType=ModelAPI 时是模型 API ID</li><li>ResourceType=MCPServer 时是 MCP Server ID</li></ul>
  * @method array getConsumerGroupIds() 获取<p>消费者组 ID 列表（每个 ID 以 cg- 开头），长度 1-10。</p>
  * @method void setConsumerGroupIds(array $ConsumerGroupIds) 设置<p>消费者组 ID 列表（每个 ID 以 cg- 开头），长度 1-10。</p>
+ * @method array getModelScopes() 获取<p>AI网关模型可用范围</p>
+ * @method void setModelScopes(array $ModelScopes) 设置<p>AI网关模型可用范围</p>
  */
 class AddCloudNativeAPIGatewayConsumerGroupAuthRequest extends AbstractModel
 {
@@ -37,7 +39,7 @@ class AddCloudNativeAPIGatewayConsumerGroupAuthRequest extends AbstractModel
     public $GatewayId;
 
     /**
-     * @var string <p>授权资源类型。</p><p>枚举值：</p><ul><li>ModelAPI：模型 API</li><li>MCPServer：MCP Server</li></ul>
+     * @var string <p>资源类型</p><p>枚举值：</p><ul><li>ModelAPI： 模型API</li></ul>
      */
     public $ResourceType;
 
@@ -52,10 +54,16 @@ class AddCloudNativeAPIGatewayConsumerGroupAuthRequest extends AbstractModel
     public $ConsumerGroupIds;
 
     /**
+     * @var array <p>AI网关模型可用范围</p>
+     */
+    public $ModelScopes;
+
+    /**
      * @param string $GatewayId <p>网关实例id</p>
-     * @param string $ResourceType <p>授权资源类型。</p><p>枚举值：</p><ul><li>ModelAPI：模型 API</li><li>MCPServer：MCP Server</li></ul>
+     * @param string $ResourceType <p>资源类型</p><p>枚举值：</p><ul><li>ModelAPI： 模型API</li></ul>
      * @param string $ResourceId <p>对应资源的 ID。</p><ul><li>ResourceType=ModelAPI 时是模型 API ID</li><li>ResourceType=MCPServer 时是 MCP Server ID</li></ul>
      * @param array $ConsumerGroupIds <p>消费者组 ID 列表（每个 ID 以 cg- 开头），长度 1-10。</p>
+     * @param array $ModelScopes <p>AI网关模型可用范围</p>
      */
     function __construct()
     {
@@ -84,6 +92,15 @@ class AddCloudNativeAPIGatewayConsumerGroupAuthRequest extends AbstractModel
 
         if (array_key_exists("ConsumerGroupIds",$param) and $param["ConsumerGroupIds"] !== null) {
             $this->ConsumerGroupIds = $param["ConsumerGroupIds"];
+        }
+
+        if (array_key_exists("ModelScopes",$param) and $param["ModelScopes"] !== null) {
+            $this->ModelScopes = [];
+            foreach ($param["ModelScopes"] as $key => $value){
+                $obj = new AIGWModelScope();
+                $obj->deserialize($value);
+                array_push($this->ModelScopes, $obj);
+            }
         }
     }
 }

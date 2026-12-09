@@ -48,6 +48,14 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSetExceedPercentage(boolean $SetExceedPercentage) 设置<p>是否设置超量百分比，仅 Consumer 的 AllowOverage 场景可用；ConsumerGroup 必须为 false。</p>
  * @method integer getExceedPercentage() 获取<p>超量百分比，仅 Consumer 开启 SetExceedPercentage 时设置，范围 1～100；ConsumerGroup 不支持超量百分比。</p>
  * @method void setExceedPercentage(integer $ExceedPercentage) 设置<p>超量百分比，仅 Consumer 开启 SetExceedPercentage 时设置，范围 1～100；ConsumerGroup 不支持超量百分比。</p>
+ * @method boolean getQuotaCarryOverEnabled() 获取<p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+ * @method void setQuotaCarryOverEnabled(boolean $QuotaCarryOverEnabled) 设置<p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+ * @method integer getQuotaCarryOverLimit() 获取<p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+ * @method void setQuotaCarryOverLimit(integer $QuotaCarryOverLimit) 设置<p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+ * @method string getUserScope() 获取<p>仅 ResourceType=User 时必填。Each 为每个用户配置独立额度，Specified 为一个指定用户配置独立额度。相同子资源类型、配额类型和周期下，启用的指定用户规则优先。</p>
+ * @method void setUserScope(string $UserScope) 设置<p>仅 ResourceType=User 时必填。Each 为每个用户配置独立额度，Specified 为一个指定用户配置独立额度。相同子资源类型、配额类型和周期下，启用的指定用户规则优先。</p>
+ * @method string getUserId() 获取<p>UserScope=Specified 时必填一个用户 ID。UserScope=Each 时省略或传空串。去除首尾 ASCII 空白后长度为 1～128 字节，区分大小写，仅支持英文字母、数字和字符 _、-、.、@。</p>
+ * @method void setUserId(string $UserId) 设置<p>UserScope=Specified 时必填一个用户 ID。UserScope=Each 时省略或传空串。去除首尾 ASCII 空白后长度为 1～128 字节，区分大小写，仅支持英文字母、数字和字符 _、-、.、@。</p>
  */
 class CreateCloudNativeAPIGatewayAIQuotaRequest extends AbstractModel
 {
@@ -122,6 +130,26 @@ class CreateCloudNativeAPIGatewayAIQuotaRequest extends AbstractModel
     public $ExceedPercentage;
 
     /**
+     * @var boolean <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+     */
+    public $QuotaCarryOverEnabled;
+
+    /**
+     * @var integer <p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+     */
+    public $QuotaCarryOverLimit;
+
+    /**
+     * @var string <p>仅 ResourceType=User 时必填。Each 为每个用户配置独立额度，Specified 为一个指定用户配置独立额度。相同子资源类型、配额类型和周期下，启用的指定用户规则优先。</p>
+     */
+    public $UserScope;
+
+    /**
+     * @var string <p>UserScope=Specified 时必填一个用户 ID。UserScope=Each 时省略或传空串。去除首尾 ASCII 空白后长度为 1～128 字节，区分大小写，仅支持英文字母、数字和字符 _、-、.、@。</p>
+     */
+    public $UserId;
+
+    /**
      * @param string $GatewayId <p>网关实例 id</p>
      * @param string $ResourceType <p>资源类型</p><p>枚举值：</p><ul><li>Consumer： 消费者</li><li>ConsumerGroup： 消费者组 / 组织节点</li><li>ModelService： 模型服务</li></ul>
      * @param string $QuotaType <p>配额类型</p><p>枚举值：</p><ul><li>RequestCount： 请求数</li><li>TotalToken： token总数</li><li>Cost： 成本</li></ul>
@@ -136,6 +164,10 @@ class CreateCloudNativeAPIGatewayAIQuotaRequest extends AbstractModel
      * @param array $SubResources <p>Consumer粒度下的配额资源的子资源信息列表</p>
      * @param boolean $SetExceedPercentage <p>是否设置超量百分比，仅 Consumer 的 AllowOverage 场景可用；ConsumerGroup 必须为 false。</p>
      * @param integer $ExceedPercentage <p>超量百分比，仅 Consumer 开启 SetExceedPercentage 时设置，范围 1～100；ConsumerGroup 不支持超量百分比。</p>
+     * @param boolean $QuotaCarryOverEnabled <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+     * @param integer $QuotaCarryOverLimit <p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+     * @param string $UserScope <p>仅 ResourceType=User 时必填。Each 为每个用户配置独立额度，Specified 为一个指定用户配置独立额度。相同子资源类型、配额类型和周期下，启用的指定用户规则优先。</p>
+     * @param string $UserId <p>UserScope=Specified 时必填一个用户 ID。UserScope=Each 时省略或传空串。去除首尾 ASCII 空白后长度为 1～128 字节，区分大小写，仅支持英文字母、数字和字符 _、-、.、@。</p>
      */
     function __construct()
     {
@@ -209,6 +241,22 @@ class CreateCloudNativeAPIGatewayAIQuotaRequest extends AbstractModel
 
         if (array_key_exists("ExceedPercentage",$param) and $param["ExceedPercentage"] !== null) {
             $this->ExceedPercentage = $param["ExceedPercentage"];
+        }
+
+        if (array_key_exists("QuotaCarryOverEnabled",$param) and $param["QuotaCarryOverEnabled"] !== null) {
+            $this->QuotaCarryOverEnabled = $param["QuotaCarryOverEnabled"];
+        }
+
+        if (array_key_exists("QuotaCarryOverLimit",$param) and $param["QuotaCarryOverLimit"] !== null) {
+            $this->QuotaCarryOverLimit = $param["QuotaCarryOverLimit"];
+        }
+
+        if (array_key_exists("UserScope",$param) and $param["UserScope"] !== null) {
+            $this->UserScope = $param["UserScope"];
+        }
+
+        if (array_key_exists("UserId",$param) and $param["UserId"] !== null) {
+            $this->UserId = $param["UserId"];
         }
     }
 }

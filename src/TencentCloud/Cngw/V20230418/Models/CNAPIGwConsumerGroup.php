@@ -44,6 +44,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSyncedVersion(string $SyncedVersion) 设置<p>同步版本</p>
  * @method string getExternalId() 获取<p>只读保留的组织部门外部标识，仅 SoftDeleted 对象返回；用于后续删除检查，不在基础信息页面展示。</p>
  * @method void setExternalId(string $ExternalId) 设置<p>只读保留的组织部门外部标识，仅 SoftDeleted 对象返回；用于后续删除检查，不在基础信息页面展示。</p>
+ * @method AIGWModelScope getModelScope() 获取<p>组的模型可用范围</p>
+ * @method void setModelScope(AIGWModelScope $ModelScope) 设置<p>组的模型可用范围</p>
+ * @method array getEffectiveAllowedModels() 获取<p>生效的模型 + 供应商明细</p>
+ * @method void setEffectiveAllowedModels(array $EffectiveAllowedModels) 设置<p>生效的模型 + 供应商明细</p>
  */
 class CNAPIGwConsumerGroup extends AbstractModel
 {
@@ -104,6 +108,16 @@ class CNAPIGwConsumerGroup extends AbstractModel
     public $ExternalId;
 
     /**
+     * @var AIGWModelScope <p>组的模型可用范围</p>
+     */
+    public $ModelScope;
+
+    /**
+     * @var array <p>生效的模型 + 供应商明细</p>
+     */
+    public $EffectiveAllowedModels;
+
+    /**
      * @param string $ConsumerGroupId <p>分组id</p>
      * @param string $Name <p>名字</p>
      * @param string $Status <p>状态Disable/Enable</p>
@@ -116,6 +130,8 @@ class CNAPIGwConsumerGroup extends AbstractModel
      * @param string $SourceType <p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDeleted： 资源已删除</li></ul>
      * @param string $SyncedVersion <p>同步版本</p>
      * @param string $ExternalId <p>只读保留的组织部门外部标识，仅 SoftDeleted 对象返回；用于后续删除检查，不在基础信息页面展示。</p>
+     * @param AIGWModelScope $ModelScope <p>组的模型可用范围</p>
+     * @param array $EffectiveAllowedModels <p>生效的模型 + 供应商明细</p>
      */
     function __construct()
     {
@@ -172,6 +188,20 @@ class CNAPIGwConsumerGroup extends AbstractModel
 
         if (array_key_exists("ExternalId",$param) and $param["ExternalId"] !== null) {
             $this->ExternalId = $param["ExternalId"];
+        }
+
+        if (array_key_exists("ModelScope",$param) and $param["ModelScope"] !== null) {
+            $this->ModelScope = new AIGWModelScope();
+            $this->ModelScope->deserialize($param["ModelScope"]);
+        }
+
+        if (array_key_exists("EffectiveAllowedModels",$param) and $param["EffectiveAllowedModels"] !== null) {
+            $this->EffectiveAllowedModels = [];
+            foreach ($param["EffectiveAllowedModels"] as $key => $value){
+                $obj = new AIGWAllowedModel();
+                $obj->deserialize($value);
+                array_push($this->EffectiveAllowedModels, $obj);
+            }
         }
     }
 }

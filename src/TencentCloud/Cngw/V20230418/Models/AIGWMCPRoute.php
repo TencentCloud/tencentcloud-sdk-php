@@ -44,6 +44,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setStatus(string $Status) 设置<p>启用/禁用状态</p><p>枚举值：</p><ul><li>Enabled： 启用</li><li>Disabled： 禁用</li></ul>
  * @method boolean getPreserveHost() 获取<p>是否开启保留原Host功能</p>
  * @method void setPreserveHost(boolean $PreserveHost) 设置<p>是否开启保留原Host功能</p>
+ * @method string getDescription() 获取<p>路由描述</p>
+ * @method void setDescription(string $Description) 设置<p>路由描述</p>
  */
 class AIGWMCPRoute extends AbstractModel
 {
@@ -108,6 +110,11 @@ class AIGWMCPRoute extends AbstractModel
     public $PreserveHost;
 
     /**
+     * @var string <p>路由描述</p>
+     */
+    public $Description;
+
+    /**
      * @param string $CreateTime <p>创建时间</p>
      * @param string $Expression <p>路由表达式</p>
      * @param array $HeaderMatch <p>Header匹配规则</p>
@@ -120,6 +127,7 @@ class AIGWMCPRoute extends AbstractModel
      * @param string $RouteId <p>路由ID</p>
      * @param string $Status <p>启用/禁用状态</p><p>枚举值：</p><ul><li>Enabled： 启用</li><li>Disabled： 禁用</li></ul>
      * @param boolean $PreserveHost <p>是否开启保留原Host功能</p>
+     * @param string $Description <p>路由描述</p>
      */
     function __construct()
     {
@@ -185,6 +193,10 @@ class AIGWMCPRoute extends AbstractModel
 
         if (array_key_exists("PreserveHost",$param) and $param["PreserveHost"] !== null) {
             $this->PreserveHost = $param["PreserveHost"];
+        }
+
+        if (array_key_exists("Description",$param) and $param["Description"] !== null) {
+            $this->Description = $param["Description"];
         }
     }
 }

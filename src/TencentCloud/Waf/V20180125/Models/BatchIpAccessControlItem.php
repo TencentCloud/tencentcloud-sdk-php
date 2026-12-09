@@ -36,8 +36,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setValidTs(integer $ValidTs) 设置超时时间
  * @method array getHosts() 获取域名列表
  * @method void setHosts(array $Hosts) 设置域名列表
- * @method integer getRuleId() 获取55101145
- * @method void setRuleId(integer $RuleId) 设置55101145
+ * @method integer getRuleId() 获取黑白名单规则 ID
+ * @method void setRuleId(integer $RuleId) 设置黑白名单规则 ID
  * @method array getIpList() 获取IP列表
  * @method void setIpList(array $IpList) 设置IP列表
  * @method integer getCreateTime() 获取创建时间
@@ -98,7 +98,7 @@ class BatchIpAccessControlItem extends AbstractModel
     public $Hosts;
 
     /**
-     * @var integer 55101145
+     * @var integer 黑白名单规则 ID
      */
     public $RuleId;
 
@@ -146,7 +146,7 @@ class BatchIpAccessControlItem extends AbstractModel
      * @param integer $TsVersion 修改时间
      * @param integer $ValidTs 超时时间
      * @param array $Hosts 域名列表
-     * @param integer $RuleId 55101145
+     * @param integer $RuleId 黑白名单规则 ID
      * @param array $IpList IP列表
      * @param integer $CreateTime 创建时间
      * @param string $JobType 定时任务类型

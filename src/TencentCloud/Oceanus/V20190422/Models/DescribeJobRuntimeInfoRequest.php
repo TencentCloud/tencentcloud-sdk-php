@@ -20,34 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeJobRuntimeInfo请求参数结构体
  *
- * @method string getJobId() 获取作业ID
- * @method void setJobId(string $JobId) 设置作业ID
- * @method string getWorkSpaceId() 获取工作空间ID
- * @method void setWorkSpaceId(string $WorkSpaceId) 设置工作空间ID
- * @method array getIncludeInfo() 获取作业运行信息 key
- * @method void setIncludeInfo(array $IncludeInfo) 设置作业运行信息 key
+ * @method string getJobId() 获取<p>作业ID</p>
+ * @method void setJobId(string $JobId) 设置<p>作业ID</p>
+ * @method string getWorkSpaceId() 获取<p>工作空间ID</p>
+ * @method void setWorkSpaceId(string $WorkSpaceId) 设置<p>工作空间ID</p>
+ * @method array getIncludeInfo() 获取<p>作业运行信息 key</p>
+ * @method void setIncludeInfo(array $IncludeInfo) 设置<p>作业运行信息 key</p>
+ * @method string getJobInstanceSerialId() 获取<p>实例id</p>
+ * @method void setJobInstanceSerialId(string $JobInstanceSerialId) 设置<p>实例id</p>
  */
 class DescribeJobRuntimeInfoRequest extends AbstractModel
 {
     /**
-     * @var string 作业ID
+     * @var string <p>作业ID</p>
      */
     public $JobId;
 
     /**
-     * @var string 工作空间ID
+     * @var string <p>工作空间ID</p>
      */
     public $WorkSpaceId;
 
     /**
-     * @var array 作业运行信息 key
+     * @var array <p>作业运行信息 key</p>
      */
     public $IncludeInfo;
 
     /**
-     * @param string $JobId 作业ID
-     * @param string $WorkSpaceId 工作空间ID
-     * @param array $IncludeInfo 作业运行信息 key
+     * @var string <p>实例id</p>
+     */
+    public $JobInstanceSerialId;
+
+    /**
+     * @param string $JobId <p>作业ID</p>
+     * @param string $WorkSpaceId <p>工作空间ID</p>
+     * @param array $IncludeInfo <p>作业运行信息 key</p>
+     * @param string $JobInstanceSerialId <p>实例id</p>
      */
     function __construct()
     {
@@ -72,6 +80,10 @@ class DescribeJobRuntimeInfoRequest extends AbstractModel
 
         if (array_key_exists("IncludeInfo",$param) and $param["IncludeInfo"] !== null) {
             $this->IncludeInfo = $param["IncludeInfo"];
+        }
+
+        if (array_key_exists("JobInstanceSerialId",$param) and $param["JobInstanceSerialId"] !== null) {
+            $this->JobInstanceSerialId = $param["JobInstanceSerialId"];
         }
     }
 }

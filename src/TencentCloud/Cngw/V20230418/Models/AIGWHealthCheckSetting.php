@@ -34,6 +34,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setHealthCheckPath(string $HealthCheckPath) 设置<p>检查路径</p>
  * @method string getHealthCheckMethod() 获取<p>检查方法</p>
  * @method void setHealthCheckMethod(string $HealthCheckMethod) 设置<p>检查方法</p>
+ * @method array getHealthyHttpStatusRanges() 获取<p>健康检查自定义范围状态码，每项格式 ^\d{3}-\d{3}$；200 ≤ start ≤ end ≤ 599；最多 10 个</p>
+ * @method void setHealthyHttpStatusRanges(array $HealthyHttpStatusRanges) 设置<p>健康检查自定义范围状态码，每项格式 ^\d{3}-\d{3}$；200 ≤ start ≤ end ≤ 599；最多 10 个</p>
+ * @method array getHealthyHttpStatuses() 获取<p>健康检查自定义状态码数组，200 ≤ code ≤ 599；最多 20 个；</p>
+ * @method void setHealthyHttpStatuses(array $HealthyHttpStatuses) 设置<p>健康检查自定义状态码数组，200 ≤ code ≤ 599；最多 20 个；</p>
+ * @method string getHealthyStatusMode() 获取<p>状态码模式</p><p>枚举值：</p><ul><li>default： 内置默认判定（2xx），不接受非空集合</li><li>custom： 自定义集合，集合为空表示全部不命中。不传=沿用存量</li></ul>
+ * @method void setHealthyStatusMode(string $HealthyStatusMode) 设置<p>状态码模式</p><p>枚举值：</p><ul><li>default： 内置默认判定（2xx），不接受非空集合</li><li>custom： 自定义集合，集合为空表示全部不命中。不传=沿用存量</li></ul>
  */
 class AIGWHealthCheckSetting extends AbstractModel
 {
@@ -73,6 +79,21 @@ class AIGWHealthCheckSetting extends AbstractModel
     public $HealthCheckMethod;
 
     /**
+     * @var array <p>健康检查自定义范围状态码，每项格式 ^\d{3}-\d{3}$；200 ≤ start ≤ end ≤ 599；最多 10 个</p>
+     */
+    public $HealthyHttpStatusRanges;
+
+    /**
+     * @var array <p>健康检查自定义状态码数组，200 ≤ code ≤ 599；最多 20 个；</p>
+     */
+    public $HealthyHttpStatuses;
+
+    /**
+     * @var string <p>状态码模式</p><p>枚举值：</p><ul><li>default： 内置默认判定（2xx），不接受非空集合</li><li>custom： 自定义集合，集合为空表示全部不命中。不传=沿用存量</li></ul>
+     */
+    public $HealthyStatusMode;
+
+    /**
      * @param string $HealthCheckType <p>健康检查类型</p><p>枚举值：</p><ul><li>MCP： 标准mcp</li><li>HTTP： http</li></ul>
      * @param integer $HealthCheckIntervalSecond <p>检查间隔</p>
      * @param integer $HealthCheckTimeout <p>检查超时时间</p>
@@ -80,6 +101,9 @@ class AIGWHealthCheckSetting extends AbstractModel
      * @param integer $HealthCheckRecoverThreshold <p>检查恢复阈值</p>
      * @param string $HealthCheckPath <p>检查路径</p>
      * @param string $HealthCheckMethod <p>检查方法</p>
+     * @param array $HealthyHttpStatusRanges <p>健康检查自定义范围状态码，每项格式 ^\d{3}-\d{3}$；200 ≤ start ≤ end ≤ 599；最多 10 个</p>
+     * @param array $HealthyHttpStatuses <p>健康检查自定义状态码数组，200 ≤ code ≤ 599；最多 20 个；</p>
+     * @param string $HealthyStatusMode <p>状态码模式</p><p>枚举值：</p><ul><li>default： 内置默认判定（2xx），不接受非空集合</li><li>custom： 自定义集合，集合为空表示全部不命中。不传=沿用存量</li></ul>
      */
     function __construct()
     {
@@ -120,6 +144,18 @@ class AIGWHealthCheckSetting extends AbstractModel
 
         if (array_key_exists("HealthCheckMethod",$param) and $param["HealthCheckMethod"] !== null) {
             $this->HealthCheckMethod = $param["HealthCheckMethod"];
+        }
+
+        if (array_key_exists("HealthyHttpStatusRanges",$param) and $param["HealthyHttpStatusRanges"] !== null) {
+            $this->HealthyHttpStatusRanges = $param["HealthyHttpStatusRanges"];
+        }
+
+        if (array_key_exists("HealthyHttpStatuses",$param) and $param["HealthyHttpStatuses"] !== null) {
+            $this->HealthyHttpStatuses = $param["HealthyHttpStatuses"];
+        }
+
+        if (array_key_exists("HealthyStatusMode",$param) and $param["HealthyStatusMode"] !== null) {
+            $this->HealthyStatusMode = $param["HealthyStatusMode"];
         }
     }
 }

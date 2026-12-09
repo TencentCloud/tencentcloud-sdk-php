@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetLayerVersion请求参数结构体
  *
- * @method string getLayerName() 获取层名称
- * @method void setLayerName(string $LayerName) 设置层名称
- * @method integer getLayerVersion() 获取版本号
- * @method void setLayerVersion(integer $LayerVersion) 设置版本号
+ * @method string getLayerName() 获取<p>层名称</p>
+ * @method void setLayerName(string $LayerName) 设置<p>层名称</p>
+ * @method integer getLayerVersion() 获取<p>版本号</p>
+ * @method void setLayerVersion(integer $LayerVersion) 设置<p>版本号</p>
  */
 class GetLayerVersionRequest extends AbstractModel
 {
     /**
-     * @var string 层名称
+     * @var string <p>层名称</p>
      */
     public $LayerName;
 
     /**
-     * @var integer 版本号
+     * @var integer <p>版本号</p>
      */
     public $LayerVersion;
 
     /**
-     * @param string $LayerName 层名称
-     * @param integer $LayerVersion 版本号
+     * @param string $LayerName <p>层名称</p>
+     * @param integer $LayerVersion <p>版本号</p>
      */
     function __construct()
     {

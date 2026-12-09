@@ -28,6 +28,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setLimit(integer $Limit) 设置<p>条数</p><p>取值范围：[1, 100]</p>
  * @method integer getOffset() 获取<p>开始位置</p><p>取值范围：[1, 100000]</p>
  * @method void setOffset(integer $Offset) 设置<p>开始位置</p><p>取值范围：[1, 100000]</p>
+ * @method string getType() 获取<p>过滤Tool类型（不传为不过滤）</p><p>枚举值：</p><ul><li>DB： 数据库表映射</li><li>HTTP： 其余</li></ul>
+ * @method void setType(string $Type) 设置<p>过滤Tool类型（不传为不过滤）</p><p>枚举值：</p><ul><li>DB： 数据库表映射</li><li>HTTP： 其余</li></ul>
  */
 class DescribeCloudNativeAPIGatewayMCPToolListRequest extends AbstractModel
 {
@@ -52,10 +54,16 @@ class DescribeCloudNativeAPIGatewayMCPToolListRequest extends AbstractModel
     public $Offset;
 
     /**
+     * @var string <p>过滤Tool类型（不传为不过滤）</p><p>枚举值：</p><ul><li>DB： 数据库表映射</li><li>HTTP： 其余</li></ul>
+     */
+    public $Type;
+
+    /**
      * @param string $GatewayId <p>实例 id</p>
      * @param string $ServerId <p>MCP服务 id</p>
      * @param integer $Limit <p>条数</p><p>取值范围：[1, 100]</p>
      * @param integer $Offset <p>开始位置</p><p>取值范围：[1, 100000]</p>
+     * @param string $Type <p>过滤Tool类型（不传为不过滤）</p><p>枚举值：</p><ul><li>DB： 数据库表映射</li><li>HTTP： 其余</li></ul>
      */
     function __construct()
     {
@@ -84,6 +92,10 @@ class DescribeCloudNativeAPIGatewayMCPToolListRequest extends AbstractModel
 
         if (array_key_exists("Offset",$param) and $param["Offset"] !== null) {
             $this->Offset = $param["Offset"];
+        }
+
+        if (array_key_exists("Type",$param) and $param["Type"] !== null) {
+            $this->Type = $param["Type"];
         }
     }
 }

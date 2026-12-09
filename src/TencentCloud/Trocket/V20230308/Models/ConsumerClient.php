@@ -20,81 +20,77 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 消费者客户端
  *
- * @method string getClientId() 获取客户端ID
- * @method void setClientId(string $ClientId) 设置客户端ID
- * @method string getClientAddr() 获取客户端地址
- * @method void setClientAddr(string $ClientAddr) 设置客户端地址
- * @method string getLanguage() 获取客户端SDK语言
- * @method void setLanguage(string $Language) 设置客户端SDK语言
- * @method string getVersion() 获取客户端SDK版本
- * @method void setVersion(string $Version) 设置客户端SDK版本
- * @method integer getConsumerLag() 获取客户端消费堆积
+ * @method string getClientId() 获取<p>客户端ID</p>
+ * @method void setClientId(string $ClientId) 设置<p>客户端ID</p>
+ * @method string getClientAddr() 获取<p>客户端地址</p>
+ * @method void setClientAddr(string $ClientAddr) 设置<p>客户端地址</p>
+ * @method string getLanguage() 获取<p>客户端SDK语言</p>
+ * @method void setLanguage(string $Language) 设置<p>客户端SDK语言</p>
+ * @method string getVersion() 获取<p>客户端SDK版本</p>
+ * @method void setVersion(string $Version) 设置<p>客户端SDK版本</p>
+ * @method integer getConsumerLag() 获取<p>客户端消费堆积</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setConsumerLag(integer $ConsumerLag) 设置客户端消费堆积
+ * @method void setConsumerLag(integer $ConsumerLag) 设置<p>客户端消费堆积</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getChannelProtocol() 获取消费者客户端类型，枚举值如下：
-
-- grpc：GRPC协议
-- remoting：Remoting协议
-- http：HTTP协议
+ * @method string getChannelProtocol() 获取<p>消费者客户端类型，枚举值如下：</p><ul><li>grpc：GRPC协议</li><li>remoting：Remoting协议</li><li>http：HTTP协议</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setChannelProtocol(string $ChannelProtocol) 设置消费者客户端类型，枚举值如下：
-
-- grpc：GRPC协议
-- remoting：Remoting协议
-- http：HTTP协议
+ * @method void setChannelProtocol(string $ChannelProtocol) 设置<p>消费者客户端类型，枚举值如下：</p><ul><li>grpc：GRPC协议</li><li>remoting：Remoting协议</li><li>http：HTTP协议</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getConsumerLabel() 获取<p>开启灰度消费特性后，此值为消费者实例的灰度标签</p><p>参数格式：gray-label</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setConsumerLabel(string $ConsumerLabel) 设置<p>开启灰度消费特性后，此值为消费者实例的灰度标签</p><p>参数格式：gray-label</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class ConsumerClient extends AbstractModel
 {
     /**
-     * @var string 客户端ID
+     * @var string <p>客户端ID</p>
      */
     public $ClientId;
 
     /**
-     * @var string 客户端地址
+     * @var string <p>客户端地址</p>
      */
     public $ClientAddr;
 
     /**
-     * @var string 客户端SDK语言
+     * @var string <p>客户端SDK语言</p>
      */
     public $Language;
 
     /**
-     * @var string 客户端SDK版本
+     * @var string <p>客户端SDK版本</p>
      */
     public $Version;
 
     /**
-     * @var integer 客户端消费堆积
+     * @var integer <p>客户端消费堆积</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ConsumerLag;
 
     /**
-     * @var string 消费者客户端类型，枚举值如下：
-
-- grpc：GRPC协议
-- remoting：Remoting协议
-- http：HTTP协议
+     * @var string <p>消费者客户端类型，枚举值如下：</p><ul><li>grpc：GRPC协议</li><li>remoting：Remoting协议</li><li>http：HTTP协议</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ChannelProtocol;
 
     /**
-     * @param string $ClientId 客户端ID
-     * @param string $ClientAddr 客户端地址
-     * @param string $Language 客户端SDK语言
-     * @param string $Version 客户端SDK版本
-     * @param integer $ConsumerLag 客户端消费堆积
+     * @var string <p>开启灰度消费特性后，此值为消费者实例的灰度标签</p><p>参数格式：gray-label</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $ChannelProtocol 消费者客户端类型，枚举值如下：
+     */
+    public $ConsumerLabel;
 
-- grpc：GRPC协议
-- remoting：Remoting协议
-- http：HTTP协议
+    /**
+     * @param string $ClientId <p>客户端ID</p>
+     * @param string $ClientAddr <p>客户端地址</p>
+     * @param string $Language <p>客户端SDK语言</p>
+     * @param string $Version <p>客户端SDK版本</p>
+     * @param integer $ConsumerLag <p>客户端消费堆积</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $ChannelProtocol <p>消费者客户端类型，枚举值如下：</p><ul><li>grpc：GRPC协议</li><li>remoting：Remoting协议</li><li>http：HTTP协议</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $ConsumerLabel <p>开启灰度消费特性后，此值为消费者实例的灰度标签</p><p>参数格式：gray-label</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -132,6 +128,10 @@ class ConsumerClient extends AbstractModel
 
         if (array_key_exists("ChannelProtocol",$param) and $param["ChannelProtocol"] !== null) {
             $this->ChannelProtocol = $param["ChannelProtocol"];
+        }
+
+        if (array_key_exists("ConsumerLabel",$param) and $param["ConsumerLabel"] !== null) {
+            $this->ConsumerLabel = $param["ConsumerLabel"];
         }
     }
 }

@@ -44,6 +44,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPrivateLinkIP(string $PrivateLinkIP) 设置<p>私有连接的 IP</p>
  * @method boolean getOpenDefaultRecord() 获取<p>是否开启默认预聚合规则</p>
  * @method void setOpenDefaultRecord(boolean $OpenDefaultRecord) 设置<p>是否开启默认预聚合规则</p>
+ * @method string getScrapeInterval() 获取<p>全局采集间隔</p>
+ * @method void setScrapeInterval(string $ScrapeInterval) 设置<p>全局采集间隔</p>
  */
 class PrometheusClusterAgentBasic extends AbstractModel
 {
@@ -108,6 +110,11 @@ class PrometheusClusterAgentBasic extends AbstractModel
     public $OpenDefaultRecord;
 
     /**
+     * @var string <p>全局采集间隔</p>
+     */
+    public $ScrapeInterval;
+
+    /**
      * @param string $Region <p>地域</p>
      * @param string $ClusterType <p>集群类型。可填入tke、eks、tkeedge、tdcc、external，分别代表标准集群、弹性集群、边缘集群、注册集群 和外部集群</p>
      * @param string $ClusterId <p>集群 ID</p>
@@ -120,6 +127,7 @@ class PrometheusClusterAgentBasic extends AbstractModel
      * @param boolean $CollectAll <p>是否采集全部指标</p><p>枚举值：</p><ul><li>false： 不采集</li><li>true： 采集</li></ul><p>默认值：false</p>
      * @param string $PrivateLinkIP <p>私有连接的 IP</p>
      * @param boolean $OpenDefaultRecord <p>是否开启默认预聚合规则</p>
+     * @param string $ScrapeInterval <p>全局采集间隔</p>
      */
     function __construct()
     {
@@ -186,6 +194,10 @@ class PrometheusClusterAgentBasic extends AbstractModel
 
         if (array_key_exists("OpenDefaultRecord",$param) and $param["OpenDefaultRecord"] !== null) {
             $this->OpenDefaultRecord = $param["OpenDefaultRecord"];
+        }
+
+        if (array_key_exists("ScrapeInterval",$param) and $param["ScrapeInterval"] !== null) {
+            $this->ScrapeInterval = $param["ScrapeInterval"];
         }
     }
 }

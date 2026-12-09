@@ -45,9 +45,25 @@ use TencentCloud\Common\AbstractModel;
  * @method string getConsumeModel() 获取<p>消费模式</p><p>枚举值：</p><ul><li>CLUSTERING： 集群/广播消费</li><li>LITE： LiteTopic消费</li></ul><p>默认值：CLUSTERING</p>
  * @method void setConsumeModel(string $ConsumeModel) 设置<p>消费模式</p><p>枚举值：</p><ul><li>CLUSTERING： 集群/广播消费</li><li>LITE： LiteTopic消费</li></ul><p>默认值：CLUSTERING</p>
  * @method string getLiteTopic() 获取<p>订阅的轻量主题（仅适用于轻量消费模式）</p>
+注意：此字段可能返回 null，表示取不到有效值。
  * @method void setLiteTopic(string $LiteTopic) 设置<p>订阅的轻量主题（仅适用于轻量消费模式）</p>
+注意：此字段可能返回 null，表示取不到有效值。
  * @method string getDeadLetterTargetTopic() 获取<p>自定义死信Topic</p>
+注意：此字段可能返回 null，表示取不到有效值。
  * @method void setDeadLetterTargetTopic(string $DeadLetterTargetTopic) 设置<p>自定义死信Topic</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method integer getUpdateTime() 获取<p>资源更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setUpdateTime(integer $UpdateTime) 设置<p>资源更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method boolean getLiteSubWildcard() 获取<p>是否开启通配符订阅</p><p>默认值：false</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setLiteSubWildcard(boolean $LiteSubWildcard) 设置<p>是否开启通配符订阅</p><p>默认值：false</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getLiteSubModel() 获取<p>轻量消息的订阅模式</p><p>枚举值：</p><ul><li>Shared： 共享模式</li><li>Exclusive： 排他模式</li></ul><p>默认值：Shared</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setLiteSubModel(string $LiteSubModel) 设置<p>轻量消息的订阅模式</p><p>枚举值：</p><ul><li>Shared： 共享模式</li><li>Exclusive： 排他模式</li></ul><p>默认值：Shared</p>
+注意：此字段可能返回 null，表示取不到有效值。
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
@@ -115,13 +131,33 @@ class DescribeConsumerGroupResponse extends AbstractModel
 
     /**
      * @var string <p>订阅的轻量主题（仅适用于轻量消费模式）</p>
+注意：此字段可能返回 null，表示取不到有效值。
      */
     public $LiteTopic;
 
     /**
      * @var string <p>自定义死信Topic</p>
+注意：此字段可能返回 null，表示取不到有效值。
      */
     public $DeadLetterTargetTopic;
+
+    /**
+     * @var integer <p>资源更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $UpdateTime;
+
+    /**
+     * @var boolean <p>是否开启通配符订阅</p><p>默认值：false</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $LiteSubWildcard;
+
+    /**
+     * @var string <p>轻量消息的订阅模式</p><p>枚举值：</p><ul><li>Shared： 共享模式</li><li>Exclusive： 排他模式</li></ul><p>默认值：Shared</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $LiteSubModel;
 
     /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -142,7 +178,15 @@ class DescribeConsumerGroupResponse extends AbstractModel
      * @param RetryPolicy $RetryPolicy <p>重试策略</p>
      * @param string $ConsumeModel <p>消费模式</p><p>枚举值：</p><ul><li>CLUSTERING： 集群/广播消费</li><li>LITE： LiteTopic消费</li></ul><p>默认值：CLUSTERING</p>
      * @param string $LiteTopic <p>订阅的轻量主题（仅适用于轻量消费模式）</p>
+注意：此字段可能返回 null，表示取不到有效值。
      * @param string $DeadLetterTargetTopic <p>自定义死信Topic</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $UpdateTime <p>资源更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param boolean $LiteSubWildcard <p>是否开启通配符订阅</p><p>默认值：false</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $LiteSubModel <p>轻量消息的订阅模式</p><p>枚举值：</p><ul><li>Shared： 共享模式</li><li>Exclusive： 排他模式</li></ul><p>默认值：Shared</p>
+注意：此字段可能返回 null，表示取不到有效值。
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -213,6 +257,18 @@ class DescribeConsumerGroupResponse extends AbstractModel
 
         if (array_key_exists("DeadLetterTargetTopic",$param) and $param["DeadLetterTargetTopic"] !== null) {
             $this->DeadLetterTargetTopic = $param["DeadLetterTargetTopic"];
+        }
+
+        if (array_key_exists("UpdateTime",$param) and $param["UpdateTime"] !== null) {
+            $this->UpdateTime = $param["UpdateTime"];
+        }
+
+        if (array_key_exists("LiteSubWildcard",$param) and $param["LiteSubWildcard"] !== null) {
+            $this->LiteSubWildcard = $param["LiteSubWildcard"];
+        }
+
+        if (array_key_exists("LiteSubModel",$param) and $param["LiteSubModel"] !== null) {
+            $this->LiteSubModel = $param["LiteSubModel"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

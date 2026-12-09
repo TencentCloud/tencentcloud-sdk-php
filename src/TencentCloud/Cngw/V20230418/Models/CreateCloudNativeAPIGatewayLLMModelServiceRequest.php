@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setGatewayId(string $GatewayId) 设置<p>网关 id。</p>
  * @method string getName() 获取<p>服务名称，最长60个字符，支持中英文大小写、数字及分隔符（“-”、“_”)，不能以数字和分隔符开头，不能以分隔符结尾。</p>
  * @method void setName(string $Name) 设置<p>服务名称，最长60个字符，支持中英文大小写、数字及分隔符（“-”、“_”)，不能以数字和分隔符开头，不能以分隔符结尾。</p>
- * @method string getServiceType() 获取<p>服务类型。目前仅支持 LLMService。</p><p>枚举值：</p><ul><li>LLMService： 大语言模型服务</li></ul>
- * @method void setServiceType(string $ServiceType) 设置<p>服务类型。目前仅支持 LLMService。</p><p>枚举值：</p><ul><li>LLMService： 大语言模型服务</li></ul>
+ * @method string getServiceType() 获取<p>服务类型。目前仅支持 LLMService。枚举值：LLMService： 大语言模型服务</p>
+ * @method void setServiceType(string $ServiceType) 设置<p>服务类型。目前仅支持 LLMService。枚举值：LLMService： 大语言模型服务</p>
  * @method string getModelProvider() 获取<p>选择模型提供商, 选项：OpenAI、Anthropic、Azure OpenAI等。</p>
  * @method void setModelProvider(string $ModelProvider) 设置<p>选择模型提供商, 选项：OpenAI、Anthropic、Azure OpenAI等。</p>
  * @method string getModelProtocol() 获取<p>API协议标准，根据供应商动态变化：OpenAI→OpenAI/v1，Anthropic→Anthropic/v1等</p>
@@ -48,16 +48,16 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDescription(string $Description) 设置<p>描述。</p>
  * @method string getUpstreamURL() 获取<p>服务提供商自定义 url</p>
  * @method void setUpstreamURL(string $UpstreamURL) 设置<p>服务提供商自定义 url</p>
- * @method integer getConnectTimeout() 获取<p>连接超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：10000</p>
- * @method void setConnectTimeout(integer $ConnectTimeout) 设置<p>连接超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：10000</p>
- * @method integer getWriteTimeout() 获取<p>写入超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
- * @method void setWriteTimeout(integer $WriteTimeout) 设置<p>写入超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
- * @method integer getReadTimeout() 获取<p>读取超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
- * @method void setReadTimeout(integer $ReadTimeout) 设置<p>读取超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
- * @method integer getRetries() 获取<p>重试次数</p><p>取值范围：[0, 5]</p><p>单位：次</p><p>默认值：0</p>
- * @method void setRetries(integer $Retries) 设置<p>重试次数</p><p>取值范围：[0, 5]</p><p>单位：次</p><p>默认值：0</p>
- * @method string getUpstreamUrlMode() 获取<p>路径拼接模式</p><p>枚举值：</p><ul><li>FixedPath： 固定地址</li><li>AutoConcat： 自动拼接</li></ul>
- * @method void setUpstreamUrlMode(string $UpstreamUrlMode) 设置<p>路径拼接模式</p><p>枚举值：</p><ul><li>FixedPath： 固定地址</li><li>AutoConcat： 自动拼接</li></ul>
+ * @method integer getConnectTimeout() 获取<p>连接超时时间取值范围：[1, 3600000]单位：毫秒默认值：10000</p>
+ * @method void setConnectTimeout(integer $ConnectTimeout) 设置<p>连接超时时间取值范围：[1, 3600000]单位：毫秒默认值：10000</p>
+ * @method integer getWriteTimeout() 获取<p>写入超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
+ * @method void setWriteTimeout(integer $WriteTimeout) 设置<p>写入超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
+ * @method integer getReadTimeout() 获取<p>读取超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
+ * @method void setReadTimeout(integer $ReadTimeout) 设置<p>读取超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
+ * @method integer getRetries() 获取<p>重试次数取值范围：[0, 5]单位：次默认值：0</p>
+ * @method void setRetries(integer $Retries) 设置<p>重试次数取值范围：[0, 5]单位：次默认值：0</p>
+ * @method string getUpstreamUrlMode() 获取<p>路径拼接模式枚举值：FixedPath： 固定地址AutoConcat： 自动拼接</p>
+ * @method void setUpstreamUrlMode(string $UpstreamUrlMode) 设置<p>路径拼接模式枚举值：FixedPath： 固定地址AutoConcat： 自动拼接</p>
  * @method string getSNI() 获取<p>sni</p>
  * @method void setSNI(string $SNI) 设置<p>sni</p>
  * @method AIGWLLMQuotaLimit getQuotaLimit() 获取<p>模型服务级别的配额上限（RPM/TPM）。需要网关版本 ≥ 3.9.4。</p>
@@ -68,14 +68,16 @@ use TencentCloud\Common\AbstractModel;
  * @method void setModelRewriteRules(array $ModelRewriteRules) 设置<p>参数改写规则</p>
  * @method string getCustomProviderName() 获取<p>模型自定义供应商名称</p>
  * @method void setCustomProviderName(string $CustomProviderName) 设置<p>模型自定义供应商名称</p>
+ * @method string getCustomProviderId() 获取<p>模型自定义供应商 ID</p>
+ * @method void setCustomProviderId(string $CustomProviderId) 设置<p>模型自定义供应商 ID</p>
  * @method string getExternalInstanceId() 获取<p>外部服务来源ID</p>
  * @method void setExternalInstanceId(string $ExternalInstanceId) 设置<p>外部服务来源ID</p>
  * @method array getExtParams() 获取<p>其他参数</p>
  * @method void setExtParams(array $ExtParams) 设置<p>其他参数</p>
  * @method boolean getKeyRotationEnabled() 获取<p>密钥轮转开关</p>
  * @method void setKeyRotationEnabled(boolean $KeyRotationEnabled) 设置<p>密钥轮转开关</p>
- * @method integer getKeyRotationPeriodDays() 获取<p>密钥轮转周期</p><p>单位：天数</p>
- * @method void setKeyRotationPeriodDays(integer $KeyRotationPeriodDays) 设置<p>密钥轮转周期</p><p>单位：天数</p>
+ * @method integer getKeyRotationPeriodDays() 获取<p>密钥轮转周期单位：天数</p>
+ * @method void setKeyRotationPeriodDays(integer $KeyRotationPeriodDays) 设置<p>密钥轮转周期单位：天数</p>
  * @method string getSourceId() 获取<p>来源服务 ID。</p>
  * @method void setSourceId(string $SourceId) 设置<p>来源服务 ID。</p>
  * @method string getNamespace() 获取<p>命名空间。</p>
@@ -104,7 +106,7 @@ class CreateCloudNativeAPIGatewayLLMModelServiceRequest extends AbstractModel
     public $Name;
 
     /**
-     * @var string <p>服务类型。目前仅支持 LLMService。</p><p>枚举值：</p><ul><li>LLMService： 大语言模型服务</li></ul>
+     * @var string <p>服务类型。目前仅支持 LLMService。枚举值：LLMService： 大语言模型服务</p>
      */
     public $ServiceType;
 
@@ -164,27 +166,27 @@ class CreateCloudNativeAPIGatewayLLMModelServiceRequest extends AbstractModel
     public $UpstreamURL;
 
     /**
-     * @var integer <p>连接超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：10000</p>
+     * @var integer <p>连接超时时间取值范围：[1, 3600000]单位：毫秒默认值：10000</p>
      */
     public $ConnectTimeout;
 
     /**
-     * @var integer <p>写入超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
+     * @var integer <p>写入超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
      */
     public $WriteTimeout;
 
     /**
-     * @var integer <p>读取超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
+     * @var integer <p>读取超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
      */
     public $ReadTimeout;
 
     /**
-     * @var integer <p>重试次数</p><p>取值范围：[0, 5]</p><p>单位：次</p><p>默认值：0</p>
+     * @var integer <p>重试次数取值范围：[0, 5]单位：次默认值：0</p>
      */
     public $Retries;
 
     /**
-     * @var string <p>路径拼接模式</p><p>枚举值：</p><ul><li>FixedPath： 固定地址</li><li>AutoConcat： 自动拼接</li></ul>
+     * @var string <p>路径拼接模式枚举值：FixedPath： 固定地址AutoConcat： 自动拼接</p>
      */
     public $UpstreamUrlMode;
 
@@ -214,6 +216,11 @@ class CreateCloudNativeAPIGatewayLLMModelServiceRequest extends AbstractModel
     public $CustomProviderName;
 
     /**
+     * @var string <p>模型自定义供应商 ID</p>
+     */
+    public $CustomProviderId;
+
+    /**
      * @var string <p>外部服务来源ID</p>
      */
     public $ExternalInstanceId;
@@ -229,7 +236,7 @@ class CreateCloudNativeAPIGatewayLLMModelServiceRequest extends AbstractModel
     public $KeyRotationEnabled;
 
     /**
-     * @var integer <p>密钥轮转周期</p><p>单位：天数</p>
+     * @var integer <p>密钥轮转周期单位：天数</p>
      */
     public $KeyRotationPeriodDays;
 
@@ -271,7 +278,7 @@ class CreateCloudNativeAPIGatewayLLMModelServiceRequest extends AbstractModel
     /**
      * @param string $GatewayId <p>网关 id。</p>
      * @param string $Name <p>服务名称，最长60个字符，支持中英文大小写、数字及分隔符（“-”、“_”)，不能以数字和分隔符开头，不能以分隔符结尾。</p>
-     * @param string $ServiceType <p>服务类型。目前仅支持 LLMService。</p><p>枚举值：</p><ul><li>LLMService： 大语言模型服务</li></ul>
+     * @param string $ServiceType <p>服务类型。目前仅支持 LLMService。枚举值：LLMService： 大语言模型服务</p>
      * @param string $ModelProvider <p>选择模型提供商, 选项：OpenAI、Anthropic、Azure OpenAI等。</p>
      * @param string $ModelProtocol <p>API协议标准，根据供应商动态变化：OpenAI→OpenAI/v1，Anthropic→Anthropic/v1等</p>
      * @param string $ModelSelector <p>模型选择方式，选项：Specify（指定模型）、PassThrough（透传请求模型）。</p>
@@ -283,20 +290,21 @@ class CreateCloudNativeAPIGatewayLLMModelServiceRequest extends AbstractModel
      * @param CloudNativeAPIGatewayLLMModelParamCheckInfo $ModelParamCheckRule <p>模型检验信息，EnableModelParamCheckxa0为 true 时必填。</p>
      * @param string $Description <p>描述。</p>
      * @param string $UpstreamURL <p>服务提供商自定义 url</p>
-     * @param integer $ConnectTimeout <p>连接超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：10000</p>
-     * @param integer $WriteTimeout <p>写入超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
-     * @param integer $ReadTimeout <p>读取超时时间</p><p>取值范围：[1, 3600000]</p><p>单位：毫秒</p><p>默认值：60000</p>
-     * @param integer $Retries <p>重试次数</p><p>取值范围：[0, 5]</p><p>单位：次</p><p>默认值：0</p>
-     * @param string $UpstreamUrlMode <p>路径拼接模式</p><p>枚举值：</p><ul><li>FixedPath： 固定地址</li><li>AutoConcat： 自动拼接</li></ul>
+     * @param integer $ConnectTimeout <p>连接超时时间取值范围：[1, 3600000]单位：毫秒默认值：10000</p>
+     * @param integer $WriteTimeout <p>写入超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
+     * @param integer $ReadTimeout <p>读取超时时间取值范围：[1, 3600000]单位：毫秒默认值：60000</p>
+     * @param integer $Retries <p>重试次数取值范围：[0, 5]单位：次默认值：0</p>
+     * @param string $UpstreamUrlMode <p>路径拼接模式枚举值：FixedPath： 固定地址AutoConcat： 自动拼接</p>
      * @param string $SNI <p>sni</p>
      * @param AIGWLLMQuotaLimit $QuotaLimit <p>模型服务级别的配额上限（RPM/TPM）。需要网关版本 ≥ 3.9.4。</p>
      * @param array $Tags <p>标签</p>
      * @param array $ModelRewriteRules <p>参数改写规则</p>
      * @param string $CustomProviderName <p>模型自定义供应商名称</p>
+     * @param string $CustomProviderId <p>模型自定义供应商 ID</p>
      * @param string $ExternalInstanceId <p>外部服务来源ID</p>
      * @param array $ExtParams <p>其他参数</p>
      * @param boolean $KeyRotationEnabled <p>密钥轮转开关</p>
-     * @param integer $KeyRotationPeriodDays <p>密钥轮转周期</p><p>单位：天数</p>
+     * @param integer $KeyRotationPeriodDays <p>密钥轮转周期单位：天数</p>
      * @param string $SourceId <p>来源服务 ID。</p>
      * @param string $Namespace <p>命名空间。</p>
      * @param string $ServiceName <p>服务名称。</p>
@@ -420,6 +428,10 @@ class CreateCloudNativeAPIGatewayLLMModelServiceRequest extends AbstractModel
 
         if (array_key_exists("CustomProviderName",$param) and $param["CustomProviderName"] !== null) {
             $this->CustomProviderName = $param["CustomProviderName"];
+        }
+
+        if (array_key_exists("CustomProviderId",$param) and $param["CustomProviderId"] !== null) {
+            $this->CustomProviderId = $param["CustomProviderId"];
         }
 
         if (array_key_exists("ExternalInstanceId",$param) and $param["ExternalInstanceId"] !== null) {

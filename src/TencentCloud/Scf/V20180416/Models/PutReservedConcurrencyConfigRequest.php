@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * PutReservedConcurrencyConfig请求参数结构体
  *
- * @method string getFunctionName() 获取需要设置最大独占配额的函数的名称
- * @method void setFunctionName(string $FunctionName) 设置需要设置最大独占配额的函数的名称
- * @method integer getReservedConcurrencyMem() 获取函数最大独占配额，注：函数的最大独占配额内存总和上限：用户总并发内存配额 - 12800
- * @method void setReservedConcurrencyMem(integer $ReservedConcurrencyMem) 设置函数最大独占配额，注：函数的最大独占配额内存总和上限：用户总并发内存配额 - 12800
- * @method string getNamespace() 获取函数所属命名空间，默认为default
- * @method void setNamespace(string $Namespace) 设置函数所属命名空间，默认为default
+ * @method string getFunctionName() 获取<p>需要设置最大独占配额的函数的名称</p>
+ * @method void setFunctionName(string $FunctionName) 设置<p>需要设置最大独占配额的函数的名称</p>
+ * @method integer getReservedConcurrencyMem() 获取<p>函数最大独占配额，取值为非负整数，单位为 MB。实际可配置额度受账号、命名空间的可用配额和函数当前并发配置限制。传入 0 表示尝试将最大独占配额设为 0。如需解除最大独占配额，请调用 DeleteReservedConcurrencyConfig。</p>
+ * @method void setReservedConcurrencyMem(integer $ReservedConcurrencyMem) 设置<p>函数最大独占配额，取值为非负整数，单位为 MB。实际可配置额度受账号、命名空间的可用配额和函数当前并发配置限制。传入 0 表示尝试将最大独占配额设为 0。如需解除最大独占配额，请调用 DeleteReservedConcurrencyConfig。</p>
+ * @method string getNamespace() 获取<p>函数所属命名空间，默认为default</p>
+ * @method void setNamespace(string $Namespace) 设置<p>函数所属命名空间，默认为default</p>
  */
 class PutReservedConcurrencyConfigRequest extends AbstractModel
 {
     /**
-     * @var string 需要设置最大独占配额的函数的名称
+     * @var string <p>需要设置最大独占配额的函数的名称</p>
      */
     public $FunctionName;
 
     /**
-     * @var integer 函数最大独占配额，注：函数的最大独占配额内存总和上限：用户总并发内存配额 - 12800
+     * @var integer <p>函数最大独占配额，取值为非负整数，单位为 MB。实际可配置额度受账号、命名空间的可用配额和函数当前并发配置限制。传入 0 表示尝试将最大独占配额设为 0。如需解除最大独占配额，请调用 DeleteReservedConcurrencyConfig。</p>
      */
     public $ReservedConcurrencyMem;
 
     /**
-     * @var string 函数所属命名空间，默认为default
+     * @var string <p>函数所属命名空间，默认为default</p>
      */
     public $Namespace;
 
     /**
-     * @param string $FunctionName 需要设置最大独占配额的函数的名称
-     * @param integer $ReservedConcurrencyMem 函数最大独占配额，注：函数的最大独占配额内存总和上限：用户总并发内存配额 - 12800
-     * @param string $Namespace 函数所属命名空间，默认为default
+     * @param string $FunctionName <p>需要设置最大独占配额的函数的名称</p>
+     * @param integer $ReservedConcurrencyMem <p>函数最大独占配额，取值为非负整数，单位为 MB。实际可配置额度受账号、命名空间的可用配额和函数当前并发配置限制。传入 0 表示尝试将最大独占配额设为 0。如需解除最大独占配额，请调用 DeleteReservedConcurrencyConfig。</p>
+     * @param string $Namespace <p>函数所属命名空间，默认为default</p>
      */
     function __construct()
     {

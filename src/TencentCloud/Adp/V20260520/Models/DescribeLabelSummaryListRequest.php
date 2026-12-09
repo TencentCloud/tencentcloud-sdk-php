@@ -32,6 +32,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setQuery(string $Query) 设置<p>关键词搜索</p>
  * @method SummaryListSwitch getSummaryListSwitch() 获取<p>开关配置</p>
  * @method void setSummaryListSwitch(SummaryListSwitch $SummaryListSwitch) 设置<p>开关配置</p>
+ * @method string getSpaceId() 获取<p>空间ID</p>
+ * @method void setSpaceId(string $SpaceId) 设置<p>空间ID</p>
  */
 class DescribeLabelSummaryListRequest extends AbstractModel
 {
@@ -66,12 +68,18 @@ class DescribeLabelSummaryListRequest extends AbstractModel
     public $SummaryListSwitch;
 
     /**
+     * @var string <p>空间ID</p>
+     */
+    public $SpaceId;
+
+    /**
      * @param string $KbId <p>所属知识库 ID</p>
      * @param array $FilterList <p>通用过滤</p>
      * @param integer $PageNumber <p>分页页码，从 0 开始</p>
      * @param integer $PageSize <p>每页数量，默认 10，最大 100</p>
      * @param string $Query <p>关键词搜索</p>
      * @param SummaryListSwitch $SummaryListSwitch <p>开关配置</p>
+     * @param string $SpaceId <p>空间ID</p>
      */
     function __construct()
     {
@@ -114,6 +122,10 @@ class DescribeLabelSummaryListRequest extends AbstractModel
         if (array_key_exists("SummaryListSwitch",$param) and $param["SummaryListSwitch"] !== null) {
             $this->SummaryListSwitch = new SummaryListSwitch();
             $this->SummaryListSwitch->deserialize($param["SummaryListSwitch"]);
+        }
+
+        if (array_key_exists("SpaceId",$param) and $param["SpaceId"] !== null) {
+            $this->SpaceId = $param["SpaceId"];
         }
     }
 }

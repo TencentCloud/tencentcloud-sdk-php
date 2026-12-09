@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ListCustomDomains请求参数结构体
  *
- * @method integer getOffset() 获取偏移量，默认0
- * @method void setOffset(integer $Offset) 设置偏移量，默认0
- * @method integer getLimit() 获取容量，默认20
- * @method void setLimit(integer $Limit) 设置容量，默认20
- * @method string getOrderBy() 获取取值范围：AddTime，ModTime， 默认AddTime
- * @method void setOrderBy(string $OrderBy) 设置取值范围：AddTime，ModTime， 默认AddTime
- * @method string getOrder() 获取取值范围：DESC, ASC 默认DESC
- * @method void setOrder(string $Order) 设置取值范围：DESC, ASC 默认DESC
- * @method array getFilters() 获取过滤条件
- * @method void setFilters(array $Filters) 设置过滤条件
+ * @method integer getOffset() 获取<p>数据偏移量，取值为非负整数，默认值为 0。</p>
+ * @method void setOffset(integer $Offset) 设置<p>数据偏移量，取值为非负整数，默认值为 0。</p>
+ * @method integer getLimit() 获取<p>返回数据长度，取值为非负整数，默认值为 20。传入 0 时返回空列表，Total 仍返回符合查询条件的总数。</p>
+ * @method void setLimit(integer $Limit) 设置<p>返回数据长度，取值为非负整数，默认值为 20。传入 0 时返回空列表，Total 仍返回符合查询条件的总数。</p>
+ * @method string getOrderBy() 获取<p>取值范围：AddTime，ModTime， 默认AddTime</p>
+ * @method void setOrderBy(string $OrderBy) 设置<p>取值范围：AddTime，ModTime， 默认AddTime</p>
+ * @method string getOrder() 获取<p>取值范围：DESC, ASC 默认DESC</p>
+ * @method void setOrder(string $Order) 设置<p>取值范围：DESC, ASC 默认DESC</p>
+ * @method array getFilters() 获取<p>过滤条件</p>
+ * @method void setFilters(array $Filters) 设置<p>过滤条件</p>
  */
 class ListCustomDomainsRequest extends AbstractModel
 {
     /**
-     * @var integer 偏移量，默认0
+     * @var integer <p>数据偏移量，取值为非负整数，默认值为 0。</p>
      */
     public $Offset;
 
     /**
-     * @var integer 容量，默认20
+     * @var integer <p>返回数据长度，取值为非负整数，默认值为 20。传入 0 时返回空列表，Total 仍返回符合查询条件的总数。</p>
      */
     public $Limit;
 
     /**
-     * @var string 取值范围：AddTime，ModTime， 默认AddTime
+     * @var string <p>取值范围：AddTime，ModTime， 默认AddTime</p>
      */
     public $OrderBy;
 
     /**
-     * @var string 取值范围：DESC, ASC 默认DESC
+     * @var string <p>取值范围：DESC, ASC 默认DESC</p>
      */
     public $Order;
 
     /**
-     * @var array 过滤条件
+     * @var array <p>过滤条件</p>
      */
     public $Filters;
 
     /**
-     * @param integer $Offset 偏移量，默认0
-     * @param integer $Limit 容量，默认20
-     * @param string $OrderBy 取值范围：AddTime，ModTime， 默认AddTime
-     * @param string $Order 取值范围：DESC, ASC 默认DESC
-     * @param array $Filters 过滤条件
+     * @param integer $Offset <p>数据偏移量，取值为非负整数，默认值为 0。</p>
+     * @param integer $Limit <p>返回数据长度，取值为非负整数，默认值为 20。传入 0 时返回空列表，Total 仍返回符合查询条件的总数。</p>
+     * @param string $OrderBy <p>取值范围：AddTime，ModTime， 默认AddTime</p>
+     * @param string $Order <p>取值范围：DESC, ASC 默认DESC</p>
+     * @param array $Filters <p>过滤条件</p>
      */
     function __construct()
     {

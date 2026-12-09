@@ -44,6 +44,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setUpdateTime(string $UpdateTime) 设置更新时间 (Unix时间戳,秒级)
  * @method string getUpdater() 获取发布人
  * @method void setUpdater(string $Updater) 设置发布人
+ * @method integer getCompareMode() 获取对比模式(创建时固化)。枚举值: 0:老版配置对比: 读 t_release_config, 调用 DescribeReleasePreviewList, 1:结构化对比: 读结构化快照, 调用 DescribeReleaseShapePreview
+ * @method void setCompareMode(integer $CompareMode) 设置对比模式(创建时固化)。枚举值: 0:老版配置对比: 读 t_release_config, 调用 DescribeReleasePreviewList, 1:结构化对比: 读结构化快照, 调用 DescribeReleaseShapePreview
  */
 class ReleaseRecord extends AbstractModel
 {
@@ -108,6 +110,11 @@ class ReleaseRecord extends AbstractModel
     public $Updater;
 
     /**
+     * @var integer 对比模式(创建时固化)。枚举值: 0:老版配置对比: 读 t_release_config, 调用 DescribeReleasePreviewList, 1:结构化对比: 读结构化快照, 调用 DescribeReleaseShapePreview
+     */
+    public $CompareMode;
+
+    /**
      * @param boolean $CanExport 是否可导出
      * @param boolean $CanRollback 是否可回滚
      * @param string $Description 发布描述
@@ -120,6 +127,7 @@ class ReleaseRecord extends AbstractModel
      * @param integer $SuccessCount 发布成功数
      * @param string $UpdateTime 更新时间 (Unix时间戳,秒级)
      * @param string $Updater 发布人
+     * @param integer $CompareMode 对比模式(创建时固化)。枚举值: 0:老版配置对比: 读 t_release_config, 调用 DescribeReleasePreviewList, 1:结构化对比: 读结构化快照, 调用 DescribeReleaseShapePreview
      */
     function __construct()
     {
@@ -180,6 +188,10 @@ class ReleaseRecord extends AbstractModel
 
         if (array_key_exists("Updater",$param) and $param["Updater"] !== null) {
             $this->Updater = $param["Updater"];
+        }
+
+        if (array_key_exists("CompareMode",$param) and $param["CompareMode"] !== null) {
+            $this->CompareMode = $param["CompareMode"];
         }
     }
 }

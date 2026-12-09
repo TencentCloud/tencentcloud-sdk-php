@@ -46,6 +46,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSetExceedPercentage(boolean $SetExceedPercentage) 设置<p>是否设置超量百分比，仅 Consumer 的 AllowOverage 场景可用；ConsumerGroup 必须为 false。</p>
  * @method integer getExceedPercentage() 获取<p>超量百分比，仅 Consumer 开启 SetExceedPercentage 时设置，范围 1～100；ConsumerGroup 不支持超量百分比。</p>
  * @method void setExceedPercentage(integer $ExceedPercentage) 设置<p>超量百分比，仅 Consumer 开启 SetExceedPercentage 时设置，范围 1～100；ConsumerGroup 不支持超量百分比。</p>
+ * @method boolean getQuotaCarryOverEnabled() 获取<p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+ * @method void setQuotaCarryOverEnabled(boolean $QuotaCarryOverEnabled) 设置<p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+ * @method integer getQuotaCarryOverLimit() 获取<p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+ * @method void setQuotaCarryOverLimit(integer $QuotaCarryOverLimit) 设置<p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
  */
 class ModifyCloudNativeAPIGatewayAIQuotaRequest extends AbstractModel
 {
@@ -115,6 +119,16 @@ class ModifyCloudNativeAPIGatewayAIQuotaRequest extends AbstractModel
     public $ExceedPercentage;
 
     /**
+     * @var boolean <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+     */
+    public $QuotaCarryOverEnabled;
+
+    /**
+     * @var integer <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+     */
+    public $QuotaCarryOverLimit;
+
+    /**
      * @param string $GatewayId <p>网关实例Id</p>
      * @param string $Id <p>配额id</p>
      * @param string $QuotaType <p>配额类型</p><p>枚举值：</p><ul><li>RequestCount： 请求数</li><li>TotalToken： token 数</li><li>Cost： 成本</li></ul>
@@ -128,6 +142,8 @@ class ModifyCloudNativeAPIGatewayAIQuotaRequest extends AbstractModel
      * @param array $SubResources <p>子资源信息</p>
      * @param boolean $SetExceedPercentage <p>是否设置超量百分比，仅 Consumer 的 AllowOverage 场景可用；ConsumerGroup 必须为 false。</p>
      * @param integer $ExceedPercentage <p>超量百分比，仅 Consumer 开启 SetExceedPercentage 时设置，范围 1～100；ConsumerGroup 不支持超量百分比。</p>
+     * @param boolean $QuotaCarryOverEnabled <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+     * @param integer $QuotaCarryOverLimit <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
      */
     function __construct()
     {
@@ -197,6 +213,14 @@ class ModifyCloudNativeAPIGatewayAIQuotaRequest extends AbstractModel
 
         if (array_key_exists("ExceedPercentage",$param) and $param["ExceedPercentage"] !== null) {
             $this->ExceedPercentage = $param["ExceedPercentage"];
+        }
+
+        if (array_key_exists("QuotaCarryOverEnabled",$param) and $param["QuotaCarryOverEnabled"] !== null) {
+            $this->QuotaCarryOverEnabled = $param["QuotaCarryOverEnabled"];
+        }
+
+        if (array_key_exists("QuotaCarryOverLimit",$param) and $param["QuotaCarryOverLimit"] !== null) {
+            $this->QuotaCarryOverLimit = $param["QuotaCarryOverLimit"];
         }
     }
 }

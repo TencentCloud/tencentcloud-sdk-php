@@ -112,8 +112,8 @@ use TencentCloud\Adp\V20260520\Models as Models;
  * @method Models\DescribePromptTemplateCategoryListResponse DescribePromptTemplateCategoryList(Models\DescribePromptTemplateCategoryListRequest $req) 查询提示词模板分类列表
  * @method Models\DescribePromptTemplateLabelListResponse DescribePromptTemplateLabelList(Models\DescribePromptTemplateLabelListRequest $req) 查询提示词模板标签列表
  * @method Models\DescribePromptTemplateSummaryListResponse DescribePromptTemplateSummaryList(Models\DescribePromptTemplateSummaryListRequest $req) 查询提示词模板摘要列表
- * @method Models\DescribeQAResponse DescribeQA(Models\DescribeQARequest $req) 查询 QA 详情
- * @method Models\DescribeQASummaryListResponse DescribeQASummaryList(Models\DescribeQASummaryListRequest $req) 查询 QA 列表
+ * @method Models\DescribeQAResponse DescribeQA(Models\DescribeQARequest $req) 查询问答详情
+ * @method Models\DescribeQASummaryListResponse DescribeQASummaryList(Models\DescribeQASummaryListRequest $req) 查询问答列表
  * @method Models\DescribeReleaseListResponse DescribeReleaseList(Models\DescribeReleaseListRequest $req) 发布记录列表
  * @method Models\DescribeReleaseSummaryResponse DescribeReleaseSummary(Models\DescribeReleaseSummaryRequest $req) 查询发布任务
  * @method Models\DescribeResourceSummaryResponse DescribeResourceSummary(Models\DescribeResourceSummaryRequest $req) 获取用户资源套餐和增值包用量信息

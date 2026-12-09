@@ -28,6 +28,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPageNumber(integer $PageNumber) 设置<p>分页页码，从 0 开始</p>
  * @method integer getPageSize() 获取<p>每页数量，默认 10，最大 100</p>
  * @method void setPageSize(integer $PageSize) 设置<p>每页数量，默认 10，最大 100</p>
+ * @method string getSpaceId() 获取<p>空间ID</p>
+ * @method void setSpaceId(string $SpaceId) 设置<p>空间ID</p>
  */
 class DescribeConflictQASummaryListRequest extends AbstractModel
 {
@@ -52,10 +54,16 @@ class DescribeConflictQASummaryListRequest extends AbstractModel
     public $PageSize;
 
     /**
+     * @var string <p>空间ID</p>
+     */
+    public $SpaceId;
+
+    /**
      * @param string $KbId <p>所属知识库 ID</p>
      * @param array $FilterList <p>通用过滤（支持按 status 筛选 PENDING/RESOLVED）</p>
      * @param integer $PageNumber <p>分页页码，从 0 开始</p>
      * @param integer $PageSize <p>每页数量，默认 10，最大 100</p>
+     * @param string $SpaceId <p>空间ID</p>
      */
     function __construct()
     {
@@ -89,6 +97,10 @@ class DescribeConflictQASummaryListRequest extends AbstractModel
 
         if (array_key_exists("PageSize",$param) and $param["PageSize"] !== null) {
             $this->PageSize = $param["PageSize"];
+        }
+
+        if (array_key_exists("SpaceId",$param) and $param["SpaceId"] !== null) {
+            $this->SpaceId = $param["SpaceId"];
         }
     }
 }

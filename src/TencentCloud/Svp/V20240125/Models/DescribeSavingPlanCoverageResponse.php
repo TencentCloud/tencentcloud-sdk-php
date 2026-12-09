@@ -20,29 +20,29 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeSavingPlanCoverage返回参数结构体
  *
- * @method array getDetailSet() 获取节省计划覆盖率明细数据
- * @method void setDetailSet(array $DetailSet) 设置节省计划覆盖率明细数据
- * @method array getRateSet() 获取节省计划覆盖率聚合数据
- * @method void setRateSet(array $RateSet) 设置节省计划覆盖率聚合数据
- * @method integer getTotalCount() 获取查询命中的节省计划覆盖率明细数据总条数
- * @method void setTotalCount(integer $TotalCount) 设置查询命中的节省计划覆盖率明细数据总条数
+ * @method array getDetailSet() 获取<p>节省计划覆盖率明细数据</p>
+ * @method void setDetailSet(array $DetailSet) 设置<p>节省计划覆盖率明细数据</p>
+ * @method array getRateSet() 获取<p>节省计划覆盖率聚合数据</p>
+ * @method void setRateSet(array $RateSet) 设置<p>节省计划覆盖率聚合数据</p>
+ * @method integer getTotalCount() 获取<p>查询命中的节省计划覆盖率明细数据总条数</p>
+ * @method void setTotalCount(integer $TotalCount) 设置<p>查询命中的节省计划覆盖率明细数据总条数</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeSavingPlanCoverageResponse extends AbstractModel
 {
     /**
-     * @var array 节省计划覆盖率明细数据
+     * @var array <p>节省计划覆盖率明细数据</p>
      */
     public $DetailSet;
 
     /**
-     * @var array 节省计划覆盖率聚合数据
+     * @var array <p>节省计划覆盖率聚合数据</p>
      */
     public $RateSet;
 
     /**
-     * @var integer 查询命中的节省计划覆盖率明细数据总条数
+     * @var integer <p>查询命中的节省计划覆盖率明细数据总条数</p>
      */
     public $TotalCount;
 
@@ -52,9 +52,9 @@ class DescribeSavingPlanCoverageResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param array $DetailSet 节省计划覆盖率明细数据
-     * @param array $RateSet 节省计划覆盖率聚合数据
-     * @param integer $TotalCount 查询命中的节省计划覆盖率明细数据总条数
+     * @param array $DetailSet <p>节省计划覆盖率明细数据</p>
+     * @param array $RateSet <p>节省计划覆盖率聚合数据</p>
+     * @param integer $TotalCount <p>查询命中的节省计划覆盖率明细数据总条数</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

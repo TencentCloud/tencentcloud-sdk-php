@@ -36,6 +36,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setQuotaLimit(integer $QuotaLimit) 设置<p>配额</p>
  * @method boolean getEnabled() 获取<p>启用</p>
  * @method void setEnabled(boolean $Enabled) 设置<p>启用</p>
+ * @method string getScope() 获取<p>Consumer粒度某资源对象的配额范围，支持：全部模型服务（all）、指定模型服务（specified）</p><p>枚举值：</p><ul><li>All： 全部</li><li>Specified： 指定模型服务</li></ul><p>默认值：All</p>
+ * @method void setScope(string $Scope) 设置<p>Consumer粒度某资源对象的配额范围，支持：全部模型服务（all）、指定模型服务（specified）</p><p>枚举值：</p><ul><li>All： 全部</li><li>Specified： 指定模型服务</li></ul><p>默认值：All</p>
+ * @method string getSubResourceType() 获取<p>Consumer粒度配额的资源类型，如“模型服务” </p><p>枚举值：</p><ul><li>ModelService： 模型服务</li></ul><p>默认值：ModelService</p>
+ * @method void setSubResourceType(string $SubResourceType) 设置<p>Consumer粒度配额的资源类型，如“模型服务” </p><p>枚举值：</p><ul><li>ModelService： 模型服务</li></ul><p>默认值：ModelService</p>
+ * @method integer getSubResourceCount() 获取<p>Consumer粒度配额若支持指定子资源配额，则该项为子资源配额个数</p>
+ * @method void setSubResourceCount(integer $SubResourceCount) 设置<p>Consumer粒度配额若支持指定子资源配额，则该项为子资源配额个数</p>
  * @method string getCreateTime() 获取<p>创建时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
  * @method void setCreateTime(string $CreateTime) 设置<p>创建时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
  * @method string getModifyTime() 获取<p>更新时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
@@ -46,15 +52,19 @@ use TencentCloud\Common\AbstractModel;
  * @method void setExceedAction(string $ExceedAction) 设置<p>超限行为：Consumer 支持 Reject（拒绝请求）或 AllowOverage（允许超支）；ConsumerGroup 仅支持 Reject。</p>
  * @method string getCacheHitStat() 获取<p>缓存是否计入限额</p><p>枚举值：</p><ul><li>Full： 全量计入</li><li>Exclude： 不计入网关缓存命中部分</li></ul>
  * @method void setCacheHitStat(string $CacheHitStat) 设置<p>缓存是否计入限额</p><p>枚举值：</p><ul><li>Full： 全量计入</li><li>Exclude： 不计入网关缓存命中部分</li></ul>
+ * @method integer getExceedPercentage() 获取<p>Consumer 的超量百分比；ConsumerGroup 固定为 0。</p>
+ * @method void setExceedPercentage(integer $ExceedPercentage) 设置<p>Consumer 的超量百分比；ConsumerGroup 固定为 0。</p>
+ * @method boolean getSetExceedPercentage() 获取<p>是否设置超量百分比，仅 Consumer 的 AllowOverage 场景可用；ConsumerGroup 必须为 false。</p>
+ * @method void setSetExceedPercentage(boolean $SetExceedPercentage) 设置<p>是否设置超量百分比，仅 Consumer 的 AllowOverage 场景可用；ConsumerGroup 必须为 false。</p>
  * @method string getConsumerGroupPath() 获取<p>消费者组完整层级路径。仅 ResourceType=ConsumerGroup 返回，未知时为空字符串；Consumer 行省略。</p>
  * @method void setConsumerGroupPath(string $ConsumerGroupPath) 设置<p>消费者组完整层级路径。仅 ResourceType=ConsumerGroup 返回，未知时为空字符串；Consumer 行省略。</p>
  * @method boolean getConsumerGroupActive() 获取<p>消费者组是否有效。仅 ResourceType=ConsumerGroup 返回；组不存在或非 active 时为 false。与配额规则 Enabled 区分，字段省略与 false 含义不同。</p>
  * @method void setConsumerGroupActive(boolean $ConsumerGroupActive) 设置<p>消费者组是否有效。仅 ResourceType=ConsumerGroup 返回；组不存在或非 active 时为 false。与配额规则 Enabled 区分，字段省略与 false 含义不同。</p>
  * @method integer getUsed() 获取<p>兼容用量字段。Cost 为向下取整的整数元；TotalToken 单位为 token；RequestCount 单位为次。精确显示优先使用 UsedExact。</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
  * @method void setUsed(integer $Used) 设置<p>兼容用量字段。Cost 为向下取整的整数元；TotalToken 单位为 token；RequestCount 单位为次。精确显示优先使用 UsedExact。</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
- * @method float getUsedExact() 获取<p>精确使用量。Cost 单位为元，保留 1e-7 元精度；TotalToken 单位为 token；RequestCount 单位为次。旧版插件不提供精确值时省略，调用方可回退使用 Used；该值已换算为业务单位，前端无需再次换算。</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
+ * @method float getUsedExact() 获取<p>精确使用量。Cost 单位为元，保留 1e-7 元精度；TotalToken 单位为 token；RequestCount 单位为次。旧版插件不提供精确值时省略，调用方可回退使用 Used；该值已换算为业务单位，不要再除以 ValueScale。</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setUsedExact(float $UsedExact) 设置<p>精确使用量。Cost 单位为元，保留 1e-7 元精度；TotalToken 单位为 token；RequestCount 单位为次。旧版插件不提供精确值时省略，调用方可回退使用 Used；该值已换算为业务单位，前端无需再次换算。</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
+ * @method void setUsedExact(float $UsedExact) 设置<p>精确使用量。Cost 单位为元，保留 1e-7 元精度；TotalToken 单位为 token；RequestCount 单位为次。旧版插件不提供精确值时省略，调用方可回退使用 Used；该值已换算为业务单位，不要再除以 ValueScale。</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
 注意：此字段可能返回 null，表示取不到有效值。
  * @method float getUsageRate() 获取<p>使用率</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
  * @method void setUsageRate(float $UsageRate) 设置<p>使用率</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
@@ -66,6 +76,14 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRelationType(string $RelationType) 设置<p>规则所属资源与当前组的关系：Self、Ancestor、Descendant、DirectConsumer。</p>
  * @method integer getDepth() 获取<p>确定性组织路径中的目录层级，不是相对当前组的距离。直属消费者取当前组层级。</p>
  * @method void setDepth(integer $Depth) 设置<p>确定性组织路径中的目录层级，不是相对当前组的距离。直属消费者取当前组层级。</p>
+ * @method boolean getQuotaCarryOverEnabled() 获取<p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+ * @method void setQuotaCarryOverEnabled(boolean $QuotaCarryOverEnabled) 设置<p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+ * @method integer getQuotaCarryOverLimit() 获取<p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+ * @method void setQuotaCarryOverLimit(integer $QuotaCarryOverLimit) 设置<p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+ * @method integer getQuotaCarryInAmount() 获取<p>本期结转转入额度，未开启/本期无转入/维度不支持结转时为 0</p>
+ * @method void setQuotaCarryInAmount(integer $QuotaCarryInAmount) 设置<p>本期结转转入额度，未开启/本期无转入/维度不支持结转时为 0</p>
+ * @method integer getEffectiveLimit() 获取<p>本期有效额度，= QuotaLimit + QuotaCarryInAmount（AllowOverage 场景叠加超支百分比）。未开启结转时 EffectiveLimit 退化为现状逻辑下的有效硬上限，不受影响</p>
+ * @method void setEffectiveLimit(integer $EffectiveLimit) 设置<p>本期有效额度，= QuotaLimit + QuotaCarryInAmount（AllowOverage 场景叠加超支百分比）。未开启结转时 EffectiveLimit 退化为现状逻辑下的有效硬上限，不受影响</p>
  */
 class AIGWQuotaRelationListItem extends AbstractModel
 {
@@ -110,6 +128,21 @@ class AIGWQuotaRelationListItem extends AbstractModel
     public $Enabled;
 
     /**
+     * @var string <p>Consumer粒度某资源对象的配额范围，支持：全部模型服务（all）、指定模型服务（specified）</p><p>枚举值：</p><ul><li>All： 全部</li><li>Specified： 指定模型服务</li></ul><p>默认值：All</p>
+     */
+    public $Scope;
+
+    /**
+     * @var string <p>Consumer粒度配额的资源类型，如“模型服务” </p><p>枚举值：</p><ul><li>ModelService： 模型服务</li></ul><p>默认值：ModelService</p>
+     */
+    public $SubResourceType;
+
+    /**
+     * @var integer <p>Consumer粒度配额若支持指定子资源配额，则该项为子资源配额个数</p>
+     */
+    public $SubResourceCount;
+
+    /**
      * @var string <p>创建时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
      */
     public $CreateTime;
@@ -135,6 +168,16 @@ class AIGWQuotaRelationListItem extends AbstractModel
     public $CacheHitStat;
 
     /**
+     * @var integer <p>Consumer 的超量百分比；ConsumerGroup 固定为 0。</p>
+     */
+    public $ExceedPercentage;
+
+    /**
+     * @var boolean <p>是否设置超量百分比，仅 Consumer 的 AllowOverage 场景可用；ConsumerGroup 必须为 false。</p>
+     */
+    public $SetExceedPercentage;
+
+    /**
      * @var string <p>消费者组完整层级路径。仅 ResourceType=ConsumerGroup 返回，未知时为空字符串；Consumer 行省略。</p>
      */
     public $ConsumerGroupPath;
@@ -150,7 +193,7 @@ class AIGWQuotaRelationListItem extends AbstractModel
     public $Used;
 
     /**
-     * @var float <p>精确使用量。Cost 单位为元，保留 1e-7 元精度；TotalToken 单位为 token；RequestCount 单位为次。旧版插件不提供精确值时省略，调用方可回退使用 Used；该值已换算为业务单位，前端无需再次换算。</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
+     * @var float <p>精确使用量。Cost 单位为元，保留 1e-7 元精度；TotalToken 单位为 token；RequestCount 单位为次。旧版插件不提供精确值时省略，调用方可回退使用 Used；该值已换算为业务单位，不要再除以 ValueScale。</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $UsedExact;
@@ -181,6 +224,26 @@ class AIGWQuotaRelationListItem extends AbstractModel
     public $Depth;
 
     /**
+     * @var boolean <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+     */
+    public $QuotaCarryOverEnabled;
+
+    /**
+     * @var integer <p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+     */
+    public $QuotaCarryOverLimit;
+
+    /**
+     * @var integer <p>本期结转转入额度，未开启/本期无转入/维度不支持结转时为 0</p>
+     */
+    public $QuotaCarryInAmount;
+
+    /**
+     * @var integer <p>本期有效额度，= QuotaLimit + QuotaCarryInAmount（AllowOverage 场景叠加超支百分比）。未开启结转时 EffectiveLimit 退化为现状逻辑下的有效硬上限，不受影响</p>
+     */
+    public $EffectiveLimit;
+
+    /**
      * @param string $Id <p>Id</p>
      * @param string $ResourceType <p>资源类型：Consumer（消费者）或 ConsumerGroup（消费者组 / 组织节点）。</p>
      * @param string $ResourceId <p>资源 ID。Consumer 传消费者 ID；ConsumerGroup 传组织视图中的消费者组 UUID，与 ConsumerGroupId 相同，不使用旧 cg-* ID、组织外部 ID或 Kong 内部消费者组 UUID。</p>
@@ -189,21 +252,30 @@ class AIGWQuotaRelationListItem extends AbstractModel
      * @param string $PeriodUnit <p>配额周期：Day（日）、Week（周）、Month（月）、Year（年）、Unlimit（不按周期重置，不表示额度无限）。</p>
      * @param integer $QuotaLimit <p>配额</p>
      * @param boolean $Enabled <p>启用</p>
+     * @param string $Scope <p>Consumer粒度某资源对象的配额范围，支持：全部模型服务（all）、指定模型服务（specified）</p><p>枚举值：</p><ul><li>All： 全部</li><li>Specified： 指定模型服务</li></ul><p>默认值：All</p>
+     * @param string $SubResourceType <p>Consumer粒度配额的资源类型，如“模型服务” </p><p>枚举值：</p><ul><li>ModelService： 模型服务</li></ul><p>默认值：ModelService</p>
+     * @param integer $SubResourceCount <p>Consumer粒度配额若支持指定子资源配额，则该项为子资源配额个数</p>
      * @param string $CreateTime <p>创建时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
      * @param string $ModifyTime <p>更新时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
      * @param string $Source <p>规则来源：Manual（手动）、Default（消费者默认规则）、DefaultPolicy（默认策略模板）。ConsumerGroup 本期仅支持 Manual。</p>
      * @param string $ExceedAction <p>超限行为：Consumer 支持 Reject（拒绝请求）或 AllowOverage（允许超支）；ConsumerGroup 仅支持 Reject。</p>
      * @param string $CacheHitStat <p>缓存是否计入限额</p><p>枚举值：</p><ul><li>Full： 全量计入</li><li>Exclude： 不计入网关缓存命中部分</li></ul>
+     * @param integer $ExceedPercentage <p>Consumer 的超量百分比；ConsumerGroup 固定为 0。</p>
+     * @param boolean $SetExceedPercentage <p>是否设置超量百分比，仅 Consumer 的 AllowOverage 场景可用；ConsumerGroup 必须为 false。</p>
      * @param string $ConsumerGroupPath <p>消费者组完整层级路径。仅 ResourceType=ConsumerGroup 返回，未知时为空字符串；Consumer 行省略。</p>
      * @param boolean $ConsumerGroupActive <p>消费者组是否有效。仅 ResourceType=ConsumerGroup 返回；组不存在或非 active 时为 false。与配额规则 Enabled 区分，字段省略与 false 含义不同。</p>
      * @param integer $Used <p>兼容用量字段。Cost 为向下取整的整数元；TotalToken 单位为 token；RequestCount 单位为次。精确显示优先使用 UsedExact。</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
-     * @param float $UsedExact <p>精确使用量。Cost 单位为元，保留 1e-7 元精度；TotalToken 单位为 token；RequestCount 单位为次。旧版插件不提供精确值时省略，调用方可回退使用 Used；该值已换算为业务单位，前端无需再次换算。</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
+     * @param float $UsedExact <p>精确使用量。Cost 单位为元，保留 1e-7 元精度；TotalToken 单位为 token；RequestCount 单位为次。旧版插件不提供精确值时省略，调用方可回退使用 Used；该值已换算为业务单位，不要再除以 ValueScale。</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
 注意：此字段可能返回 null，表示取不到有效值。
      * @param float $UsageRate <p>使用率</p> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
      * @param string $AlarmLevel <p>预警级别</p><p>枚举值：</p><ul><li>Normal： 正常</li><li>Warning： 预警</li><li>NearLimit： 临近超限</li><li>Exceeded： 超限</li></ul> 仅支持用量查询的实际规则返回；旧 Consumer 网关和 DefaultPolicy 模板可省略。
      * @param integer $SecretKeyCount <p>关联消费者密钥数量。ConsumerGroup 规则固定为 0。</p>
      * @param string $RelationType <p>规则所属资源与当前组的关系：Self、Ancestor、Descendant、DirectConsumer。</p>
      * @param integer $Depth <p>确定性组织路径中的目录层级，不是相对当前组的距离。直属消费者取当前组层级。</p>
+     * @param boolean $QuotaCarryOverEnabled <p>月度结转开关，默认 false。仅 PeriodUnit=Month 且 ResourceType=Consumer 且 SubResourceType=ModelService 且 Scope=All 时允许传 true。</p>
+     * @param integer $QuotaCarryOverLimit <p>月末结转额度上限，QuotaCarryOverEnabled=true 时必填，需 &gt;0 且 ≤ QuotaLimit；QuotaCarryOverEnabled=false 时忽略该字段</p>
+     * @param integer $QuotaCarryInAmount <p>本期结转转入额度，未开启/本期无转入/维度不支持结转时为 0</p>
+     * @param integer $EffectiveLimit <p>本期有效额度，= QuotaLimit + QuotaCarryInAmount（AllowOverage 场景叠加超支百分比）。未开启结转时 EffectiveLimit 退化为现状逻辑下的有效硬上限，不受影响</p>
      */
     function __construct()
     {
@@ -250,6 +322,18 @@ class AIGWQuotaRelationListItem extends AbstractModel
             $this->Enabled = $param["Enabled"];
         }
 
+        if (array_key_exists("Scope",$param) and $param["Scope"] !== null) {
+            $this->Scope = $param["Scope"];
+        }
+
+        if (array_key_exists("SubResourceType",$param) and $param["SubResourceType"] !== null) {
+            $this->SubResourceType = $param["SubResourceType"];
+        }
+
+        if (array_key_exists("SubResourceCount",$param) and $param["SubResourceCount"] !== null) {
+            $this->SubResourceCount = $param["SubResourceCount"];
+        }
+
         if (array_key_exists("CreateTime",$param) and $param["CreateTime"] !== null) {
             $this->CreateTime = $param["CreateTime"];
         }
@@ -268,6 +352,14 @@ class AIGWQuotaRelationListItem extends AbstractModel
 
         if (array_key_exists("CacheHitStat",$param) and $param["CacheHitStat"] !== null) {
             $this->CacheHitStat = $param["CacheHitStat"];
+        }
+
+        if (array_key_exists("ExceedPercentage",$param) and $param["ExceedPercentage"] !== null) {
+            $this->ExceedPercentage = $param["ExceedPercentage"];
+        }
+
+        if (array_key_exists("SetExceedPercentage",$param) and $param["SetExceedPercentage"] !== null) {
+            $this->SetExceedPercentage = $param["SetExceedPercentage"];
         }
 
         if (array_key_exists("ConsumerGroupPath",$param) and $param["ConsumerGroupPath"] !== null) {
@@ -304,6 +396,22 @@ class AIGWQuotaRelationListItem extends AbstractModel
 
         if (array_key_exists("Depth",$param) and $param["Depth"] !== null) {
             $this->Depth = $param["Depth"];
+        }
+
+        if (array_key_exists("QuotaCarryOverEnabled",$param) and $param["QuotaCarryOverEnabled"] !== null) {
+            $this->QuotaCarryOverEnabled = $param["QuotaCarryOverEnabled"];
+        }
+
+        if (array_key_exists("QuotaCarryOverLimit",$param) and $param["QuotaCarryOverLimit"] !== null) {
+            $this->QuotaCarryOverLimit = $param["QuotaCarryOverLimit"];
+        }
+
+        if (array_key_exists("QuotaCarryInAmount",$param) and $param["QuotaCarryInAmount"] !== null) {
+            $this->QuotaCarryInAmount = $param["QuotaCarryInAmount"];
+        }
+
+        if (array_key_exists("EffectiveLimit",$param) and $param["EffectiveLimit"] !== null) {
+            $this->EffectiveLimit = $param["EffectiveLimit"];
         }
     }
 }

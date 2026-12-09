@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDomain(string $Domain) 设置需要修改的域名
  * @method array getAreas() 获取需要新增的封禁地域
  * @method void setAreas(array $Areas) 设置需要新增的封禁地域
- * @method string getEdition() 获取waf版本信息，spart-waf或者clb-waf，其他无效，请一定填写
- * @method void setEdition(string $Edition) 设置waf版本信息，spart-waf或者clb-waf，其他无效，请一定填写
+ * @method string getEdition() 获取waf版本信息，sparta-waf或者clb-waf，其他无效，请一定填写
+ * @method void setEdition(string $Edition) 设置waf版本信息，sparta-waf或者clb-waf，其他无效，请一定填写
  * @method string getJobType() 获取规则执行的方式，TimedJob为定时执行，CronJob为周期执行
  * @method void setJobType(string $JobType) 设置规则执行的方式，TimedJob为定时执行，CronJob为周期执行
  * @method JobDateTime getJobDateTime() 获取定时任务配置
@@ -44,7 +44,7 @@ class AddAreaBanAreasRequest extends AbstractModel
     public $Areas;
 
     /**
-     * @var string waf版本信息，spart-waf或者clb-waf，其他无效，请一定填写
+     * @var string waf版本信息，sparta-waf或者clb-waf，其他无效，请一定填写
      */
     public $Edition;
 
@@ -61,7 +61,7 @@ class AddAreaBanAreasRequest extends AbstractModel
     /**
      * @param string $Domain 需要修改的域名
      * @param array $Areas 需要新增的封禁地域
-     * @param string $Edition waf版本信息，spart-waf或者clb-waf，其他无效，请一定填写
+     * @param string $Edition waf版本信息，sparta-waf或者clb-waf，其他无效，请一定填写
      * @param string $JobType 规则执行的方式，TimedJob为定时执行，CronJob为周期执行
      * @param JobDateTime $JobDateTime 定时任务配置
      */

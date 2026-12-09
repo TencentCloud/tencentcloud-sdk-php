@@ -62,6 +62,18 @@ use TencentCloud\Common\AbstractModel;
  * @method void setConsumeModel(string $ConsumeModel) 设置<p>消费模式，枚举值如下：</p><ul><li>CLUSTERING：集群/广播消费</li><li>LITE：LiteTopic 消费</li></ul>
  * @method string getDeadLetterTargetTopic() 获取<p>自定义的死信Topic名称</p>
  * @method void setDeadLetterTargetTopic(string $DeadLetterTargetTopic) 设置<p>自定义的死信Topic名称</p>
+ * @method integer getUpdateTime() 获取<p>资源更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setUpdateTime(integer $UpdateTime) 设置<p>资源更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getLiteSubModel() 获取<p>Lite 订阅模式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setLiteSubModel(string $LiteSubModel) 设置<p>Lite 订阅模式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method boolean getLiteSubWildcard() 获取<p>Lite 是否通配订阅</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setLiteSubWildcard(boolean $LiteSubWildcard) 设置<p>Lite 是否通配订阅</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class ConsumeGroupItem extends AbstractModel
 {
@@ -151,6 +163,24 @@ class ConsumeGroupItem extends AbstractModel
     public $DeadLetterTargetTopic;
 
     /**
+     * @var integer <p>资源更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $UpdateTime;
+
+    /**
+     * @var string <p>Lite 订阅模式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $LiteSubModel;
+
+    /**
+     * @var boolean <p>Lite 是否通配订阅</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $LiteSubWildcard;
+
+    /**
      * @param string $InstanceId <p>实例ID</p>
      * @param string $ConsumerGroup <p>消费组名称</p>
      * @param boolean $ConsumeEnable <p>是否开启消费</p>
@@ -172,6 +202,12 @@ class ConsumeGroupItem extends AbstractModel
      * @param RetryPolicy $RetryPolicy <p>重试策略</p>
      * @param string $ConsumeModel <p>消费模式，枚举值如下：</p><ul><li>CLUSTERING：集群/广播消费</li><li>LITE：LiteTopic 消费</li></ul>
      * @param string $DeadLetterTargetTopic <p>自定义的死信Topic名称</p>
+     * @param integer $UpdateTime <p>资源更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $LiteSubModel <p>Lite 订阅模式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param boolean $LiteSubWildcard <p>Lite 是否通配订阅</p>
+注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
     {
@@ -254,6 +290,18 @@ class ConsumeGroupItem extends AbstractModel
 
         if (array_key_exists("DeadLetterTargetTopic",$param) and $param["DeadLetterTargetTopic"] !== null) {
             $this->DeadLetterTargetTopic = $param["DeadLetterTargetTopic"];
+        }
+
+        if (array_key_exists("UpdateTime",$param) and $param["UpdateTime"] !== null) {
+            $this->UpdateTime = $param["UpdateTime"];
+        }
+
+        if (array_key_exists("LiteSubModel",$param) and $param["LiteSubModel"] !== null) {
+            $this->LiteSubModel = $param["LiteSubModel"];
+        }
+
+        if (array_key_exists("LiteSubWildcard",$param) and $param["LiteSubWildcard"] !== null) {
+            $this->LiteSubWildcard = $param["LiteSubWildcard"];
         }
     }
 }

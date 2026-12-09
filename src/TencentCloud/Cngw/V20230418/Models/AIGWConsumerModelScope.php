@@ -24,6 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setScopeType(string $ScopeType) 设置<p>消费者模型生效范围类型</p><p>枚举值：</p><ul><li>INHERIT： 继承所在消费者组的生效模型范围</li><li>ALLOWLIST： 自定义白名单，必须 ⊆ 所在组针对该资源的生效模型集合</li></ul>
  * @method array getAllowList() 获取<p>模型授权白名单列表</p>
  * @method void setAllowList(array $AllowList) 设置<p>模型授权白名单列表</p>
+ * @method array getAllowedModels() 获取<p>模型和供应商明细</p>
+ * @method void setAllowedModels(array $AllowedModels) 设置<p>模型和供应商明细</p>
  */
 class AIGWConsumerModelScope extends AbstractModel
 {
@@ -38,8 +40,14 @@ class AIGWConsumerModelScope extends AbstractModel
     public $AllowList;
 
     /**
+     * @var array <p>模型和供应商明细</p>
+     */
+    public $AllowedModels;
+
+    /**
      * @param string $ScopeType <p>消费者模型生效范围类型</p><p>枚举值：</p><ul><li>INHERIT： 继承所在消费者组的生效模型范围</li><li>ALLOWLIST： 自定义白名单，必须 ⊆ 所在组针对该资源的生效模型集合</li></ul>
      * @param array $AllowList <p>模型授权白名单列表</p>
+     * @param array $AllowedModels <p>模型和供应商明细</p>
      */
     function __construct()
     {
@@ -60,6 +68,15 @@ class AIGWConsumerModelScope extends AbstractModel
 
         if (array_key_exists("AllowList",$param) and $param["AllowList"] !== null) {
             $this->AllowList = $param["AllowList"];
+        }
+
+        if (array_key_exists("AllowedModels",$param) and $param["AllowedModels"] !== null) {
+            $this->AllowedModels = [];
+            foreach ($param["AllowedModels"] as $key => $value){
+                $obj = new AIGWAllowedModel();
+                $obj->deserialize($value);
+                array_push($this->AllowedModels, $obj);
+            }
         }
     }
 }

@@ -36,6 +36,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCreateTime(string $CreateTime) 设置<p>创建时间</p>
  * @method string getUpdateTime() 获取<p>更新时间</p>
  * @method void setUpdateTime(string $UpdateTime) 设置<p>更新时间</p>
+ * @method string getProbeVersion() 获取<p>连接探测版本号</p>
+ * @method void setProbeVersion(string $ProbeVersion) 设置<p>连接探测版本号</p>
  */
 class CNAPIGwAIServiceSource extends AbstractModel
 {
@@ -80,6 +82,11 @@ class CNAPIGwAIServiceSource extends AbstractModel
     public $UpdateTime;
 
     /**
+     * @var string <p>连接探测版本号</p>
+     */
+    public $ProbeVersion;
+
+    /**
      * @param string $SourceName <p>服务来源</p>
      * @param string $SourceId <p>服务ID</p>
      * @param string $SourceType <p>来源类型</p>
@@ -88,6 +95,7 @@ class CNAPIGwAIServiceSource extends AbstractModel
      * @param string $Description <p>描述</p>
      * @param string $CreateTime <p>创建时间</p>
      * @param string $UpdateTime <p>更新时间</p>
+     * @param string $ProbeVersion <p>连接探测版本号</p>
      */
     function __construct()
     {
@@ -133,6 +141,10 @@ class CNAPIGwAIServiceSource extends AbstractModel
 
         if (array_key_exists("UpdateTime",$param) and $param["UpdateTime"] !== null) {
             $this->UpdateTime = $param["UpdateTime"];
+        }
+
+        if (array_key_exists("ProbeVersion",$param) and $param["ProbeVersion"] !== null) {
+            $this->ProbeVersion = $param["ProbeVersion"];
         }
     }
 }

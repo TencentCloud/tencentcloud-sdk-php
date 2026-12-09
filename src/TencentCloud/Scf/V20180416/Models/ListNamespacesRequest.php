@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ListNamespaces请求参数结构体
  *
- * @method integer getLimit() 获取返回数据长度，默认值为 20
- * @method void setLimit(integer $Limit) 设置返回数据长度，默认值为 20
+ * @method integer getLimit() 获取<p>返回数据长度，取值为非负整数，默认值为 20。传入 0 时返回空列表，TotalCount 仍返回符合条件的命名空间总数。</p>
+ * @method void setLimit(integer $Limit) 设置<p>返回数据长度，取值为非负整数，默认值为 20。传入 0 时返回空列表，TotalCount 仍返回符合条件的命名空间总数。</p>
  * @method integer getOffset() 获取数据的偏移量，默认值为 0
  * @method void setOffset(integer $Offset) 设置数据的偏移量，默认值为 0
  * @method string getOrderby() 获取根据哪个字段进行返回结果排序,支持以下字段：Name,Updatetime
@@ -34,7 +34,7 @@ use TencentCloud\Common\AbstractModel;
 class ListNamespacesRequest extends AbstractModel
 {
     /**
-     * @var integer 返回数据长度，默认值为 20
+     * @var integer <p>返回数据长度，取值为非负整数，默认值为 20。传入 0 时返回空列表，TotalCount 仍返回符合条件的命名空间总数。</p>
      */
     public $Limit;
 
@@ -59,7 +59,7 @@ class ListNamespacesRequest extends AbstractModel
     public $SearchKey;
 
     /**
-     * @param integer $Limit 返回数据长度，默认值为 20
+     * @param integer $Limit <p>返回数据长度，取值为非负整数，默认值为 20。传入 0 时返回空列表，TotalCount 仍返回符合条件的命名空间总数。</p>
      * @param integer $Offset 数据的偏移量，默认值为 0
      * @param string $Orderby 根据哪个字段进行返回结果排序,支持以下字段：Name,Updatetime
      * @param string $Order 以升序还是降序的方式返回结果，可选值 ASC 和 DESC

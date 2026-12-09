@@ -22,6 +22,10 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getImageId() 获取<p>自定义waa镜像ID</p>
  * @method void setImageId(string $ImageId) 设置<p>自定义waa镜像ID</p>
+ * @method Resolution getResolution() 获取<p>WAA 沙箱的桌面分辨率配置，单位为像素。</p>
+ * @method void setResolution(Resolution $Resolution) 设置<p>WAA 沙箱的桌面分辨率配置，单位为像素。</p>
+ * @method InitScript getInitScript() 获取<p>WAA 沙箱实例的一次性初始化脚本，在实例交付前执行。</p>
+ * @method void setInitScript(InitScript $InitScript) 设置<p>WAA 沙箱实例的一次性初始化脚本，在实例交付前执行。</p>
  */
 class WAAConfiguration extends AbstractModel
 {
@@ -31,7 +35,19 @@ class WAAConfiguration extends AbstractModel
     public $ImageId;
 
     /**
+     * @var Resolution <p>WAA 沙箱的桌面分辨率配置，单位为像素。</p>
+     */
+    public $Resolution;
+
+    /**
+     * @var InitScript <p>WAA 沙箱实例的一次性初始化脚本，在实例交付前执行。</p>
+     */
+    public $InitScript;
+
+    /**
      * @param string $ImageId <p>自定义waa镜像ID</p>
+     * @param Resolution $Resolution <p>WAA 沙箱的桌面分辨率配置，单位为像素。</p>
+     * @param InitScript $InitScript <p>WAA 沙箱实例的一次性初始化脚本，在实例交付前执行。</p>
      */
     function __construct()
     {
@@ -48,6 +64,16 @@ class WAAConfiguration extends AbstractModel
         }
         if (array_key_exists("ImageId",$param) and $param["ImageId"] !== null) {
             $this->ImageId = $param["ImageId"];
+        }
+
+        if (array_key_exists("Resolution",$param) and $param["Resolution"] !== null) {
+            $this->Resolution = new Resolution();
+            $this->Resolution->deserialize($param["Resolution"]);
+        }
+
+        if (array_key_exists("InitScript",$param) and $param["InitScript"] !== null) {
+            $this->InitScript = new InitScript();
+            $this->InitScript->deserialize($param["InitScript"]);
         }
     }
 }

@@ -28,6 +28,8 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setDescription(string $Description) 设置<p>密钥描述。长度 ≤ 200，可为空。</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method APIKeyValidity getValidity() 获取<p>消费者私有 API Key 有效期配置，仅网关版本 &gt;= 3.9.9 支持。省略时默认 90 天、Asia/Shanghai（可受服务端策略限制）；旧版本省略仍为永久，显式传入则拒绝。不可为 null；不接受客户端过期时间戳。</p>
+ * @method void setValidity(APIKeyValidity $Validity) 设置<p>消费者私有 API Key 有效期配置，仅网关版本 &gt;= 3.9.9 支持。省略时默认 90 天、Asia/Shanghai（可受服务端策略限制）；旧版本省略仍为永久，显式传入则拒绝。不可为 null；不接受客户端过期时间戳。</p>
  */
 class AutoSecretKey extends AbstractModel
 {
@@ -44,10 +46,16 @@ class AutoSecretKey extends AbstractModel
     public $Description;
 
     /**
+     * @var APIKeyValidity <p>消费者私有 API Key 有效期配置，仅网关版本 &gt;= 3.9.9 支持。省略时默认 90 天、Asia/Shanghai（可受服务端策略限制）；旧版本省略仍为永久，显式传入则拒绝。不可为 null；不接受客户端过期时间戳。</p>
+     */
+    public $Validity;
+
+    /**
      * @param string $Name <p>密钥名称，2-60 字符。</p><p>字符集与「密钥管理-新建密钥」一致（中英文、数字、下划线、短横线），禁止 -share 后缀，同网关内不可重名。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $Description <p>密钥描述。长度 ≤ 200，可为空。</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param APIKeyValidity $Validity <p>消费者私有 API Key 有效期配置，仅网关版本 &gt;= 3.9.9 支持。省略时默认 90 天、Asia/Shanghai（可受服务端策略限制）；旧版本省略仍为永久，显式传入则拒绝。不可为 null；不接受客户端过期时间戳。</p>
      */
     function __construct()
     {
@@ -68,6 +76,11 @@ class AutoSecretKey extends AbstractModel
 
         if (array_key_exists("Description",$param) and $param["Description"] !== null) {
             $this->Description = $param["Description"];
+        }
+
+        if (array_key_exists("Validity",$param) and $param["Validity"] !== null) {
+            $this->Validity = new APIKeyValidity();
+            $this->Validity->deserialize($param["Validity"]);
         }
     }
 }

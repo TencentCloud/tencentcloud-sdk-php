@@ -20,19 +20,19 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 自定义安全护栏处理行为配置
  *
- * @method string getDirection() 获取<p>必填，仅允许 input（仅输入）或 both（输入加输出），与控制台一致；不允许 output、空值或省略。送审包方向使用 request/response。</p>
- * @method void setDirection(string $Direction) 设置<p>必填，仅允许 input（仅输入）或 both（输入加输出），与控制台一致；不允许 output、空值或省略。送审包方向使用 request/response。</p>
+ * @method string getDirection() 获取<p>检测方向支持 input、output 和 both。</p>
+ * @method void setDirection(string $Direction) 设置<p>检测方向支持 input、output 和 both。</p>
  * @method string getHandleAction() 获取<p>必填，observe 只观察记录，block 执行命中阻断或符合条件的输出替换。不再自动补默认值。审核异常另由 FailureMode 处理。</p>
  * @method void setHandleAction(string $HandleAction) 设置<p>必填，observe 只观察记录，block 执行命中阻断或符合条件的输出替换。不再自动补默认值。审核异常另由 FailureMode 处理。</p>
  * @method integer getTimeoutMs() 获取<p>必填整数，50～5000 毫秒，0 无效且不再代表默认值。控制台初始显示 500，但 API 调用方仍须传入。这是每次审核 HTTP 调用的超时，不是整个模型生成或 SSE 连接时长。</p>
  * @method void setTimeoutMs(integer $TimeoutMs) 设置<p>必填整数，50～5000 毫秒，0 无效且不再代表默认值。控制台初始显示 500，但 API 调用方仍须传入。这是每次审核 HTTP 调用的超时，不是整个模型生成或 SSE 连接时长。</p>
- * @method string getFailureMode() 获取<p>必填，open 为异常时尝试放行（存在未审核内容放行风险），closed 为异常时拦截；不得省略或为空。不改变正常命中结论，open 不能绕过所有 Relay 安全或生命周期错误。</p>
- * @method void setFailureMode(string $FailureMode) 设置<p>必填，open 为异常时尝试放行（存在未审核内容放行风险），closed 为异常时拦截；不得省略或为空。不改变正常命中结论，open 不能绕过所有 Relay 安全或生命周期错误。</p>
+ * @method string getFailureMode() 获取<p>审核服务和审核中转出错时均按本策略处理，open 放行，closed 拦截。</p>
+ * @method void setFailureMode(string $FailureMode) 设置<p>审核服务和审核中转出错时均按本策略处理，open 放行，closed 拦截。</p>
  */
 class CustomGuardrailBehaviorConfigInput extends AbstractModel
 {
     /**
-     * @var string <p>必填，仅允许 input（仅输入）或 both（输入加输出），与控制台一致；不允许 output、空值或省略。送审包方向使用 request/response。</p>
+     * @var string <p>检测方向支持 input、output 和 both。</p>
      */
     public $Direction;
 
@@ -47,15 +47,15 @@ class CustomGuardrailBehaviorConfigInput extends AbstractModel
     public $TimeoutMs;
 
     /**
-     * @var string <p>必填，open 为异常时尝试放行（存在未审核内容放行风险），closed 为异常时拦截；不得省略或为空。不改变正常命中结论，open 不能绕过所有 Relay 安全或生命周期错误。</p>
+     * @var string <p>审核服务和审核中转出错时均按本策略处理，open 放行，closed 拦截。</p>
      */
     public $FailureMode;
 
     /**
-     * @param string $Direction <p>必填，仅允许 input（仅输入）或 both（输入加输出），与控制台一致；不允许 output、空值或省略。送审包方向使用 request/response。</p>
+     * @param string $Direction <p>检测方向支持 input、output 和 both。</p>
      * @param string $HandleAction <p>必填，observe 只观察记录，block 执行命中阻断或符合条件的输出替换。不再自动补默认值。审核异常另由 FailureMode 处理。</p>
      * @param integer $TimeoutMs <p>必填整数，50～5000 毫秒，0 无效且不再代表默认值。控制台初始显示 500，但 API 调用方仍须传入。这是每次审核 HTTP 调用的超时，不是整个模型生成或 SSE 连接时长。</p>
-     * @param string $FailureMode <p>必填，open 为异常时尝试放行（存在未审核内容放行风险），closed 为异常时拦截；不得省略或为空。不改变正常命中结论，open 不能绕过所有 Relay 安全或生命周期错误。</p>
+     * @param string $FailureMode <p>审核服务和审核中转出错时均按本策略处理，open 放行，closed 拦截。</p>
      */
     function __construct()
     {

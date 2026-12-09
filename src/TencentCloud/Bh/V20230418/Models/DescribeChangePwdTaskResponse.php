@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeChangePwdTask返回参数结构体
  *
- * @method array getTasks() 获取任务详情
- * @method void setTasks(array $Tasks) 设置任务详情
- * @method integer getTotalCount() 获取任务总数
- * @method void setTotalCount(integer $TotalCount) 设置任务总数
+ * @method array getTasks() 获取<p>任务详情</p>
+ * @method void setTasks(array $Tasks) 设置<p>任务详情</p>
+ * @method integer getTotalCount() 获取<p>任务总数</p>
+ * @method void setTotalCount(integer $TotalCount) 设置<p>任务总数</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeChangePwdTaskResponse extends AbstractModel
 {
     /**
-     * @var array 任务详情
+     * @var array <p>任务详情</p>
      */
     public $Tasks;
 
     /**
-     * @var integer 任务总数
+     * @var integer <p>任务总数</p>
      */
     public $TotalCount;
 
@@ -45,8 +45,8 @@ class DescribeChangePwdTaskResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param array $Tasks 任务详情
-     * @param integer $TotalCount 任务总数
+     * @param array $Tasks <p>任务详情</p>
+     * @param integer $TotalCount <p>任务总数</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

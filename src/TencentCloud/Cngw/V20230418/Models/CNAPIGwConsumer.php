@@ -56,6 +56,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSyncSourceId(string $SyncSourceId) 设置<p>产生该消费者的同步源 ID；手工消费者可为空。</p>
  * @method string getExternalId() 获取<p>对象在外部目录中的稳定标识；手工消费者可为空。</p>
  * @method void setExternalId(string $ExternalId) 设置<p>对象在外部目录中的稳定标识；手工消费者可为空。</p>
+ * @method AIGWModelScope getModelScope() 获取<p>模型可用范围</p>
+ * @method void setModelScope(AIGWModelScope $ModelScope) 设置<p>模型可用范围</p>
+ * @method array getEffectiveAllowedModels() 获取<p>生效的模型 + 供应商明细</p>
+ * @method void setEffectiveAllowedModels(array $EffectiveAllowedModels) 设置<p>生效的模型 + 供应商明细</p>
+ * @method AIGWConsumerModelScope getConsumerInheritModelScope() 获取<p>从消费者组继承的模型范围</p>
+ * @method void setConsumerInheritModelScope(AIGWConsumerModelScope $ConsumerInheritModelScope) 设置<p>从消费者组继承的模型范围</p>
  */
 class CNAPIGwConsumer extends AbstractModel
 {
@@ -142,6 +148,21 @@ class CNAPIGwConsumer extends AbstractModel
     public $ExternalId;
 
     /**
+     * @var AIGWModelScope <p>模型可用范围</p>
+     */
+    public $ModelScope;
+
+    /**
+     * @var array <p>生效的模型 + 供应商明细</p>
+     */
+    public $EffectiveAllowedModels;
+
+    /**
+     * @var AIGWConsumerModelScope <p>从消费者组继承的模型范围</p>
+     */
+    public $ConsumerInheritModelScope;
+
+    /**
      * @param string $ConsumerId <p>消费者 ID。</p>
      * @param string $Name <p>名字</p>
      * @param string $CreateTime <p>创建时间</p>
@@ -160,6 +181,9 @@ class CNAPIGwConsumer extends AbstractModel
      * @param string $Origin <p>消费者来源：manual / sync；保留目录隔离和同步对象只读规则。</p>
      * @param string $SyncSourceId <p>产生该消费者的同步源 ID；手工消费者可为空。</p>
      * @param string $ExternalId <p>对象在外部目录中的稳定标识；手工消费者可为空。</p>
+     * @param AIGWModelScope $ModelScope <p>模型可用范围</p>
+     * @param array $EffectiveAllowedModels <p>生效的模型 + 供应商明细</p>
+     * @param AIGWConsumerModelScope $ConsumerInheritModelScope <p>从消费者组继承的模型范围</p>
      */
     function __construct()
     {
@@ -241,6 +265,25 @@ class CNAPIGwConsumer extends AbstractModel
 
         if (array_key_exists("ExternalId",$param) and $param["ExternalId"] !== null) {
             $this->ExternalId = $param["ExternalId"];
+        }
+
+        if (array_key_exists("ModelScope",$param) and $param["ModelScope"] !== null) {
+            $this->ModelScope = new AIGWModelScope();
+            $this->ModelScope->deserialize($param["ModelScope"]);
+        }
+
+        if (array_key_exists("EffectiveAllowedModels",$param) and $param["EffectiveAllowedModels"] !== null) {
+            $this->EffectiveAllowedModels = [];
+            foreach ($param["EffectiveAllowedModels"] as $key => $value){
+                $obj = new AIGWAllowedModel();
+                $obj->deserialize($value);
+                array_push($this->EffectiveAllowedModels, $obj);
+            }
+        }
+
+        if (array_key_exists("ConsumerInheritModelScope",$param) and $param["ConsumerInheritModelScope"] !== null) {
+            $this->ConsumerInheritModelScope = new AIGWConsumerModelScope();
+            $this->ConsumerInheritModelScope->deserialize($param["ConsumerInheritModelScope"]);
         }
     }
 }

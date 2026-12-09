@@ -26,8 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setLimit(integer $Limit) 设置<p>每页条数，范围 [1, 100]，默认 10。</p>
  * @method integer getOffset() 获取<p>起始位置，从 0 开始。</p>
  * @method void setOffset(integer $Offset) 设置<p>起始位置，从 0 开始。</p>
- * @method array getFilters() 获取<p>过滤条件。支持的 Name：Status / GenerateType / SecretType。</p>
- * @method void setFilters(array $Filters) 设置<p>过滤条件。支持的 Name：Status / GenerateType / SecretType。</p>
+ * @method array getFilters() 获取<p>过滤条件。支持 Status、GenerateType、SecretType、CredentialGenerateType、CreationSource，以及 ExpirationStatus。ExpirationStatus 取 Permanent、Valid、ExpiringSoon、Expired；Values 不能为空，不接受 NotApplicable，仅支持 ResourceType=Consumer 或省略。不同字段 AND，同字段多值 OR。</p>
+ * @method void setFilters(array $Filters) 设置<p>过滤条件。支持 Status、GenerateType、SecretType、CredentialGenerateType、CreationSource，以及 ExpirationStatus。ExpirationStatus 取 Permanent、Valid、ExpiringSoon、Expired；Values 不能为空，不接受 NotApplicable，仅支持 ResourceType=Consumer 或省略。不同字段 AND，同字段多值 OR。</p>
  * @method string getKeyword() 获取<p>模糊匹配密钥名称。</p>
  * @method void setKeyword(string $Keyword) 设置<p>模糊匹配密钥名称。</p>
  * @method string getResourceId() 获取<p>对应资源的 ID（消费者 ID 或模型服务 ID）。</p>
@@ -57,7 +57,7 @@ class DescribeCloudNativeAPIGatewaySecretKeyListRequest extends AbstractModel
     public $Offset;
 
     /**
-     * @var array <p>过滤条件。支持的 Name：Status / GenerateType / SecretType。</p>
+     * @var array <p>过滤条件。支持 Status、GenerateType、SecretType、CredentialGenerateType、CreationSource，以及 ExpirationStatus。ExpirationStatus 取 Permanent、Valid、ExpiringSoon、Expired；Values 不能为空，不接受 NotApplicable，仅支持 ResourceType=Consumer 或省略。不同字段 AND，同字段多值 OR。</p>
      */
     public $Filters;
 
@@ -90,7 +90,7 @@ class DescribeCloudNativeAPIGatewaySecretKeyListRequest extends AbstractModel
      * @param string $GatewayId <p>实例 ID</p>
      * @param integer $Limit <p>每页条数，范围 [1, 100]，默认 10。</p>
      * @param integer $Offset <p>起始位置，从 0 开始。</p>
-     * @param array $Filters <p>过滤条件。支持的 Name：Status / GenerateType / SecretType。</p>
+     * @param array $Filters <p>过滤条件。支持 Status、GenerateType、SecretType、CredentialGenerateType、CreationSource，以及 ExpirationStatus。ExpirationStatus 取 Permanent、Valid、ExpiringSoon、Expired；Values 不能为空，不接受 NotApplicable，仅支持 ResourceType=Consumer 或省略。不同字段 AND，同字段多值 OR。</p>
      * @param string $Keyword <p>模糊匹配密钥名称。</p>
      * @param string $ResourceId <p>对应资源的 ID（消费者 ID 或模型服务 ID）。</p>
      * @param string $ResourceType <p>密钥归属资源类型。UseToBind=true 时必填。</p><p>枚举值：</p><ul><li>Consumer：消费者</li><li>ModelService：模型服务</li></ul>

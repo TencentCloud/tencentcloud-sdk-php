@@ -28,6 +28,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setModelScope(AIGWModelScope $ModelScope) 设置<p>模型范围原始配置</p>
  * @method array getEffectiveModelNames() 获取<p>MAG 已展开、保序去重后的可用模型名称列表</p>
  * @method void setEffectiveModelNames(array $EffectiveModelNames) 设置<p>MAG 已展开、保序去重后的可用模型名称列表</p>
+ * @method array getEffectiveAllowedModels() 获取<p>最终生效的模型与供应商明细。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setEffectiveAllowedModels(array $EffectiveAllowedModels) 设置<p>最终生效的模型与供应商明细。</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class AIGWAuthModelScopeItem extends AbstractModel
 {
@@ -52,10 +56,18 @@ class AIGWAuthModelScopeItem extends AbstractModel
     public $EffectiveModelNames;
 
     /**
+     * @var array <p>最终生效的模型与供应商明细。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $EffectiveAllowedModels;
+
+    /**
      * @param string $PrincipalId <p>授权主体 ID，如消费者组、消费者</p>
      * @param string $PrincipalName <p>授权主体名称，如消费者组、消费者</p>
      * @param AIGWModelScope $ModelScope <p>模型范围原始配置</p>
      * @param array $EffectiveModelNames <p>MAG 已展开、保序去重后的可用模型名称列表</p>
+     * @param array $EffectiveAllowedModels <p>最终生效的模型与供应商明细。</p>
+注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
     {
@@ -85,6 +97,15 @@ class AIGWAuthModelScopeItem extends AbstractModel
 
         if (array_key_exists("EffectiveModelNames",$param) and $param["EffectiveModelNames"] !== null) {
             $this->EffectiveModelNames = $param["EffectiveModelNames"];
+        }
+
+        if (array_key_exists("EffectiveAllowedModels",$param) and $param["EffectiveAllowedModels"] !== null) {
+            $this->EffectiveAllowedModels = [];
+            foreach ($param["EffectiveAllowedModels"] as $key => $value){
+                $obj = new AIGWAllowedModel();
+                $obj->deserialize($value);
+                array_push($this->EffectiveAllowedModels, $obj);
+            }
         }
     }
 }

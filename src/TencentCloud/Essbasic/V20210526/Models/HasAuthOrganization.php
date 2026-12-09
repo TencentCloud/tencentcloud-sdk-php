@@ -20,50 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 授权企业列表（目前仅用于“企业“授权签” -> 合作企业授权”）
  *
- * @method string getOrganizationOpenId() 获取授权企业openid，
- * @method void setOrganizationOpenId(string $OrganizationOpenId) 设置授权企业openid，
- * @method string getOrganizationName() 获取授权企业名称	
- * @method void setOrganizationName(string $OrganizationName) 设置授权企业名称	
- * @method string getAuthorizedOrganizationOpenId() 获取被授权企业openid，
- * @method void setAuthorizedOrganizationOpenId(string $AuthorizedOrganizationOpenId) 设置被授权企业openid，
- * @method string getAuthorizedOrganizationName() 获取被授权企业名称	
- * @method void setAuthorizedOrganizationName(string $AuthorizedOrganizationName) 设置被授权企业名称	
- * @method integer getAuthorizeTime() 获取授权时间，格式为时间戳，单位s	
- * @method void setAuthorizeTime(integer $AuthorizeTime) 设置授权时间，格式为时间戳，单位s	
+ * @method string getOrganizationOpenId() 获取<p>授权企业openid，</p>
+ * @method void setOrganizationOpenId(string $OrganizationOpenId) 设置<p>授权企业openid，</p>
+ * @method string getOrganizationName() 获取<p>授权企业名称</p>
+ * @method void setOrganizationName(string $OrganizationName) 设置<p>授权企业名称</p>
+ * @method string getAuthorizedOrganizationOpenId() 获取<p>被授权企业openid，</p>
+ * @method void setAuthorizedOrganizationOpenId(string $AuthorizedOrganizationOpenId) 设置<p>被授权企业openid，</p>
+ * @method string getAuthorizedOrganizationName() 获取<p>被授权企业名称</p>
+ * @method void setAuthorizedOrganizationName(string $AuthorizedOrganizationName) 设置<p>被授权企业名称</p>
+ * @method integer getAuthorizeTime() 获取<p>授权时间，格式为时间戳，单位s</p>
+ * @method void setAuthorizeTime(integer $AuthorizeTime) 设置<p>授权时间，格式为时间戳，单位s</p>
+ * @method array getSealIds() 获取<p>授权印章id（仅当授权方式为印章授权时有值）</p>
+ * @method void setSealIds(array $SealIds) 设置<p>授权印章id（仅当授权方式为印章授权时有值）</p>
+ * @method array getSealTypes() 获取<p>授权印章类型（仅当授权方式为印章类型授权时有值）</p>
+ * @method void setSealTypes(array $SealTypes) 设置<p>授权印章类型（仅当授权方式为印章类型授权时有值）</p>
  */
 class HasAuthOrganization extends AbstractModel
 {
     /**
-     * @var string 授权企业openid，
+     * @var string <p>授权企业openid，</p>
      */
     public $OrganizationOpenId;
 
     /**
-     * @var string 授权企业名称	
+     * @var string <p>授权企业名称</p>
      */
     public $OrganizationName;
 
     /**
-     * @var string 被授权企业openid，
+     * @var string <p>被授权企业openid，</p>
      */
     public $AuthorizedOrganizationOpenId;
 
     /**
-     * @var string 被授权企业名称	
+     * @var string <p>被授权企业名称</p>
      */
     public $AuthorizedOrganizationName;
 
     /**
-     * @var integer 授权时间，格式为时间戳，单位s	
+     * @var integer <p>授权时间，格式为时间戳，单位s</p>
      */
     public $AuthorizeTime;
 
     /**
-     * @param string $OrganizationOpenId 授权企业openid，
-     * @param string $OrganizationName 授权企业名称	
-     * @param string $AuthorizedOrganizationOpenId 被授权企业openid，
-     * @param string $AuthorizedOrganizationName 被授权企业名称	
-     * @param integer $AuthorizeTime 授权时间，格式为时间戳，单位s	
+     * @var array <p>授权印章id（仅当授权方式为印章授权时有值）</p>
+     */
+    public $SealIds;
+
+    /**
+     * @var array <p>授权印章类型（仅当授权方式为印章类型授权时有值）</p>
+     */
+    public $SealTypes;
+
+    /**
+     * @param string $OrganizationOpenId <p>授权企业openid，</p>
+     * @param string $OrganizationName <p>授权企业名称</p>
+     * @param string $AuthorizedOrganizationOpenId <p>被授权企业openid，</p>
+     * @param string $AuthorizedOrganizationName <p>被授权企业名称</p>
+     * @param integer $AuthorizeTime <p>授权时间，格式为时间戳，单位s</p>
+     * @param array $SealIds <p>授权印章id（仅当授权方式为印章授权时有值）</p>
+     * @param array $SealTypes <p>授权印章类型（仅当授权方式为印章类型授权时有值）</p>
      */
     function __construct()
     {
@@ -96,6 +112,14 @@ class HasAuthOrganization extends AbstractModel
 
         if (array_key_exists("AuthorizeTime",$param) and $param["AuthorizeTime"] !== null) {
             $this->AuthorizeTime = $param["AuthorizeTime"];
+        }
+
+        if (array_key_exists("SealIds",$param) and $param["SealIds"] !== null) {
+            $this->SealIds = $param["SealIds"];
+        }
+
+        if (array_key_exists("SealTypes",$param) and $param["SealTypes"] !== null) {
+            $this->SealTypes = $param["SealTypes"];
         }
     }
 }

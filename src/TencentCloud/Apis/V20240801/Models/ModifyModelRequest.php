@@ -38,8 +38,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCheckTargetCertsError(boolean $CheckTargetCertsError) 设置<p>https时，是否检查证书合法</p>
  * @method string getHttpProtocolVersion() 获取<p>http协议版本：1.1/2.0</p>
  * @method void setHttpProtocolVersion(string $HttpProtocolVersion) 设置<p>http协议版本：1.1/2.0</p>
- * @method string getModelID() 获取<p>model ID</p>
- * @method void setModelID(string $ModelID) 设置<p>model ID</p>
+ * @method string getModelID() 获取<p>模型提供方给出的模型标识</p>
+ * @method void setModelID(string $ModelID) 设置<p>模型提供方给出的模型标识</p>
  * @method string getDescription() 获取<p>描述</p>
  * @method void setDescription(string $Description) 设置<p>描述</p>
  */
@@ -91,7 +91,7 @@ class ModifyModelRequest extends AbstractModel
     public $HttpProtocolVersion;
 
     /**
-     * @var string <p>model ID</p>
+     * @var string <p>模型提供方给出的模型标识</p>
      */
     public $ModelID;
 
@@ -110,7 +110,7 @@ class ModifyModelRequest extends AbstractModel
      * @param string $CredentialID <p>凭据ID</p>
      * @param boolean $CheckTargetCertsError <p>https时，是否检查证书合法</p>
      * @param string $HttpProtocolVersion <p>http协议版本：1.1/2.0</p>
-     * @param string $ModelID <p>model ID</p>
+     * @param string $ModelID <p>模型提供方给出的模型标识</p>
      * @param string $Description <p>描述</p>
      */
     function __construct()

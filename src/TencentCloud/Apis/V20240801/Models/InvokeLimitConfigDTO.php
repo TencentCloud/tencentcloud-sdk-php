@@ -46,21 +46,21 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setSlidingWindowMaxNum(integer $SlidingWindowMaxNum) 设置滑动窗口最大请求数
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getSlidingWindowSize() 获取滑动窗口长度
+ * @method integer getSlidingWindowSize() 获取<p>滑动窗口长度</p><p>单位：秒</p><p>滑动窗口长度，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setSlidingWindowSize(integer $SlidingWindowSize) 设置滑动窗口长度
+ * @method void setSlidingWindowSize(integer $SlidingWindowSize) 设置<p>滑动窗口长度</p><p>单位：秒</p><p>滑动窗口长度，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method integer getTimeWindow() 获取时间窗口最大请求数
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setTimeWindow(integer $TimeWindow) 设置时间窗口最大请求数
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getTimeWindowInterval() 获取时间窗口长度
+ * @method integer getTimeWindowInterval() 获取<p>时间窗口长度</p><p>单位：秒</p><p>时间窗口长度，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTimeWindowInterval(integer $TimeWindowInterval) 设置时间窗口长度
+ * @method void setTimeWindowInterval(integer $TimeWindowInterval) 设置<p>时间窗口长度</p><p>单位：秒</p><p>时间窗口长度，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getTimeout() 获取请求的超时时间
+ * @method integer getTimeout() 获取<p>请求的超时时间</p><p>单位：秒</p><p>请求的超时时间，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTimeout(integer $Timeout) 设置请求的超时时间
+ * @method void setTimeout(integer $Timeout) 设置<p>请求的超时时间</p><p>单位：秒</p><p>请求的超时时间，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class InvokeLimitConfigDTO extends AbstractModel
@@ -103,7 +103,7 @@ class InvokeLimitConfigDTO extends AbstractModel
     public $SlidingWindowMaxNum;
 
     /**
-     * @var integer 滑动窗口长度
+     * @var integer <p>滑动窗口长度</p><p>单位：秒</p><p>滑动窗口长度，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $SlidingWindowSize;
@@ -115,13 +115,13 @@ class InvokeLimitConfigDTO extends AbstractModel
     public $TimeWindow;
 
     /**
-     * @var integer 时间窗口长度
+     * @var integer <p>时间窗口长度</p><p>单位：秒</p><p>时间窗口长度，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TimeWindowInterval;
 
     /**
-     * @var integer 请求的超时时间
+     * @var integer <p>请求的超时时间</p><p>单位：秒</p><p>请求的超时时间，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Timeout;
@@ -140,13 +140,13 @@ class InvokeLimitConfigDTO extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param integer $SlidingWindowMaxNum 滑动窗口最大请求数
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $SlidingWindowSize 滑动窗口长度
+     * @param integer $SlidingWindowSize <p>滑动窗口长度</p><p>单位：秒</p><p>滑动窗口长度，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param integer $TimeWindow 时间窗口最大请求数
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $TimeWindowInterval 时间窗口长度
+     * @param integer $TimeWindowInterval <p>时间窗口长度</p><p>单位：秒</p><p>时间窗口长度，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $Timeout 请求的超时时间
+     * @param integer $Timeout <p>请求的超时时间</p><p>单位：秒</p><p>请求的超时时间，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()

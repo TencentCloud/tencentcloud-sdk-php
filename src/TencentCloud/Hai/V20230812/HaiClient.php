@@ -40,6 +40,7 @@ use TencentCloud\Hai\V20230812\Models as Models;
  * @method Models\DescribeServicesResponse DescribeServices(Models\DescribeServicesRequest $req) 本接口 (DescribeServices) 用于查询一个或多个服务
  * @method Models\DescribeServicesCallInfoResponse DescribeServicesCallInfo(Models\DescribeServicesCallInfoRequest $req) 本接口 (DescribeServciesCallInfo) 用于查询服务调用信息。
  * @method Models\GetServicePodLogsResponse GetServicePodLogs(Models\GetServicePodLogsRequest $req) 本接口(GetServicePodLogs)用于查询推理服务Pod日志
+ * @method Models\InquirePriceDeleteServiceResponse InquirePriceDeleteService(Models\InquirePriceDeleteServiceRequest $req) 销毁包年包月推理服务-退款询价。POSTPAID服务不支持询价，返回UnsupportedOperation.NotSupportInquirePrice；PREPAID已隔离/欠费服务退款为0。
  * @method Models\InquirePriceRunInstancesResponse InquirePriceRunInstances(Models\InquirePriceRunInstancesRequest $req) 本接口 (InquirePriceRunInstances) 用于实例询价。
  * @method Models\InquirePriceUpdateServiceConfigsResponse InquirePriceUpdateServiceConfigs(Models\InquirePriceUpdateServiceConfigsRequest $req) 本接口(InquirePriceUpdateServiceConfigs)用于更新服务配置询价
  * @method Models\RenewInferServiceResponse RenewInferService(Models\RenewInferServiceRequest $req) 续费包年包月推理服务(PREPAID 专用)。POSTPAID 服务调用返回 PostpaidByHourNotSupportRenew。

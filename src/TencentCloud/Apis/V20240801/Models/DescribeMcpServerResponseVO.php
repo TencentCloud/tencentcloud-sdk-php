@@ -132,9 +132,9 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setHttpHostType(string $HttpHostType) 设置<p>Http 请求host类型 useRequestHost 保持源请求host targetHost 修正为源站host  customHost 自定义host</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getTimeout() 获取<p>请求的超时时间</p>
+ * @method integer getTimeout() 获取<p>请求的超时时间，单位：秒</p><p>单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTimeout(integer $Timeout) 设置<p>请求的超时时间</p>
+ * @method void setTimeout(integer $Timeout) 设置<p>请求的超时时间，单位：秒</p><p>单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method string getMode() 获取<p>mcp server模式</p>
  * @method void setMode(string $Mode) 设置<p>mcp server模式</p>
@@ -354,7 +354,7 @@ class DescribeMcpServerResponseVO extends AbstractModel
     public $HttpHostType;
 
     /**
-     * @var integer <p>请求的超时时间</p>
+     * @var integer <p>请求的超时时间，单位：秒</p><p>单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Timeout;
@@ -506,7 +506,7 @@ class DescribeMcpServerResponseVO extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $HttpHostType <p>Http 请求host类型 useRequestHost 保持源请求host targetHost 修正为源站host  customHost 自定义host</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $Timeout <p>请求的超时时间</p>
+     * @param integer $Timeout <p>请求的超时时间，单位：秒</p><p>单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $Mode <p>mcp server模式</p>
      * @param string $McpVersion <p>mcp version</p>

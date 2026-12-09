@@ -24,6 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setKbId(string $KbId) 设置<p>所属知识库 ID</p>
  * @method string getQaId() 获取<p>QA ID</p>
  * @method void setQaId(string $QaId) 设置<p>QA ID</p>
+ * @method string getSpaceId() 获取<p>空间ID</p>
+ * @method void setSpaceId(string $SpaceId) 设置<p>空间ID</p>
  */
 class DescribeQARequest extends AbstractModel
 {
@@ -38,8 +40,14 @@ class DescribeQARequest extends AbstractModel
     public $QaId;
 
     /**
+     * @var string <p>空间ID</p>
+     */
+    public $SpaceId;
+
+    /**
      * @param string $KbId <p>所属知识库 ID</p>
      * @param string $QaId <p>QA ID</p>
+     * @param string $SpaceId <p>空间ID</p>
      */
     function __construct()
     {
@@ -60,6 +68,10 @@ class DescribeQARequest extends AbstractModel
 
         if (array_key_exists("QaId",$param) and $param["QaId"] !== null) {
             $this->QaId = $param["QaId"];
+        }
+
+        if (array_key_exists("SpaceId",$param) and $param["SpaceId"] !== null) {
+            $this->SpaceId = $param["SpaceId"];
         }
     }
 }

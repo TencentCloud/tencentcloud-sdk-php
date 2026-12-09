@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * PublishLayerVersion返回参数结构体
  *
- * @method integer getLayerVersion() 获取本次创建的层的版本号
- * @method void setLayerVersion(integer $LayerVersion) 设置本次创建的层的版本号
+ * @method integer getLayerVersion() 获取<p>本次创建的层的版本号</p>
+ * @method void setLayerVersion(integer $LayerVersion) 设置<p>本次创建的层的版本号</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class PublishLayerVersionResponse extends AbstractModel
 {
     /**
-     * @var integer 本次创建的层的版本号
+     * @var integer <p>本次创建的层的版本号</p>
      */
     public $LayerVersion;
 
@@ -38,7 +38,7 @@ class PublishLayerVersionResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $LayerVersion 本次创建的层的版本号
+     * @param integer $LayerVersion <p>本次创建的层的版本号</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

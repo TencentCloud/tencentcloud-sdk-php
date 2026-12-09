@@ -214,6 +214,32 @@ use TencentCloud\Common\AbstractModel;
  * @method void setIsEvent(boolean $IsEvent) 设置<p>是否有事件</p>
  * @method boolean getIsAlarm() 获取<p>是否告警</p>
  * @method void setIsAlarm(boolean $IsAlarm) 设置<p>是否告警</p>
+ * @method string getSessionName() 获取<p>Session名称</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setSessionName(string $SessionName) 设置<p>Session名称</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getSessionClusterSerialId() 获取<p>Session集群SerialId</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setSessionClusterSerialId(string $SessionClusterSerialId) 设置<p>Session集群SerialId</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method integer getRunningMode() 获取<p>运行模式</p><p>枚举值：</p><ul><li>0： 流</li><li>1： 批</li><li>2： 增量</li></ul>
+ * @method void setRunningMode(integer $RunningMode) 设置<p>运行模式</p><p>枚举值：</p><ul><li>0： 流</li><li>1： 批</li><li>2： 增量</li></ul>
+ * @method array getRecentStatuses() 获取<p>最近运行状态数组</p>
+ * @method void setRecentStatuses(array $RecentStatuses) 设置<p>最近运行状态数组</p>
+ * @method integer getJobInstanceCount() 获取<p>作业实例数</p>
+ * @method void setJobInstanceCount(integer $JobInstanceCount) 设置<p>作业实例数</p>
+ * @method integer getScheduleInterval() 获取<p>增量作业调度间隔(秒)</p>
+ * @method void setScheduleInterval(integer $ScheduleInterval) 设置<p>增量作业调度间隔(秒)</p>
+ * @method string getNextRunTime() 获取<p>增量作业下次触发时间</p>
+ * @method void setNextRunTime(string $NextRunTime) 设置<p>增量作业下次触发时间</p>
+ * @method integer getScheduleEnabled() 获取<p>开启调度</p>
+ * @method void setScheduleEnabled(integer $ScheduleEnabled) 设置<p>开启调度</p>
+ * @method array getRecentInstances() 获取<p>最近运行实例</p>
+ * @method void setRecentInstances(array $RecentInstances) 设置<p>最近运行实例</p>
+ * @method integer getSessionClusterStatus() 获取<p>session集群状态</p><p>枚举值：</p><ul><li>3： 运行中</li><li>1： 停止</li><li>2： 开启中</li><li>4： 开启失败</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setSessionClusterStatus(integer $SessionClusterStatus) 设置<p>session集群状态</p><p>枚举值：</p><ul><li>3： 运行中</li><li>1： 停止</li><li>2： 开启中</li><li>4： 开启失败</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class JobV1 extends AbstractModel
 {
@@ -531,6 +557,59 @@ class JobV1 extends AbstractModel
     public $IsAlarm;
 
     /**
+     * @var string <p>Session名称</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $SessionName;
+
+    /**
+     * @var string <p>Session集群SerialId</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $SessionClusterSerialId;
+
+    /**
+     * @var integer <p>运行模式</p><p>枚举值：</p><ul><li>0： 流</li><li>1： 批</li><li>2： 增量</li></ul>
+     */
+    public $RunningMode;
+
+    /**
+     * @var array <p>最近运行状态数组</p>
+     */
+    public $RecentStatuses;
+
+    /**
+     * @var integer <p>作业实例数</p>
+     */
+    public $JobInstanceCount;
+
+    /**
+     * @var integer <p>增量作业调度间隔(秒)</p>
+     */
+    public $ScheduleInterval;
+
+    /**
+     * @var string <p>增量作业下次触发时间</p>
+     */
+    public $NextRunTime;
+
+    /**
+     * @var integer <p>开启调度</p>
+     */
+    public $ScheduleEnabled;
+
+    /**
+     * @var array <p>最近运行实例</p>
+     */
+    public $RecentInstances;
+
+    /**
+     * @var integer <p>session集群状态</p><p>枚举值：</p><ul><li>3： 运行中</li><li>1： 停止</li><li>2： 开启中</li><li>4： 开启失败</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $SessionClusterStatus;
+
+    /**
      * @param string $JobId <p>作业ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $Region <p>地域</p>
@@ -628,6 +707,19 @@ class JobV1 extends AbstractModel
      * @param string $StartupPoint <p>启动位点</p>
      * @param boolean $IsEvent <p>是否有事件</p>
      * @param boolean $IsAlarm <p>是否告警</p>
+     * @param string $SessionName <p>Session名称</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $SessionClusterSerialId <p>Session集群SerialId</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $RunningMode <p>运行模式</p><p>枚举值：</p><ul><li>0： 流</li><li>1： 批</li><li>2： 增量</li></ul>
+     * @param array $RecentStatuses <p>最近运行状态数组</p>
+     * @param integer $JobInstanceCount <p>作业实例数</p>
+     * @param integer $ScheduleInterval <p>增量作业调度间隔(秒)</p>
+     * @param string $NextRunTime <p>增量作业下次触发时间</p>
+     * @param integer $ScheduleEnabled <p>开启调度</p>
+     * @param array $RecentInstances <p>最近运行实例</p>
+     * @param integer $SessionClusterStatus <p>session集群状态</p><p>枚举值：</p><ul><li>3： 运行中</li><li>1： 停止</li><li>2： 开启中</li><li>4： 开启失败</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
     {
@@ -862,6 +954,51 @@ class JobV1 extends AbstractModel
 
         if (array_key_exists("IsAlarm",$param) and $param["IsAlarm"] !== null) {
             $this->IsAlarm = $param["IsAlarm"];
+        }
+
+        if (array_key_exists("SessionName",$param) and $param["SessionName"] !== null) {
+            $this->SessionName = $param["SessionName"];
+        }
+
+        if (array_key_exists("SessionClusterSerialId",$param) and $param["SessionClusterSerialId"] !== null) {
+            $this->SessionClusterSerialId = $param["SessionClusterSerialId"];
+        }
+
+        if (array_key_exists("RunningMode",$param) and $param["RunningMode"] !== null) {
+            $this->RunningMode = $param["RunningMode"];
+        }
+
+        if (array_key_exists("RecentStatuses",$param) and $param["RecentStatuses"] !== null) {
+            $this->RecentStatuses = $param["RecentStatuses"];
+        }
+
+        if (array_key_exists("JobInstanceCount",$param) and $param["JobInstanceCount"] !== null) {
+            $this->JobInstanceCount = $param["JobInstanceCount"];
+        }
+
+        if (array_key_exists("ScheduleInterval",$param) and $param["ScheduleInterval"] !== null) {
+            $this->ScheduleInterval = $param["ScheduleInterval"];
+        }
+
+        if (array_key_exists("NextRunTime",$param) and $param["NextRunTime"] !== null) {
+            $this->NextRunTime = $param["NextRunTime"];
+        }
+
+        if (array_key_exists("ScheduleEnabled",$param) and $param["ScheduleEnabled"] !== null) {
+            $this->ScheduleEnabled = $param["ScheduleEnabled"];
+        }
+
+        if (array_key_exists("RecentInstances",$param) and $param["RecentInstances"] !== null) {
+            $this->RecentInstances = [];
+            foreach ($param["RecentInstances"] as $key => $value){
+                $obj = new RecentInstance();
+                $obj->deserialize($value);
+                array_push($this->RecentInstances, $obj);
+            }
+        }
+
+        if (array_key_exists("SessionClusterStatus",$param) and $param["SessionClusterStatus"] !== null) {
+            $this->SessionClusterStatus = $param["SessionClusterStatus"];
         }
     }
 }

@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getMode() 获取<p>模式：proxy代理模式； wrap封装模式；</p>
  * @method void setMode(string $Mode) 设置<p>模式：proxy代理模式； wrap封装模式；</p>
- * @method string getMcpVersion() 获取<p>版本号：2024-11-05 2025-03-26</p>
- * @method void setMcpVersion(string $McpVersion) 设置<p>版本号：2024-11-05 2025-03-26</p>
+ * @method string getMcpVersion() 获取<p>版本号：2024-11-05 2025-03-26 2025-06-18 2025-11-25 2026-07-28</p>
+ * @method void setMcpVersion(string $McpVersion) 设置<p>版本号：2024-11-05 2025-03-26 2025-06-18 2025-11-25 2026-07-28</p>
  * @method string getInstanceID() 获取<p>实例ID</p>
  * @method void setInstanceID(string $InstanceID) 设置<p>实例ID</p>
  * @method string getName() 获取<p>名称</p>
@@ -58,8 +58,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCustomHttpHost(string $CustomHttpHost) 设置<p>自定义host</p>
  * @method string getHttpHostType() 获取<p>Http 请求host类型：useRequestHost 保持源请求；host targetHost 修正为源站host；  customHost 自定义host</p>
  * @method void setHttpHostType(string $HttpHostType) 设置<p>Http 请求host类型：useRequestHost 保持源请求；host targetHost 修正为源站host；  customHost 自定义host</p>
- * @method integer getTimeout() 获取<p>请求的超时时间</p>
- * @method void setTimeout(integer $Timeout) 设置<p>请求的超时时间</p>
+ * @method integer getTimeout() 获取<p>请求的超时时间</p><p>单位：秒</p>
+ * @method void setTimeout(integer $Timeout) 设置<p>请求的超时时间</p><p>单位：秒</p>
  * @method array getMcpSecurityRules() 获取<p>安全规则集</p>
  * @method void setMcpSecurityRules(array $McpSecurityRules) 设置<p>安全规则集</p>
  * @method array getToolConfigs() 获取<p>工具集配置（openapi时或许用的是）</p>
@@ -85,7 +85,7 @@ class CreateMcpServerRequest extends AbstractModel
     public $Mode;
 
     /**
-     * @var string <p>版本号：2024-11-05 2025-03-26</p>
+     * @var string <p>版本号：2024-11-05 2025-03-26 2025-06-18 2025-11-25 2026-07-28</p>
      */
     public $McpVersion;
 
@@ -177,7 +177,7 @@ class CreateMcpServerRequest extends AbstractModel
     public $HttpHostType;
 
     /**
-     * @var integer <p>请求的超时时间</p>
+     * @var integer <p>请求的超时时间</p><p>单位：秒</p>
      */
     public $Timeout;
 
@@ -223,7 +223,7 @@ class CreateMcpServerRequest extends AbstractModel
 
     /**
      * @param string $Mode <p>模式：proxy代理模式； wrap封装模式；</p>
-     * @param string $McpVersion <p>版本号：2024-11-05 2025-03-26</p>
+     * @param string $McpVersion <p>版本号：2024-11-05 2025-03-26 2025-06-18 2025-11-25 2026-07-28</p>
      * @param string $InstanceID <p>实例ID</p>
      * @param string $Name <p>名称</p>
      * @param string $Description <p>描述</p>
@@ -241,7 +241,7 @@ class CreateMcpServerRequest extends AbstractModel
      * @param IpConfig $IpBlackConfig <p>IP黑名单配置</p>
      * @param string $CustomHttpHost <p>自定义host</p>
      * @param string $HttpHostType <p>Http 请求host类型：useRequestHost 保持源请求；host targetHost 修正为源站host；  customHost 自定义host</p>
-     * @param integer $Timeout <p>请求的超时时间</p>
+     * @param integer $Timeout <p>请求的超时时间</p><p>单位：秒</p>
      * @param array $McpSecurityRules <p>安全规则集</p>
      * @param array $ToolConfigs <p>工具集配置（openapi时或许用的是）</p>
      * @param string $WrapPaasID <p>封装的API分组ID</p>

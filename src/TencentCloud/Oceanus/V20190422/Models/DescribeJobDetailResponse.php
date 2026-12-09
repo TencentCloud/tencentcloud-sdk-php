@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeJobDetail返回参数结构体
  *
- * @method string getData() 获取flink rest api 响应
- * @method void setData(string $Data) 设置flink rest api 响应
+ * @method string getData() 获取<p>flink rest api 响应</p>
+ * @method void setData(string $Data) 设置<p>flink rest api 响应</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeJobDetailResponse extends AbstractModel
 {
     /**
-     * @var string flink rest api 响应
+     * @var string <p>flink rest api 响应</p>
      */
     public $Data;
 
@@ -38,7 +38,7 @@ class DescribeJobDetailResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $Data flink rest api 响应
+     * @param string $Data <p>flink rest api 响应</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

@@ -28,9 +28,9 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setValidHealthCheckStatusCode(array $ValidHealthCheckStatusCode) 设置状态码
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getHealthCheckTimeout() 获取请求的超时时间
+ * @method integer getHealthCheckTimeout() 获取<p>请求的超时时间</p><p>单位：秒</p><p>请求的超时时间，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setHealthCheckTimeout(integer $HealthCheckTimeout) 设置请求的超时时间
+ * @method void setHealthCheckTimeout(integer $HealthCheckTimeout) 设置<p>请求的超时时间</p><p>单位：秒</p><p>请求的超时时间，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class HealthCheckConfigDTO extends AbstractModel
@@ -48,7 +48,7 @@ class HealthCheckConfigDTO extends AbstractModel
     public $ValidHealthCheckStatusCode;
 
     /**
-     * @var integer 请求的超时时间
+     * @var integer <p>请求的超时时间</p><p>单位：秒</p><p>请求的超时时间，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $HealthCheckTimeout;
@@ -58,7 +58,7 @@ class HealthCheckConfigDTO extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param array $ValidHealthCheckStatusCode 状态码
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $HealthCheckTimeout 请求的超时时间
+     * @param integer $HealthCheckTimeout <p>请求的超时时间</p><p>单位：秒</p><p>请求的超时时间，单位：秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()

@@ -20,133 +20,145 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 工作空间详情
  *
- * @method string getSerialId() 获取工作空间 SerialId
- * @method void setSerialId(string $SerialId) 设置工作空间 SerialId
- * @method integer getAppId() 获取用户 APPID
- * @method void setAppId(integer $AppId) 设置用户 APPID
- * @method string getOwnerUin() 获取主账号 UIN
- * @method void setOwnerUin(string $OwnerUin) 设置主账号 UIN
- * @method string getCreatorUin() 获取创建者 UIN
- * @method void setCreatorUin(string $CreatorUin) 设置创建者 UIN
- * @method string getWorkSpaceName() 获取工作空间名称
- * @method void setWorkSpaceName(string $WorkSpaceName) 设置工作空间名称
- * @method string getRegion() 获取区域
- * @method void setRegion(string $Region) 设置区域
- * @method string getCreateTime() 获取创建时间
- * @method void setCreateTime(string $CreateTime) 设置创建时间
- * @method string getUpdateTime() 获取更新时间
- * @method void setUpdateTime(string $UpdateTime) 设置更新时间
- * @method integer getStatus() 获取1 未初始化 2 可用  -1 已删除
- * @method void setStatus(integer $Status) 设置1 未初始化 2 可用  -1 已删除
- * @method string getDescription() 获取工作空间描述
- * @method void setDescription(string $Description) 设置工作空间描述
- * @method array getClusterGroupSetItem() 获取工作空间包含集群信息
- * @method void setClusterGroupSetItem(array $ClusterGroupSetItem) 设置工作空间包含集群信息
- * @method array getRoleAuth() 获取工作空间角色的信息
- * @method void setRoleAuth(array $RoleAuth) 设置工作空间角色的信息
- * @method integer getRoleAuthCount() 获取工作空间成员数量
- * @method void setRoleAuthCount(integer $RoleAuthCount) 设置工作空间成员数量
- * @method string getWorkSpaceId() 获取工作空间 SerialId
- * @method void setWorkSpaceId(string $WorkSpaceId) 设置工作空间 SerialId
- * @method integer getJobsCount() 获取1
+ * @method string getSerialId() 获取<p>工作空间 SerialId</p>
+ * @method void setSerialId(string $SerialId) 设置<p>工作空间 SerialId</p>
+ * @method integer getAppId() 获取<p>用户 APPID</p>
+ * @method void setAppId(integer $AppId) 设置<p>用户 APPID</p>
+ * @method string getOwnerUin() 获取<p>主账号 UIN</p>
+ * @method void setOwnerUin(string $OwnerUin) 设置<p>主账号 UIN</p>
+ * @method string getCreatorUin() 获取<p>创建者 UIN</p>
+ * @method void setCreatorUin(string $CreatorUin) 设置<p>创建者 UIN</p>
+ * @method string getWorkSpaceName() 获取<p>工作空间名称</p>
+ * @method void setWorkSpaceName(string $WorkSpaceName) 设置<p>工作空间名称</p>
+ * @method string getRegion() 获取<p>区域</p>
+ * @method void setRegion(string $Region) 设置<p>区域</p>
+ * @method string getCreateTime() 获取<p>创建时间</p>
+ * @method void setCreateTime(string $CreateTime) 设置<p>创建时间</p>
+ * @method string getUpdateTime() 获取<p>更新时间</p>
+ * @method void setUpdateTime(string $UpdateTime) 设置<p>更新时间</p>
+ * @method integer getStatus() 获取<p>1 未初始化 2 可用  -1 已删除</p>
+ * @method void setStatus(integer $Status) 设置<p>1 未初始化 2 可用  -1 已删除</p>
+ * @method string getDescription() 获取<p>工作空间描述</p>
+ * @method void setDescription(string $Description) 设置<p>工作空间描述</p>
+ * @method array getClusterGroupSetItem() 获取<p>工作空间包含集群信息</p>
+ * @method void setClusterGroupSetItem(array $ClusterGroupSetItem) 设置<p>工作空间包含集群信息</p>
+ * @method array getRoleAuth() 获取<p>工作空间角色的信息</p>
+ * @method void setRoleAuth(array $RoleAuth) 设置<p>工作空间角色的信息</p>
+ * @method integer getRoleAuthCount() 获取<p>工作空间成员数量</p>
+ * @method void setRoleAuthCount(integer $RoleAuthCount) 设置<p>工作空间成员数量</p>
+ * @method string getWorkSpaceId() 获取<p>工作空间 SerialId</p>
+ * @method void setWorkSpaceId(string $WorkSpaceId) 设置<p>工作空间 SerialId</p>
+ * @method integer getJobsCount() 获取<p>1</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setJobsCount(integer $JobsCount) 设置1
+ * @method void setJobsCount(integer $JobsCount) 设置<p>1</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method array getTags() 获取<p>空间标签</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setTags(array $Tags) 设置<p>空间标签</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class WorkSpaceSetItem extends AbstractModel
 {
     /**
-     * @var string 工作空间 SerialId
+     * @var string <p>工作空间 SerialId</p>
      */
     public $SerialId;
 
     /**
-     * @var integer 用户 APPID
+     * @var integer <p>用户 APPID</p>
      */
     public $AppId;
 
     /**
-     * @var string 主账号 UIN
+     * @var string <p>主账号 UIN</p>
      */
     public $OwnerUin;
 
     /**
-     * @var string 创建者 UIN
+     * @var string <p>创建者 UIN</p>
      */
     public $CreatorUin;
 
     /**
-     * @var string 工作空间名称
+     * @var string <p>工作空间名称</p>
      */
     public $WorkSpaceName;
 
     /**
-     * @var string 区域
+     * @var string <p>区域</p>
      */
     public $Region;
 
     /**
-     * @var string 创建时间
+     * @var string <p>创建时间</p>
      */
     public $CreateTime;
 
     /**
-     * @var string 更新时间
+     * @var string <p>更新时间</p>
      */
     public $UpdateTime;
 
     /**
-     * @var integer 1 未初始化 2 可用  -1 已删除
+     * @var integer <p>1 未初始化 2 可用  -1 已删除</p>
      */
     public $Status;
 
     /**
-     * @var string 工作空间描述
+     * @var string <p>工作空间描述</p>
      */
     public $Description;
 
     /**
-     * @var array 工作空间包含集群信息
+     * @var array <p>工作空间包含集群信息</p>
      */
     public $ClusterGroupSetItem;
 
     /**
-     * @var array 工作空间角色的信息
+     * @var array <p>工作空间角色的信息</p>
      */
     public $RoleAuth;
 
     /**
-     * @var integer 工作空间成员数量
+     * @var integer <p>工作空间成员数量</p>
      */
     public $RoleAuthCount;
 
     /**
-     * @var string 工作空间 SerialId
+     * @var string <p>工作空间 SerialId</p>
      */
     public $WorkSpaceId;
 
     /**
-     * @var integer 1
+     * @var integer <p>1</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $JobsCount;
 
     /**
-     * @param string $SerialId 工作空间 SerialId
-     * @param integer $AppId 用户 APPID
-     * @param string $OwnerUin 主账号 UIN
-     * @param string $CreatorUin 创建者 UIN
-     * @param string $WorkSpaceName 工作空间名称
-     * @param string $Region 区域
-     * @param string $CreateTime 创建时间
-     * @param string $UpdateTime 更新时间
-     * @param integer $Status 1 未初始化 2 可用  -1 已删除
-     * @param string $Description 工作空间描述
-     * @param array $ClusterGroupSetItem 工作空间包含集群信息
-     * @param array $RoleAuth 工作空间角色的信息
-     * @param integer $RoleAuthCount 工作空间成员数量
-     * @param string $WorkSpaceId 工作空间 SerialId
-     * @param integer $JobsCount 1
+     * @var array <p>空间标签</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $Tags;
+
+    /**
+     * @param string $SerialId <p>工作空间 SerialId</p>
+     * @param integer $AppId <p>用户 APPID</p>
+     * @param string $OwnerUin <p>主账号 UIN</p>
+     * @param string $CreatorUin <p>创建者 UIN</p>
+     * @param string $WorkSpaceName <p>工作空间名称</p>
+     * @param string $Region <p>区域</p>
+     * @param string $CreateTime <p>创建时间</p>
+     * @param string $UpdateTime <p>更新时间</p>
+     * @param integer $Status <p>1 未初始化 2 可用  -1 已删除</p>
+     * @param string $Description <p>工作空间描述</p>
+     * @param array $ClusterGroupSetItem <p>工作空间包含集群信息</p>
+     * @param array $RoleAuth <p>工作空间角色的信息</p>
+     * @param integer $RoleAuthCount <p>工作空间成员数量</p>
+     * @param string $WorkSpaceId <p>工作空间 SerialId</p>
+     * @param integer $JobsCount <p>1</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $Tags <p>空间标签</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -230,6 +242,15 @@ class WorkSpaceSetItem extends AbstractModel
 
         if (array_key_exists("JobsCount",$param) and $param["JobsCount"] !== null) {
             $this->JobsCount = $param["JobsCount"];
+        }
+
+        if (array_key_exists("Tags",$param) and $param["Tags"] !== null) {
+            $this->Tags = [];
+            foreach ($param["Tags"] as $key => $value){
+                $obj = new Tag();
+                $obj->deserialize($value);
+                array_push($this->Tags, $obj);
+            }
         }
     }
 }

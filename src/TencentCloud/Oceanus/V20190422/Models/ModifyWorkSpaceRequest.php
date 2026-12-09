@@ -20,34 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyWorkSpace请求参数结构体
  *
- * @method string getWorkSpaceId() 获取工作空间 SerialId
- * @method void setWorkSpaceId(string $WorkSpaceId) 设置工作空间 SerialId
- * @method string getWorkSpaceName() 获取待修改的工作空间名称
- * @method void setWorkSpaceName(string $WorkSpaceName) 设置待修改的工作空间名称
- * @method string getDescription() 获取待修改的工作空间备注
- * @method void setDescription(string $Description) 设置待修改的工作空间备注
+ * @method string getWorkSpaceId() 获取<p>工作空间 SerialId</p>
+ * @method void setWorkSpaceId(string $WorkSpaceId) 设置<p>工作空间 SerialId</p>
+ * @method string getWorkSpaceName() 获取<p>待修改的工作空间名称</p>
+ * @method void setWorkSpaceName(string $WorkSpaceName) 设置<p>待修改的工作空间名称</p>
+ * @method string getDescription() 获取<p>待修改的工作空间备注</p>
+ * @method void setDescription(string $Description) 设置<p>待修改的工作空间备注</p>
+ * @method array getReplaceTags() 获取<p>可替换标签</p>
+ * @method void setReplaceTags(array $ReplaceTags) 设置<p>可替换标签</p>
+ * @method array getDeleteTags() 获取<p>需删除标签</p>
+ * @method void setDeleteTags(array $DeleteTags) 设置<p>需删除标签</p>
  */
 class ModifyWorkSpaceRequest extends AbstractModel
 {
     /**
-     * @var string 工作空间 SerialId
+     * @var string <p>工作空间 SerialId</p>
      */
     public $WorkSpaceId;
 
     /**
-     * @var string 待修改的工作空间名称
+     * @var string <p>待修改的工作空间名称</p>
      */
     public $WorkSpaceName;
 
     /**
-     * @var string 待修改的工作空间备注
+     * @var string <p>待修改的工作空间备注</p>
      */
     public $Description;
 
     /**
-     * @param string $WorkSpaceId 工作空间 SerialId
-     * @param string $WorkSpaceName 待修改的工作空间名称
-     * @param string $Description 待修改的工作空间备注
+     * @var array <p>可替换标签</p>
+     */
+    public $ReplaceTags;
+
+    /**
+     * @var array <p>需删除标签</p>
+     */
+    public $DeleteTags;
+
+    /**
+     * @param string $WorkSpaceId <p>工作空间 SerialId</p>
+     * @param string $WorkSpaceName <p>待修改的工作空间名称</p>
+     * @param string $Description <p>待修改的工作空间备注</p>
+     * @param array $ReplaceTags <p>可替换标签</p>
+     * @param array $DeleteTags <p>需删除标签</p>
      */
     function __construct()
     {
@@ -72,6 +88,24 @@ class ModifyWorkSpaceRequest extends AbstractModel
 
         if (array_key_exists("Description",$param) and $param["Description"] !== null) {
             $this->Description = $param["Description"];
+        }
+
+        if (array_key_exists("ReplaceTags",$param) and $param["ReplaceTags"] !== null) {
+            $this->ReplaceTags = [];
+            foreach ($param["ReplaceTags"] as $key => $value){
+                $obj = new Tag();
+                $obj->deserialize($value);
+                array_push($this->ReplaceTags, $obj);
+            }
+        }
+
+        if (array_key_exists("DeleteTags",$param) and $param["DeleteTags"] !== null) {
+            $this->DeleteTags = [];
+            foreach ($param["DeleteTags"] as $key => $value){
+                $obj = new DeletedTag();
+                $obj->deserialize($value);
+                array_push($this->DeleteTags, $obj);
+            }
         }
     }
 }

@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteDomainBatch请求参数结构体
  *
- * @method array getDomainList() 获取域名数组
- * @method void setDomainList(array $DomainList) 设置域名数组
+ * @method array getDomainList() 获取<p>域名数组</p>
+ * @method void setDomainList(array $DomainList) 设置<p>域名数组</p>
  */
 class DeleteDomainBatchRequest extends AbstractModel
 {
     /**
-     * @var array 域名数组
+     * @var array <p>域名数组</p>
      */
     public $DomainList;
 
     /**
-     * @param array $DomainList 域名数组
+     * @param array $DomainList <p>域名数组</p>
      */
     function __construct()
     {

@@ -20,26 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 创建资源通用结果
  *
- * @method string getID() 获取对应的id 值
- * @method void setID(string $ID) 设置对应的id 值
- * @method boolean getSuccess() 获取是否成功
- * @method void setSuccess(boolean $Success) 设置是否成功
+ * @method string getID() 获取<p>对应的id 值</p>
+ * @method void setID(string $ID) 设置<p>对应的id 值</p>
+ * @method boolean getSuccess() 获取<p>是否成功</p>
+ * @method void setSuccess(boolean $Success) 设置<p>是否成功</p>
+ * @method AIGWAISourceProbeInfo getProbe() 获取<p>数据库来源创建/修改时的连通性复测结果</p>
+ * @method void setProbe(AIGWAISourceProbeInfo $Probe) 设置<p>数据库来源创建/修改时的连通性复测结果</p>
  */
 class CNAPIGwCreateCommonResult extends AbstractModel
 {
     /**
-     * @var string 对应的id 值
+     * @var string <p>对应的id 值</p>
      */
     public $ID;
 
     /**
-     * @var boolean 是否成功
+     * @var boolean <p>是否成功</p>
      */
     public $Success;
 
     /**
-     * @param string $ID 对应的id 值
-     * @param boolean $Success 是否成功
+     * @var AIGWAISourceProbeInfo <p>数据库来源创建/修改时的连通性复测结果</p>
+     */
+    public $Probe;
+
+    /**
+     * @param string $ID <p>对应的id 值</p>
+     * @param boolean $Success <p>是否成功</p>
+     * @param AIGWAISourceProbeInfo $Probe <p>数据库来源创建/修改时的连通性复测结果</p>
      */
     function __construct()
     {
@@ -60,6 +68,11 @@ class CNAPIGwCreateCommonResult extends AbstractModel
 
         if (array_key_exists("Success",$param) and $param["Success"] !== null) {
             $this->Success = $param["Success"];
+        }
+
+        if (array_key_exists("Probe",$param) and $param["Probe"] !== null) {
+            $this->Probe = new AIGWAISourceProbeInfo();
+            $this->Probe->deserialize($param["Probe"]);
         }
     }
 }

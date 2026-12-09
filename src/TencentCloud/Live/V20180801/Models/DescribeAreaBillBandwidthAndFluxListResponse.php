@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeAreaBillBandwidthAndFluxList返回参数结构体
  *
- * @method array getDataInfoList() 获取明细数据信息。
- * @method void setDataInfoList(array $DataInfoList) 设置明细数据信息。
+ * @method array getDataInfoList() 获取<p>明细数据信息。</p>
+ * @method void setDataInfoList(array $DataInfoList) 设置<p>明细数据信息。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeAreaBillBandwidthAndFluxListResponse extends AbstractModel
 {
     /**
-     * @var array 明细数据信息。
+     * @var array <p>明细数据信息。</p>
      */
     public $DataInfoList;
 
@@ -38,7 +38,7 @@ class DescribeAreaBillBandwidthAndFluxListResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param array $DataInfoList 明细数据信息。
+     * @param array $DataInfoList <p>明细数据信息。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

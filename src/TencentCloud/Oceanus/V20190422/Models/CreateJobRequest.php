@@ -20,122 +20,138 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateJob请求参数结构体
  *
- * @method string getName() 获取作业名称，允许输入长度小于50个字符的中文、英文、数字、-（横线）、_（下划线）、.（点），且符号必须半角字符。注意作业名不能和现有作业同名
- * @method void setName(string $Name) 设置作业名称，允许输入长度小于50个字符的中文、英文、数字、-（横线）、_（下划线）、.（点），且符号必须半角字符。注意作业名不能和现有作业同名
- * @method integer getJobType() 获取作业的类型，1 表示 SQL 作业，2 表示 JAR 作业
- * @method void setJobType(integer $JobType) 设置作业的类型，1 表示 SQL 作业，2 表示 JAR 作业
- * @method integer getClusterType() 获取集群的类型，1 表示共享集群，2 表示独享集群
- * @method void setClusterType(integer $ClusterType) 设置集群的类型，1 表示共享集群，2 表示独享集群
- * @method string getClusterId() 获取当 ClusterType=2 时，必选，用来指定该作业提交的独享集群 ID
- * @method void setClusterId(string $ClusterId) 设置当 ClusterType=2 时，必选，用来指定该作业提交的独享集群 ID
- * @method integer getCuMem() 获取设置每 CU 的内存规格，单位为 GB，支持 2、4、8、16（需申请开通白名单后使用）。默认为 4，即 1 CU 对应 4 GB 的运行内存
- * @method void setCuMem(integer $CuMem) 设置设置每 CU 的内存规格，单位为 GB，支持 2、4、8、16（需申请开通白名单后使用）。默认为 4，即 1 CU 对应 4 GB 的运行内存
- * @method string getRemark() 获取作业的备注信息，可以随意设置
- * @method void setRemark(string $Remark) 设置作业的备注信息，可以随意设置
- * @method string getFolderId() 获取作业名所属文件夹ID，根目录为"root"
- * @method void setFolderId(string $FolderId) 设置作业名所属文件夹ID，根目录为"root"
- * @method string getFlinkVersion() 获取作业运行的Flink版本
- * @method void setFlinkVersion(string $FlinkVersion) 设置作业运行的Flink版本
- * @method string getWorkSpaceId() 获取工作空间 SerialId
- * @method void setWorkSpaceId(string $WorkSpaceId) 设置工作空间 SerialId
- * @method array getTags() 获取作业标签
- * @method void setTags(array $Tags) 设置作业标签
- * @method string getDescription() 获取作业描述
- * @method void setDescription(string $Description) 设置作业描述
- * @method integer getOpenJobDefaultAlarm() 获取开启默认告警
- * @method void setOpenJobDefaultAlarm(integer $OpenJobDefaultAlarm) 设置开启默认告警
- * @method integer getUid() 获取用户Uid
- * @method void setUid(integer $Uid) 设置用户Uid
- * @method string getJdkVersion() 获取jdk版本
- * @method void setJdkVersion(string $JdkVersion) 设置jdk版本
+ * @method string getName() 获取<p>作业名称，允许输入长度小于50个字符的中文、英文、数字、-（横线）、_（下划线）、.（点），且符号必须半角字符。注意作业名不能和现有作业同名</p>
+ * @method void setName(string $Name) 设置<p>作业名称，允许输入长度小于50个字符的中文、英文、数字、-（横线）、_（下划线）、.（点），且符号必须半角字符。注意作业名不能和现有作业同名</p>
+ * @method integer getJobType() 获取<p>作业的类型，1 表示 SQL 作业，2 表示 JAR 作业</p>
+ * @method void setJobType(integer $JobType) 设置<p>作业的类型，1 表示 SQL 作业，2 表示 JAR 作业</p>
+ * @method integer getClusterType() 获取<p>集群的类型，1 表示共享集群，2 表示独享集群</p>
+ * @method void setClusterType(integer $ClusterType) 设置<p>集群的类型，1 表示共享集群，2 表示独享集群</p>
+ * @method string getClusterId() 获取<p>当 ClusterType=2 时，必选，用来指定该作业提交的独享集群 ID</p>
+ * @method void setClusterId(string $ClusterId) 设置<p>当 ClusterType=2 时，必选，用来指定该作业提交的独享集群 ID</p>
+ * @method integer getCuMem() 获取<p>设置每 CU 的内存规格，单位为 GB，支持 2、4、8、16（需申请开通白名单后使用）。默认为 4，即 1 CU 对应 4 GB 的运行内存</p>
+ * @method void setCuMem(integer $CuMem) 设置<p>设置每 CU 的内存规格，单位为 GB，支持 2、4、8、16（需申请开通白名单后使用）。默认为 4，即 1 CU 对应 4 GB 的运行内存</p>
+ * @method string getRemark() 获取<p>作业的备注信息，可以随意设置</p>
+ * @method void setRemark(string $Remark) 设置<p>作业的备注信息，可以随意设置</p>
+ * @method string getFolderId() 获取<p>作业名所属文件夹ID，根目录为&quot;root&quot;</p>
+ * @method void setFolderId(string $FolderId) 设置<p>作业名所属文件夹ID，根目录为&quot;root&quot;</p>
+ * @method string getFlinkVersion() 获取<p>作业运行的Flink版本</p>
+ * @method void setFlinkVersion(string $FlinkVersion) 设置<p>作业运行的Flink版本</p>
+ * @method string getWorkSpaceId() 获取<p>工作空间 SerialId</p>
+ * @method void setWorkSpaceId(string $WorkSpaceId) 设置<p>工作空间 SerialId</p>
+ * @method array getTags() 获取<p>作业标签</p>
+ * @method void setTags(array $Tags) 设置<p>作业标签</p>
+ * @method string getDescription() 获取<p>作业描述</p>
+ * @method void setDescription(string $Description) 设置<p>作业描述</p>
+ * @method integer getOpenJobDefaultAlarm() 获取<p>开启默认告警</p>
+ * @method void setOpenJobDefaultAlarm(integer $OpenJobDefaultAlarm) 设置<p>开启默认告警</p>
+ * @method integer getUid() 获取<p>用户Uid</p>
+ * @method void setUid(integer $Uid) 设置<p>用户Uid</p>
+ * @method string getJdkVersion() 获取<p>jdk版本</p>
+ * @method void setJdkVersion(string $JdkVersion) 设置<p>jdk版本</p>
+ * @method integer getRunningMode() 获取<p>运行模式</p><p>枚举值：</p><ul><li>0： 流</li><li>1： 批</li><li>2： 增量</li></ul>
+ * @method void setRunningMode(integer $RunningMode) 设置<p>运行模式</p><p>枚举值：</p><ul><li>0： 流</li><li>1： 批</li><li>2： 增量</li></ul>
+ * @method integer getScheduleEnabled() 获取<p>增量作业开启调度</p>
+ * @method void setScheduleEnabled(integer $ScheduleEnabled) 设置<p>增量作业开启调度</p>
  */
 class CreateJobRequest extends AbstractModel
 {
     /**
-     * @var string 作业名称，允许输入长度小于50个字符的中文、英文、数字、-（横线）、_（下划线）、.（点），且符号必须半角字符。注意作业名不能和现有作业同名
+     * @var string <p>作业名称，允许输入长度小于50个字符的中文、英文、数字、-（横线）、_（下划线）、.（点），且符号必须半角字符。注意作业名不能和现有作业同名</p>
      */
     public $Name;
 
     /**
-     * @var integer 作业的类型，1 表示 SQL 作业，2 表示 JAR 作业
+     * @var integer <p>作业的类型，1 表示 SQL 作业，2 表示 JAR 作业</p>
      */
     public $JobType;
 
     /**
-     * @var integer 集群的类型，1 表示共享集群，2 表示独享集群
+     * @var integer <p>集群的类型，1 表示共享集群，2 表示独享集群</p>
      */
     public $ClusterType;
 
     /**
-     * @var string 当 ClusterType=2 时，必选，用来指定该作业提交的独享集群 ID
+     * @var string <p>当 ClusterType=2 时，必选，用来指定该作业提交的独享集群 ID</p>
      */
     public $ClusterId;
 
     /**
-     * @var integer 设置每 CU 的内存规格，单位为 GB，支持 2、4、8、16（需申请开通白名单后使用）。默认为 4，即 1 CU 对应 4 GB 的运行内存
+     * @var integer <p>设置每 CU 的内存规格，单位为 GB，支持 2、4、8、16（需申请开通白名单后使用）。默认为 4，即 1 CU 对应 4 GB 的运行内存</p>
      */
     public $CuMem;
 
     /**
-     * @var string 作业的备注信息，可以随意设置
+     * @var string <p>作业的备注信息，可以随意设置</p>
      */
     public $Remark;
 
     /**
-     * @var string 作业名所属文件夹ID，根目录为"root"
+     * @var string <p>作业名所属文件夹ID，根目录为&quot;root&quot;</p>
      */
     public $FolderId;
 
     /**
-     * @var string 作业运行的Flink版本
+     * @var string <p>作业运行的Flink版本</p>
      */
     public $FlinkVersion;
 
     /**
-     * @var string 工作空间 SerialId
+     * @var string <p>工作空间 SerialId</p>
      */
     public $WorkSpaceId;
 
     /**
-     * @var array 作业标签
+     * @var array <p>作业标签</p>
      */
     public $Tags;
 
     /**
-     * @var string 作业描述
+     * @var string <p>作业描述</p>
      */
     public $Description;
 
     /**
-     * @var integer 开启默认告警
+     * @var integer <p>开启默认告警</p>
      */
     public $OpenJobDefaultAlarm;
 
     /**
-     * @var integer 用户Uid
+     * @var integer <p>用户Uid</p>
      */
     public $Uid;
 
     /**
-     * @var string jdk版本
+     * @var string <p>jdk版本</p>
      */
     public $JdkVersion;
 
     /**
-     * @param string $Name 作业名称，允许输入长度小于50个字符的中文、英文、数字、-（横线）、_（下划线）、.（点），且符号必须半角字符。注意作业名不能和现有作业同名
-     * @param integer $JobType 作业的类型，1 表示 SQL 作业，2 表示 JAR 作业
-     * @param integer $ClusterType 集群的类型，1 表示共享集群，2 表示独享集群
-     * @param string $ClusterId 当 ClusterType=2 时，必选，用来指定该作业提交的独享集群 ID
-     * @param integer $CuMem 设置每 CU 的内存规格，单位为 GB，支持 2、4、8、16（需申请开通白名单后使用）。默认为 4，即 1 CU 对应 4 GB 的运行内存
-     * @param string $Remark 作业的备注信息，可以随意设置
-     * @param string $FolderId 作业名所属文件夹ID，根目录为"root"
-     * @param string $FlinkVersion 作业运行的Flink版本
-     * @param string $WorkSpaceId 工作空间 SerialId
-     * @param array $Tags 作业标签
-     * @param string $Description 作业描述
-     * @param integer $OpenJobDefaultAlarm 开启默认告警
-     * @param integer $Uid 用户Uid
-     * @param string $JdkVersion jdk版本
+     * @var integer <p>运行模式</p><p>枚举值：</p><ul><li>0： 流</li><li>1： 批</li><li>2： 增量</li></ul>
+     */
+    public $RunningMode;
+
+    /**
+     * @var integer <p>增量作业开启调度</p>
+     */
+    public $ScheduleEnabled;
+
+    /**
+     * @param string $Name <p>作业名称，允许输入长度小于50个字符的中文、英文、数字、-（横线）、_（下划线）、.（点），且符号必须半角字符。注意作业名不能和现有作业同名</p>
+     * @param integer $JobType <p>作业的类型，1 表示 SQL 作业，2 表示 JAR 作业</p>
+     * @param integer $ClusterType <p>集群的类型，1 表示共享集群，2 表示独享集群</p>
+     * @param string $ClusterId <p>当 ClusterType=2 时，必选，用来指定该作业提交的独享集群 ID</p>
+     * @param integer $CuMem <p>设置每 CU 的内存规格，单位为 GB，支持 2、4、8、16（需申请开通白名单后使用）。默认为 4，即 1 CU 对应 4 GB 的运行内存</p>
+     * @param string $Remark <p>作业的备注信息，可以随意设置</p>
+     * @param string $FolderId <p>作业名所属文件夹ID，根目录为&quot;root&quot;</p>
+     * @param string $FlinkVersion <p>作业运行的Flink版本</p>
+     * @param string $WorkSpaceId <p>工作空间 SerialId</p>
+     * @param array $Tags <p>作业标签</p>
+     * @param string $Description <p>作业描述</p>
+     * @param integer $OpenJobDefaultAlarm <p>开启默认告警</p>
+     * @param integer $Uid <p>用户Uid</p>
+     * @param string $JdkVersion <p>jdk版本</p>
+     * @param integer $RunningMode <p>运行模式</p><p>枚举值：</p><ul><li>0： 流</li><li>1： 批</li><li>2： 增量</li></ul>
+     * @param integer $ScheduleEnabled <p>增量作业开启调度</p>
      */
     function __construct()
     {
@@ -209,6 +225,14 @@ class CreateJobRequest extends AbstractModel
 
         if (array_key_exists("JdkVersion",$param) and $param["JdkVersion"] !== null) {
             $this->JdkVersion = $param["JdkVersion"];
+        }
+
+        if (array_key_exists("RunningMode",$param) and $param["RunningMode"] !== null) {
+            $this->RunningMode = $param["RunningMode"];
+        }
+
+        if (array_key_exists("ScheduleEnabled",$param) and $param["ScheduleEnabled"] !== null) {
+            $this->ScheduleEnabled = $param["ScheduleEnabled"];
         }
     }
 }

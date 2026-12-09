@@ -20,66 +20,74 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyJob请求参数结构体
  *
- * @method string getJobId() 获取作业Id
- * @method void setJobId(string $JobId) 设置作业Id
- * @method string getName() 获取作业名称，支持长度小于50的中文/英文/数字/”-”/”_”/”.”，不能重名
- * @method void setName(string $Name) 设置作业名称，支持长度小于50的中文/英文/数字/”-”/”_”/”.”，不能重名
- * @method string getRemark() 获取描述
- * @method void setRemark(string $Remark) 设置描述
- * @method string getTargetFolderId() 获取拖拽文件需传入此参数
- * @method void setTargetFolderId(string $TargetFolderId) 设置拖拽文件需传入此参数
- * @method string getWorkSpaceId() 获取工作空间 SerialId
- * @method void setWorkSpaceId(string $WorkSpaceId) 设置工作空间 SerialId
- * @method string getDescription() 获取作业描述
- * @method void setDescription(string $Description) 设置作业描述
- * @method integer getContinueAlarm() 获取停止持续告警
- * @method void setContinueAlarm(integer $ContinueAlarm) 设置停止持续告警
+ * @method string getJobId() 获取<p>作业Id</p>
+ * @method void setJobId(string $JobId) 设置<p>作业Id</p>
+ * @method string getName() 获取<p>作业名称，支持长度小于50的中文/英文/数字/”-”/”_”/”.”，不能重名</p>
+ * @method void setName(string $Name) 设置<p>作业名称，支持长度小于50的中文/英文/数字/”-”/”_”/”.”，不能重名</p>
+ * @method string getRemark() 获取<p>描述</p>
+ * @method void setRemark(string $Remark) 设置<p>描述</p>
+ * @method string getTargetFolderId() 获取<p>拖拽文件需传入此参数</p>
+ * @method void setTargetFolderId(string $TargetFolderId) 设置<p>拖拽文件需传入此参数</p>
+ * @method string getWorkSpaceId() 获取<p>工作空间 SerialId</p>
+ * @method void setWorkSpaceId(string $WorkSpaceId) 设置<p>工作空间 SerialId</p>
+ * @method string getDescription() 获取<p>作业描述</p>
+ * @method void setDescription(string $Description) 设置<p>作业描述</p>
+ * @method integer getContinueAlarm() 获取<p>停止持续告警</p>
+ * @method void setContinueAlarm(integer $ContinueAlarm) 设置<p>停止持续告警</p>
+ * @method integer getScheduleEnabled() 获取<p>增量作业调度开关</p>
+ * @method void setScheduleEnabled(integer $ScheduleEnabled) 设置<p>增量作业调度开关</p>
  */
 class ModifyJobRequest extends AbstractModel
 {
     /**
-     * @var string 作业Id
+     * @var string <p>作业Id</p>
      */
     public $JobId;
 
     /**
-     * @var string 作业名称，支持长度小于50的中文/英文/数字/”-”/”_”/”.”，不能重名
+     * @var string <p>作业名称，支持长度小于50的中文/英文/数字/”-”/”_”/”.”，不能重名</p>
      */
     public $Name;
 
     /**
-     * @var string 描述
+     * @var string <p>描述</p>
      */
     public $Remark;
 
     /**
-     * @var string 拖拽文件需传入此参数
+     * @var string <p>拖拽文件需传入此参数</p>
      */
     public $TargetFolderId;
 
     /**
-     * @var string 工作空间 SerialId
+     * @var string <p>工作空间 SerialId</p>
      */
     public $WorkSpaceId;
 
     /**
-     * @var string 作业描述
+     * @var string <p>作业描述</p>
      */
     public $Description;
 
     /**
-     * @var integer 停止持续告警
+     * @var integer <p>停止持续告警</p>
      */
     public $ContinueAlarm;
 
     /**
-     * @param string $JobId 作业Id
-     * @param string $Name 作业名称，支持长度小于50的中文/英文/数字/”-”/”_”/”.”，不能重名
-     * @param string $Remark 描述
-     * @param string $TargetFolderId 拖拽文件需传入此参数
-     * @param string $WorkSpaceId 工作空间 SerialId
-     * @param string $Description 作业描述
-     * @param integer $ContinueAlarm 停止持续告警
+     * @var integer <p>增量作业调度开关</p>
+     */
+    public $ScheduleEnabled;
+
+    /**
+     * @param string $JobId <p>作业Id</p>
+     * @param string $Name <p>作业名称，支持长度小于50的中文/英文/数字/”-”/”_”/”.”，不能重名</p>
+     * @param string $Remark <p>描述</p>
+     * @param string $TargetFolderId <p>拖拽文件需传入此参数</p>
+     * @param string $WorkSpaceId <p>工作空间 SerialId</p>
+     * @param string $Description <p>作业描述</p>
+     * @param integer $ContinueAlarm <p>停止持续告警</p>
+     * @param integer $ScheduleEnabled <p>增量作业调度开关</p>
      */
     function __construct()
     {
@@ -120,6 +128,10 @@ class ModifyJobRequest extends AbstractModel
 
         if (array_key_exists("ContinueAlarm",$param) and $param["ContinueAlarm"] !== null) {
             $this->ContinueAlarm = $param["ContinueAlarm"];
+        }
+
+        if (array_key_exists("ScheduleEnabled",$param) and $param["ScheduleEnabled"] !== null) {
+            $this->ScheduleEnabled = $param["ScheduleEnabled"];
         }
     }
 }

@@ -20,26 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 节省计划覆盖率聚合数据
  *
- * @method string getDatePoint() 获取聚合时间维度，按天聚合格式为yyyy-MM-dd，按月聚合格式为yyyy-MM
- * @method void setDatePoint(string $DatePoint) 设置聚合时间维度，按天聚合格式为yyyy-MM-dd，按月聚合格式为yyyy-MM
- * @method float getRate() 获取覆盖率结果，取值[0, 100]
- * @method void setRate(float $Rate) 设置覆盖率结果，取值[0, 100]
+ * @method string getDatePoint() 获取<p>聚合时间维度，按天聚合格式为yyyy-MM-dd，按月聚合格式为yyyy-MM</p>
+ * @method void setDatePoint(string $DatePoint) 设置<p>聚合时间维度，按天聚合格式为yyyy-MM-dd，按月聚合格式为yyyy-MM</p>
+ * @method float getRate() 获取<p>覆盖率结果，取值[0, 100]</p>
+ * @method void setRate(float $Rate) 设置<p>覆盖率结果，取值[0, 100]</p>
+ * @method float getSpCoveredAmount() 获取<p>节省计划覆盖金额（即节省计划支付金额）</p>
+ * @method void setSpCoveredAmount(float $SpCoveredAmount) 设置<p>节省计划覆盖金额（即节省计划支付金额）</p>
+ * @method float getSpUncoveredAmount() 获取<p>节省计划未覆盖金额（即优惠后总价）</p>
+ * @method void setSpUncoveredAmount(float $SpUncoveredAmount) 设置<p>节省计划未覆盖金额（即优惠后总价）</p>
  */
 class SavingPlanCoverageRate extends AbstractModel
 {
     /**
-     * @var string 聚合时间维度，按天聚合格式为yyyy-MM-dd，按月聚合格式为yyyy-MM
+     * @var string <p>聚合时间维度，按天聚合格式为yyyy-MM-dd，按月聚合格式为yyyy-MM</p>
      */
     public $DatePoint;
 
     /**
-     * @var float 覆盖率结果，取值[0, 100]
+     * @var float <p>覆盖率结果，取值[0, 100]</p>
      */
     public $Rate;
 
     /**
-     * @param string $DatePoint 聚合时间维度，按天聚合格式为yyyy-MM-dd，按月聚合格式为yyyy-MM
-     * @param float $Rate 覆盖率结果，取值[0, 100]
+     * @var float <p>节省计划覆盖金额（即节省计划支付金额）</p>
+     */
+    public $SpCoveredAmount;
+
+    /**
+     * @var float <p>节省计划未覆盖金额（即优惠后总价）</p>
+     */
+    public $SpUncoveredAmount;
+
+    /**
+     * @param string $DatePoint <p>聚合时间维度，按天聚合格式为yyyy-MM-dd，按月聚合格式为yyyy-MM</p>
+     * @param float $Rate <p>覆盖率结果，取值[0, 100]</p>
+     * @param float $SpCoveredAmount <p>节省计划覆盖金额（即节省计划支付金额）</p>
+     * @param float $SpUncoveredAmount <p>节省计划未覆盖金额（即优惠后总价）</p>
      */
     function __construct()
     {
@@ -60,6 +76,14 @@ class SavingPlanCoverageRate extends AbstractModel
 
         if (array_key_exists("Rate",$param) and $param["Rate"] !== null) {
             $this->Rate = $param["Rate"];
+        }
+
+        if (array_key_exists("SpCoveredAmount",$param) and $param["SpCoveredAmount"] !== null) {
+            $this->SpCoveredAmount = $param["SpCoveredAmount"];
+        }
+
+        if (array_key_exists("SpUncoveredAmount",$param) and $param["SpUncoveredAmount"] !== null) {
+            $this->SpUncoveredAmount = $param["SpUncoveredAmount"];
         }
     }
 }

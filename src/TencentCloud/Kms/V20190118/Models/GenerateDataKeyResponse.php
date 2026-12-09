@@ -20,53 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GenerateDataKey返回参数结构体
  *
- * @method string getKeyId() 获取CMK的全局唯一标识
- * @method void setKeyId(string $KeyId) 设置CMK的全局唯一标识
- * @method string getPlaintext() 获取若调用时未提供 EncryptionPublicKey，该字段值为生成的数据密钥 DataKey 的 Base64 编码的明文，需进行 Base64 解码以获取 DataKey 明文。
-若调用时提供了 EncryptionPublicKey，则该字段值为使用 EncryptionPublicKey 公钥进行非对称加密后的 Base64 编码的密文。需在 Base64 解码后，使用用户上传的公钥对应的私钥进行进一步解密，以获取 DataKey 明文。
- * @method void setPlaintext(string $Plaintext) 设置若调用时未提供 EncryptionPublicKey，该字段值为生成的数据密钥 DataKey 的 Base64 编码的明文，需进行 Base64 解码以获取 DataKey 明文。
-若调用时提供了 EncryptionPublicKey，则该字段值为使用 EncryptionPublicKey 公钥进行非对称加密后的 Base64 编码的密文。需在 Base64 解码后，使用用户上传的公钥对应的私钥进行进一步解密，以获取 DataKey 明文。
- * @method string getCiphertextBlob() 获取数据密钥DataKey加密后的密文，用户需要自行保存该密文，KMS不托管用户的数据密钥。可以通过Decrypt接口从CiphertextBlob中获取数据密钥DataKey明文
- * @method void setCiphertextBlob(string $CiphertextBlob) 设置数据密钥DataKey加密后的密文，用户需要自行保存该密文，KMS不托管用户的数据密钥。可以通过Decrypt接口从CiphertextBlob中获取数据密钥DataKey明文
- * @method string getDataKeyId() 获取DataKey的全局唯一标识,当KMS托管数据密钥时返回。
- * @method void setDataKeyId(string $DataKeyId) 设置DataKey的全局唯一标识,当KMS托管数据密钥时返回。
- * @method integer getTagCode() 获取标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误
- * @method void setTagCode(integer $TagCode) 设置标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误
- * @method string getTagMsg() 获取标签操作的返回信息
- * @method void setTagMsg(string $TagMsg) 设置标签操作的返回信息
+ * @method string getKeyId() 获取<p>CMK的全局唯一标识</p>
+ * @method void setKeyId(string $KeyId) 设置<p>CMK的全局唯一标识</p>
+ * @method string getPlaintext() 获取<p>若调用时未提供 EncryptionPublicKey，该字段值为生成的数据密钥 DataKey 的 Base64 编码的明文，需进行 Base64 解码以获取 DataKey 明文。<br>若调用时提供了 EncryptionPublicKey，则该字段值为使用 EncryptionPublicKey 公钥进行非对称加密后的 Base64 编码的密文。需在 Base64 解码后，使用用户上传的公钥对应的私钥进行进一步解密，以获取 DataKey 明文。</p>
+ * @method void setPlaintext(string $Plaintext) 设置<p>若调用时未提供 EncryptionPublicKey，该字段值为生成的数据密钥 DataKey 的 Base64 编码的明文，需进行 Base64 解码以获取 DataKey 明文。<br>若调用时提供了 EncryptionPublicKey，则该字段值为使用 EncryptionPublicKey 公钥进行非对称加密后的 Base64 编码的密文。需在 Base64 解码后，使用用户上传的公钥对应的私钥进行进一步解密，以获取 DataKey 明文。</p>
+ * @method string getCiphertextBlob() 获取<p>数据密钥DataKey加密后的密文，用户需要自行保存该密文，KMS不托管用户的数据密钥。可以通过Decrypt接口从CiphertextBlob中获取数据密钥DataKey明文</p>
+ * @method void setCiphertextBlob(string $CiphertextBlob) 设置<p>数据密钥DataKey加密后的密文，用户需要自行保存该密文，KMS不托管用户的数据密钥。可以通过Decrypt接口从CiphertextBlob中获取数据密钥DataKey明文</p>
+ * @method string getDataKeyId() 获取<p>DataKey的全局唯一标识,当KMS托管数据密钥时返回。</p>
+ * @method void setDataKeyId(string $DataKeyId) 设置<p>DataKey的全局唯一标识,当KMS托管数据密钥时返回。</p>
+ * @method integer getTagCode() 获取<p>标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误</p>
+ * @method void setTagCode(integer $TagCode) 设置<p>标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误</p>
+ * @method string getTagMsg() 获取<p>标签操作的返回信息</p>
+ * @method void setTagMsg(string $TagMsg) 设置<p>标签操作的返回信息</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class GenerateDataKeyResponse extends AbstractModel
 {
     /**
-     * @var string CMK的全局唯一标识
+     * @var string <p>CMK的全局唯一标识</p>
      */
     public $KeyId;
 
     /**
-     * @var string 若调用时未提供 EncryptionPublicKey，该字段值为生成的数据密钥 DataKey 的 Base64 编码的明文，需进行 Base64 解码以获取 DataKey 明文。
-若调用时提供了 EncryptionPublicKey，则该字段值为使用 EncryptionPublicKey 公钥进行非对称加密后的 Base64 编码的密文。需在 Base64 解码后，使用用户上传的公钥对应的私钥进行进一步解密，以获取 DataKey 明文。
+     * @var string <p>若调用时未提供 EncryptionPublicKey，该字段值为生成的数据密钥 DataKey 的 Base64 编码的明文，需进行 Base64 解码以获取 DataKey 明文。<br>若调用时提供了 EncryptionPublicKey，则该字段值为使用 EncryptionPublicKey 公钥进行非对称加密后的 Base64 编码的密文。需在 Base64 解码后，使用用户上传的公钥对应的私钥进行进一步解密，以获取 DataKey 明文。</p>
      */
     public $Plaintext;
 
     /**
-     * @var string 数据密钥DataKey加密后的密文，用户需要自行保存该密文，KMS不托管用户的数据密钥。可以通过Decrypt接口从CiphertextBlob中获取数据密钥DataKey明文
+     * @var string <p>数据密钥DataKey加密后的密文，用户需要自行保存该密文，KMS不托管用户的数据密钥。可以通过Decrypt接口从CiphertextBlob中获取数据密钥DataKey明文</p>
      */
     public $CiphertextBlob;
 
     /**
-     * @var string DataKey的全局唯一标识,当KMS托管数据密钥时返回。
+     * @var string <p>DataKey的全局唯一标识,当KMS托管数据密钥时返回。</p>
      */
     public $DataKeyId;
 
     /**
-     * @var integer 标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误
+     * @var integer <p>标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误</p>
      */
     public $TagCode;
 
     /**
-     * @var string 标签操作的返回信息
+     * @var string <p>标签操作的返回信息</p>
      */
     public $TagMsg;
 
@@ -76,13 +73,12 @@ class GenerateDataKeyResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $KeyId CMK的全局唯一标识
-     * @param string $Plaintext 若调用时未提供 EncryptionPublicKey，该字段值为生成的数据密钥 DataKey 的 Base64 编码的明文，需进行 Base64 解码以获取 DataKey 明文。
-若调用时提供了 EncryptionPublicKey，则该字段值为使用 EncryptionPublicKey 公钥进行非对称加密后的 Base64 编码的密文。需在 Base64 解码后，使用用户上传的公钥对应的私钥进行进一步解密，以获取 DataKey 明文。
-     * @param string $CiphertextBlob 数据密钥DataKey加密后的密文，用户需要自行保存该密文，KMS不托管用户的数据密钥。可以通过Decrypt接口从CiphertextBlob中获取数据密钥DataKey明文
-     * @param string $DataKeyId DataKey的全局唯一标识,当KMS托管数据密钥时返回。
-     * @param integer $TagCode 标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误
-     * @param string $TagMsg 标签操作的返回信息
+     * @param string $KeyId <p>CMK的全局唯一标识</p>
+     * @param string $Plaintext <p>若调用时未提供 EncryptionPublicKey，该字段值为生成的数据密钥 DataKey 的 Base64 编码的明文，需进行 Base64 解码以获取 DataKey 明文。<br>若调用时提供了 EncryptionPublicKey，则该字段值为使用 EncryptionPublicKey 公钥进行非对称加密后的 Base64 编码的密文。需在 Base64 解码后，使用用户上传的公钥对应的私钥进行进一步解密，以获取 DataKey 明文。</p>
+     * @param string $CiphertextBlob <p>数据密钥DataKey加密后的密文，用户需要自行保存该密文，KMS不托管用户的数据密钥。可以通过Decrypt接口从CiphertextBlob中获取数据密钥DataKey明文</p>
+     * @param string $DataKeyId <p>DataKey的全局唯一标识,当KMS托管数据密钥时返回。</p>
+     * @param integer $TagCode <p>标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误</p>
+     * @param string $TagMsg <p>标签操作的返回信息</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

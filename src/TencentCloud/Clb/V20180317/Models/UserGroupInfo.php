@@ -56,6 +56,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCreatedTime(string $CreatedTime) 设置<p>创建时间。「未分组」虚拟分组不返回此字段。</p>
  * @method string getModifiedTime() 获取<p>修改时间。「未分组」虚拟分组不返回此字段。</p>
  * @method void setModifiedTime(string $ModifiedTime) 设置<p>修改时间。「未分组」虚拟分组不返回此字段。</p>
+ * @method RotationConfig getRotationConfig() 获取<p>Key轮转配置</p>
+ * @method void setRotationConfig(RotationConfig $RotationConfig) 设置<p>Key轮转配置</p>
+ * @method integer getQoSPriority() 获取<p>用户组配置的业务优先级。</p><p>未设置及未分组项返回 null。上述请求到达后，将沿用实例级别的默认优先级。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setQoSPriority(integer $QoSPriority) 设置<p>用户组配置的业务优先级。</p><p>未设置及未分组项返回 null。上述请求到达后，将沿用实例级别的默认优先级。</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class UserGroupInfo extends AbstractModel
 {
@@ -142,6 +148,17 @@ class UserGroupInfo extends AbstractModel
     public $ModifiedTime;
 
     /**
+     * @var RotationConfig <p>Key轮转配置</p>
+     */
+    public $RotationConfig;
+
+    /**
+     * @var integer <p>用户组配置的业务优先级。</p><p>未设置及未分组项返回 null。上述请求到达后，将沿用实例级别的默认优先级。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $QoSPriority;
+
+    /**
      * @param string $UserGroupId <p>用户组ID。「未分组」虚拟分组固定为 ugrp-ungrouped。</p>
      * @param string $UserGroupName <p>用户组名称。「未分组」虚拟分组固定为 ungrouped。</p>
      * @param string $ModelRouterId <p>所属模型路由实例ID。</p>
@@ -160,6 +177,9 @@ class UserGroupInfo extends AbstractModel
      * @param array $Tags <p>标签列表。「未分组」虚拟分组为空数组。</p>
      * @param string $CreatedTime <p>创建时间。「未分组」虚拟分组不返回此字段。</p>
      * @param string $ModifiedTime <p>修改时间。「未分组」虚拟分组不返回此字段。</p>
+     * @param RotationConfig $RotationConfig <p>Key轮转配置</p>
+     * @param integer $QoSPriority <p>用户组配置的业务优先级。</p><p>未设置及未分组项返回 null。上述请求到达后，将沿用实例级别的默认优先级。</p>
+注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
     {
@@ -246,6 +266,15 @@ class UserGroupInfo extends AbstractModel
 
         if (array_key_exists("ModifiedTime",$param) and $param["ModifiedTime"] !== null) {
             $this->ModifiedTime = $param["ModifiedTime"];
+        }
+
+        if (array_key_exists("RotationConfig",$param) and $param["RotationConfig"] !== null) {
+            $this->RotationConfig = new RotationConfig();
+            $this->RotationConfig->deserialize($param["RotationConfig"]);
+        }
+
+        if (array_key_exists("QoSPriority",$param) and $param["QoSPriority"] !== null) {
+            $this->QoSPriority = $param["QoSPriority"];
         }
     }
 }

@@ -58,6 +58,14 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setAutoExpireTime(integer $AutoExpireTime) 设置<p>LITE 类型 Topic 专用：自动过期时间</p><p>单位：分钟</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method integer getCreateTime() 获取<p>主题创建时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setCreateTime(integer $CreateTime) 设置<p>主题创建时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method integer getUpdateTime() 获取<p>主题更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setUpdateTime(integer $UpdateTime) 设置<p>主题更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class TopicItem extends AbstractModel
 {
@@ -133,6 +141,18 @@ class TopicItem extends AbstractModel
     public $AutoExpireTime;
 
     /**
+     * @var integer <p>主题创建时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $CreateTime;
+
+    /**
+     * @var integer <p>主题更新时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $UpdateTime;
+
+    /**
      * @param string $InstanceId <p>实例ID</p>
      * @param string $Topic <p>主题名称</p>
      * @param string $TopicType <p>主题类型<br>NORMAL:普通消息,<br>FIFO:顺序消息,<br>DELAY:延时消息,<br>TRANSACTION:事务消息</p>
@@ -151,6 +171,10 @@ class TopicItem extends AbstractModel
      * @param boolean $AutoExpireDelete <p>LITE 类型 Topic 专用：是否开启自动过期删除</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param integer $AutoExpireTime <p>LITE 类型 Topic 专用：自动过期时间</p><p>单位：分钟</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $CreateTime <p>主题创建时间</p><p>单位：毫秒</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $UpdateTime <p>主题更新时间</p><p>单位：毫秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -221,6 +245,14 @@ class TopicItem extends AbstractModel
 
         if (array_key_exists("AutoExpireTime",$param) and $param["AutoExpireTime"] !== null) {
             $this->AutoExpireTime = $param["AutoExpireTime"];
+        }
+
+        if (array_key_exists("CreateTime",$param) and $param["CreateTime"] !== null) {
+            $this->CreateTime = $param["CreateTime"];
+        }
+
+        if (array_key_exists("UpdateTime",$param) and $param["UpdateTime"] !== null) {
+            $this->UpdateTime = $param["UpdateTime"];
         }
     }
 }

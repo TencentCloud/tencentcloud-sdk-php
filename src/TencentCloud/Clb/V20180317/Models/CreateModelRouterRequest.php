@@ -66,6 +66,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setImageConfig(ImageConfig $ImageConfig) 设置<p>Images 生图配置</p>
  * @method RealtimeConfig getRealtimeConfig() 获取<p>可选的 Realtime 路由配置，提供此参数时预置 realtime 能力的路由策略。</p><p>支持 SimpleShuffle、LeastBusy、CostBasedRouting；省略配置子字段时默认 RoutingStrategy=SimpleShuffle、NumRetries=2。配置及子字段不接受 null。</p>
  * @method void setRealtimeConfig(RealtimeConfig $RealtimeConfig) 设置<p>可选的 Realtime 路由配置，提供此参数时预置 realtime 能力的路由策略。</p><p>支持 SimpleShuffle、LeastBusy、CostBasedRouting；省略配置子字段时默认 RoutingStrategy=SimpleShuffle、NumRetries=2。配置及子字段不接受 null。</p>
+ * @method integer getInferenceTimeoutSeconds() 获取<p>推理总时限，单位秒，取值 1～900，不传默认 300</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
+ * @method void setInferenceTimeoutSeconds(integer $InferenceTimeoutSeconds) 设置<p>推理总时限，单位秒，取值 1～900，不传默认 300</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
  */
 class CreateModelRouterRequest extends AbstractModel
 {
@@ -185,6 +187,11 @@ class CreateModelRouterRequest extends AbstractModel
     public $RealtimeConfig;
 
     /**
+     * @var integer <p>推理总时限，单位秒，取值 1～900，不传默认 300</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
+     */
+    public $InferenceTimeoutSeconds;
+
+    /**
      * @param string $ModelRouterType <p>模型路由类型</p><p>枚举值：</p><ul><li>Shared： 共享型</li><li>Enterprise： 企业级</li></ul>
      * @param string $BudgetId <p>关联的积分预算ID</p>
      * @param string $CertId <p>证书ID</p><p>入参限制：当Scheme为HTTPS时，该参数必传</p>
@@ -208,6 +215,7 @@ class CreateModelRouterRequest extends AbstractModel
      * @param DecisionsConfig $DecisionsConfig <p>Decisions 调度配置</p>
      * @param ImageConfig $ImageConfig <p>Images 生图配置</p>
      * @param RealtimeConfig $RealtimeConfig <p>可选的 Realtime 路由配置，提供此参数时预置 realtime 能力的路由策略。</p><p>支持 SimpleShuffle、LeastBusy、CostBasedRouting；省略配置子字段时默认 RoutingStrategy=SimpleShuffle、NumRetries=2。配置及子字段不接受 null。</p>
+     * @param integer $InferenceTimeoutSeconds <p>推理总时限，单位秒，取值 1～900，不传默认 300</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
      */
     function __construct()
     {
@@ -327,6 +335,10 @@ class CreateModelRouterRequest extends AbstractModel
         if (array_key_exists("RealtimeConfig",$param) and $param["RealtimeConfig"] !== null) {
             $this->RealtimeConfig = new RealtimeConfig();
             $this->RealtimeConfig->deserialize($param["RealtimeConfig"]);
+        }
+
+        if (array_key_exists("InferenceTimeoutSeconds",$param) and $param["InferenceTimeoutSeconds"] !== null) {
+            $this->InferenceTimeoutSeconds = $param["InferenceTimeoutSeconds"];
         }
     }
 }

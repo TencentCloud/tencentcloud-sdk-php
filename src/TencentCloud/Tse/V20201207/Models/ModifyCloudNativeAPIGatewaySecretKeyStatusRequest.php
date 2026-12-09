@@ -22,10 +22,10 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getGatewayId() 获取<p>实例 ID</p>
  * @method void setGatewayId(string $GatewayId) 设置<p>实例 ID</p>
- * @method string getStatus() 获取<p>密钥状态。</p><p>枚举值：</p><ul><li>Enable：启用</li><li>Disable：禁用</li></ul>
- * @method void setStatus(string $Status) 设置<p>密钥状态。</p><p>枚举值：</p><ul><li>Enable：启用</li><li>Disable：禁用</li></ul>
  * @method string getSecretKeyId() 获取<p>密钥 ID（以 secret- 开头）。</p>
  * @method void setSecretKeyId(string $SecretKeyId) 设置<p>密钥 ID（以 secret- 开头）。</p>
+ * @method string getStatus() 获取<p>密钥状态。</p><p>枚举值：</p><ul><li>Enable：启用</li><li>Disable：禁用</li></ul>
+ * @method void setStatus(string $Status) 设置<p>密钥状态。</p><p>枚举值：</p><ul><li>Enable：启用</li><li>Disable：禁用</li></ul>
  */
 class ModifyCloudNativeAPIGatewaySecretKeyStatusRequest extends AbstractModel
 {
@@ -35,19 +35,19 @@ class ModifyCloudNativeAPIGatewaySecretKeyStatusRequest extends AbstractModel
     public $GatewayId;
 
     /**
-     * @var string <p>密钥状态。</p><p>枚举值：</p><ul><li>Enable：启用</li><li>Disable：禁用</li></ul>
-     */
-    public $Status;
-
-    /**
      * @var string <p>密钥 ID（以 secret- 开头）。</p>
      */
     public $SecretKeyId;
 
     /**
+     * @var string <p>密钥状态。</p><p>枚举值：</p><ul><li>Enable：启用</li><li>Disable：禁用</li></ul>
+     */
+    public $Status;
+
+    /**
      * @param string $GatewayId <p>实例 ID</p>
-     * @param string $Status <p>密钥状态。</p><p>枚举值：</p><ul><li>Enable：启用</li><li>Disable：禁用</li></ul>
      * @param string $SecretKeyId <p>密钥 ID（以 secret- 开头）。</p>
+     * @param string $Status <p>密钥状态。</p><p>枚举值：</p><ul><li>Enable：启用</li><li>Disable：禁用</li></ul>
      */
     function __construct()
     {
@@ -66,12 +66,12 @@ class ModifyCloudNativeAPIGatewaySecretKeyStatusRequest extends AbstractModel
             $this->GatewayId = $param["GatewayId"];
         }
 
-        if (array_key_exists("Status",$param) and $param["Status"] !== null) {
-            $this->Status = $param["Status"];
-        }
-
         if (array_key_exists("SecretKeyId",$param) and $param["SecretKeyId"] !== null) {
             $this->SecretKeyId = $param["SecretKeyId"];
+        }
+
+        if (array_key_exists("Status",$param) and $param["Status"] !== null) {
+            $this->Status = $param["Status"];
         }
     }
 }

@@ -20,74 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ListTriggers请求参数结构体
  *
- * @method string getFunctionName() 获取函数名称
- * @method void setFunctionName(string $FunctionName) 设置函数名称
- * @method string getNamespace() 获取命名空间，默认是default
- * @method void setNamespace(string $Namespace) 设置命名空间，默认是default
- * @method integer getOffset() 获取数据偏移量，默认值为 0
- * @method void setOffset(integer $Offset) 设置数据偏移量，默认值为 0
- * @method integer getLimit() 获取返回数据长度，默认值为 20
- * @method void setLimit(integer $Limit) 设置返回数据长度，默认值为 20
- * @method string getOrderBy() 获取根据哪个字段进行返回结果排序,支持以下字段：add_time，mod_time，默认mod_time
- * @method void setOrderBy(string $OrderBy) 设置根据哪个字段进行返回结果排序,支持以下字段：add_time，mod_time，默认mod_time
- * @method string getOrder() 获取以升序还是降序的方式返回结果，可选值 ASC 和 DESC，默认DESC
- * @method void setOrder(string $Order) 设置以升序还是降序的方式返回结果，可选值 ASC 和 DESC，默认DESC
- * @method array getFilters() 获取* Qualifier: 函数版本，别名
-* TriggerName: 函数触发器名称
-* Description: 函数触发器描述
- * @method void setFilters(array $Filters) 设置* Qualifier: 函数版本，别名
-* TriggerName: 函数触发器名称
-* Description: 函数触发器描述
+ * @method string getFunctionName() 获取<p>函数名称</p>
+ * @method void setFunctionName(string $FunctionName) 设置<p>函数名称</p>
+ * @method string getNamespace() 获取<p>命名空间，默认是default</p>
+ * @method void setNamespace(string $Namespace) 设置<p>命名空间，默认是default</p>
+ * @method integer getOffset() 获取<p>数据偏移量，取值为非负整数，默认值为 0。</p>
+ * @method void setOffset(integer $Offset) 设置<p>数据偏移量，取值为非负整数，默认值为 0。</p>
+ * @method integer getLimit() 获取<p>返回数据长度，取值为非负整数，默认值为 20。传入 0 时返回空列表，TotalCount 仍返回符合查询条件的总数。</p>
+ * @method void setLimit(integer $Limit) 设置<p>返回数据长度，取值为非负整数，默认值为 20。传入 0 时返回空列表，TotalCount 仍返回符合查询条件的总数。</p>
+ * @method string getOrderBy() 获取<p>根据哪个字段进行返回结果排序,支持以下字段：add_time，mod_time，默认mod_time</p>
+ * @method void setOrderBy(string $OrderBy) 设置<p>根据哪个字段进行返回结果排序,支持以下字段：add_time，mod_time，默认mod_time</p>
+ * @method string getOrder() 获取<p>以升序还是降序的方式返回结果，可选值 ASC 和 DESC，默认DESC</p>
+ * @method void setOrder(string $Order) 设置<p>以升序还是降序的方式返回结果，可选值 ASC 和 DESC，默认DESC</p>
+ * @method array getFilters() 获取<ul><li>Qualifier: 函数版本，别名</li><li>TriggerName: 函数触发器名称</li><li>Description: 函数触发器描述</li></ul>
+ * @method void setFilters(array $Filters) 设置<ul><li>Qualifier: 函数版本，别名</li><li>TriggerName: 函数触发器名称</li><li>Description: 函数触发器描述</li></ul>
  */
 class ListTriggersRequest extends AbstractModel
 {
     /**
-     * @var string 函数名称
+     * @var string <p>函数名称</p>
      */
     public $FunctionName;
 
     /**
-     * @var string 命名空间，默认是default
+     * @var string <p>命名空间，默认是default</p>
      */
     public $Namespace;
 
     /**
-     * @var integer 数据偏移量，默认值为 0
+     * @var integer <p>数据偏移量，取值为非负整数，默认值为 0。</p>
      */
     public $Offset;
 
     /**
-     * @var integer 返回数据长度，默认值为 20
+     * @var integer <p>返回数据长度，取值为非负整数，默认值为 20。传入 0 时返回空列表，TotalCount 仍返回符合查询条件的总数。</p>
      */
     public $Limit;
 
     /**
-     * @var string 根据哪个字段进行返回结果排序,支持以下字段：add_time，mod_time，默认mod_time
+     * @var string <p>根据哪个字段进行返回结果排序,支持以下字段：add_time，mod_time，默认mod_time</p>
      */
     public $OrderBy;
 
     /**
-     * @var string 以升序还是降序的方式返回结果，可选值 ASC 和 DESC，默认DESC
+     * @var string <p>以升序还是降序的方式返回结果，可选值 ASC 和 DESC，默认DESC</p>
      */
     public $Order;
 
     /**
-     * @var array * Qualifier: 函数版本，别名
-* TriggerName: 函数触发器名称
-* Description: 函数触发器描述
+     * @var array <ul><li>Qualifier: 函数版本，别名</li><li>TriggerName: 函数触发器名称</li><li>Description: 函数触发器描述</li></ul>
      */
     public $Filters;
 
     /**
-     * @param string $FunctionName 函数名称
-     * @param string $Namespace 命名空间，默认是default
-     * @param integer $Offset 数据偏移量，默认值为 0
-     * @param integer $Limit 返回数据长度，默认值为 20
-     * @param string $OrderBy 根据哪个字段进行返回结果排序,支持以下字段：add_time，mod_time，默认mod_time
-     * @param string $Order 以升序还是降序的方式返回结果，可选值 ASC 和 DESC，默认DESC
-     * @param array $Filters * Qualifier: 函数版本，别名
-* TriggerName: 函数触发器名称
-* Description: 函数触发器描述
+     * @param string $FunctionName <p>函数名称</p>
+     * @param string $Namespace <p>命名空间，默认是default</p>
+     * @param integer $Offset <p>数据偏移量，取值为非负整数，默认值为 0。</p>
+     * @param integer $Limit <p>返回数据长度，取值为非负整数，默认值为 20。传入 0 时返回空列表，TotalCount 仍返回符合查询条件的总数。</p>
+     * @param string $OrderBy <p>根据哪个字段进行返回结果排序,支持以下字段：add_time，mod_time，默认mod_time</p>
+     * @param string $Order <p>以升序还是降序的方式返回结果，可选值 ASC 和 DESC，默认DESC</p>
+     * @param array $Filters <ul><li>Qualifier: 函数版本，别名</li><li>TriggerName: 函数触发器名称</li><li>Description: 函数触发器描述</li></ul>
      */
     function __construct()
     {

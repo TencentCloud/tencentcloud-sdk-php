@@ -20,93 +20,105 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 消息记录
  *
- * @method string getMsgId() 获取消息ID
+ * @method string getMsgId() 获取<p>消息ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setMsgId(string $MsgId) 设置消息ID
+ * @method void setMsgId(string $MsgId) 设置<p>消息ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getTags() 获取消息tag
+ * @method string getTags() 获取<p>消息tag</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTags(string $Tags) 设置消息tag
+ * @method void setTags(string $Tags) 设置<p>消息tag</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getKeys() 获取消息key
+ * @method string getKeys() 获取<p>消息key</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setKeys(string $Keys) 设置消息key
+ * @method void setKeys(string $Keys) 设置<p>消息key</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getProducerAddr() 获取客户端地址	
+ * @method string getProducerAddr() 获取<p>客户端地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setProducerAddr(string $ProducerAddr) 设置客户端地址	
+ * @method void setProducerAddr(string $ProducerAddr) 设置<p>客户端地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getProduceTime() 获取消息发送时间	
+ * @method string getProduceTime() 获取<p>消息发送时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setProduceTime(string $ProduceTime) 设置消息发送时间	
+ * @method void setProduceTime(string $ProduceTime) 设置<p>消息发送时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getDeadLetterResendTimes() 获取死信重发次数	
+ * @method integer getDeadLetterResendTimes() 获取<p>死信重发次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setDeadLetterResendTimes(integer $DeadLetterResendTimes) 设置死信重发次数	
+ * @method void setDeadLetterResendTimes(integer $DeadLetterResendTimes) 设置<p>死信重发次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getDeadLetterResendSuccessTimes() 获取死信重发成功次数
+ * @method integer getDeadLetterResendSuccessTimes() 获取<p>死信重发成功次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setDeadLetterResendSuccessTimes(integer $DeadLetterResendSuccessTimes) 设置死信重发成功次数
+ * @method void setDeadLetterResendSuccessTimes(integer $DeadLetterResendSuccessTimes) 设置<p>死信重发成功次数</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getEnterDeadLetterTime() 获取<p>消息进入死信队列的时间</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setEnterDeadLetterTime(string $EnterDeadLetterTime) 设置<p>消息进入死信队列的时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class MessageItem extends AbstractModel
 {
     /**
-     * @var string 消息ID
+     * @var string <p>消息ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $MsgId;
 
     /**
-     * @var string 消息tag
+     * @var string <p>消息tag</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Tags;
 
     /**
-     * @var string 消息key
+     * @var string <p>消息key</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Keys;
 
     /**
-     * @var string 客户端地址	
+     * @var string <p>客户端地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ProducerAddr;
 
     /**
-     * @var string 消息发送时间	
+     * @var string <p>消息发送时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ProduceTime;
 
     /**
-     * @var integer 死信重发次数	
+     * @var integer <p>死信重发次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $DeadLetterResendTimes;
 
     /**
-     * @var integer 死信重发成功次数
+     * @var integer <p>死信重发成功次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $DeadLetterResendSuccessTimes;
 
     /**
-     * @param string $MsgId 消息ID
+     * @var string <p>消息进入死信队列的时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $Tags 消息tag
+     */
+    public $EnterDeadLetterTime;
+
+    /**
+     * @param string $MsgId <p>消息ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $Keys 消息key
+     * @param string $Tags <p>消息tag</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $ProducerAddr 客户端地址	
+     * @param string $Keys <p>消息key</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $ProduceTime 消息发送时间	
+     * @param string $ProducerAddr <p>客户端地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $DeadLetterResendTimes 死信重发次数	
+     * @param string $ProduceTime <p>消息发送时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $DeadLetterResendSuccessTimes 死信重发成功次数
+     * @param integer $DeadLetterResendTimes <p>死信重发次数</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $DeadLetterResendSuccessTimes <p>死信重发成功次数</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $EnterDeadLetterTime <p>消息进入死信队列的时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -148,6 +160,10 @@ class MessageItem extends AbstractModel
 
         if (array_key_exists("DeadLetterResendSuccessTimes",$param) and $param["DeadLetterResendSuccessTimes"] !== null) {
             $this->DeadLetterResendSuccessTimes = $param["DeadLetterResendSuccessTimes"];
+        }
+
+        if (array_key_exists("EnterDeadLetterTime",$param) and $param["EnterDeadLetterTime"] !== null) {
+            $this->EnterDeadLetterTime = $param["EnterDeadLetterTime"];
         }
     }
 }

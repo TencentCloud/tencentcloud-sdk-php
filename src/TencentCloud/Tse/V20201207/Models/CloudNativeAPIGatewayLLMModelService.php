@@ -70,46 +70,48 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSecretKeyIds(array $SecretKeyIds) 设置<p>绑定的模型服务秘钥</p>
  * @method array getModelRewriteRules() 获取<p>模型改写规则</p>
  * @method void setModelRewriteRules(array $ModelRewriteRules) 设置<p>模型改写规则</p>
- * @method string getSourceId() 获取<p>服务来源ID</p>
- * @method void setSourceId(string $SourceId) 设置<p>服务来源ID</p>
+ * @method string getSourceId() 获取<p>服务来源</p>
+ * @method void setSourceId(string $SourceId) 设置<p>服务来源</p>
  * @method string getNamespace() 获取<p>命名空间</p>
  * @method void setNamespace(string $Namespace) 设置<p>命名空间</p>
  * @method string getServiceName() 获取<p>服务名称</p>
  * @method void setServiceName(string $ServiceName) 设置<p>服务名称</p>
- * @method string getProtocol() 获取<p>协议</p>
- * @method void setProtocol(string $Protocol) 设置<p>协议</p>
+ * @method string getProtocol() 获取<p>命名空间</p>
+ * @method void setProtocol(string $Protocol) 设置<p>命名空间</p>
  * @method array getExtParams() 获取<p>扩展参数</p>
  * @method void setExtParams(array $ExtParams) 设置<p>扩展参数</p>
- * @method string getCustomProviderName() 获取<p>自定义供应商名称</p>
- * @method void setCustomProviderName(string $CustomProviderName) 设置<p>自定义供应商名称</p>
+ * @method string getCustomProviderName() 获取<p>模型自定义供应商名称</p>
+ * @method void setCustomProviderName(string $CustomProviderName) 设置<p>模型自定义供应商名称</p>
  * @method boolean getKeyRotationEnabled() 获取<p>是否开启密钥轮转</p>
  * @method void setKeyRotationEnabled(boolean $KeyRotationEnabled) 设置<p>是否开启密钥轮转</p>
- * @method integer getKeyRotationPeriodDays() 获取<p>密钥轮转周期</p><p>单位：天数</p>
- * @method void setKeyRotationPeriodDays(integer $KeyRotationPeriodDays) 设置<p>密钥轮转周期</p><p>单位：天数</p>
+ * @method integer getKeyRotationPeriodDays() 获取<p>密钥轮转周期</p><p>单位：天</p>
+ * @method void setKeyRotationPeriodDays(integer $KeyRotationPeriodDays) 设置<p>密钥轮转周期</p><p>单位：天</p>
  * @method string getExternalInstanceId() 获取<p>外部服务来源ID</p>
  * @method void setExternalInstanceId(string $ExternalInstanceId) 设置<p>外部服务来源ID</p>
- * @method AIGWLoadBalanceConfig getLoadBalanceConfig() 获取<p>负载均衡配置</p>
- * @method void setLoadBalanceConfig(AIGWLoadBalanceConfig $LoadBalanceConfig) 设置<p>负载均衡配置</p>
- * @method string getPublishStatus() 获取<p>模型服务是否发布到广场</p><p>枚举值：</p><ul><li>Published： 已发布</li><li>Unpublished： 未发布</li></ul>
- * @method void setPublishStatus(string $PublishStatus) 设置<p>模型服务是否发布到广场</p><p>枚举值：</p><ul><li>Published： 已发布</li><li>Unpublished： 未发布</li></ul>
- * @method boolean getCanPublish() 获取<p>模型服务是否可以发布</p>
- * @method void setCanPublish(boolean $CanPublish) 设置<p>模型服务是否可以发布</p>
- * @method string getSyncStatus() 获取<p>同步状态</p><p>枚举值：</p><ul><li>Fail： 失败</li><li>Success： 成功</li></ul>
- * @method void setSyncStatus(string $SyncStatus) 设置<p>同步状态</p><p>枚举值：</p><ul><li>Fail： 失败</li><li>Success： 成功</li></ul>
- * @method string getSourceType() 获取<p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDelete： 资源删除</li></ul>
- * @method void setSourceType(string $SourceType) 设置<p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDelete： 资源删除</li></ul>
+ * @method AIGWLoadBalanceConfig getLoadBalanceConfig() 获取<p>负载均衡配置。</p>
+ * @method void setLoadBalanceConfig(AIGWLoadBalanceConfig $LoadBalanceConfig) 设置<p>负载均衡配置。</p>
+ * @method boolean getCanPublish() 获取<p>是否可以发布到广场</p>
+ * @method void setCanPublish(boolean $CanPublish) 设置<p>是否可以发布到广场</p>
+ * @method string getPublishStatus() 获取<p>发布状态</p><p>枚举值：</p><ul><li>Unpublished： 未发布</li><li>Published： 已发布</li></ul>
+ * @method void setPublishStatus(string $PublishStatus) 设置<p>发布状态</p><p>枚举值：</p><ul><li>Unpublished： 未发布</li><li>Published： 已发布</li></ul>
+ * @method string getSyncStatus() 获取<p>同步状态</p><p>枚举值：</p><ul><li>Success： 成功</li><li>Fail： 失败</li></ul>
+ * @method void setSyncStatus(string $SyncStatus) 设置<p>同步状态</p><p>枚举值：</p><ul><li>Success： 成功</li><li>Fail： 失败</li></ul>
+ * @method string getSourceType() 获取<p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDeleted： 资源删除</li></ul>
+ * @method void setSourceType(string $SourceType) 设置<p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDeleted： 资源删除</li></ul>
  * @method string getSyncedVersion() 获取<p>同步版本</p>
  * @method void setSyncedVersion(string $SyncedVersion) 设置<p>同步版本</p>
- * @method string getStatus() 获取<p>健康状态</p><p>枚举值：</p><ul><li>Error： 异常</li></ul>
- * @method void setStatus(string $Status) 设置<p>健康状态</p><p>枚举值：</p><ul><li>Error： 异常</li></ul>
- * @method boolean getEnableHealthCheck() 获取<p>是否开启健康检查</p>
- * @method void setEnableHealthCheck(boolean $EnableHealthCheck) 设置<p>是否开启健康检查</p>
+ * @method string getStatus() 获取<p>模型服务状态</p><p>枚举值：</p><ul><li>Online：  已上线</li><li>Offline： 已下线</li><li>Error： 健康检查异常</li></ul>
+ * @method void setStatus(string $Status) 设置<p>模型服务状态</p><p>枚举值：</p><ul><li>Online：  已上线</li><li>Offline： 已下线</li><li>Error： 健康检查异常</li></ul>
+ * @method boolean getEnableHealthCheck() 获取<p>是否启用健康检查</p>
+ * @method void setEnableHealthCheck(boolean $EnableHealthCheck) 设置<p>是否启用健康检查</p>
  * @method AIGWLLMHealthCheckSetting getHealthCheck() 获取<p>健康检查配置</p>
  * @method void setHealthCheck(AIGWLLMHealthCheckSetting $HealthCheck) 设置<p>健康检查配置</p>
  * @method AIGWLengthLimitConfig getLengthLimitConfig() 获取<p>内容长度限制配置</p>
  * @method void setLengthLimitConfig(AIGWLengthLimitConfig $LengthLimitConfig) 设置<p>内容长度限制配置</p>
  * @method AIGWSmartBalanceConfig getSmartBalance() 获取<p>智能负载均衡配置。</p>
  * @method void setSmartBalance(AIGWSmartBalanceConfig $SmartBalance) 设置<p>智能负载均衡配置。</p>
+ * @method string getCustomProviderId() 获取<p>模型自定义供应商 ID</p>
+ * @method void setCustomProviderId(string $CustomProviderId) 设置<p>模型自定义供应商 ID</p>
  */
 class CloudNativeAPIGatewayLLMModelService extends AbstractModel
 {
@@ -239,7 +241,7 @@ class CloudNativeAPIGatewayLLMModelService extends AbstractModel
     public $ModelRewriteRules;
 
     /**
-     * @var string <p>服务来源ID</p>
+     * @var string <p>服务来源</p>
      */
     public $SourceId;
 
@@ -254,7 +256,7 @@ class CloudNativeAPIGatewayLLMModelService extends AbstractModel
     public $ServiceName;
 
     /**
-     * @var string <p>协议</p>
+     * @var string <p>命名空间</p>
      */
     public $Protocol;
 
@@ -264,7 +266,7 @@ class CloudNativeAPIGatewayLLMModelService extends AbstractModel
     public $ExtParams;
 
     /**
-     * @var string <p>自定义供应商名称</p>
+     * @var string <p>模型自定义供应商名称</p>
      */
     public $CustomProviderName;
 
@@ -274,7 +276,7 @@ class CloudNativeAPIGatewayLLMModelService extends AbstractModel
     public $KeyRotationEnabled;
 
     /**
-     * @var integer <p>密钥轮转周期</p><p>单位：天数</p>
+     * @var integer <p>密钥轮转周期</p><p>单位：天</p>
      */
     public $KeyRotationPeriodDays;
 
@@ -284,27 +286,27 @@ class CloudNativeAPIGatewayLLMModelService extends AbstractModel
     public $ExternalInstanceId;
 
     /**
-     * @var AIGWLoadBalanceConfig <p>负载均衡配置</p>
+     * @var AIGWLoadBalanceConfig <p>负载均衡配置。</p>
      */
     public $LoadBalanceConfig;
 
     /**
-     * @var string <p>模型服务是否发布到广场</p><p>枚举值：</p><ul><li>Published： 已发布</li><li>Unpublished： 未发布</li></ul>
-     */
-    public $PublishStatus;
-
-    /**
-     * @var boolean <p>模型服务是否可以发布</p>
+     * @var boolean <p>是否可以发布到广场</p>
      */
     public $CanPublish;
 
     /**
-     * @var string <p>同步状态</p><p>枚举值：</p><ul><li>Fail： 失败</li><li>Success： 成功</li></ul>
+     * @var string <p>发布状态</p><p>枚举值：</p><ul><li>Unpublished： 未发布</li><li>Published： 已发布</li></ul>
+     */
+    public $PublishStatus;
+
+    /**
+     * @var string <p>同步状态</p><p>枚举值：</p><ul><li>Success： 成功</li><li>Fail： 失败</li></ul>
      */
     public $SyncStatus;
 
     /**
-     * @var string <p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDelete： 资源删除</li></ul>
+     * @var string <p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDeleted： 资源删除</li></ul>
      */
     public $SourceType;
 
@@ -314,12 +316,12 @@ class CloudNativeAPIGatewayLLMModelService extends AbstractModel
     public $SyncedVersion;
 
     /**
-     * @var string <p>健康状态</p><p>枚举值：</p><ul><li>Error： 异常</li></ul>
+     * @var string <p>模型服务状态</p><p>枚举值：</p><ul><li>Online：  已上线</li><li>Offline： 已下线</li><li>Error： 健康检查异常</li></ul>
      */
     public $Status;
 
     /**
-     * @var boolean <p>是否开启健康检查</p>
+     * @var boolean <p>是否启用健康检查</p>
      */
     public $EnableHealthCheck;
 
@@ -337,6 +339,11 @@ class CloudNativeAPIGatewayLLMModelService extends AbstractModel
      * @var AIGWSmartBalanceConfig <p>智能负载均衡配置。</p>
      */
     public $SmartBalance;
+
+    /**
+     * @var string <p>模型自定义供应商 ID</p>
+     */
+    public $CustomProviderId;
 
     /**
      * @param string $Id <p>模型服务 ID。</p>
@@ -364,26 +371,27 @@ class CloudNativeAPIGatewayLLMModelService extends AbstractModel
      * @param string $Tags <p>标签</p>
      * @param array $SecretKeyIds <p>绑定的模型服务秘钥</p>
      * @param array $ModelRewriteRules <p>模型改写规则</p>
-     * @param string $SourceId <p>服务来源ID</p>
+     * @param string $SourceId <p>服务来源</p>
      * @param string $Namespace <p>命名空间</p>
      * @param string $ServiceName <p>服务名称</p>
-     * @param string $Protocol <p>协议</p>
+     * @param string $Protocol <p>命名空间</p>
      * @param array $ExtParams <p>扩展参数</p>
-     * @param string $CustomProviderName <p>自定义供应商名称</p>
+     * @param string $CustomProviderName <p>模型自定义供应商名称</p>
      * @param boolean $KeyRotationEnabled <p>是否开启密钥轮转</p>
-     * @param integer $KeyRotationPeriodDays <p>密钥轮转周期</p><p>单位：天数</p>
+     * @param integer $KeyRotationPeriodDays <p>密钥轮转周期</p><p>单位：天</p>
      * @param string $ExternalInstanceId <p>外部服务来源ID</p>
-     * @param AIGWLoadBalanceConfig $LoadBalanceConfig <p>负载均衡配置</p>
-     * @param string $PublishStatus <p>模型服务是否发布到广场</p><p>枚举值：</p><ul><li>Published： 已发布</li><li>Unpublished： 未发布</li></ul>
-     * @param boolean $CanPublish <p>模型服务是否可以发布</p>
-     * @param string $SyncStatus <p>同步状态</p><p>枚举值：</p><ul><li>Fail： 失败</li><li>Success： 成功</li></ul>
-     * @param string $SourceType <p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDelete： 资源删除</li></ul>
+     * @param AIGWLoadBalanceConfig $LoadBalanceConfig <p>负载均衡配置。</p>
+     * @param boolean $CanPublish <p>是否可以发布到广场</p>
+     * @param string $PublishStatus <p>发布状态</p><p>枚举值：</p><ul><li>Unpublished： 未发布</li><li>Published： 已发布</li></ul>
+     * @param string $SyncStatus <p>同步状态</p><p>枚举值：</p><ul><li>Success： 成功</li><li>Fail： 失败</li></ul>
+     * @param string $SourceType <p>资源类型</p><p>枚举值：</p><ul><li>Public： 公共</li><li>Private： 私有</li><li>SourceDeleted： 资源删除</li></ul>
      * @param string $SyncedVersion <p>同步版本</p>
-     * @param string $Status <p>健康状态</p><p>枚举值：</p><ul><li>Error： 异常</li></ul>
-     * @param boolean $EnableHealthCheck <p>是否开启健康检查</p>
+     * @param string $Status <p>模型服务状态</p><p>枚举值：</p><ul><li>Online：  已上线</li><li>Offline： 已下线</li><li>Error： 健康检查异常</li></ul>
+     * @param boolean $EnableHealthCheck <p>是否启用健康检查</p>
      * @param AIGWLLMHealthCheckSetting $HealthCheck <p>健康检查配置</p>
      * @param AIGWLengthLimitConfig $LengthLimitConfig <p>内容长度限制配置</p>
      * @param AIGWSmartBalanceConfig $SmartBalance <p>智能负载均衡配置。</p>
+     * @param string $CustomProviderId <p>模型自定义供应商 ID</p>
      */
     function __construct()
     {
@@ -552,12 +560,12 @@ class CloudNativeAPIGatewayLLMModelService extends AbstractModel
             $this->LoadBalanceConfig->deserialize($param["LoadBalanceConfig"]);
         }
 
-        if (array_key_exists("PublishStatus",$param) and $param["PublishStatus"] !== null) {
-            $this->PublishStatus = $param["PublishStatus"];
-        }
-
         if (array_key_exists("CanPublish",$param) and $param["CanPublish"] !== null) {
             $this->CanPublish = $param["CanPublish"];
+        }
+
+        if (array_key_exists("PublishStatus",$param) and $param["PublishStatus"] !== null) {
+            $this->PublishStatus = $param["PublishStatus"];
         }
 
         if (array_key_exists("SyncStatus",$param) and $param["SyncStatus"] !== null) {
@@ -593,6 +601,10 @@ class CloudNativeAPIGatewayLLMModelService extends AbstractModel
         if (array_key_exists("SmartBalance",$param) and $param["SmartBalance"] !== null) {
             $this->SmartBalance = new AIGWSmartBalanceConfig();
             $this->SmartBalance->deserialize($param["SmartBalance"]);
+        }
+
+        if (array_key_exists("CustomProviderId",$param) and $param["CustomProviderId"] !== null) {
+            $this->CustomProviderId = $param["CustomProviderId"];
         }
     }
 }

@@ -48,6 +48,14 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setDelayMessageStatus(string $DelayMessageStatus) 设置<p>5.x 时间轮定时消息状态，仅在查询定时消息（命中 RMQ_SYS_WHEEL_TIMER）时返回。枚举值：PENDING（未到期）、DELIVERED（已到期投递）、RECALLED（已撤回）、NOT_FOUND（消息不存在）、UNSUPPORTED（该消息类型不支持状态查询，如 4.x DelayLevel 延迟消息）。</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method integer getDuplicateMessagesCount() 获取<p>同 UniqKey/MsgId 命中的消息总条数，为 0 时表示没有重复消息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setDuplicateMessagesCount(integer $DuplicateMessagesCount) 设置<p>同 UniqKey/MsgId 命中的消息总条数，为 0 时表示没有重复消息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method array getDuplicateMessages() 获取<p>同 UniqKey/MsgId 命中的其它消息列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setDuplicateMessages(array $DuplicateMessages) 设置<p>同 UniqKey/MsgId 命中的其它消息列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
@@ -108,6 +116,18 @@ class DescribeMessageResponse extends AbstractModel
     public $DelayMessageStatus;
 
     /**
+     * @var integer <p>同 UniqKey/MsgId 命中的消息总条数，为 0 时表示没有重复消息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $DuplicateMessagesCount;
+
+    /**
+     * @var array <p>同 UniqKey/MsgId 命中的其它消息列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $DuplicateMessages;
+
+    /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     public $RequestId;
@@ -126,6 +146,10 @@ class DescribeMessageResponse extends AbstractModel
      * @param integer $MessageTracksCount <p>消息消费情况列表总条数</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $DelayMessageStatus <p>5.x 时间轮定时消息状态，仅在查询定时消息（命中 RMQ_SYS_WHEEL_TIMER）时返回。枚举值：PENDING（未到期）、DELIVERED（已到期投递）、RECALLED（已撤回）、NOT_FOUND（消息不存在）、UNSUPPORTED（该消息类型不支持状态查询，如 4.x DelayLevel 延迟消息）。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $DuplicateMessagesCount <p>同 UniqKey/MsgId 命中的消息总条数，为 0 时表示没有重复消息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $DuplicateMessages <p>同 UniqKey/MsgId 命中的其它消息列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
@@ -185,6 +209,19 @@ class DescribeMessageResponse extends AbstractModel
 
         if (array_key_exists("DelayMessageStatus",$param) and $param["DelayMessageStatus"] !== null) {
             $this->DelayMessageStatus = $param["DelayMessageStatus"];
+        }
+
+        if (array_key_exists("DuplicateMessagesCount",$param) and $param["DuplicateMessagesCount"] !== null) {
+            $this->DuplicateMessagesCount = $param["DuplicateMessagesCount"];
+        }
+
+        if (array_key_exists("DuplicateMessages",$param) and $param["DuplicateMessages"] !== null) {
+            $this->DuplicateMessages = [];
+            foreach ($param["DuplicateMessages"] as $key => $value){
+                $obj = new DuplicateMessageItem();
+                $obj->deserialize($value);
+                array_push($this->DuplicateMessages, $obj);
+            }
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

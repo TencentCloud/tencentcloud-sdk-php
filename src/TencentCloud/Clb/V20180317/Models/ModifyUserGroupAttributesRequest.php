@@ -32,6 +32,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setModels(array $Models) 设置<p>用户组真实模型白名单。每一项须为该实例已关联的模型名。不传则不修改；传入即整体覆盖。</p>
  * @method string getUserGroupName() 获取<p>用户组名称。不传则不修改；传入时长度不超过255个字符、同实例下唯一。</p>
  * @method void setUserGroupName(string $UserGroupName) 设置<p>用户组名称。不传则不修改；传入时长度不超过255个字符、同实例下唯一。</p>
+ * @method RotationConfig getRotationConfig() 获取<p>Key轮转设置</p>
+ * @method void setRotationConfig(RotationConfig $RotationConfig) 设置<p>Key轮转设置</p>
+ * @method integer getQoSPriority() 获取<p>用户组的业务优先级，用于QoS功能。</p><p>取值范围：[0, 2]</p><p>优先级数值越小，优先级越高。例如0即对应P0优先级。支持3档优先级配置。未配置时，将继承实例配置的默认业务优先级。</p>
+ * @method void setQoSPriority(integer $QoSPriority) 设置<p>用户组的业务优先级，用于QoS功能。</p><p>取值范围：[0, 2]</p><p>优先级数值越小，优先级越高。例如0即对应P0优先级。支持3档优先级配置。未配置时，将继承实例配置的默认业务优先级。</p>
  */
 class ModifyUserGroupAttributesRequest extends AbstractModel
 {
@@ -66,12 +70,24 @@ class ModifyUserGroupAttributesRequest extends AbstractModel
     public $UserGroupName;
 
     /**
+     * @var RotationConfig <p>Key轮转设置</p>
+     */
+    public $RotationConfig;
+
+    /**
+     * @var integer <p>用户组的业务优先级，用于QoS功能。</p><p>取值范围：[0, 2]</p><p>优先级数值越小，优先级越高。例如0即对应P0优先级。支持3档优先级配置。未配置时，将继承实例配置的默认业务优先级。</p>
+     */
+    public $QoSPriority;
+
+    /**
      * @param string $ModelRouterId <p>模型路由实例ID。</p>
      * @param string $UserGroupId <p>待修改的用户组ID。不可为「未分组」虚拟分组 ugrp-ungrouped。</p>
      * @param string $BudgetId <p>用户组关联的预算ID。不传则不修改预算关联；传入有效 budget-xxx 则将该用户组关联到此预算（若已关联其它预算则替换为本预算）。仅支持关联/替换，不支持解绑——解绑请用 DisassociateBudget。预算与组内 Key、所属实例的预算各自独立判定。</p>
      * @param array $IntentRouters <p>用户组意图路由白名单（ir-xxx）。每一项须为该实例已创建的意图路由名。不传则不修改；传入即整体覆盖。</p>
      * @param array $Models <p>用户组真实模型白名单。每一项须为该实例已关联的模型名。不传则不修改；传入即整体覆盖。</p>
      * @param string $UserGroupName <p>用户组名称。不传则不修改；传入时长度不超过255个字符、同实例下唯一。</p>
+     * @param RotationConfig $RotationConfig <p>Key轮转设置</p>
+     * @param integer $QoSPriority <p>用户组的业务优先级，用于QoS功能。</p><p>取值范围：[0, 2]</p><p>优先级数值越小，优先级越高。例如0即对应P0优先级。支持3档优先级配置。未配置时，将继承实例配置的默认业务优先级。</p>
      */
     function __construct()
     {
@@ -108,6 +124,15 @@ class ModifyUserGroupAttributesRequest extends AbstractModel
 
         if (array_key_exists("UserGroupName",$param) and $param["UserGroupName"] !== null) {
             $this->UserGroupName = $param["UserGroupName"];
+        }
+
+        if (array_key_exists("RotationConfig",$param) and $param["RotationConfig"] !== null) {
+            $this->RotationConfig = new RotationConfig();
+            $this->RotationConfig->deserialize($param["RotationConfig"]);
+        }
+
+        if (array_key_exists("QoSPriority",$param) and $param["QoSPriority"] !== null) {
+            $this->QoSPriority = $param["QoSPriority"];
         }
     }
 }

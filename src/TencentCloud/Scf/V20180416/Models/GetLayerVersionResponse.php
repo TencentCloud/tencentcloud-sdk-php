@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetLayerVersion返回参数结构体
  *
- * @method array getCompatibleRuntimes() 获取适配的运行时
- * @method void setCompatibleRuntimes(array $CompatibleRuntimes) 设置适配的运行时
- * @method string getCodeSha256() 获取层中版本文件的SHA256编码
- * @method void setCodeSha256(string $CodeSha256) 设置层中版本文件的SHA256编码
- * @method string getLocation() 获取层中版本文件的下载地址
- * @method void setLocation(string $Location) 设置层中版本文件的下载地址
+ * @method array getCompatibleRuntimes() 获取<p>适配的运行时</p>
+ * @method void setCompatibleRuntimes(array $CompatibleRuntimes) 设置<p>适配的运行时</p>
+ * @method string getCodeSha256() 获取<p>层中版本文件的SHA256编码</p>
+ * @method void setCodeSha256(string $CodeSha256) 设置<p>层中版本文件的SHA256编码</p>
+ * @method string getLocation() 获取<p>层中版本文件的下载地址</p>
+ * @method void setLocation(string $Location) 设置<p>层中版本文件的下载地址</p>
  * @method string getAddTime() 获取版本的创建时间
  * @method void setAddTime(string $AddTime) 设置版本的创建时间
  * @method string getDescription() 获取版本的描述信息
  * @method void setDescription(string $Description) 设置版本的描述信息
  * @method string getLicenseInfo() 获取许可证信息
  * @method void setLicenseInfo(string $LicenseInfo) 设置许可证信息
- * @method integer getLayerVersion() 获取版本号
- * @method void setLayerVersion(integer $LayerVersion) 设置版本号
- * @method string getLayerName() 获取层名称
- * @method void setLayerName(string $LayerName) 设置层名称
+ * @method integer getLayerVersion() 获取<p>版本号</p>
+ * @method void setLayerVersion(integer $LayerVersion) 设置<p>版本号</p>
+ * @method string getLayerName() 获取<p>层名称</p>
+ * @method void setLayerName(string $LayerName) 设置<p>层名称</p>
  * @method string getStatus() 获取层的具体版本当前状态，状态值[参考此处](https://cloud.tencent.com/document/product/583/115197#.E5.B1.82.EF.BC.88Layer.EF.BC.89.E7.8A.B6.E6.80.81)
  * @method void setStatus(string $Status) 设置层的具体版本当前状态，状态值[参考此处](https://cloud.tencent.com/document/product/583/115197#.E5.B1.82.EF.BC.88Layer.EF.BC.89.E7.8A.B6.E6.80.81)
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -44,17 +44,17 @@ use TencentCloud\Common\AbstractModel;
 class GetLayerVersionResponse extends AbstractModel
 {
     /**
-     * @var array 适配的运行时
+     * @var array <p>适配的运行时</p>
      */
     public $CompatibleRuntimes;
 
     /**
-     * @var string 层中版本文件的SHA256编码
+     * @var string <p>层中版本文件的SHA256编码</p>
      */
     public $CodeSha256;
 
     /**
-     * @var string 层中版本文件的下载地址
+     * @var string <p>层中版本文件的下载地址</p>
      */
     public $Location;
 
@@ -74,12 +74,12 @@ class GetLayerVersionResponse extends AbstractModel
     public $LicenseInfo;
 
     /**
-     * @var integer 版本号
+     * @var integer <p>版本号</p>
      */
     public $LayerVersion;
 
     /**
-     * @var string 层名称
+     * @var string <p>层名称</p>
      */
     public $LayerName;
 
@@ -94,14 +94,14 @@ class GetLayerVersionResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param array $CompatibleRuntimes 适配的运行时
-     * @param string $CodeSha256 层中版本文件的SHA256编码
-     * @param string $Location 层中版本文件的下载地址
+     * @param array $CompatibleRuntimes <p>适配的运行时</p>
+     * @param string $CodeSha256 <p>层中版本文件的SHA256编码</p>
+     * @param string $Location <p>层中版本文件的下载地址</p>
      * @param string $AddTime 版本的创建时间
      * @param string $Description 版本的描述信息
      * @param string $LicenseInfo 许可证信息
-     * @param integer $LayerVersion 版本号
-     * @param string $LayerName 层名称
+     * @param integer $LayerVersion <p>版本号</p>
+     * @param string $LayerName <p>层名称</p>
      * @param string $Status 层的具体版本当前状态，状态值[参考此处](https://cloud.tencent.com/document/product/583/115197#.E5.B1.82.EF.BC.88Layer.EF.BC.89.E7.8A.B6.E6.80.81)
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */

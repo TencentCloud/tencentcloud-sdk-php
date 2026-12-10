@@ -64,6 +64,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRequestId(string $RequestId) 设置<p>切片请求ID</p>
  * @method array getAIGCRecognitionResults() 获取<p>AIGC音频片段审核结果</p>
  * @method void setAIGCRecognitionResults(array $AIGCRecognitionResults) 设置<p>AIGC音频片段审核结果</p>
+ * @method array getHitSnippetInfos() 获取<p>命中信息</p>
+ * @method void setHitSnippetInfos(array $HitSnippetInfos) 设置<p>命中信息</p>
  */
 class AudioResult extends AbstractModel
 {
@@ -178,6 +180,11 @@ class AudioResult extends AbstractModel
     public $AIGCRecognitionResults;
 
     /**
+     * @var array <p>命中信息</p>
+     */
+    public $HitSnippetInfos;
+
+    /**
      * @param integer $HitFlag <p>该字段用于返回审核内容是否命中审核模型；取值：0（<strong>未命中</strong>）、1（<strong>命中</strong>）。</p>
      * @param string $Label <p>该字段用于返回检测结果所对应的恶意标签。<br>返回值：<strong>Normal</strong>：正常，<strong>Porn</strong>：色情，<strong>Abuse</strong>：谩骂，<strong>Ad</strong>：广告，<strong>Custom</strong>：自定义违规；以及其他令人反感、不安全或不适宜的内容类型。</p>
      * @param string $Suggestion <p>该字段用于返回后续操作建议。当您获取到判定结果后，返回值表示具体的后续建议操作。<br><br>返回值：<strong>Block</strong>：建议屏蔽，<strong>Review</strong> ：建议人工复审，<strong>Pass</strong>：建议通过</p>
@@ -200,6 +207,7 @@ class AudioResult extends AbstractModel
      * @param array $Sentences <p>ASR句子的起止时间</p>
      * @param string $RequestId <p>切片请求ID</p>
      * @param array $AIGCRecognitionResults <p>AIGC音频片段审核结果</p>
+     * @param array $HitSnippetInfos <p>命中信息</p>
      */
     function __construct()
     {
@@ -344,6 +352,15 @@ class AudioResult extends AbstractModel
                 $obj = new AIGCRecognitionResult();
                 $obj->deserialize($value);
                 array_push($this->AIGCRecognitionResults, $obj);
+            }
+        }
+
+        if (array_key_exists("HitSnippetInfos",$param) and $param["HitSnippetInfos"] !== null) {
+            $this->HitSnippetInfos = [];
+            foreach ($param["HitSnippetInfos"] as $key => $value){
+                $obj = new HitSnippetInfos();
+                $obj->deserialize($value);
+                array_push($this->HitSnippetInfos, $obj);
             }
         }
     }

@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setMerchantId(string $MerchantId) 设置<p>商家ID</p>
  * @method string getName() 获取<p>商家名称</p>
  * @method void setName(string $Name) 设置<p>商家名称</p>
- * @method string getRegisterTime() 获取<p>商家的注册时间</p><p>参数格式：符合ISO 8601标准的带UTC时区的毫秒级时间</p>
- * @method void setRegisterTime(string $RegisterTime) 设置<p>商家的注册时间</p><p>参数格式：符合ISO 8601标准的带UTC时区的毫秒级时间</p>
+ * @method string getRegisterTime() 获取<p>商家的注册时间</p><p>参数格式：符合ISO 8601标准的带相对UTC时区偏移的毫秒级时间</p>
+ * @method void setRegisterTime(string $RegisterTime) 设置<p>商家的注册时间</p><p>参数格式：符合ISO 8601标准的带相对UTC时区偏移的毫秒级时间</p>
  * @method string getCategory() 获取<p>商家类别代码</p><p>参数格式：符合ISO 18245标准的4位编号</p>
  * @method void setCategory(string $Category) 设置<p>商家类别代码</p><p>参数格式：符合ISO 18245标准的4位编号</p>
  * @method string getPhone() 获取<p>商家电话</p><p>参数格式：符合E.164标准的带“+”、地区编码和号码的格式</p>
@@ -60,7 +60,7 @@ class Merchant extends AbstractModel
     public $Name;
 
     /**
-     * @var string <p>商家的注册时间</p><p>参数格式：符合ISO 8601标准的带UTC时区的毫秒级时间</p>
+     * @var string <p>商家的注册时间</p><p>参数格式：符合ISO 8601标准的带相对UTC时区偏移的毫秒级时间</p>
      */
     public $RegisterTime;
 
@@ -117,7 +117,7 @@ class Merchant extends AbstractModel
     /**
      * @param string $MerchantId <p>商家ID</p>
      * @param string $Name <p>商家名称</p>
-     * @param string $RegisterTime <p>商家的注册时间</p><p>参数格式：符合ISO 8601标准的带UTC时区的毫秒级时间</p>
+     * @param string $RegisterTime <p>商家的注册时间</p><p>参数格式：符合ISO 8601标准的带相对UTC时区偏移的毫秒级时间</p>
      * @param string $Category <p>商家类别代码</p><p>参数格式：符合ISO 18245标准的4位编号</p>
      * @param string $Phone <p>商家电话</p><p>参数格式：符合E.164标准的带“+”、地区编码和号码的格式</p>
      * @param string $Email <p>商家邮件</p>

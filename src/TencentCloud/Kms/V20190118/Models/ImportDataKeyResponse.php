@@ -20,36 +20,36 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ImportDataKey返回参数结构体
  *
- * @method string getKeyId() 获取CMK的全局唯一标识
- * @method void setKeyId(string $KeyId) 设置CMK的全局唯一标识
- * @method string getDataKeyId() 获取DataKey的全局唯一标识  否  官网/国内&国际站展示
- * @method void setDataKeyId(string $DataKeyId) 设置DataKey的全局唯一标识  否  官网/国内&国际站展示
- * @method integer getTagCode() 获取标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误
- * @method void setTagCode(integer $TagCode) 设置标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误
- * @method string getTagMsg() 获取标签操作的返回信息
- * @method void setTagMsg(string $TagMsg) 设置标签操作的返回信息
+ * @method string getKeyId() 获取<p>CMK的全局唯一标识</p>
+ * @method void setKeyId(string $KeyId) 设置<p>CMK的全局唯一标识</p>
+ * @method string getDataKeyId() 获取<p>DataKey的全局唯一标识</p>
+ * @method void setDataKeyId(string $DataKeyId) 设置<p>DataKey的全局唯一标识</p>
+ * @method integer getTagCode() 获取<p>标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误</p>
+ * @method void setTagCode(integer $TagCode) 设置<p>标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误</p>
+ * @method string getTagMsg() 获取<p>标签操作的返回信息</p>
+ * @method void setTagMsg(string $TagMsg) 设置<p>标签操作的返回信息</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class ImportDataKeyResponse extends AbstractModel
 {
     /**
-     * @var string CMK的全局唯一标识
+     * @var string <p>CMK的全局唯一标识</p>
      */
     public $KeyId;
 
     /**
-     * @var string DataKey的全局唯一标识  否  官网/国内&国际站展示
+     * @var string <p>DataKey的全局唯一标识</p>
      */
     public $DataKeyId;
 
     /**
-     * @var integer 标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误
+     * @var integer <p>标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误</p>
      */
     public $TagCode;
 
     /**
-     * @var string 标签操作的返回信息
+     * @var string <p>标签操作的返回信息</p>
      */
     public $TagMsg;
 
@@ -59,10 +59,10 @@ class ImportDataKeyResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $KeyId CMK的全局唯一标识
-     * @param string $DataKeyId DataKey的全局唯一标识  否  官网/国内&国际站展示
-     * @param integer $TagCode 标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误
-     * @param string $TagMsg 标签操作的返回信息
+     * @param string $KeyId <p>CMK的全局唯一标识</p>
+     * @param string $DataKeyId <p>DataKey的全局唯一标识</p>
+     * @param integer $TagCode <p>标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误</p>
+     * @param string $TagMsg <p>标签操作的返回信息</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

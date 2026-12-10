@@ -54,8 +54,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRealtimeConfig(RealtimeConfig $RealtimeConfig) 设置<p>Realtime 路由配置。Capability=realtime 时需要提供，用于局部更新 realtime 能力配置。</p><p>入参限制：仅 Capability=realtime 时允许设置；不能与其他能力配置、ModelRouterName、RateLimitConfig、RouterSetting、Schema、Port、CertId、Bandwidth 或 RedirectConfig 同时修改。</p><p>未提供的子字段保留旧值；切换策略时清理旧策略参数，显式 0 生效。不接受 null。</p>
  * @method QoSConfig getQoSConfig() 获取<p>QoS配置</p>
  * @method void setQoSConfig(QoSConfig $QoSConfig) 设置<p>QoS配置</p>
- * @method integer getInferenceTimeoutSeconds() 获取<p>修改推理总时限（秒），取值 30～900，不传表示不修改。修改是异步任务，任务成功后才生效。</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
- * @method void setInferenceTimeoutSeconds(integer $InferenceTimeoutSeconds) 设置<p>修改推理总时限（秒），取值 30～900，不传表示不修改。修改是异步任务，任务成功后才生效。</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
+ * @method integer getInferenceTimeoutSeconds() 获取<p>修改推理时限（秒），取值 30～900，不传表示不修改。修改是异步任务，任务成功后才生效。</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
+ * @method void setInferenceTimeoutSeconds(integer $InferenceTimeoutSeconds) 设置<p>修改推理时限（秒），取值 30～900，不传表示不修改。修改是异步任务，任务成功后才生效。</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
  */
 class ModifyModelRouterAttributesRequest extends AbstractModel
 {
@@ -145,7 +145,7 @@ class ModifyModelRouterAttributesRequest extends AbstractModel
     public $QoSConfig;
 
     /**
-     * @var integer <p>修改推理总时限（秒），取值 30～900，不传表示不修改。修改是异步任务，任务成功后才生效。</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
+     * @var integer <p>修改推理时限（秒），取值 30～900，不传表示不修改。修改是异步任务，任务成功后才生效。</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
      */
     public $InferenceTimeoutSeconds;
 
@@ -167,7 +167,7 @@ class ModifyModelRouterAttributesRequest extends AbstractModel
      * @param integer $Port <p>监听端口</p><p>取值范围：[1, 65535]</p>
      * @param RealtimeConfig $RealtimeConfig <p>Realtime 路由配置。Capability=realtime 时需要提供，用于局部更新 realtime 能力配置。</p><p>入参限制：仅 Capability=realtime 时允许设置；不能与其他能力配置、ModelRouterName、RateLimitConfig、RouterSetting、Schema、Port、CertId、Bandwidth 或 RedirectConfig 同时修改。</p><p>未提供的子字段保留旧值；切换策略时清理旧策略参数，显式 0 生效。不接受 null。</p>
      * @param QoSConfig $QoSConfig <p>QoS配置</p>
-     * @param integer $InferenceTimeoutSeconds <p>修改推理总时限（秒），取值 30～900，不传表示不修改。修改是异步任务，任务成功后才生效。</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
+     * @param integer $InferenceTimeoutSeconds <p>修改推理时限（秒），取值 30～900，不传表示不修改。修改是异步任务，任务成功后才生效。</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
      */
     function __construct()
     {

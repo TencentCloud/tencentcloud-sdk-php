@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 删除黑白名单数据业务入参
  *
- * @method array getNameListDataIdList() 获取黑白名单数据ID集合
- * @method void setNameListDataIdList(array $NameListDataIdList) 设置黑白名单数据ID集合
+ * @method array getNameListDataIdList() 获取<p>黑白名单数据ID集合</p>
+ * @method void setNameListDataIdList(array $NameListDataIdList) 设置<p>黑白名单数据ID集合</p>
  */
 class InputDeleteNameListData extends AbstractModel
 {
     /**
-     * @var array 黑白名单数据ID集合
+     * @var array <p>黑白名单数据ID集合</p>
      */
     public $NameListDataIdList;
 
     /**
-     * @param array $NameListDataIdList 黑白名单数据ID集合
+     * @param array $NameListDataIdList <p>黑白名单数据ID集合</p>
      */
     function __construct()
     {

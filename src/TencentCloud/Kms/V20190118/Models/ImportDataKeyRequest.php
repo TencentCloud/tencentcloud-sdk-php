@@ -20,70 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ImportDataKey请求参数结构体
  *
- * @method string getDataKeyName() 获取数据密钥的名称
- * @method void setDataKeyName(string $DataKeyName) 设置数据密钥的名称
- * @method string getImportKeyMaterial() 获取如果导入的是明文数据密钥，则是base64 转换后的明文数据密钥，  如果导入的是密文数据密钥，则是由KMS GenerateDataKey接口生成的密文数据密钥。
- * @method void setImportKeyMaterial(string $ImportKeyMaterial) 设置如果导入的是明文数据密钥，则是base64 转换后的明文数据密钥，  如果导入的是密文数据密钥，则是由KMS GenerateDataKey接口生成的密文数据密钥。
- * @method integer getImportType() 获取1:密文导入(由KMS接口生成的密文数据密钥)，2:明文导入。
- * @method void setImportType(integer $ImportType) 设置1:密文导入(由KMS接口生成的密文数据密钥)，2:明文导入。
- * @method string getDescription() 获取数据密钥 的描述，最大100字节
- * @method void setDescription(string $Description) 设置数据密钥 的描述，最大100字节
- * @method string getKeyId() 获取当导入密文数据密钥时，无需传入根密钥,如果传入会校验此KeyId是否和密文中一致。
-当导入明文数据密钥，KeyId 不能为空，会根据指定的根密钥加密数据密钥。
- * @method void setKeyId(string $KeyId) 设置当导入密文数据密钥时，无需传入根密钥,如果传入会校验此KeyId是否和密文中一致。
-当导入明文数据密钥，KeyId 不能为空，会根据指定的根密钥加密数据密钥。
- * @method string getHsmClusterId() 获取KMS 独享版对应的 HSM 集群 ID。如果指定HsmClusterId，表明根密钥在此集群里，会校验KeyId是否和HsmClusterId对应。
- * @method void setHsmClusterId(string $HsmClusterId) 设置KMS 独享版对应的 HSM 集群 ID。如果指定HsmClusterId，表明根密钥在此集群里，会校验KeyId是否和HsmClusterId对应。
- * @method array getTags() 获取标签列表
- * @method void setTags(array $Tags) 设置标签列表
+ * @method string getDataKeyName() 获取<p>数据密钥的名称</p>
+ * @method void setDataKeyName(string $DataKeyName) 设置<p>数据密钥的名称</p>
+ * @method string getImportKeyMaterial() 获取<p>如果导入的是明文数据密钥，则是base64 转换后的明文数据密钥，  如果导入的是密文数据密钥，则是由KMS GenerateDataKey接口生成的密文数据密钥。</p>
+ * @method void setImportKeyMaterial(string $ImportKeyMaterial) 设置<p>如果导入的是明文数据密钥，则是base64 转换后的明文数据密钥，  如果导入的是密文数据密钥，则是由KMS GenerateDataKey接口生成的密文数据密钥。</p>
+ * @method integer getImportType() 获取<p>1:密文导入(由KMS接口生成的密文数据密钥)，2:明文导入。</p>
+ * @method void setImportType(integer $ImportType) 设置<p>1:密文导入(由KMS接口生成的密文数据密钥)，2:明文导入。</p>
+ * @method string getDescription() 获取<p>数据密钥 的描述，最大100字节</p>
+ * @method void setDescription(string $Description) 设置<p>数据密钥 的描述，最大100字节</p>
+ * @method string getKeyId() 获取<p>当导入密文数据密钥时，无需传入根密钥,如果传入会校验此KeyId是否和密文中一致。<br>当导入明文数据密钥，KeyId 不能为空，会根据指定的根密钥加密数据密钥。</p>
+ * @method void setKeyId(string $KeyId) 设置<p>当导入密文数据密钥时，无需传入根密钥,如果传入会校验此KeyId是否和密文中一致。<br>当导入明文数据密钥，KeyId 不能为空，会根据指定的根密钥加密数据密钥。</p>
+ * @method string getHsmClusterId() 获取<p>KMS 独享版对应的 HSM 集群 ID。如果指定HsmClusterId，表明根密钥在此集群里，会校验KeyId是否和HsmClusterId对应。HsmClusterId可通过查询 HSM 集群列表接口获取或在控制台查看</p>
+ * @method void setHsmClusterId(string $HsmClusterId) 设置<p>KMS 独享版对应的 HSM 集群 ID。如果指定HsmClusterId，表明根密钥在此集群里，会校验KeyId是否和HsmClusterId对应。HsmClusterId可通过查询 HSM 集群列表接口获取或在控制台查看</p>
+ * @method array getTags() 获取<p>标签列表</p>
+ * @method void setTags(array $Tags) 设置<p>标签列表</p>
  */
 class ImportDataKeyRequest extends AbstractModel
 {
     /**
-     * @var string 数据密钥的名称
+     * @var string <p>数据密钥的名称</p>
      */
     public $DataKeyName;
 
     /**
-     * @var string 如果导入的是明文数据密钥，则是base64 转换后的明文数据密钥，  如果导入的是密文数据密钥，则是由KMS GenerateDataKey接口生成的密文数据密钥。
+     * @var string <p>如果导入的是明文数据密钥，则是base64 转换后的明文数据密钥，  如果导入的是密文数据密钥，则是由KMS GenerateDataKey接口生成的密文数据密钥。</p>
      */
     public $ImportKeyMaterial;
 
     /**
-     * @var integer 1:密文导入(由KMS接口生成的密文数据密钥)，2:明文导入。
+     * @var integer <p>1:密文导入(由KMS接口生成的密文数据密钥)，2:明文导入。</p>
      */
     public $ImportType;
 
     /**
-     * @var string 数据密钥 的描述，最大100字节
+     * @var string <p>数据密钥 的描述，最大100字节</p>
      */
     public $Description;
 
     /**
-     * @var string 当导入密文数据密钥时，无需传入根密钥,如果传入会校验此KeyId是否和密文中一致。
-当导入明文数据密钥，KeyId 不能为空，会根据指定的根密钥加密数据密钥。
+     * @var string <p>当导入密文数据密钥时，无需传入根密钥,如果传入会校验此KeyId是否和密文中一致。<br>当导入明文数据密钥，KeyId 不能为空，会根据指定的根密钥加密数据密钥。</p>
      */
     public $KeyId;
 
     /**
-     * @var string KMS 独享版对应的 HSM 集群 ID。如果指定HsmClusterId，表明根密钥在此集群里，会校验KeyId是否和HsmClusterId对应。
+     * @var string <p>KMS 独享版对应的 HSM 集群 ID。如果指定HsmClusterId，表明根密钥在此集群里，会校验KeyId是否和HsmClusterId对应。HsmClusterId可通过查询 HSM 集群列表接口获取或在控制台查看</p>
      */
     public $HsmClusterId;
 
     /**
-     * @var array 标签列表
+     * @var array <p>标签列表</p>
      */
     public $Tags;
 
     /**
-     * @param string $DataKeyName 数据密钥的名称
-     * @param string $ImportKeyMaterial 如果导入的是明文数据密钥，则是base64 转换后的明文数据密钥，  如果导入的是密文数据密钥，则是由KMS GenerateDataKey接口生成的密文数据密钥。
-     * @param integer $ImportType 1:密文导入(由KMS接口生成的密文数据密钥)，2:明文导入。
-     * @param string $Description 数据密钥 的描述，最大100字节
-     * @param string $KeyId 当导入密文数据密钥时，无需传入根密钥,如果传入会校验此KeyId是否和密文中一致。
-当导入明文数据密钥，KeyId 不能为空，会根据指定的根密钥加密数据密钥。
-     * @param string $HsmClusterId KMS 独享版对应的 HSM 集群 ID。如果指定HsmClusterId，表明根密钥在此集群里，会校验KeyId是否和HsmClusterId对应。
-     * @param array $Tags 标签列表
+     * @param string $DataKeyName <p>数据密钥的名称</p>
+     * @param string $ImportKeyMaterial <p>如果导入的是明文数据密钥，则是base64 转换后的明文数据密钥，  如果导入的是密文数据密钥，则是由KMS GenerateDataKey接口生成的密文数据密钥。</p>
+     * @param integer $ImportType <p>1:密文导入(由KMS接口生成的密文数据密钥)，2:明文导入。</p>
+     * @param string $Description <p>数据密钥 的描述，最大100字节</p>
+     * @param string $KeyId <p>当导入密文数据密钥时，无需传入根密钥,如果传入会校验此KeyId是否和密文中一致。<br>当导入明文数据密钥，KeyId 不能为空，会根据指定的根密钥加密数据密钥。</p>
+     * @param string $HsmClusterId <p>KMS 独享版对应的 HSM 集群 ID。如果指定HsmClusterId，表明根密钥在此集群里，会校验KeyId是否和HsmClusterId对应。HsmClusterId可通过查询 HSM 集群列表接口获取或在控制台查看</p>
+     * @param array $Tags <p>标签列表</p>
      */
     function __construct()
     {

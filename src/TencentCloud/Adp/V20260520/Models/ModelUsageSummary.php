@@ -28,8 +28,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setIsDefaultKB(boolean $IsDefaultKB) 设置<p>是否默认知识库</p>
  * @method string getModelName() 获取<p>模型名称，标识使用的 AI 模型</p>
  * @method void setModelName(string $ModelName) 设置<p>模型名称，标识使用的 AI 模型</p>
- * @method array getResourceConsumptionList() 获取<p>MODEL 域消耗计量列表（权威字段）：按单位+label 分项列出每类计量。unit=TOKEN 时 label 区分 Token 子类别（input/output/avg_*/cache_*），label 为空表示 total_tokens；unit=PAGE_COUNT 表示模型消耗页数</p>
- * @method void setResourceConsumptionList(array $ResourceConsumptionList) 设置<p>MODEL 域消耗计量列表（权威字段）：按单位+label 分项列出每类计量。unit=TOKEN 时 label 区分 Token 子类别（input/output/avg_*/cache_*），label 为空表示 total_tokens；unit=PAGE_COUNT 表示模型消耗页数</p>
+ * @method array getResourceConsumptionList() 获取<p>MODEL 域消耗计量列表（权威字段）：按单位+label 分项列出每类计量。unit=TOKEN 时 label 区分 Token 子类别(input、output、avg、cache)，label 为空表示 total_tokens；unit=PAGE_COUNT 表示模型消耗页数</p>
+ * @method void setResourceConsumptionList(array $ResourceConsumptionList) 设置<p>MODEL 域消耗计量列表（权威字段）：按单位+label 分项列出每类计量。unit=TOKEN 时 label 区分 Token 子类别(input、output、avg、cache)，label 为空表示 total_tokens；unit=PAGE_COUNT 表示模型消耗页数</p>
  */
 class ModelUsageSummary extends AbstractModel
 {
@@ -54,7 +54,7 @@ class ModelUsageSummary extends AbstractModel
     public $ModelName;
 
     /**
-     * @var array <p>MODEL 域消耗计量列表（权威字段）：按单位+label 分项列出每类计量。unit=TOKEN 时 label 区分 Token 子类别（input/output/avg_*/cache_*），label 为空表示 total_tokens；unit=PAGE_COUNT 表示模型消耗页数</p>
+     * @var array <p>MODEL 域消耗计量列表（权威字段）：按单位+label 分项列出每类计量。unit=TOKEN 时 label 区分 Token 子类别(input、output、avg、cache)，label 为空表示 total_tokens；unit=PAGE_COUNT 表示模型消耗页数</p>
      */
     public $ResourceConsumptionList;
 
@@ -63,7 +63,7 @@ class ModelUsageSummary extends AbstractModel
      * @param float $ConsumptionPU <p>模型消耗 PU 总量（聚合维度内的 PU 消耗之和）</p>
      * @param boolean $IsDefaultKB <p>是否默认知识库</p>
      * @param string $ModelName <p>模型名称，标识使用的 AI 模型</p>
-     * @param array $ResourceConsumptionList <p>MODEL 域消耗计量列表（权威字段）：按单位+label 分项列出每类计量。unit=TOKEN 时 label 区分 Token 子类别（input/output/avg_*/cache_*），label 为空表示 total_tokens；unit=PAGE_COUNT 表示模型消耗页数</p>
+     * @param array $ResourceConsumptionList <p>MODEL 域消耗计量列表（权威字段）：按单位+label 分项列出每类计量。unit=TOKEN 时 label 区分 Token 子类别(input、output、avg、cache)，label 为空表示 total_tokens；unit=PAGE_COUNT 表示模型消耗页数</p>
      */
     function __construct()
     {

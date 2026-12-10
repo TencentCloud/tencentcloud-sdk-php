@@ -26,6 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSourceModel(string $SourceModel) 设置<p>源模型名（重写规则的 key）。</p><p>长度 1-255 字符；支持特殊值 <code>default</code> 表示兜底规则（命中所有未显式列出的源模型）。</p><p>不允许使用 <code>IntentRouter/</code> 前缀（大小写不敏感），即 IntentRouter 不能作为 source。</p>
  * @method string getTargetModel() 获取<p>目标模型名（重写规则的 value）。</p><p>长度 1-255 字符；必须是已关联到该模型路由实例的模型（含 IntentRouter/* 也需先通过 AssociateModels 关联）。</p><p>不允许使用 <code>default</code>；不允许与 SourceModel 相同（大小写不敏感）。</p><p>特殊值 __reject__：仅 SourceModel=default 时可用，表示未指定模型的请求（未传、为空或 ModelRouter/auto）不走 L1 路由，直接拒绝（HTTP 400）。</p>
  * @method void setTargetModel(string $TargetModel) 设置<p>目标模型名（重写规则的 value）。</p><p>长度 1-255 字符；必须是已关联到该模型路由实例的模型（含 IntentRouter/* 也需先通过 AssociateModels 关联）。</p><p>不允许使用 <code>default</code>；不允许与 SourceModel 相同（大小写不敏感）。</p><p>特殊值 __reject__：仅 SourceModel=default 时可用，表示未指定模型的请求（未传、为空或 ModelRouter/auto）不走 L1 路由，直接拒绝（HTTP 400）。</p>
+ * @method string getCapability() 获取<p>模型输出模态。不填写时默认为 chat。</p>
+ * @method void setCapability(string $Capability) 设置<p>模型输出模态。不填写时默认为 chat。</p>
  */
 class AddModelRewriteRequest extends AbstractModel
 {
@@ -45,9 +47,15 @@ class AddModelRewriteRequest extends AbstractModel
     public $TargetModel;
 
     /**
+     * @var string <p>模型输出模态。不填写时默认为 chat。</p>
+     */
+    public $Capability;
+
+    /**
      * @param string $ModelRouterId <p>模型路由实例 ID。</p>
      * @param string $SourceModel <p>源模型名（重写规则的 key）。</p><p>长度 1-255 字符；支持特殊值 <code>default</code> 表示兜底规则（命中所有未显式列出的源模型）。</p><p>不允许使用 <code>IntentRouter/</code> 前缀（大小写不敏感），即 IntentRouter 不能作为 source。</p>
      * @param string $TargetModel <p>目标模型名（重写规则的 value）。</p><p>长度 1-255 字符；必须是已关联到该模型路由实例的模型（含 IntentRouter/* 也需先通过 AssociateModels 关联）。</p><p>不允许使用 <code>default</code>；不允许与 SourceModel 相同（大小写不敏感）。</p><p>特殊值 __reject__：仅 SourceModel=default 时可用，表示未指定模型的请求（未传、为空或 ModelRouter/auto）不走 L1 路由，直接拒绝（HTTP 400）。</p>
+     * @param string $Capability <p>模型输出模态。不填写时默认为 chat。</p>
      */
     function __construct()
     {
@@ -72,6 +80,10 @@ class AddModelRewriteRequest extends AbstractModel
 
         if (array_key_exists("TargetModel",$param) and $param["TargetModel"] !== null) {
             $this->TargetModel = $param["TargetModel"];
+        }
+
+        if (array_key_exists("Capability",$param) and $param["Capability"] !== null) {
+            $this->Capability = $param["Capability"];
         }
     }
 }

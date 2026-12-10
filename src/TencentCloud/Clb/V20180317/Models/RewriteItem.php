@@ -24,6 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSourceModel(string $SourceModel) 设置<p>源模型名（重写规则的 key）。</p><p>特殊值 <code>default</code> 表示兜底规则（命中所有未显式列出的源模型）。</p>
  * @method string getTargetModel() 获取<p>目标模型名（重写规则的 value）。</p>
  * @method void setTargetModel(string $TargetModel) 设置<p>目标模型名（重写规则的 value）。</p>
+ * @method string getCapability() 获取<p>模型输出模态。</p>
+ * @method void setCapability(string $Capability) 设置<p>模型输出模态。</p>
  */
 class RewriteItem extends AbstractModel
 {
@@ -38,8 +40,14 @@ class RewriteItem extends AbstractModel
     public $TargetModel;
 
     /**
+     * @var string <p>模型输出模态。</p>
+     */
+    public $Capability;
+
+    /**
      * @param string $SourceModel <p>源模型名（重写规则的 key）。</p><p>特殊值 <code>default</code> 表示兜底规则（命中所有未显式列出的源模型）。</p>
      * @param string $TargetModel <p>目标模型名（重写规则的 value）。</p>
+     * @param string $Capability <p>模型输出模态。</p>
      */
     function __construct()
     {
@@ -60,6 +68,10 @@ class RewriteItem extends AbstractModel
 
         if (array_key_exists("TargetModel",$param) and $param["TargetModel"] !== null) {
             $this->TargetModel = $param["TargetModel"];
+        }
+
+        if (array_key_exists("Capability",$param) and $param["Capability"] !== null) {
+            $this->Capability = $param["Capability"];
         }
     }
 }

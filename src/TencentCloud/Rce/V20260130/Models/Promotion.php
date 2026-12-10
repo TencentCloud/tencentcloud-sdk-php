@@ -26,8 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPromotionName(string $PromotionName) 设置<p>营销活动名称</p>
  * @method string getDescription() 获取<p>营销活动描述</p>
  * @method void setDescription(string $Description) 设置<p>营销活动描述</p>
- * @method string getInviterUserId() 获取<p>邀请人ID</p>
- * @method void setInviterUserId(string $InviterUserId) 设置<p>邀请人ID</p>
+ * @method string getInviterUserId() 获取<p>邀请人ID。客户系统中的用户ID。</p>
+ * @method void setInviterUserId(string $InviterUserId) 设置<p>邀请人ID。客户系统中的用户ID。</p>
  * @method Coupon getCoupon() 获取<p>优惠券</p>
  * @method void setCoupon(Coupon $Coupon) 设置<p>优惠券</p>
  * @method CreditPoint getCreditPoint() 获取<p>积分</p>
@@ -51,7 +51,7 @@ class Promotion extends AbstractModel
     public $Description;
 
     /**
-     * @var string <p>邀请人ID</p>
+     * @var string <p>邀请人ID。客户系统中的用户ID。</p>
      */
     public $InviterUserId;
 
@@ -69,7 +69,7 @@ class Promotion extends AbstractModel
      * @param string $PromotionId <p>营销活动ID</p>
      * @param string $PromotionName <p>营销活动名称</p>
      * @param string $Description <p>营销活动描述</p>
-     * @param string $InviterUserId <p>邀请人ID</p>
+     * @param string $InviterUserId <p>邀请人ID。客户系统中的用户ID。</p>
      * @param Coupon $Coupon <p>优惠券</p>
      * @param CreditPoint $CreditPoint <p>积分</p>
      */

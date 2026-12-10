@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeDataKeys请求参数结构体
  *
- * @method array getDataKeyIds() 获取查询DataKey的ID列表，批量查询一次最多支持100个DataKeyId
- * @method void setDataKeyIds(array $DataKeyIds) 设置查询DataKey的ID列表，批量查询一次最多支持100个DataKeyId
- * @method MemberAccount getMemberAccount() 获取可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。
- * @method void setMemberAccount(MemberAccount $MemberAccount) 设置可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。
+ * @method array getDataKeyIds() 获取<p>查询DataKey的ID列表，批量查询一次最多支持100个DataKeyId。可通过数据密钥列表接口获取或在控制台查看。</p>
+ * @method void setDataKeyIds(array $DataKeyIds) 设置<p>查询DataKey的ID列表，批量查询一次最多支持100个DataKeyId。可通过数据密钥列表接口获取或在控制台查看。</p>
+ * @method MemberAccount getMemberAccount() 获取<p>可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。</p>
+ * @method void setMemberAccount(MemberAccount $MemberAccount) 设置<p>可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。</p>
  */
 class DescribeDataKeysRequest extends AbstractModel
 {
     /**
-     * @var array 查询DataKey的ID列表，批量查询一次最多支持100个DataKeyId
+     * @var array <p>查询DataKey的ID列表，批量查询一次最多支持100个DataKeyId。可通过数据密钥列表接口获取或在控制台查看。</p>
      */
     public $DataKeyIds;
 
     /**
-     * @var MemberAccount 可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。
+     * @var MemberAccount <p>可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。</p>
      */
     public $MemberAccount;
 
     /**
-     * @param array $DataKeyIds 查询DataKey的ID列表，批量查询一次最多支持100个DataKeyId
-     * @param MemberAccount $MemberAccount 可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。
+     * @param array $DataKeyIds <p>查询DataKey的ID列表，批量查询一次最多支持100个DataKeyId。可通过数据密钥列表接口获取或在控制台查看。</p>
+     * @param MemberAccount $MemberAccount <p>可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。</p>
      */
     function __construct()
     {

@@ -28,8 +28,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPromotionName(string $PromotionName) 设置<p>营销活动名称</p>
  * @method string getDescription() 获取<p>营销活动描述</p>
  * @method void setDescription(string $Description) 设置<p>营销活动描述</p>
- * @method string getInviterUserId() 获取<p>邀请人ID</p>
- * @method void setInviterUserId(string $InviterUserId) 设置<p>邀请人ID</p>
+ * @method string getInviterUserId() 获取<p>邀请人ID。客户系统中的用户ID。</p>
+ * @method void setInviterUserId(string $InviterUserId) 设置<p>邀请人ID。客户系统中的用户ID。</p>
  * @method array getCust() 获取<p>与RCE约定的定制化信息，为K:V 格式的对象数组， 示例：[{&quot;Key&quot;: &quot;ApproverName&quot;, &quot;Value&quot;: &quot;bob&quot;},{&quot;Key&quot;:&quot;ApproverPhone&quot;,&quot;Value&quot;: &quot;+86131****5678&quot;}]</p>
  * @method void setCust(array $Cust) 设置<p>与RCE约定的定制化信息，为K:V 格式的对象数组， 示例：[{&quot;Key&quot;: &quot;ApproverName&quot;, &quot;Value&quot;: &quot;bob&quot;},{&quot;Key&quot;:&quot;ApproverPhone&quot;,&quot;Value&quot;: &quot;+86131****5678&quot;}]</p>
  */
@@ -56,7 +56,7 @@ class ScanCodeEvent extends AbstractModel
     public $Description;
 
     /**
-     * @var string <p>邀请人ID</p>
+     * @var string <p>邀请人ID。客户系统中的用户ID。</p>
      */
     public $InviterUserId;
 
@@ -70,7 +70,7 @@ class ScanCodeEvent extends AbstractModel
      * @param string $PromotionId <p>营销活动ID</p>
      * @param string $PromotionName <p>营销活动名称</p>
      * @param string $Description <p>营销活动描述</p>
-     * @param string $InviterUserId <p>邀请人ID</p>
+     * @param string $InviterUserId <p>邀请人ID。客户系统中的用户ID。</p>
      * @param array $Cust <p>与RCE约定的定制化信息，为K:V 格式的对象数组， 示例：[{&quot;Key&quot;: &quot;ApproverName&quot;, &quot;Value&quot;: &quot;bob&quot;},{&quot;Key&quot;:&quot;ApproverPhone&quot;,&quot;Value&quot;: &quot;+86131****5678&quot;}]</p>
      */
     function __construct()

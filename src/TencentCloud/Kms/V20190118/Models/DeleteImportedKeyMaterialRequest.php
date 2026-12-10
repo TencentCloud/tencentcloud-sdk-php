@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteImportedKeyMaterial请求参数结构体
  *
- * @method string getKeyId() 获取指定需要删除密钥材料的EXTERNAL CMK。
- * @method void setKeyId(string $KeyId) 设置指定需要删除密钥材料的EXTERNAL CMK。
+ * @method string getKeyId() 获取<p>指定需要删除密钥材料的EXTERNAL CMK。可通过查询主密钥列表接口获取或在控制台 CMK 列表查看。</p>
+ * @method void setKeyId(string $KeyId) 设置<p>指定需要删除密钥材料的EXTERNAL CMK。可通过查询主密钥列表接口获取或在控制台 CMK 列表查看。</p>
  */
 class DeleteImportedKeyMaterialRequest extends AbstractModel
 {
     /**
-     * @var string 指定需要删除密钥材料的EXTERNAL CMK。
+     * @var string <p>指定需要删除密钥材料的EXTERNAL CMK。可通过查询主密钥列表接口获取或在控制台 CMK 列表查看。</p>
      */
     public $KeyId;
 
     /**
-     * @param string $KeyId 指定需要删除密钥材料的EXTERNAL CMK。
+     * @param string $KeyId <p>指定需要删除密钥材料的EXTERNAL CMK。可通过查询主密钥列表接口获取或在控制台 CMK 列表查看。</p>
      */
     function __construct()
     {

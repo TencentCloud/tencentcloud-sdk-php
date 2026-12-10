@@ -24,6 +24,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setContactName(string $ContactName) 设置业务联系人姓名
  * @method string getContactPhone() 获取联系人电话
  * @method void setContactPhone(string $ContactPhone) 设置联系人电话
+ * @method integer getId() 获取
+ * @method void setId(integer $Id) 设置
+ * @method string getCreateTime() 获取
+ * @method void setCreateTime(string $CreateTime) 设置
  */
 class ContactCollectInfo extends AbstractModel
 {
@@ -38,8 +42,20 @@ class ContactCollectInfo extends AbstractModel
     public $ContactPhone;
 
     /**
+     * @var integer 
+     */
+    public $Id;
+
+    /**
+     * @var string 
+     */
+    public $CreateTime;
+
+    /**
      * @param string $ContactName 业务联系人姓名
      * @param string $ContactPhone 联系人电话
+     * @param integer $Id 
+     * @param string $CreateTime 
      */
     function __construct()
     {
@@ -60,6 +76,14 @@ class ContactCollectInfo extends AbstractModel
 
         if (array_key_exists("ContactPhone",$param) and $param["ContactPhone"] !== null) {
             $this->ContactPhone = $param["ContactPhone"];
+        }
+
+        if (array_key_exists("Id",$param) and $param["Id"] !== null) {
+            $this->Id = $param["Id"];
+        }
+
+        if (array_key_exists("CreateTime",$param) and $param["CreateTime"] !== null) {
+            $this->CreateTime = $param["CreateTime"];
         }
     }
 }

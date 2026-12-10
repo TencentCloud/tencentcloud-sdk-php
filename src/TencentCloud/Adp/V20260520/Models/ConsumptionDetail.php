@@ -34,6 +34,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setUsage(ConsumptionUsage $Usage) 设置<p>消耗用量（数值/单位/PU 消耗）</p>
  * @method string getUserName() 获取<p>用户名称</p>
  * @method void setUserName(string $UserName) 设置<p>用户名称</p>
+ * @method string getSpaceId() 获取<p>明细所属空间 ID，无空间归属时为空</p>
+ * @method void setSpaceId(string $SpaceId) 设置<p>明细所属空间 ID，无空间归属时为空</p>
+ * @method string getResourceId() 获取<p>明细对应的原始资源 ID，无资源归属时为空</p>
+ * @method void setResourceId(string $ResourceId) 设置<p>明细对应的原始资源 ID，无资源归属时为空</p>
  */
 class ConsumptionDetail extends AbstractModel
 {
@@ -73,6 +77,16 @@ class ConsumptionDetail extends AbstractModel
     public $UserName;
 
     /**
+     * @var string <p>明细所属空间 ID，无空间归属时为空</p>
+     */
+    public $SpaceId;
+
+    /**
+     * @var string <p>明细对应的原始资源 ID，无资源归属时为空</p>
+     */
+    public $ResourceId;
+
+    /**
      * @param ConsumptionClassification $Classification <p>消耗分类（类型/目标/场景/套餐包）</p>
      * @param string $EventTime <p>消耗发生时间，Unix 秒</p>
      * @param integer $MetricSourceType <p>用量来源类型</p><table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>METRIC_SOURCE_TYPE_UNSPECIFIED</td><td>0</td><td></td></tr><tr><td>METRIC_SOURCE_TYPE_APP</td><td>1</td><td>应用开发</td></tr><tr><td>METRIC_SOURCE_TYPE_KB</td><td>2</td><td>知识库</td></tr><tr><td>METRIC_SOURCE_TYPE_WIDGET</td><td>3</td><td>Widget</td></tr><tr><td>METRIC_SOURCE_TYPE_OPEN_CLAW</td><td>4</td><td>ClawPro</td></tr><tr><td>METRIC_SOURCE_TYPE_KB_RECALL_TEST</td><td>5</td><td>知识库召回测试</td></tr><tr><td>METRIC_SOURCE_TYPE_WORKBENCH</td><td>6</td><td>智能工作台</td></tr><tr><td>METRIC_SOURCE_TYPE_MODEL_API</td><td>7</td><td>模型 API 调用</td></tr></tbody></table>
@@ -80,6 +94,8 @@ class ConsumptionDetail extends AbstractModel
      * @param string $SpaceName <p>空间名称</p>
      * @param ConsumptionUsage $Usage <p>消耗用量（数值/单位/PU 消耗）</p>
      * @param string $UserName <p>用户名称</p>
+     * @param string $SpaceId <p>明细所属空间 ID，无空间归属时为空</p>
+     * @param string $ResourceId <p>明细对应的原始资源 ID，无资源归属时为空</p>
      */
     function __construct()
     {
@@ -122,6 +138,14 @@ class ConsumptionDetail extends AbstractModel
 
         if (array_key_exists("UserName",$param) and $param["UserName"] !== null) {
             $this->UserName = $param["UserName"];
+        }
+
+        if (array_key_exists("SpaceId",$param) and $param["SpaceId"] !== null) {
+            $this->SpaceId = $param["SpaceId"];
+        }
+
+        if (array_key_exists("ResourceId",$param) and $param["ResourceId"] !== null) {
+            $this->ResourceId = $param["ResourceId"];
         }
     }
 }

@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateEtcdInstance返回参数结构体
  *
- * @method string getInstanceId() 获取创建etcd实例的Id
- * @method void setInstanceId(string $InstanceId) 设置创建etcd实例的Id
+ * @method string getInstanceId() 获取<p>创建etcd实例的Id</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>创建etcd实例的Id</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class CreateEtcdInstanceResponse extends AbstractModel
 {
     /**
-     * @var string 创建etcd实例的Id
+     * @var string <p>创建etcd实例的Id</p>
      */
     public $InstanceId;
 
@@ -38,7 +38,7 @@ class CreateEtcdInstanceResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $InstanceId 创建etcd实例的Id
+     * @param string $InstanceId <p>创建etcd实例的Id</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

@@ -56,6 +56,10 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setModifiedTime(string $ModifiedTime) 设置更新时间，RFC3339 UTC 格式（如 2026-08-10T15:30:00Z）
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getDescription() 获取<p>版本发布说明；未填写时不下发该字段</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setDescription(string $Description) 设置<p>版本发布说明；未填写时不下发该字段</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class AgentVersionItem extends AbstractModel
 {
@@ -114,6 +118,12 @@ class AgentVersionItem extends AbstractModel
     public $ModifiedTime;
 
     /**
+     * @var string <p>版本发布说明；未填写时不下发该字段</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $Description;
+
+    /**
      * @param string $VersionId 版本 ID（雪花算法生成的数字字符串，唯一标识）
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $VersionName 版本名称，形如 default / test-N / prod-N（N 为同类型版本的自增序号）
@@ -131,6 +141,8 @@ class AgentVersionItem extends AbstractModel
      * @param string $CreatedTime 创建时间，RFC3339 UTC 格式（如 2026-08-01T10:00:00Z）
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $ModifiedTime 更新时间，RFC3339 UTC 格式（如 2026-08-10T15:30:00Z）
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $Description <p>版本发布说明；未填写时不下发该字段</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -180,6 +192,10 @@ class AgentVersionItem extends AbstractModel
 
         if (array_key_exists("ModifiedTime",$param) and $param["ModifiedTime"] !== null) {
             $this->ModifiedTime = $param["ModifiedTime"];
+        }
+
+        if (array_key_exists("Description",$param) and $param["Description"] !== null) {
+            $this->Description = $param["Description"];
         }
     }
 }

@@ -26,8 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setResourceUsages(array $ResourceUsages) 设置<p>资源规格列表，定义队列的资源类型及大小范围</p>
  * @method integer getQueueType() 获取<p>队列类型：1-独占型，2-共享型</p>
  * @method void setQueueType(integer $QueueType) 设置<p>队列类型：1-独占型，2-共享型</p>
- * @method string getQueueName() 获取<p>队列名称</p>
- * @method void setQueueName(string $QueueName) 设置<p>队列名称</p>
+ * @method string getQueueName() 获取<p>队列编码（不可变 code）：透传时按 RFC1123 校验并作为队列的固定标识；未透传时系统自动生成（格式 dlc-rg-xxxxxxxx）。落库后不可修改</p>
+ * @method void setQueueName(string $QueueName) 设置<p>队列编码（不可变 code）：透传时按 RFC1123 校验并作为队列的固定标识；未透传时系统自动生成（格式 dlc-rg-xxxxxxxx）。落库后不可修改</p>
  * @method string getAlias() 获取<p>队列别名（显示名）：用户可见、可修改；未提供时等于最终 QueueName。可与其它队列重复</p>
  * @method void setAlias(string $Alias) 设置<p>队列别名（显示名）：用户可见、可修改；未提供时等于最终 QueueName。可与其它队列重复</p>
  * @method string getDescription() 获取<p>队列描述</p>
@@ -55,7 +55,7 @@ class CreatePartitionQueueRequest extends AbstractModel
     public $QueueType;
 
     /**
-     * @var string <p>队列名称</p>
+     * @var string <p>队列编码（不可变 code）：透传时按 RFC1123 校验并作为队列的固定标识；未透传时系统自动生成（格式 dlc-rg-xxxxxxxx）。落库后不可修改</p>
      */
     public $QueueName;
 
@@ -83,7 +83,7 @@ class CreatePartitionQueueRequest extends AbstractModel
      * @param string $PartitionCode <p>分区编码</p>
      * @param array $ResourceUsages <p>资源规格列表，定义队列的资源类型及大小范围</p>
      * @param integer $QueueType <p>队列类型：1-独占型，2-共享型</p>
-     * @param string $QueueName <p>队列名称</p>
+     * @param string $QueueName <p>队列编码（不可变 code）：透传时按 RFC1123 校验并作为队列的固定标识；未透传时系统自动生成（格式 dlc-rg-xxxxxxxx）。落库后不可修改</p>
      * @param string $Alias <p>队列别名（显示名）：用户可见、可修改；未提供时等于最终 QueueName。可与其它队列重复</p>
      * @param string $Description <p>队列描述</p>
      * @param boolean $HybridElasticEnabled <p>创建同时开通混合弹性（可选，仅 true 生效）：开通后队列可按需弹性扩容，超出包月配额部分按量计费。仅独占型（QueueType=1）且单一标准 CU 计费项的队列允许开通，共享型携带返回 InvalidParameterValue.HybridQueueNotExclusive</p>

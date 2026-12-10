@@ -24,6 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setModelRouterId(string $ModelRouterId) 设置<p>模型路由实例 ID。</p>
  * @method string getSourceModel() 获取<p>要删除的源模型名（重写规则的 key）。</p><p>长度 1-255 字符；支持特殊值 <code>default</code> 表示删除兜底规则。</p><p>当指定的 SourceModel 当前不存在重写规则时，请求幂等成功。</p>
  * @method void setSourceModel(string $SourceModel) 设置<p>要删除的源模型名（重写规则的 key）。</p><p>长度 1-255 字符；支持特殊值 <code>default</code> 表示删除兜底规则。</p><p>当指定的 SourceModel 当前不存在重写规则时，请求幂等成功。</p>
+ * @method string getCapability() 获取<p>模型输出模态。不填写时默认为 chat。</p>
+ * @method void setCapability(string $Capability) 设置<p>模型输出模态。不填写时默认为 chat。</p>
  */
 class RemoveModelRewriteRequest extends AbstractModel
 {
@@ -38,8 +40,14 @@ class RemoveModelRewriteRequest extends AbstractModel
     public $SourceModel;
 
     /**
+     * @var string <p>模型输出模态。不填写时默认为 chat。</p>
+     */
+    public $Capability;
+
+    /**
      * @param string $ModelRouterId <p>模型路由实例 ID。</p>
      * @param string $SourceModel <p>要删除的源模型名（重写规则的 key）。</p><p>长度 1-255 字符；支持特殊值 <code>default</code> 表示删除兜底规则。</p><p>当指定的 SourceModel 当前不存在重写规则时，请求幂等成功。</p>
+     * @param string $Capability <p>模型输出模态。不填写时默认为 chat。</p>
      */
     function __construct()
     {
@@ -60,6 +68,10 @@ class RemoveModelRewriteRequest extends AbstractModel
 
         if (array_key_exists("SourceModel",$param) and $param["SourceModel"] !== null) {
             $this->SourceModel = $param["SourceModel"];
+        }
+
+        if (array_key_exists("Capability",$param) and $param["Capability"] !== null) {
+            $this->Capability = $param["Capability"];
         }
     }
 }

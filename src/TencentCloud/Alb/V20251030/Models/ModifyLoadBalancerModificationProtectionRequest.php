@@ -20,54 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyLoadBalancerModificationProtection请求参数结构体
  *
- * @method string getLoadBalancerId() 获取负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。
- * @method void setLoadBalancerId(string $LoadBalancerId) 设置负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。
- * @method boolean getModificationProtectionEnabled() 获取是否开启修改保护。开启后，可防止实例被意外修改或删除。\n- true：开启修改保护\n- false：关闭修改保护
- * @method void setModificationProtectionEnabled(boolean $ModificationProtectionEnabled) 设置是否开启修改保护。开启后，可防止实例被意外修改或删除。\n- true：开启修改保护\n- false：关闭修改保护
- * @method boolean getDryRun() 获取是否只预检此次请求。取值：
-- true：仅执行预检，不实际操作资源。检查参数完整性、请求格式及业务限制，通过返回 DryRunOperation，不通过返回对应错误。
-- false（默认）：执行正常请求，检查通过后直接操作资源。
- * @method void setDryRun(boolean $DryRun) 设置是否只预检此次请求。取值：
-- true：仅执行预检，不实际操作资源。检查参数完整性、请求格式及业务限制，通过返回 DryRunOperation，不通过返回对应错误。
-- false（默认）：执行正常请求，检查通过后直接操作资源。
- * @method string getReason() 获取开启修改保护的原因说明。
-长度为 1~255 个字符，必须是中文和无害字符串中的字符， 可包含中文、字母、数字、短划线（-）、正斜线（/）、半角句号（.）、下划线（_）。
- * @method void setReason(string $Reason) 设置开启修改保护的原因说明。
-长度为 1~255 个字符，必须是中文和无害字符串中的字符， 可包含中文、字母、数字、短划线（-）、正斜线（/）、半角句号（.）、下划线（_）。
+ * @method string getLoadBalancerId() 获取<p>负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。</p>
+ * @method void setLoadBalancerId(string $LoadBalancerId) 设置<p>负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。</p>
+ * @method boolean getModificationProtectionEnabled() 获取<p>是否开启修改保护。开启后，可防止实例被意外修改或删除。\n- true：开启修改保护\n- false：关闭修改保护</p>
+ * @method void setModificationProtectionEnabled(boolean $ModificationProtectionEnabled) 设置<p>是否开启修改保护。开启后，可防止实例被意外修改或删除。\n- true：开启修改保护\n- false：关闭修改保护</p>
+ * @method boolean getDryRun() 获取<p>是否只预检此次请求。取值：</p><ul><li>true：仅执行预检，不实际操作资源。检查参数完整性、请求格式及业务限制，通过返回 DryRunOperation，不通过返回对应错误。</li><li>false（默认）：执行正常请求，检查通过后直接操作资源。</li></ul>
+ * @method void setDryRun(boolean $DryRun) 设置<p>是否只预检此次请求。取值：</p><ul><li>true：仅执行预检，不实际操作资源。检查参数完整性、请求格式及业务限制，通过返回 DryRunOperation，不通过返回对应错误。</li><li>false（默认）：执行正常请求，检查通过后直接操作资源。</li></ul>
+ * @method string getReason() 获取<p>开启修改保护的原因说明。<br>长度为 1~255 个字符，必须是中文和无害字符串中的字符， 可包含中文、字母、数字、短划线（-）、正斜线（/）、半角句号（.）、下划线（_）。</p>
+ * @method void setReason(string $Reason) 设置<p>开启修改保护的原因说明。<br>长度为 1~255 个字符，必须是中文和无害字符串中的字符， 可包含中文、字母、数字、短划线（-）、正斜线（/）、半角句号（.）、下划线（_）。</p>
  */
 class ModifyLoadBalancerModificationProtectionRequest extends AbstractModel
 {
     /**
-     * @var string 负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。
+     * @var string <p>负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。</p>
      */
     public $LoadBalancerId;
 
     /**
-     * @var boolean 是否开启修改保护。开启后，可防止实例被意外修改或删除。\n- true：开启修改保护\n- false：关闭修改保护
+     * @var boolean <p>是否开启修改保护。开启后，可防止实例被意外修改或删除。\n- true：开启修改保护\n- false：关闭修改保护</p>
      */
     public $ModificationProtectionEnabled;
 
     /**
-     * @var boolean 是否只预检此次请求。取值：
-- true：仅执行预检，不实际操作资源。检查参数完整性、请求格式及业务限制，通过返回 DryRunOperation，不通过返回对应错误。
-- false（默认）：执行正常请求，检查通过后直接操作资源。
+     * @var boolean <p>是否只预检此次请求。取值：</p><ul><li>true：仅执行预检，不实际操作资源。检查参数完整性、请求格式及业务限制，通过返回 DryRunOperation，不通过返回对应错误。</li><li>false（默认）：执行正常请求，检查通过后直接操作资源。</li></ul>
      */
     public $DryRun;
 
     /**
-     * @var string 开启修改保护的原因说明。
-长度为 1~255 个字符，必须是中文和无害字符串中的字符， 可包含中文、字母、数字、短划线（-）、正斜线（/）、半角句号（.）、下划线（_）。
+     * @var string <p>开启修改保护的原因说明。<br>长度为 1~255 个字符，必须是中文和无害字符串中的字符， 可包含中文、字母、数字、短划线（-）、正斜线（/）、半角句号（.）、下划线（_）。</p>
      */
     public $Reason;
 
     /**
-     * @param string $LoadBalancerId 负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。
-     * @param boolean $ModificationProtectionEnabled 是否开启修改保护。开启后，可防止实例被意外修改或删除。\n- true：开启修改保护\n- false：关闭修改保护
-     * @param boolean $DryRun 是否只预检此次请求。取值：
-- true：仅执行预检，不实际操作资源。检查参数完整性、请求格式及业务限制，通过返回 DryRunOperation，不通过返回对应错误。
-- false（默认）：执行正常请求，检查通过后直接操作资源。
-     * @param string $Reason 开启修改保护的原因说明。
-长度为 1~255 个字符，必须是中文和无害字符串中的字符， 可包含中文、字母、数字、短划线（-）、正斜线（/）、半角句号（.）、下划线（_）。
+     * @param string $LoadBalancerId <p>负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。</p>
+     * @param boolean $ModificationProtectionEnabled <p>是否开启修改保护。开启后，可防止实例被意外修改或删除。\n- true：开启修改保护\n- false：关闭修改保护</p>
+     * @param boolean $DryRun <p>是否只预检此次请求。取值：</p><ul><li>true：仅执行预检，不实际操作资源。检查参数完整性、请求格式及业务限制，通过返回 DryRunOperation，不通过返回对应错误。</li><li>false（默认）：执行正常请求，检查通过后直接操作资源。</li></ul>
+     * @param string $Reason <p>开启修改保护的原因说明。<br>长度为 1~255 个字符，必须是中文和无害字符串中的字符， 可包含中文、字母、数字、短划线（-）、正斜线（/）、半角句号（.）、下划线（_）。</p>
      */
     function __construct()
     {

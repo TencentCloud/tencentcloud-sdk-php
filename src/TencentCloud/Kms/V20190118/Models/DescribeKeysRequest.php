@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeKeys请求参数结构体
  *
- * @method array getKeyIds() 获取查询CMK的ID列表，批量查询一次最多支持100个KeyId
- * @method void setKeyIds(array $KeyIds) 设置查询CMK的ID列表，批量查询一次最多支持100个KeyId
- * @method MemberAccount getMemberAccount() 获取可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。
- * @method void setMemberAccount(MemberAccount $MemberAccount) 设置可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。
+ * @method array getKeyIds() 获取<p>查询CMK的ID列表，批量查询一次最多支持100个KeyId。可通过查询主密钥列表接口获取或在控制台 CMK 列表查看。</p>
+ * @method void setKeyIds(array $KeyIds) 设置<p>查询CMK的ID列表，批量查询一次最多支持100个KeyId。可通过查询主密钥列表接口获取或在控制台 CMK 列表查看。</p>
+ * @method MemberAccount getMemberAccount() 获取<p>可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。</p>
+ * @method void setMemberAccount(MemberAccount $MemberAccount) 设置<p>可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。</p>
  */
 class DescribeKeysRequest extends AbstractModel
 {
     /**
-     * @var array 查询CMK的ID列表，批量查询一次最多支持100个KeyId
+     * @var array <p>查询CMK的ID列表，批量查询一次最多支持100个KeyId。可通过查询主密钥列表接口获取或在控制台 CMK 列表查看。</p>
      */
     public $KeyIds;
 
     /**
-     * @var MemberAccount 可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。
+     * @var MemberAccount <p>可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。</p>
      */
     public $MemberAccount;
 
     /**
-     * @param array $KeyIds 查询CMK的ID列表，批量查询一次最多支持100个KeyId
-     * @param MemberAccount $MemberAccount 可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。
+     * @param array $KeyIds <p>查询CMK的ID列表，批量查询一次最多支持100个KeyId。可通过查询主密钥列表接口获取或在控制台 CMK 列表查看。</p>
+     * @param MemberAccount $MemberAccount <p>可信服务成员账号信息,当前账号时管理员或者委派管理员时有效。</p>
      */
     function __construct()
     {

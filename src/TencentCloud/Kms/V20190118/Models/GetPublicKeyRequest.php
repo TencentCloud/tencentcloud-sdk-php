@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetPublicKey请求参数结构体
  *
- * @method string getKeyId() 获取CMK的唯一标识。
- * @method void setKeyId(string $KeyId) 设置CMK的唯一标识。
+ * @method string getKeyId() 获取<p>CMK的唯一标识。</p>
+ * @method void setKeyId(string $KeyId) 设置<p>CMK的唯一标识。</p>
  */
 class GetPublicKeyRequest extends AbstractModel
 {
     /**
-     * @var string CMK的唯一标识。
+     * @var string <p>CMK的唯一标识。</p>
      */
     public $KeyId;
 
     /**
-     * @param string $KeyId CMK的唯一标识。
+     * @param string $KeyId <p>CMK的唯一标识。</p>
      */
     function __construct()
     {

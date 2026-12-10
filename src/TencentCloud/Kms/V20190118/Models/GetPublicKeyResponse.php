@@ -20,29 +20,29 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetPublicKey返回参数结构体
  *
- * @method string getKeyId() 获取CMK的唯一标识。
- * @method void setKeyId(string $KeyId) 设置CMK的唯一标识。
- * @method string getPublicKey() 获取经过base64编码的公钥内容。
- * @method void setPublicKey(string $PublicKey) 设置经过base64编码的公钥内容。
- * @method string getPublicKeyPem() 获取PEM格式的公钥内容。
- * @method void setPublicKeyPem(string $PublicKeyPem) 设置PEM格式的公钥内容。
+ * @method string getKeyId() 获取<p>CMK的唯一标识。</p>
+ * @method void setKeyId(string $KeyId) 设置<p>CMK的唯一标识。</p>
+ * @method string getPublicKey() 获取<p>经过base64编码的公钥内容。</p>
+ * @method void setPublicKey(string $PublicKey) 设置<p>经过base64编码的公钥内容。</p>
+ * @method string getPublicKeyPem() 获取<p>PEM格式的公钥内容。</p>
+ * @method void setPublicKeyPem(string $PublicKeyPem) 设置<p>PEM格式的公钥内容。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class GetPublicKeyResponse extends AbstractModel
 {
     /**
-     * @var string CMK的唯一标识。
+     * @var string <p>CMK的唯一标识。</p>
      */
     public $KeyId;
 
     /**
-     * @var string 经过base64编码的公钥内容。
+     * @var string <p>经过base64编码的公钥内容。</p>
      */
     public $PublicKey;
 
     /**
-     * @var string PEM格式的公钥内容。
+     * @var string <p>PEM格式的公钥内容。</p>
      */
     public $PublicKeyPem;
 
@@ -52,9 +52,9 @@ class GetPublicKeyResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $KeyId CMK的唯一标识。
-     * @param string $PublicKey 经过base64编码的公钥内容。
-     * @param string $PublicKeyPem PEM格式的公钥内容。
+     * @param string $KeyId <p>CMK的唯一标识。</p>
+     * @param string $PublicKey <p>经过base64编码的公钥内容。</p>
+     * @param string $PublicKeyPem <p>PEM格式的公钥内容。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

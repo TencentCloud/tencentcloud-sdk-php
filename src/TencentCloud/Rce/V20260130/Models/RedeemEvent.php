@@ -26,8 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPromotionName(string $PromotionName) 设置<p>营销活动名称</p>
  * @method string getDescription() 获取<p>营销活动描述</p>
  * @method void setDescription(string $Description) 设置<p>营销活动描述</p>
- * @method string getInviterUserId() 获取<p>邀请人ID</p>
- * @method void setInviterUserId(string $InviterUserId) 设置<p>邀请人ID</p>
+ * @method string getInviterUserId() 获取<p>邀请人ID。客户系统中的用户ID。</p>
+ * @method void setInviterUserId(string $InviterUserId) 设置<p>邀请人ID。客户系统中的用户ID。</p>
  * @method Order getOrder() 获取<p>兑奖关联的订单信息</p>
  * @method void setOrder(Order $Order) 设置<p>兑奖关联的订单信息</p>
  * @method Result getResult() 获取<p>兑奖结果</p>
@@ -53,7 +53,7 @@ class RedeemEvent extends AbstractModel
     public $Description;
 
     /**
-     * @var string <p>邀请人ID</p>
+     * @var string <p>邀请人ID。客户系统中的用户ID。</p>
      */
     public $InviterUserId;
 
@@ -76,7 +76,7 @@ class RedeemEvent extends AbstractModel
      * @param string $PromotionId <p>营销活动ID</p>
      * @param string $PromotionName <p>营销活动名称</p>
      * @param string $Description <p>营销活动描述</p>
-     * @param string $InviterUserId <p>邀请人ID</p>
+     * @param string $InviterUserId <p>邀请人ID。客户系统中的用户ID。</p>
      * @param Order $Order <p>兑奖关联的订单信息</p>
      * @param Result $Result <p>兑奖结果</p>
      * @param array $Cust <p>与RCE约定的定制化信息，为K:V 格式的对象数组，示例：[{&quot;Key&quot;: &quot;ApproverName&quot;, &quot;Value&quot;: &quot;bob&quot;},{&quot;Key&quot;:&quot;ApproverPhone&quot;,&quot;Value&quot;: &quot;+86131****5678&quot;}]</p>

@@ -61,6 +61,7 @@ use TencentCloud\Goosefs\V20220519\Models as Models;
  * @method Models\DisablePolicyRuleResponse DisablePolicyRule(Models\DisablePolicyRuleRequest $req) 禁用扫描任务
  * @method Models\EnablePolicyRuleResponse EnablePolicyRule(Models\EnablePolicyRuleRequest $req) 启用扫描任务
  * @method Models\ExpandCapacityResponse ExpandCapacity(Models\ExpandCapacityRequest $req) 扩展文件系统容量
+ * @method Models\ListClustersResponse ListClusters(Models\ListClustersRequest $req) 列出所有 GooseFS 集群
  * @method Models\ListLoadTasksResponse ListLoadTasks(Models\ListLoadTasksRequest $req) 列出该集群下所有预热任务。注意，该接口需要 GooseFS 集群版本 ≥ 1.5.1。
  * @method Models\ModifyDataRepositoryBandwidthResponse ModifyDataRepositoryBandwidth(Models\ModifyDataRepositoryBandwidthRequest $req) 修改数据流动带宽
  * @method Models\ModifyDataRepositoryTaskStatusResponse ModifyDataRepositoryTaskStatus(Models\ModifyDataRepositoryTaskStatusRequest $req) 修改数据流动任务状态，目前支持任务暂停/恢复

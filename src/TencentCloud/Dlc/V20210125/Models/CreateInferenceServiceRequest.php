@@ -68,6 +68,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setNetworkConfig(string $NetworkConfig) 设置<p>用户网络配置 JSON 字符串（跨租户 ENI 注入）</p>
  * @method array getLoraBindings() 获取<p>可选：创建时一并挂载的 LoRA 模型版本（首次启动即生效）</p>
  * @method void setLoraBindings(array $LoraBindings) 设置<p>可选：创建时一并挂载的 LoRA 模型版本（首次启动即生效）</p>
+ * @method boolean getAutoCreateApiKey() 获取<p>未指定 ApiKeyIds 时，是否自动创建默认 API Key，默认 true。传 false 时，服务创建后不绑定任何 Key，需要再调用 CreateApiKey / BindApiKey 绑定后才能鉴权调用。指定了非空 ApiKeyIds 时，这个参数不生效。</p>
+ * @method void setAutoCreateApiKey(boolean $AutoCreateApiKey) 设置<p>未指定 ApiKeyIds 时，是否自动创建默认 API Key，默认 true。传 false 时，服务创建后不绑定任何 Key，需要再调用 CreateApiKey / BindApiKey 绑定后才能鉴权调用。指定了非空 ApiKeyIds 时，这个参数不生效。</p>
  */
 class CreateInferenceServiceRequest extends AbstractModel
 {
@@ -192,6 +194,11 @@ class CreateInferenceServiceRequest extends AbstractModel
     public $LoraBindings;
 
     /**
+     * @var boolean <p>未指定 ApiKeyIds 时，是否自动创建默认 API Key，默认 true。传 false 时，服务创建后不绑定任何 Key，需要再调用 CreateApiKey / BindApiKey 绑定后才能鉴权调用。指定了非空 ApiKeyIds 时，这个参数不生效。</p>
+     */
+    public $AutoCreateApiKey;
+
+    /**
      * @param string $Name <p>推理服务名称</p>
      * @param string $ModelUid <p>模型 UID（业务级唯一标识）</p>
      * @param string $Engine <p>推理引擎（vllm / xgboost）</p>
@@ -216,6 +223,7 @@ class CreateInferenceServiceRequest extends AbstractModel
      * @param string $RuntimeEnv <p>python runtime env</p>
      * @param string $NetworkConfig <p>用户网络配置 JSON 字符串（跨租户 ENI 注入）</p>
      * @param array $LoraBindings <p>可选：创建时一并挂载的 LoRA 模型版本（首次启动即生效）</p>
+     * @param boolean $AutoCreateApiKey <p>未指定 ApiKeyIds 时，是否自动创建默认 API Key，默认 true。传 false 时，服务创建后不绑定任何 Key，需要再调用 CreateApiKey / BindApiKey 绑定后才能鉴权调用。指定了非空 ApiKeyIds 时，这个参数不生效。</p>
      */
     function __construct()
     {
@@ -334,6 +342,10 @@ class CreateInferenceServiceRequest extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->LoraBindings, $obj);
             }
+        }
+
+        if (array_key_exists("AutoCreateApiKey",$param) and $param["AutoCreateApiKey"] !== null) {
+            $this->AutoCreateApiKey = $param["AutoCreateApiKey"];
         }
     }
 }

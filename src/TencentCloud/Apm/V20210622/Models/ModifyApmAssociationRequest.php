@@ -28,6 +28,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setInstanceId(string $InstanceId) 设置<p>业务系统ID</p>
  * @method string getPeerId() 获取<p>关联的产品实例ID</p>
  * @method void setPeerId(string $PeerId) 设置<p>关联的产品实例ID</p>
+ * @method string getPeerRegion() 获取<p>关联产品所在地域，如 TDEM 业务系统所在地域（例如 ap-shanghai）。该值写入关联记录，并决定 APM 回查该关联产品时请求的地域；为空时取公共参数 Region。ProductName 为 TDEM 时必填</p>
+ * @method void setPeerRegion(string $PeerRegion) 设置<p>关联产品所在地域，如 TDEM 业务系统所在地域（例如 ap-shanghai）。该值写入关联记录，并决定 APM 回查该关联产品时请求的地域；为空时取公共参数 Region。ProductName 为 TDEM 时必填</p>
  * @method string getTopic() 获取<p>CKafka消息主题</p>
  * @method void setTopic(string $Topic) 设置<p>CKafka消息主题</p>
  * @method string getMetricTopic() 获取<p>Ckafka消息主题</p>
@@ -56,6 +58,11 @@ class ModifyApmAssociationRequest extends AbstractModel
     public $PeerId;
 
     /**
+     * @var string <p>关联产品所在地域，如 TDEM 业务系统所在地域（例如 ap-shanghai）。该值写入关联记录，并决定 APM 回查该关联产品时请求的地域；为空时取公共参数 Region。ProductName 为 TDEM 时必填</p>
+     */
+    public $PeerRegion;
+
+    /**
      * @var string <p>CKafka消息主题</p>
      */
     public $Topic;
@@ -70,6 +77,7 @@ class ModifyApmAssociationRequest extends AbstractModel
      * @param integer $Status <p>关联关系的状态：// 关联关系状态：1（启用）、2（不启用）</p>
      * @param string $InstanceId <p>业务系统ID</p>
      * @param string $PeerId <p>关联的产品实例ID</p>
+     * @param string $PeerRegion <p>关联产品所在地域，如 TDEM 业务系统所在地域（例如 ap-shanghai）。该值写入关联记录，并决定 APM 回查该关联产品时请求的地域；为空时取公共参数 Region。ProductName 为 TDEM 时必填</p>
      * @param string $Topic <p>CKafka消息主题</p>
      * @param string $MetricTopic <p>Ckafka消息主题</p>
      */
@@ -100,6 +108,10 @@ class ModifyApmAssociationRequest extends AbstractModel
 
         if (array_key_exists("PeerId",$param) and $param["PeerId"] !== null) {
             $this->PeerId = $param["PeerId"];
+        }
+
+        if (array_key_exists("PeerRegion",$param) and $param["PeerRegion"] !== null) {
+            $this->PeerRegion = $param["PeerRegion"];
         }
 
         if (array_key_exists("Topic",$param) and $param["Topic"] !== null) {

@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeLoadBalancerDetail请求参数结构体
  *
- * @method string getLoadBalancerId() 获取负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。
- * @method void setLoadBalancerId(string $LoadBalancerId) 设置负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。
+ * @method string getLoadBalancerId() 获取<p>负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。</p>
+ * @method void setLoadBalancerId(string $LoadBalancerId) 设置<p>负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。</p>
  */
 class DescribeLoadBalancerDetailRequest extends AbstractModel
 {
     /**
-     * @var string 负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。
+     * @var string <p>负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。</p>
      */
     public $LoadBalancerId;
 
     /**
-     * @param string $LoadBalancerId 负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。
+     * @param string $LoadBalancerId <p>负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。</p>
      */
     function __construct()
     {

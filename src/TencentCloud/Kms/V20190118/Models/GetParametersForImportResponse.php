@@ -20,36 +20,36 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetParametersForImport返回参数结构体
  *
- * @method string getKeyId() 获取CMK的唯一标识，用于指定目标导入密钥材料的CMK。
- * @method void setKeyId(string $KeyId) 设置CMK的唯一标识，用于指定目标导入密钥材料的CMK。
- * @method string getImportToken() 获取导入密钥材料需要的token，用于作为 ImportKeyMaterial 的参数。
- * @method void setImportToken(string $ImportToken) 设置导入密钥材料需要的token，用于作为 ImportKeyMaterial 的参数。
- * @method string getPublicKey() 获取用于加密密钥材料的RSA公钥，base64编码。使用PublicKey base64解码后的公钥将导入密钥进行加密后作为 ImportKeyMaterial 的参数。
- * @method void setPublicKey(string $PublicKey) 设置用于加密密钥材料的RSA公钥，base64编码。使用PublicKey base64解码后的公钥将导入密钥进行加密后作为 ImportKeyMaterial 的参数。
- * @method integer getParametersValidTo() 获取该导出token和公钥的有效期，超过该时间后无法导入，需要重新调用GetParametersForImport获取。
- * @method void setParametersValidTo(integer $ParametersValidTo) 设置该导出token和公钥的有效期，超过该时间后无法导入，需要重新调用GetParametersForImport获取。
+ * @method string getKeyId() 获取<p>CMK的唯一标识，用于指定目标导入密钥材料的CMK。</p>
+ * @method void setKeyId(string $KeyId) 设置<p>CMK的唯一标识，用于指定目标导入密钥材料的CMK。</p>
+ * @method string getImportToken() 获取<p>导入密钥材料需要的token，用于作为 ImportKeyMaterial 的参数。</p>
+ * @method void setImportToken(string $ImportToken) 设置<p>导入密钥材料需要的token，用于作为 ImportKeyMaterial 的参数。</p>
+ * @method string getPublicKey() 获取<p>用于加密密钥材料的RSA公钥，base64编码。使用PublicKey base64解码后的公钥将导入密钥进行加密后作为 ImportKeyMaterial 的参数。</p>
+ * @method void setPublicKey(string $PublicKey) 设置<p>用于加密密钥材料的RSA公钥，base64编码。使用PublicKey base64解码后的公钥将导入密钥进行加密后作为 ImportKeyMaterial 的参数。</p>
+ * @method integer getParametersValidTo() 获取<p>该导出token和公钥的有效期，超过该时间后无法导入，需要重新调用GetParametersForImport获取。</p>
+ * @method void setParametersValidTo(integer $ParametersValidTo) 设置<p>该导出token和公钥的有效期，超过该时间后无法导入，需要重新调用GetParametersForImport获取。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class GetParametersForImportResponse extends AbstractModel
 {
     /**
-     * @var string CMK的唯一标识，用于指定目标导入密钥材料的CMK。
+     * @var string <p>CMK的唯一标识，用于指定目标导入密钥材料的CMK。</p>
      */
     public $KeyId;
 
     /**
-     * @var string 导入密钥材料需要的token，用于作为 ImportKeyMaterial 的参数。
+     * @var string <p>导入密钥材料需要的token，用于作为 ImportKeyMaterial 的参数。</p>
      */
     public $ImportToken;
 
     /**
-     * @var string 用于加密密钥材料的RSA公钥，base64编码。使用PublicKey base64解码后的公钥将导入密钥进行加密后作为 ImportKeyMaterial 的参数。
+     * @var string <p>用于加密密钥材料的RSA公钥，base64编码。使用PublicKey base64解码后的公钥将导入密钥进行加密后作为 ImportKeyMaterial 的参数。</p>
      */
     public $PublicKey;
 
     /**
-     * @var integer 该导出token和公钥的有效期，超过该时间后无法导入，需要重新调用GetParametersForImport获取。
+     * @var integer <p>该导出token和公钥的有效期，超过该时间后无法导入，需要重新调用GetParametersForImport获取。</p>
      */
     public $ParametersValidTo;
 
@@ -59,10 +59,10 @@ class GetParametersForImportResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $KeyId CMK的唯一标识，用于指定目标导入密钥材料的CMK。
-     * @param string $ImportToken 导入密钥材料需要的token，用于作为 ImportKeyMaterial 的参数。
-     * @param string $PublicKey 用于加密密钥材料的RSA公钥，base64编码。使用PublicKey base64解码后的公钥将导入密钥进行加密后作为 ImportKeyMaterial 的参数。
-     * @param integer $ParametersValidTo 该导出token和公钥的有效期，超过该时间后无法导入，需要重新调用GetParametersForImport获取。
+     * @param string $KeyId <p>CMK的唯一标识，用于指定目标导入密钥材料的CMK。</p>
+     * @param string $ImportToken <p>导入密钥材料需要的token，用于作为 ImportKeyMaterial 的参数。</p>
+     * @param string $PublicKey <p>用于加密密钥材料的RSA公钥，base64编码。使用PublicKey base64解码后的公钥将导入密钥进行加密后作为 ImportKeyMaterial 的参数。</p>
+     * @param integer $ParametersValidTo <p>该导出token和公钥的有效期，超过该时间后无法导入，需要重新调用GetParametersForImport获取。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

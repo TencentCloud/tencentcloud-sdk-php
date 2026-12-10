@@ -20,114 +20,146 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateEtcdInstance请求参数结构体
  *
- * @method string getName() 获取etcd实例名称
- * @method void setName(string $Name) 设置etcd实例名称
- * @method string getVpcId() 获取etcd所属vpc
- * @method void setVpcId(string $VpcId) 设置etcd所属vpc
- * @method string getServiceSubnetId() 获取etcd对外提供访问ip地址所在子网
- * @method void setServiceSubnetId(string $ServiceSubnetId) 设置etcd对外提供访问ip地址所在子网
- * @method array getSubnetIds() 获取etcd部署子网
- * @method void setSubnetIds(array $SubnetIds) 设置etcd部署子网
- * @method string getEtcdVersion() 获取etcd版本
- * @method void setEtcdVersion(string $EtcdVersion) 设置etcd版本
- * @method integer getSize() 获取etcd节点个数，可选范围: 1, 3, 5, 7, 9
- * @method void setSize(integer $Size) 设置etcd节点个数，可选范围: 1, 3, 5, 7, 9
- * @method string getDescription() 获取etcd集群描述信息
- * @method void setDescription(string $Description) 设置etcd集群描述信息
- * @method EtcdAdvancedSettings getAdvancedSettings() 获取高级设置
- * @method void setAdvancedSettings(EtcdAdvancedSettings $AdvancedSettings) 设置高级设置
- * @method string getChargeType() 获取付费类型：
-PREPAID 预付费
-POSTPAID_BY_HOUR 后付费按小时付费
- * @method void setChargeType(string $ChargeType) 设置付费类型：
-PREPAID 预付费
-POSTPAID_BY_HOUR 后付费按小时付费
- * @method ChargePrepaidConfig getChargePrepaid() 获取预付费相关配置
- * @method void setChargePrepaid(ChargePrepaidConfig $ChargePrepaid) 设置预付费相关配置
- * @method integer getDiskSize() 获取存储大小GB
- * @method void setDiskSize(integer $DiskSize) 设置存储大小GB
- * @method boolean getDeletionProtection() 获取删除保护，true 删除保护开启；false删除保护关闭
- * @method void setDeletionProtection(boolean $DeletionProtection) 设置删除保护，true 删除保护开启；false删除保护关闭
+ * @method string getName() 获取<p>etcd实例名称</p>
+ * @method void setName(string $Name) 设置<p>etcd实例名称</p>
+ * @method string getVpcId() 获取<p>etcd所属vpc</p>
+ * @method void setVpcId(string $VpcId) 设置<p>etcd所属vpc</p>
+ * @method string getServiceSubnetId() 获取<p>etcd对外提供访问ip地址所在子网</p>
+ * @method void setServiceSubnetId(string $ServiceSubnetId) 设置<p>etcd对外提供访问ip地址所在子网</p>
+ * @method array getSubnetIds() 获取<p>etcd部署子网</p>
+ * @method void setSubnetIds(array $SubnetIds) 设置<p>etcd部署子网</p>
+ * @method string getEtcdVersion() 获取<p>etcd版本</p>
+ * @method void setEtcdVersion(string $EtcdVersion) 设置<p>etcd版本</p>
+ * @method integer getSize() 获取<p>etcd节点个数，可选范围: 1, 3, 5</p>
+ * @method void setSize(integer $Size) 设置<p>etcd节点个数，可选范围: 1, 3, 5</p>
+ * @method string getDescription() 获取<p>etcd集群描述信息</p>
+ * @method void setDescription(string $Description) 设置<p>etcd集群描述信息</p>
+ * @method integer getCpu() 获取<p>节点cpu</p>
+ * @method void setCpu(integer $Cpu) 设置<p>节点cpu</p>
+ * @method integer getMem() 获取<p>节点内存</p>
+ * @method void setMem(integer $Mem) 设置<p>节点内存</p>
+ * @method string getStorageType() 获取<p>节点存储类型</p>
+ * @method void setStorageType(string $StorageType) 设置<p>节点存储类型</p>
+ * @method EtcdAdvancedSettings getAdvancedSettings() 获取<p>高级设置</p>
+ * @method void setAdvancedSettings(EtcdAdvancedSettings $AdvancedSettings) 设置<p>高级设置</p>
+ * @method array getSecurityGroupIds() 获取<p>实例绑定安全组列表</p>
+ * @method void setSecurityGroupIds(array $SecurityGroupIds) 设置<p>实例绑定安全组列表</p>
+ * @method array getTags() 获取<p>腾讯云标签</p>
+ * @method void setTags(array $Tags) 设置<p>腾讯云标签</p>
+ * @method string getChargeType() 获取<p>付费类型：<br>PREPAID 预付费<br>POSTPAID_BY_HOUR 后付费按小时付费</p>
+ * @method void setChargeType(string $ChargeType) 设置<p>付费类型：<br>PREPAID 预付费<br>POSTPAID_BY_HOUR 后付费按小时付费</p>
+ * @method ChargePrepaidConfig getChargePrepaid() 获取<p>预付费相关配置</p>
+ * @method void setChargePrepaid(ChargePrepaidConfig $ChargePrepaid) 设置<p>预付费相关配置</p>
+ * @method integer getDiskSize() 获取<p>存储大小GB</p>
+ * @method void setDiskSize(integer $DiskSize) 设置<p>存储大小GB</p>
+ * @method boolean getDeletionProtection() 获取<p>删除保护，true 删除保护开启；false删除保护关闭</p>
+ * @method void setDeletionProtection(boolean $DeletionProtection) 设置<p>删除保护，true 删除保护开启；false删除保护关闭</p>
  */
 class CreateEtcdInstanceRequest extends AbstractModel
 {
     /**
-     * @var string etcd实例名称
+     * @var string <p>etcd实例名称</p>
      */
     public $Name;
 
     /**
-     * @var string etcd所属vpc
+     * @var string <p>etcd所属vpc</p>
      */
     public $VpcId;
 
     /**
-     * @var string etcd对外提供访问ip地址所在子网
+     * @var string <p>etcd对外提供访问ip地址所在子网</p>
      */
     public $ServiceSubnetId;
 
     /**
-     * @var array etcd部署子网
+     * @var array <p>etcd部署子网</p>
      */
     public $SubnetIds;
 
     /**
-     * @var string etcd版本
+     * @var string <p>etcd版本</p>
      */
     public $EtcdVersion;
 
     /**
-     * @var integer etcd节点个数，可选范围: 1, 3, 5, 7, 9
+     * @var integer <p>etcd节点个数，可选范围: 1, 3, 5</p>
      */
     public $Size;
 
     /**
-     * @var string etcd集群描述信息
+     * @var string <p>etcd集群描述信息</p>
      */
     public $Description;
 
     /**
-     * @var EtcdAdvancedSettings 高级设置
+     * @var integer <p>节点cpu</p>
+     */
+    public $Cpu;
+
+    /**
+     * @var integer <p>节点内存</p>
+     */
+    public $Mem;
+
+    /**
+     * @var string <p>节点存储类型</p>
+     */
+    public $StorageType;
+
+    /**
+     * @var EtcdAdvancedSettings <p>高级设置</p>
      */
     public $AdvancedSettings;
 
     /**
-     * @var string 付费类型：
-PREPAID 预付费
-POSTPAID_BY_HOUR 后付费按小时付费
+     * @var array <p>实例绑定安全组列表</p>
+     */
+    public $SecurityGroupIds;
+
+    /**
+     * @var array <p>腾讯云标签</p>
+     */
+    public $Tags;
+
+    /**
+     * @var string <p>付费类型：<br>PREPAID 预付费<br>POSTPAID_BY_HOUR 后付费按小时付费</p>
      */
     public $ChargeType;
 
     /**
-     * @var ChargePrepaidConfig 预付费相关配置
+     * @var ChargePrepaidConfig <p>预付费相关配置</p>
      */
     public $ChargePrepaid;
 
     /**
-     * @var integer 存储大小GB
+     * @var integer <p>存储大小GB</p>
      */
     public $DiskSize;
 
     /**
-     * @var boolean 删除保护，true 删除保护开启；false删除保护关闭
+     * @var boolean <p>删除保护，true 删除保护开启；false删除保护关闭</p>
      */
     public $DeletionProtection;
 
     /**
-     * @param string $Name etcd实例名称
-     * @param string $VpcId etcd所属vpc
-     * @param string $ServiceSubnetId etcd对外提供访问ip地址所在子网
-     * @param array $SubnetIds etcd部署子网
-     * @param string $EtcdVersion etcd版本
-     * @param integer $Size etcd节点个数，可选范围: 1, 3, 5, 7, 9
-     * @param string $Description etcd集群描述信息
-     * @param EtcdAdvancedSettings $AdvancedSettings 高级设置
-     * @param string $ChargeType 付费类型：
-PREPAID 预付费
-POSTPAID_BY_HOUR 后付费按小时付费
-     * @param ChargePrepaidConfig $ChargePrepaid 预付费相关配置
-     * @param integer $DiskSize 存储大小GB
-     * @param boolean $DeletionProtection 删除保护，true 删除保护开启；false删除保护关闭
+     * @param string $Name <p>etcd实例名称</p>
+     * @param string $VpcId <p>etcd所属vpc</p>
+     * @param string $ServiceSubnetId <p>etcd对外提供访问ip地址所在子网</p>
+     * @param array $SubnetIds <p>etcd部署子网</p>
+     * @param string $EtcdVersion <p>etcd版本</p>
+     * @param integer $Size <p>etcd节点个数，可选范围: 1, 3, 5</p>
+     * @param string $Description <p>etcd集群描述信息</p>
+     * @param integer $Cpu <p>节点cpu</p>
+     * @param integer $Mem <p>节点内存</p>
+     * @param string $StorageType <p>节点存储类型</p>
+     * @param EtcdAdvancedSettings $AdvancedSettings <p>高级设置</p>
+     * @param array $SecurityGroupIds <p>实例绑定安全组列表</p>
+     * @param array $Tags <p>腾讯云标签</p>
+     * @param string $ChargeType <p>付费类型：<br>PREPAID 预付费<br>POSTPAID_BY_HOUR 后付费按小时付费</p>
+     * @param ChargePrepaidConfig $ChargePrepaid <p>预付费相关配置</p>
+     * @param integer $DiskSize <p>存储大小GB</p>
+     * @param boolean $DeletionProtection <p>删除保护，true 删除保护开启；false删除保护关闭</p>
      */
     function __construct()
     {
@@ -170,9 +202,34 @@ POSTPAID_BY_HOUR 后付费按小时付费
             $this->Description = $param["Description"];
         }
 
+        if (array_key_exists("Cpu",$param) and $param["Cpu"] !== null) {
+            $this->Cpu = $param["Cpu"];
+        }
+
+        if (array_key_exists("Mem",$param) and $param["Mem"] !== null) {
+            $this->Mem = $param["Mem"];
+        }
+
+        if (array_key_exists("StorageType",$param) and $param["StorageType"] !== null) {
+            $this->StorageType = $param["StorageType"];
+        }
+
         if (array_key_exists("AdvancedSettings",$param) and $param["AdvancedSettings"] !== null) {
             $this->AdvancedSettings = new EtcdAdvancedSettings();
             $this->AdvancedSettings->deserialize($param["AdvancedSettings"]);
+        }
+
+        if (array_key_exists("SecurityGroupIds",$param) and $param["SecurityGroupIds"] !== null) {
+            $this->SecurityGroupIds = $param["SecurityGroupIds"];
+        }
+
+        if (array_key_exists("Tags",$param) and $param["Tags"] !== null) {
+            $this->Tags = [];
+            foreach ($param["Tags"] as $key => $value){
+                $obj = new Tag();
+                $obj->deserialize($value);
+                array_push($this->Tags, $obj);
+            }
         }
 
         if (array_key_exists("ChargeType",$param) and $param["ChargeType"] !== null) {

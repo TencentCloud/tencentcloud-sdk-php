@@ -40,6 +40,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setReadyTime(string $ReadyTime) 设置<p>镜像预热完成时间</p>
  * @method string getLastUsedTime() 获取<p>该预热镜像最近一次被沙箱实例使用时间</p>
  * @method void setLastUsedTime(string $LastUsedTime) 设置<p>该预热镜像最近一次被沙箱实例使用时间</p>
+ * @method string getIdleTTL() 获取<p>镜像预热闲置过期清理配置</p>
+ * @method void setIdleTTL(string $IdleTTL) 设置<p>镜像预热闲置过期清理配置</p>
+ * @method string getExpireTime() 获取<p>预计镜像预热过期清理时间</p>
+ * @method void setExpireTime(string $ExpireTime) 设置<p>预计镜像预热过期清理时间</p>
+ * @method string getPreCacheImageRepositoryId() 获取<p>镜像仓库ID</p>
+ * @method void setPreCacheImageRepositoryId(string $PreCacheImageRepositoryId) 设置<p>镜像仓库ID</p>
  */
 class PreCacheImage extends AbstractModel
 {
@@ -94,6 +100,21 @@ class PreCacheImage extends AbstractModel
     public $LastUsedTime;
 
     /**
+     * @var string <p>镜像预热闲置过期清理配置</p>
+     */
+    public $IdleTTL;
+
+    /**
+     * @var string <p>预计镜像预热过期清理时间</p>
+     */
+    public $ExpireTime;
+
+    /**
+     * @var string <p>镜像仓库ID</p>
+     */
+    public $PreCacheImageRepositoryId;
+
+    /**
      * @param string $Image <p>镜像地址</p>
      * @param string $ImageDigest <p>镜像 Digest</p>
      * @param string $ImageRegistryType <p>镜像仓库类型：<code>enterprise</code>、<code>personal</code>、<code>custom</code> 。</p><p>枚举值：</p><ul><li>enterprise： tcr 企业容器镜像服务</li><li>personal： ccr 个人容器镜像服务</li></ul>
@@ -104,6 +125,9 @@ class PreCacheImage extends AbstractModel
      * @param integer $CachedImageSizeBytes <p>镜像预热存储大小</p><p>单位：Byte</p>
      * @param string $ReadyTime <p>镜像预热完成时间</p>
      * @param string $LastUsedTime <p>该预热镜像最近一次被沙箱实例使用时间</p>
+     * @param string $IdleTTL <p>镜像预热闲置过期清理配置</p>
+     * @param string $ExpireTime <p>预计镜像预热过期清理时间</p>
+     * @param string $PreCacheImageRepositoryId <p>镜像仓库ID</p>
      */
     function __construct()
     {
@@ -156,6 +180,18 @@ class PreCacheImage extends AbstractModel
 
         if (array_key_exists("LastUsedTime",$param) and $param["LastUsedTime"] !== null) {
             $this->LastUsedTime = $param["LastUsedTime"];
+        }
+
+        if (array_key_exists("IdleTTL",$param) and $param["IdleTTL"] !== null) {
+            $this->IdleTTL = $param["IdleTTL"];
+        }
+
+        if (array_key_exists("ExpireTime",$param) and $param["ExpireTime"] !== null) {
+            $this->ExpireTime = $param["ExpireTime"];
+        }
+
+        if (array_key_exists("PreCacheImageRepositoryId",$param) and $param["PreCacheImageRepositoryId"] !== null) {
+            $this->PreCacheImageRepositoryId = $param["PreCacheImageRepositoryId"];
         }
     }
 }

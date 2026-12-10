@@ -24,6 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setModelRouterId(string $ModelRouterId) 设置<p>模型路由实例 ID。</p>
  * @method string getSourceModel() 获取<p>选填，按源模型名精确过滤（大小写敏感）。</p><p>长度 1-255 字符；不传则返回该实例的全部重写规则；命中至多 1 条；未命中返回空列表（不报错）。</p>
  * @method void setSourceModel(string $SourceModel) 设置<p>选填，按源模型名精确过滤（大小写敏感）。</p><p>长度 1-255 字符；不传则返回该实例的全部重写规则；命中至多 1 条；未命中返回空列表（不报错）。</p>
+ * @method string getCapability() 获取<p>模型输出模态。不填写时默认为 chat。</p>
+ * @method void setCapability(string $Capability) 设置<p>模型输出模态。不填写时默认为 chat。</p>
  */
 class DescribeModelRewriteRequest extends AbstractModel
 {
@@ -38,8 +40,14 @@ class DescribeModelRewriteRequest extends AbstractModel
     public $SourceModel;
 
     /**
+     * @var string <p>模型输出模态。不填写时默认为 chat。</p>
+     */
+    public $Capability;
+
+    /**
      * @param string $ModelRouterId <p>模型路由实例 ID。</p>
      * @param string $SourceModel <p>选填，按源模型名精确过滤（大小写敏感）。</p><p>长度 1-255 字符；不传则返回该实例的全部重写规则；命中至多 1 条；未命中返回空列表（不报错）。</p>
+     * @param string $Capability <p>模型输出模态。不填写时默认为 chat。</p>
      */
     function __construct()
     {
@@ -60,6 +68,10 @@ class DescribeModelRewriteRequest extends AbstractModel
 
         if (array_key_exists("SourceModel",$param) and $param["SourceModel"] !== null) {
             $this->SourceModel = $param["SourceModel"];
+        }
+
+        if (array_key_exists("Capability",$param) and $param["Capability"] !== null) {
+            $this->Capability = $param["Capability"];
         }
     }
 }

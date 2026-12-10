@@ -20,74 +20,90 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 获取SQL脚本运行记录结果返回
  *
- * @method string getContent() 获取执行内容
- * @method void setContent(string $Content) 设置执行内容
- * @method string getCostTime() 获取执行耗时(毫秒)
- * @method void setCostTime(string $CostTime) 设置执行耗时(毫秒)
- * @method string getCreateTime() 获取执行开始时间
- * @method void setCreateTime(string $CreateTime) 设置执行开始时间
- * @method string getDashBoardConf() 获取Dashboard 配置
- * @method void setDashBoardConf(string $DashBoardConf) 设置Dashboard 配置
- * @method string getData() 获取结果数据
- * @method void setData(string $Data) 设置结果数据
- * @method string getResultFilePath() 获取结果文件路径
- * @method void setResultFilePath(string $ResultFilePath) 设置结果文件路径
- * @method array getResultSchema() 获取结果字段列表
- * @method void setResultSchema(array $ResultSchema) 设置结果字段列表
- * @method string getTotalCount() 获取结果总行数
- * @method void setTotalCount(string $TotalCount) 设置结果总行数
+ * @method string getContent() 获取<p>执行内容</p>
+ * @method void setContent(string $Content) 设置<p>执行内容</p>
+ * @method string getCostTime() 获取<p>执行耗时(毫秒)</p>
+ * @method void setCostTime(string $CostTime) 设置<p>执行耗时(毫秒)</p>
+ * @method string getCreateTime() 获取<p>执行开始时间</p>
+ * @method void setCreateTime(string $CreateTime) 设置<p>执行开始时间</p>
+ * @method string getDashBoardConf() 获取<p>Dashboard 配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setDashBoardConf(string $DashBoardConf) 设置<p>Dashboard 配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getData() 获取<p>结果数据</p>
+ * @method void setData(string $Data) 设置<p>结果数据</p>
+ * @method string getResultFilePath() 获取<p>结果文件路径</p>
+ * @method void setResultFilePath(string $ResultFilePath) 设置<p>结果文件路径</p>
+ * @method array getResultSchema() 获取<p>结果字段列表</p>
+ * @method void setResultSchema(array $ResultSchema) 设置<p>结果字段列表</p>
+ * @method string getTotalCount() 获取<p>结果总行数</p>
+ * @method void setTotalCount(string $TotalCount) 设置<p>结果总行数</p>
+ * @method string getDashboardConf() 获取<p>Dashboard 配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setDashboardConf(string $DashboardConf) 设置<p>Dashboard 配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class GetQueryRunRsp extends AbstractModel
 {
     /**
-     * @var string 执行内容
+     * @var string <p>执行内容</p>
      */
     public $Content;
 
     /**
-     * @var string 执行耗时(毫秒)
+     * @var string <p>执行耗时(毫秒)</p>
      */
     public $CostTime;
 
     /**
-     * @var string 执行开始时间
+     * @var string <p>执行开始时间</p>
      */
     public $CreateTime;
 
     /**
-     * @var string Dashboard 配置
+     * @var string <p>Dashboard 配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
      */
     public $DashBoardConf;
 
     /**
-     * @var string 结果数据
+     * @var string <p>结果数据</p>
      */
     public $Data;
 
     /**
-     * @var string 结果文件路径
+     * @var string <p>结果文件路径</p>
      */
     public $ResultFilePath;
 
     /**
-     * @var array 结果字段列表
+     * @var array <p>结果字段列表</p>
      */
     public $ResultSchema;
 
     /**
-     * @var string 结果总行数
+     * @var string <p>结果总行数</p>
      */
     public $TotalCount;
 
     /**
-     * @param string $Content 执行内容
-     * @param string $CostTime 执行耗时(毫秒)
-     * @param string $CreateTime 执行开始时间
-     * @param string $DashBoardConf Dashboard 配置
-     * @param string $Data 结果数据
-     * @param string $ResultFilePath 结果文件路径
-     * @param array $ResultSchema 结果字段列表
-     * @param string $TotalCount 结果总行数
+     * @var string <p>Dashboard 配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $DashboardConf;
+
+    /**
+     * @param string $Content <p>执行内容</p>
+     * @param string $CostTime <p>执行耗时(毫秒)</p>
+     * @param string $CreateTime <p>执行开始时间</p>
+     * @param string $DashBoardConf <p>Dashboard 配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $Data <p>结果数据</p>
+     * @param string $ResultFilePath <p>结果文件路径</p>
+     * @param array $ResultSchema <p>结果字段列表</p>
+     * @param string $TotalCount <p>结果总行数</p>
+     * @param string $DashboardConf <p>Dashboard 配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
     {
@@ -137,6 +153,10 @@ class GetQueryRunRsp extends AbstractModel
 
         if (array_key_exists("TotalCount",$param) and $param["TotalCount"] !== null) {
             $this->TotalCount = $param["TotalCount"];
+        }
+
+        if (array_key_exists("DashboardConf",$param) and $param["DashboardConf"] !== null) {
+            $this->DashboardConf = $param["DashboardConf"];
         }
     }
 }

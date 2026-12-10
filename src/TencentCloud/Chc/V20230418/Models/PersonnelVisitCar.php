@@ -26,6 +26,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDriverName(string $DriverName) 设置驾驶人姓名
  * @method string getDriverNumber() 获取驾驶人身份证号
  * @method void setDriverNumber(string $DriverNumber) 设置驾驶人身份证号
+ * @method integer getId() 获取
+ * @method void setId(integer $Id) 设置
+ * @method string getCreateTime() 获取
+ * @method void setCreateTime(string $CreateTime) 设置
  */
 class PersonnelVisitCar extends AbstractModel
 {
@@ -45,9 +49,21 @@ class PersonnelVisitCar extends AbstractModel
     public $DriverNumber;
 
     /**
+     * @var integer 
+     */
+    public $Id;
+
+    /**
+     * @var string 
+     */
+    public $CreateTime;
+
+    /**
      * @param string $CarNumber 车牌号
      * @param string $DriverName 驾驶人姓名
      * @param string $DriverNumber 驾驶人身份证号
+     * @param integer $Id 
+     * @param string $CreateTime 
      */
     function __construct()
     {
@@ -72,6 +88,14 @@ class PersonnelVisitCar extends AbstractModel
 
         if (array_key_exists("DriverNumber",$param) and $param["DriverNumber"] !== null) {
             $this->DriverNumber = $param["DriverNumber"];
+        }
+
+        if (array_key_exists("Id",$param) and $param["Id"] !== null) {
+            $this->Id = $param["Id"];
+        }
+
+        if (array_key_exists("CreateTime",$param) and $param["CreateTime"] !== null) {
+            $this->CreateTime = $param["CreateTime"];
         }
     }
 }

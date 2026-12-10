@@ -24,8 +24,6 @@ use TencentCloud\Common\AbstractModel;
  * @method void setWorkspaceId(string $WorkspaceId) 设置工作空间 ID
  * @method string getComputeResourceId() 获取计算资源 ID，可通过 ListComputes 接口获取（返回字段 Items[].BasicInfo.ResourceId）。替代已废弃的 ResourceId；过渡期 ComputeResourceId 与 ResourceId 至少传一个，同时传时必须一致
  * @method void setComputeResourceId(string $ComputeResourceId) 设置计算资源 ID，可通过 ListComputes 接口获取（返回字段 Items[].BasicInfo.ResourceId）。替代已废弃的 ResourceId；过渡期 ComputeResourceId 与 ResourceId 至少传一个，同时传时必须一致
- * @method string getResourceId() 获取[已废弃，请使用 ComputeResourceId] 计算资源 ID，可通过 ListComputes 接口获取（返回字段 Items[].BasicInfo.ResourceId）
- * @method void setResourceId(string $ResourceId) 设置[已废弃，请使用 ComputeResourceId] 计算资源 ID，可通过 ListComputes 接口获取（返回字段 Items[].BasicInfo.ResourceId）
  */
 class StopComputeRequest extends AbstractModel
 {
@@ -40,14 +38,8 @@ class StopComputeRequest extends AbstractModel
     public $ComputeResourceId;
 
     /**
-     * @var string [已废弃，请使用 ComputeResourceId] 计算资源 ID，可通过 ListComputes 接口获取（返回字段 Items[].BasicInfo.ResourceId）
-     */
-    public $ResourceId;
-
-    /**
      * @param string $WorkspaceId 工作空间 ID
      * @param string $ComputeResourceId 计算资源 ID，可通过 ListComputes 接口获取（返回字段 Items[].BasicInfo.ResourceId）。替代已废弃的 ResourceId；过渡期 ComputeResourceId 与 ResourceId 至少传一个，同时传时必须一致
-     * @param string $ResourceId [已废弃，请使用 ComputeResourceId] 计算资源 ID，可通过 ListComputes 接口获取（返回字段 Items[].BasicInfo.ResourceId）
      */
     function __construct()
     {
@@ -68,10 +60,6 @@ class StopComputeRequest extends AbstractModel
 
         if (array_key_exists("ComputeResourceId",$param) and $param["ComputeResourceId"] !== null) {
             $this->ComputeResourceId = $param["ComputeResourceId"];
-        }
-
-        if (array_key_exists("ResourceId",$param) and $param["ResourceId"] !== null) {
-            $this->ResourceId = $param["ResourceId"];
         }
     }
 }

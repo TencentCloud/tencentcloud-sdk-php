@@ -20,58 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 创建黑白名单入参
  *
- * @method string getListName() 获取名单名称
- * @method void setListName(string $ListName) 设置名单名称
- * @method integer getListType() 获取名单类型 [1 黑名单 2白名单]
- * @method void setListType(integer $ListType) 设置名单类型 [1 黑名单 2白名单]
- * @method integer getDataType() 获取数据类型[1 手机号 2 qqOpenId 3 2echatOpenId 4 ip 6 idfa 7 imei]
- * @method void setDataType(integer $DataType) 设置数据类型[1 手机号 2 qqOpenId 3 2echatOpenId 4 ip 6 idfa 7 imei]
- * @method string getRemark() 获取描述
- * @method void setRemark(string $Remark) 设置描述
- * @method integer getEncryptionType() 获取加密类型[0 无需加密 1 MD5加密 2 SHA256加密]
- * @method void setEncryptionType(integer $EncryptionType) 设置加密类型[0 无需加密 1 MD5加密 2 SHA256加密]
- * @method string getSceneCode() 获取场景Code，all_scene代表全部场景
- * @method void setSceneCode(string $SceneCode) 设置场景Code，all_scene代表全部场景
+ * @method string getListName() 获取<p>名单名称</p>
+ * @method void setListName(string $ListName) 设置<p>名单名称</p>
+ * @method integer getListType() 获取<p>名单类型 [1 黑名单 2白名单]</p>
+ * @method void setListType(integer $ListType) 设置<p>名单类型 [1 黑名单 2白名单]</p>
+ * @method integer getDataType() 获取<p>数据类型</p><p>枚举值：</p><ul><li>1： 手机号</li><li>2： qqOpenId</li><li>3： wechatOpenId</li><li>4： ip</li><li>6： idfa</li><li>7： imei</li></ul>
+ * @method void setDataType(integer $DataType) 设置<p>数据类型</p><p>枚举值：</p><ul><li>1： 手机号</li><li>2： qqOpenId</li><li>3： wechatOpenId</li><li>4： ip</li><li>6： idfa</li><li>7： imei</li></ul>
+ * @method string getRemark() 获取<p>描述</p>
+ * @method void setRemark(string $Remark) 设置<p>描述</p>
+ * @method integer getEncryptionType() 获取<p>加密类型[0 无需加密 1 MD5加密 2 SHA256加密]</p>
+ * @method void setEncryptionType(integer $EncryptionType) 设置<p>加密类型[0 无需加密 1 MD5加密 2 SHA256加密]</p>
+ * @method string getSceneCode() 获取<p>场景Code，all_scene代表全部场景</p>
+ * @method void setSceneCode(string $SceneCode) 设置<p>场景Code，all_scene代表全部场景</p>
  */
 class InputCreateNameListFront extends AbstractModel
 {
     /**
-     * @var string 名单名称
+     * @var string <p>名单名称</p>
      */
     public $ListName;
 
     /**
-     * @var integer 名单类型 [1 黑名单 2白名单]
+     * @var integer <p>名单类型 [1 黑名单 2白名单]</p>
      */
     public $ListType;
 
     /**
-     * @var integer 数据类型[1 手机号 2 qqOpenId 3 2echatOpenId 4 ip 6 idfa 7 imei]
+     * @var integer <p>数据类型</p><p>枚举值：</p><ul><li>1： 手机号</li><li>2： qqOpenId</li><li>3： wechatOpenId</li><li>4： ip</li><li>6： idfa</li><li>7： imei</li></ul>
      */
     public $DataType;
 
     /**
-     * @var string 描述
+     * @var string <p>描述</p>
      */
     public $Remark;
 
     /**
-     * @var integer 加密类型[0 无需加密 1 MD5加密 2 SHA256加密]
+     * @var integer <p>加密类型[0 无需加密 1 MD5加密 2 SHA256加密]</p>
      */
     public $EncryptionType;
 
     /**
-     * @var string 场景Code，all_scene代表全部场景
+     * @var string <p>场景Code，all_scene代表全部场景</p>
      */
     public $SceneCode;
 
     /**
-     * @param string $ListName 名单名称
-     * @param integer $ListType 名单类型 [1 黑名单 2白名单]
-     * @param integer $DataType 数据类型[1 手机号 2 qqOpenId 3 2echatOpenId 4 ip 6 idfa 7 imei]
-     * @param string $Remark 描述
-     * @param integer $EncryptionType 加密类型[0 无需加密 1 MD5加密 2 SHA256加密]
-     * @param string $SceneCode 场景Code，all_scene代表全部场景
+     * @param string $ListName <p>名单名称</p>
+     * @param integer $ListType <p>名单类型 [1 黑名单 2白名单]</p>
+     * @param integer $DataType <p>数据类型</p><p>枚举值：</p><ul><li>1： 手机号</li><li>2： qqOpenId</li><li>3： wechatOpenId</li><li>4： ip</li><li>6： idfa</li><li>7： imei</li></ul>
+     * @param string $Remark <p>描述</p>
+     * @param integer $EncryptionType <p>加密类型[0 无需加密 1 MD5加密 2 SHA256加密]</p>
+     * @param string $SceneCode <p>场景Code，all_scene代表全部场景</p>
      */
     function __construct()
     {

@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * AsymmetricRsaDecrypt请求参数结构体
  *
- * @method string getKeyId() 获取CMK的唯一标识
- * @method void setKeyId(string $KeyId) 设置CMK的唯一标识
- * @method string getCiphertext() 获取使用PublicKey加密的密文，Base64编码
- * @method void setCiphertext(string $Ciphertext) 设置使用PublicKey加密的密文，Base64编码
- * @method string getAlgorithm() 获取在使用公钥加密时对应的算法：当前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256
- * @method void setAlgorithm(string $Algorithm) 设置在使用公钥加密时对应的算法：当前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256
+ * @method string getKeyId() 获取<p>CMK的唯一标识</p>
+ * @method void setKeyId(string $KeyId) 设置<p>CMK的唯一标识</p>
+ * @method string getCiphertext() 获取<p>使用PublicKey加密的密文，Base64编码</p>
+ * @method void setCiphertext(string $Ciphertext) 设置<p>使用PublicKey加密的密文，Base64编码</p>
+ * @method string getAlgorithm() 获取<p>在使用公钥加密时对应的算法：当前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256</p>
+ * @method void setAlgorithm(string $Algorithm) 设置<p>在使用公钥加密时对应的算法：当前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256</p>
  */
 class AsymmetricRsaDecryptRequest extends AbstractModel
 {
     /**
-     * @var string CMK的唯一标识
+     * @var string <p>CMK的唯一标识</p>
      */
     public $KeyId;
 
     /**
-     * @var string 使用PublicKey加密的密文，Base64编码
+     * @var string <p>使用PublicKey加密的密文，Base64编码</p>
      */
     public $Ciphertext;
 
     /**
-     * @var string 在使用公钥加密时对应的算法：当前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256
+     * @var string <p>在使用公钥加密时对应的算法：当前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256</p>
      */
     public $Algorithm;
 
     /**
-     * @param string $KeyId CMK的唯一标识
-     * @param string $Ciphertext 使用PublicKey加密的密文，Base64编码
-     * @param string $Algorithm 在使用公钥加密时对应的算法：当前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256
+     * @param string $KeyId <p>CMK的唯一标识</p>
+     * @param string $Ciphertext <p>使用PublicKey加密的密文，Base64编码</p>
+     * @param string $Algorithm <p>在使用公钥加密时对应的算法：当前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256</p>
      */
     function __construct()
     {

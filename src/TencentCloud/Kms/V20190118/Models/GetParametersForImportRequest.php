@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetParametersForImport请求参数结构体
  *
- * @method string getKeyId() 获取CMK的唯一标识，获取密钥参数的CMK必须是EXTERNAL类型，即在CreateKey时指定Type=2 类型的CMK。
- * @method void setKeyId(string $KeyId) 设置CMK的唯一标识，获取密钥参数的CMK必须是EXTERNAL类型，即在CreateKey时指定Type=2 类型的CMK。
- * @method string getWrappingAlgorithm() 获取指定加密密钥材料的算法，目前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256
- * @method void setWrappingAlgorithm(string $WrappingAlgorithm) 设置指定加密密钥材料的算法，目前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256
- * @method string getWrappingKeySpec() 获取指定加密密钥材料的类型，目前只支持RSA_2048
- * @method void setWrappingKeySpec(string $WrappingKeySpec) 设置指定加密密钥材料的类型，目前只支持RSA_2048
+ * @method string getKeyId() 获取<p>CMK的唯一标识，获取密钥参数的CMK必须是EXTERNAL类型，即在CreateKey时指定Type=2 类型的CMK。</p>
+ * @method void setKeyId(string $KeyId) 设置<p>CMK的唯一标识，获取密钥参数的CMK必须是EXTERNAL类型，即在CreateKey时指定Type=2 类型的CMK。</p>
+ * @method string getWrappingAlgorithm() 获取<p>指定加密密钥材料的算法，目前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256</p>
+ * @method void setWrappingAlgorithm(string $WrappingAlgorithm) 设置<p>指定加密密钥材料的算法，目前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256</p>
+ * @method string getWrappingKeySpec() 获取<p>指定加密密钥材料的类型，目前只支持RSA_2048</p>
+ * @method void setWrappingKeySpec(string $WrappingKeySpec) 设置<p>指定加密密钥材料的类型，目前只支持RSA_2048</p>
  */
 class GetParametersForImportRequest extends AbstractModel
 {
     /**
-     * @var string CMK的唯一标识，获取密钥参数的CMK必须是EXTERNAL类型，即在CreateKey时指定Type=2 类型的CMK。
+     * @var string <p>CMK的唯一标识，获取密钥参数的CMK必须是EXTERNAL类型，即在CreateKey时指定Type=2 类型的CMK。</p>
      */
     public $KeyId;
 
     /**
-     * @var string 指定加密密钥材料的算法，目前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256
+     * @var string <p>指定加密密钥材料的算法，目前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256</p>
      */
     public $WrappingAlgorithm;
 
     /**
-     * @var string 指定加密密钥材料的类型，目前只支持RSA_2048
+     * @var string <p>指定加密密钥材料的类型，目前只支持RSA_2048</p>
      */
     public $WrappingKeySpec;
 
     /**
-     * @param string $KeyId CMK的唯一标识，获取密钥参数的CMK必须是EXTERNAL类型，即在CreateKey时指定Type=2 类型的CMK。
-     * @param string $WrappingAlgorithm 指定加密密钥材料的算法，目前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256
-     * @param string $WrappingKeySpec 指定加密密钥材料的类型，目前只支持RSA_2048
+     * @param string $KeyId <p>CMK的唯一标识，获取密钥参数的CMK必须是EXTERNAL类型，即在CreateKey时指定Type=2 类型的CMK。</p>
+     * @param string $WrappingAlgorithm <p>指定加密密钥材料的算法，目前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256</p>
+     * @param string $WrappingKeySpec <p>指定加密密钥材料的类型，目前只支持RSA_2048</p>
      */
     function __construct()
     {

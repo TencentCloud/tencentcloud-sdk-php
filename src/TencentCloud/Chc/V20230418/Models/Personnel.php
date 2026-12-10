@@ -46,6 +46,10 @@ OTHER: 其他
  * @method void setWechat(string $Wechat) 设置微信
  * @method string getEmail() 获取邮箱
  * @method void setEmail(string $Email) 设置邮箱
+ * @method integer getId() 获取
+ * @method void setId(integer $Id) 设置
+ * @method string getCreateTime() 获取
+ * @method void setCreateTime(string $CreateTime) 设置
  */
 class Personnel extends AbstractModel
 {
@@ -99,6 +103,16 @@ OTHER: 其他
     public $Email;
 
     /**
+     * @var integer 
+     */
+    public $Id;
+
+    /**
+     * @var string 
+     */
+    public $CreateTime;
+
+    /**
      * @param string $IDCardNumber 证件号码
      * @param string $IDCardType 证件类型。对应关系如下：IDENTITY_CARD: 身份证,
 HONG_KONG_AND_MACAO_PASS: 港澳通行证',
@@ -112,6 +126,8 @@ OTHER: 其他
      * @param string $Position 职位
      * @param string $Wechat 微信
      * @param string $Email 邮箱
+     * @param integer $Id 
+     * @param string $CreateTime 
      */
     function __construct()
     {
@@ -160,6 +176,14 @@ OTHER: 其他
 
         if (array_key_exists("Email",$param) and $param["Email"] !== null) {
             $this->Email = $param["Email"];
+        }
+
+        if (array_key_exists("Id",$param) and $param["Id"] !== null) {
+            $this->Id = $param["Id"];
+        }
+
+        if (array_key_exists("CreateTime",$param) and $param["CreateTime"] !== null) {
+            $this->CreateTime = $param["CreateTime"];
         }
     }
 }

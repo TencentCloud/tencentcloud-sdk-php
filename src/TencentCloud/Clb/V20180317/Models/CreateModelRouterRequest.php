@@ -66,8 +66,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setImageConfig(ImageConfig $ImageConfig) 设置<p>Images 生图配置</p>
  * @method RealtimeConfig getRealtimeConfig() 获取<p>可选的 Realtime 路由配置，提供此参数时预置 realtime 能力的路由策略。</p><p>支持 SimpleShuffle、LeastBusy、CostBasedRouting；省略配置子字段时默认 RoutingStrategy=SimpleShuffle、NumRetries=2。配置及子字段不接受 null。</p>
  * @method void setRealtimeConfig(RealtimeConfig $RealtimeConfig) 设置<p>可选的 Realtime 路由配置，提供此参数时预置 realtime 能力的路由策略。</p><p>支持 SimpleShuffle、LeastBusy、CostBasedRouting；省略配置子字段时默认 RoutingStrategy=SimpleShuffle、NumRetries=2。配置及子字段不接受 null。</p>
- * @method integer getInferenceTimeoutSeconds() 获取<p>推理总时限，单位秒，取值 1～900，不传默认 300</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
- * @method void setInferenceTimeoutSeconds(integer $InferenceTimeoutSeconds) 设置<p>推理总时限，单位秒，取值 1～900，不传默认 300</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
+ * @method integer getInferenceTimeoutSeconds() 获取<p>推理时限，单位秒，取值 1～900，不传默认 300</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
+ * @method void setInferenceTimeoutSeconds(integer $InferenceTimeoutSeconds) 设置<p>推理时限，单位秒，取值 1～900，不传默认 300</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
  */
 class CreateModelRouterRequest extends AbstractModel
 {
@@ -187,7 +187,7 @@ class CreateModelRouterRequest extends AbstractModel
     public $RealtimeConfig;
 
     /**
-     * @var integer <p>推理总时限，单位秒，取值 1～900，不传默认 300</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
+     * @var integer <p>推理时限，单位秒，取值 1～900，不传默认 300</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
      */
     public $InferenceTimeoutSeconds;
 
@@ -215,7 +215,7 @@ class CreateModelRouterRequest extends AbstractModel
      * @param DecisionsConfig $DecisionsConfig <p>Decisions 调度配置</p>
      * @param ImageConfig $ImageConfig <p>Images 生图配置</p>
      * @param RealtimeConfig $RealtimeConfig <p>可选的 Realtime 路由配置，提供此参数时预置 realtime 能力的路由策略。</p><p>支持 SimpleShuffle、LeastBusy、CostBasedRouting；省略配置子字段时默认 RoutingStrategy=SimpleShuffle、NumRetries=2。配置及子字段不接受 null。</p>
-     * @param integer $InferenceTimeoutSeconds <p>推理总时限，单位秒，取值 1～900，不传默认 300</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
+     * @param integer $InferenceTimeoutSeconds <p>推理时限，单位秒，取值 1～900，不传默认 300</p><p>取值范围：[30, 900]</p><p>默认值：300</p>
      */
     function __construct()
     {

@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 设备指纹
  *
- * @method string getIdentity() 获取指纹信息，由设备指纹采集工具采集获得，格式满足正则表达式：^[0-9a-f]{8}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{16}$
- * @method void setIdentity(string $Identity) 设置指纹信息，由设备指纹采集工具采集获得，格式满足正则表达式：^[0-9a-f]{8}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{16}$
- * @method string getDescription() 获取描述信息，如：IP，设备名称等，最大1024字节
- * @method void setDescription(string $Description) 设置描述信息，如：IP，设备名称等，最大1024字节
+ * @method string getIdentity() 获取<p>指纹信息，由设备指纹采集工具采集获得，格式满足正则表达式：^[0-9a-f]{8}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{16}$</p>
+ * @method void setIdentity(string $Identity) 设置<p>指纹信息，由设备指纹采集工具采集获得，格式满足正则表达式：^[0-9a-f]{8}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{16}$</p>
+ * @method string getDescription() 获取<p>描述信息，如：IP，设备名称等，最大1024字节</p>
+ * @method void setDescription(string $Description) 设置<p>描述信息，如：IP，设备名称等，最大1024字节</p>
  */
 class DeviceFingerprint extends AbstractModel
 {
     /**
-     * @var string 指纹信息，由设备指纹采集工具采集获得，格式满足正则表达式：^[0-9a-f]{8}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{16}$
+     * @var string <p>指纹信息，由设备指纹采集工具采集获得，格式满足正则表达式：^[0-9a-f]{8}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{16}$</p>
      */
     public $Identity;
 
     /**
-     * @var string 描述信息，如：IP，设备名称等，最大1024字节
+     * @var string <p>描述信息，如：IP，设备名称等，最大1024字节</p>
      */
     public $Description;
 
     /**
-     * @param string $Identity 指纹信息，由设备指纹采集工具采集获得，格式满足正则表达式：^[0-9a-f]{8}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{16}$
-     * @param string $Description 描述信息，如：IP，设备名称等，最大1024字节
+     * @param string $Identity <p>指纹信息，由设备指纹采集工具采集获得，格式满足正则表达式：^[0-9a-f]{8}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{16}$</p>
+     * @param string $Description <p>描述信息，如：IP，设备名称等，最大1024字节</p>
      */
     function __construct()
     {

@@ -32,6 +32,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setFilters(array $Filters) 设置<p>过滤条件。支持的过滤字段：Keyword（Key 名称模糊搜索，取第一个 Value）、Status（状态精确匹配，取第一个 Value，如 Active、Revoked）</p>
  * @method array getSortFields() 获取<p>排序字段列表</p>
  * @method void setSortFields(array $SortFields) 设置<p>排序字段列表</p>
+ * @method string getServiceId() 获取<p>按推理服务 ID 过滤（在服务端过滤）。效果和 Filters 里传 Name=ServiceId 一样，两种都传时以这个参数为准。服务不存在时返回空列表。</p>
+ * @method void setServiceId(string $ServiceId) 设置<p>按推理服务 ID 过滤（在服务端过滤）。效果和 Filters 里传 Name=ServiceId 一样，两种都传时以这个参数为准。服务不存在时返回空列表。</p>
  */
 class ListApiKeysRequest extends AbstractModel
 {
@@ -66,12 +68,18 @@ class ListApiKeysRequest extends AbstractModel
     public $SortFields;
 
     /**
+     * @var string <p>按推理服务 ID 过滤（在服务端过滤）。效果和 Filters 里传 Name=ServiceId 一样，两种都传时以这个参数为准。服务不存在时返回空列表。</p>
+     */
+    public $ServiceId;
+
+    /**
      * @param integer $Page <p>页码（默认1）</p>
      * @param integer $PageSize <p>每页数量（默认200）</p>
      * @param integer $StartTime <p>创建时间起始过滤-毫秒时间戳</p>
      * @param integer $EndTime <p>创建时间截止过滤-毫秒时间戳</p>
      * @param array $Filters <p>过滤条件。支持的过滤字段：Keyword（Key 名称模糊搜索，取第一个 Value）、Status（状态精确匹配，取第一个 Value，如 Active、Revoked）</p>
      * @param array $SortFields <p>排序字段列表</p>
+     * @param string $ServiceId <p>按推理服务 ID 过滤（在服务端过滤）。效果和 Filters 里传 Name=ServiceId 一样，两种都传时以这个参数为准。服务不存在时返回空列表。</p>
      */
     function __construct()
     {
@@ -118,6 +126,10 @@ class ListApiKeysRequest extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->SortFields, $obj);
             }
+        }
+
+        if (array_key_exists("ServiceId",$param) and $param["ServiceId"] !== null) {
+            $this->ServiceId = $param["ServiceId"];
         }
     }
 }

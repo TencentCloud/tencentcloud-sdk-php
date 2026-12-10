@@ -56,12 +56,16 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setModifyTime(string $ModifyTime) 设置<p>最新更新时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method AnalysisAgentHealth getHealth() 获取健康度汇总（2026-11），用于列表页健康状态标签。
- * @method void setHealth(AnalysisAgentHealth $Health) 设置健康度汇总（2026-11），用于列表页健康状态标签。
+ * @method AnalysisAgentHealth getHealth() 获取<p>健康度汇总（2026-11），用于列表页健康状态标签。</p>
+ * @method void setHealth(AnalysisAgentHealth $Health) 设置<p>健康度汇总（2026-11），用于列表页健康状态标签。</p>
  * @method string getPrepareStatus() 获取<p>数据资产准备状态：READY / PREPARING / FAILED；PREPARING 时前端应禁用对话等入口</p>
  * @method void setPrepareStatus(string $PrepareStatus) 设置<p>数据资产准备状态：READY / PREPARING / FAILED；PREPARING 时前端应禁用对话等入口</p>
  * @method string getPrepareError() 获取<p>最近一次准备失败的原因，仅 FAILED 时有值</p>
  * @method void setPrepareError(string $PrepareError) 设置<p>最近一次准备失败的原因，仅 FAILED 时有值</p>
+ * @method string getKbId() 获取<p>分析智能体绑定知识库id</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setKbId(string $KbId) 设置<p>分析智能体绑定知识库id</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class AnalysisSpaceListItem extends AbstractModel
 {
@@ -132,7 +136,7 @@ class AnalysisSpaceListItem extends AbstractModel
     public $ModifyTime;
 
     /**
-     * @var AnalysisAgentHealth 健康度汇总（2026-11），用于列表页健康状态标签。
+     * @var AnalysisAgentHealth <p>健康度汇总（2026-11），用于列表页健康状态标签。</p>
      */
     public $Health;
 
@@ -145,6 +149,12 @@ class AnalysisSpaceListItem extends AbstractModel
      * @var string <p>最近一次准备失败的原因，仅 FAILED 时有值</p>
      */
     public $PrepareError;
+
+    /**
+     * @var string <p>分析智能体绑定知识库id</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $KbId;
 
     /**
      * @param string $AnalysisSpaceId <p>分析空间唯一标识。由 CreateAnalysisSpace 创建成功后返回；也可从 ListAnalysisSpaces 列表项或 GetAnalysisSpace 返回值获取。</p>
@@ -165,9 +175,11 @@ class AnalysisSpaceListItem extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $ModifyTime <p>最新更新时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param AnalysisAgentHealth $Health 健康度汇总（2026-11），用于列表页健康状态标签。
+     * @param AnalysisAgentHealth $Health <p>健康度汇总（2026-11），用于列表页健康状态标签。</p>
      * @param string $PrepareStatus <p>数据资产准备状态：READY / PREPARING / FAILED；PREPARING 时前端应禁用对话等入口</p>
      * @param string $PrepareError <p>最近一次准备失败的原因，仅 FAILED 时有值</p>
+     * @param string $KbId <p>分析智能体绑定知识库id</p>
+注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
     {
@@ -241,6 +253,10 @@ class AnalysisSpaceListItem extends AbstractModel
 
         if (array_key_exists("PrepareError",$param) and $param["PrepareError"] !== null) {
             $this->PrepareError = $param["PrepareError"];
+        }
+
+        if (array_key_exists("KbId",$param) and $param["KbId"] !== null) {
+            $this->KbId = $param["KbId"];
         }
     }
 }

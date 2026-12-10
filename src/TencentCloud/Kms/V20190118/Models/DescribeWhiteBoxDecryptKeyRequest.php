@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeWhiteBoxDecryptKey请求参数结构体
  *
- * @method string getKeyId() 获取白盒密钥的全局唯一标识符
- * @method void setKeyId(string $KeyId) 设置白盒密钥的全局唯一标识符
+ * @method string getKeyId() 获取<p>白盒密钥的全局唯一标识符</p>
+ * @method void setKeyId(string $KeyId) 设置<p>白盒密钥的全局唯一标识符</p>
  */
 class DescribeWhiteBoxDecryptKeyRequest extends AbstractModel
 {
     /**
-     * @var string 白盒密钥的全局唯一标识符
+     * @var string <p>白盒密钥的全局唯一标识符</p>
      */
     public $KeyId;
 
     /**
-     * @param string $KeyId 白盒密钥的全局唯一标识符
+     * @param string $KeyId <p>白盒密钥的全局唯一标识符</p>
      */
     function __construct()
     {

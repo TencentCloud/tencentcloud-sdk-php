@@ -94,8 +94,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setHttpResponseHeader(string $HttpResponseHeader) 设置http响应头
  * @method string getHttpResponseBody() 获取http响应体
  * @method void setHttpResponseBody(string $HttpResponseBody) 设置http响应体
- * @method string getLeakDataEntries() 获取敏感数据条目
- * @method void setLeakDataEntries(string $LeakDataEntries) 设置敏感数据条目
+ * @method string getLeakDataEntries() 获取<p>json 格式的敏感数据条目列表：[{&quot;Data&quot;:&quot;Dyx****1013&quot;,&quot;Type&quot;:900009,&quot;Fingerprint&quot;:&quot;f1:3c9a4e0b7d21a6f58e1c9d02b4a7b07d&quot;,&quot;PlaintextSupported&quot;:true}]；Fingerprint 为敏感值指纹，PlaintextSupported 表示服务端是否具备还原资格（不含授权状态）</p>
+ * @method void setLeakDataEntries(string $LeakDataEntries) 设置<p>json 格式的敏感数据条目列表：[{&quot;Data&quot;:&quot;Dyx****1013&quot;,&quot;Type&quot;:900009,&quot;Fingerprint&quot;:&quot;f1:3c9a4e0b7d21a6f58e1c9d02b4a7b07d&quot;,&quot;PlaintextSupported&quot;:true}]；Fingerprint 为敏感值指纹，PlaintextSupported 表示服务端是否具备还原资格（不含授权状态）</p>
  * @method string getMaskStatus() 获取脱敏状态
  * @method void setMaskStatus(string $MaskStatus) 设置脱敏状态
  * @method string getHighestLevel() 获取最高敏感等级
@@ -291,7 +291,7 @@ class DescribeNDRDataLeakOutAlertDetailResponse extends AbstractModel
     public $HttpResponseBody;
 
     /**
-     * @var string 敏感数据条目
+     * @var string <p>json 格式的敏感数据条目列表：[{&quot;Data&quot;:&quot;Dyx****1013&quot;,&quot;Type&quot;:900009,&quot;Fingerprint&quot;:&quot;f1:3c9a4e0b7d21a6f58e1c9d02b4a7b07d&quot;,&quot;PlaintextSupported&quot;:true}]；Fingerprint 为敏感值指纹，PlaintextSupported 表示服务端是否具备还原资格（不含授权状态）</p>
      */
     public $LeakDataEntries;
 
@@ -348,7 +348,7 @@ class DescribeNDRDataLeakOutAlertDetailResponse extends AbstractModel
      * @param string $HttpRequestBody http请求体
      * @param string $HttpResponseHeader http响应头
      * @param string $HttpResponseBody http响应体
-     * @param string $LeakDataEntries 敏感数据条目
+     * @param string $LeakDataEntries <p>json 格式的敏感数据条目列表：[{&quot;Data&quot;:&quot;Dyx****1013&quot;,&quot;Type&quot;:900009,&quot;Fingerprint&quot;:&quot;f1:3c9a4e0b7d21a6f58e1c9d02b4a7b07d&quot;,&quot;PlaintextSupported&quot;:true}]；Fingerprint 为敏感值指纹，PlaintextSupported 表示服务端是否具备还原资格（不含授权状态）</p>
      * @param string $MaskStatus 脱敏状态
      * @param string $HighestLevel 最高敏感等级
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。

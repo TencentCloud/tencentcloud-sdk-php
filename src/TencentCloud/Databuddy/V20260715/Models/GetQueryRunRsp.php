@@ -26,10 +26,6 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCostTime(string $CostTime) 设置<p>执行耗时(毫秒)</p>
  * @method string getCreateTime() 获取<p>执行开始时间</p>
  * @method void setCreateTime(string $CreateTime) 设置<p>执行开始时间</p>
- * @method string getDashBoardConf() 获取<p>Dashboard 配置</p>
-注意：此字段可能返回 null，表示取不到有效值。
- * @method void setDashBoardConf(string $DashBoardConf) 设置<p>Dashboard 配置</p>
-注意：此字段可能返回 null，表示取不到有效值。
  * @method string getData() 获取<p>结果数据</p>
  * @method void setData(string $Data) 设置<p>结果数据</p>
  * @method string getResultFilePath() 获取<p>结果文件路径</p>
@@ -61,12 +57,6 @@ class GetQueryRunRsp extends AbstractModel
     public $CreateTime;
 
     /**
-     * @var string <p>Dashboard 配置</p>
-注意：此字段可能返回 null，表示取不到有效值。
-     */
-    public $DashBoardConf;
-
-    /**
      * @var string <p>结果数据</p>
      */
     public $Data;
@@ -96,8 +86,6 @@ class GetQueryRunRsp extends AbstractModel
      * @param string $Content <p>执行内容</p>
      * @param string $CostTime <p>执行耗时(毫秒)</p>
      * @param string $CreateTime <p>执行开始时间</p>
-     * @param string $DashBoardConf <p>Dashboard 配置</p>
-注意：此字段可能返回 null，表示取不到有效值。
      * @param string $Data <p>结果数据</p>
      * @param string $ResultFilePath <p>结果文件路径</p>
      * @param array $ResultSchema <p>结果字段列表</p>
@@ -128,10 +116,6 @@ class GetQueryRunRsp extends AbstractModel
 
         if (array_key_exists("CreateTime",$param) and $param["CreateTime"] !== null) {
             $this->CreateTime = $param["CreateTime"];
-        }
-
-        if (array_key_exists("DashBoardConf",$param) and $param["DashBoardConf"] !== null) {
-            $this->DashBoardConf = $param["DashBoardConf"];
         }
 
         if (array_key_exists("Data",$param) and $param["Data"] !== null) {

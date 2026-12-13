@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeSubnet返回参数结构体
  *
- * @method integer getTotalCount() 获取返回的子网数量。
- * @method void setTotalCount(integer $TotalCount) 设置返回的子网数量。
- * @method array getSubnetList() 获取返回的子网实例列表。
- * @method void setSubnetList(array $SubnetList) 设置返回的子网实例列表。
+ * @method integer getTotalCount() 获取<p>返回的子网数量。</p>
+ * @method void setTotalCount(integer $TotalCount) 设置<p>返回的子网数量。</p>
+ * @method array getSubnetList() 获取<p>返回的子网实例列表。</p>
+ * @method void setSubnetList(array $SubnetList) 设置<p>返回的子网实例列表。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeSubnetResponse extends AbstractModel
 {
     /**
-     * @var integer 返回的子网数量。
+     * @var integer <p>返回的子网数量。</p>
      */
     public $TotalCount;
 
     /**
-     * @var array 返回的子网实例列表。
+     * @var array <p>返回的子网实例列表。</p>
      */
     public $SubnetList;
 
@@ -45,8 +45,8 @@ class DescribeSubnetResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $TotalCount 返回的子网数量。
-     * @param array $SubnetList 返回的子网实例列表。
+     * @param integer $TotalCount <p>返回的子网数量。</p>
+     * @param array $SubnetList <p>返回的子网实例列表。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

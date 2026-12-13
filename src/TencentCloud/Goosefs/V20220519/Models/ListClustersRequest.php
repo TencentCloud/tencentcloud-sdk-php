@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ListClusters请求参数结构体
  *
- * @method integer getOffset() 获取偏移量
- * @method void setOffset(integer $Offset) 设置偏移量
- * @method integer getLimit() 获取每页的数量
- * @method void setLimit(integer $Limit) 设置每页的数量
+ * @method integer getOffset() 获取<p>偏移量</p>
+ * @method void setOffset(integer $Offset) 设置<p>偏移量</p>
+ * @method integer getLimit() 获取<p>每页的数量</p>
+ * @method void setLimit(integer $Limit) 设置<p>每页的数量</p>
  */
 class ListClustersRequest extends AbstractModel
 {
     /**
-     * @var integer 偏移量
+     * @var integer <p>偏移量</p>
      */
     public $Offset;
 
     /**
-     * @var integer 每页的数量
+     * @var integer <p>每页的数量</p>
      */
     public $Limit;
 
     /**
-     * @param integer $Offset 偏移量
-     * @param integer $Limit 每页的数量
+     * @param integer $Offset <p>偏移量</p>
+     * @param integer $Limit <p>每页的数量</p>
      */
     function __construct()
     {

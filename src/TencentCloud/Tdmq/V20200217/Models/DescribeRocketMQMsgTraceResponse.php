@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeRocketMQMsgTrace返回参数结构体
  *
- * @method array getResult() 获取轨迹详情列表
- * @method void setResult(array $Result) 设置轨迹详情列表
- * @method string getShowTopicName() 获取消息轨迹页展示的topic名称
- * @method void setShowTopicName(string $ShowTopicName) 设置消息轨迹页展示的topic名称
+ * @method array getResult() 获取<p>轨迹详情列表</p>
+ * @method void setResult(array $Result) 设置<p>轨迹详情列表</p>
+ * @method string getShowTopicName() 获取<p>消息轨迹页展示的topic名称</p>
+ * @method void setShowTopicName(string $ShowTopicName) 设置<p>消息轨迹页展示的topic名称</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeRocketMQMsgTraceResponse extends AbstractModel
 {
     /**
-     * @var array 轨迹详情列表
+     * @var array <p>轨迹详情列表</p>
      */
     public $Result;
 
     /**
-     * @var string 消息轨迹页展示的topic名称
+     * @var string <p>消息轨迹页展示的topic名称</p>
      */
     public $ShowTopicName;
 
@@ -45,8 +45,8 @@ class DescribeRocketMQMsgTraceResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param array $Result 轨迹详情列表
-     * @param string $ShowTopicName 消息轨迹页展示的topic名称
+     * @param array $Result <p>轨迹详情列表</p>
+     * @param string $ShowTopicName <p>消息轨迹页展示的topic名称</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

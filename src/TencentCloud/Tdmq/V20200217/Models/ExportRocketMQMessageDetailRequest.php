@@ -20,62 +20,74 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ExportRocketMQMessageDetail请求参数结构体
  *
- * @method string getClusterId() 获取集群id
- * @method void setClusterId(string $ClusterId) 设置集群id
- * @method string getEnvironmentId() 获取应用命名空间
- * @method void setEnvironmentId(string $EnvironmentId) 设置应用命名空间
- * @method string getTopicName() 获取Topic名称
-如果是死信消息 isDlqMsg=true
- * @method void setTopicName(string $TopicName) 设置Topic名称
-如果是死信消息 isDlqMsg=true
- * @method string getMsgId() 获取消息id
- * @method void setMsgId(string $MsgId) 设置消息id
- * @method boolean getIncludeMsgBody() 获取是否包含消息体
- * @method void setIncludeMsgBody(boolean $IncludeMsgBody) 设置是否包含消息体
- * @method boolean getDeadLetterMsg() 获取是否死信消息
- * @method void setDeadLetterMsg(boolean $DeadLetterMsg) 设置是否死信消息
+ * @method string getClusterId() 获取<p>集群id</p>
+ * @method void setClusterId(string $ClusterId) 设置<p>集群id</p>
+ * @method string getEnvironmentId() 获取<p>应用命名空间</p>
+ * @method void setEnvironmentId(string $EnvironmentId) 设置<p>应用命名空间</p>
+ * @method string getTopicName() 获取<p>Topic名称<br>如果是死信消息 isDlqMsg=true</p>
+ * @method void setTopicName(string $TopicName) 设置<p>Topic名称<br>如果是死信消息 isDlqMsg=true</p>
+ * @method string getMsgId() 获取<p>消息id</p>
+ * @method void setMsgId(string $MsgId) 设置<p>消息id</p>
+ * @method boolean getIncludeMsgBody() 获取<p>是否包含消息体</p>
+ * @method void setIncludeMsgBody(boolean $IncludeMsgBody) 设置<p>是否包含消息体</p>
+ * @method boolean getDeadLetterMsg() 获取<p>是否死信消息</p>
+ * @method void setDeadLetterMsg(boolean $DeadLetterMsg) 设置<p>是否死信消息</p>
+ * @method boolean getQueryRetryMessage() 获取<p>是否为重试消息</p>
+ * @method void setQueryRetryMessage(boolean $QueryRetryMessage) 设置<p>是否为重试消息</p>
+ * @method string getGroupId() 获取<p>导出重试消息时，对应的消费组名称</p>
+ * @method void setGroupId(string $GroupId) 设置<p>导出重试消息时，对应的消费组名称</p>
  */
 class ExportRocketMQMessageDetailRequest extends AbstractModel
 {
     /**
-     * @var string 集群id
+     * @var string <p>集群id</p>
      */
     public $ClusterId;
 
     /**
-     * @var string 应用命名空间
+     * @var string <p>应用命名空间</p>
      */
     public $EnvironmentId;
 
     /**
-     * @var string Topic名称
-如果是死信消息 isDlqMsg=true
+     * @var string <p>Topic名称<br>如果是死信消息 isDlqMsg=true</p>
      */
     public $TopicName;
 
     /**
-     * @var string 消息id
+     * @var string <p>消息id</p>
      */
     public $MsgId;
 
     /**
-     * @var boolean 是否包含消息体
+     * @var boolean <p>是否包含消息体</p>
      */
     public $IncludeMsgBody;
 
     /**
-     * @var boolean 是否死信消息
+     * @var boolean <p>是否死信消息</p>
      */
     public $DeadLetterMsg;
 
     /**
-     * @param string $ClusterId 集群id
-     * @param string $EnvironmentId 应用命名空间
-     * @param string $TopicName Topic名称
-如果是死信消息 isDlqMsg=true
-     * @param string $MsgId 消息id
-     * @param boolean $IncludeMsgBody 是否包含消息体
-     * @param boolean $DeadLetterMsg 是否死信消息
+     * @var boolean <p>是否为重试消息</p>
+     */
+    public $QueryRetryMessage;
+
+    /**
+     * @var string <p>导出重试消息时，对应的消费组名称</p>
+     */
+    public $GroupId;
+
+    /**
+     * @param string $ClusterId <p>集群id</p>
+     * @param string $EnvironmentId <p>应用命名空间</p>
+     * @param string $TopicName <p>Topic名称<br>如果是死信消息 isDlqMsg=true</p>
+     * @param string $MsgId <p>消息id</p>
+     * @param boolean $IncludeMsgBody <p>是否包含消息体</p>
+     * @param boolean $DeadLetterMsg <p>是否死信消息</p>
+     * @param boolean $QueryRetryMessage <p>是否为重试消息</p>
+     * @param string $GroupId <p>导出重试消息时，对应的消费组名称</p>
      */
     function __construct()
     {
@@ -112,6 +124,14 @@ class ExportRocketMQMessageDetailRequest extends AbstractModel
 
         if (array_key_exists("DeadLetterMsg",$param) and $param["DeadLetterMsg"] !== null) {
             $this->DeadLetterMsg = $param["DeadLetterMsg"];
+        }
+
+        if (array_key_exists("QueryRetryMessage",$param) and $param["QueryRetryMessage"] !== null) {
+            $this->QueryRetryMessage = $param["QueryRetryMessage"];
+        }
+
+        if (array_key_exists("GroupId",$param) and $param["GroupId"] !== null) {
+            $this->GroupId = $param["GroupId"];
         }
     }
 }

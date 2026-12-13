@@ -30,8 +30,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setOffset(integer $Offset) 设置<p>分页偏移量，默认值：0。</p>
  * @method integer getLimit() 获取<p>返回记录条数，默认值：10，最大值：100。</p>
  * @method void setLimit(integer $Limit) 设置<p>返回记录条数，默认值：10，最大值：100。</p>
- * @method array getSortBy() 获取<p>指定字段对返回结果进行生序或者降序Sort.Field 目前只支持 CreateTime 。Sort.Order 为 desc（降序）或者 asc（升序）</p><p>入参限制：当前仅支持排序字段为CreateTime</p>
- * @method void setSortBy(array $SortBy) 设置<p>指定字段对返回结果进行生序或者降序Sort.Field 目前只支持 CreateTime 。Sort.Order 为 desc（降序）或者 asc（升序）</p><p>入参限制：当前仅支持排序字段为CreateTime</p>
+ * @method array getSortBy() 获取<p>指定字段对返回结果进行升序或者降序。Sort.Field 目前只支持 CreateTime 。Sort.Order 为 desc（降序）或者 asc（升序）</p><p>入参限制：当前仅支持排序字段为CreateTime</p>
+ * @method void setSortBy(array $SortBy) 设置<p>指定字段对返回结果进行升序或者降序。Sort.Field 目前只支持 CreateTime 。Sort.Order 为 desc（降序）或者 asc（升序）</p><p>入参限制：当前仅支持排序字段为CreateTime</p>
  */
 class DescribeProcedureTemplatesRequest extends AbstractModel
 {
@@ -61,7 +61,7 @@ class DescribeProcedureTemplatesRequest extends AbstractModel
     public $Limit;
 
     /**
-     * @var array <p>指定字段对返回结果进行生序或者降序Sort.Field 目前只支持 CreateTime 。Sort.Order 为 desc（降序）或者 asc（升序）</p><p>入参限制：当前仅支持排序字段为CreateTime</p>
+     * @var array <p>指定字段对返回结果进行升序或者降序。Sort.Field 目前只支持 CreateTime 。Sort.Order 为 desc（降序）或者 asc（升序）</p><p>入参限制：当前仅支持排序字段为CreateTime</p>
      */
     public $SortBy;
 
@@ -71,7 +71,7 @@ class DescribeProcedureTemplatesRequest extends AbstractModel
      * @param string $Type <p>任务流模板类型过滤条件，可选值：</p><li>Preset：系统预置任务流模板；</li><li>Custom：用户自定义任务流模板。</li>
      * @param integer $Offset <p>分页偏移量，默认值：0。</p>
      * @param integer $Limit <p>返回记录条数，默认值：10，最大值：100。</p>
-     * @param array $SortBy <p>指定字段对返回结果进行生序或者降序Sort.Field 目前只支持 CreateTime 。Sort.Order 为 desc（降序）或者 asc（升序）</p><p>入参限制：当前仅支持排序字段为CreateTime</p>
+     * @param array $SortBy <p>指定字段对返回结果进行升序或者降序。Sort.Field 目前只支持 CreateTime 。Sort.Order 为 desc（降序）或者 asc（升序）</p><p>入参限制：当前仅支持排序字段为CreateTime</p>
      */
     function __construct()
     {

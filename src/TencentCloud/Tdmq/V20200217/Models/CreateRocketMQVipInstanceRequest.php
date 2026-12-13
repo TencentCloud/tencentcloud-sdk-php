@@ -20,114 +20,147 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateRocketMQVipInstance请求参数结构体
  *
- * @method string getName() 获取实例名称
- * @method void setName(string $Name) 设置实例名称
- * @method string getSpec() 获取集群规格，支持规格有 1.通用型:rocket-vip-basic-0; 2.基础型:rocket-vip-basic-1; 3.标准型:rocket-vip-basic-2; 4.高阶Ⅰ型:rocket-vip-basic-3; 5.高阶Ⅱ型:rocket-vip-basic-4
- * @method void setSpec(string $Spec) 设置集群规格，支持规格有 1.通用型:rocket-vip-basic-0; 2.基础型:rocket-vip-basic-1; 3.标准型:rocket-vip-basic-2; 4.高阶Ⅰ型:rocket-vip-basic-3; 5.高阶Ⅱ型:rocket-vip-basic-4
- * @method integer getStorageSize() 获取单节点存储空间，GB为单位，最低200GB
- * @method void setStorageSize(integer $StorageSize) 设置单节点存储空间，GB为单位，最低200GB
- * @method array getZoneIds() 获取节点部署的区域ID列表，如广州一区，则是100001，具体可查询腾讯云官网
- * @method void setZoneIds(array $ZoneIds) 设置节点部署的区域ID列表，如广州一区，则是100001，具体可查询腾讯云官网
- * @method VpcInfo getVpcInfo() 获取VPC信息
- * @method void setVpcInfo(VpcInfo $VpcInfo) 设置VPC信息
- * @method integer getTimeSpan() 获取购买时长，月为单位
- * @method void setTimeSpan(integer $TimeSpan) 设置购买时长，月为单位
- * @method integer getNodeCount() 获取节点数量，创建专享集群时必填
- * @method void setNodeCount(integer $NodeCount) 设置节点数量，创建专享集群时必填
- * @method string getGeneralSkuCode() 获取通用集群规格标识，新购通用集群时必填，从 [DescribeRocketMQGeneralSKUs](https://cloud.tencent.com/document/api/1179/127066) 接口返回的 [GeneralSKU](https://cloud.tencent.com/document/api/1179/46089#GeneralSKU) 字段获取。
- * @method void setGeneralSkuCode(string $GeneralSkuCode) 设置通用集群规格标识，新购通用集群时必填，从 [DescribeRocketMQGeneralSKUs](https://cloud.tencent.com/document/api/1179/127066) 接口返回的 [GeneralSKU](https://cloud.tencent.com/document/api/1179/46089#GeneralSKU) 字段获取。
- * @method boolean getSupportsMigrateToCloud() 获取是否用于迁移上云，默认为false
- * @method void setSupportsMigrateToCloud(boolean $SupportsMigrateToCloud) 设置是否用于迁移上云，默认为false
- * @method boolean getEnablePublic() 获取是否开启公网
- * @method void setEnablePublic(boolean $EnablePublic) 设置是否开启公网
- * @method integer getBandwidth() 获取公网带宽，在开启公网情况下为必传字段
- * @method void setBandwidth(integer $Bandwidth) 设置公网带宽，在开启公网情况下为必传字段
- * @method array getIpRules() 获取公网白名单
- * @method void setIpRules(array $IpRules) 设置公网白名单
- * @method array getTags() 获取标签
- * @method void setTags(array $Tags) 设置标签
+ * @method string getName() 获取<p>实例名称</p>
+ * @method void setName(string $Name) 设置<p>实例名称</p>
+ * @method RocketMQVpcInfo getVpcInfo() 获取<p>VPC信息</p>
+ * @method void setVpcInfo(RocketMQVpcInfo $VpcInfo) 设置<p>VPC信息</p>
+ * @method string getSpec() 获取<p>集群规格，支持规格有 1.通用型:rocket-vip-basic-0; 2.基础型:rocket-vip-basic-1; 3.标准型:rocket-vip-basic-2; 4.高阶Ⅰ型:rocket-vip-basic-3; 5.高阶Ⅱ型:rocket-vip-basic-4</p>
+ * @method void setSpec(string $Spec) 设置<p>集群规格，支持规格有 1.通用型:rocket-vip-basic-0; 2.基础型:rocket-vip-basic-1; 3.标准型:rocket-vip-basic-2; 4.高阶Ⅰ型:rocket-vip-basic-3; 5.高阶Ⅱ型:rocket-vip-basic-4</p>
+ * @method integer getStorageSize() 获取<p>单节点存储空间，GB为单位，最低100GB</p>
+ * @method void setStorageSize(integer $StorageSize) 设置<p>单节点存储空间，GB为单位，最低100GB</p>
+ * @method array getZoneIds() 获取<p>节点部署的可用区域ID列表，如广州一区，则是100001，具体可查询腾讯云官网</p>
+ * @method void setZoneIds(array $ZoneIds) 设置<p>节点部署的可用区域ID列表，如广州一区，则是100001，具体可查询腾讯云官网</p>
+ * @method string getGeneralSkuCode() 获取<p>通用集群规格标识，新购通用集群时必填，从 <a href="https://cloud.tencent.com/document/api/1179/127066">DescribeRocketMQGeneralSKUs</a> 接口返回的 <a href="https://cloud.tencent.com/document/api/1179/46089#GeneralSKU">GeneralSKU</a> 字段获取。</p>
+ * @method void setGeneralSkuCode(string $GeneralSkuCode) 设置<p>通用集群规格标识，新购通用集群时必填，从 <a href="https://cloud.tencent.com/document/api/1179/127066">DescribeRocketMQGeneralSKUs</a> 接口返回的 <a href="https://cloud.tencent.com/document/api/1179/46089#GeneralSKU">GeneralSKU</a> 字段获取。</p>
+ * @method integer getNodeCount() 获取<p>节点数量，创建专享集群时必填</p>
+ * @method void setNodeCount(integer $NodeCount) 设置<p>节点数量，创建专享集群时必填</p>
+ * @method boolean getEnablePublic() 获取<p>是否开启公网</p>
+ * @method void setEnablePublic(boolean $EnablePublic) 设置<p>是否开启公网</p>
+ * @method integer getBandwidth() 获取<p>公网带宽，在开启公网情况下为必传字段</p>
+ * @method void setBandwidth(integer $Bandwidth) 设置<p>公网带宽，在开启公网情况下为必传字段</p>
+ * @method array getIpRules() 获取<p>公网白名单</p>
+ * @method void setIpRules(array $IpRules) 设置<p>公网白名单</p>
+ * @method boolean getBillingFlow() 获取<p>公网是否按流量计费</p>
+ * @method void setBillingFlow(boolean $BillingFlow) 设置<p>公网是否按流量计费</p>
+ * @method integer getMaxTopicNum() 获取<p>最大topic数量</p>
+ * @method void setMaxTopicNum(integer $MaxTopicNum) 设置<p>最大topic数量</p>
+ * @method string getPayMode() 获取<p>计费模式</p><p>枚举值：</p><ul><li>POSTPAID： 后付费</li><li>PREPAID： 预付费</li></ul>
+ * @method void setPayMode(string $PayMode) 设置<p>计费模式</p><p>枚举值：</p><ul><li>POSTPAID： 后付费</li><li>PREPAID： 预付费</li></ul>
+ * @method integer getTimeSpan() 获取<p>购买时长，月为单位</p>
+ * @method void setTimeSpan(integer $TimeSpan) 设置<p>购买时长，月为单位</p>
+ * @method integer getRenewFlag() 获取<p>是否自动续费</p>
+ * @method void setRenewFlag(integer $RenewFlag) 设置<p>是否自动续费</p>
+ * @method array getTags() 获取<p>标签</p>
+ * @method void setTags(array $Tags) 设置<p>标签</p>
+ * @method boolean getSupportsMigrateToCloud() 获取<p>是否用于迁移上云，默认为false</p>
+ * @method void setSupportsMigrateToCloud(boolean $SupportsMigrateToCloud) 设置<p>是否用于迁移上云，默认为false</p>
  */
 class CreateRocketMQVipInstanceRequest extends AbstractModel
 {
     /**
-     * @var string 实例名称
+     * @var string <p>实例名称</p>
      */
     public $Name;
 
     /**
-     * @var string 集群规格，支持规格有 1.通用型:rocket-vip-basic-0; 2.基础型:rocket-vip-basic-1; 3.标准型:rocket-vip-basic-2; 4.高阶Ⅰ型:rocket-vip-basic-3; 5.高阶Ⅱ型:rocket-vip-basic-4
-     */
-    public $Spec;
-
-    /**
-     * @var integer 单节点存储空间，GB为单位，最低200GB
-     */
-    public $StorageSize;
-
-    /**
-     * @var array 节点部署的区域ID列表，如广州一区，则是100001，具体可查询腾讯云官网
-     */
-    public $ZoneIds;
-
-    /**
-     * @var VpcInfo VPC信息
+     * @var RocketMQVpcInfo <p>VPC信息</p>
      */
     public $VpcInfo;
 
     /**
-     * @var integer 购买时长，月为单位
+     * @var string <p>集群规格，支持规格有 1.通用型:rocket-vip-basic-0; 2.基础型:rocket-vip-basic-1; 3.标准型:rocket-vip-basic-2; 4.高阶Ⅰ型:rocket-vip-basic-3; 5.高阶Ⅱ型:rocket-vip-basic-4</p>
      */
-    public $TimeSpan;
+    public $Spec;
 
     /**
-     * @var integer 节点数量，创建专享集群时必填
+     * @var integer <p>单节点存储空间，GB为单位，最低100GB</p>
      */
-    public $NodeCount;
+    public $StorageSize;
 
     /**
-     * @var string 通用集群规格标识，新购通用集群时必填，从 [DescribeRocketMQGeneralSKUs](https://cloud.tencent.com/document/api/1179/127066) 接口返回的 [GeneralSKU](https://cloud.tencent.com/document/api/1179/46089#GeneralSKU) 字段获取。
+     * @var array <p>节点部署的可用区域ID列表，如广州一区，则是100001，具体可查询腾讯云官网</p>
+     */
+    public $ZoneIds;
+
+    /**
+     * @var string <p>通用集群规格标识，新购通用集群时必填，从 <a href="https://cloud.tencent.com/document/api/1179/127066">DescribeRocketMQGeneralSKUs</a> 接口返回的 <a href="https://cloud.tencent.com/document/api/1179/46089#GeneralSKU">GeneralSKU</a> 字段获取。</p>
      */
     public $GeneralSkuCode;
 
     /**
-     * @var boolean 是否用于迁移上云，默认为false
+     * @var integer <p>节点数量，创建专享集群时必填</p>
      */
-    public $SupportsMigrateToCloud;
+    public $NodeCount;
 
     /**
-     * @var boolean 是否开启公网
+     * @var boolean <p>是否开启公网</p>
      */
     public $EnablePublic;
 
     /**
-     * @var integer 公网带宽，在开启公网情况下为必传字段
+     * @var integer <p>公网带宽，在开启公网情况下为必传字段</p>
      */
     public $Bandwidth;
 
     /**
-     * @var array 公网白名单
+     * @var array <p>公网白名单</p>
      */
     public $IpRules;
 
     /**
-     * @var array 标签
+     * @var boolean <p>公网是否按流量计费</p>
+     */
+    public $BillingFlow;
+
+    /**
+     * @var integer <p>最大topic数量</p>
+     */
+    public $MaxTopicNum;
+
+    /**
+     * @var string <p>计费模式</p><p>枚举值：</p><ul><li>POSTPAID： 后付费</li><li>PREPAID： 预付费</li></ul>
+     */
+    public $PayMode;
+
+    /**
+     * @var integer <p>购买时长，月为单位</p>
+     */
+    public $TimeSpan;
+
+    /**
+     * @var integer <p>是否自动续费</p>
+     */
+    public $RenewFlag;
+
+    /**
+     * @var array <p>标签</p>
      */
     public $Tags;
 
     /**
-     * @param string $Name 实例名称
-     * @param string $Spec 集群规格，支持规格有 1.通用型:rocket-vip-basic-0; 2.基础型:rocket-vip-basic-1; 3.标准型:rocket-vip-basic-2; 4.高阶Ⅰ型:rocket-vip-basic-3; 5.高阶Ⅱ型:rocket-vip-basic-4
-     * @param integer $StorageSize 单节点存储空间，GB为单位，最低200GB
-     * @param array $ZoneIds 节点部署的区域ID列表，如广州一区，则是100001，具体可查询腾讯云官网
-     * @param VpcInfo $VpcInfo VPC信息
-     * @param integer $TimeSpan 购买时长，月为单位
-     * @param integer $NodeCount 节点数量，创建专享集群时必填
-     * @param string $GeneralSkuCode 通用集群规格标识，新购通用集群时必填，从 [DescribeRocketMQGeneralSKUs](https://cloud.tencent.com/document/api/1179/127066) 接口返回的 [GeneralSKU](https://cloud.tencent.com/document/api/1179/46089#GeneralSKU) 字段获取。
-     * @param boolean $SupportsMigrateToCloud 是否用于迁移上云，默认为false
-     * @param boolean $EnablePublic 是否开启公网
-     * @param integer $Bandwidth 公网带宽，在开启公网情况下为必传字段
-     * @param array $IpRules 公网白名单
-     * @param array $Tags 标签
+     * @var boolean <p>是否用于迁移上云，默认为false</p>
+     * @deprecated
+     */
+    public $SupportsMigrateToCloud;
+
+    /**
+     * @param string $Name <p>实例名称</p>
+     * @param RocketMQVpcInfo $VpcInfo <p>VPC信息</p>
+     * @param string $Spec <p>集群规格，支持规格有 1.通用型:rocket-vip-basic-0; 2.基础型:rocket-vip-basic-1; 3.标准型:rocket-vip-basic-2; 4.高阶Ⅰ型:rocket-vip-basic-3; 5.高阶Ⅱ型:rocket-vip-basic-4</p>
+     * @param integer $StorageSize <p>单节点存储空间，GB为单位，最低100GB</p>
+     * @param array $ZoneIds <p>节点部署的可用区域ID列表，如广州一区，则是100001，具体可查询腾讯云官网</p>
+     * @param string $GeneralSkuCode <p>通用集群规格标识，新购通用集群时必填，从 <a href="https://cloud.tencent.com/document/api/1179/127066">DescribeRocketMQGeneralSKUs</a> 接口返回的 <a href="https://cloud.tencent.com/document/api/1179/46089#GeneralSKU">GeneralSKU</a> 字段获取。</p>
+     * @param integer $NodeCount <p>节点数量，创建专享集群时必填</p>
+     * @param boolean $EnablePublic <p>是否开启公网</p>
+     * @param integer $Bandwidth <p>公网带宽，在开启公网情况下为必传字段</p>
+     * @param array $IpRules <p>公网白名单</p>
+     * @param boolean $BillingFlow <p>公网是否按流量计费</p>
+     * @param integer $MaxTopicNum <p>最大topic数量</p>
+     * @param string $PayMode <p>计费模式</p><p>枚举值：</p><ul><li>POSTPAID： 后付费</li><li>PREPAID： 预付费</li></ul>
+     * @param integer $TimeSpan <p>购买时长，月为单位</p>
+     * @param integer $RenewFlag <p>是否自动续费</p>
+     * @param array $Tags <p>标签</p>
+     * @param boolean $SupportsMigrateToCloud <p>是否用于迁移上云，默认为false</p>
      */
     function __construct()
     {
@@ -146,6 +179,11 @@ class CreateRocketMQVipInstanceRequest extends AbstractModel
             $this->Name = $param["Name"];
         }
 
+        if (array_key_exists("VpcInfo",$param) and $param["VpcInfo"] !== null) {
+            $this->VpcInfo = new RocketMQVpcInfo();
+            $this->VpcInfo->deserialize($param["VpcInfo"]);
+        }
+
         if (array_key_exists("Spec",$param) and $param["Spec"] !== null) {
             $this->Spec = $param["Spec"];
         }
@@ -158,25 +196,12 @@ class CreateRocketMQVipInstanceRequest extends AbstractModel
             $this->ZoneIds = $param["ZoneIds"];
         }
 
-        if (array_key_exists("VpcInfo",$param) and $param["VpcInfo"] !== null) {
-            $this->VpcInfo = new VpcInfo();
-            $this->VpcInfo->deserialize($param["VpcInfo"]);
-        }
-
-        if (array_key_exists("TimeSpan",$param) and $param["TimeSpan"] !== null) {
-            $this->TimeSpan = $param["TimeSpan"];
-        }
-
-        if (array_key_exists("NodeCount",$param) and $param["NodeCount"] !== null) {
-            $this->NodeCount = $param["NodeCount"];
-        }
-
         if (array_key_exists("GeneralSkuCode",$param) and $param["GeneralSkuCode"] !== null) {
             $this->GeneralSkuCode = $param["GeneralSkuCode"];
         }
 
-        if (array_key_exists("SupportsMigrateToCloud",$param) and $param["SupportsMigrateToCloud"] !== null) {
-            $this->SupportsMigrateToCloud = $param["SupportsMigrateToCloud"];
+        if (array_key_exists("NodeCount",$param) and $param["NodeCount"] !== null) {
+            $this->NodeCount = $param["NodeCount"];
         }
 
         if (array_key_exists("EnablePublic",$param) and $param["EnablePublic"] !== null) {
@@ -196,6 +221,26 @@ class CreateRocketMQVipInstanceRequest extends AbstractModel
             }
         }
 
+        if (array_key_exists("BillingFlow",$param) and $param["BillingFlow"] !== null) {
+            $this->BillingFlow = $param["BillingFlow"];
+        }
+
+        if (array_key_exists("MaxTopicNum",$param) and $param["MaxTopicNum"] !== null) {
+            $this->MaxTopicNum = $param["MaxTopicNum"];
+        }
+
+        if (array_key_exists("PayMode",$param) and $param["PayMode"] !== null) {
+            $this->PayMode = $param["PayMode"];
+        }
+
+        if (array_key_exists("TimeSpan",$param) and $param["TimeSpan"] !== null) {
+            $this->TimeSpan = $param["TimeSpan"];
+        }
+
+        if (array_key_exists("RenewFlag",$param) and $param["RenewFlag"] !== null) {
+            $this->RenewFlag = $param["RenewFlag"];
+        }
+
         if (array_key_exists("Tags",$param) and $param["Tags"] !== null) {
             $this->Tags = [];
             foreach ($param["Tags"] as $key => $value){
@@ -203,6 +248,10 @@ class CreateRocketMQVipInstanceRequest extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->Tags, $obj);
             }
+        }
+
+        if (array_key_exists("SupportsMigrateToCloud",$param) and $param["SupportsMigrateToCloud"] !== null) {
+            $this->SupportsMigrateToCloud = $param["SupportsMigrateToCloud"];
         }
     }
 }

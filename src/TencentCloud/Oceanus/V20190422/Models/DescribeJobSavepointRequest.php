@@ -20,58 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeJobSavepoint请求参数结构体
  *
- * @method string getJobId() 获取作业 SerialId
- * @method void setJobId(string $JobId) 设置作业 SerialId
- * @method integer getLimit() 获取分页参数，单页总数
- * @method void setLimit(integer $Limit) 设置分页参数，单页总数
- * @method integer getOffset() 获取分页参数，偏移量
- * @method void setOffset(integer $Offset) 设置分页参数，偏移量
- * @method string getWorkSpaceId() 获取工作空间 SerialId
- * @method void setWorkSpaceId(string $WorkSpaceId) 设置工作空间 SerialId
- * @method array getRecordTypes() 获取2 是checkpoint
-1 是触发savepoint
-3 停止触发的savepoint
- * @method void setRecordTypes(array $RecordTypes) 设置2 是checkpoint
-1 是触发savepoint
-3 停止触发的savepoint
+ * @method string getJobId() 获取<p>作业 SerialId</p>
+ * @method void setJobId(string $JobId) 设置<p>作业 SerialId</p>
+ * @method integer getLimit() 获取<p>分页参数，单页总数</p>
+ * @method void setLimit(integer $Limit) 设置<p>分页参数，单页总数</p>
+ * @method integer getOffset() 获取<p>分页参数，偏移量</p>
+ * @method void setOffset(integer $Offset) 设置<p>分页参数，偏移量</p>
+ * @method string getWorkSpaceId() 获取<p>工作空间 SerialId</p>
+ * @method void setWorkSpaceId(string $WorkSpaceId) 设置<p>工作空间 SerialId</p>
+ * @method array getRecordTypes() 获取<p>2 是checkpoint<br>1 是触发savepoint<br>3 停止触发的savepoint</p>
+ * @method void setRecordTypes(array $RecordTypes) 设置<p>2 是checkpoint<br>1 是触发savepoint<br>3 停止触发的savepoint</p>
+ * @method string getJobInstanceSerialId() 获取<p>实例id</p>
+ * @method void setJobInstanceSerialId(string $JobInstanceSerialId) 设置<p>实例id</p>
  */
 class DescribeJobSavepointRequest extends AbstractModel
 {
     /**
-     * @var string 作业 SerialId
+     * @var string <p>作业 SerialId</p>
      */
     public $JobId;
 
     /**
-     * @var integer 分页参数，单页总数
+     * @var integer <p>分页参数，单页总数</p>
      */
     public $Limit;
 
     /**
-     * @var integer 分页参数，偏移量
+     * @var integer <p>分页参数，偏移量</p>
      */
     public $Offset;
 
     /**
-     * @var string 工作空间 SerialId
+     * @var string <p>工作空间 SerialId</p>
      */
     public $WorkSpaceId;
 
     /**
-     * @var array 2 是checkpoint
-1 是触发savepoint
-3 停止触发的savepoint
+     * @var array <p>2 是checkpoint<br>1 是触发savepoint<br>3 停止触发的savepoint</p>
      */
     public $RecordTypes;
 
     /**
-     * @param string $JobId 作业 SerialId
-     * @param integer $Limit 分页参数，单页总数
-     * @param integer $Offset 分页参数，偏移量
-     * @param string $WorkSpaceId 工作空间 SerialId
-     * @param array $RecordTypes 2 是checkpoint
-1 是触发savepoint
-3 停止触发的savepoint
+     * @var string <p>实例id</p>
+     */
+    public $JobInstanceSerialId;
+
+    /**
+     * @param string $JobId <p>作业 SerialId</p>
+     * @param integer $Limit <p>分页参数，单页总数</p>
+     * @param integer $Offset <p>分页参数，偏移量</p>
+     * @param string $WorkSpaceId <p>工作空间 SerialId</p>
+     * @param array $RecordTypes <p>2 是checkpoint<br>1 是触发savepoint<br>3 停止触发的savepoint</p>
+     * @param string $JobInstanceSerialId <p>实例id</p>
      */
     function __construct()
     {
@@ -104,6 +104,10 @@ class DescribeJobSavepointRequest extends AbstractModel
 
         if (array_key_exists("RecordTypes",$param) and $param["RecordTypes"] !== null) {
             $this->RecordTypes = $param["RecordTypes"];
+        }
+
+        if (array_key_exists("JobInstanceSerialId",$param) and $param["JobInstanceSerialId"] !== null) {
+            $this->JobInstanceSerialId = $param["JobInstanceSerialId"];
         }
     }
 }

@@ -20,21 +20,21 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeJobSavepoint返回参数结构体
  *
- * @method integer getTotalNumber() 获取快照列表总数
+ * @method integer getTotalNumber() 获取<p>快照列表总数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTotalNumber(integer $TotalNumber) 设置快照列表总数
+ * @method void setTotalNumber(integer $TotalNumber) 设置<p>快照列表总数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method array getSavepoint() 获取快照列表
+ * @method array getSavepoint() 获取<p>快照列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setSavepoint(array $Savepoint) 设置快照列表
+ * @method void setSavepoint(array $Savepoint) 设置<p>快照列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method array getRunningSavepoint() 获取进行中的快照列表
+ * @method array getRunningSavepoint() 获取<p>进行中的快照列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setRunningSavepoint(array $RunningSavepoint) 设置进行中的快照列表
+ * @method void setRunningSavepoint(array $RunningSavepoint) 设置<p>进行中的快照列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getRunningTotalNumber() 获取进行中的快照列表总数
+ * @method integer getRunningTotalNumber() 获取<p>进行中的快照列表总数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setRunningTotalNumber(integer $RunningTotalNumber) 设置进行中的快照列表总数
+ * @method void setRunningTotalNumber(integer $RunningTotalNumber) 设置<p>进行中的快照列表总数</p>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -42,25 +42,25 @@ use TencentCloud\Common\AbstractModel;
 class DescribeJobSavepointResponse extends AbstractModel
 {
     /**
-     * @var integer 快照列表总数
+     * @var integer <p>快照列表总数</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TotalNumber;
 
     /**
-     * @var array 快照列表
+     * @var array <p>快照列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Savepoint;
 
     /**
-     * @var array 进行中的快照列表
+     * @var array <p>进行中的快照列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $RunningSavepoint;
 
     /**
-     * @var integer 进行中的快照列表总数
+     * @var integer <p>进行中的快照列表总数</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $RunningTotalNumber;
@@ -71,13 +71,13 @@ class DescribeJobSavepointResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $TotalNumber 快照列表总数
+     * @param integer $TotalNumber <p>快照列表总数</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param array $Savepoint 快照列表
+     * @param array $Savepoint <p>快照列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param array $RunningSavepoint 进行中的快照列表
+     * @param array $RunningSavepoint <p>进行中的快照列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $RunningTotalNumber 进行中的快照列表总数
+     * @param integer $RunningTotalNumber <p>进行中的快照列表总数</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */

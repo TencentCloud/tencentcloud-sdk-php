@@ -42,6 +42,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setOverrideParameter(OverrideTranscodeParameter $OverrideParameter) 设置<p>自定义视频转码参数。</p>
  * @method array getSubtitleInfoSet() 获取<p>字幕压制信息列表。最大可支持 2 个。</p>
  * @method void setSubtitleInfoSet(array $SubtitleInfoSet) 设置<p>字幕压制信息列表。最大可支持 2 个。</p>
+ * @method string getOutputObjectPath() 获取<p>输出文件的保存路径。</p><p>需要设置OutputAsIndependentMedia=ON<br>需要与 <a href="https://cloud.tencent.com/document/product/266/126825">FileID + Path 模式</a>的应用配合使用</p>
+ * @method void setOutputObjectPath(string $OutputObjectPath) 设置<p>输出文件的保存路径。</p><p>需要设置OutputAsIndependentMedia=ON<br>需要与 <a href="https://cloud.tencent.com/document/product/266/126825">FileID + Path 模式</a>的应用配合使用</p>
  */
 class TranscodeTaskInput extends AbstractModel
 {
@@ -101,6 +103,11 @@ class TranscodeTaskInput extends AbstractModel
     public $SubtitleInfoSet;
 
     /**
+     * @var string <p>输出文件的保存路径。</p><p>需要设置OutputAsIndependentMedia=ON<br>需要与 <a href="https://cloud.tencent.com/document/product/266/126825">FileID + Path 模式</a>的应用配合使用</p>
+     */
+    public $OutputObjectPath;
+
+    /**
      * @param integer $Definition <p>视频转码模板 ID。</p>
      * @param array $WatermarkSet <p>水印列表，支持多张图片或文字水印，最大可支持 10 张。</p>
      * @param TraceWatermarkInput $TraceWatermark <p>溯源水印。</p>
@@ -112,6 +119,7 @@ class TranscodeTaskInput extends AbstractModel
      * @param float $EndTimeOffset <p>转码后视频的终止时间偏移，单位：秒。</p><li>不填或填0，表示转码后的视频持续到原始视频的末尾终止；</li><li>当数值大于0时（假设为 n），表示转码后的视频持续到原始视频第 n 秒时终止；</li><li>当数值小于0时（假设为 -n），表示转码后的视频持续到原始视频结束 n 秒前终止。</li>
      * @param OverrideTranscodeParameter $OverrideParameter <p>自定义视频转码参数。</p>
      * @param array $SubtitleInfoSet <p>字幕压制信息列表。最大可支持 2 个。</p>
+     * @param string $OutputObjectPath <p>输出文件的保存路径。</p><p>需要设置OutputAsIndependentMedia=ON<br>需要与 <a href="https://cloud.tencent.com/document/product/266/126825">FileID + Path 模式</a>的应用配合使用</p>
      */
     function __construct()
     {
@@ -192,6 +200,10 @@ class TranscodeTaskInput extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->SubtitleInfoSet, $obj);
             }
+        }
+
+        if (array_key_exists("OutputObjectPath",$param) and $param["OutputObjectPath"] !== null) {
+            $this->OutputObjectPath = $param["OutputObjectPath"];
         }
     }
 }

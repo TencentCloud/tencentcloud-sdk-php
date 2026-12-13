@@ -28,10 +28,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setName(string $Name) 设置音画质重生模板名称，长度限制：64 个字符。
  * @method string getComment() 获取模板描述信息，长度限制：256 个字符。
  * @method void setComment(string $Comment) 设置模板描述信息，长度限制：256 个字符。
- * @method RebuildVideoInfo getRebuildVideoInfo() 获取音画质重生视频控制控制信息。
- * @method void setRebuildVideoInfo(RebuildVideoInfo $RebuildVideoInfo) 设置音画质重生视频控制控制信息。
- * @method RebuildAudioInfo getRebuildAudioInfo() 获取音画质重生音频控制控制信息。
- * @method void setRebuildAudioInfo(RebuildAudioInfo $RebuildAudioInfo) 设置音画质重生音频控制控制信息。
+ * @method RebuildVideoInfo getRebuildVideoInfo() 获取<p>音画质重生视频控制信息。</p>
+ * @method void setRebuildVideoInfo(RebuildVideoInfo $RebuildVideoInfo) 设置<p>音画质重生视频控制信息。</p>
+ * @method RebuildAudioInfo getRebuildAudioInfo() 获取<p>音画质重生音频控制信息。</p>
+ * @method void setRebuildAudioInfo(RebuildAudioInfo $RebuildAudioInfo) 设置<p>音画质重生音频控制信息。</p>
  * @method RebuildMediaTargetVideoStream getTargetVideoInfo() 获取输出目标视频控制信息。
  * @method void setTargetVideoInfo(RebuildMediaTargetVideoStream $TargetVideoInfo) 设置输出目标视频控制信息。
  * @method RebuildMediaTargetAudioStream getTargetAudioInfo() 获取输出目标音频控制信息。
@@ -78,12 +78,12 @@ class ModifyEnhanceMediaTemplateRequest extends AbstractModel
     public $Comment;
 
     /**
-     * @var RebuildVideoInfo 音画质重生视频控制控制信息。
+     * @var RebuildVideoInfo <p>音画质重生视频控制信息。</p>
      */
     public $RebuildVideoInfo;
 
     /**
-     * @var RebuildAudioInfo 音画质重生音频控制控制信息。
+     * @var RebuildAudioInfo <p>音画质重生音频控制信息。</p>
      */
     public $RebuildAudioInfo;
 
@@ -123,8 +123,8 @@ class ModifyEnhanceMediaTemplateRequest extends AbstractModel
      * @param integer $SubAppId <b>点播[应用](/document/product/266/14574) ID。从2023年12月25日起开通点播的客户，如访问点播应用中的资源（无论是默认应用还是新创建的应用），必须将该字段填写为应用 ID。</b>
      * @param string $Name 音画质重生模板名称，长度限制：64 个字符。
      * @param string $Comment 模板描述信息，长度限制：256 个字符。
-     * @param RebuildVideoInfo $RebuildVideoInfo 音画质重生视频控制控制信息。
-     * @param RebuildAudioInfo $RebuildAudioInfo 音画质重生音频控制控制信息。
+     * @param RebuildVideoInfo $RebuildVideoInfo <p>音画质重生视频控制信息。</p>
+     * @param RebuildAudioInfo $RebuildAudioInfo <p>音画质重生音频控制信息。</p>
      * @param RebuildMediaTargetVideoStream $TargetVideoInfo 输出目标视频控制信息。
      * @param RebuildMediaTargetAudioStream $TargetAudioInfo 输出目标音频控制信息。
      * @param string $Container 输出文件封装格式，可选值：mp4、flv、hls。

@@ -28,6 +28,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRestartMode(integer $RestartMode) 设置<p>重启模式：0 滚动重启； 1 全量重启</p>
  * @method boolean getUpgradeKernel() 获取<p>重启时选择是否升级内核patch版本</p>
  * @method void setUpgradeKernel(boolean $UpgradeKernel) 设置<p>重启时选择是否升级内核patch版本</p>
+ * @method boolean getEnableGrayUpgrade() 获取<p>是否启用灰度升级功能</p>
+ * @method void setEnableGrayUpgrade(boolean $EnableGrayUpgrade) 设置<p>是否启用灰度升级功能</p>
+ * @method boolean getAcceptUnhealthyRisk() 获取<p>是否接受灰度流程导致集群不健康风险，如yellow状态</p>
+ * @method void setAcceptUnhealthyRisk(boolean $AcceptUnhealthyRisk) 设置<p>是否接受灰度流程导致集群不健康风险，如yellow状态</p>
  */
 class RestartInstanceRequest extends AbstractModel
 {
@@ -52,10 +56,22 @@ class RestartInstanceRequest extends AbstractModel
     public $UpgradeKernel;
 
     /**
+     * @var boolean <p>是否启用灰度升级功能</p>
+     */
+    public $EnableGrayUpgrade;
+
+    /**
+     * @var boolean <p>是否接受灰度流程导致集群不健康风险，如yellow状态</p>
+     */
+    public $AcceptUnhealthyRisk;
+
+    /**
      * @param string $InstanceId <p>实例ID</p>
      * @param boolean $ForceRestart <p>是否强制重启<li>true：强制重启</li><li>false：不强制重启</li>默认false</p>
      * @param integer $RestartMode <p>重启模式：0 滚动重启； 1 全量重启</p>
      * @param boolean $UpgradeKernel <p>重启时选择是否升级内核patch版本</p>
+     * @param boolean $EnableGrayUpgrade <p>是否启用灰度升级功能</p>
+     * @param boolean $AcceptUnhealthyRisk <p>是否接受灰度流程导致集群不健康风险，如yellow状态</p>
      */
     function __construct()
     {
@@ -84,6 +100,14 @@ class RestartInstanceRequest extends AbstractModel
 
         if (array_key_exists("UpgradeKernel",$param) and $param["UpgradeKernel"] !== null) {
             $this->UpgradeKernel = $param["UpgradeKernel"];
+        }
+
+        if (array_key_exists("EnableGrayUpgrade",$param) and $param["EnableGrayUpgrade"] !== null) {
+            $this->EnableGrayUpgrade = $param["EnableGrayUpgrade"];
+        }
+
+        if (array_key_exists("AcceptUnhealthyRisk",$param) and $param["AcceptUnhealthyRisk"] !== null) {
+            $this->AcceptUnhealthyRisk = $param["AcceptUnhealthyRisk"];
         }
     }
 }

@@ -14,32 +14,32 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-namespace TencentCloud\Tdmq\V20200217\Models;
+namespace TencentCloud\Tcb\V20180608\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * VPC配置信息
+ * 环境qps配置
  *
- * @method string getVpcId() 获取vpc的id
- * @method void setVpcId(string $VpcId) 设置vpc的id
- * @method string getSubnetId() 获取子网id
- * @method void setSubnetId(string $SubnetId) 设置子网id
+ * @method integer getQpsQuota() 获取
+ * @method void setQpsQuota(integer $QpsQuota) 设置
+ * @method integer getQpsCustomLimit() 获取
+ * @method void setQpsCustomLimit(integer $QpsCustomLimit) 设置
  */
-class VpcConfig extends AbstractModel
+class QpsConfig extends AbstractModel
 {
     /**
-     * @var string vpc的id
+     * @var integer 
      */
-    public $VpcId;
+    public $QpsQuota;
 
     /**
-     * @var string 子网id
+     * @var integer 
      */
-    public $SubnetId;
+    public $QpsCustomLimit;
 
     /**
-     * @param string $VpcId vpc的id
-     * @param string $SubnetId 子网id
+     * @param integer $QpsQuota 
+     * @param integer $QpsCustomLimit 
      */
     function __construct()
     {
@@ -54,12 +54,12 @@ class VpcConfig extends AbstractModel
         if ($param === null) {
             return;
         }
-        if (array_key_exists("VpcId",$param) and $param["VpcId"] !== null) {
-            $this->VpcId = $param["VpcId"];
+        if (array_key_exists("QpsQuota",$param) and $param["QpsQuota"] !== null) {
+            $this->QpsQuota = $param["QpsQuota"];
         }
 
-        if (array_key_exists("SubnetId",$param) and $param["SubnetId"] !== null) {
-            $this->SubnetId = $param["SubnetId"];
+        if (array_key_exists("QpsCustomLimit",$param) and $param["QpsCustomLimit"] !== null) {
+            $this->QpsCustomLimit = $param["QpsCustomLimit"];
         }
     }
 }

@@ -20,115 +20,112 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ExportRocketMQMessageDetail返回参数结构体
  *
- * @method string getMsgId() 获取消息id
- * @method void setMsgId(string $MsgId) 设置消息id
- * @method integer getBornTimestamp() 获取消息生成时间戳
+ * @method string getMsgId() 获取<p>消息id</p>
+ * @method void setMsgId(string $MsgId) 设置<p>消息id</p>
+ * @method integer getBornTimestamp() 获取<p>消息生成时间戳</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setBornTimestamp(integer $BornTimestamp) 设置消息生成时间戳
+ * @method void setBornTimestamp(integer $BornTimestamp) 设置<p>消息生成时间戳</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getStoreTimestamp() 获取消息存储时间戳
+ * @method integer getStoreTimestamp() 获取<p>消息存储时间戳</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setStoreTimestamp(integer $StoreTimestamp) 设置消息存储时间戳
+ * @method void setStoreTimestamp(integer $StoreTimestamp) 设置<p>消息存储时间戳</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getBornHost() 获取消息生产客户端地址
+ * @method string getBornHost() 获取<p>消息生产客户端地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setBornHost(string $BornHost) 设置消息生产客户端地址
+ * @method void setBornHost(string $BornHost) 设置<p>消息生产客户端地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getMsgTag() 获取消息Tag
+ * @method string getMsgTag() 获取<p>消息Tag</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setMsgTag(string $MsgTag) 设置消息Tag
+ * @method void setMsgTag(string $MsgTag) 设置<p>消息Tag</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getMsgKey() 获取消息Key
+ * @method string getMsgKey() 获取<p>消息Key</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setMsgKey(string $MsgKey) 设置消息Key
+ * @method void setMsgKey(string $MsgKey) 设置<p>消息Key</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getProperties() 获取消息属性
+ * @method string getProperties() 获取<p>消息属性</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setProperties(string $Properties) 设置消息属性
+ * @method void setProperties(string $Properties) 设置<p>消息属性</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getReConsumeTimes() 获取消息重试次数
+ * @method integer getReConsumeTimes() 获取<p>消息重试次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setReConsumeTimes(integer $ReConsumeTimes) 设置消息重试次数
+ * @method void setReConsumeTimes(integer $ReConsumeTimes) 设置<p>消息重试次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getMsgBody() 获取Base64编码格式字符串
+ * @method string getMsgBody() 获取<p>Base64编码格式字符串</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setMsgBody(string $MsgBody) 设置Base64编码格式字符串
+ * @method void setMsgBody(string $MsgBody) 设置<p>Base64编码格式字符串</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getMsgBodyCRC() 获取消息内容的CRC32 Code
+ * @method integer getMsgBodyCRC() 获取<p>消息内容的CRC32 Code</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setMsgBodyCRC(integer $MsgBodyCRC) 设置消息内容的CRC32 Code
+ * @method void setMsgBodyCRC(integer $MsgBodyCRC) 设置<p>消息内容的CRC32 Code</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getMsgBodySize() 获取消息体大小（单位K）
-当大于2048时不返回消息
- * @method void setMsgBodySize(integer $MsgBodySize) 设置消息体大小（单位K）
-当大于2048时不返回消息
+ * @method integer getMsgBodySize() 获取<p>消息体大小（单位K）<br>当大于2048时不返回消息</p>
+ * @method void setMsgBodySize(integer $MsgBodySize) 设置<p>消息体大小（单位K）<br>当大于2048时不返回消息</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class ExportRocketMQMessageDetailResponse extends AbstractModel
 {
     /**
-     * @var string 消息id
+     * @var string <p>消息id</p>
      */
     public $MsgId;
 
     /**
-     * @var integer 消息生成时间戳
+     * @var integer <p>消息生成时间戳</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $BornTimestamp;
 
     /**
-     * @var integer 消息存储时间戳
+     * @var integer <p>消息存储时间戳</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $StoreTimestamp;
 
     /**
-     * @var string 消息生产客户端地址
+     * @var string <p>消息生产客户端地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $BornHost;
 
     /**
-     * @var string 消息Tag
+     * @var string <p>消息Tag</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $MsgTag;
 
     /**
-     * @var string 消息Key
+     * @var string <p>消息Key</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $MsgKey;
 
     /**
-     * @var string 消息属性
+     * @var string <p>消息属性</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Properties;
 
     /**
-     * @var integer 消息重试次数
+     * @var integer <p>消息重试次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ReConsumeTimes;
 
     /**
-     * @var string Base64编码格式字符串
+     * @var string <p>Base64编码格式字符串</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $MsgBody;
 
     /**
-     * @var integer 消息内容的CRC32 Code
+     * @var integer <p>消息内容的CRC32 Code</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $MsgBodyCRC;
 
     /**
-     * @var integer 消息体大小（单位K）
-当大于2048时不返回消息
+     * @var integer <p>消息体大小（单位K）<br>当大于2048时不返回消息</p>
      */
     public $MsgBodySize;
 
@@ -138,27 +135,26 @@ class ExportRocketMQMessageDetailResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $MsgId 消息id
-     * @param integer $BornTimestamp 消息生成时间戳
+     * @param string $MsgId <p>消息id</p>
+     * @param integer $BornTimestamp <p>消息生成时间戳</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $StoreTimestamp 消息存储时间戳
+     * @param integer $StoreTimestamp <p>消息存储时间戳</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $BornHost 消息生产客户端地址
+     * @param string $BornHost <p>消息生产客户端地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $MsgTag 消息Tag
+     * @param string $MsgTag <p>消息Tag</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $MsgKey 消息Key
+     * @param string $MsgKey <p>消息Key</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $Properties 消息属性
+     * @param string $Properties <p>消息属性</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $ReConsumeTimes 消息重试次数
+     * @param integer $ReConsumeTimes <p>消息重试次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $MsgBody Base64编码格式字符串
+     * @param string $MsgBody <p>Base64编码格式字符串</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $MsgBodyCRC 消息内容的CRC32 Code
+     * @param integer $MsgBodyCRC <p>消息内容的CRC32 Code</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $MsgBodySize 消息体大小（单位K）
-当大于2048时不返回消息
+     * @param integer $MsgBodySize <p>消息体大小（单位K）<br>当大于2048时不返回消息</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

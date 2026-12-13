@@ -20,66 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateRocketMQTopicV2请求参数结构体
  *
- * @method string getTopic() 获取主题名称
- * @method void setTopic(string $Topic) 设置主题名称
- * @method string getType() 获取主题类型，可选值为Normal, GlobalOrder, PartitionedOrder, Transaction, DelayScheduled。Transaction仅在专享版支持。
- * @method void setType(string $Type) 设置主题类型，可选值为Normal, GlobalOrder, PartitionedOrder, Transaction, DelayScheduled。Transaction仅在专享版支持。
- * @method string getClusterId() 获取集群ID
- * @method void setClusterId(string $ClusterId) 设置集群ID
- * @method string getNamespace() 获取主题所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default
- * @method void setNamespace(string $Namespace) 设置主题所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default
- * @method string getRemark() 获取备注
- * @method void setRemark(string $Remark) 设置备注
- * @method integer getPartitionNum() 获取分区数，全局顺序无效
- * @method void setPartitionNum(integer $PartitionNum) 设置分区数，全局顺序无效
- * @method array getTagList() 获取标签列表
- * @method void setTagList(array $TagList) 设置标签列表
+ * @method string getTopic() 获取<p>主题名称</p>
+ * @method void setTopic(string $Topic) 设置<p>主题名称</p>
+ * @method string getType() 获取<p>主题类型，可选值为Normal, GlobalOrder, PartitionedOrder, Transaction, DelayScheduled。Transaction仅在专享版支持。</p>
+ * @method void setType(string $Type) 设置<p>主题类型，可选值为Normal, GlobalOrder, PartitionedOrder, Transaction, DelayScheduled。Transaction仅在专享版支持。</p>
+ * @method string getClusterId() 获取<p>集群ID</p>
+ * @method void setClusterId(string $ClusterId) 设置<p>集群ID</p>
+ * @method string getNamespace() 获取<p>主题所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
+ * @method void setNamespace(string $Namespace) 设置<p>主题所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
+ * @method string getRemark() 获取<p>备注</p>
+ * @method void setRemark(string $Remark) 设置<p>备注</p>
+ * @method integer getPartitionNum() 获取<p>分区数，全局顺序无效</p>
+ * @method void setPartitionNum(integer $PartitionNum) 设置<p>分区数，全局顺序无效</p>
+ * @method array getTagList() 获取<p>标签列表</p>
+ * @method void setTagList(array $TagList) 设置<p>标签列表</p>
  */
 class CreateRocketMQTopicV2Request extends AbstractModel
 {
     /**
-     * @var string 主题名称
+     * @var string <p>主题名称</p>
      */
     public $Topic;
 
     /**
-     * @var string 主题类型，可选值为Normal, GlobalOrder, PartitionedOrder, Transaction, DelayScheduled。Transaction仅在专享版支持。
+     * @var string <p>主题类型，可选值为Normal, GlobalOrder, PartitionedOrder, Transaction, DelayScheduled。Transaction仅在专享版支持。</p>
      */
     public $Type;
 
     /**
-     * @var string 集群ID
+     * @var string <p>集群ID</p>
      */
     public $ClusterId;
 
     /**
-     * @var string 主题所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default
+     * @var string <p>主题所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
      */
     public $Namespace;
 
     /**
-     * @var string 备注
+     * @var string <p>备注</p>
      */
     public $Remark;
 
     /**
-     * @var integer 分区数，全局顺序无效
+     * @var integer <p>分区数，全局顺序无效</p>
      */
     public $PartitionNum;
 
     /**
-     * @var array 标签列表
+     * @var array <p>标签列表</p>
      */
     public $TagList;
 
     /**
-     * @param string $Topic 主题名称
-     * @param string $Type 主题类型，可选值为Normal, GlobalOrder, PartitionedOrder, Transaction, DelayScheduled。Transaction仅在专享版支持。
-     * @param string $ClusterId 集群ID
-     * @param string $Namespace 主题所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default
-     * @param string $Remark 备注
-     * @param integer $PartitionNum 分区数，全局顺序无效
-     * @param array $TagList 标签列表
+     * @param string $Topic <p>主题名称</p>
+     * @param string $Type <p>主题类型，可选值为Normal, GlobalOrder, PartitionedOrder, Transaction, DelayScheduled。Transaction仅在专享版支持。</p>
+     * @param string $ClusterId <p>集群ID</p>
+     * @param string $Namespace <p>主题所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
+     * @param string $Remark <p>备注</p>
+     * @param integer $PartitionNum <p>分区数，全局顺序无效</p>
+     * @param array $TagList <p>标签列表</p>
      */
     function __construct()
     {

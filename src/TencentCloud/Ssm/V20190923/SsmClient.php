@@ -42,7 +42,7 @@ use TencentCloud\Ssm\V20190923\Models as Models;
  * @method Models\GetSSHKeyPairValueResponse GetSSHKeyPairValue(Models\GetSSHKeyPairValueRequest $req) 获取SSH密钥对凭据明文信息。
  * @method Models\GetSecretValueResponse GetSecretValue(Models\GetSecretValueRequest $req) 对于用户自定义凭据，通过指定凭据名称和版本来获取凭据的明文信息；
 对于云产品凭据如Mysql凭据，通过指定凭据名称和历史版本号来获取历史轮转凭据的明文信息，如果要获取当前正在使用的凭据版本的明文，需要将版本号指定为：SSM_Current。
- * @method Models\GetServiceStatusResponse GetServiceStatus(Models\GetServiceStatusRequest $req) 该接口用户获取用户SecretsManager服务开通状态。
+ * @method Models\GetServiceStatusResponse GetServiceStatus(Models\GetServiceStatusRequest $req) 该接口用于获取用户SecretsManager服务开通状态。
  * @method Models\ListSecretVersionIdsResponse ListSecretVersionIds(Models\ListSecretVersionIdsRequest $req) 该接口用于获取指定凭据下的版本列表信息
  * @method Models\ListSecretsResponse ListSecrets(Models\ListSecretsRequest $req) 该接口用于获取所有凭据的详细列表，可以指定过滤字段、排序方式等。
  * @method Models\PutSecretValueResponse PutSecretValue(Models\PutSecretValueRequest $req) 该接口用于在指定凭据下新增版本，支持自定义凭据。未指定 VersionId 时，系统生成版本号并在响应中返回。可指定 Stage_Current，将标签绑定到新版本。

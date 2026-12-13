@@ -26,8 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSqlText(string $SqlText) 设置<p>待分析的 SQL 语句。仅支持单条 SELECT 语句；若以 EXPLAIN 开头会自动剥离 EXPLAIN 前缀后分析。最大 4096 字符。</p>
  * @method string getInstanceId() 获取<p>实例 ID。MySQL: cdb-xxxxxxx，TDSQL-C: cynosdbmysql-ins-xxxxxxx，MariaDB: tdsql-xxxxx，TDSQL-MySQL： '集群id&amp;分片id',如果TDSQL-MySQL数据库类型同时传入了集群id则instanceId字段只需要传入分片id。最大 64 字符。与 ClusterId 至少需传入其一。</p>
  * @method void setInstanceId(string $InstanceId) 设置<p>实例 ID。MySQL: cdb-xxxxxxx，TDSQL-C: cynosdbmysql-ins-xxxxxxx，MariaDB: tdsql-xxxxx，TDSQL-MySQL： '集群id&amp;分片id',如果TDSQL-MySQL数据库类型同时传入了集群id则instanceId字段只需要传入分片id。最大 64 字符。与 ClusterId 至少需传入其一。</p>
- * @method string getSchema() 获取<p>数据库名。可选；为空时按当前 SQL 上下文执行。最大 64 字符。</p>
- * @method void setSchema(string $Schema) 设置<p>数据库名。可选；为空时按当前 SQL 上下文执行。最大 64 字符。</p>
+ * @method string getSchema() 获取<p>数据库名。可选，但建议填写；为空时按当前 SQL 上下文执行,会使用默认数据库兜底执行，如果SqlText采用的全限定名的库表字段，则当前schema可以不填写。最大 64 字符。</p>
+ * @method void setSchema(string $Schema) 设置<p>数据库名。可选，但建议填写；为空时按当前 SQL 上下文执行,会使用默认数据库兜底执行，如果SqlText采用的全限定名的库表字段，则当前schema可以不填写。最大 64 字符。</p>
  * @method string getClusterId() 获取<p>集群 ID。仅 TDSQL-MySQL时使用，与 InstanceId 至少需传入其一。最大 64 字符。</p>
  * @method void setClusterId(string $ClusterId) 设置<p>集群 ID。仅 TDSQL-MySQL时使用，与 InstanceId 至少需传入其一。最大 64 字符。</p>
  * @method boolean getVisual() 获取<p>是否输出可视化执行树</p><p>默认值：false</p>
@@ -51,7 +51,7 @@ class DescribeSqlExplainV2Request extends AbstractModel
     public $InstanceId;
 
     /**
-     * @var string <p>数据库名。可选；为空时按当前 SQL 上下文执行。最大 64 字符。</p>
+     * @var string <p>数据库名。可选，但建议填写；为空时按当前 SQL 上下文执行,会使用默认数据库兜底执行，如果SqlText采用的全限定名的库表字段，则当前schema可以不填写。最大 64 字符。</p>
      */
     public $Schema;
 
@@ -69,7 +69,7 @@ class DescribeSqlExplainV2Request extends AbstractModel
      * @param string $Product <p>服务产品类型。取值：mysql（云数据库 MySQL）、cynosdb（TDSQL-C MySQL 版）、dcdb（TDSQL MySQL 版）、mariadb（TDSQL MariaDB 版）。</p>
      * @param string $SqlText <p>待分析的 SQL 语句。仅支持单条 SELECT 语句；若以 EXPLAIN 开头会自动剥离 EXPLAIN 前缀后分析。最大 4096 字符。</p>
      * @param string $InstanceId <p>实例 ID。MySQL: cdb-xxxxxxx，TDSQL-C: cynosdbmysql-ins-xxxxxxx，MariaDB: tdsql-xxxxx，TDSQL-MySQL： '集群id&amp;分片id',如果TDSQL-MySQL数据库类型同时传入了集群id则instanceId字段只需要传入分片id。最大 64 字符。与 ClusterId 至少需传入其一。</p>
-     * @param string $Schema <p>数据库名。可选；为空时按当前 SQL 上下文执行。最大 64 字符。</p>
+     * @param string $Schema <p>数据库名。可选，但建议填写；为空时按当前 SQL 上下文执行,会使用默认数据库兜底执行，如果SqlText采用的全限定名的库表字段，则当前schema可以不填写。最大 64 字符。</p>
      * @param string $ClusterId <p>集群 ID。仅 TDSQL-MySQL时使用，与 InstanceId 至少需传入其一。最大 64 字符。</p>
      * @param boolean $Visual <p>是否输出可视化执行树</p><p>默认值：false</p>
      */

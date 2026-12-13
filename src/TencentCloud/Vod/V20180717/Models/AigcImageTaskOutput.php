@@ -22,6 +22,10 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method array getFileInfos() 获取<p>AIGC 生图任务的输出文件信息。</p>
  * @method void setFileInfos(array $FileInfos) 设置<p>AIGC 生图任务的输出文件信息。</p>
+ * @method AigcImageTaskUsage getUsage() 获取<p>AIGC 生图任务的用量。</p>
+ * @method void setUsage(AigcImageTaskUsage $Usage) 设置<p>AIGC 生图任务的用量。</p>
+ * @method AigcImageTaskSvgUsage getSvgUsage() 获取<p>AIGC 生图任务的AVG用量。</p>
+ * @method void setSvgUsage(AigcImageTaskSvgUsage $SvgUsage) 设置<p>AIGC 生图任务的AVG用量。</p>
  */
 class AigcImageTaskOutput extends AbstractModel
 {
@@ -31,7 +35,19 @@ class AigcImageTaskOutput extends AbstractModel
     public $FileInfos;
 
     /**
+     * @var AigcImageTaskUsage <p>AIGC 生图任务的用量。</p>
+     */
+    public $Usage;
+
+    /**
+     * @var AigcImageTaskSvgUsage <p>AIGC 生图任务的AVG用量。</p>
+     */
+    public $SvgUsage;
+
+    /**
      * @param array $FileInfos <p>AIGC 生图任务的输出文件信息。</p>
+     * @param AigcImageTaskUsage $Usage <p>AIGC 生图任务的用量。</p>
+     * @param AigcImageTaskSvgUsage $SvgUsage <p>AIGC 生图任务的AVG用量。</p>
      */
     function __construct()
     {
@@ -53,6 +69,16 @@ class AigcImageTaskOutput extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->FileInfos, $obj);
             }
+        }
+
+        if (array_key_exists("Usage",$param) and $param["Usage"] !== null) {
+            $this->Usage = new AigcImageTaskUsage();
+            $this->Usage->deserialize($param["Usage"]);
+        }
+
+        if (array_key_exists("SvgUsage",$param) and $param["SvgUsage"] !== null) {
+            $this->SvgUsage = new AigcImageTaskSvgUsage();
+            $this->SvgUsage->deserialize($param["SvgUsage"]);
         }
     }
 }

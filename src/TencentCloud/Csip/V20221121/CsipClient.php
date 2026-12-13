@@ -765,6 +765,7 @@ capi 层处理流程：
  * @method Models\ModifyImageSensitiveWhitelistResponse ModifyImageSensitiveWhitelist(Models\ModifyImageSensitiveWhitelistRequest $req) 修改容器镜像敏感信息白名单
  * @method Models\ModifyImageVirusWhitelistResponse ModifyImageVirusWhitelist(Models\ModifyImageVirusWhitelistRequest $req) 查询资产数据库信息
  * @method Models\ModifyImageVulWhitelistResponse ModifyImageVulWhitelist(Models\ModifyImageVulWhitelistRequest $req) 修改容器镜像漏洞白名单
+ * @method Models\ModifyLogAnalysisAccessConfigResponse ModifyLogAnalysisAccessConfig(Models\ModifyLogAnalysisAccessConfigRequest $req) 修改日志接入概览信息
  * @method Models\ModifyLogAnalysisCLSDeliveryDetailResponse ModifyLogAnalysisCLSDeliveryDetail(Models\ModifyLogAnalysisCLSDeliveryDetailRequest $req) 保存CLS投递规则
  * @method Models\ModifyLogAnalysisStoreRegionResponse ModifyLogAnalysisStoreRegion(Models\ModifyLogAnalysisStoreRegionRequest $req) 保存用户存储地域
  * @method Models\ModifyLoginWhiteCustomEDRResponse ModifyLoginWhiteCustomEDR(Models\ModifyLoginWhiteCustomEDRRequest $req) 修改 CSC 异常登录自定义白名单，全量覆盖保存（未传字段视为清空）。本接口不触发历史告警回扫；查重时排除自身；规则不存在返回 ResourceNotFound。

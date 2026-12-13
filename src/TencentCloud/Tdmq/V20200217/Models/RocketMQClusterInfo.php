@@ -128,6 +128,8 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setAutoCreateConsumeGroupEnabled(boolean $AutoCreateConsumeGroupEnabled) 设置<p>是否开启自动创建消费组</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method integer getPayMode() 获取<p>付费模式</p><p>枚举值：</p><ul><li>后付费： 0</li><li>预付费： 1</li></ul>
+ * @method void setPayMode(integer $PayMode) 设置<p>付费模式</p><p>枚举值：</p><ul><li>后付费： 0</li><li>预付费： 1</li></ul>
  */
 class RocketMQClusterInfo extends AbstractModel
 {
@@ -314,6 +316,11 @@ class RocketMQClusterInfo extends AbstractModel
     public $AutoCreateConsumeGroupEnabled;
 
     /**
+     * @var integer <p>付费模式</p><p>枚举值：</p><ul><li>后付费： 0</li><li>预付费： 1</li></ul>
+     */
+    public $PayMode;
+
+    /**
      * @param string $ClusterId <p>集群ID</p>
      * @param string $ClusterName <p>集群名称</p>
      * @param string $Region <p>地域信息</p>
@@ -368,6 +375,7 @@ class RocketMQClusterInfo extends AbstractModel
      * @param boolean $EnableDeletionProtection <p>是否开启删除保护</p>
      * @param boolean $AutoCreateConsumeGroupEnabled <p>是否开启自动创建消费组</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $PayMode <p>付费模式</p><p>枚举值：</p><ul><li>后付费： 0</li><li>预付费： 1</li></ul>
      */
     function __construct()
     {
@@ -417,7 +425,7 @@ class RocketMQClusterInfo extends AbstractModel
         if (array_key_exists("Vpcs",$param) and $param["Vpcs"] !== null) {
             $this->Vpcs = [];
             foreach ($param["Vpcs"] as $key => $value){
-                $obj = new VpcConfig();
+                $obj = new RocketMQVpcInfo();
                 $obj->deserialize($value);
                 array_push($this->Vpcs, $obj);
             }
@@ -513,6 +521,10 @@ class RocketMQClusterInfo extends AbstractModel
 
         if (array_key_exists("AutoCreateConsumeGroupEnabled",$param) and $param["AutoCreateConsumeGroupEnabled"] !== null) {
             $this->AutoCreateConsumeGroupEnabled = $param["AutoCreateConsumeGroupEnabled"];
+        }
+
+        if (array_key_exists("PayMode",$param) and $param["PayMode"] !== null) {
+            $this->PayMode = $param["PayMode"];
         }
     }
 }

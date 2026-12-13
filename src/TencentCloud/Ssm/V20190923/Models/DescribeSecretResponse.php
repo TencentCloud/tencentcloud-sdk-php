@@ -30,8 +30,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCreateUin(integer $CreateUin) 设置<p>创建者UIN。</p>
  * @method string getStatus() 获取<p>凭据状态：Enabled、Disabled、PendingDelete, Creating, Failed。</p>
  * @method void setStatus(string $Status) 设置<p>凭据状态：Enabled、Disabled、PendingDelete, Creating, Failed。</p>
- * @method integer getDeleteTime() 获取<p>删除日期，uinx 时间戳，非计划删除状态的凭据为0。</p>
- * @method void setDeleteTime(integer $DeleteTime) 设置<p>删除日期，uinx 时间戳，非计划删除状态的凭据为0。</p>
+ * @method integer getDeleteTime() 获取<p>删除日期，unix 时间戳，非计划删除状态的凭据为0。</p>
+ * @method void setDeleteTime(integer $DeleteTime) 设置<p>删除日期，unix 时间戳，非计划删除状态的凭据为0。</p>
  * @method integer getCreateTime() 获取<p>创建日期。</p>
  * @method void setCreateTime(integer $CreateTime) 设置<p>创建日期。</p>
  * @method integer getSecretType() 获取<p>0 --  用户自定义凭据类型；1 -- 数据库凭据类型；2 -- SSH密钥对凭据类型；3 -- 云API密钥（AKSK）凭据类型（使用此功能需要联系云助手单独开启白名单）；4 -- Redis类型凭据。</p>
@@ -99,7 +99,7 @@ class DescribeSecretResponse extends AbstractModel
     public $Status;
 
     /**
-     * @var integer <p>删除日期，uinx 时间戳，非计划删除状态的凭据为0。</p>
+     * @var integer <p>删除日期，unix 时间戳，非计划删除状态的凭据为0。</p>
      */
     public $DeleteTime;
 
@@ -204,7 +204,7 @@ class DescribeSecretResponse extends AbstractModel
      * @param string $KmsKeyId <p>用于加密的KMS CMK ID。</p>
      * @param integer $CreateUin <p>创建者UIN。</p>
      * @param string $Status <p>凭据状态：Enabled、Disabled、PendingDelete, Creating, Failed。</p>
-     * @param integer $DeleteTime <p>删除日期，uinx 时间戳，非计划删除状态的凭据为0。</p>
+     * @param integer $DeleteTime <p>删除日期，unix 时间戳，非计划删除状态的凭据为0。</p>
      * @param integer $CreateTime <p>创建日期。</p>
      * @param integer $SecretType <p>0 --  用户自定义凭据类型；1 -- 数据库凭据类型；2 -- SSH密钥对凭据类型；3 -- 云API密钥（AKSK）凭据类型（使用此功能需要联系云助手单独开启白名单）；4 -- Redis类型凭据。</p>
      * @param string $ProductName <p>云产品名称。</p>

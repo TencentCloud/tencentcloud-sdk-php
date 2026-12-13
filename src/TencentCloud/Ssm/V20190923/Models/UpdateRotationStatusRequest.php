@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getSecretName() 获取<p>云产品凭据名称。</p>
  * @method void setSecretName(string $SecretName) 设置<p>云产品凭据名称。</p>
- * @method boolean getEnableRotation() 获取<p>是否开启轮转。<br>true -- 开启轮转；<br>false -- 禁止轮转。</p>
- * @method void setEnableRotation(boolean $EnableRotation) 设置<p>是否开启轮转。<br>true -- 开启轮转；<br>false -- 禁止轮转。</p>
+ * @method boolean getEnableRotation() 获取<p>是否开启轮转。</p><p>枚举值：</p><ul><li>true： 开启轮转</li><li>false： 禁止轮转</li></ul>
+ * @method void setEnableRotation(boolean $EnableRotation) 设置<p>是否开启轮转。</p><p>枚举值：</p><ul><li>true： 开启轮转</li><li>false： 禁止轮转</li></ul>
  * @method integer getFrequency() 获取<p>轮转周期，以天为单位。开启轮转时需传入符合该凭据类型要求的周期。</p>
  * @method void setFrequency(integer $Frequency) 设置<p>轮转周期，以天为单位。开启轮转时需传入符合该凭据类型要求的周期。</p>
  * @method string getRotationBeginTime() 获取<p>用户设置的期望开始轮转时间。开启轮转时，不填则使用当前时间。</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p><p>入参限制：传入时须晚于当前时间。</p>
@@ -39,7 +39,7 @@ class UpdateRotationStatusRequest extends AbstractModel
     public $SecretName;
 
     /**
-     * @var boolean <p>是否开启轮转。<br>true -- 开启轮转；<br>false -- 禁止轮转。</p>
+     * @var boolean <p>是否开启轮转。</p><p>枚举值：</p><ul><li>true： 开启轮转</li><li>false： 禁止轮转</li></ul>
      */
     public $EnableRotation;
 
@@ -60,7 +60,7 @@ class UpdateRotationStatusRequest extends AbstractModel
 
     /**
      * @param string $SecretName <p>云产品凭据名称。</p>
-     * @param boolean $EnableRotation <p>是否开启轮转。<br>true -- 开启轮转；<br>false -- 禁止轮转。</p>
+     * @param boolean $EnableRotation <p>是否开启轮转。</p><p>枚举值：</p><ul><li>true： 开启轮转</li><li>false： 禁止轮转</li></ul>
      * @param integer $Frequency <p>轮转周期，以天为单位。开启轮转时需传入符合该凭据类型要求的周期。</p>
      * @param string $RotationBeginTime <p>用户设置的期望开始轮转时间。开启轮转时，不填则使用当前时间。</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p><p>入参限制：传入时须晚于当前时间。</p>
      * @param string $OwnerUin <p>凭据所属腾讯云主账号 UIN。</p><p>参数格式：十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，操作当前账号的凭据；操作其他账号的凭据时，需满足相应的账号关系、角色和权限要求。</p>

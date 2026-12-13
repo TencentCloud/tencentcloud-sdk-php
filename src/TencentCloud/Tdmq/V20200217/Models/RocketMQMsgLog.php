@@ -20,89 +20,101 @@ use TencentCloud\Common\AbstractModel;
 /**
  * rocketmq消息日志
  *
- * @method string getMsgId() 获取消息id
- * @method void setMsgId(string $MsgId) 设置消息id
- * @method string getMsgTag() 获取消息tag
+ * @method string getMsgId() 获取<p>消息id</p>
+ * @method void setMsgId(string $MsgId) 设置<p>消息id</p>
+ * @method string getMsgTag() 获取<p>消息tag</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setMsgTag(string $MsgTag) 设置消息tag
+ * @method void setMsgTag(string $MsgTag) 设置<p>消息tag</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getMsgKey() 获取消息key
+ * @method string getMsgKey() 获取<p>消息key</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setMsgKey(string $MsgKey) 设置消息key
+ * @method void setMsgKey(string $MsgKey) 设置<p>消息key</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getProducerAddr() 获取客户端地址
- * @method void setProducerAddr(string $ProducerAddr) 设置客户端地址
- * @method string getProduceTime() 获取消息发送时间
- * @method void setProduceTime(string $ProduceTime) 设置消息发送时间
- * @method string getPulsarMsgId() 获取pulsar消息id
- * @method void setPulsarMsgId(string $PulsarMsgId) 设置pulsar消息id
- * @method integer getDeadLetterResendTimes() 获取死信重发次数
+ * @method string getProducerAddr() 获取<p>客户端地址</p>
+ * @method void setProducerAddr(string $ProducerAddr) 设置<p>客户端地址</p>
+ * @method string getProduceTime() 获取<p>消息发送时间</p>
+ * @method void setProduceTime(string $ProduceTime) 设置<p>消息发送时间</p>
+ * @method string getPulsarMsgId() 获取<p>pulsar消息id</p>
+ * @method void setPulsarMsgId(string $PulsarMsgId) 设置<p>pulsar消息id</p>
+ * @method integer getDeadLetterResendTimes() 获取<p>死信重发次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setDeadLetterResendTimes(integer $DeadLetterResendTimes) 设置死信重发次数
+ * @method void setDeadLetterResendTimes(integer $DeadLetterResendTimes) 设置<p>死信重发次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getResendSuccessCount() 获取死信重发成功次数
+ * @method integer getResendSuccessCount() 获取<p>死信重发成功次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setResendSuccessCount(integer $ResendSuccessCount) 设置死信重发成功次数
+ * @method void setResendSuccessCount(integer $ResendSuccessCount) 设置<p>死信重发成功次数</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getEnterDeadLetterTime() 获取<p>消息进入死信队列的时间</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setEnterDeadLetterTime(string $EnterDeadLetterTime) 设置<p>消息进入死信队列的时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class RocketMQMsgLog extends AbstractModel
 {
     /**
-     * @var string 消息id
+     * @var string <p>消息id</p>
      */
     public $MsgId;
 
     /**
-     * @var string 消息tag
+     * @var string <p>消息tag</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $MsgTag;
 
     /**
-     * @var string 消息key
+     * @var string <p>消息key</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $MsgKey;
 
     /**
-     * @var string 客户端地址
+     * @var string <p>客户端地址</p>
      */
     public $ProducerAddr;
 
     /**
-     * @var string 消息发送时间
+     * @var string <p>消息发送时间</p>
      */
     public $ProduceTime;
 
     /**
-     * @var string pulsar消息id
+     * @var string <p>pulsar消息id</p>
      */
     public $PulsarMsgId;
 
     /**
-     * @var integer 死信重发次数
+     * @var integer <p>死信重发次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $DeadLetterResendTimes;
 
     /**
-     * @var integer 死信重发成功次数
+     * @var integer <p>死信重发成功次数</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ResendSuccessCount;
 
     /**
-     * @param string $MsgId 消息id
-     * @param string $MsgTag 消息tag
+     * @var string <p>消息进入死信队列的时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $MsgKey 消息key
+     */
+    public $EnterDeadLetterTime;
+
+    /**
+     * @param string $MsgId <p>消息id</p>
+     * @param string $MsgTag <p>消息tag</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $ProducerAddr 客户端地址
-     * @param string $ProduceTime 消息发送时间
-     * @param string $PulsarMsgId pulsar消息id
-     * @param integer $DeadLetterResendTimes 死信重发次数
+     * @param string $MsgKey <p>消息key</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $ResendSuccessCount 死信重发成功次数
+     * @param string $ProducerAddr <p>客户端地址</p>
+     * @param string $ProduceTime <p>消息发送时间</p>
+     * @param string $PulsarMsgId <p>pulsar消息id</p>
+     * @param integer $DeadLetterResendTimes <p>死信重发次数</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $ResendSuccessCount <p>死信重发成功次数</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $EnterDeadLetterTime <p>消息进入死信队列的时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -148,6 +160,10 @@ class RocketMQMsgLog extends AbstractModel
 
         if (array_key_exists("ResendSuccessCount",$param) and $param["ResendSuccessCount"] !== null) {
             $this->ResendSuccessCount = $param["ResendSuccessCount"];
+        }
+
+        if (array_key_exists("EnterDeadLetterTime",$param) and $param["EnterDeadLetterTime"] !== null) {
+            $this->EnterDeadLetterTime = $param["EnterDeadLetterTime"];
         }
     }
 }

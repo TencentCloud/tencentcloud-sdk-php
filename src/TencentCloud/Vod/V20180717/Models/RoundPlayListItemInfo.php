@@ -20,54 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 轮播播放节目信息
  *
- * @method string getFileId() 获取媒体文件标识。
- * @method void setFileId(string $FileId) 设置媒体文件标识。
- * @method string getAudioVideoType() 获取播放的音视频类型，可选值：
-<li>Transcode：转码输出；转码输出会有多个模版，必须指定 Definition 字段</li>
-<li>Original：原始音视频。</li>
-Type 对应的格式必须为 HLS 格式。
- * @method void setAudioVideoType(string $AudioVideoType) 设置播放的音视频类型，可选值：
-<li>Transcode：转码输出；转码输出会有多个模版，必须指定 Definition 字段</li>
-<li>Original：原始音视频。</li>
-Type 对应的格式必须为 HLS 格式。
- * @method string getItemId() 获取播放节目的 ID，由系统分配。
- * @method void setItemId(string $ItemId) 设置播放节目的 ID，由系统分配。
- * @method integer getDefinition() 获取指定播放的转码模板，当 AudioVideoType 为 Transcode 时必须指定。
- * @method void setDefinition(integer $Definition) 设置指定播放的转码模板，当 AudioVideoType 为 Transcode 时必须指定。
+ * @method string getFileId() 获取<p>媒体文件标识。</p>
+ * @method void setFileId(string $FileId) 设置<p>媒体文件标识。</p>
+ * @method string getAudioVideoType() 获取<p>播放的音视频类型，Type 对应的格式必须为 HLS 格式。</p><p>枚举值：</p><ul><li>Transcode： 转码输出；转码输出会有多个模版，必须指定 Definition。 字段</li><li>Original： 原始音视频。</li><li>JustInTimeTranscode： 即时转码。</li></ul>
+ * @method void setAudioVideoType(string $AudioVideoType) 设置<p>播放的音视频类型，Type 对应的格式必须为 HLS 格式。</p><p>枚举值：</p><ul><li>Transcode： 转码输出；转码输出会有多个模版，必须指定 Definition。 字段</li><li>Original： 原始音视频。</li><li>JustInTimeTranscode： 即时转码。</li></ul>
+ * @method string getItemId() 获取<p>播放节目的 ID，由系统分配。</p>
+ * @method void setItemId(string $ItemId) 设置<p>播放节目的 ID，由系统分配。</p>
+ * @method integer getDefinition() 获取<p>指定播放的转码模板，当 AudioVideoType 为 Transcode 时必须指定。</p>
+ * @method void setDefinition(integer $Definition) 设置<p>指定播放的转码模板，当 AudioVideoType 为 Transcode 时必须指定。</p>
  */
 class RoundPlayListItemInfo extends AbstractModel
 {
     /**
-     * @var string 媒体文件标识。
+     * @var string <p>媒体文件标识。</p>
      */
     public $FileId;
 
     /**
-     * @var string 播放的音视频类型，可选值：
-<li>Transcode：转码输出；转码输出会有多个模版，必须指定 Definition 字段</li>
-<li>Original：原始音视频。</li>
-Type 对应的格式必须为 HLS 格式。
+     * @var string <p>播放的音视频类型，Type 对应的格式必须为 HLS 格式。</p><p>枚举值：</p><ul><li>Transcode： 转码输出；转码输出会有多个模版，必须指定 Definition。 字段</li><li>Original： 原始音视频。</li><li>JustInTimeTranscode： 即时转码。</li></ul>
      */
     public $AudioVideoType;
 
     /**
-     * @var string 播放节目的 ID，由系统分配。
+     * @var string <p>播放节目的 ID，由系统分配。</p>
      */
     public $ItemId;
 
     /**
-     * @var integer 指定播放的转码模板，当 AudioVideoType 为 Transcode 时必须指定。
+     * @var integer <p>指定播放的转码模板，当 AudioVideoType 为 Transcode 时必须指定。</p>
      */
     public $Definition;
 
     /**
-     * @param string $FileId 媒体文件标识。
-     * @param string $AudioVideoType 播放的音视频类型，可选值：
-<li>Transcode：转码输出；转码输出会有多个模版，必须指定 Definition 字段</li>
-<li>Original：原始音视频。</li>
-Type 对应的格式必须为 HLS 格式。
-     * @param string $ItemId 播放节目的 ID，由系统分配。
-     * @param integer $Definition 指定播放的转码模板，当 AudioVideoType 为 Transcode 时必须指定。
+     * @param string $FileId <p>媒体文件标识。</p>
+     * @param string $AudioVideoType <p>播放的音视频类型，Type 对应的格式必须为 HLS 格式。</p><p>枚举值：</p><ul><li>Transcode： 转码输出；转码输出会有多个模版，必须指定 Definition。 字段</li><li>Original： 原始音视频。</li><li>JustInTimeTranscode： 即时转码。</li></ul>
+     * @param string $ItemId <p>播放节目的 ID，由系统分配。</p>
+     * @param integer $Definition <p>指定播放的转码模板，当 AudioVideoType 为 Transcode 时必须指定。</p>
      */
     function __construct()
     {

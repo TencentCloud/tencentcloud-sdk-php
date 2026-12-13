@@ -62,16 +62,12 @@ use TencentCloud\Ocr\V20181119\Models as Models;
 默认接口请求频率限制：5次/秒。
  * @method Models\DescribeExtractDocAgentJobResponse DescribeExtractDocAgentJob(Models\DescribeExtractDocAgentJobRequest $req) 模型参数更大，速度更慢。推荐场景：可以接受异步（超过30s返回），样本输入输出token大于2000，长文本类文档建议用异步模型。需要 SubmitExtractDocAgentJob（提交任务）、DescribeExtractDocAgentJob（查询任务）两个接口配套使用，计费发生在提交任务后。【备注：1.固定价格不限抽取字段数，2.自适应价格抽取字段大于10记两次费用，小于等于10记一次费用】。
  * @method Models\DescribeMarkEssayAgentJobResponse DescribeMarkEssayAgentJob(Models\DescribeMarkEssayAgentJobRequest $req) 用于智能教育SuperAgent查询任务。基于业界领先的千亿参数多模态大模型，本智能教育SuperAgent提供全场景端到端的精准服务。系统内置涵盖**中文/英文作文批改**、**教辅试卷题库拆录**等核心Agent，并支持快速定制专属教育场景Agent，全面赋能教学与测评环节。
-
-默认接口请求并发限制：2次/分钟。
  * @method Models\DescribeMultimodalDocParseJobResponse DescribeMultimodalDocParseJob(Models\DescribeMultimodalDocParseJobRequest $req) 用于查询异步多模态文档解析任务的执行状态与结果，任务执行成功时返回解析结果包的下载地址，任务执行失败时返回对应错误信息。需要 SubmitMultimodalDocParseJob（创建任务）、DescribeMultimodalDocParseJob（查询任务）两个接口配套使用。
 
 创建任务接口文档地址[：https://cloud.tencent.com/document/product/866/139312](https://cloud.tencent.com/document/product/866/139312)
 
 默认接口请求频率限制：5 页并发（注：可同时解析5页，且同步和异步接口共享并发资源，支持增购并发）。
  * @method Models\DescribeQuestionMarkAgentJobResponse DescribeQuestionMarkAgentJob(Models\DescribeQuestionMarkAgentJobRequest $req) 用于试题批改Agent查询任务。主要面向K12的试题批改产品，支持整卷/单题端到端（试卷切题+题目批改+手写坐标回显）处理，主要聚焦的场景包括试题批改（含手写答案）、试题解析（不含手写答案），其中低年级算式批改效果比线上[数学作业批改](https://cloud.tencent.com/document/product/1004)效果更好。精准输出题目、正误判定、答案对比、错误及知识点等结构化评估结果。
-
-默认接口请求并发限制：10张/分钟。
  * @method Models\DescribeQuestionSplitJobResponse DescribeQuestionSplitJob(Models\DescribeQuestionSplitJobRequest $req) 异步试卷切题识别可将整页练习册、试卷或教辅中的题目进行自动切题，并识别出其中的文字内容和坐标位置，是试卷切题的接口补充。主要解决试卷录题这类多页场景、单题跨页场景。需要 SubmitQuestionSplitOCRJob（提交任务）、DescribeQuestionSplitOCRJob（查询任务）两个接口配套使用，计费发生在提交任务后。
  * @method Models\DriverLicenseOCRResponse DriverLicenseOCR(Models\DriverLicenseOCRRequest $req) 本接口支持驾驶证主页和副页所有字段的自动定位与识别，重点字段的识别准确度达到99%以上。
 
@@ -680,7 +676,7 @@ use TencentCloud\Ocr\V20181119\Models as Models;
  * @method Models\SubmitExtractDocAgentJobResponse SubmitExtractDocAgentJob(Models\SubmitExtractDocAgentJobRequest $req) 模型参数更大，速度更慢。推荐场景：可以接受异步（超过30s返回），样本输入输出token大于2000，长文本类文档建议用异步模型。需要 SubmitExtractDocAgentJob（提交任务）、DescribeExtractDocAgentJob（查询任务）两个接口配套使用，计费发生在提交任务后。【备注：1.固定价格不限抽取字段数，2.自适应价格抽取字段大于10记两次费用，小于等于10记一次费用】
  * @method Models\SubmitMarkEssayAgentJobResponse SubmitMarkEssayAgentJob(Models\SubmitMarkEssayAgentJobRequest $req) 用于智能教育SuperAgent提交任务。基于业界领先的千亿参数多模态大模型，本智能教育SuperAgent提供全场景端到端的精准服务。系统内置涵盖**中文/英文作文批改**、**教辅试卷题库拆录**等核心Agent，并支持快速定制专属教育场景Agent，全面赋能教学与测评环节。
 
-默认接口请求并发限制：2次/分钟。
+默认接口请求并发限制：20次/分钟。
  * @method Models\SubmitMultimodalDocParseJobResponse SubmitMultimodalDocParseJob(Models\SubmitMultimodalDocParseJobRequest $req) 本接口为异步多模态文档解析的任务提交接口，支持解析多种类型的文档文件（PDF、Word、PPT、Excel、Markdown、TXT、图片、WPS），服务端异步执行解析任务，提交后返回任务唯一 ID，可通过「异步多模态文档解析（查询任务）」接口获取最终解析结果。需要 SubmitMultimodalDocParseJob（创建任务）、DescribeMultimodalDocParseJob（查询任务）两个接口配套使用。
 
 查询任务接口文档地址[：https://cloud.tencent.com/document/product/866/139313](https://cloud.tencent.com/document/product/866/139313)
@@ -688,7 +684,7 @@ use TencentCloud\Ocr\V20181119\Models as Models;
 默认接口请求频率限制：5 页并发（注：可同时解析5页，且同步和异步接口共享并发资源，支持增购并发）。
  * @method Models\SubmitQuestionMarkAgentJobResponse SubmitQuestionMarkAgentJob(Models\SubmitQuestionMarkAgentJobRequest $req) 用于试题批改Agent提交任务。主要面向K12的试题批改产品，支持整卷/单题端到端（试卷切题+题目批改+手写坐标回显）处理，主要聚焦的场景包括试题批改（含手写答案）、试题解析（不含手写答案），其中低年级算式批改效果比线上[数学作业批改](https://cloud.tencent.com/document/product/1004)效果更好。精准输出题目、正误判定、答案对比、错误及知识点等结构化评估结果。
 
-默认接口请求并发限制：10张/分钟。
+默认接口请求并发限制：30张/分钟。
  * @method Models\SubmitQuestionSplitJobResponse SubmitQuestionSplitJob(Models\SubmitQuestionSplitJobRequest $req) 异步试卷切题识别可将整页练习册、试卷或教辅中的题目进行自动切题，并识别出其中的文字内容和坐标位置，是试卷切题的接口补充。主要解决试卷录题这类多页场景、单题跨页场景。需要 SubmitQuestionSplitOCRJob（提交任务）、DescribeQuestionSplitOCRJob（查询任务）两个接口配套使用，计费发生在提交任务后。
 
 默认接口请求频率限制：5次/秒。

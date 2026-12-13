@@ -54,6 +54,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setEnvCharged(string $EnvCharged) 设置<p>是否付费期环境，可取值：yes/no。</p>
  * @method string getEnvActivated() 获取<p>是否已激活，可取值：yes/no。</p>
  * @method void setEnvActivated(string $EnvActivated) 设置<p>是否已激活，可取值：yes/no。</p>
+ * @method QpsConfig getEnvQps() 获取<p>环境QPS配置信息</p>
+ * @method void setEnvQps(QpsConfig $EnvQps) 设置<p>环境QPS配置信息</p>
  */
 class EnvBillingInfoItem extends AbstractModel
 {
@@ -143,6 +145,11 @@ class EnvBillingInfoItem extends AbstractModel
     public $EnvActivated;
 
     /**
+     * @var QpsConfig <p>环境QPS配置信息</p>
+     */
+    public $EnvQps;
+
+    /**
      * @param string $EnvId <p>环境ID</p>
      * @param string $PackageId <p>tcb产品套餐ID，参考DescribePackages接口的返回值。</p>
      * @param boolean $IsAutoRenew <p>自动续费标记</p>
@@ -160,6 +167,7 @@ class EnvBillingInfoItem extends AbstractModel
      * @param string $ExtPackageType <p>环境套餐类型</p>
      * @param string $EnvCharged <p>是否付费期环境，可取值：yes/no。</p>
      * @param string $EnvActivated <p>是否已激活，可取值：yes/no。</p>
+     * @param QpsConfig $EnvQps <p>环境QPS配置信息</p>
      */
     function __construct()
     {
@@ -241,6 +249,11 @@ class EnvBillingInfoItem extends AbstractModel
 
         if (array_key_exists("EnvActivated",$param) and $param["EnvActivated"] !== null) {
             $this->EnvActivated = $param["EnvActivated"];
+        }
+
+        if (array_key_exists("EnvQps",$param) and $param["EnvQps"] !== null) {
+            $this->EnvQps = new QpsConfig();
+            $this->EnvQps->deserialize($param["EnvQps"]);
         }
     }
 }

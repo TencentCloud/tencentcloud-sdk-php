@@ -20,50 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * API密钥简略信息
  *
- * @method string getName() 获取API密钥名称
- * @method void setName(string $Name) 设置API密钥名称
- * @method string getKeyId() 获取API密钥ID
- * @method void setKeyId(string $KeyId) 设置API密钥ID
- * @method string getStatus() 获取密钥状态。可以为API_KEY_STATUS_ACTIVE，或API_KEY_STATUS_INACTIVE
- * @method void setStatus(string $Status) 设置密钥状态。可以为API_KEY_STATUS_ACTIVE，或API_KEY_STATUS_INACTIVE
- * @method string getMaskedKey() 获取隐藏部分字符的API密钥，方便用户辨认
- * @method void setMaskedKey(string $MaskedKey) 设置隐藏部分字符的API密钥，方便用户辨认
- * @method string getCreatedAt() 获取API密钥创建时间
- * @method void setCreatedAt(string $CreatedAt) 设置API密钥创建时间
+ * @method string getName() 获取<p>API密钥名称</p>
+ * @method void setName(string $Name) 设置<p>API密钥名称</p>
+ * @method string getKeyId() 获取<p>API密钥ID</p>
+ * @method void setKeyId(string $KeyId) 设置<p>API密钥ID</p>
+ * @method string getStatus() 获取<p>密钥状态。可以为API_KEY_STATUS_ACTIVE，或API_KEY_STATUS_INACTIVE</p>
+ * @method void setStatus(string $Status) 设置<p>密钥状态。可以为API_KEY_STATUS_ACTIVE，或API_KEY_STATUS_INACTIVE</p>
+ * @method string getMaskedKey() 获取<p>隐藏部分字符的API密钥，方便用户辨认</p>
+ * @method void setMaskedKey(string $MaskedKey) 设置<p>隐藏部分字符的API密钥，方便用户辨认</p>
+ * @method string getCreatedAt() 获取<p>API密钥创建时间</p>
+ * @method void setCreatedAt(string $CreatedAt) 设置<p>API密钥创建时间</p>
+ * @method string getLastUsedAt() 获取<p>API密钥最后使用时间</p><p>参数格式：遵循RFC3339规范的UTC时间格式，例如2025-09-12T09:05:00Z</p><p>密钥从未使用过时不返回该字段；使用时间异步聚合更新，存在分钟级延迟。</p>
+ * @method void setLastUsedAt(string $LastUsedAt) 设置<p>API密钥最后使用时间</p><p>参数格式：遵循RFC3339规范的UTC时间格式，例如2025-09-12T09:05:00Z</p><p>密钥从未使用过时不返回该字段；使用时间异步聚合更新，存在分钟级延迟。</p>
  */
 class APIKeyInfo extends AbstractModel
 {
     /**
-     * @var string API密钥名称
+     * @var string <p>API密钥名称</p>
      */
     public $Name;
 
     /**
-     * @var string API密钥ID
+     * @var string <p>API密钥ID</p>
      */
     public $KeyId;
 
     /**
-     * @var string 密钥状态。可以为API_KEY_STATUS_ACTIVE，或API_KEY_STATUS_INACTIVE
+     * @var string <p>密钥状态。可以为API_KEY_STATUS_ACTIVE，或API_KEY_STATUS_INACTIVE</p>
      */
     public $Status;
 
     /**
-     * @var string 隐藏部分字符的API密钥，方便用户辨认
+     * @var string <p>隐藏部分字符的API密钥，方便用户辨认</p>
      */
     public $MaskedKey;
 
     /**
-     * @var string API密钥创建时间
+     * @var string <p>API密钥创建时间</p>
      */
     public $CreatedAt;
 
     /**
-     * @param string $Name API密钥名称
-     * @param string $KeyId API密钥ID
-     * @param string $Status 密钥状态。可以为API_KEY_STATUS_ACTIVE，或API_KEY_STATUS_INACTIVE
-     * @param string $MaskedKey 隐藏部分字符的API密钥，方便用户辨认
-     * @param string $CreatedAt API密钥创建时间
+     * @var string <p>API密钥最后使用时间</p><p>参数格式：遵循RFC3339规范的UTC时间格式，例如2025-09-12T09:05:00Z</p><p>密钥从未使用过时不返回该字段；使用时间异步聚合更新，存在分钟级延迟。</p>
+     */
+    public $LastUsedAt;
+
+    /**
+     * @param string $Name <p>API密钥名称</p>
+     * @param string $KeyId <p>API密钥ID</p>
+     * @param string $Status <p>密钥状态。可以为API_KEY_STATUS_ACTIVE，或API_KEY_STATUS_INACTIVE</p>
+     * @param string $MaskedKey <p>隐藏部分字符的API密钥，方便用户辨认</p>
+     * @param string $CreatedAt <p>API密钥创建时间</p>
+     * @param string $LastUsedAt <p>API密钥最后使用时间</p><p>参数格式：遵循RFC3339规范的UTC时间格式，例如2025-09-12T09:05:00Z</p><p>密钥从未使用过时不返回该字段；使用时间异步聚合更新，存在分钟级延迟。</p>
      */
     function __construct()
     {
@@ -96,6 +104,10 @@ class APIKeyInfo extends AbstractModel
 
         if (array_key_exists("CreatedAt",$param) and $param["CreatedAt"] !== null) {
             $this->CreatedAt = $param["CreatedAt"];
+        }
+
+        if (array_key_exists("LastUsedAt",$param) and $param["LastUsedAt"] !== null) {
+            $this->LastUsedAt = $param["LastUsedAt"];
         }
     }
 }

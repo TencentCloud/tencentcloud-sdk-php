@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * UpdateCaptchaAppIdInfo返回参数结构体
  *
- * @method integer getCaptchaCode() 获取返回码 0 成功，其它失败
- * @method void setCaptchaCode(integer $CaptchaCode) 设置返回码 0 成功，其它失败
- * @method string getCaptchaMsg() 获取返回操作信息
- * @method void setCaptchaMsg(string $CaptchaMsg) 设置返回操作信息
+ * @method integer getCaptchaCode() 获取<p>返回码 0 成功，其它失败</p>
+ * @method void setCaptchaCode(integer $CaptchaCode) 设置<p>返回码 0 成功，其它失败</p>
+ * @method string getCaptchaMsg() 获取<p>返回操作信息</p>
+ * @method void setCaptchaMsg(string $CaptchaMsg) 设置<p>返回操作信息</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class UpdateCaptchaAppIdInfoResponse extends AbstractModel
 {
     /**
-     * @var integer 返回码 0 成功，其它失败
+     * @var integer <p>返回码 0 成功，其它失败</p>
      */
     public $CaptchaCode;
 
     /**
-     * @var string 返回操作信息
+     * @var string <p>返回操作信息</p>
      */
     public $CaptchaMsg;
 
@@ -45,8 +45,8 @@ class UpdateCaptchaAppIdInfoResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $CaptchaCode 返回码 0 成功，其它失败
-     * @param string $CaptchaMsg 返回操作信息
+     * @param integer $CaptchaCode <p>返回码 0 成功，其它失败</p>
+     * @param string $CaptchaMsg <p>返回操作信息</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

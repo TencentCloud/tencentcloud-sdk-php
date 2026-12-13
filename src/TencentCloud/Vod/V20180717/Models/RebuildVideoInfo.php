@@ -18,7 +18,7 @@ namespace TencentCloud\Vod\V20180717\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 音画质重生视频控制控制信息。
+ * 音画质重生视频控制信息。
  *
  * @method RepairInfo getRepairInfo() 获取画质修复控制参数。
 注意：此字段可能返回 null，表示取不到有效值。

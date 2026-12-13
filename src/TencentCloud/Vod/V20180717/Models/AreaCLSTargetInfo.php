@@ -36,10 +36,10 @@ use TencentCloud\Common\AbstractModel;
 <li>ap-nanjing：南京；</li>
 <li>ap-shanghai：上海；</li>
 <li>ap-singapore：新加坡。</li>
- * @method string getTopicId() 获取投递的目标主题 ID。
- * @method void setTopicId(string $TopicId) 设置投递的目标主题 ID。
- * @method string getLogsetId() 获取投递的目标集 ID。
- * @method void setLogsetId(string $LogsetId) 设置投递的目标集 ID。
+ * @method string getTopicId() 获取<p>投递的目标日志主题 ID，可在 CLS 控制台的主题列表查看，或通过 CLS 查询日志主题接口（DescribeTopics）获取。</p>
+ * @method void setTopicId(string $TopicId) 设置<p>投递的目标日志主题 ID，可在 CLS 控制台的主题列表查看，或通过 CLS 查询日志主题接口（DescribeTopics）获取。</p>
+ * @method string getLogsetId() 获取<p>投递的目标日志集 ID，可在 CLS 控制台的日志集列表查看，或通过 CLS 查询日志集接口（DescribeLogsets）获取。</p>
+ * @method void setLogsetId(string $LogsetId) 设置<p>投递的目标日志集 ID，可在 CLS 控制台的日志集列表查看，或通过 CLS 查询日志集接口（DescribeLogsets）获取。</p>
  * @method string getSwitch() 获取日志投递状态。
  ON：启用；
  OFF：停用。
@@ -62,12 +62,12 @@ class AreaCLSTargetInfo extends AbstractModel
     public $CLSRegion;
 
     /**
-     * @var string 投递的目标主题 ID。
+     * @var string <p>投递的目标日志主题 ID，可在 CLS 控制台的主题列表查看，或通过 CLS 查询日志主题接口（DescribeTopics）获取。</p>
      */
     public $TopicId;
 
     /**
-     * @var string 投递的目标集 ID。
+     * @var string <p>投递的目标日志集 ID，可在 CLS 控制台的日志集列表查看，或通过 CLS 查询日志集接口（DescribeLogsets）获取。</p>
      */
     public $LogsetId;
 
@@ -87,8 +87,8 @@ class AreaCLSTargetInfo extends AbstractModel
 <li>ap-nanjing：南京；</li>
 <li>ap-shanghai：上海；</li>
 <li>ap-singapore：新加坡。</li>
-     * @param string $TopicId 投递的目标主题 ID。
-     * @param string $LogsetId 投递的目标集 ID。
+     * @param string $TopicId <p>投递的目标日志主题 ID，可在 CLS 控制台的主题列表查看，或通过 CLS 查询日志主题接口（DescribeTopics）获取。</p>
+     * @param string $LogsetId <p>投递的目标日志集 ID，可在 CLS 控制台的日志集列表查看，或通过 CLS 查询日志集接口（DescribeLogsets）获取。</p>
      * @param string $Switch 日志投递状态。
  ON：启用；
  OFF：停用。

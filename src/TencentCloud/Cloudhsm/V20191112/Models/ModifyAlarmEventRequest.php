@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyAlarmEvent请求参数结构体
  *
- * @method string getEvent() 获取告警事件，支持CPU、MEM、TCP
- * @method void setEvent(string $Event) 设置告警事件，支持CPU、MEM、TCP
- * @method integer getLimit() 获取告警阈值
- * @method void setLimit(integer $Limit) 设置告警阈值
- * @method integer getStatus() 获取告警状态，0表示停用，1表示启动
- * @method void setStatus(integer $Status) 设置告警状态，0表示停用，1表示启动
- * @method string getBeginTime() 获取告警开始时间，只有在这个时间后才会发送告警，当跟EndTime同时为空时表示全天告警
- * @method void setBeginTime(string $BeginTime) 设置告警开始时间，只有在这个时间后才会发送告警，当跟EndTime同时为空时表示全天告警
- * @method string getEndTime() 获取告警结束时间，只有在这个时间前才会发送告警，当跟BeginTime同时为空时表示全天告警
- * @method void setEndTime(string $EndTime) 设置告警结束时间，只有在这个时间前才会发送告警，当跟BeginTime同时为空时表示全天告警
+ * @method string getEvent() 获取<p>告警事件，支持CPU、MEM、TCP，ClusterSync</p>
+ * @method void setEvent(string $Event) 设置<p>告警事件，支持CPU、MEM、TCP，ClusterSync</p>
+ * @method integer getLimit() 获取<p>告警阈值</p>
+ * @method void setLimit(integer $Limit) 设置<p>告警阈值</p>
+ * @method integer getStatus() 获取<p>告警状态，0表示停用，1表示启动</p>
+ * @method void setStatus(integer $Status) 设置<p>告警状态，0表示停用，1表示启动</p>
+ * @method string getBeginTime() 获取<p>告警开始时间，只有在这个时间后才会发送告警，当跟EndTime同时为空时表示全天告警</p>
+ * @method void setBeginTime(string $BeginTime) 设置<p>告警开始时间，只有在这个时间后才会发送告警，当跟EndTime同时为空时表示全天告警</p>
+ * @method string getEndTime() 获取<p>告警结束时间，只有在这个时间前才会发送告警，当跟BeginTime同时为空时表示全天告警</p>
+ * @method void setEndTime(string $EndTime) 设置<p>告警结束时间，只有在这个时间前才会发送告警，当跟BeginTime同时为空时表示全天告警</p>
  */
 class ModifyAlarmEventRequest extends AbstractModel
 {
     /**
-     * @var string 告警事件，支持CPU、MEM、TCP
+     * @var string <p>告警事件，支持CPU、MEM、TCP，ClusterSync</p>
      */
     public $Event;
 
     /**
-     * @var integer 告警阈值
+     * @var integer <p>告警阈值</p>
      */
     public $Limit;
 
     /**
-     * @var integer 告警状态，0表示停用，1表示启动
+     * @var integer <p>告警状态，0表示停用，1表示启动</p>
      */
     public $Status;
 
     /**
-     * @var string 告警开始时间，只有在这个时间后才会发送告警，当跟EndTime同时为空时表示全天告警
+     * @var string <p>告警开始时间，只有在这个时间后才会发送告警，当跟EndTime同时为空时表示全天告警</p>
      */
     public $BeginTime;
 
     /**
-     * @var string 告警结束时间，只有在这个时间前才会发送告警，当跟BeginTime同时为空时表示全天告警
+     * @var string <p>告警结束时间，只有在这个时间前才会发送告警，当跟BeginTime同时为空时表示全天告警</p>
      */
     public $EndTime;
 
     /**
-     * @param string $Event 告警事件，支持CPU、MEM、TCP
-     * @param integer $Limit 告警阈值
-     * @param integer $Status 告警状态，0表示停用，1表示启动
-     * @param string $BeginTime 告警开始时间，只有在这个时间后才会发送告警，当跟EndTime同时为空时表示全天告警
-     * @param string $EndTime 告警结束时间，只有在这个时间前才会发送告警，当跟BeginTime同时为空时表示全天告警
+     * @param string $Event <p>告警事件，支持CPU、MEM、TCP，ClusterSync</p>
+     * @param integer $Limit <p>告警阈值</p>
+     * @param integer $Status <p>告警状态，0表示停用，1表示启动</p>
+     * @param string $BeginTime <p>告警开始时间，只有在这个时间后才会发送告警，当跟EndTime同时为空时表示全天告警</p>
+     * @param string $EndTime <p>告警结束时间，只有在这个时间前才会发送告警，当跟BeginTime同时为空时表示全天告警</p>
      */
     function __construct()
     {

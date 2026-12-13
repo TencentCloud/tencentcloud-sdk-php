@@ -20,10 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeVodDomains请求参数结构体
  *
- * @method array getDomains() 获取域名列表。当该字段不填时，则默认列出所有域名信息。本字段限制如下：
-<li>域名个数度最大为 20。</li>
- * @method void setDomains(array $Domains) 设置域名列表。当该字段不填时，则默认列出所有域名信息。本字段限制如下：
-<li>域名个数度最大为 20。</li>
+ * @method array getDomains() 获取<p>域名列表。当该字段不填时，则默认列出所有域名信息。本字段限制如下：</p><li>域名个数最大为 20。</li>
+ * @method void setDomains(array $Domains) 设置<p>域名列表。当该字段不填时，则默认列出所有域名信息。本字段限制如下：</p><li>域名个数最大为 20。</li>
  * @method integer getLimit() 获取分页拉取的最大返回结果数。默认值：20。
  * @method void setLimit(integer $Limit) 设置分页拉取的最大返回结果数。默认值：20。
  * @method integer getOffset() 获取分页拉取的起始偏移量。默认值：0。
@@ -34,8 +32,7 @@ use TencentCloud\Common\AbstractModel;
 class DescribeVodDomainsRequest extends AbstractModel
 {
     /**
-     * @var array 域名列表。当该字段不填时，则默认列出所有域名信息。本字段限制如下：
-<li>域名个数度最大为 20。</li>
+     * @var array <p>域名列表。当该字段不填时，则默认列出所有域名信息。本字段限制如下：</p><li>域名个数最大为 20。</li>
      */
     public $Domains;
 
@@ -55,8 +52,7 @@ class DescribeVodDomainsRequest extends AbstractModel
     public $SubAppId;
 
     /**
-     * @param array $Domains 域名列表。当该字段不填时，则默认列出所有域名信息。本字段限制如下：
-<li>域名个数度最大为 20。</li>
+     * @param array $Domains <p>域名列表。当该字段不填时，则默认列出所有域名信息。本字段限制如下：</p><li>域名个数最大为 20。</li>
      * @param integer $Limit 分页拉取的最大返回结果数。默认值：20。
      * @param integer $Offset 分页拉取的起始偏移量。默认值：0。
      * @param integer $SubAppId <b>点播[应用](/document/product/266/14574) ID。从2023年12月25日起开通点播的客户，如访问点播应用中的资源（无论是默认应用还是新创建的应用），必须将该字段填写为应用 ID。</b>

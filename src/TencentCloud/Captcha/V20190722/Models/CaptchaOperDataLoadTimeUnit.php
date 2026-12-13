@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 操作数据查询方法DescribeCaptchaOperData 的返回结果，安全验证码加载耗时type = 1
  *
- * @method string getDateKey() 获取时间
- * @method void setDateKey(string $DateKey) 设置时间
- * @method float getMarketLoadTime() 获取Market加载时间
- * @method void setMarketLoadTime(float $MarketLoadTime) 设置Market加载时间
- * @method float getAppIdLoadTime() 获取AppId加载时间
- * @method void setAppIdLoadTime(float $AppIdLoadTime) 设置AppId加载时间
+ * @method string getDateKey() 获取<p>时间</p>
+ * @method void setDateKey(string $DateKey) 设置<p>时间</p>
+ * @method float getMarketLoadTime() 获取<p>Market加载时间</p><p>单位：毫秒</p>
+ * @method void setMarketLoadTime(float $MarketLoadTime) 设置<p>Market加载时间</p><p>单位：毫秒</p>
+ * @method float getAppIdLoadTime() 获取<p>AppId加载时间</p><p>单位：毫秒</p>
+ * @method void setAppIdLoadTime(float $AppIdLoadTime) 设置<p>AppId加载时间</p><p>单位：毫秒</p>
  */
 class CaptchaOperDataLoadTimeUnit extends AbstractModel
 {
     /**
-     * @var string 时间
+     * @var string <p>时间</p>
      */
     public $DateKey;
 
     /**
-     * @var float Market加载时间
+     * @var float <p>Market加载时间</p><p>单位：毫秒</p>
      */
     public $MarketLoadTime;
 
     /**
-     * @var float AppId加载时间
+     * @var float <p>AppId加载时间</p><p>单位：毫秒</p>
      */
     public $AppIdLoadTime;
 
     /**
-     * @param string $DateKey 时间
-     * @param float $MarketLoadTime Market加载时间
-     * @param float $AppIdLoadTime AppId加载时间
+     * @param string $DateKey <p>时间</p>
+     * @param float $MarketLoadTime <p>Market加载时间</p><p>单位：毫秒</p>
+     * @param float $AppIdLoadTime <p>AppId加载时间</p><p>单位：毫秒</p>
      */
     function __construct()
     {

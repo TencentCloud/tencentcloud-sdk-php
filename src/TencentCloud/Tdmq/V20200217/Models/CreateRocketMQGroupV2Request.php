@@ -20,82 +20,82 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateRocketMQGroupV2请求参数结构体
  *
- * @method string getGroupId() 获取消费组名称
- * @method void setGroupId(string $GroupId) 设置消费组名称
- * @method string getNamespace() 获取消费组所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default
- * @method void setNamespace(string $Namespace) 设置消费组所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default
- * @method boolean getReadEnable() 获取是否开启消费
- * @method void setReadEnable(boolean $ReadEnable) 设置是否开启消费
- * @method boolean getBroadcastEnable() 获取是否开启广播消费
- * @method void setBroadcastEnable(boolean $BroadcastEnable) 设置是否开启广播消费
- * @method string getClusterId() 获取集群ID
- * @method void setClusterId(string $ClusterId) 设置集群ID
- * @method string getRemark() 获取备注
- * @method void setRemark(string $Remark) 设置备注
- * @method string getGroupType() 获取Group类型（TCP/HTTP）
- * @method void setGroupType(string $GroupType) 设置Group类型（TCP/HTTP）
- * @method integer getRetryMaxTimes() 获取Group最大重试次数
- * @method void setRetryMaxTimes(integer $RetryMaxTimes) 设置Group最大重试次数
- * @method array getTagList() 获取标签列表
- * @method void setTagList(array $TagList) 设置标签列表
+ * @method string getGroupId() 获取<p>消费组名称</p>
+ * @method void setGroupId(string $GroupId) 设置<p>消费组名称</p>
+ * @method string getNamespace() 获取<p>消费组所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
+ * @method void setNamespace(string $Namespace) 设置<p>消费组所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
+ * @method boolean getReadEnable() 获取<p>是否开启消费</p>
+ * @method void setReadEnable(boolean $ReadEnable) 设置<p>是否开启消费</p>
+ * @method boolean getBroadcastEnable() 获取<p>是否开启广播消费</p>
+ * @method void setBroadcastEnable(boolean $BroadcastEnable) 设置<p>是否开启广播消费</p>
+ * @method string getClusterId() 获取<p>集群ID</p>
+ * @method void setClusterId(string $ClusterId) 设置<p>集群ID</p>
+ * @method string getRemark() 获取<p>备注</p>
+ * @method void setRemark(string $Remark) 设置<p>备注</p>
+ * @method string getGroupType() 获取<p>Group类型（TCP/HTTP）</p>
+ * @method void setGroupType(string $GroupType) 设置<p>Group类型（TCP/HTTP）</p>
+ * @method integer getRetryMaxTimes() 获取<p>Group最大重试次数</p>
+ * @method void setRetryMaxTimes(integer $RetryMaxTimes) 设置<p>Group最大重试次数</p>
+ * @method array getTagList() 获取<p>标签列表</p>
+ * @method void setTagList(array $TagList) 设置<p>标签列表</p>
  */
 class CreateRocketMQGroupV2Request extends AbstractModel
 {
     /**
-     * @var string 消费组名称
+     * @var string <p>消费组名称</p>
      */
     public $GroupId;
 
     /**
-     * @var string 消费组所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default
+     * @var string <p>消费组所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
      */
     public $Namespace;
 
     /**
-     * @var boolean 是否开启消费
+     * @var boolean <p>是否开启消费</p>
      */
     public $ReadEnable;
 
     /**
-     * @var boolean 是否开启广播消费
+     * @var boolean <p>是否开启广播消费</p>
      */
     public $BroadcastEnable;
 
     /**
-     * @var string 集群ID
+     * @var string <p>集群ID</p>
      */
     public $ClusterId;
 
     /**
-     * @var string 备注
+     * @var string <p>备注</p>
      */
     public $Remark;
 
     /**
-     * @var string Group类型（TCP/HTTP）
+     * @var string <p>Group类型（TCP/HTTP）</p>
      */
     public $GroupType;
 
     /**
-     * @var integer Group最大重试次数
+     * @var integer <p>Group最大重试次数</p>
      */
     public $RetryMaxTimes;
 
     /**
-     * @var array 标签列表
+     * @var array <p>标签列表</p>
      */
     public $TagList;
 
     /**
-     * @param string $GroupId 消费组名称
-     * @param string $Namespace 消费组所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default
-     * @param boolean $ReadEnable 是否开启消费
-     * @param boolean $BroadcastEnable 是否开启广播消费
-     * @param string $ClusterId 集群ID
-     * @param string $Remark 备注
-     * @param string $GroupType Group类型（TCP/HTTP）
-     * @param integer $RetryMaxTimes Group最大重试次数
-     * @param array $TagList 标签列表
+     * @param string $GroupId <p>消费组名称</p>
+     * @param string $Namespace <p>消费组所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
+     * @param boolean $ReadEnable <p>是否开启消费</p>
+     * @param boolean $BroadcastEnable <p>是否开启广播消费</p>
+     * @param string $ClusterId <p>集群ID</p>
+     * @param string $Remark <p>备注</p>
+     * @param string $GroupType <p>Group类型（TCP/HTTP）</p>
+     * @param integer $RetryMaxTimes <p>Group最大重试次数</p>
+     * @param array $TagList <p>标签列表</p>
      */
     function __construct()
     {

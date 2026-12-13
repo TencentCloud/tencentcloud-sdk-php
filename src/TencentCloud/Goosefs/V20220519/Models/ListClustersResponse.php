@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ListClusters返回参数结构体
  *
- * @method integer getTotalCount() 获取总共的文件系统数量
- * @method void setTotalCount(integer $TotalCount) 设置总共的文件系统数量
- * @method array getClusterInfoList() 获取集群基本字段列表
- * @method void setClusterInfoList(array $ClusterInfoList) 设置集群基本字段列表
+ * @method integer getTotalCount() 获取<p>总共的文件系统数量</p>
+ * @method void setTotalCount(integer $TotalCount) 设置<p>总共的文件系统数量</p>
+ * @method array getClusterInfoList() 获取<p>集群基本字段列表</p>
+ * @method void setClusterInfoList(array $ClusterInfoList) 设置<p>集群基本字段列表</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class ListClustersResponse extends AbstractModel
 {
     /**
-     * @var integer 总共的文件系统数量
+     * @var integer <p>总共的文件系统数量</p>
      */
     public $TotalCount;
 
     /**
-     * @var array 集群基本字段列表
+     * @var array <p>集群基本字段列表</p>
      */
     public $ClusterInfoList;
 
@@ -45,8 +45,8 @@ class ListClustersResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $TotalCount 总共的文件系统数量
-     * @param array $ClusterInfoList 集群基本字段列表
+     * @param integer $TotalCount <p>总共的文件系统数量</p>
+     * @param array $ClusterInfoList <p>集群基本字段列表</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

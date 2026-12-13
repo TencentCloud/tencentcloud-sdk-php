@@ -20,74 +20,74 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 验证码拼装Rce结果，Rce结果部分
  *
- * @method string getUserId() 获取用户ID
- * @method void setUserId(string $UserId) 设置用户ID
- * @method integer getPostTime() 获取操作时间戳
- * @method void setPostTime(integer $PostTime) 设置操作时间戳
- * @method string getAssociateAccount() 获取业务参数
- * @method void setAssociateAccount(string $AssociateAccount) 设置业务参数
- * @method string getUserIp() 获取用户Ip
- * @method void setUserIp(string $UserIp) 设置用户Ip
- * @method string getRiskLevel() 获取风险等级
- * @method void setRiskLevel(string $RiskLevel) 设置风险等级
- * @method array getRiskType() 获取风险类型
- * @method void setRiskType(array $RiskType) 设置风险类型
- * @method string getConstId() 获取设备唯一ID
- * @method void setConstId(string $ConstId) 设置设备唯一ID
- * @method string getRiskInformation() 获取风险扩展参数
- * @method void setRiskInformation(string $RiskInformation) 设置风险扩展参数
+ * @method string getUserId() 获取<p>用户ID</p>
+ * @method void setUserId(string $UserId) 设置<p>用户ID</p>
+ * @method integer getPostTime() 获取<p>操作时间戳</p>
+ * @method void setPostTime(integer $PostTime) 设置<p>操作时间戳</p>
+ * @method string getAssociateAccount() 获取<p>业务参数</p>
+ * @method void setAssociateAccount(string $AssociateAccount) 设置<p>业务参数</p>
+ * @method string getUserIp() 获取<p>用户Ip</p>
+ * @method void setUserIp(string $UserIp) 设置<p>用户Ip</p>
+ * @method string getRiskLevel() 获取<p>风险等级</p>
+ * @method void setRiskLevel(string $RiskLevel) 设置<p>风险等级</p>
+ * @method array getRiskType() 获取<p>风险类型</p>
+ * @method void setRiskType(array $RiskType) 设置<p>风险类型</p>
+ * @method string getConstId() 获取<p>设备唯一ID</p>
+ * @method void setConstId(string $ConstId) 设置<p>设备唯一ID</p>
+ * @method string getRiskInformation() 获取<p>风险扩展参数</p>
+ * @method void setRiskInformation(string $RiskInformation) 设置<p>风险扩展参数</p>
  */
 class RceResult extends AbstractModel
 {
     /**
-     * @var string 用户ID
+     * @var string <p>用户ID</p>
      */
     public $UserId;
 
     /**
-     * @var integer 操作时间戳
+     * @var integer <p>操作时间戳</p>
      */
     public $PostTime;
 
     /**
-     * @var string 业务参数
+     * @var string <p>业务参数</p>
      */
     public $AssociateAccount;
 
     /**
-     * @var string 用户Ip
+     * @var string <p>用户Ip</p>
      */
     public $UserIp;
 
     /**
-     * @var string 风险等级
+     * @var string <p>风险等级</p>
      */
     public $RiskLevel;
 
     /**
-     * @var array 风险类型
+     * @var array <p>风险类型</p>
      */
     public $RiskType;
 
     /**
-     * @var string 设备唯一ID
+     * @var string <p>设备唯一ID</p>
      */
     public $ConstId;
 
     /**
-     * @var string 风险扩展参数
+     * @var string <p>风险扩展参数</p>
      */
     public $RiskInformation;
 
     /**
-     * @param string $UserId 用户ID
-     * @param integer $PostTime 操作时间戳
-     * @param string $AssociateAccount 业务参数
-     * @param string $UserIp 用户Ip
-     * @param string $RiskLevel 风险等级
-     * @param array $RiskType 风险类型
-     * @param string $ConstId 设备唯一ID
-     * @param string $RiskInformation 风险扩展参数
+     * @param string $UserId <p>用户ID</p>
+     * @param integer $PostTime <p>操作时间戳</p>
+     * @param string $AssociateAccount <p>业务参数</p>
+     * @param string $UserIp <p>用户Ip</p>
+     * @param string $RiskLevel <p>风险等级</p>
+     * @param array $RiskType <p>风险类型</p>
+     * @param string $ConstId <p>设备唯一ID</p>
+     * @param string $RiskInformation <p>风险扩展参数</p>
      */
     function __construct()
     {

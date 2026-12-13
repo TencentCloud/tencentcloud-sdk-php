@@ -20,78 +20,90 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 短信的下发状态详细信息
  *
- * @method string getUserReceiveTime() 获取用户实际接收到短信的时间。
- * @method void setUserReceiveTime(string $UserReceiveTime) 设置用户实际接收到短信的时间。
- * @method integer getUserReceiveUnixTime() 获取用户实际接收到短信的时间，UNIX 时间戳（单位：秒）。
- * @method void setUserReceiveUnixTime(integer $UserReceiveUnixTime) 设置用户实际接收到短信的时间，UNIX 时间戳（单位：秒）。
- * @method string getNationCode() 获取国家（或地区）码。
- * @method void setNationCode(string $NationCode) 设置国家（或地区）码。
- * @method string getPurePhoneNumber() 获取手机号码,e.164标准，+[国家或地区码][手机号] ，示例如：+8618501234444， 其中前面有一个+号 ，86为国家码，18501234444为手机号。
- * @method void setPurePhoneNumber(string $PurePhoneNumber) 设置手机号码,e.164标准，+[国家或地区码][手机号] ，示例如：+8618501234444， 其中前面有一个+号 ，86为国家码，18501234444为手机号。
- * @method string getPhoneNumber() 获取手机号码，普通格式，示例如：18501234444。
- * @method void setPhoneNumber(string $PhoneNumber) 设置手机号码，普通格式，示例如：18501234444。
- * @method string getSerialNo() 获取本次发送标识 ID。
- * @method void setSerialNo(string $SerialNo) 设置本次发送标识 ID。
- * @method string getReportStatus() 获取实际是否收到的短信接收状态，SUCCESS（下发成功）、FAIL（下发失败）。
-注：仅当运营商有返回短信接收状态时回包中才会有状态数据。
- * @method void setReportStatus(string $ReportStatus) 设置实际是否收到的短信接收状态，SUCCESS（下发成功）、FAIL（下发失败）。
-注：仅当运营商有返回短信接收状态时回包中才会有状态数据。
- * @method string getDescription() 获取用户接收短信状态描述。
- * @method void setDescription(string $Description) 设置用户接收短信状态描述。
+ * @method string getUserReceiveTime() 获取<p>用户实际接收到短信的时间。</p>
+ * @method void setUserReceiveTime(string $UserReceiveTime) 设置<p>用户实际接收到短信的时间。</p>
+ * @method integer getUserReceiveUnixTime() 获取<p>用户实际接收到短信的时间，UNIX 时间戳（单位：秒）。</p>
+ * @method void setUserReceiveUnixTime(integer $UserReceiveUnixTime) 设置<p>用户实际接收到短信的时间，UNIX 时间戳（单位：秒）。</p>
+ * @method string getNationCode() 获取<p>国家（或地区）码。</p>
+ * @method void setNationCode(string $NationCode) 设置<p>国家（或地区）码。</p>
+ * @method string getPurePhoneNumber() 获取<p>手机号码,e.164标准，+[国家或地区码][手机号] ，示例如：+8618501234444， 其中前面有一个+号 ，86为国家码，18501234444为手机号。</p>
+ * @method void setPurePhoneNumber(string $PurePhoneNumber) 设置<p>手机号码,e.164标准，+[国家或地区码][手机号] ，示例如：+8618501234444， 其中前面有一个+号 ，86为国家码，18501234444为手机号。</p>
+ * @method string getPhoneNumber() 获取<p>手机号码，普通格式，示例如：18501234444。</p>
+ * @method void setPhoneNumber(string $PhoneNumber) 设置<p>手机号码，普通格式，示例如：18501234444。</p>
+ * @method string getSerialNo() 获取<p>本次发送标识 ID。</p>
+ * @method void setSerialNo(string $SerialNo) 设置<p>本次发送标识 ID。</p>
+ * @method string getReportStatus() 获取<p>实际是否收到的短信接收状态，SUCCESS（下发成功）、FAIL（下发失败）。<br>注：仅当运营商有返回短信接收状态时回包中才会有状态数据。</p>
+ * @method void setReportStatus(string $ReportStatus) 设置<p>实际是否收到的短信接收状态，SUCCESS（下发成功）、FAIL（下发失败）。<br>注：仅当运营商有返回短信接收状态时回包中才会有状态数据。</p>
+ * @method string getDescription() 获取<p>用户接收短信状态描述。</p>
+ * @method void setDescription(string $Description) 设置<p>用户接收短信状态描述。</p>
+ * @method string getSubError() 获取<p>子错误码，描述失败具体原因</p><p>参数格式：515</p>
+ * @method void setSubError(string $SubError) 设置<p>子错误码，描述失败具体原因</p><p>参数格式：515</p>
+ * @method string getSubErrorDesc() 获取<p>子错误码对应的失败原因描述</p>
+ * @method void setSubErrorDesc(string $SubErrorDesc) 设置<p>子错误码对应的失败原因描述</p>
  */
 class PullSmsSendStatus extends AbstractModel
 {
     /**
-     * @var string 用户实际接收到短信的时间。
+     * @var string <p>用户实际接收到短信的时间。</p>
      */
     public $UserReceiveTime;
 
     /**
-     * @var integer 用户实际接收到短信的时间，UNIX 时间戳（单位：秒）。
+     * @var integer <p>用户实际接收到短信的时间，UNIX 时间戳（单位：秒）。</p>
      */
     public $UserReceiveUnixTime;
 
     /**
-     * @var string 国家（或地区）码。
+     * @var string <p>国家（或地区）码。</p>
      */
     public $NationCode;
 
     /**
-     * @var string 手机号码,e.164标准，+[国家或地区码][手机号] ，示例如：+8618501234444， 其中前面有一个+号 ，86为国家码，18501234444为手机号。
+     * @var string <p>手机号码,e.164标准，+[国家或地区码][手机号] ，示例如：+8618501234444， 其中前面有一个+号 ，86为国家码，18501234444为手机号。</p>
      */
     public $PurePhoneNumber;
 
     /**
-     * @var string 手机号码，普通格式，示例如：18501234444。
+     * @var string <p>手机号码，普通格式，示例如：18501234444。</p>
      */
     public $PhoneNumber;
 
     /**
-     * @var string 本次发送标识 ID。
+     * @var string <p>本次发送标识 ID。</p>
      */
     public $SerialNo;
 
     /**
-     * @var string 实际是否收到的短信接收状态，SUCCESS（下发成功）、FAIL（下发失败）。
-注：仅当运营商有返回短信接收状态时回包中才会有状态数据。
+     * @var string <p>实际是否收到的短信接收状态，SUCCESS（下发成功）、FAIL（下发失败）。<br>注：仅当运营商有返回短信接收状态时回包中才会有状态数据。</p>
      */
     public $ReportStatus;
 
     /**
-     * @var string 用户接收短信状态描述。
+     * @var string <p>用户接收短信状态描述。</p>
      */
     public $Description;
 
     /**
-     * @param string $UserReceiveTime 用户实际接收到短信的时间。
-     * @param integer $UserReceiveUnixTime 用户实际接收到短信的时间，UNIX 时间戳（单位：秒）。
-     * @param string $NationCode 国家（或地区）码。
-     * @param string $PurePhoneNumber 手机号码,e.164标准，+[国家或地区码][手机号] ，示例如：+8618501234444， 其中前面有一个+号 ，86为国家码，18501234444为手机号。
-     * @param string $PhoneNumber 手机号码，普通格式，示例如：18501234444。
-     * @param string $SerialNo 本次发送标识 ID。
-     * @param string $ReportStatus 实际是否收到的短信接收状态，SUCCESS（下发成功）、FAIL（下发失败）。
-注：仅当运营商有返回短信接收状态时回包中才会有状态数据。
-     * @param string $Description 用户接收短信状态描述。
+     * @var string <p>子错误码，描述失败具体原因</p><p>参数格式：515</p>
+     */
+    public $SubError;
+
+    /**
+     * @var string <p>子错误码对应的失败原因描述</p>
+     */
+    public $SubErrorDesc;
+
+    /**
+     * @param string $UserReceiveTime <p>用户实际接收到短信的时间。</p>
+     * @param integer $UserReceiveUnixTime <p>用户实际接收到短信的时间，UNIX 时间戳（单位：秒）。</p>
+     * @param string $NationCode <p>国家（或地区）码。</p>
+     * @param string $PurePhoneNumber <p>手机号码,e.164标准，+[国家或地区码][手机号] ，示例如：+8618501234444， 其中前面有一个+号 ，86为国家码，18501234444为手机号。</p>
+     * @param string $PhoneNumber <p>手机号码，普通格式，示例如：18501234444。</p>
+     * @param string $SerialNo <p>本次发送标识 ID。</p>
+     * @param string $ReportStatus <p>实际是否收到的短信接收状态，SUCCESS（下发成功）、FAIL（下发失败）。<br>注：仅当运营商有返回短信接收状态时回包中才会有状态数据。</p>
+     * @param string $Description <p>用户接收短信状态描述。</p>
+     * @param string $SubError <p>子错误码，描述失败具体原因</p><p>参数格式：515</p>
+     * @param string $SubErrorDesc <p>子错误码对应的失败原因描述</p>
      */
     function __construct()
     {
@@ -136,6 +148,14 @@ class PullSmsSendStatus extends AbstractModel
 
         if (array_key_exists("Description",$param) and $param["Description"] !== null) {
             $this->Description = $param["Description"];
+        }
+
+        if (array_key_exists("SubError",$param) and $param["SubError"] !== null) {
+            $this->SubError = $param["SubError"];
+        }
+
+        if (array_key_exists("SubErrorDesc",$param) and $param["SubErrorDesc"] !== null) {
+            $this->SubErrorDesc = $param["SubErrorDesc"];
         }
     }
 }

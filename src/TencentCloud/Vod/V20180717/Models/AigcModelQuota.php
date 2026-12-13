@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getModelName() 获取<p>模型名称。</p>
  * @method void setModelName(string $ModelName) 设置<p>模型名称。</p>
- * @method integer getQuotaLimit() 获取<p>任务的配额数。</p><p>单位：张/秒。</p><ul><li>当 QuotaType 为 Image 时，单位为张；</li><li>当 QuotaType 为 Video 时，单位为秒；</li></ul>
- * @method void setQuotaLimit(integer $QuotaLimit) 设置<p>任务的配额数。</p><p>单位：张/秒。</p><ul><li>当 QuotaType 为 Image 时，单位为张；</li><li>当 QuotaType 为 Video 时，单位为秒；</li></ul>
+ * @method integer getQuotaLimit() 获取<p>任务的配额数。</p><p>单位按 QuotaType 区分：</p><ul><li>当 QuotaType 为 Image 时，单位为张；</li><li>当 QuotaType 为 Video 时，单位为秒；</li></ul>
+ * @method void setQuotaLimit(integer $QuotaLimit) 设置<p>任务的配额数。</p><p>单位按 QuotaType 区分：</p><ul><li>当 QuotaType 为 Image 时，单位为张；</li><li>当 QuotaType 为 Video 时，单位为秒；</li></ul>
  * @method string getModelVersion() 获取<p>模型版本。</p>
  * @method void setModelVersion(string $ModelVersion) 设置<p>模型版本。</p>
  */
@@ -35,7 +35,7 @@ class AigcModelQuota extends AbstractModel
     public $ModelName;
 
     /**
-     * @var integer <p>任务的配额数。</p><p>单位：张/秒。</p><ul><li>当 QuotaType 为 Image 时，单位为张；</li><li>当 QuotaType 为 Video 时，单位为秒；</li></ul>
+     * @var integer <p>任务的配额数。</p><p>单位按 QuotaType 区分：</p><ul><li>当 QuotaType 为 Image 时，单位为张；</li><li>当 QuotaType 为 Video 时，单位为秒；</li></ul>
      */
     public $QuotaLimit;
 
@@ -46,7 +46,7 @@ class AigcModelQuota extends AbstractModel
 
     /**
      * @param string $ModelName <p>模型名称。</p>
-     * @param integer $QuotaLimit <p>任务的配额数。</p><p>单位：张/秒。</p><ul><li>当 QuotaType 为 Image 时，单位为张；</li><li>当 QuotaType 为 Video 时，单位为秒；</li></ul>
+     * @param integer $QuotaLimit <p>任务的配额数。</p><p>单位按 QuotaType 区分：</p><ul><li>当 QuotaType 为 Image 时，单位为张；</li><li>当 QuotaType 为 Video 时，单位为秒；</li></ul>
      * @param string $ModelVersion <p>模型版本。</p>
      */
     function __construct()

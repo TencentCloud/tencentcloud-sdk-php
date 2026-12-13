@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeCaptchaOperData操作数据查询尝试次数 type = 3
  *
- * @method string getDateKey() 获取时间
- * @method void setDateKey(string $DateKey) 设置时间
- * @method array getCntPerPass() 获取平均尝试次数
- * @method void setCntPerPass(array $CntPerPass) 设置平均尝试次数
- * @method float getMarketCntPerPass() 获取market平均尝试次数
- * @method void setMarketCntPerPass(float $MarketCntPerPass) 设置market平均尝试次数
+ * @method string getDateKey() 获取<p>时间</p>
+ * @method void setDateKey(string $DateKey) 设置<p>时间</p>
+ * @method array getCntPerPass() 获取<p>平均尝试次数</p>
+ * @method void setCntPerPass(array $CntPerPass) 设置<p>平均尝试次数</p>
+ * @method float getMarketCntPerPass() 获取<p>market平均尝试次数</p>
+ * @method void setMarketCntPerPass(float $MarketCntPerPass) 设置<p>market平均尝试次数</p>
  */
 class CaptchaOperDataTryTimesUnit extends AbstractModel
 {
     /**
-     * @var string 时间
+     * @var string <p>时间</p>
      */
     public $DateKey;
 
     /**
-     * @var array 平均尝试次数
+     * @var array <p>平均尝试次数</p>
      */
     public $CntPerPass;
 
     /**
-     * @var float market平均尝试次数
+     * @var float <p>market平均尝试次数</p>
      */
     public $MarketCntPerPass;
 
     /**
-     * @param string $DateKey 时间
-     * @param array $CntPerPass 平均尝试次数
-     * @param float $MarketCntPerPass market平均尝试次数
+     * @param string $DateKey <p>时间</p>
+     * @param array $CntPerPass <p>平均尝试次数</p>
+     * @param float $MarketCntPerPass <p>market平均尝试次数</p>
      */
     function __construct()
     {

@@ -34,16 +34,16 @@ use TencentCloud\Common\AbstractModel;
  * @method void setStorageNodeNum(integer $StorageNodeNum) 设置<p>存储节点数量</p>
  * @method string getInstanceId() 获取<p>源实例id</p>
  * @method void setInstanceId(string $InstanceId) 设置<p>源实例id</p>
+ * @method integer getStorageNodeCpu() 获取<p>存储节点CPU核数</p>
+ * @method void setStorageNodeCpu(integer $StorageNodeCpu) 设置<p>存储节点CPU核数</p>
+ * @method integer getStorageNodeMem() 获取<p>存储节点内存大小</p>
+ * @method void setStorageNodeMem(integer $StorageNodeMem) 设置<p>存储节点内存大小</p>
  * @method string getInstanceName() 获取<p>实例名称，要求长度1-60，允许包含中文、英文大小写、数字、-、_</p>
  * @method void setInstanceName(string $InstanceName) 设置<p>实例名称，要求长度1-60，允许包含中文、英文大小写、数字、-、_</p>
  * @method array getResourceTags() 获取<p>标签键值对数组</p>
  * @method void setResourceTags(array $ResourceTags) 设置<p>标签键值对数组</p>
  * @method string getBackupName() 获取<p>备份回档名称</p>
  * @method void setBackupName(string $BackupName) 设置<p>备份回档名称</p>
- * @method integer getStorageNodeCpu() 获取<p>存储节点CPU核数</p>
- * @method void setStorageNodeCpu(integer $StorageNodeCpu) 设置<p>存储节点CPU核数</p>
- * @method integer getStorageNodeMem() 获取<p>存储节点内存大小</p>
- * @method void setStorageNodeMem(integer $StorageNodeMem) 设置<p>存储节点内存大小</p>
  * @method string getCreateVersion() 获取<p>创建版本</p>
  * @method void setCreateVersion(string $CreateVersion) 设置<p>创建版本</p>
  * @method integer getVport() 获取<p>创建端口号</p>
@@ -101,6 +101,16 @@ class CreateCloneInstanceRequest extends AbstractModel
     public $InstanceId;
 
     /**
+     * @var integer <p>存储节点CPU核数</p>
+     */
+    public $StorageNodeCpu;
+
+    /**
+     * @var integer <p>存储节点内存大小</p>
+     */
+    public $StorageNodeMem;
+
+    /**
      * @var string <p>实例名称，要求长度1-60，允许包含中文、英文大小写、数字、-、_</p>
      */
     public $InstanceName;
@@ -114,16 +124,6 @@ class CreateCloneInstanceRequest extends AbstractModel
      * @var string <p>备份回档名称</p>
      */
     public $BackupName;
-
-    /**
-     * @var integer <p>存储节点CPU核数</p>
-     */
-    public $StorageNodeCpu;
-
-    /**
-     * @var integer <p>存储节点内存大小</p>
-     */
-    public $StorageNodeMem;
 
     /**
      * @var string <p>创建版本</p>
@@ -178,11 +178,11 @@ class CreateCloneInstanceRequest extends AbstractModel
      * @param integer $Disk <p>存储节点磁盘容量，单位GB</p>
      * @param integer $StorageNodeNum <p>存储节点数量</p>
      * @param string $InstanceId <p>源实例id</p>
+     * @param integer $StorageNodeCpu <p>存储节点CPU核数</p>
+     * @param integer $StorageNodeMem <p>存储节点内存大小</p>
      * @param string $InstanceName <p>实例名称，要求长度1-60，允许包含中文、英文大小写、数字、-、_</p>
      * @param array $ResourceTags <p>标签键值对数组</p>
      * @param string $BackupName <p>备份回档名称</p>
-     * @param integer $StorageNodeCpu <p>存储节点CPU核数</p>
-     * @param integer $StorageNodeMem <p>存储节点内存大小</p>
      * @param string $CreateVersion <p>创建版本</p>
      * @param integer $Vport <p>创建端口号</p>
      * @param string $RecoverTime <p>恢复时间点</p>
@@ -234,6 +234,14 @@ class CreateCloneInstanceRequest extends AbstractModel
             $this->InstanceId = $param["InstanceId"];
         }
 
+        if (array_key_exists("StorageNodeCpu",$param) and $param["StorageNodeCpu"] !== null) {
+            $this->StorageNodeCpu = $param["StorageNodeCpu"];
+        }
+
+        if (array_key_exists("StorageNodeMem",$param) and $param["StorageNodeMem"] !== null) {
+            $this->StorageNodeMem = $param["StorageNodeMem"];
+        }
+
         if (array_key_exists("InstanceName",$param) and $param["InstanceName"] !== null) {
             $this->InstanceName = $param["InstanceName"];
         }
@@ -249,14 +257,6 @@ class CreateCloneInstanceRequest extends AbstractModel
 
         if (array_key_exists("BackupName",$param) and $param["BackupName"] !== null) {
             $this->BackupName = $param["BackupName"];
-        }
-
-        if (array_key_exists("StorageNodeCpu",$param) and $param["StorageNodeCpu"] !== null) {
-            $this->StorageNodeCpu = $param["StorageNodeCpu"];
-        }
-
-        if (array_key_exists("StorageNodeMem",$param) and $param["StorageNodeMem"] !== null) {
-            $this->StorageNodeMem = $param["StorageNodeMem"];
         }
 
         if (array_key_exists("CreateVersion",$param) and $param["CreateVersion"] !== null) {

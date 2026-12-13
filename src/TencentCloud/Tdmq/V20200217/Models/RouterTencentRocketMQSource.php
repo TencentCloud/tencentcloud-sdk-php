@@ -64,6 +64,10 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setSecretKey(string $SecretKey) 设置<p>选择腾讯云版RockeMQ类型后，RoleName对应的SecretKey值</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getPayloadSql() 获取<p>消息体过滤与转换表达式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setPayloadSql(string $PayloadSql) 设置<p>消息体过滤与转换表达式</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class RouterTencentRocketMQSource extends AbstractModel
 {
@@ -134,6 +138,12 @@ class RouterTencentRocketMQSource extends AbstractModel
     public $SecretKey;
 
     /**
+     * @var string <p>消息体过滤与转换表达式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $PayloadSql;
+
+    /**
      * @param string $FilterExpression <p>过滤表达式, 参考：https://github.com/apache/rocketmq/blob/develop/common/src/main/java/org/apache/rocketmq/common/filter/ExpressionType.java</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param integer $FilterFromTimestampMs <p>过滤时间，毫秒时间戳</p>
@@ -155,6 +165,8 @@ class RouterTencentRocketMQSource extends AbstractModel
      * @param string $AccessKey <p>选择腾讯云版RockeMQ类型后，RoleName对应的AssessKey值</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $SecretKey <p>选择腾讯云版RockeMQ类型后，RoleName对应的SecretKey值</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $PayloadSql <p>消息体过滤与转换表达式</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -212,6 +224,10 @@ class RouterTencentRocketMQSource extends AbstractModel
 
         if (array_key_exists("SecretKey",$param) and $param["SecretKey"] !== null) {
             $this->SecretKey = $param["SecretKey"];
+        }
+
+        if (array_key_exists("PayloadSql",$param) and $param["PayloadSql"] !== null) {
+            $this->PayloadSql = $param["PayloadSql"];
         }
     }
 }

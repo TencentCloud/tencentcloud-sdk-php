@@ -36,6 +36,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSubtitleInfoSet(array $SubtitleInfoSet) 设置<p>字幕压制信息列表。最大可支持 2 个。</p>
  * @method ThirdPartyDrmInfo getDrmInfo() 获取<p>第三方DRM加密信息。暂不支持任务流的方式使用第三方DRM信息发起任务。</p>
  * @method void setDrmInfo(ThirdPartyDrmInfo $DrmInfo) 设置<p>第三方DRM加密信息。暂不支持任务流的方式使用第三方DRM信息发起任务。</p>
+ * @method string getOutputObjectPath() 获取<p>输出文件的保存路径。</p><p>需要设置OutputAsIndependentMedia=ON<br>需要与 <a href="https://cloud.tencent.com/document/product/266/126825">FileID + Path 模式</a>的应用配合使用</p>
+ * @method void setOutputObjectPath(string $OutputObjectPath) 设置<p>输出文件的保存路径。</p><p>需要设置OutputAsIndependentMedia=ON<br>需要与 <a href="https://cloud.tencent.com/document/product/266/126825">FileID + Path 模式</a>的应用配合使用</p>
  */
 class AdaptiveDynamicStreamingTaskInput extends AbstractModel
 {
@@ -80,6 +82,11 @@ class AdaptiveDynamicStreamingTaskInput extends AbstractModel
     public $DrmInfo;
 
     /**
+     * @var string <p>输出文件的保存路径。</p><p>需要设置OutputAsIndependentMedia=ON<br>需要与 <a href="https://cloud.tencent.com/document/product/266/126825">FileID + Path 模式</a>的应用配合使用</p>
+     */
+    public $OutputObjectPath;
+
+    /**
      * @param integer $Definition <p>转自适应码流模板 ID。</p>
      * @param array $WatermarkSet <p>水印列表，支持多张图片或文字水印，最大可支持 10 张。</p>
      * @param TraceWatermarkInput $TraceWatermark <p>溯源水印。</p>
@@ -88,6 +95,7 @@ class AdaptiveDynamicStreamingTaskInput extends AbstractModel
      * @param array $SubtitleSet <p>外挂字幕列表，元素为字幕 ID，支持多个字幕，最大可支持16个。</p>
      * @param array $SubtitleInfoSet <p>字幕压制信息列表。最大可支持 2 个。</p>
      * @param ThirdPartyDrmInfo $DrmInfo <p>第三方DRM加密信息。暂不支持任务流的方式使用第三方DRM信息发起任务。</p>
+     * @param string $OutputObjectPath <p>输出文件的保存路径。</p><p>需要设置OutputAsIndependentMedia=ON<br>需要与 <a href="https://cloud.tencent.com/document/product/266/126825">FileID + Path 模式</a>的应用配合使用</p>
      */
     function __construct()
     {
@@ -146,6 +154,10 @@ class AdaptiveDynamicStreamingTaskInput extends AbstractModel
         if (array_key_exists("DrmInfo",$param) and $param["DrmInfo"] !== null) {
             $this->DrmInfo = new ThirdPartyDrmInfo();
             $this->DrmInfo->deserialize($param["DrmInfo"]);
+        }
+
+        if (array_key_exists("OutputObjectPath",$param) and $param["OutputObjectPath"] !== null) {
+            $this->OutputObjectPath = $param["OutputObjectPath"];
         }
     }
 }

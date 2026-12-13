@@ -20,116 +20,116 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeCaptchaAppIdInfo返回参数结构体
  *
- * @method string getSchemeColor() 获取界面风格
- * @method void setSchemeColor(string $SchemeColor) 设置界面风格
- * @method integer getLanguage() 获取语言
- * @method void setLanguage(integer $Language) 设置语言
- * @method integer getSceneType() 获取场景
- * @method void setSceneType(integer $SceneType) 设置场景
- * @method integer getEvilInterceptGrade() 获取防控风险等级
- * @method void setEvilInterceptGrade(integer $EvilInterceptGrade) 设置防控风险等级
- * @method integer getSmartVerify() 获取智能验证
- * @method void setSmartVerify(integer $SmartVerify) 设置智能验证
- * @method integer getSmartEngine() 获取智能引擎
- * @method void setSmartEngine(integer $SmartEngine) 设置智能引擎
- * @method integer getCapType() 获取验证码类型
- * @method void setCapType(integer $CapType) 设置验证码类型
- * @method string getAppName() 获取应用名称
- * @method void setAppName(string $AppName) 设置应用名称
- * @method string getDomainLimit() 获取域名限制
- * @method void setDomainLimit(string $DomainLimit) 设置域名限制
- * @method array getMailAlarm() 获取邮件告警
+ * @method string getSchemeColor() 获取<p>界面风格</p>
+ * @method void setSchemeColor(string $SchemeColor) 设置<p>界面风格</p>
+ * @method integer getLanguage() 获取<p>语言</p>
+ * @method void setLanguage(integer $Language) 设置<p>语言</p>
+ * @method integer getSceneType() 获取<p>场景</p>
+ * @method void setSceneType(integer $SceneType) 设置<p>场景</p>
+ * @method integer getEvilInterceptGrade() 获取<p>防控风险等级</p>
+ * @method void setEvilInterceptGrade(integer $EvilInterceptGrade) 设置<p>防控风险等级</p>
+ * @method integer getSmartVerify() 获取<p>智能验证</p>
+ * @method void setSmartVerify(integer $SmartVerify) 设置<p>智能验证</p>
+ * @method integer getSmartEngine() 获取<p>智能引擎</p>
+ * @method void setSmartEngine(integer $SmartEngine) 设置<p>智能引擎</p>
+ * @method integer getCapType() 获取<p>验证码类型</p>
+ * @method void setCapType(integer $CapType) 设置<p>验证码类型</p>
+ * @method string getAppName() 获取<p>应用名称</p>
+ * @method void setAppName(string $AppName) 设置<p>应用名称</p>
+ * @method string getDomainLimit() 获取<p>域名限制</p>
+ * @method void setDomainLimit(string $DomainLimit) 设置<p>域名限制</p>
+ * @method array getMailAlarm() 获取<p>邮件告警</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setMailAlarm(array $MailAlarm) 设置邮件告警
+ * @method void setMailAlarm(array $MailAlarm) 设置<p>邮件告警</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getTrafficThreshold() 获取流量控制
- * @method void setTrafficThreshold(integer $TrafficThreshold) 设置流量控制
- * @method string getEncryptKey() 获取加密key
- * @method void setEncryptKey(string $EncryptKey) 设置加密key
- * @method integer getTopFullScreen() 获取是否全屏
- * @method void setTopFullScreen(integer $TopFullScreen) 设置是否全屏
- * @method integer getCaptchaCode() 获取成功返回0 其它失败
- * @method void setCaptchaCode(integer $CaptchaCode) 设置成功返回0 其它失败
- * @method string getCaptchaMsg() 获取返回操作信息
- * @method void setCaptchaMsg(string $CaptchaMsg) 设置返回操作信息
+ * @method integer getTrafficThreshold() 获取<p>流量控制</p>
+ * @method void setTrafficThreshold(integer $TrafficThreshold) 设置<p>流量控制</p>
+ * @method string getEncryptKey() 获取<p>加密key</p>
+ * @method void setEncryptKey(string $EncryptKey) 设置<p>加密key</p>
+ * @method integer getTopFullScreen() 获取<p>是否全屏</p>
+ * @method void setTopFullScreen(integer $TopFullScreen) 设置<p>是否全屏</p>
+ * @method integer getCaptchaCode() 获取<p>成功返回0 其它失败</p>
+ * @method void setCaptchaCode(integer $CaptchaCode) 设置<p>成功返回0 其它失败</p>
+ * @method string getCaptchaMsg() 获取<p>返回操作信息</p>
+ * @method void setCaptchaMsg(string $CaptchaMsg) 设置<p>返回操作信息</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeCaptchaAppIdInfoResponse extends AbstractModel
 {
     /**
-     * @var string 界面风格
+     * @var string <p>界面风格</p>
      */
     public $SchemeColor;
 
     /**
-     * @var integer 语言
+     * @var integer <p>语言</p>
      */
     public $Language;
 
     /**
-     * @var integer 场景
+     * @var integer <p>场景</p>
      */
     public $SceneType;
 
     /**
-     * @var integer 防控风险等级
+     * @var integer <p>防控风险等级</p>
      */
     public $EvilInterceptGrade;
 
     /**
-     * @var integer 智能验证
+     * @var integer <p>智能验证</p>
      */
     public $SmartVerify;
 
     /**
-     * @var integer 智能引擎
+     * @var integer <p>智能引擎</p>
      */
     public $SmartEngine;
 
     /**
-     * @var integer 验证码类型
+     * @var integer <p>验证码类型</p>
      */
     public $CapType;
 
     /**
-     * @var string 应用名称
+     * @var string <p>应用名称</p>
      */
     public $AppName;
 
     /**
-     * @var string 域名限制
+     * @var string <p>域名限制</p>
      */
     public $DomainLimit;
 
     /**
-     * @var array 邮件告警
+     * @var array <p>邮件告警</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $MailAlarm;
 
     /**
-     * @var integer 流量控制
+     * @var integer <p>流量控制</p>
      */
     public $TrafficThreshold;
 
     /**
-     * @var string 加密key
+     * @var string <p>加密key</p>
      */
     public $EncryptKey;
 
     /**
-     * @var integer 是否全屏
+     * @var integer <p>是否全屏</p>
      */
     public $TopFullScreen;
 
     /**
-     * @var integer 成功返回0 其它失败
+     * @var integer <p>成功返回0 其它失败</p>
      */
     public $CaptchaCode;
 
     /**
-     * @var string 返回操作信息
+     * @var string <p>返回操作信息</p>
      */
     public $CaptchaMsg;
 
@@ -139,22 +139,22 @@ class DescribeCaptchaAppIdInfoResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $SchemeColor 界面风格
-     * @param integer $Language 语言
-     * @param integer $SceneType 场景
-     * @param integer $EvilInterceptGrade 防控风险等级
-     * @param integer $SmartVerify 智能验证
-     * @param integer $SmartEngine 智能引擎
-     * @param integer $CapType 验证码类型
-     * @param string $AppName 应用名称
-     * @param string $DomainLimit 域名限制
-     * @param array $MailAlarm 邮件告警
+     * @param string $SchemeColor <p>界面风格</p>
+     * @param integer $Language <p>语言</p>
+     * @param integer $SceneType <p>场景</p>
+     * @param integer $EvilInterceptGrade <p>防控风险等级</p>
+     * @param integer $SmartVerify <p>智能验证</p>
+     * @param integer $SmartEngine <p>智能引擎</p>
+     * @param integer $CapType <p>验证码类型</p>
+     * @param string $AppName <p>应用名称</p>
+     * @param string $DomainLimit <p>域名限制</p>
+     * @param array $MailAlarm <p>邮件告警</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $TrafficThreshold 流量控制
-     * @param string $EncryptKey 加密key
-     * @param integer $TopFullScreen 是否全屏
-     * @param integer $CaptchaCode 成功返回0 其它失败
-     * @param string $CaptchaMsg 返回操作信息
+     * @param integer $TrafficThreshold <p>流量控制</p>
+     * @param string $EncryptKey <p>加密key</p>
+     * @param integer $TopFullScreen <p>是否全屏</p>
+     * @param integer $CaptchaCode <p>成功返回0 其它失败</p>
+     * @param string $CaptchaMsg <p>返回操作信息</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

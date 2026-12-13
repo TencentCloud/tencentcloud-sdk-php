@@ -22,10 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getType() 获取极速高清类型，可选值：<li>TEHD-100 表示极速高清-100;</li> <li>OFF 表示关闭极速高清。</li>不填表示 OFF。
  * @method void setType(string $Type) 设置极速高清类型，可选值：<li>TEHD-100 表示极速高清-100;</li> <li>OFF 表示关闭极速高清。</li>不填表示 OFF。
- * @method integer getMaxVideoBitrate() 获取视频码率上限，当 Type 指定了极速高清类型时有效。
-不填或填0表示由云点播自动设置码率上限。
- * @method void setMaxVideoBitrate(integer $MaxVideoBitrate) 设置视频码率上限，当 Type 指定了极速高清类型时有效。
-不填或填0表示由云点播自动设置码率上限。
+ * @method integer getMaxVideoBitrate() 获取<p>视频码率上限，单位：kbps。当 Type 指定了极速高清类型时有效。<br>不填或填 0 表示由云点播自动设置码率上限。</p>
+ * @method void setMaxVideoBitrate(integer $MaxVideoBitrate) 设置<p>视频码率上限，单位：kbps。当 Type 指定了极速高清类型时有效。<br>不填或填 0 表示由云点播自动设置码率上限。</p>
  */
 class TEHDConfig extends AbstractModel
 {
@@ -35,15 +33,13 @@ class TEHDConfig extends AbstractModel
     public $Type;
 
     /**
-     * @var integer 视频码率上限，当 Type 指定了极速高清类型时有效。
-不填或填0表示由云点播自动设置码率上限。
+     * @var integer <p>视频码率上限，单位：kbps。当 Type 指定了极速高清类型时有效。<br>不填或填 0 表示由云点播自动设置码率上限。</p>
      */
     public $MaxVideoBitrate;
 
     /**
      * @param string $Type 极速高清类型，可选值：<li>TEHD-100 表示极速高清-100;</li> <li>OFF 表示关闭极速高清。</li>不填表示 OFF。
-     * @param integer $MaxVideoBitrate 视频码率上限，当 Type 指定了极速高清类型时有效。
-不填或填0表示由云点播自动设置码率上限。
+     * @param integer $MaxVideoBitrate <p>视频码率上限，单位：kbps。当 Type 指定了极速高清类型时有效。<br>不填或填 0 表示由云点播自动设置码率上限。</p>
      */
     function __construct()
     {

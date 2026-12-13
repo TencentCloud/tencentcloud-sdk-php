@@ -28,6 +28,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setNextToken(string $NextToken) 设置<p>NextToken是每个页面唯一的分页令牌。使用返回的令牌再次调用以检索下一页。需要保持所有其他参数不变。</p>
  * @method boolean getNeedTotalCount() 获取<p>默认 false；仅控制是否返回精确总数</p>
  * @method void setNeedTotalCount(boolean $NeedTotalCount) 设置<p>默认 false；仅控制是否返回精确总数</p>
+ * @method integer getLimit() 获取<p>返回数量</p><p>取值范围：[1, 100]</p><p>默认值：20</p>
+ * @method void setLimit(integer $Limit) 设置<p>返回数量</p><p>取值范围：[1, 100]</p><p>默认值：20</p>
+ * @method integer getOffset() 获取<p>偏移量</p><p>默认值：0</p>
+ * @method void setOffset(integer $Offset) 设置<p>偏移量</p><p>默认值：0</p>
  */
 class DescribePreCacheImageListRequest extends AbstractModel
 {
@@ -52,10 +56,22 @@ class DescribePreCacheImageListRequest extends AbstractModel
     public $NeedTotalCount;
 
     /**
+     * @var integer <p>返回数量</p><p>取值范围：[1, 100]</p><p>默认值：20</p>
+     */
+    public $Limit;
+
+    /**
+     * @var integer <p>偏移量</p><p>默认值：0</p>
+     */
+    public $Offset;
+
+    /**
      * @param array $Filters <p>查询过滤条件。支持 Image, ImageDigest, ImageRegistryType, Status, SourceType；不同 Filter 之间为 AND，同一 Filter 的 Values 之间为 OR。</p>
      * @param integer $MaxResults <p>返回数据列数</p><p>取值范围：[1, 100]</p><p>默认值：20</p>
      * @param string $NextToken <p>NextToken是每个页面唯一的分页令牌。使用返回的令牌再次调用以检索下一页。需要保持所有其他参数不变。</p>
      * @param boolean $NeedTotalCount <p>默认 false；仅控制是否返回精确总数</p>
+     * @param integer $Limit <p>返回数量</p><p>取值范围：[1, 100]</p><p>默认值：20</p>
+     * @param integer $Offset <p>偏移量</p><p>默认值：0</p>
      */
     function __construct()
     {
@@ -89,6 +105,14 @@ class DescribePreCacheImageListRequest extends AbstractModel
 
         if (array_key_exists("NeedTotalCount",$param) and $param["NeedTotalCount"] !== null) {
             $this->NeedTotalCount = $param["NeedTotalCount"];
+        }
+
+        if (array_key_exists("Limit",$param) and $param["Limit"] !== null) {
+            $this->Limit = $param["Limit"];
+        }
+
+        if (array_key_exists("Offset",$param) and $param["Offset"] !== null) {
+            $this->Offset = $param["Offset"];
         }
     }
 }

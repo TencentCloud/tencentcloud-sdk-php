@@ -20,62 +20,29 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeCaptchaMiniRiskResult返回参数结构体
  *
- * @method integer getCaptchaCode() 获取1 ticket verification succeeded 票据验证成功
-7 CaptchaAppId does not match 票据与验证码应用APPID不匹配
-8 ticket expired 票据超时
-10 ticket format error 票据格式不正确
-15 ticket decryption failed 票据解密失败
-16 CaptchaAppId wrong format 检查验证码应用APPID错误
-21 ticket error 票据验证错误
-25 bad visitor 策略拦截
-26 system internal error 系统内部错误
-100 param err 参数校验错误
- * @method void setCaptchaCode(integer $CaptchaCode) 设置1 ticket verification succeeded 票据验证成功
-7 CaptchaAppId does not match 票据与验证码应用APPID不匹配
-8 ticket expired 票据超时
-10 ticket format error 票据格式不正确
-15 ticket decryption failed 票据解密失败
-16 CaptchaAppId wrong format 检查验证码应用APPID错误
-21 ticket error 票据验证错误
-25 bad visitor 策略拦截
-26 system internal error 系统内部错误
-100 param err 参数校验错误
- * @method string getCaptchaMsg() 获取状态描述及验证错误信息
-注意：此字段可能返回 null，表示取不到有效值。
- * @method void setCaptchaMsg(string $CaptchaMsg) 设置状态描述及验证错误信息
-注意：此字段可能返回 null，表示取不到有效值。
- * @method OutputManageMarketingRiskValue getManageMarketingRiskValue() 获取拦截策略返回信息
-注意：此字段可能返回 null，表示取不到有效值。
- * @method void setManageMarketingRiskValue(OutputManageMarketingRiskValue $ManageMarketingRiskValue) 设置拦截策略返回信息
-注意：此字段可能返回 null，表示取不到有效值。
+ * @method integer getCaptchaCode() 获取<p>1 ticket verification succeeded 票据验证成功<br>7 CaptchaAppId does not match 票据与验证码应用APPID不匹配<br>8 ticket expired 票据超时<br>10 ticket format error 票据格式不正确<br>15 ticket decryption failed 票据解密失败<br>16 CaptchaAppId wrong format 检查验证码应用APPID错误<br>21 ticket error 票据验证错误<br>25 bad visitor 策略拦截<br>26 system internal error 系统内部错误<br>100 param err 参数校验错误</p>
+ * @method void setCaptchaCode(integer $CaptchaCode) 设置<p>1 ticket verification succeeded 票据验证成功<br>7 CaptchaAppId does not match 票据与验证码应用APPID不匹配<br>8 ticket expired 票据超时<br>10 ticket format error 票据格式不正确<br>15 ticket decryption failed 票据解密失败<br>16 CaptchaAppId wrong format 检查验证码应用APPID错误<br>21 ticket error 票据验证错误<br>25 bad visitor 策略拦截<br>26 system internal error 系统内部错误<br>100 param err 参数校验错误</p>
+ * @method string getCaptchaMsg() 获取<p>状态描述及验证错误信息<br>注意：此字段可能返回 null，表示取不到有效值。</p>
+ * @method void setCaptchaMsg(string $CaptchaMsg) 设置<p>状态描述及验证错误信息<br>注意：此字段可能返回 null，表示取不到有效值。</p>
+ * @method OutputManageMarketingRiskValue getManageMarketingRiskValue() 获取<p>拦截策略返回信息<br>注意：此字段可能返回 null，表示取不到有效值。</p>
+ * @method void setManageMarketingRiskValue(OutputManageMarketingRiskValue $ManageMarketingRiskValue) 设置<p>拦截策略返回信息<br>注意：此字段可能返回 null，表示取不到有效值。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeCaptchaMiniRiskResultResponse extends AbstractModel
 {
     /**
-     * @var integer 1 ticket verification succeeded 票据验证成功
-7 CaptchaAppId does not match 票据与验证码应用APPID不匹配
-8 ticket expired 票据超时
-10 ticket format error 票据格式不正确
-15 ticket decryption failed 票据解密失败
-16 CaptchaAppId wrong format 检查验证码应用APPID错误
-21 ticket error 票据验证错误
-25 bad visitor 策略拦截
-26 system internal error 系统内部错误
-100 param err 参数校验错误
+     * @var integer <p>1 ticket verification succeeded 票据验证成功<br>7 CaptchaAppId does not match 票据与验证码应用APPID不匹配<br>8 ticket expired 票据超时<br>10 ticket format error 票据格式不正确<br>15 ticket decryption failed 票据解密失败<br>16 CaptchaAppId wrong format 检查验证码应用APPID错误<br>21 ticket error 票据验证错误<br>25 bad visitor 策略拦截<br>26 system internal error 系统内部错误<br>100 param err 参数校验错误</p>
      */
     public $CaptchaCode;
 
     /**
-     * @var string 状态描述及验证错误信息
-注意：此字段可能返回 null，表示取不到有效值。
+     * @var string <p>状态描述及验证错误信息<br>注意：此字段可能返回 null，表示取不到有效值。</p>
      */
     public $CaptchaMsg;
 
     /**
-     * @var OutputManageMarketingRiskValue 拦截策略返回信息
-注意：此字段可能返回 null，表示取不到有效值。
+     * @var OutputManageMarketingRiskValue <p>拦截策略返回信息<br>注意：此字段可能返回 null，表示取不到有效值。</p>
      */
     public $ManageMarketingRiskValue;
 
@@ -85,20 +52,9 @@ class DescribeCaptchaMiniRiskResultResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $CaptchaCode 1 ticket verification succeeded 票据验证成功
-7 CaptchaAppId does not match 票据与验证码应用APPID不匹配
-8 ticket expired 票据超时
-10 ticket format error 票据格式不正确
-15 ticket decryption failed 票据解密失败
-16 CaptchaAppId wrong format 检查验证码应用APPID错误
-21 ticket error 票据验证错误
-25 bad visitor 策略拦截
-26 system internal error 系统内部错误
-100 param err 参数校验错误
-     * @param string $CaptchaMsg 状态描述及验证错误信息
-注意：此字段可能返回 null，表示取不到有效值。
-     * @param OutputManageMarketingRiskValue $ManageMarketingRiskValue 拦截策略返回信息
-注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $CaptchaCode <p>1 ticket verification succeeded 票据验证成功<br>7 CaptchaAppId does not match 票据与验证码应用APPID不匹配<br>8 ticket expired 票据超时<br>10 ticket format error 票据格式不正确<br>15 ticket decryption failed 票据解密失败<br>16 CaptchaAppId wrong format 检查验证码应用APPID错误<br>21 ticket error 票据验证错误<br>25 bad visitor 策略拦截<br>26 system internal error 系统内部错误<br>100 param err 参数校验错误</p>
+     * @param string $CaptchaMsg <p>状态描述及验证错误信息<br>注意：此字段可能返回 null，表示取不到有效值。</p>
+     * @param OutputManageMarketingRiskValue $ManageMarketingRiskValue <p>拦截策略返回信息<br>注意：此字段可能返回 null，表示取不到有效值。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

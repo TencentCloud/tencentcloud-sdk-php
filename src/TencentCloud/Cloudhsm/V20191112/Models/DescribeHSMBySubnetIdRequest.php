@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeHSMBySubnetId请求参数结构体
  *
- * @method string getSubnetId() 获取Subnet标识符
- * @method void setSubnetId(string $SubnetId) 设置Subnet标识符
+ * @method string getSubnetId() 获取<p>SubnetId，查询子网列表接口获取或在子网控制台查看。</p>
+ * @method void setSubnetId(string $SubnetId) 设置<p>SubnetId，查询子网列表接口获取或在子网控制台查看。</p>
  */
 class DescribeHSMBySubnetIdRequest extends AbstractModel
 {
     /**
-     * @var string Subnet标识符
+     * @var string <p>SubnetId，查询子网列表接口获取或在子网控制台查看。</p>
      */
     public $SubnetId;
 
     /**
-     * @param string $SubnetId Subnet标识符
+     * @param string $SubnetId <p>SubnetId，查询子网列表接口获取或在子网控制台查看。</p>
      */
     function __construct()
     {

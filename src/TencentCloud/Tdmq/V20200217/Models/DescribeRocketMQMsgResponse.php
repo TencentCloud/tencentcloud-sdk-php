@@ -40,6 +40,14 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method integer getMessageTracksCount() 获取<p>消费组消费情况列表总数</p>
  * @method void setMessageTracksCount(integer $MessageTracksCount) 设置<p>消费组消费情况列表总数</p>
+ * @method array getDuplicateMessages() 获取<p>同 UniqKey/MsgId 命中的其它消息列表（不含主消息本身）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setDuplicateMessages(array $DuplicateMessages) 设置<p>同 UniqKey/MsgId 命中的其它消息列表（不含主消息本身）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method integer getDuplicateMessagesCount() 获取<p>同 UniqKey/MsgId 命中的其它消息总条数，为 0 时表示没有重复消息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setDuplicateMessagesCount(integer $DuplicateMessagesCount) 设置<p>同 UniqKey/MsgId 命中的其它消息总条数，为 0 时表示没有重复消息</p>
+注意：此字段可能返回 null，表示取不到有效值。
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
@@ -88,6 +96,18 @@ class DescribeRocketMQMsgResponse extends AbstractModel
     public $MessageTracksCount;
 
     /**
+     * @var array <p>同 UniqKey/MsgId 命中的其它消息列表（不含主消息本身）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $DuplicateMessages;
+
+    /**
+     * @var integer <p>同 UniqKey/MsgId 命中的其它消息总条数，为 0 时表示没有重复消息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $DuplicateMessagesCount;
+
+    /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     public $RequestId;
@@ -103,6 +123,10 @@ class DescribeRocketMQMsgResponse extends AbstractModel
      * @param string $ShowTopicName <p>详情页展示的topic名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param integer $MessageTracksCount <p>消费组消费情况列表总数</p>
+     * @param array $DuplicateMessages <p>同 UniqKey/MsgId 命中的其它消息列表（不含主消息本身）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $DuplicateMessagesCount <p>同 UniqKey/MsgId 命中的其它消息总条数，为 0 时表示没有重复消息</p>
+注意：此字段可能返回 null，表示取不到有效值。
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -153,6 +177,19 @@ class DescribeRocketMQMsgResponse extends AbstractModel
 
         if (array_key_exists("MessageTracksCount",$param) and $param["MessageTracksCount"] !== null) {
             $this->MessageTracksCount = $param["MessageTracksCount"];
+        }
+
+        if (array_key_exists("DuplicateMessages",$param) and $param["DuplicateMessages"] !== null) {
+            $this->DuplicateMessages = [];
+            foreach ($param["DuplicateMessages"] as $key => $value){
+                $obj = new DuplicateMsgItem();
+                $obj->deserialize($value);
+                array_push($this->DuplicateMessages, $obj);
+            }
+        }
+
+        if (array_key_exists("DuplicateMessagesCount",$param) and $param["DuplicateMessagesCount"] !== null) {
+            $this->DuplicateMessagesCount = $param["DuplicateMessagesCount"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

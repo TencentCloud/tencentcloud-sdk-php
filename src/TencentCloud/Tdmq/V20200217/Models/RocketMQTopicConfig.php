@@ -20,66 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * RocketMQ主题配置信息
  *
- * @method string getNamespace() 获取命名空间
- * @method void setNamespace(string $Namespace) 设置命名空间
- * @method string getTopicName() 获取主题名称
- * @method void setTopicName(string $TopicName) 设置主题名称
- * @method string getType() 获取主题类型：
-Normal，普通
-PartitionedOrder, 分区顺序
-Transaction，事务消息
-DelayScheduled，延迟/定时消息
- * @method void setType(string $Type) 设置主题类型：
-Normal，普通
-PartitionedOrder, 分区顺序
-Transaction，事务消息
-DelayScheduled，延迟/定时消息
- * @method integer getPartitions() 获取分区个数
- * @method void setPartitions(integer $Partitions) 设置分区个数
- * @method string getRemark() 获取备注信息
- * @method void setRemark(string $Remark) 设置备注信息
+ * @method string getNamespace() 获取<p>命名空间</p>
+ * @method void setNamespace(string $Namespace) 设置<p>命名空间</p>
+ * @method string getTopicName() 获取<p>主题名称</p>
+ * @method void setTopicName(string $TopicName) 设置<p>主题名称</p>
+ * @method string getType() 获取<p>主题类型：<br>Normal，普通<br>PartitionedOrder, 分区顺序<br>Transaction，事务消息<br>DelayScheduled，延迟/定时消息</p>
+ * @method void setType(string $Type) 设置<p>主题类型：<br>Normal，普通<br>PartitionedOrder, 分区顺序<br>Transaction，事务消息<br>DelayScheduled，延迟/定时消息</p>
+ * @method integer getPartitions() 获取<p>分区个数</p>
+ * @method void setPartitions(integer $Partitions) 设置<p>分区个数</p>
+ * @method string getRemark() 获取<p>备注信息</p>
+ * @method void setRemark(string $Remark) 设置<p>备注信息</p>
+ * @method array getTagList() 获取<p>绑定的标签列表</p>
+ * @method void setTagList(array $TagList) 设置<p>绑定的标签列表</p>
  */
 class RocketMQTopicConfig extends AbstractModel
 {
     /**
-     * @var string 命名空间
+     * @var string <p>命名空间</p>
      */
     public $Namespace;
 
     /**
-     * @var string 主题名称
+     * @var string <p>主题名称</p>
      */
     public $TopicName;
 
     /**
-     * @var string 主题类型：
-Normal，普通
-PartitionedOrder, 分区顺序
-Transaction，事务消息
-DelayScheduled，延迟/定时消息
+     * @var string <p>主题类型：<br>Normal，普通<br>PartitionedOrder, 分区顺序<br>Transaction，事务消息<br>DelayScheduled，延迟/定时消息</p>
      */
     public $Type;
 
     /**
-     * @var integer 分区个数
+     * @var integer <p>分区个数</p>
      */
     public $Partitions;
 
     /**
-     * @var string 备注信息
+     * @var string <p>备注信息</p>
      */
     public $Remark;
 
     /**
-     * @param string $Namespace 命名空间
-     * @param string $TopicName 主题名称
-     * @param string $Type 主题类型：
-Normal，普通
-PartitionedOrder, 分区顺序
-Transaction，事务消息
-DelayScheduled，延迟/定时消息
-     * @param integer $Partitions 分区个数
-     * @param string $Remark 备注信息
+     * @var array <p>绑定的标签列表</p>
+     */
+    public $TagList;
+
+    /**
+     * @param string $Namespace <p>命名空间</p>
+     * @param string $TopicName <p>主题名称</p>
+     * @param string $Type <p>主题类型：<br>Normal，普通<br>PartitionedOrder, 分区顺序<br>Transaction，事务消息<br>DelayScheduled，延迟/定时消息</p>
+     * @param integer $Partitions <p>分区个数</p>
+     * @param string $Remark <p>备注信息</p>
+     * @param array $TagList <p>绑定的标签列表</p>
      */
     function __construct()
     {
@@ -112,6 +104,15 @@ DelayScheduled，延迟/定时消息
 
         if (array_key_exists("Remark",$param) and $param["Remark"] !== null) {
             $this->Remark = $param["Remark"];
+        }
+
+        if (array_key_exists("TagList",$param) and $param["TagList"] !== null) {
+            $this->TagList = [];
+            foreach ($param["TagList"] as $key => $value){
+                $obj = new Tag();
+                $obj->deserialize($value);
+                array_push($this->TagList, $obj);
+            }
         }
     }
 }

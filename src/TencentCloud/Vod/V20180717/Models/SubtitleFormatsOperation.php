@@ -20,14 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 字幕格式列表操作。
  *
- * @method string getType() 获取操作类型，取值范围：
-<li>add：添加 Formats 指定的格式列表；</li>
-<li>delete：删除 Formats 指定的格式列表；<l/i>
-<li>reset：将已配置的格式列表重置为  Formats 指定的格式列表。</li>
- * @method void setType(string $Type) 设置操作类型，取值范围：
-<li>add：添加 Formats 指定的格式列表；</li>
-<li>delete：删除 Formats 指定的格式列表；<l/i>
-<li>reset：将已配置的格式列表重置为  Formats 指定的格式列表。</li>
+ * @method string getType() 获取<p>操作类型，取值范围：</p><li>add：添加 Formats 指定的格式列表；</li><li>delete：删除 Formats 指定的格式列表；</li><li>reset：将已配置的格式列表重置为  Formats 指定的格式列表。</li>
+ * @method void setType(string $Type) 设置<p>操作类型，取值范围：</p><li>add：添加 Formats 指定的格式列表；</li><li>delete：删除 Formats 指定的格式列表；</li><li>reset：将已配置的格式列表重置为  Formats 指定的格式列表。</li>
  * @method array getFormats() 获取字幕格式列表，取值范围：
 <li>vtt：生成 WebVTT 字幕文件；</li>
 <li>srt：生成 SRT 字幕文件。</li>
@@ -38,10 +32,7 @@ use TencentCloud\Common\AbstractModel;
 class SubtitleFormatsOperation extends AbstractModel
 {
     /**
-     * @var string 操作类型，取值范围：
-<li>add：添加 Formats 指定的格式列表；</li>
-<li>delete：删除 Formats 指定的格式列表；<l/i>
-<li>reset：将已配置的格式列表重置为  Formats 指定的格式列表。</li>
+     * @var string <p>操作类型，取值范围：</p><li>add：添加 Formats 指定的格式列表；</li><li>delete：删除 Formats 指定的格式列表；</li><li>reset：将已配置的格式列表重置为  Formats 指定的格式列表。</li>
      */
     public $Type;
 
@@ -53,10 +44,7 @@ class SubtitleFormatsOperation extends AbstractModel
     public $Formats;
 
     /**
-     * @param string $Type 操作类型，取值范围：
-<li>add：添加 Formats 指定的格式列表；</li>
-<li>delete：删除 Formats 指定的格式列表；<l/i>
-<li>reset：将已配置的格式列表重置为  Formats 指定的格式列表。</li>
+     * @param string $Type <p>操作类型，取值范围：</p><li>add：添加 Formats 指定的格式列表；</li><li>delete：删除 Formats 指定的格式列表；</li><li>reset：将已配置的格式列表重置为  Formats 指定的格式列表。</li>
      * @param array $Formats 字幕格式列表，取值范围：
 <li>vtt：生成 WebVTT 字幕文件；</li>
 <li>srt：生成 SRT 字幕文件。</li>

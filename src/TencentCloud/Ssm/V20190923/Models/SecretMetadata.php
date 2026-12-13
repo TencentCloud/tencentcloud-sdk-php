@@ -28,8 +28,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setKmsKeyId(string $KmsKeyId) 设置<p>用于加密凭据的KMS KeyId</p>
  * @method integer getCreateUin() 获取<p>创建者UIN</p>
  * @method void setCreateUin(integer $CreateUin) 设置<p>创建者UIN</p>
- * @method string getStatus() 获取<p>凭据状态：Enabled、Disabled、PendingDelete、Creating、Failed</p>
- * @method void setStatus(string $Status) 设置<p>凭据状态：Enabled、Disabled、PendingDelete、Creating、Failed</p>
+ * @method string getStatus() 获取<p>凭据状态，取值如下：</p><p>枚举值：</p><ul><li>Enabled： 凭据已启用</li><li>Disabled： 凭据已禁用</li><li>PendingDelete： 计划删除中</li><li>PendingCreate： 云产品凭据创建中</li><li>CreateFailed： 云产品凭据创建失败</li><li>Deleting： 云产品凭据异步删除中</li><li>DeleteFailed： 云产品凭据异步删除失败</li></ul>
+ * @method void setStatus(string $Status) 设置<p>凭据状态，取值如下：</p><p>枚举值：</p><ul><li>Enabled： 凭据已启用</li><li>Disabled： 凭据已禁用</li><li>PendingDelete： 计划删除中</li><li>PendingCreate： 云产品凭据创建中</li><li>CreateFailed： 云产品凭据创建失败</li><li>Deleting： 云产品凭据异步删除中</li><li>DeleteFailed： 云产品凭据异步删除失败</li></ul>
  * @method integer getDeleteTime() 获取<p>凭据删除日期，对于status为PendingDelete 的有效，unix时间戳</p>
  * @method void setDeleteTime(integer $DeleteTime) 设置<p>凭据删除日期，对于status为PendingDelete 的有效，unix时间戳</p>
  * @method integer getCreateTime() 获取<p>凭据创建时间，unix时间戳</p>
@@ -38,8 +38,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setKmsKeyType(string $KmsKeyType) 设置<p>用于加密凭据的KMS CMK类型，DEFAULT 表示SecretsManager 创建的默认密钥， CUSTOMER 表示用户指定的密钥</p>
  * @method integer getRotationStatus() 获取<p>1:--开启轮转；0--禁止轮转</p>
  * @method void setRotationStatus(integer $RotationStatus) 设置<p>1:--开启轮转；0--禁止轮转</p>
- * @method integer getNextRotationTime() 获取<p>下一次轮转开始时间，uinx 时间戳</p>
- * @method void setNextRotationTime(integer $NextRotationTime) 设置<p>下一次轮转开始时间，uinx 时间戳</p>
+ * @method integer getNextRotationTime() 获取<p>下一次轮转开始时间，unix 时间戳</p>
+ * @method void setNextRotationTime(integer $NextRotationTime) 设置<p>下一次轮转开始时间，unix 时间戳</p>
  * @method integer getSecretType() 获取<p>0 -- 用户自定义凭据；<br>1 -- 云产品凭据；<br>2 -- SSH密钥对凭据；<br>3 -- 云API密钥对凭据；<br>4 -- Redis类型凭据；</p>
  * @method void setSecretType(integer $SecretType) 设置<p>0 -- 用户自定义凭据；<br>1 -- 云产品凭据；<br>2 -- SSH密钥对凭据；<br>3 -- 云API密钥对凭据；<br>4 -- Redis类型凭据；</p>
  * @method string getProductName() 获取<p>云产品名称，仅在SecretType为1，即凭据类型为云产品凭据时生效</p>
@@ -66,8 +66,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCreateUinString(string $CreateUinString) 设置<p>创建者 UIN 字符串</p>
  * @method string getTargetUinString() 获取<p>所属者 UIN 字符串</p><p>用以兼容uint64,防止精度丢失</p>
  * @method void setTargetUinString(string $TargetUinString) 设置<p>所属者 UIN 字符串</p><p>用以兼容uint64,防止精度丢失</p>
- * @method SecretAccount getOwner() 获取
- * @method void setOwner(SecretAccount $Owner) 设置
+ * @method SecretAccount getOwner() 获取<p>凭据归属账号信息</p>
+ * @method void setOwner(SecretAccount $Owner) 设置<p>凭据归属账号信息</p>
  */
 class SecretMetadata extends AbstractModel
 {
@@ -92,7 +92,7 @@ class SecretMetadata extends AbstractModel
     public $CreateUin;
 
     /**
-     * @var string <p>凭据状态：Enabled、Disabled、PendingDelete、Creating、Failed</p>
+     * @var string <p>凭据状态，取值如下：</p><p>枚举值：</p><ul><li>Enabled： 凭据已启用</li><li>Disabled： 凭据已禁用</li><li>PendingDelete： 计划删除中</li><li>PendingCreate： 云产品凭据创建中</li><li>CreateFailed： 云产品凭据创建失败</li><li>Deleting： 云产品凭据异步删除中</li><li>DeleteFailed： 云产品凭据异步删除失败</li></ul>
      */
     public $Status;
 
@@ -117,7 +117,7 @@ class SecretMetadata extends AbstractModel
     public $RotationStatus;
 
     /**
-     * @var integer <p>下一次轮转开始时间，uinx 时间戳</p>
+     * @var integer <p>下一次轮转开始时间，unix 时间戳</p>
      */
     public $NextRotationTime;
 
@@ -187,7 +187,7 @@ class SecretMetadata extends AbstractModel
     public $TargetUinString;
 
     /**
-     * @var SecretAccount 
+     * @var SecretAccount <p>凭据归属账号信息</p>
      */
     public $Owner;
 
@@ -196,12 +196,12 @@ class SecretMetadata extends AbstractModel
      * @param string $Description <p>凭据的描述信息</p>
      * @param string $KmsKeyId <p>用于加密凭据的KMS KeyId</p>
      * @param integer $CreateUin <p>创建者UIN</p>
-     * @param string $Status <p>凭据状态：Enabled、Disabled、PendingDelete、Creating、Failed</p>
+     * @param string $Status <p>凭据状态，取值如下：</p><p>枚举值：</p><ul><li>Enabled： 凭据已启用</li><li>Disabled： 凭据已禁用</li><li>PendingDelete： 计划删除中</li><li>PendingCreate： 云产品凭据创建中</li><li>CreateFailed： 云产品凭据创建失败</li><li>Deleting： 云产品凭据异步删除中</li><li>DeleteFailed： 云产品凭据异步删除失败</li></ul>
      * @param integer $DeleteTime <p>凭据删除日期，对于status为PendingDelete 的有效，unix时间戳</p>
      * @param integer $CreateTime <p>凭据创建时间，unix时间戳</p>
      * @param string $KmsKeyType <p>用于加密凭据的KMS CMK类型，DEFAULT 表示SecretsManager 创建的默认密钥， CUSTOMER 表示用户指定的密钥</p>
      * @param integer $RotationStatus <p>1:--开启轮转；0--禁止轮转</p>
-     * @param integer $NextRotationTime <p>下一次轮转开始时间，uinx 时间戳</p>
+     * @param integer $NextRotationTime <p>下一次轮转开始时间，unix 时间戳</p>
      * @param integer $SecretType <p>0 -- 用户自定义凭据；<br>1 -- 云产品凭据；<br>2 -- SSH密钥对凭据；<br>3 -- 云API密钥对凭据；<br>4 -- Redis类型凭据；</p>
      * @param string $ProductName <p>云产品名称，仅在SecretType为1，即凭据类型为云产品凭据时生效</p>
      * @param string $ResourceName <p>当凭据类型为SSH密钥对凭据时，此字段有效，用于表示SSH密钥对凭据的名称。</p>
@@ -215,7 +215,7 @@ class SecretMetadata extends AbstractModel
      * @param boolean $EncryptSwitching <p>凭据密钥加密切换中</p>
      * @param string $CreateUinString <p>创建者 UIN 字符串</p>
      * @param string $TargetUinString <p>所属者 UIN 字符串</p><p>用以兼容uint64,防止精度丢失</p>
-     * @param SecretAccount $Owner 
+     * @param SecretAccount $Owner <p>凭据归属账号信息</p>
      */
     function __construct()
     {

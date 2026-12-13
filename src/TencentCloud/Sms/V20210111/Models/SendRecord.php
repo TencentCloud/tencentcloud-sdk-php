@@ -38,6 +38,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSendTime(integer $SendTime) 设置<p>发送时间，UNIX 时间戳（秒）。</p><p>单位：秒</p>
  * @method integer getUserReceiveTime() 获取<p>用户实际收到短信的时间，UNIX 时间戳（秒），仅发送状态为2（提交成功，送达成功）时有值 ，其余状态默认为 0 。</p><p>单位：秒</p>
  * @method void setUserReceiveTime(integer $UserReceiveTime) 设置<p>用户实际收到短信的时间，UNIX 时间戳（秒），仅发送状态为2（提交成功，送达成功）时有值 ，其余状态默认为 0 。</p><p>单位：秒</p>
+ * @method string getSubError() 获取<p>子错误码，描述失败具体原因</p><p>参数格式：515</p>
+ * @method void setSubError(string $SubError) 设置<p>子错误码，描述失败具体原因</p><p>参数格式：515</p>
+ * @method string getSubErrorDesc() 获取<p>子错误码对应的失败原因描述</p>
+ * @method void setSubErrorDesc(string $SubErrorDesc) 设置<p>子错误码对应的失败原因描述</p>
  */
 class SendRecord extends AbstractModel
 {
@@ -87,6 +91,16 @@ class SendRecord extends AbstractModel
     public $UserReceiveTime;
 
     /**
+     * @var string <p>子错误码，描述失败具体原因</p><p>参数格式：515</p>
+     */
+    public $SubError;
+
+    /**
+     * @var string <p>子错误码对应的失败原因描述</p>
+     */
+    public $SubErrorDesc;
+
+    /**
      * @param string $PhoneNumber <p>下发的手机号码，依据 E.164 标准为：+[国家（或地区）码][手机号] ，示例如：+8613601238015， 其中前面有一个+号 ，86为国家码，13601238015为手机号。</p>
      * @param string $SerialNo <p>发送流水号，与短信发送接口返回的发送流水号一致。</p>
      * @param integer $SendStatus <p>发送状态。</p><p>枚举值：</p><ul><li>1： 提交失败</li><li>2： 提交成功，送达成功</li><li>3： 提交成功，发送中</li><li>4： 提交成功，送达失败</li></ul>
@@ -96,6 +110,8 @@ class SendRecord extends AbstractModel
      * @param string $Content <p>短信下发内容，为保证信息安全，短信中的部分入参信息会脱敏存储，对应发送记录查询结果中包含的打码内容，用户实际接收到的短信内容为正常完整内容。有疑问可咨询 <a href="https://cloud.tencent.com/document/product/382/3773#.E6.8A.80.E6.9C.AF.E4.BA.A4.E6.B5.81">腾讯云小助手</a> 。</p>
      * @param integer $SendTime <p>发送时间，UNIX 时间戳（秒）。</p><p>单位：秒</p>
      * @param integer $UserReceiveTime <p>用户实际收到短信的时间，UNIX 时间戳（秒），仅发送状态为2（提交成功，送达成功）时有值 ，其余状态默认为 0 。</p><p>单位：秒</p>
+     * @param string $SubError <p>子错误码，描述失败具体原因</p><p>参数格式：515</p>
+     * @param string $SubErrorDesc <p>子错误码对应的失败原因描述</p>
      */
     function __construct()
     {
@@ -144,6 +160,14 @@ class SendRecord extends AbstractModel
 
         if (array_key_exists("UserReceiveTime",$param) and $param["UserReceiveTime"] !== null) {
             $this->UserReceiveTime = $param["UserReceiveTime"];
+        }
+
+        if (array_key_exists("SubError",$param) and $param["SubError"] !== null) {
+            $this->SubError = $param["SubError"];
+        }
+
+        if (array_key_exists("SubErrorDesc",$param) and $param["SubErrorDesc"] !== null) {
+            $this->SubErrorDesc = $param["SubErrorDesc"];
         }
     }
 }

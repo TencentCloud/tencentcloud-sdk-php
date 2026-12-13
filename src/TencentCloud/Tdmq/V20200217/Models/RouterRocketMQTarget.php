@@ -44,6 +44,10 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setTargetProduceConcurrentThreadCount(integer $TargetProduceConcurrentThreadCount) 设置<p>生产者并发数，可以不用填，可以在规则创建后修改</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method boolean getAliYunServerlessPublicEndpoint() 获取<p>是否使用阿里云 5.x Serverless 接入</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setAliYunServerlessPublicEndpoint(boolean $AliYunServerlessPublicEndpoint) 设置<p>是否使用阿里云 5.x Serverless 接入</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class RouterRocketMQTarget extends AbstractModel
 {
@@ -84,6 +88,12 @@ class RouterRocketMQTarget extends AbstractModel
     public $TargetProduceConcurrentThreadCount;
 
     /**
+     * @var boolean <p>是否使用阿里云 5.x Serverless 接入</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $AliYunServerlessPublicEndpoint;
+
+    /**
      * @param string $AccessKey <p>access key</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $NameServerAddressList <p>namesrv地址列表，也可以是云厂商提供的接入点信息</p>
@@ -95,6 +105,8 @@ class RouterRocketMQTarget extends AbstractModel
      * @param string $Namespace <p>4.X的命名空间，没有使用则留空，5.X也留空。 naemspace 需要包含MQ_INST那部分. 比如：MQ_INST_rocketmqka57d53rnn5_tiger_namespace</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param integer $TargetProduceConcurrentThreadCount <p>生产者并发数，可以不用填，可以在规则创建后修改</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param boolean $AliYunServerlessPublicEndpoint <p>是否使用阿里云 5.x Serverless 接入</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -132,6 +144,10 @@ class RouterRocketMQTarget extends AbstractModel
 
         if (array_key_exists("TargetProduceConcurrentThreadCount",$param) and $param["TargetProduceConcurrentThreadCount"] !== null) {
             $this->TargetProduceConcurrentThreadCount = $param["TargetProduceConcurrentThreadCount"];
+        }
+
+        if (array_key_exists("AliYunServerlessPublicEndpoint",$param) and $param["AliYunServerlessPublicEndpoint"] !== null) {
+            $this->AliYunServerlessPublicEndpoint = $param["AliYunServerlessPublicEndpoint"];
         }
     }
 }

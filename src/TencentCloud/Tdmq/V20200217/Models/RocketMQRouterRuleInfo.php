@@ -44,6 +44,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setTenMQTTSource(RouterTencentMQTTSource $TenMQTTSource) 设置<p>腾讯云 MQTT 源集群信息</p>
  * @method RouterTencentMQTTTarget getTenMQTTTarget() 获取<p>腾讯云 MQTT 目标集群信息</p>
  * @method void setTenMQTTTarget(RouterTencentMQTTTarget $TenMQTTTarget) 设置<p>腾讯云 MQTT 目标集群信息</p>
+ * @method RouterNetworkConnectConfig getSourceNetworkConnectConfig() 获取<p>源的网络连接配置</p>
+ * @method void setSourceNetworkConnectConfig(RouterNetworkConnectConfig $SourceNetworkConnectConfig) 设置<p>源的网络连接配置</p>
+ * @method RouterNetworkConnectConfig getTargetNetworkConnectConfig() 获取<p>目标的网络连接配置</p>
+ * @method void setTargetNetworkConnectConfig(RouterNetworkConnectConfig $TargetNetworkConnectConfig) 设置<p>目标的网络连接配置</p>
  */
 class RocketMQRouterRuleInfo extends AbstractModel
 {
@@ -108,6 +112,16 @@ class RocketMQRouterRuleInfo extends AbstractModel
     public $TenMQTTTarget;
 
     /**
+     * @var RouterNetworkConnectConfig <p>源的网络连接配置</p>
+     */
+    public $SourceNetworkConnectConfig;
+
+    /**
+     * @var RouterNetworkConnectConfig <p>目标的网络连接配置</p>
+     */
+    public $TargetNetworkConnectConfig;
+
+    /**
      * @param string $SourceType <p>源类型。<br>OPEN_SOURCE_ROCKETMQ：开源rocketmq<br>ALI_ROCKETMQ：阿里云rocketmq<br>TENCENT_ROCKETMQ：腾讯云rocketmq<br>TENCENT_MQTT：腾讯云MQTT<br>ALI_MNS：阿里云mns</p>
      * @param string $TargetType <p>目标类型。<br>枚举和SourceType字段一样</p>
      * @param string $RemarkName <p>规则备注，创建后任务后可以修改</p>
@@ -120,6 +134,8 @@ class RocketMQRouterRuleInfo extends AbstractModel
      * @param string $AliasName <p>任务别名</p>
      * @param RouterTencentMQTTSource $TenMQTTSource <p>腾讯云 MQTT 源集群信息</p>
      * @param RouterTencentMQTTTarget $TenMQTTTarget <p>腾讯云 MQTT 目标集群信息</p>
+     * @param RouterNetworkConnectConfig $SourceNetworkConnectConfig <p>源的网络连接配置</p>
+     * @param RouterNetworkConnectConfig $TargetNetworkConnectConfig <p>目标的网络连接配置</p>
      */
     function __construct()
     {
@@ -188,6 +204,16 @@ class RocketMQRouterRuleInfo extends AbstractModel
         if (array_key_exists("TenMQTTTarget",$param) and $param["TenMQTTTarget"] !== null) {
             $this->TenMQTTTarget = new RouterTencentMQTTTarget();
             $this->TenMQTTTarget->deserialize($param["TenMQTTTarget"]);
+        }
+
+        if (array_key_exists("SourceNetworkConnectConfig",$param) and $param["SourceNetworkConnectConfig"] !== null) {
+            $this->SourceNetworkConnectConfig = new RouterNetworkConnectConfig();
+            $this->SourceNetworkConnectConfig->deserialize($param["SourceNetworkConnectConfig"]);
+        }
+
+        if (array_key_exists("TargetNetworkConnectConfig",$param) and $param["TargetNetworkConnectConfig"] !== null) {
+            $this->TargetNetworkConnectConfig = new RouterNetworkConnectConfig();
+            $this->TargetNetworkConnectConfig->deserialize($param["TargetNetworkConnectConfig"]);
         }
     }
 }

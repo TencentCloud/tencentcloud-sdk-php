@@ -44,6 +44,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAutoScaleTag(integer $AutoScaleTag) 设置<p>自动扩容标识：0-非自动，1-自动</p>
  * @method string getSuspendedReason() 获取<p>流程异常原因</p>
  * @method void setSuspendedReason(string $SuspendedReason) 设置<p>流程异常原因</p>
+ * @method GrayUpgradeOperation getGrayUpgrade() 获取<p>灰度升级详情</p>
+ * @method void setGrayUpgrade(GrayUpgradeOperation $GrayUpgrade) 设置<p>灰度升级详情</p>
  */
 class Operation extends AbstractModel
 {
@@ -104,6 +106,11 @@ class Operation extends AbstractModel
     public $SuspendedReason;
 
     /**
+     * @var GrayUpgradeOperation <p>灰度升级详情</p>
+     */
+    public $GrayUpgrade;
+
+    /**
      * @param integer $Id <p>操作唯一id</p>
      * @param string $StartTime <p>操作开始时间</p>
      * @param string $Type <p>操作类型</p>
@@ -116,6 +123,7 @@ class Operation extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param integer $AutoScaleTag <p>自动扩容标识：0-非自动，1-自动</p>
      * @param string $SuspendedReason <p>流程异常原因</p>
+     * @param GrayUpgradeOperation $GrayUpgrade <p>灰度升级详情</p>
      */
     function __construct()
     {
@@ -178,6 +186,11 @@ class Operation extends AbstractModel
 
         if (array_key_exists("SuspendedReason",$param) and $param["SuspendedReason"] !== null) {
             $this->SuspendedReason = $param["SuspendedReason"];
+        }
+
+        if (array_key_exists("GrayUpgrade",$param) and $param["GrayUpgrade"] !== null) {
+            $this->GrayUpgrade = new GrayUpgradeOperation();
+            $this->GrayUpgrade->deserialize($param["GrayUpgrade"]);
         }
     }
 }

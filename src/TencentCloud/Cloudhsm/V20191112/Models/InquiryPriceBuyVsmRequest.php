@@ -20,66 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * InquiryPriceBuyVsm请求参数结构体
  *
- * @method integer getGoodsNum() 获取需购买实例的数量
- * @method void setGoodsNum(integer $GoodsNum) 设置需购买实例的数量
- * @method integer getPayMode() 获取付费模式：0表示按需计费/后付费，1表示预付费
- * @method void setPayMode(integer $PayMode) 设置付费模式：0表示按需计费/后付费，1表示预付费
- * @method string getTimeSpan() 获取商品的时间大小，整型参数，举例：当TimeSpan为1，TImeUnit为m时，表示询价购买时长为1个月时的价格
- * @method void setTimeSpan(string $TimeSpan) 设置商品的时间大小，整型参数，举例：当TimeSpan为1，TImeUnit为m时，表示询价购买时长为1个月时的价格
- * @method string getTimeUnit() 获取商品的时间单位，m表示月，y表示年
- * @method void setTimeUnit(string $TimeUnit) 设置商品的时间单位，m表示月，y表示年
- * @method string getType() 获取默认为CREATE，可选RENEW
- * @method void setType(string $Type) 设置默认为CREATE，可选RENEW
- * @method string getHsmType() 获取Hsm服务类型，可选值virtualization、physical、GHSM、EHSM、SHSM
- * @method void setHsmType(string $HsmType) 设置Hsm服务类型，可选值virtualization、physical、GHSM、EHSM、SHSM
- * @method string getCurrency() 获取货币类型，默认为CNY
- * @method void setCurrency(string $Currency) 设置货币类型，默认为CNY
+ * @method integer getGoodsNum() 获取<p>需购买实例的数量</p>
+ * @method void setGoodsNum(integer $GoodsNum) 设置<p>需购买实例的数量</p>
+ * @method integer getPayMode() 获取<p>付费模式：0表示按需计费/后付费，1表示预付费</p>
+ * @method void setPayMode(integer $PayMode) 设置<p>付费模式：0表示按需计费/后付费，1表示预付费</p>
+ * @method string getTimeSpan() 获取<p>商品的时间大小，整型参数，举例：当TimeSpan为1，TimeUnit为m时，表示询价购买时长为1个月时的价格</p>
+ * @method void setTimeSpan(string $TimeSpan) 设置<p>商品的时间大小，整型参数，举例：当TimeSpan为1，TimeUnit为m时，表示询价购买时长为1个月时的价格</p>
+ * @method string getTimeUnit() 获取<p>商品的时间单位，m表示月，y表示年</p>
+ * @method void setTimeUnit(string $TimeUnit) 设置<p>商品的时间单位，m表示月，y表示年</p>
+ * @method string getType() 获取<p>默认为CREATE，可选RENEW</p>
+ * @method void setType(string $Type) 设置<p>默认为CREATE，可选RENEW</p>
+ * @method string getHsmType() 获取<p>Hsm服务类型，可选值virtualization、physical、GHSM、EHSM、SHSM</p>
+ * @method void setHsmType(string $HsmType) 设置<p>Hsm服务类型，可选值virtualization、physical、GHSM、EHSM、SHSM</p>
+ * @method string getCurrency() 获取<p>货币类型，默认为CNY</p>
+ * @method void setCurrency(string $Currency) 设置<p>货币类型，默认为CNY</p>
  */
 class InquiryPriceBuyVsmRequest extends AbstractModel
 {
     /**
-     * @var integer 需购买实例的数量
+     * @var integer <p>需购买实例的数量</p>
      */
     public $GoodsNum;
 
     /**
-     * @var integer 付费模式：0表示按需计费/后付费，1表示预付费
+     * @var integer <p>付费模式：0表示按需计费/后付费，1表示预付费</p>
      */
     public $PayMode;
 
     /**
-     * @var string 商品的时间大小，整型参数，举例：当TimeSpan为1，TImeUnit为m时，表示询价购买时长为1个月时的价格
+     * @var string <p>商品的时间大小，整型参数，举例：当TimeSpan为1，TimeUnit为m时，表示询价购买时长为1个月时的价格</p>
      */
     public $TimeSpan;
 
     /**
-     * @var string 商品的时间单位，m表示月，y表示年
+     * @var string <p>商品的时间单位，m表示月，y表示年</p>
      */
     public $TimeUnit;
 
     /**
-     * @var string 默认为CREATE，可选RENEW
+     * @var string <p>默认为CREATE，可选RENEW</p>
      */
     public $Type;
 
     /**
-     * @var string Hsm服务类型，可选值virtualization、physical、GHSM、EHSM、SHSM
+     * @var string <p>Hsm服务类型，可选值virtualization、physical、GHSM、EHSM、SHSM</p>
      */
     public $HsmType;
 
     /**
-     * @var string 货币类型，默认为CNY
+     * @var string <p>货币类型，默认为CNY</p>
      */
     public $Currency;
 
     /**
-     * @param integer $GoodsNum 需购买实例的数量
-     * @param integer $PayMode 付费模式：0表示按需计费/后付费，1表示预付费
-     * @param string $TimeSpan 商品的时间大小，整型参数，举例：当TimeSpan为1，TImeUnit为m时，表示询价购买时长为1个月时的价格
-     * @param string $TimeUnit 商品的时间单位，m表示月，y表示年
-     * @param string $Type 默认为CREATE，可选RENEW
-     * @param string $HsmType Hsm服务类型，可选值virtualization、physical、GHSM、EHSM、SHSM
-     * @param string $Currency 货币类型，默认为CNY
+     * @param integer $GoodsNum <p>需购买实例的数量</p>
+     * @param integer $PayMode <p>付费模式：0表示按需计费/后付费，1表示预付费</p>
+     * @param string $TimeSpan <p>商品的时间大小，整型参数，举例：当TimeSpan为1，TimeUnit为m时，表示询价购买时长为1个月时的价格</p>
+     * @param string $TimeUnit <p>商品的时间单位，m表示月，y表示年</p>
+     * @param string $Type <p>默认为CREATE，可选RENEW</p>
+     * @param string $HsmType <p>Hsm服务类型，可选值virtualization、physical、GHSM、EHSM、SHSM</p>
+     * @param string $Currency <p>货币类型，默认为CNY</p>
      */
     function __construct()
     {

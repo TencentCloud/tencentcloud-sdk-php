@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeSupportedHsm请求参数结构体
  *
- * @method string getHsmType() 获取Hsm类型，可选值all、virtulization、GHSM、EHSM、SHSM
- * @method void setHsmType(string $HsmType) 设置Hsm类型，可选值all、virtulization、GHSM、EHSM、SHSM
+ * @method string getHsmType() 获取<p>Hsm类型，可选值all、virtualization、GHSM、EHSM、SHSM</p>
+ * @method void setHsmType(string $HsmType) 设置<p>Hsm类型，可选值all、virtualization、GHSM、EHSM、SHSM</p>
  */
 class DescribeSupportedHsmRequest extends AbstractModel
 {
     /**
-     * @var string Hsm类型，可选值all、virtulization、GHSM、EHSM、SHSM
+     * @var string <p>Hsm类型，可选值all、virtualization、GHSM、EHSM、SHSM</p>
      */
     public $HsmType;
 
     /**
-     * @param string $HsmType Hsm类型，可选值all、virtulization、GHSM、EHSM、SHSM
+     * @param string $HsmType <p>Hsm类型，可选值all、virtualization、GHSM、EHSM、SHSM</p>
      */
     function __construct()
     {

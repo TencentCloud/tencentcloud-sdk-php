@@ -38,8 +38,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setTranscodeDefinition(integer $TranscodeDefinition) 设置<p>允许输出的转码模板 ID。</p>
  * @method integer getImageSpriteDefinition() 获取<p>允许输出的雪碧图模板 ID。</p>
  * @method void setImageSpriteDefinition(integer $ImageSpriteDefinition) 设置<p>允许输出的雪碧图模板 ID。</p>
- * @method array getResolutionNameSet() 获取<p>播放器对不于不同分辨率的子流展示名字。</p>
- * @method void setResolutionNameSet(array $ResolutionNameSet) 设置<p>播放器对不于不同分辨率的子流展示名字。</p>
+ * @method array getResolutionNameSet() 获取<p>播放器对于不同分辨率的子流展示名字。</p>
+ * @method void setResolutionNameSet(array $ResolutionNameSet) 设置<p>播放器对于不同分辨率的子流展示名字。</p>
  * @method string getCreateTime() 获取<p>播放器配置创建时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
  * @method void setCreateTime(string $CreateTime) 设置<p>播放器配置创建时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
  * @method string getUpdateTime() 获取<p>播放器配置最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
@@ -95,7 +95,7 @@ class PlayerConfig extends AbstractModel
     public $ImageSpriteDefinition;
 
     /**
-     * @var array <p>播放器对不于不同分辨率的子流展示名字。</p>
+     * @var array <p>播放器对于不同分辨率的子流展示名字。</p>
      */
     public $ResolutionNameSet;
 
@@ -134,7 +134,7 @@ class PlayerConfig extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param integer $TranscodeDefinition <p>允许输出的转码模板 ID。</p>
      * @param integer $ImageSpriteDefinition <p>允许输出的雪碧图模板 ID。</p>
-     * @param array $ResolutionNameSet <p>播放器对不于不同分辨率的子流展示名字。</p>
+     * @param array $ResolutionNameSet <p>播放器对于不同分辨率的子流展示名字。</p>
      * @param string $CreateTime <p>播放器配置创建时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
      * @param string $UpdateTime <p>播放器配置最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
      * @param string $Domain <p>播放时使用的域名。值为 Default，表示使用<a href="https://cloud.tencent.com/document/product/266/33373">默认分发配置</a>中的域名。</p>

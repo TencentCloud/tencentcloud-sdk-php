@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeHSMBySubnetId返回参数结构体
  *
- * @method integer getTotalCount() 获取HSM数量
- * @method void setTotalCount(integer $TotalCount) 设置HSM数量
- * @method string getSubnetId() 获取作为查询条件的SubnetId
- * @method void setSubnetId(string $SubnetId) 设置作为查询条件的SubnetId
+ * @method integer getTotalCount() 获取<p>HSM数量</p>
+ * @method void setTotalCount(integer $TotalCount) 设置<p>HSM数量</p>
+ * @method string getSubnetId() 获取<p>SubnetId，可通过子网控制台查看。</p>
+ * @method void setSubnetId(string $SubnetId) 设置<p>SubnetId，可通过子网控制台查看。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeHSMBySubnetIdResponse extends AbstractModel
 {
     /**
-     * @var integer HSM数量
+     * @var integer <p>HSM数量</p>
      */
     public $TotalCount;
 
     /**
-     * @var string 作为查询条件的SubnetId
+     * @var string <p>SubnetId，可通过子网控制台查看。</p>
      */
     public $SubnetId;
 
@@ -45,8 +45,8 @@ class DescribeHSMBySubnetIdResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $TotalCount HSM数量
-     * @param string $SubnetId 作为查询条件的SubnetId
+     * @param integer $TotalCount <p>HSM数量</p>
+     * @param string $SubnetId <p>SubnetId，可通过子网控制台查看。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

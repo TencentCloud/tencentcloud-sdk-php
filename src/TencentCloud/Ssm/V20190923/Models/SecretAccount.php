@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 凭据账户信息
  *
- * @method string getAccountUin() 获取
- * @method void setAccountUin(string $AccountUin) 设置
- * @method string getAccountName() 获取
- * @method void setAccountName(string $AccountName) 设置
- * @method string getAccountAppID() 获取
- * @method void setAccountAppID(string $AccountAppID) 设置
+ * @method string getAccountUin() 获取<p>凭据拥有者账号的主账号 UIN。</p>
+ * @method void setAccountUin(string $AccountUin) 设置<p>凭据拥有者账号的主账号 UIN。</p>
+ * @method string getAccountName() 获取<p>凭据拥有者账号的名称。</p><p>拥有者为请求者本人（单账号场景）时，没有名称数据来源，返回空字符串。</p>
+ * @method void setAccountName(string $AccountName) 设置<p>凭据拥有者账号的名称。</p><p>拥有者为请求者本人（单账号场景）时，没有名称数据来源，返回空字符串。</p>
+ * @method string getAccountAppID() 获取<p>凭据拥有者账号的 AppID。</p>
+ * @method void setAccountAppID(string $AccountAppID) 设置<p>凭据拥有者账号的 AppID。</p>
  */
 class SecretAccount extends AbstractModel
 {
     /**
-     * @var string 
+     * @var string <p>凭据拥有者账号的主账号 UIN。</p>
      */
     public $AccountUin;
 
     /**
-     * @var string 
+     * @var string <p>凭据拥有者账号的名称。</p><p>拥有者为请求者本人（单账号场景）时，没有名称数据来源，返回空字符串。</p>
      */
     public $AccountName;
 
     /**
-     * @var string 
+     * @var string <p>凭据拥有者账号的 AppID。</p>
      */
     public $AccountAppID;
 
     /**
-     * @param string $AccountUin 
-     * @param string $AccountName 
-     * @param string $AccountAppID 
+     * @param string $AccountUin <p>凭据拥有者账号的主账号 UIN。</p>
+     * @param string $AccountName <p>凭据拥有者账号的名称。</p><p>拥有者为请求者本人（单账号场景）时，没有名称数据来源，返回空字符串。</p>
+     * @param string $AccountAppID <p>凭据拥有者账号的 AppID。</p>
      */
     function __construct()
     {

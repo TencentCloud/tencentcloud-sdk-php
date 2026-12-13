@@ -60,6 +60,14 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setSourceConsumeConcurrentThreadCount(integer $SourceConsumeConcurrentThreadCount) 设置<p>消费者并发数，0 ～ 100</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method boolean getAliYunServerlessPublicEndpoint() 获取<p>是否使用阿里云 5.x Serverless 接入</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setAliYunServerlessPublicEndpoint(boolean $AliYunServerlessPublicEndpoint) 设置<p>是否使用阿里云 5.x Serverless 接入</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getPayloadSql() 获取<p>消息体过滤与转换表达式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setPayloadSql(string $PayloadSql) 设置<p>消息体过滤与转换表达式</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class RouterRocketMQSource extends AbstractModel
 {
@@ -124,6 +132,18 @@ class RouterRocketMQSource extends AbstractModel
     public $SourceConsumeConcurrentThreadCount;
 
     /**
+     * @var boolean <p>是否使用阿里云 5.x Serverless 接入</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $AliYunServerlessPublicEndpoint;
+
+    /**
+     * @var string <p>消息体过滤与转换表达式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $PayloadSql;
+
+    /**
      * @param string $AccessKey <p>access key</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $FilterExpression <p>过滤表达式, 参考：https://github.com/apache/rocketmq/blob/develop/common/src/main/java/org/apache/rocketmq/common/filter/ExpressionType.java</p>
@@ -143,6 +163,10 @@ class RouterRocketMQSource extends AbstractModel
      * @param string $Namespace <p>4.X的命名空间，没有使用则留空，5.X也留空。<br> naemspace 需要包含MQ_INST那部分. 比如：MQ_INST_rocketmxxx57d53rnn5_tiger_namespace</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param integer $SourceConsumeConcurrentThreadCount <p>消费者并发数，0 ～ 100</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param boolean $AliYunServerlessPublicEndpoint <p>是否使用阿里云 5.x Serverless 接入</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $PayloadSql <p>消息体过滤与转换表达式</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -196,6 +220,14 @@ class RouterRocketMQSource extends AbstractModel
 
         if (array_key_exists("SourceConsumeConcurrentThreadCount",$param) and $param["SourceConsumeConcurrentThreadCount"] !== null) {
             $this->SourceConsumeConcurrentThreadCount = $param["SourceConsumeConcurrentThreadCount"];
+        }
+
+        if (array_key_exists("AliYunServerlessPublicEndpoint",$param) and $param["AliYunServerlessPublicEndpoint"] !== null) {
+            $this->AliYunServerlessPublicEndpoint = $param["AliYunServerlessPublicEndpoint"];
+        }
+
+        if (array_key_exists("PayloadSql",$param) and $param["PayloadSql"] !== null) {
+            $this->PayloadSql = $param["PayloadSql"];
         }
     }
 }

@@ -50,6 +50,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setMaximumElasticStorage(integer $MaximumElasticStorage) 设置<p>弹性存储集群最大存储规格；固定存储该值为0</p>
  * @method integer getTotalTps() 获取<p>当前集群可使用的全量TPS，包括弹性TPS</p>
  * @method void setTotalTps(integer $TotalTps) 设置<p>当前集群可使用的全量TPS，包括弹性TPS</p>
+ * @method integer getTopicsPartitionsUsed() 获取<p>集群当前已使用的总分区数</p>
+ * @method void setTopicsPartitionsUsed(integer $TopicsPartitionsUsed) 设置<p>集群当前已使用的总分区数</p>
+ * @method integer getTopicsUsed() 获取<p>主题已使用数</p>
+ * @method void setTopicsUsed(integer $TopicsUsed) 设置<p>主题已使用数</p>
+ * @method integer getMaxTopicsUpperBound() 获取<p>主题可调整上限</p>
+ * @method void setMaxTopicsUpperBound(integer $MaxTopicsUpperBound) 设置<p>主题可调整上限</p>
  */
 class PulsarProClusterSpecInfo extends AbstractModel
 {
@@ -121,6 +127,21 @@ class PulsarProClusterSpecInfo extends AbstractModel
     public $TotalTps;
 
     /**
+     * @var integer <p>集群当前已使用的总分区数</p>
+     */
+    public $TopicsPartitionsUsed;
+
+    /**
+     * @var integer <p>主题已使用数</p>
+     */
+    public $TopicsUsed;
+
+    /**
+     * @var integer <p>主题可调整上限</p>
+     */
+    public $MaxTopicsUpperBound;
+
+    /**
      * @param string $SpecName <p>集群规格名称</p>
      * @param integer $MaxTps <p>峰值tps</p>
      * @param integer $MaxBandWidth <p>峰值带宽。单位：mbps</p>
@@ -136,6 +157,9 @@ class PulsarProClusterSpecInfo extends AbstractModel
      * @param integer $BrokerMaxConnectionsPerIp <p>单IP最大链接数</p>
      * @param integer $MaximumElasticStorage <p>弹性存储集群最大存储规格；固定存储该值为0</p>
      * @param integer $TotalTps <p>当前集群可使用的全量TPS，包括弹性TPS</p>
+     * @param integer $TopicsPartitionsUsed <p>集群当前已使用的总分区数</p>
+     * @param integer $TopicsUsed <p>主题已使用数</p>
+     * @param integer $MaxTopicsUpperBound <p>主题可调整上限</p>
      */
     function __construct()
     {
@@ -200,6 +224,18 @@ class PulsarProClusterSpecInfo extends AbstractModel
 
         if (array_key_exists("TotalTps",$param) and $param["TotalTps"] !== null) {
             $this->TotalTps = $param["TotalTps"];
+        }
+
+        if (array_key_exists("TopicsPartitionsUsed",$param) and $param["TopicsPartitionsUsed"] !== null) {
+            $this->TopicsPartitionsUsed = $param["TopicsPartitionsUsed"];
+        }
+
+        if (array_key_exists("TopicsUsed",$param) and $param["TopicsUsed"] !== null) {
+            $this->TopicsUsed = $param["TopicsUsed"];
+        }
+
+        if (array_key_exists("MaxTopicsUpperBound",$param) and $param["MaxTopicsUpperBound"] !== null) {
+            $this->MaxTopicsUpperBound = $param["MaxTopicsUpperBound"];
         }
     }
 }

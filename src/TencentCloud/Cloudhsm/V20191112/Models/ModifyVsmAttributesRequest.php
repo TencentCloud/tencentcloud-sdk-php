@@ -20,78 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyVsmAttributes请求参数结构体
  *
- * @method string getResourceId() 获取资源Id
- * @method void setResourceId(string $ResourceId) 设置资源Id
- * @method array getType() 获取UpdateResourceName-修改资源名称,
-UpdateSgIds-修改安全组名称,
-UpdateNetWork-修改网络,
-Default-默认不修改
- * @method void setType(array $Type) 设置UpdateResourceName-修改资源名称,
-UpdateSgIds-修改安全组名称,
-UpdateNetWork-修改网络,
-Default-默认不修改
- * @method string getResourceName() 获取资源名称
- * @method void setResourceName(string $ResourceName) 设置资源名称
- * @method array getSgIds() 获取安全组Id
- * @method void setSgIds(array $SgIds) 设置安全组Id
- * @method string getVpcId() 获取虚拟专网Id
- * @method void setVpcId(string $VpcId) 设置虚拟专网Id
- * @method string getSubnetId() 获取子网Id
- * @method void setSubnetId(string $SubnetId) 设置子网Id
- * @method integer getAlarmStatus() 获取告警开关，0表示关闭告警，1表示启用告警
- * @method void setAlarmStatus(integer $AlarmStatus) 设置告警开关，0表示关闭告警，1表示启用告警
+ * @method string getResourceId() 获取<p>资源Id</p>
+ * @method void setResourceId(string $ResourceId) 设置<p>资源Id</p>
+ * @method array getType() 获取<p>UpdateResourceName-修改资源名称,<br>UpdateSgIds-修改安全组名称,<br>UpdateNetWork-修改网络,<br>Default-默认不修改</p>
+ * @method void setType(array $Type) 设置<p>UpdateResourceName-修改资源名称,<br>UpdateSgIds-修改安全组名称,<br>UpdateNetWork-修改网络,<br>Default-默认不修改</p>
+ * @method string getResourceName() 获取<p>资源名称</p>
+ * @method void setResourceName(string $ResourceName) 设置<p>资源名称</p>
+ * @method array getSgIds() 获取<p>安全组Id，可通过查询安全组列表接口或安全组控制台获取。</p>
+ * @method void setSgIds(array $SgIds) 设置<p>安全组Id，可通过查询安全组列表接口或安全组控制台获取。</p>
+ * @method string getVpcId() 获取<p>VpcId，可通过查询私有网络列表接口获取或在VPC控制台查看。</p>
+ * @method void setVpcId(string $VpcId) 设置<p>VpcId，可通过查询私有网络列表接口获取或在VPC控制台查看。</p>
+ * @method string getSubnetId() 获取<p>子网Id，通过查询子网列表接口获取或在子网控制台查看。</p>
+ * @method void setSubnetId(string $SubnetId) 设置<p>子网Id，通过查询子网列表接口获取或在子网控制台查看。</p>
+ * @method integer getAlarmStatus() 获取<p>告警开关，0表示关闭告警，1表示启用告警</p>
+ * @method void setAlarmStatus(integer $AlarmStatus) 设置<p>告警开关，0表示关闭告警，1表示启用告警</p>
  */
 class ModifyVsmAttributesRequest extends AbstractModel
 {
     /**
-     * @var string 资源Id
+     * @var string <p>资源Id</p>
      */
     public $ResourceId;
 
     /**
-     * @var array UpdateResourceName-修改资源名称,
-UpdateSgIds-修改安全组名称,
-UpdateNetWork-修改网络,
-Default-默认不修改
+     * @var array <p>UpdateResourceName-修改资源名称,<br>UpdateSgIds-修改安全组名称,<br>UpdateNetWork-修改网络,<br>Default-默认不修改</p>
      */
     public $Type;
 
     /**
-     * @var string 资源名称
+     * @var string <p>资源名称</p>
      */
     public $ResourceName;
 
     /**
-     * @var array 安全组Id
+     * @var array <p>安全组Id，可通过查询安全组列表接口或安全组控制台获取。</p>
      */
     public $SgIds;
 
     /**
-     * @var string 虚拟专网Id
+     * @var string <p>VpcId，可通过查询私有网络列表接口获取或在VPC控制台查看。</p>
      */
     public $VpcId;
 
     /**
-     * @var string 子网Id
+     * @var string <p>子网Id，通过查询子网列表接口获取或在子网控制台查看。</p>
      */
     public $SubnetId;
 
     /**
-     * @var integer 告警开关，0表示关闭告警，1表示启用告警
+     * @var integer <p>告警开关，0表示关闭告警，1表示启用告警</p>
      */
     public $AlarmStatus;
 
     /**
-     * @param string $ResourceId 资源Id
-     * @param array $Type UpdateResourceName-修改资源名称,
-UpdateSgIds-修改安全组名称,
-UpdateNetWork-修改网络,
-Default-默认不修改
-     * @param string $ResourceName 资源名称
-     * @param array $SgIds 安全组Id
-     * @param string $VpcId 虚拟专网Id
-     * @param string $SubnetId 子网Id
-     * @param integer $AlarmStatus 告警开关，0表示关闭告警，1表示启用告警
+     * @param string $ResourceId <p>资源Id</p>
+     * @param array $Type <p>UpdateResourceName-修改资源名称,<br>UpdateSgIds-修改安全组名称,<br>UpdateNetWork-修改网络,<br>Default-默认不修改</p>
+     * @param string $ResourceName <p>资源名称</p>
+     * @param array $SgIds <p>安全组Id，可通过查询安全组列表接口或安全组控制台获取。</p>
+     * @param string $VpcId <p>VpcId，可通过查询私有网络列表接口获取或在VPC控制台查看。</p>
+     * @param string $SubnetId <p>子网Id，通过查询子网列表接口获取或在子网控制台查看。</p>
+     * @param integer $AlarmStatus <p>告警开关，0表示关闭告警，1表示启用告警</p>
      */
     function __construct()
     {

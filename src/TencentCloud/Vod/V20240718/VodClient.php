@@ -37,7 +37,7 @@ use TencentCloud\Vod\V20240718\Models as Models;
 
 注：
 - 本接口仅用于专业版应用。
- * @method Models\ModifyIncrementalMigrationStrategyResponse ModifyIncrementalMigrationStrategy(Models\ModifyIncrementalMigrationStrategyRequest $req) 创建增量迁移策略。
+ * @method Models\ModifyIncrementalMigrationStrategyResponse ModifyIncrementalMigrationStrategy(Models\ModifyIncrementalMigrationStrategyRequest $req) 修改增量迁移策略。
  */
 
 class VodClient extends AbstractClient

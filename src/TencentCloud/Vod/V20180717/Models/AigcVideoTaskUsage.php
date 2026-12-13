@@ -30,8 +30,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setInputSeconds(integer $InputSeconds) 设置<p>输入视频的时长。</p><p>单位：秒。</p><p> 仅使用 Hailuo(H3/H3-Max)、wand-vega-video(1.0-lite/1.0-pro/1.5-pro)、Wan(3.0/3.0-prime) 时取值有效。</p>
  * @method integer getOutputSeconds() 获取<p>输出视频时长。</p><p>单位：秒。</p><p>所有模型版本取值均有效。</p>
  * @method void setOutputSeconds(integer $OutputSeconds) 设置<p>输出视频时长。</p><p>单位：秒。</p><p>所有模型版本取值均有效。</p>
- * @method integer getTotalSeconds() 获取<p>输入输出总时长。</p><p>默认值：秒。</p><p> 仅使用 Hailuo(H3/H3-Max)、wand-vega-video(1.0-lite/1.0-pro/1.5-pro)、Wan(3.0/3.0-prime) 时取值有效。</p>
- * @method void setTotalSeconds(integer $TotalSeconds) 设置<p>输入输出总时长。</p><p>默认值：秒。</p><p> 仅使用 Hailuo(H3/H3-Max)、wand-vega-video(1.0-lite/1.0-pro/1.5-pro)、Wan(3.0/3.0-prime) 时取值有效。</p>
+ * @method integer getTotalSeconds() 获取<p>输入输出总时长，单位：秒。</p><p>默认值：秒。</p><p> 仅使用 Hailuo(H3/H3-Max)、wand-vega-video(1.0-lite/1.0-pro/1.5-pro)、Wan(3.0/3.0-prime) 时取值有效。</p>
+ * @method void setTotalSeconds(integer $TotalSeconds) 设置<p>输入输出总时长，单位：秒。</p><p>默认值：秒。</p><p> 仅使用 Hailuo(H3/H3-Max)、wand-vega-video(1.0-lite/1.0-pro/1.5-pro)、Wan(3.0/3.0-prime) 时取值有效。</p>
  */
 class AigcVideoTaskUsage extends AbstractModel
 {
@@ -61,7 +61,7 @@ class AigcVideoTaskUsage extends AbstractModel
     public $OutputSeconds;
 
     /**
-     * @var integer <p>输入输出总时长。</p><p>默认值：秒。</p><p> 仅使用 Hailuo(H3/H3-Max)、wand-vega-video(1.0-lite/1.0-pro/1.5-pro)、Wan(3.0/3.0-prime) 时取值有效。</p>
+     * @var integer <p>输入输出总时长，单位：秒。</p><p>默认值：秒。</p><p> 仅使用 Hailuo(H3/H3-Max)、wand-vega-video(1.0-lite/1.0-pro/1.5-pro)、Wan(3.0/3.0-prime) 时取值有效。</p>
      */
     public $TotalSeconds;
 
@@ -71,7 +71,7 @@ class AigcVideoTaskUsage extends AbstractModel
      * @param integer $InputImageCount <p>输入图片数目。</p><p>仅使用 Hailuo(H3/H3-Max)、wand-vega-video(1.0-lite) 时取值有效。</p>
      * @param integer $InputSeconds <p>输入视频的时长。</p><p>单位：秒。</p><p> 仅使用 Hailuo(H3/H3-Max)、wand-vega-video(1.0-lite/1.0-pro/1.5-pro)、Wan(3.0/3.0-prime) 时取值有效。</p>
      * @param integer $OutputSeconds <p>输出视频时长。</p><p>单位：秒。</p><p>所有模型版本取值均有效。</p>
-     * @param integer $TotalSeconds <p>输入输出总时长。</p><p>默认值：秒。</p><p> 仅使用 Hailuo(H3/H3-Max)、wand-vega-video(1.0-lite/1.0-pro/1.5-pro)、Wan(3.0/3.0-prime) 时取值有效。</p>
+     * @param integer $TotalSeconds <p>输入输出总时长，单位：秒。</p><p>默认值：秒。</p><p> 仅使用 Hailuo(H3/H3-Max)、wand-vega-video(1.0-lite/1.0-pro/1.5-pro)、Wan(3.0/3.0-prime) 时取值有效。</p>
      */
     function __construct()
     {

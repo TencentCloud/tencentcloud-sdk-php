@@ -20,66 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * RocketMQ消费组配置信息
  *
- * @method string getNamespace() 获取命名空间
- * @method void setNamespace(string $Namespace) 设置命名空间
- * @method string getGroupName() 获取消费组名称
- * @method void setGroupName(string $GroupName) 设置消费组名称
- * @method boolean getConsumeBroadcastEnable() 获取是否开启广播消费
- * @method void setConsumeBroadcastEnable(boolean $ConsumeBroadcastEnable) 设置是否开启广播消费
- * @method boolean getConsumeEnable() 获取是否开启消费
- * @method void setConsumeEnable(boolean $ConsumeEnable) 设置是否开启消费
- * @method string getRemark() 获取备注信息
- * @method void setRemark(string $Remark) 设置备注信息
- * @method string getConsumerGroupType() 获取协议类型，支持以下枚举值
-TCP;
-HTTP;
- * @method void setConsumerGroupType(string $ConsumerGroupType) 设置协议类型，支持以下枚举值
-TCP;
-HTTP;
+ * @method string getNamespace() 获取<p>命名空间</p>
+ * @method void setNamespace(string $Namespace) 设置<p>命名空间</p>
+ * @method string getGroupName() 获取<p>消费组名称</p>
+ * @method void setGroupName(string $GroupName) 设置<p>消费组名称</p>
+ * @method boolean getConsumeBroadcastEnable() 获取<p>是否开启广播消费</p>
+ * @method void setConsumeBroadcastEnable(boolean $ConsumeBroadcastEnable) 设置<p>是否开启广播消费</p>
+ * @method boolean getConsumeEnable() 获取<p>是否开启消费</p>
+ * @method void setConsumeEnable(boolean $ConsumeEnable) 设置<p>是否开启消费</p>
+ * @method string getRemark() 获取<p>备注信息</p>
+ * @method void setRemark(string $Remark) 设置<p>备注信息</p>
+ * @method string getConsumerGroupType() 获取<p>协议类型，支持以下枚举值<br>TCP;<br>HTTP;</p>
+ * @method void setConsumerGroupType(string $ConsumerGroupType) 设置<p>协议类型，支持以下枚举值<br>TCP;<br>HTTP;</p>
+ * @method array getTagList() 获取<p>绑定的标签列表</p>
+ * @method void setTagList(array $TagList) 设置<p>绑定的标签列表</p>
  */
 class RocketMQGroupConfig extends AbstractModel
 {
     /**
-     * @var string 命名空间
+     * @var string <p>命名空间</p>
      */
     public $Namespace;
 
     /**
-     * @var string 消费组名称
+     * @var string <p>消费组名称</p>
      */
     public $GroupName;
 
     /**
-     * @var boolean 是否开启广播消费
+     * @var boolean <p>是否开启广播消费</p>
      */
     public $ConsumeBroadcastEnable;
 
     /**
-     * @var boolean 是否开启消费
+     * @var boolean <p>是否开启消费</p>
      */
     public $ConsumeEnable;
 
     /**
-     * @var string 备注信息
+     * @var string <p>备注信息</p>
      */
     public $Remark;
 
     /**
-     * @var string 协议类型，支持以下枚举值
-TCP;
-HTTP;
+     * @var string <p>协议类型，支持以下枚举值<br>TCP;<br>HTTP;</p>
      */
     public $ConsumerGroupType;
 
     /**
-     * @param string $Namespace 命名空间
-     * @param string $GroupName 消费组名称
-     * @param boolean $ConsumeBroadcastEnable 是否开启广播消费
-     * @param boolean $ConsumeEnable 是否开启消费
-     * @param string $Remark 备注信息
-     * @param string $ConsumerGroupType 协议类型，支持以下枚举值
-TCP;
-HTTP;
+     * @var array <p>绑定的标签列表</p>
+     */
+    public $TagList;
+
+    /**
+     * @param string $Namespace <p>命名空间</p>
+     * @param string $GroupName <p>消费组名称</p>
+     * @param boolean $ConsumeBroadcastEnable <p>是否开启广播消费</p>
+     * @param boolean $ConsumeEnable <p>是否开启消费</p>
+     * @param string $Remark <p>备注信息</p>
+     * @param string $ConsumerGroupType <p>协议类型，支持以下枚举值<br>TCP;<br>HTTP;</p>
+     * @param array $TagList <p>绑定的标签列表</p>
      */
     function __construct()
     {
@@ -116,6 +116,15 @@ HTTP;
 
         if (array_key_exists("ConsumerGroupType",$param) and $param["ConsumerGroupType"] !== null) {
             $this->ConsumerGroupType = $param["ConsumerGroupType"];
+        }
+
+        if (array_key_exists("TagList",$param) and $param["TagList"] !== null) {
+            $this->TagList = [];
+            foreach ($param["TagList"] as $key => $value){
+                $obj = new Tag();
+                $obj->deserialize($value);
+                array_push($this->TagList, $obj);
+            }
         }
     }
 }

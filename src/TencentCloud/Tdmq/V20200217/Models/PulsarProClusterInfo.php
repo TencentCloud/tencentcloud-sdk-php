@@ -68,6 +68,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setEncryptionStatus(integer $EncryptionStatus) 设置<p>是否开启数据加密</p><p>枚举值：</p><ul><li>0： 关闭数据加密</li><li>1： 开启数据加密</li></ul>
  * @method integer getAutoExpansionEnabled() 获取<p>是否开启磁盘自动扩容。枚举值：0-关闭，1-开启</p>
  * @method void setAutoExpansionEnabled(integer $AutoExpansionEnabled) 设置<p>是否开启磁盘自动扩容。枚举值：0-关闭，1-开启</p>
+ * @method integer getPayMode() 获取<p>付费类型，0：按量 ，1：包年包月</p><p>枚举值：</p><ul><li>1： 包年包月</li></ul>
+ * @method void setPayMode(integer $PayMode) 设置<p>付费类型，0：按量 ，1：包年包月</p><p>枚举值：</p><ul><li>1： 包年包月</li></ul>
  */
 class PulsarProClusterInfo extends AbstractModel
 {
@@ -168,6 +170,11 @@ class PulsarProClusterInfo extends AbstractModel
     public $AutoExpansionEnabled;
 
     /**
+     * @var integer <p>付费类型，0：按量 ，1：包年包月</p><p>枚举值：</p><ul><li>1： 包年包月</li></ul>
+     */
+    public $PayMode;
+
+    /**
      * @param string $ClusterId <p>集群Id。</p>
      * @param string $ClusterName <p>集群名称。</p>
      * @param string $Remark <p>说明信息。</p>
@@ -192,6 +199,7 @@ class PulsarProClusterInfo extends AbstractModel
      * @param integer $ElasticTpsEnabled <p>是否开启弹性tps</p><p>枚举值：</p><ul><li>0： 关闭</li><li>1： 开启</li></ul>
      * @param integer $EncryptionStatus <p>是否开启数据加密</p><p>枚举值：</p><ul><li>0： 关闭数据加密</li><li>1： 开启数据加密</li></ul>
      * @param integer $AutoExpansionEnabled <p>是否开启磁盘自动扩容。枚举值：0-关闭，1-开启</p>
+     * @param integer $PayMode <p>付费类型，0：按量 ，1：包年包月</p><p>枚举值：</p><ul><li>1： 包年包月</li></ul>
      */
     function __construct()
     {
@@ -281,6 +289,10 @@ class PulsarProClusterInfo extends AbstractModel
 
         if (array_key_exists("AutoExpansionEnabled",$param) and $param["AutoExpansionEnabled"] !== null) {
             $this->AutoExpansionEnabled = $param["AutoExpansionEnabled"];
+        }
+
+        if (array_key_exists("PayMode",$param) and $param["PayMode"] !== null) {
+            $this->PayMode = $param["PayMode"];
         }
     }
 }

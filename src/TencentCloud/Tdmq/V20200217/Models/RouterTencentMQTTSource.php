@@ -52,6 +52,10 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setEndpoint(string $Endpoint) 设置<p>MQTT集群接入点信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getPayloadSql() 获取<p>消息体过滤与转换表达式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setPayloadSql(string $PayloadSql) 设置<p>消息体过滤与转换表达式</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class RouterTencentMQTTSource extends AbstractModel
 {
@@ -104,6 +108,12 @@ class RouterTencentMQTTSource extends AbstractModel
     public $Endpoint;
 
     /**
+     * @var string <p>消息体过滤与转换表达式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $PayloadSql;
+
+    /**
      * @param string $ClusterId <p>MQTT 集群ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $Topic <p>主题名</p>
@@ -119,6 +129,8 @@ class RouterTencentMQTTSource extends AbstractModel
      * @param integer $FilterFromTimestampMs <p>过滤时间，毫秒时间戳</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $Endpoint <p>MQTT集群接入点信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $PayloadSql <p>消息体过滤与转换表达式</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -164,6 +176,10 @@ class RouterTencentMQTTSource extends AbstractModel
 
         if (array_key_exists("Endpoint",$param) and $param["Endpoint"] !== null) {
             $this->Endpoint = $param["Endpoint"];
+        }
+
+        if (array_key_exists("PayloadSql",$param) and $param["PayloadSql"] !== null) {
+            $this->PayloadSql = $param["PayloadSql"];
         }
     }
 }

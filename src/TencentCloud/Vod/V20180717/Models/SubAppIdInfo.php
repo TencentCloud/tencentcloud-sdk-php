@@ -20,110 +20,82 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 子应用信息。
  *
- * @method integer getSubAppId() 获取子应用 ID。
- * @method void setSubAppId(integer $SubAppId) 设置子应用 ID。
- * @method string getSubAppIdName() 获取子应用名称。
- * @method void setSubAppIdName(string $SubAppIdName) 设置子应用名称。
- * @method string getDescription() 获取子应用简介。
- * @method void setDescription(string $Description) 设置子应用简介。
- * @method string getCreateTime() 获取子应用创建时间，采用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
- * @method void setCreateTime(string $CreateTime) 设置子应用创建时间，采用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
- * @method string getStatus() 获取子应用状态，有效值：
-<li>On：启用；</li>
-<li>Off：停用。</li>
-<li>Destroying：销毁中。</li>
-<li>Destroyed：销毁完成。</li>
- * @method void setStatus(string $Status) 设置子应用状态，有效值：
-<li>On：启用；</li>
-<li>Off：停用。</li>
-<li>Destroying：销毁中。</li>
-<li>Destroyed：销毁完成。</li>
- * @method string getName() 获取子应用名称（该字段已不推荐使用，建议使用新的子应用名称字段 SubAppIdName）。
- * @method void setName(string $Name) 设置子应用名称（该字段已不推荐使用，建议使用新的子应用名称字段 SubAppIdName）。
- * @method string getMode() 获取此应用的模式，可选值为：
-- fileid：仅FileID模式
-- - fileid+path：FileID & Path模式
-留空时默认选择仅FileID模式
- * @method void setMode(string $Mode) 设置此应用的模式，可选值为：
-- fileid：仅FileID模式
-- - fileid+path：FileID & Path模式
-留空时默认选择仅FileID模式
- * @method array getStorageRegions() 获取子应用已启用的存储地域。
- * @method void setStorageRegions(array $StorageRegions) 设置子应用已启用的存储地域。
- * @method array getTags() 获取子应用绑定的tag。
- * @method void setTags(array $Tags) 设置子应用绑定的tag。
+ * @method integer getSubAppId() 获取<p>子应用 ID。</p>
+ * @method void setSubAppId(integer $SubAppId) 设置<p>子应用 ID。</p>
+ * @method string getSubAppIdName() 获取<p>子应用名称。</p>
+ * @method void setSubAppIdName(string $SubAppIdName) 设置<p>子应用名称。</p>
+ * @method string getDescription() 获取<p>子应用简介。</p>
+ * @method void setDescription(string $Description) 设置<p>子应用简介。</p>
+ * @method string getCreateTime() 获取<p>子应用创建时间，采用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
+ * @method void setCreateTime(string $CreateTime) 设置<p>子应用创建时间，采用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
+ * @method string getStatus() 获取<p>子应用状态，有效值：</p><li>On：启用；</li><li>Off：停用。</li><li>Destroying：销毁中。</li><li>Destroyed：销毁完成。</li>
+ * @method void setStatus(string $Status) 设置<p>子应用状态，有效值：</p><li>On：启用；</li><li>Off：停用。</li><li>Destroying：销毁中。</li><li>Destroyed：销毁完成。</li>
+ * @method string getName() 获取<p>子应用名称（该字段已不推荐使用，建议使用新的子应用名称字段 SubAppIdName）。</p>
+ * @method void setName(string $Name) 设置<p>子应用名称（该字段已不推荐使用，建议使用新的子应用名称字段 SubAppIdName）。</p>
+ * @method string getMode() 获取<p>此应用的模式，可选值为：</p><ul><li>fileid：仅FileID模式</li><li><ul><li>fileid+path：FileID &amp; Path模式<br>留空时默认选择仅FileID模式</li></ul></li></ul>
+ * @method void setMode(string $Mode) 设置<p>此应用的模式，可选值为：</p><ul><li>fileid：仅FileID模式</li><li><ul><li>fileid+path：FileID &amp; Path模式<br>留空时默认选择仅FileID模式</li></ul></li></ul>
+ * @method array getStorageRegions() 获取<p>子应用已启用的存储地域。</p>
+ * @method void setStorageRegions(array $StorageRegions) 设置<p>子应用已启用的存储地域。</p>
+ * @method array getTags() 获取<p>子应用绑定的tag。</p>
+ * @method void setTags(array $Tags) 设置<p>子应用绑定的tag。</p>
  */
 class SubAppIdInfo extends AbstractModel
 {
     /**
-     * @var integer 子应用 ID。
+     * @var integer <p>子应用 ID。</p>
      */
     public $SubAppId;
 
     /**
-     * @var string 子应用名称。
+     * @var string <p>子应用名称。</p>
      */
     public $SubAppIdName;
 
     /**
-     * @var string 子应用简介。
+     * @var string <p>子应用简介。</p>
      */
     public $Description;
 
     /**
-     * @var string 子应用创建时间，采用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
+     * @var string <p>子应用创建时间，采用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
      */
     public $CreateTime;
 
     /**
-     * @var string 子应用状态，有效值：
-<li>On：启用；</li>
-<li>Off：停用。</li>
-<li>Destroying：销毁中。</li>
-<li>Destroyed：销毁完成。</li>
+     * @var string <p>子应用状态，有效值：</p><li>On：启用；</li><li>Off：停用。</li><li>Destroying：销毁中。</li><li>Destroyed：销毁完成。</li>
      */
     public $Status;
 
     /**
-     * @var string 子应用名称（该字段已不推荐使用，建议使用新的子应用名称字段 SubAppIdName）。
+     * @var string <p>子应用名称（该字段已不推荐使用，建议使用新的子应用名称字段 SubAppIdName）。</p>
      */
     public $Name;
 
     /**
-     * @var string 此应用的模式，可选值为：
-- fileid：仅FileID模式
-- - fileid+path：FileID & Path模式
-留空时默认选择仅FileID模式
+     * @var string <p>此应用的模式，可选值为：</p><ul><li>fileid：仅FileID模式</li><li><ul><li>fileid+path：FileID &amp; Path模式<br>留空时默认选择仅FileID模式</li></ul></li></ul>
      */
     public $Mode;
 
     /**
-     * @var array 子应用已启用的存储地域。
+     * @var array <p>子应用已启用的存储地域。</p>
      */
     public $StorageRegions;
 
     /**
-     * @var array 子应用绑定的tag。
+     * @var array <p>子应用绑定的tag。</p>
      */
     public $Tags;
 
     /**
-     * @param integer $SubAppId 子应用 ID。
-     * @param string $SubAppIdName 子应用名称。
-     * @param string $Description 子应用简介。
-     * @param string $CreateTime 子应用创建时间，采用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
-     * @param string $Status 子应用状态，有效值：
-<li>On：启用；</li>
-<li>Off：停用。</li>
-<li>Destroying：销毁中。</li>
-<li>Destroyed：销毁完成。</li>
-     * @param string $Name 子应用名称（该字段已不推荐使用，建议使用新的子应用名称字段 SubAppIdName）。
-     * @param string $Mode 此应用的模式，可选值为：
-- fileid：仅FileID模式
-- - fileid+path：FileID & Path模式
-留空时默认选择仅FileID模式
-     * @param array $StorageRegions 子应用已启用的存储地域。
-     * @param array $Tags 子应用绑定的tag。
+     * @param integer $SubAppId <p>子应用 ID。</p>
+     * @param string $SubAppIdName <p>子应用名称。</p>
+     * @param string $Description <p>子应用简介。</p>
+     * @param string $CreateTime <p>子应用创建时间，采用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
+     * @param string $Status <p>子应用状态，有效值：</p><li>On：启用；</li><li>Off：停用。</li><li>Destroying：销毁中。</li><li>Destroyed：销毁完成。</li>
+     * @param string $Name <p>子应用名称（该字段已不推荐使用，建议使用新的子应用名称字段 SubAppIdName）。</p>
+     * @param string $Mode <p>此应用的模式，可选值为：</p><ul><li>fileid：仅FileID模式</li><li><ul><li>fileid+path：FileID &amp; Path模式<br>留空时默认选择仅FileID模式</li></ul></li></ul>
+     * @param array $StorageRegions <p>子应用已启用的存储地域。</p>
+     * @param array $Tags <p>子应用绑定的tag。</p>
      */
     function __construct()
     {

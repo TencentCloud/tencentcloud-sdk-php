@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeRotationDetail返回参数结构体
  *
- * @method boolean getEnableRotation() 获取<p>否允许轮转，true表示开启轮转，false表示禁止轮转。</p>
- * @method void setEnableRotation(boolean $EnableRotation) 设置<p>否允许轮转，true表示开启轮转，false表示禁止轮转。</p>
+ * @method boolean getEnableRotation() 获取<p>是否允许轮转，true表示开启轮转，false表示禁止轮转。</p>
+ * @method void setEnableRotation(boolean $EnableRotation) 设置<p>是否允许轮转，true表示开启轮转，false表示禁止轮转。</p>
  * @method integer getFrequency() 获取<p>凭据配置的轮转周期。云产品凭据和访问密钥凭据以天为单位。</p>
  * @method void setFrequency(integer $Frequency) 设置<p>凭据配置的轮转周期。云产品凭据和访问密钥凭据以天为单位。</p>
  * @method string getLatestRotateTime() 获取<p>最近一次轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。</p>
@@ -34,7 +34,7 @@ use TencentCloud\Common\AbstractModel;
 class DescribeRotationDetailResponse extends AbstractModel
 {
     /**
-     * @var boolean <p>否允许轮转，true表示开启轮转，false表示禁止轮转。</p>
+     * @var boolean <p>是否允许轮转，true表示开启轮转，false表示禁止轮转。</p>
      */
     public $EnableRotation;
 
@@ -59,7 +59,7 @@ class DescribeRotationDetailResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param boolean $EnableRotation <p>否允许轮转，true表示开启轮转，false表示禁止轮转。</p>
+     * @param boolean $EnableRotation <p>是否允许轮转，true表示开启轮转，false表示禁止轮转。</p>
      * @param integer $Frequency <p>凭据配置的轮转周期。云产品凭据和访问密钥凭据以天为单位。</p>
      * @param string $LatestRotateTime <p>最近一次轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。</p>
      * @param string $NextRotateBeginTime <p>下一次开始轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。</p>

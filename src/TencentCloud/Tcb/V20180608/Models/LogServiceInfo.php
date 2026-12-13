@@ -20,58 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 云日志服务相关信息
  *
- * @method string getLogsetName() 获取log名
- * @method void setLogsetName(string $LogsetName) 设置log名
- * @method string getLogsetId() 获取log-id
- * @method void setLogsetId(string $LogsetId) 设置log-id
- * @method string getTopicName() 获取topic名
- * @method void setTopicName(string $TopicName) 设置topic名
- * @method string getTopicId() 获取topic-id
- * @method void setTopicId(string $TopicId) 设置topic-id
- * @method string getRegion() 获取cls日志所属地域
- * @method void setRegion(string $Region) 设置cls日志所属地域
- * @method integer getPeriod() 获取topic保存时长 默认7天
- * @method void setPeriod(integer $Period) 设置topic保存时长 默认7天
+ * @method string getLogsetName() 获取<p>log名</p>
+ * @method void setLogsetName(string $LogsetName) 设置<p>log名</p>
+ * @method string getLogsetId() 获取<p>log-id</p>
+ * @method void setLogsetId(string $LogsetId) 设置<p>log-id</p>
+ * @method string getTopicName() 获取<p>topic名</p>
+ * @method void setTopicName(string $TopicName) 设置<p>topic名</p>
+ * @method string getTopicId() 获取<p>topic-id</p>
+ * @method void setTopicId(string $TopicId) 设置<p>topic-id</p>
+ * @method string getRegion() 获取<p>cls日志所属地域</p>
+ * @method void setRegion(string $Region) 设置<p>cls日志所属地域</p>
+ * @method integer getPeriod() 获取<p>topic保存时长 默认7天</p>
+ * @method void setPeriod(integer $Period) 设置<p>topic保存时长 默认7天</p>
  */
 class LogServiceInfo extends AbstractModel
 {
     /**
-     * @var string log名
+     * @var string <p>log名</p>
      */
     public $LogsetName;
 
     /**
-     * @var string log-id
+     * @var string <p>log-id</p>
      */
     public $LogsetId;
 
     /**
-     * @var string topic名
+     * @var string <p>topic名</p>
      */
     public $TopicName;
 
     /**
-     * @var string topic-id
+     * @var string <p>topic-id</p>
      */
     public $TopicId;
 
     /**
-     * @var string cls日志所属地域
+     * @var string <p>cls日志所属地域</p>
      */
     public $Region;
 
     /**
-     * @var integer topic保存时长 默认7天
+     * @var integer <p>topic保存时长 默认7天</p>
      */
     public $Period;
 
     /**
-     * @param string $LogsetName log名
-     * @param string $LogsetId log-id
-     * @param string $TopicName topic名
-     * @param string $TopicId topic-id
-     * @param string $Region cls日志所属地域
-     * @param integer $Period topic保存时长 默认7天
+     * @param string $LogsetName <p>log名</p>
+     * @param string $LogsetId <p>log-id</p>
+     * @param string $TopicName <p>topic名</p>
+     * @param string $TopicId <p>topic-id</p>
+     * @param string $Region <p>cls日志所属地域</p>
+     * @param integer $Period <p>topic保存时长 默认7天</p>
      */
     function __construct()
     {

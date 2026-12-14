@@ -20,58 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 登录日志
  *
- * @method string getUserName() 获取用户名
- * @method void setUserName(string $UserName) 设置用户名
- * @method string getRealName() 获取姓名
- * @method void setRealName(string $RealName) 设置姓名
- * @method string getTime() 获取操作时间
- * @method void setTime(string $Time) 设置操作时间
- * @method string getSourceIp() 获取来源IP
- * @method void setSourceIp(string $SourceIp) 设置来源IP
- * @method integer getEntry() 获取登录入口：1-字符界面,2-图形界面，3-web页面, 4-API
- * @method void setEntry(integer $Entry) 设置登录入口：1-字符界面,2-图形界面，3-web页面, 4-API
- * @method integer getResult() 获取操作结果，1-成功，2-失败
- * @method void setResult(integer $Result) 设置操作结果，1-成功，2-失败
+ * @method string getUserName() 获取<p>用户名</p>
+ * @method void setUserName(string $UserName) 设置<p>用户名</p>
+ * @method string getRealName() 获取<p>姓名</p>
+ * @method void setRealName(string $RealName) 设置<p>姓名</p>
+ * @method string getTime() 获取<p>操作时间</p>
+ * @method void setTime(string $Time) 设置<p>操作时间</p>
+ * @method string getSourceIp() 获取<p>来源IP</p>
+ * @method void setSourceIp(string $SourceIp) 设置<p>来源IP</p>
+ * @method integer getEntry() 获取<p>登录入口：1-字符界面,2-图形界面，3-web页面, 4-API</p>
+ * @method void setEntry(integer $Entry) 设置<p>登录入口：1-字符界面,2-图形界面，3-web页面, 4-API</p>
+ * @method integer getResult() 获取<p>操作结果</p><p>枚举值：</p><ul><li>1： 成功</li><li>2： 失败</li><li>3： 失败（账号已锁定）</li></ul>
+ * @method void setResult(integer $Result) 设置<p>操作结果</p><p>枚举值：</p><ul><li>1： 成功</li><li>2： 失败</li><li>3： 失败（账号已锁定）</li></ul>
  */
 class LoginEvent extends AbstractModel
 {
     /**
-     * @var string 用户名
+     * @var string <p>用户名</p>
      */
     public $UserName;
 
     /**
-     * @var string 姓名
+     * @var string <p>姓名</p>
      */
     public $RealName;
 
     /**
-     * @var string 操作时间
+     * @var string <p>操作时间</p>
      */
     public $Time;
 
     /**
-     * @var string 来源IP
+     * @var string <p>来源IP</p>
      */
     public $SourceIp;
 
     /**
-     * @var integer 登录入口：1-字符界面,2-图形界面，3-web页面, 4-API
+     * @var integer <p>登录入口：1-字符界面,2-图形界面，3-web页面, 4-API</p>
      */
     public $Entry;
 
     /**
-     * @var integer 操作结果，1-成功，2-失败
+     * @var integer <p>操作结果</p><p>枚举值：</p><ul><li>1： 成功</li><li>2： 失败</li><li>3： 失败（账号已锁定）</li></ul>
      */
     public $Result;
 
     /**
-     * @param string $UserName 用户名
-     * @param string $RealName 姓名
-     * @param string $Time 操作时间
-     * @param string $SourceIp 来源IP
-     * @param integer $Entry 登录入口：1-字符界面,2-图形界面，3-web页面, 4-API
-     * @param integer $Result 操作结果，1-成功，2-失败
+     * @param string $UserName <p>用户名</p>
+     * @param string $RealName <p>姓名</p>
+     * @param string $Time <p>操作时间</p>
+     * @param string $SourceIp <p>来源IP</p>
+     * @param integer $Entry <p>登录入口：1-字符界面,2-图形界面，3-web页面, 4-API</p>
+     * @param integer $Result <p>操作结果</p><p>枚举值：</p><ul><li>1： 成功</li><li>2： 失败</li><li>3： 失败（账号已锁定）</li></ul>
      */
     function __construct()
     {

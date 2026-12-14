@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeDomains请求参数结构体
  *
- * @method integer getLimit() 获取每页条目数量，默认20，最大500
- * @method void setLimit(integer $Limit) 设置每页条目数量，默认20，最大500
- * @method array getFilters() 获取过滤数组
- * @method void setFilters(array $Filters) 设置过滤数组
- * @method integer getOffset() 获取分页偏移位置，默认值为0
- * @method void setOffset(integer $Offset) 设置分页偏移位置，默认值为0
+ * @method integer getLimit() 获取<p>每页条目数量，默认20，最大500</p>
+ * @method void setLimit(integer $Limit) 设置<p>每页条目数量，默认20，最大500</p>
+ * @method array getFilters() 获取<p>条件过滤</p>
+ * @method void setFilters(array $Filters) 设置<p>条件过滤</p>
+ * @method integer getOffset() 获取<p>分页偏移位置，默认值为0</p>
+ * @method void setOffset(integer $Offset) 设置<p>分页偏移位置，默认值为0</p>
  */
 class DescribeDomainsRequest extends AbstractModel
 {
     /**
-     * @var integer 每页条目数量，默认20，最大500
+     * @var integer <p>每页条目数量，默认20，最大500</p>
      */
     public $Limit;
 
     /**
-     * @var array 过滤数组
+     * @var array <p>条件过滤</p>
      */
     public $Filters;
 
     /**
-     * @var integer 分页偏移位置，默认值为0
+     * @var integer <p>分页偏移位置，默认值为0</p>
      */
     public $Offset;
 
     /**
-     * @param integer $Limit 每页条目数量，默认20，最大500
-     * @param array $Filters 过滤数组
-     * @param integer $Offset 分页偏移位置，默认值为0
+     * @param integer $Limit <p>每页条目数量，默认20，最大500</p>
+     * @param array $Filters <p>条件过滤</p>
+     * @param integer $Offset <p>分页偏移位置，默认值为0</p>
      */
     function __construct()
     {

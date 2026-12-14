@@ -221,6 +221,7 @@ use TencentCloud\Cynosdb\V20190107\Models as Models;
  * @method Models\ModifyResourcePackageClustersResponse ModifyResourcePackageClusters(Models\ModifyResourcePackageClustersRequest $req) 本接口（ModifyResourcePackageClusters）用于修改资源包与集群之间的绑定关系。
  * @method Models\ModifyResourcePackageNameResponse ModifyResourcePackageName(Models\ModifyResourcePackageNameRequest $req) 本接口（ModifyResourcePackageName）用于修改资源包名称。
  * @method Models\ModifyResourcePackagesDeductionPriorityResponse ModifyResourcePackagesDeductionPriority(Models\ModifyResourcePackagesDeductionPriorityRequest $req) 修改已绑定资源包抵扣优先级
+ * @method Models\ModifySSLResponse ModifySSL(Models\ModifySSLRequest $req) 更换SSL证书
  * @method Models\ModifyServerlessStrategyResponse ModifyServerlessStrategy(Models\ModifyServerlessStrategyRequest $req) 修改serverless策略
  * @method Models\ModifySnapBackupCrossRegionConfigResponse ModifySnapBackupCrossRegionConfig(Models\ModifySnapBackupCrossRegionConfigRequest $req) 本接口（ModifySnapBackupCrossRegionConfig）用于修改指定集群的快照备份跨地域配置。
  * @method Models\ModifyVaultResponse ModifyVault(Models\ModifyVaultRequest $req) 修改备份保险箱配置，包括名称、描述、保留时长、加密密钥、锁定时间等

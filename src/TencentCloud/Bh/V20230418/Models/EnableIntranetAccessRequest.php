@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getResourceId() 获取<p>堡垒机实例id</p>
  * @method void setResourceId(string $ResourceId) 设置<p>堡垒机实例id</p>
- * @method string getVpcId() 获取<p>开通内网访问的vpc id</p>
- * @method void setVpcId(string $VpcId) 设置<p>开通内网访问的vpc id</p>
+ * @method string getVpcId() 获取<p>开通内网访问的vpc id</p><p>vpc id 通过 vpc 接口 DescribeVpcs 查询获取</p>
+ * @method void setVpcId(string $VpcId) 设置<p>开通内网访问的vpc id</p><p>vpc id 通过 vpc 接口 DescribeVpcs 查询获取</p>
  * @method string getVpcName() 获取<p>vpc名称</p>
  * @method void setVpcName(string $VpcName) 设置<p>vpc名称</p>
  * @method string getVpcRegion() 获取<p>vpc地域</p>
@@ -45,7 +45,7 @@ class EnableIntranetAccessRequest extends AbstractModel
     public $ResourceId;
 
     /**
-     * @var string <p>开通内网访问的vpc id</p>
+     * @var string <p>开通内网访问的vpc id</p><p>vpc id 通过 vpc 接口 DescribeVpcs 查询获取</p>
      */
     public $VpcId;
 
@@ -82,7 +82,7 @@ class EnableIntranetAccessRequest extends AbstractModel
 
     /**
      * @param string $ResourceId <p>堡垒机实例id</p>
-     * @param string $VpcId <p>开通内网访问的vpc id</p>
+     * @param string $VpcId <p>开通内网访问的vpc id</p><p>vpc id 通过 vpc 接口 DescribeVpcs 查询获取</p>
      * @param string $VpcName <p>vpc名称</p>
      * @param string $VpcRegion <p>vpc地域</p>
      * @param string $VpcCidrBlock <p>vpc的网段</p>

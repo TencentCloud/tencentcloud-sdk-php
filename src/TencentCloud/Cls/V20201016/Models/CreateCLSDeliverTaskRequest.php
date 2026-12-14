@@ -32,6 +32,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCompliance(integer $Compliance) 设置<p>合规承诺。</p><p>枚举值：</p><ul><li>1： 同意数据跨域传输条款</li></ul>
  * @method integer getHasServicesLog() 获取<p>是否开启投递服务日志。</p><p>枚举值：</p><ul><li>1： 关闭</li><li>2： 开启</li></ul><p>默认值：2</p>
  * @method void setHasServicesLog(integer $HasServicesLog) 设置<p>是否开启投递服务日志。</p><p>枚举值：</p><ul><li>1： 关闭</li><li>2： 开启</li></ul><p>默认值：2</p>
+ * @method AppendFieldConfigInfo getAppendFieldConfig() 获取<p>日志附加信息配置</p>
+ * @method void setAppendFieldConfig(AppendFieldConfigInfo $AppendFieldConfig) 设置<p>日志附加信息配置</p>
  */
 class CreateCLSDeliverTaskRequest extends AbstractModel
 {
@@ -66,12 +68,18 @@ class CreateCLSDeliverTaskRequest extends AbstractModel
     public $HasServicesLog;
 
     /**
+     * @var AppendFieldConfigInfo <p>日志附加信息配置</p>
+     */
+    public $AppendFieldConfig;
+
+    /**
      * @param string $TaskName <p>任务名称</p><p>参数格式：<code>^[a-zA-Z0-9_-]{1,64}$</code></p>
      * @param SourceTopicConfig $SourceTopicConfig <p>源主题信息</p>
      * @param TargetTopicConfig $TargetTopicConfig <p>目标主题信息</p>
      * @param DeliverRule $DeliverRule <p>投递规则</p>
      * @param integer $Compliance <p>合规承诺。</p><p>枚举值：</p><ul><li>1： 同意数据跨域传输条款</li></ul>
      * @param integer $HasServicesLog <p>是否开启投递服务日志。</p><p>枚举值：</p><ul><li>1： 关闭</li><li>2： 开启</li></ul><p>默认值：2</p>
+     * @param AppendFieldConfigInfo $AppendFieldConfig <p>日志附加信息配置</p>
      */
     function __construct()
     {
@@ -111,6 +119,11 @@ class CreateCLSDeliverTaskRequest extends AbstractModel
 
         if (array_key_exists("HasServicesLog",$param) and $param["HasServicesLog"] !== null) {
             $this->HasServicesLog = $param["HasServicesLog"];
+        }
+
+        if (array_key_exists("AppendFieldConfig",$param) and $param["AppendFieldConfig"] !== null) {
+            $this->AppendFieldConfig = new AppendFieldConfigInfo();
+            $this->AppendFieldConfig->deserialize($param["AppendFieldConfig"]);
         }
     }
 }

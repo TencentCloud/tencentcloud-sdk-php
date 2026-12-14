@@ -20,162 +20,162 @@ use TencentCloud\Common\AbstractModel;
 /**
  * SearchSession请求参数结构体
  *
- * @method string getPrivateIp() 获取内部Ip
- * @method void setPrivateIp(string $PrivateIp) 设置内部Ip
- * @method string getPublicIp() 获取外部Ip
- * @method void setPublicIp(string $PublicIp) 设置外部Ip
- * @method string getUserName() 获取用户名，长度不超过20
- * @method void setUserName(string $UserName) 设置用户名，长度不超过20
- * @method string getAccount() 获取账号，长度不超过64
- * @method void setAccount(string $Account) 设置账号，长度不超过64
- * @method string getFromIp() 获取来源Ip
- * @method void setFromIp(string $FromIp) 设置来源Ip
- * @method string getStartTime() 获取搜索区间的开始时间。若入参是Id，则非必传，否则为必传。
- * @method void setStartTime(string $StartTime) 设置搜索区间的开始时间。若入参是Id，则非必传，否则为必传。
- * @method string getEndTime() 获取搜索区间的结束时间
- * @method void setEndTime(string $EndTime) 设置搜索区间的结束时间
- * @method integer getKind() 获取会话协议类型，只能是1、2、3或4 对应关系为1-tui 2-gui 3-file 4-数据库。若入参是Id，则非必传，否则为必传。
- * @method void setKind(integer $Kind) 设置会话协议类型，只能是1、2、3或4 对应关系为1-tui 2-gui 3-file 4-数据库。若入参是Id，则非必传，否则为必传。
- * @method integer getOffset() 获取偏移量
- * @method void setOffset(integer $Offset) 设置偏移量
- * @method integer getLimit() 获取分页的页内记录数，默认为20，最大200
- * @method void setLimit(integer $Limit) 设置分页的页内记录数，默认为20，最大200
- * @method string getRealName() 获取姓名，长度不超过20
- * @method void setRealName(string $RealName) 设置姓名，长度不超过20
- * @method string getDeviceName() 获取主机名，长度不超过64
- * @method void setDeviceName(string $DeviceName) 设置主机名，长度不超过64
- * @method integer getStatus() 获取状态，1为活跃，2为结束，3为强制离线，4为其他错误，5暂停会话
- * @method void setStatus(integer $Status) 设置状态，1为活跃，2为结束，3为强制离线，4为其他错误，5暂停会话
- * @method array getStatusSet() 获取状态，1为活跃，2为结束，3为强制离线
- * @method void setStatusSet(array $StatusSet) 设置状态，1为活跃，2为结束，3为强制离线
- * @method string getId() 获取若入参为Id，则其他入参字段不作为搜索依据，仅按照Id来搜索会话
- * @method void setId(string $Id) 设置若入参为Id，则其他入参字段不作为搜索依据，仅按照Id来搜索会话
- * @method array getAppAssetKindSet() 获取应用资产类型, 1-web
- * @method void setAppAssetKindSet(array $AppAssetKindSet) 设置应用资产类型, 1-web
- * @method string getAppAssetUrl() 获取应用资产Url
- * @method void setAppAssetUrl(string $AppAssetUrl) 设置应用资产Url
- * @method string getDeviceKind() 获取资产类型
- * @method void setDeviceKind(string $DeviceKind) 设置资产类型
- * @method array getDeviceKindSet() 获取资产类型 Linux, EKS,TKE
- * @method void setDeviceKindSet(array $DeviceKindSet) 设置资产类型 Linux, EKS,TKE
+ * @method string getPrivateIp() 获取<p>内部Ip</p>
+ * @method void setPrivateIp(string $PrivateIp) 设置<p>内部Ip</p>
+ * @method string getPublicIp() 获取<p>外部Ip</p>
+ * @method void setPublicIp(string $PublicIp) 设置<p>外部Ip</p>
+ * @method string getUserName() 获取<p>用户名，长度不超过20</p>
+ * @method void setUserName(string $UserName) 设置<p>用户名，长度不超过20</p>
+ * @method string getAccount() 获取<p>账号，长度不超过64</p>
+ * @method void setAccount(string $Account) 设置<p>账号，长度不超过64</p>
+ * @method string getFromIp() 获取<p>来源Ip</p>
+ * @method void setFromIp(string $FromIp) 设置<p>来源Ip</p>
+ * @method string getStartTime() 获取<p>搜索区间的开始时间。若入参是Id，则非必传，否则为必传。</p>
+ * @method void setStartTime(string $StartTime) 设置<p>搜索区间的开始时间。若入参是Id，则非必传，否则为必传。</p>
+ * @method string getEndTime() 获取<p>搜索区间的结束时间</p>
+ * @method void setEndTime(string $EndTime) 设置<p>搜索区间的结束时间</p>
+ * @method integer getKind() 获取<p>会话协议类型，只能是1、2、3或4 对应关系为1-tui 2-gui 3-file 4-数据库。若入参是Id，则非必传，否则为必传。</p>
+ * @method void setKind(integer $Kind) 设置<p>会话协议类型，只能是1、2、3或4 对应关系为1-tui 2-gui 3-file 4-数据库。若入参是Id，则非必传，否则为必传。</p>
+ * @method integer getOffset() 获取<p>偏移量</p>
+ * @method void setOffset(integer $Offset) 设置<p>偏移量</p>
+ * @method integer getLimit() 获取<p>分页的页内记录数，默认为20，最大200</p>
+ * @method void setLimit(integer $Limit) 设置<p>分页的页内记录数，默认为20，最大200</p>
+ * @method string getRealName() 获取<p>姓名，长度不超过20</p>
+ * @method void setRealName(string $RealName) 设置<p>姓名，长度不超过20</p>
+ * @method string getDeviceName() 获取<p>主机名，长度不超过64</p>
+ * @method void setDeviceName(string $DeviceName) 设置<p>主机名，长度不超过64</p>
+ * @method integer getStatus() 获取<p>状态，1为活跃，2为结束，3为强制离线，4为其他错误，5暂停会话</p>
+ * @method void setStatus(integer $Status) 设置<p>状态，1为活跃，2为结束，3为强制离线，4为其他错误，5暂停会话</p>
+ * @method array getStatusSet() 获取<p>状态，1为活跃，2为结束，3为强制离线</p>
+ * @method void setStatusSet(array $StatusSet) 设置<p>状态，1为活跃，2为结束，3为强制离线</p>
+ * @method string getId() 获取<p>会话Id</p><p>若该字段有设置值，则其他入参字段不作为搜索依据，仅按照入参Id作为过滤条件搜索会话</p>
+ * @method void setId(string $Id) 设置<p>会话Id</p><p>若该字段有设置值，则其他入参字段不作为搜索依据，仅按照入参Id作为过滤条件搜索会话</p>
+ * @method array getAppAssetKindSet() 获取<p>应用资产类型, 1-web</p>
+ * @method void setAppAssetKindSet(array $AppAssetKindSet) 设置<p>应用资产类型, 1-web</p>
+ * @method string getAppAssetUrl() 获取<p>应用资产Url</p>
+ * @method void setAppAssetUrl(string $AppAssetUrl) 设置<p>应用资产Url</p>
+ * @method string getDeviceKind() 获取<p>资产类型</p>
+ * @method void setDeviceKind(string $DeviceKind) 设置<p>资产类型</p>
+ * @method array getDeviceKindSet() 获取<p>资产类型 Linux, EKS,TKE</p>
+ * @method void setDeviceKindSet(array $DeviceKindSet) 设置<p>资产类型 Linux, EKS,TKE</p>
  */
 class SearchSessionRequest extends AbstractModel
 {
     /**
-     * @var string 内部Ip
+     * @var string <p>内部Ip</p>
      */
     public $PrivateIp;
 
     /**
-     * @var string 外部Ip
+     * @var string <p>外部Ip</p>
      */
     public $PublicIp;
 
     /**
-     * @var string 用户名，长度不超过20
+     * @var string <p>用户名，长度不超过20</p>
      */
     public $UserName;
 
     /**
-     * @var string 账号，长度不超过64
+     * @var string <p>账号，长度不超过64</p>
      */
     public $Account;
 
     /**
-     * @var string 来源Ip
+     * @var string <p>来源Ip</p>
      */
     public $FromIp;
 
     /**
-     * @var string 搜索区间的开始时间。若入参是Id，则非必传，否则为必传。
+     * @var string <p>搜索区间的开始时间。若入参是Id，则非必传，否则为必传。</p>
      */
     public $StartTime;
 
     /**
-     * @var string 搜索区间的结束时间
+     * @var string <p>搜索区间的结束时间</p>
      */
     public $EndTime;
 
     /**
-     * @var integer 会话协议类型，只能是1、2、3或4 对应关系为1-tui 2-gui 3-file 4-数据库。若入参是Id，则非必传，否则为必传。
+     * @var integer <p>会话协议类型，只能是1、2、3或4 对应关系为1-tui 2-gui 3-file 4-数据库。若入参是Id，则非必传，否则为必传。</p>
      */
     public $Kind;
 
     /**
-     * @var integer 偏移量
+     * @var integer <p>偏移量</p>
      */
     public $Offset;
 
     /**
-     * @var integer 分页的页内记录数，默认为20，最大200
+     * @var integer <p>分页的页内记录数，默认为20，最大200</p>
      */
     public $Limit;
 
     /**
-     * @var string 姓名，长度不超过20
+     * @var string <p>姓名，长度不超过20</p>
      */
     public $RealName;
 
     /**
-     * @var string 主机名，长度不超过64
+     * @var string <p>主机名，长度不超过64</p>
      */
     public $DeviceName;
 
     /**
-     * @var integer 状态，1为活跃，2为结束，3为强制离线，4为其他错误，5暂停会话
+     * @var integer <p>状态，1为活跃，2为结束，3为强制离线，4为其他错误，5暂停会话</p>
      */
     public $Status;
 
     /**
-     * @var array 状态，1为活跃，2为结束，3为强制离线
+     * @var array <p>状态，1为活跃，2为结束，3为强制离线</p>
      */
     public $StatusSet;
 
     /**
-     * @var string 若入参为Id，则其他入参字段不作为搜索依据，仅按照Id来搜索会话
+     * @var string <p>会话Id</p><p>若该字段有设置值，则其他入参字段不作为搜索依据，仅按照入参Id作为过滤条件搜索会话</p>
      */
     public $Id;
 
     /**
-     * @var array 应用资产类型, 1-web
+     * @var array <p>应用资产类型, 1-web</p>
      */
     public $AppAssetKindSet;
 
     /**
-     * @var string 应用资产Url
+     * @var string <p>应用资产Url</p>
      */
     public $AppAssetUrl;
 
     /**
-     * @var string 资产类型
+     * @var string <p>资产类型</p>
      */
     public $DeviceKind;
 
     /**
-     * @var array 资产类型 Linux, EKS,TKE
+     * @var array <p>资产类型 Linux, EKS,TKE</p>
      */
     public $DeviceKindSet;
 
     /**
-     * @param string $PrivateIp 内部Ip
-     * @param string $PublicIp 外部Ip
-     * @param string $UserName 用户名，长度不超过20
-     * @param string $Account 账号，长度不超过64
-     * @param string $FromIp 来源Ip
-     * @param string $StartTime 搜索区间的开始时间。若入参是Id，则非必传，否则为必传。
-     * @param string $EndTime 搜索区间的结束时间
-     * @param integer $Kind 会话协议类型，只能是1、2、3或4 对应关系为1-tui 2-gui 3-file 4-数据库。若入参是Id，则非必传，否则为必传。
-     * @param integer $Offset 偏移量
-     * @param integer $Limit 分页的页内记录数，默认为20，最大200
-     * @param string $RealName 姓名，长度不超过20
-     * @param string $DeviceName 主机名，长度不超过64
-     * @param integer $Status 状态，1为活跃，2为结束，3为强制离线，4为其他错误，5暂停会话
-     * @param array $StatusSet 状态，1为活跃，2为结束，3为强制离线
-     * @param string $Id 若入参为Id，则其他入参字段不作为搜索依据，仅按照Id来搜索会话
-     * @param array $AppAssetKindSet 应用资产类型, 1-web
-     * @param string $AppAssetUrl 应用资产Url
-     * @param string $DeviceKind 资产类型
-     * @param array $DeviceKindSet 资产类型 Linux, EKS,TKE
+     * @param string $PrivateIp <p>内部Ip</p>
+     * @param string $PublicIp <p>外部Ip</p>
+     * @param string $UserName <p>用户名，长度不超过20</p>
+     * @param string $Account <p>账号，长度不超过64</p>
+     * @param string $FromIp <p>来源Ip</p>
+     * @param string $StartTime <p>搜索区间的开始时间。若入参是Id，则非必传，否则为必传。</p>
+     * @param string $EndTime <p>搜索区间的结束时间</p>
+     * @param integer $Kind <p>会话协议类型，只能是1、2、3或4 对应关系为1-tui 2-gui 3-file 4-数据库。若入参是Id，则非必传，否则为必传。</p>
+     * @param integer $Offset <p>偏移量</p>
+     * @param integer $Limit <p>分页的页内记录数，默认为20，最大200</p>
+     * @param string $RealName <p>姓名，长度不超过20</p>
+     * @param string $DeviceName <p>主机名，长度不超过64</p>
+     * @param integer $Status <p>状态，1为活跃，2为结束，3为强制离线，4为其他错误，5暂停会话</p>
+     * @param array $StatusSet <p>状态，1为活跃，2为结束，3为强制离线</p>
+     * @param string $Id <p>会话Id</p><p>若该字段有设置值，则其他入参字段不作为搜索依据，仅按照入参Id作为过滤条件搜索会话</p>
+     * @param array $AppAssetKindSet <p>应用资产类型, 1-web</p>
+     * @param string $AppAssetUrl <p>应用资产Url</p>
+     * @param string $DeviceKind <p>资产类型</p>
+     * @param array $DeviceKindSet <p>资产类型 Linux, EKS,TKE</p>
      */
     function __construct()
     {

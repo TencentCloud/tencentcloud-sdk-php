@@ -60,8 +60,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDeviceDepartmentId(string $DeviceDepartmentId) 设置<p>设备部门id</p>
  * @method string getDeviceDepartmentName() 获取<p>设备部门名称</p>
  * @method void setDeviceDepartmentName(string $DeviceDepartmentName) 设置<p>设备部门名称</p>
- * @method integer getSize() 获取<p>会话大小</p>
- * @method void setSize(integer $Size) 设置<p>会话大小</p>
+ * @method integer getSize() 获取<p>会话大小</p><p>单位：Byte</p>
+ * @method void setSize(integer $Size) 设置<p>会话大小</p><p>单位：Byte</p>
  * @method string getSignValue() 获取<p>签名值</p>
  * @method void setSignValue(string $SignValue) 设置<p>签名值</p>
  * @method string getDeviceKind() 获取<p>资产类型</p>
@@ -170,7 +170,7 @@ class SearchCommandResult extends AbstractModel
     public $DeviceDepartmentName;
 
     /**
-     * @var integer <p>会话大小</p>
+     * @var integer <p>会话大小</p><p>单位：Byte</p>
      */
     public $Size;
 
@@ -205,7 +205,7 @@ class SearchCommandResult extends AbstractModel
      * @param string $UserDepartmentName <p>用户部门名称</p>
      * @param string $DeviceDepartmentId <p>设备部门id</p>
      * @param string $DeviceDepartmentName <p>设备部门名称</p>
-     * @param integer $Size <p>会话大小</p>
+     * @param integer $Size <p>会话大小</p><p>单位：Byte</p>
      * @param string $SignValue <p>签名值</p>
      * @param string $DeviceKind <p>资产类型</p>
      */

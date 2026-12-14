@@ -134,6 +134,16 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setMetaDBGroupInfo(array $MetaDBGroupInfo) 设置<p>元数据信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method boolean getIsTerminateProtection() 获取<p>是否开启实例保护</p>
+ * @method void setIsTerminateProtection(boolean $IsTerminateProtection) 设置<p>是否开启实例保护</p>
+ * @method array getCFSVolumeList() 获取<p>CFS挂载信息</p>
+ * @method void setCFSVolumeList(array $CFSVolumeList) 设置<p>CFS挂载信息</p>
+ * @method boolean getSupportMultiDB() 获取<p>集群是否支持多db场景</p>
+ * @method void setSupportMultiDB(boolean $SupportMultiDB) 设置<p>集群是否支持多db场景</p>
+ * @method string getMetaDB() 获取<p>元数据库信息</p>
+ * @method void setMetaDB(string $MetaDB) 设置<p>元数据库信息</p>
+ * @method string getKdcSource() 获取<p>KDC来源</p>
+ * @method void setKdcSource(string $KdcSource) 设置<p>KDC来源</p>
  */
 class ClusterInstancesInfo extends AbstractModel
 {
@@ -393,6 +403,31 @@ class ClusterInstancesInfo extends AbstractModel
     public $MetaDBGroupInfo;
 
     /**
+     * @var boolean <p>是否开启实例保护</p>
+     */
+    public $IsTerminateProtection;
+
+    /**
+     * @var array <p>CFS挂载信息</p>
+     */
+    public $CFSVolumeList;
+
+    /**
+     * @var boolean <p>集群是否支持多db场景</p>
+     */
+    public $SupportMultiDB;
+
+    /**
+     * @var string <p>元数据库信息</p>
+     */
+    public $MetaDB;
+
+    /**
+     * @var string <p>KDC来源</p>
+     */
+    public $KdcSource;
+
+    /**
      * @param integer $Id <p>ID号</p>
      * @param string $ClusterId <p>集群ID</p>
      * @param string $Ftitle <p>标题</p>
@@ -450,6 +485,11 @@ class ClusterInstancesInfo extends AbstractModel
      * @param boolean $IsIOHungSelfRecovery <p>是否开启IO故障自愈</p>
      * @param array $MetaDBGroupInfo <p>元数据信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param boolean $IsTerminateProtection <p>是否开启实例保护</p>
+     * @param array $CFSVolumeList <p>CFS挂载信息</p>
+     * @param boolean $SupportMultiDB <p>集群是否支持多db场景</p>
+     * @param string $MetaDB <p>元数据库信息</p>
+     * @param string $KdcSource <p>KDC来源</p>
      */
     function __construct()
     {
@@ -685,6 +725,31 @@ class ClusterInstancesInfo extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->MetaDBGroupInfo, $obj);
             }
+        }
+
+        if (array_key_exists("IsTerminateProtection",$param) and $param["IsTerminateProtection"] !== null) {
+            $this->IsTerminateProtection = $param["IsTerminateProtection"];
+        }
+
+        if (array_key_exists("CFSVolumeList",$param) and $param["CFSVolumeList"] !== null) {
+            $this->CFSVolumeList = [];
+            foreach ($param["CFSVolumeList"] as $key => $value){
+                $obj = new CFSVolumeInfo();
+                $obj->deserialize($value);
+                array_push($this->CFSVolumeList, $obj);
+            }
+        }
+
+        if (array_key_exists("SupportMultiDB",$param) and $param["SupportMultiDB"] !== null) {
+            $this->SupportMultiDB = $param["SupportMultiDB"];
+        }
+
+        if (array_key_exists("MetaDB",$param) and $param["MetaDB"] !== null) {
+            $this->MetaDB = $param["MetaDB"];
+        }
+
+        if (array_key_exists("KdcSource",$param) and $param["KdcSource"] !== null) {
+            $this->KdcSource = $param["KdcSource"];
         }
     }
 }

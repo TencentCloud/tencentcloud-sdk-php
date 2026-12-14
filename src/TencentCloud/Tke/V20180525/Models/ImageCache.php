@@ -20,154 +20,154 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 镜像缓存的信息
  *
- * @method string getImageCacheId() 获取镜像缓存Id
- * @method void setImageCacheId(string $ImageCacheId) 设置镜像缓存Id
- * @method string getImageCacheName() 获取镜像缓存名称
- * @method void setImageCacheName(string $ImageCacheName) 设置镜像缓存名称
- * @method integer getImageCacheSize() 获取镜像缓存大小。单位：GiB
- * @method void setImageCacheSize(integer $ImageCacheSize) 设置镜像缓存大小。单位：GiB
- * @method array getImages() 获取镜像缓存包含的镜像列表
- * @method void setImages(array $Images) 设置镜像缓存包含的镜像列表
- * @method string getCreationTime() 获取创建时间
- * @method void setCreationTime(string $CreationTime) 设置创建时间
- * @method string getExpireDateTime() 获取到期时间
- * @method void setExpireDateTime(string $ExpireDateTime) 设置到期时间
- * @method array getEvents() 获取镜像缓存事件信息
- * @method void setEvents(array $Events) 设置镜像缓存事件信息
- * @method string getLastMatchedTime() 获取最新一次匹配到镜像缓存的时间
- * @method void setLastMatchedTime(string $LastMatchedTime) 设置最新一次匹配到镜像缓存的时间
- * @method string getSnapshotId() 获取镜像缓存对应的快照Id
- * @method void setSnapshotId(string $SnapshotId) 设置镜像缓存对应的快照Id
- * @method string getStatus() 获取镜像缓存状态，可能取值：
-Pending：创建中
-Ready：创建完成
-Failed：创建失败
-Updating：更新中
-UpdateFailed：更新失败
-只有状态为Ready时，才能正常使用镜像缓存
- * @method void setStatus(string $Status) 设置镜像缓存状态，可能取值：
-Pending：创建中
-Ready：创建完成
-Failed：创建失败
-Updating：更新中
-UpdateFailed：更新失败
-只有状态为Ready时，才能正常使用镜像缓存
- * @method integer getRetentionDays() 获取镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
- * @method void setRetentionDays(integer $RetentionDays) 设置镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
- * @method array getImageRegistryCredentials() 获取镜像拉取凭证
- * @method void setImageRegistryCredentials(array $ImageRegistryCredentials) 设置镜像拉取凭证
- * @method array getTags() 获取腾讯云标签
- * @method void setTags(array $Tags) 设置腾讯云标签
- * @method string getImageCacheType() 获取镜像缓存类型
- * @method void setImageCacheType(string $ImageCacheType) 设置镜像缓存类型
- * @method string getSnapshotter() 获取镜像缓存所属snapshotter类型
- * @method void setSnapshotter(string $Snapshotter) 设置镜像缓存所属snapshotter类型
+ * @method string getImageCacheId() 获取<p>镜像缓存Id</p>
+ * @method void setImageCacheId(string $ImageCacheId) 设置<p>镜像缓存Id</p>
+ * @method string getImageCacheName() 获取<p>镜像缓存名称</p>
+ * @method void setImageCacheName(string $ImageCacheName) 设置<p>镜像缓存名称</p>
+ * @method integer getImageCacheSize() 获取<p>镜像缓存大小。单位：GiB</p>
+ * @method void setImageCacheSize(integer $ImageCacheSize) 设置<p>镜像缓存大小。单位：GiB</p>
+ * @method array getImages() 获取<p>镜像缓存包含的镜像列表</p>
+ * @method void setImages(array $Images) 设置<p>镜像缓存包含的镜像列表</p>
+ * @method string getCreationTime() 获取<p>创建时间</p>
+ * @method void setCreationTime(string $CreationTime) 设置<p>创建时间</p>
+ * @method string getExpireDateTime() 获取<p>到期时间</p>
+ * @method void setExpireDateTime(string $ExpireDateTime) 设置<p>到期时间</p>
+ * @method array getEvents() 获取<p>镜像缓存事件信息</p>
+ * @method void setEvents(array $Events) 设置<p>镜像缓存事件信息</p>
+ * @method string getLastMatchedTime() 获取<p>最新一次匹配到镜像缓存的时间</p>
+ * @method void setLastMatchedTime(string $LastMatchedTime) 设置<p>最新一次匹配到镜像缓存的时间</p>
+ * @method string getSnapshotId() 获取<p>镜像缓存对应的快照Id</p>
+ * @method void setSnapshotId(string $SnapshotId) 设置<p>镜像缓存对应的快照Id</p>
+ * @method string getStatus() 获取<p>镜像缓存状态，可能取值：<br>Pending：创建中<br>Ready：创建完成<br>Failed：创建失败<br>Updating：更新中<br>UpdateFailed：更新失败<br>只有状态为Ready时，才能正常使用镜像缓存</p>
+ * @method void setStatus(string $Status) 设置<p>镜像缓存状态，可能取值：<br>Pending：创建中<br>Ready：创建完成<br>Failed：创建失败<br>Updating：更新中<br>UpdateFailed：更新失败<br>只有状态为Ready时，才能正常使用镜像缓存</p>
+ * @method integer getRetentionDays() 获取<p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
+ * @method void setRetentionDays(integer $RetentionDays) 设置<p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
+ * @method array getImageRegistryCredentials() 获取<p>镜像拉取凭证</p>
+ * @method void setImageRegistryCredentials(array $ImageRegistryCredentials) 设置<p>镜像拉取凭证</p>
+ * @method array getTags() 获取<p>腾讯云标签</p>
+ * @method void setTags(array $Tags) 设置<p>腾讯云标签</p>
+ * @method string getImageCacheType() 获取<p>镜像缓存类型</p>
+ * @method void setImageCacheType(string $ImageCacheType) 设置<p>镜像缓存类型</p>
+ * @method string getSnapshotter() 获取<p>镜像缓存所属snapshotter类型</p>
+ * @method void setSnapshotter(string $Snapshotter) 设置<p>镜像缓存所属snapshotter类型</p>
+ * @method ImageCacheSizeRange getImageCacheSizeRange() 获取<p>镜像缓存盘的动态容量区间</p>
+ * @method void setImageCacheSizeRange(ImageCacheSizeRange $ImageCacheSizeRange) 设置<p>镜像缓存盘的动态容量区间</p>
+ * @method integer getSnapshotDiskSize() 获取<p>SnapshotId 对应的源盘容量</p><p>单位：GiB</p>
+ * @method void setSnapshotDiskSize(integer $SnapshotDiskSize) 设置<p>SnapshotId 对应的源盘容量</p><p>单位：GiB</p>
+ * @method integer getSnapshotUsedSizeMiB() 获取<p>SnapshotId 对应的快照实际占用量</p><p>单位：MiB</p>
+ * @method void setSnapshotUsedSizeMiB(integer $SnapshotUsedSizeMiB) 设置<p>SnapshotId 对应的快照实际占用量</p><p>单位：MiB</p>
  */
 class ImageCache extends AbstractModel
 {
     /**
-     * @var string 镜像缓存Id
+     * @var string <p>镜像缓存Id</p>
      */
     public $ImageCacheId;
 
     /**
-     * @var string 镜像缓存名称
+     * @var string <p>镜像缓存名称</p>
      */
     public $ImageCacheName;
 
     /**
-     * @var integer 镜像缓存大小。单位：GiB
+     * @var integer <p>镜像缓存大小。单位：GiB</p>
      */
     public $ImageCacheSize;
 
     /**
-     * @var array 镜像缓存包含的镜像列表
+     * @var array <p>镜像缓存包含的镜像列表</p>
      */
     public $Images;
 
     /**
-     * @var string 创建时间
+     * @var string <p>创建时间</p>
      */
     public $CreationTime;
 
     /**
-     * @var string 到期时间
+     * @var string <p>到期时间</p>
      */
     public $ExpireDateTime;
 
     /**
-     * @var array 镜像缓存事件信息
+     * @var array <p>镜像缓存事件信息</p>
      */
     public $Events;
 
     /**
-     * @var string 最新一次匹配到镜像缓存的时间
+     * @var string <p>最新一次匹配到镜像缓存的时间</p>
      */
     public $LastMatchedTime;
 
     /**
-     * @var string 镜像缓存对应的快照Id
+     * @var string <p>镜像缓存对应的快照Id</p>
      */
     public $SnapshotId;
 
     /**
-     * @var string 镜像缓存状态，可能取值：
-Pending：创建中
-Ready：创建完成
-Failed：创建失败
-Updating：更新中
-UpdateFailed：更新失败
-只有状态为Ready时，才能正常使用镜像缓存
+     * @var string <p>镜像缓存状态，可能取值：<br>Pending：创建中<br>Ready：创建完成<br>Failed：创建失败<br>Updating：更新中<br>UpdateFailed：更新失败<br>只有状态为Ready时，才能正常使用镜像缓存</p>
      */
     public $Status;
 
     /**
-     * @var integer 镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
+     * @var integer <p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
      */
     public $RetentionDays;
 
     /**
-     * @var array 镜像拉取凭证
+     * @var array <p>镜像拉取凭证</p>
      */
     public $ImageRegistryCredentials;
 
     /**
-     * @var array 腾讯云标签
+     * @var array <p>腾讯云标签</p>
      */
     public $Tags;
 
     /**
-     * @var string 镜像缓存类型
+     * @var string <p>镜像缓存类型</p>
      */
     public $ImageCacheType;
 
     /**
-     * @var string 镜像缓存所属snapshotter类型
+     * @var string <p>镜像缓存所属snapshotter类型</p>
      */
     public $Snapshotter;
 
     /**
-     * @param string $ImageCacheId 镜像缓存Id
-     * @param string $ImageCacheName 镜像缓存名称
-     * @param integer $ImageCacheSize 镜像缓存大小。单位：GiB
-     * @param array $Images 镜像缓存包含的镜像列表
-     * @param string $CreationTime 创建时间
-     * @param string $ExpireDateTime 到期时间
-     * @param array $Events 镜像缓存事件信息
-     * @param string $LastMatchedTime 最新一次匹配到镜像缓存的时间
-     * @param string $SnapshotId 镜像缓存对应的快照Id
-     * @param string $Status 镜像缓存状态，可能取值：
-Pending：创建中
-Ready：创建完成
-Failed：创建失败
-Updating：更新中
-UpdateFailed：更新失败
-只有状态为Ready时，才能正常使用镜像缓存
-     * @param integer $RetentionDays 镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
-     * @param array $ImageRegistryCredentials 镜像拉取凭证
-     * @param array $Tags 腾讯云标签
-     * @param string $ImageCacheType 镜像缓存类型
-     * @param string $Snapshotter 镜像缓存所属snapshotter类型
+     * @var ImageCacheSizeRange <p>镜像缓存盘的动态容量区间</p>
+     */
+    public $ImageCacheSizeRange;
+
+    /**
+     * @var integer <p>SnapshotId 对应的源盘容量</p><p>单位：GiB</p>
+     */
+    public $SnapshotDiskSize;
+
+    /**
+     * @var integer <p>SnapshotId 对应的快照实际占用量</p><p>单位：MiB</p>
+     */
+    public $SnapshotUsedSizeMiB;
+
+    /**
+     * @param string $ImageCacheId <p>镜像缓存Id</p>
+     * @param string $ImageCacheName <p>镜像缓存名称</p>
+     * @param integer $ImageCacheSize <p>镜像缓存大小。单位：GiB</p>
+     * @param array $Images <p>镜像缓存包含的镜像列表</p>
+     * @param string $CreationTime <p>创建时间</p>
+     * @param string $ExpireDateTime <p>到期时间</p>
+     * @param array $Events <p>镜像缓存事件信息</p>
+     * @param string $LastMatchedTime <p>最新一次匹配到镜像缓存的时间</p>
+     * @param string $SnapshotId <p>镜像缓存对应的快照Id</p>
+     * @param string $Status <p>镜像缓存状态，可能取值：<br>Pending：创建中<br>Ready：创建完成<br>Failed：创建失败<br>Updating：更新中<br>UpdateFailed：更新失败<br>只有状态为Ready时，才能正常使用镜像缓存</p>
+     * @param integer $RetentionDays <p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
+     * @param array $ImageRegistryCredentials <p>镜像拉取凭证</p>
+     * @param array $Tags <p>腾讯云标签</p>
+     * @param string $ImageCacheType <p>镜像缓存类型</p>
+     * @param string $Snapshotter <p>镜像缓存所属snapshotter类型</p>
+     * @param ImageCacheSizeRange $ImageCacheSizeRange <p>镜像缓存盘的动态容量区间</p>
+     * @param integer $SnapshotDiskSize <p>SnapshotId 对应的源盘容量</p><p>单位：GiB</p>
+     * @param integer $SnapshotUsedSizeMiB <p>SnapshotId 对应的快照实际占用量</p><p>单位：MiB</p>
      */
     function __construct()
     {
@@ -255,6 +255,19 @@ UpdateFailed：更新失败
 
         if (array_key_exists("Snapshotter",$param) and $param["Snapshotter"] !== null) {
             $this->Snapshotter = $param["Snapshotter"];
+        }
+
+        if (array_key_exists("ImageCacheSizeRange",$param) and $param["ImageCacheSizeRange"] !== null) {
+            $this->ImageCacheSizeRange = new ImageCacheSizeRange();
+            $this->ImageCacheSizeRange->deserialize($param["ImageCacheSizeRange"]);
+        }
+
+        if (array_key_exists("SnapshotDiskSize",$param) and $param["SnapshotDiskSize"] !== null) {
+            $this->SnapshotDiskSize = $param["SnapshotDiskSize"];
+        }
+
+        if (array_key_exists("SnapshotUsedSizeMiB",$param) and $param["SnapshotUsedSizeMiB"] !== null) {
+            $this->SnapshotUsedSizeMiB = $param["SnapshotUsedSizeMiB"];
         }
     }
 }

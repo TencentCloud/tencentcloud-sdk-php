@@ -20,138 +20,138 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateImageCache请求参数结构体
  *
- * @method array getImages() 获取用于制作镜像缓存的容器镜像列表
- * @method void setImages(array $Images) 设置用于制作镜像缓存的容器镜像列表
- * @method string getSubnetId() 获取实例所属子网 ID
- * @method void setSubnetId(string $SubnetId) 设置实例所属子网 ID
- * @method string getVpcId() 获取实例所属 VPC ID
- * @method void setVpcId(string $VpcId) 设置实例所属 VPC ID
- * @method string getImageCacheName() 获取镜像缓存名称
- * @method void setImageCacheName(string $ImageCacheName) 设置镜像缓存名称
- * @method array getSecurityGroupIds() 获取安全组 ID
- * @method void setSecurityGroupIds(array $SecurityGroupIds) 设置安全组 ID
- * @method array getImageRegistryCredentials() 获取镜像仓库凭证数组
- * @method void setImageRegistryCredentials(array $ImageRegistryCredentials) 设置镜像仓库凭证数组
- * @method string getExistedEipId() 获取用来绑定容器实例的已有EIP
- * @method void setExistedEipId(string $ExistedEipId) 设置用来绑定容器实例的已有EIP
- * @method boolean getAutoCreateEip() 获取是否为容器实例自动创建EIP，默认为false。若传true，则此参数和ExistedEipIds互斥
- * @method void setAutoCreateEip(boolean $AutoCreateEip) 设置是否为容器实例自动创建EIP，默认为false。若传true，则此参数和ExistedEipIds互斥
- * @method EipAttribute getAutoCreateEipAttribute() 获取自动创建EIP的可选参数。若传此参数，则会自动创建EIP。
-另外此参数和ExistedEipIds互斥
- * @method void setAutoCreateEipAttribute(EipAttribute $AutoCreateEipAttribute) 设置自动创建EIP的可选参数。若传此参数，则会自动创建EIP。
-另外此参数和ExistedEipIds互斥
- * @method integer getImageCacheSize() 获取镜像缓存的大小。默认为20 GiB。取值范围参考[云硬盘类型](https://cloud.tencent.com/document/product/362/2353)中的高性能云盘类型的大小限制。
- * @method void setImageCacheSize(integer $ImageCacheSize) 设置镜像缓存的大小。默认为20 GiB。取值范围参考[云硬盘类型](https://cloud.tencent.com/document/product/362/2353)中的高性能云盘类型的大小限制。
- * @method integer getRetentionDays() 获取镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
- * @method void setRetentionDays(integer $RetentionDays) 设置镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
- * @method array getRegistrySkipVerifyList() 获取指定拉取镜像仓库的镜像时不校验证书。如["harbor.example.com"]。
- * @method void setRegistrySkipVerifyList(array $RegistrySkipVerifyList) 设置指定拉取镜像仓库的镜像时不校验证书。如["harbor.example.com"]。
- * @method array getRegistryHttpEndPointList() 获取指定拉取镜像仓库的镜像时使用 HTTP 协议。如["harbor.example.com"]。
- * @method void setRegistryHttpEndPointList(array $RegistryHttpEndPointList) 设置指定拉取镜像仓库的镜像时使用 HTTP 协议。如["harbor.example.com"]。
- * @method string getResolveConfig() 获取自定义制作镜像缓存过程中容器实例的宿主机上的 DNS。如：
-"nameserver 4.4.4.4\nnameserver 8.8.8.8"
- * @method void setResolveConfig(string $ResolveConfig) 设置自定义制作镜像缓存过程中容器实例的宿主机上的 DNS。如：
-"nameserver 4.4.4.4\nnameserver 8.8.8.8"
- * @method array getTags() 获取腾讯云标签
- * @method void setTags(array $Tags) 设置腾讯云标签
+ * @method array getImages() 获取<p>用于制作镜像缓存的容器镜像列表</p>
+ * @method void setImages(array $Images) 设置<p>用于制作镜像缓存的容器镜像列表</p>
+ * @method string getSubnetId() 获取<p>实例所属子网 ID</p>
+ * @method void setSubnetId(string $SubnetId) 设置<p>实例所属子网 ID</p>
+ * @method string getVpcId() 获取<p>实例所属 VPC ID</p>
+ * @method void setVpcId(string $VpcId) 设置<p>实例所属 VPC ID</p>
+ * @method string getImageCacheName() 获取<p>镜像缓存名称</p>
+ * @method void setImageCacheName(string $ImageCacheName) 设置<p>镜像缓存名称</p>
+ * @method array getSecurityGroupIds() 获取<p>安全组 ID</p>
+ * @method void setSecurityGroupIds(array $SecurityGroupIds) 设置<p>安全组 ID</p>
+ * @method array getImageRegistryCredentials() 获取<p>镜像仓库凭证数组</p>
+ * @method void setImageRegistryCredentials(array $ImageRegistryCredentials) 设置<p>镜像仓库凭证数组</p>
+ * @method string getExistedEipId() 获取<p>用来绑定容器实例的已有EIP</p>
+ * @method void setExistedEipId(string $ExistedEipId) 设置<p>用来绑定容器实例的已有EIP</p>
+ * @method boolean getAutoCreateEip() 获取<p>是否为容器实例自动创建EIP，默认为false。若传true，则此参数和ExistedEipIds互斥</p>
+ * @method void setAutoCreateEip(boolean $AutoCreateEip) 设置<p>是否为容器实例自动创建EIP，默认为false。若传true，则此参数和ExistedEipIds互斥</p>
+ * @method EipAttribute getAutoCreateEipAttribute() 获取<p>自动创建EIP的可选参数。若传此参数，则会自动创建EIP。<br>另外此参数和ExistedEipIds互斥</p>
+ * @method void setAutoCreateEipAttribute(EipAttribute $AutoCreateEipAttribute) 设置<p>自动创建EIP的可选参数。若传此参数，则会自动创建EIP。<br>另外此参数和ExistedEipIds互斥</p>
+ * @method integer getImageCacheSize() 获取<p>镜像缓存的大小。默认为20 GiB。取值范围参考<a href="https://cloud.tencent.com/document/product/362/2353">云硬盘类型</a>中的高性能云盘类型的大小限制。</p>
+ * @method void setImageCacheSize(integer $ImageCacheSize) 设置<p>镜像缓存的大小。默认为20 GiB。取值范围参考<a href="https://cloud.tencent.com/document/product/362/2353">云硬盘类型</a>中的高性能云盘类型的大小限制。</p>
+ * @method integer getRetentionDays() 获取<p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
+ * @method void setRetentionDays(integer $RetentionDays) 设置<p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
+ * @method array getRegistrySkipVerifyList() 获取<p>指定拉取镜像仓库的镜像时不校验证书。如[&quot;harbor.example.com&quot;]。</p>
+ * @method void setRegistrySkipVerifyList(array $RegistrySkipVerifyList) 设置<p>指定拉取镜像仓库的镜像时不校验证书。如[&quot;harbor.example.com&quot;]。</p>
+ * @method array getRegistryHttpEndPointList() 获取<p>指定拉取镜像仓库的镜像时使用 HTTP 协议。如[&quot;harbor.example.com&quot;]。</p>
+ * @method void setRegistryHttpEndPointList(array $RegistryHttpEndPointList) 设置<p>指定拉取镜像仓库的镜像时使用 HTTP 协议。如[&quot;harbor.example.com&quot;]。</p>
+ * @method string getResolveConfig() 获取<p>自定义制作镜像缓存过程中容器实例的宿主机上的 DNS。如：<br>&quot;nameserver 4.4.4.4\nnameserver 8.8.8.8&quot;</p>
+ * @method void setResolveConfig(string $ResolveConfig) 设置<p>自定义制作镜像缓存过程中容器实例的宿主机上的 DNS。如：<br>&quot;nameserver 4.4.4.4\nnameserver 8.8.8.8&quot;</p>
+ * @method array getTags() 获取<p>腾讯云标签</p>
+ * @method void setTags(array $Tags) 设置<p>腾讯云标签</p>
+ * @method ImageCacheSizeRange getImageCacheSizeRange() 获取<p>镜像缓存盘的动态容量区间</p>
+ * @method void setImageCacheSizeRange(ImageCacheSizeRange $ImageCacheSizeRange) 设置<p>镜像缓存盘的动态容量区间</p>
  */
 class CreateImageCacheRequest extends AbstractModel
 {
     /**
-     * @var array 用于制作镜像缓存的容器镜像列表
+     * @var array <p>用于制作镜像缓存的容器镜像列表</p>
      */
     public $Images;
 
     /**
-     * @var string 实例所属子网 ID
+     * @var string <p>实例所属子网 ID</p>
      */
     public $SubnetId;
 
     /**
-     * @var string 实例所属 VPC ID
+     * @var string <p>实例所属 VPC ID</p>
      */
     public $VpcId;
 
     /**
-     * @var string 镜像缓存名称
+     * @var string <p>镜像缓存名称</p>
      */
     public $ImageCacheName;
 
     /**
-     * @var array 安全组 ID
+     * @var array <p>安全组 ID</p>
      */
     public $SecurityGroupIds;
 
     /**
-     * @var array 镜像仓库凭证数组
+     * @var array <p>镜像仓库凭证数组</p>
      */
     public $ImageRegistryCredentials;
 
     /**
-     * @var string 用来绑定容器实例的已有EIP
+     * @var string <p>用来绑定容器实例的已有EIP</p>
      */
     public $ExistedEipId;
 
     /**
-     * @var boolean 是否为容器实例自动创建EIP，默认为false。若传true，则此参数和ExistedEipIds互斥
+     * @var boolean <p>是否为容器实例自动创建EIP，默认为false。若传true，则此参数和ExistedEipIds互斥</p>
      */
     public $AutoCreateEip;
 
     /**
-     * @var EipAttribute 自动创建EIP的可选参数。若传此参数，则会自动创建EIP。
-另外此参数和ExistedEipIds互斥
+     * @var EipAttribute <p>自动创建EIP的可选参数。若传此参数，则会自动创建EIP。<br>另外此参数和ExistedEipIds互斥</p>
      */
     public $AutoCreateEipAttribute;
 
     /**
-     * @var integer 镜像缓存的大小。默认为20 GiB。取值范围参考[云硬盘类型](https://cloud.tencent.com/document/product/362/2353)中的高性能云盘类型的大小限制。
+     * @var integer <p>镜像缓存的大小。默认为20 GiB。取值范围参考<a href="https://cloud.tencent.com/document/product/362/2353">云硬盘类型</a>中的高性能云盘类型的大小限制。</p>
      */
     public $ImageCacheSize;
 
     /**
-     * @var integer 镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
+     * @var integer <p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
      */
     public $RetentionDays;
 
     /**
-     * @var array 指定拉取镜像仓库的镜像时不校验证书。如["harbor.example.com"]。
+     * @var array <p>指定拉取镜像仓库的镜像时不校验证书。如[&quot;harbor.example.com&quot;]。</p>
      */
     public $RegistrySkipVerifyList;
 
     /**
-     * @var array 指定拉取镜像仓库的镜像时使用 HTTP 协议。如["harbor.example.com"]。
+     * @var array <p>指定拉取镜像仓库的镜像时使用 HTTP 协议。如[&quot;harbor.example.com&quot;]。</p>
      */
     public $RegistryHttpEndPointList;
 
     /**
-     * @var string 自定义制作镜像缓存过程中容器实例的宿主机上的 DNS。如：
-"nameserver 4.4.4.4\nnameserver 8.8.8.8"
+     * @var string <p>自定义制作镜像缓存过程中容器实例的宿主机上的 DNS。如：<br>&quot;nameserver 4.4.4.4\nnameserver 8.8.8.8&quot;</p>
      */
     public $ResolveConfig;
 
     /**
-     * @var array 腾讯云标签
+     * @var array <p>腾讯云标签</p>
      */
     public $Tags;
 
     /**
-     * @param array $Images 用于制作镜像缓存的容器镜像列表
-     * @param string $SubnetId 实例所属子网 ID
-     * @param string $VpcId 实例所属 VPC ID
-     * @param string $ImageCacheName 镜像缓存名称
-     * @param array $SecurityGroupIds 安全组 ID
-     * @param array $ImageRegistryCredentials 镜像仓库凭证数组
-     * @param string $ExistedEipId 用来绑定容器实例的已有EIP
-     * @param boolean $AutoCreateEip 是否为容器实例自动创建EIP，默认为false。若传true，则此参数和ExistedEipIds互斥
-     * @param EipAttribute $AutoCreateEipAttribute 自动创建EIP的可选参数。若传此参数，则会自动创建EIP。
-另外此参数和ExistedEipIds互斥
-     * @param integer $ImageCacheSize 镜像缓存的大小。默认为20 GiB。取值范围参考[云硬盘类型](https://cloud.tencent.com/document/product/362/2353)中的高性能云盘类型的大小限制。
-     * @param integer $RetentionDays 镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
-     * @param array $RegistrySkipVerifyList 指定拉取镜像仓库的镜像时不校验证书。如["harbor.example.com"]。
-     * @param array $RegistryHttpEndPointList 指定拉取镜像仓库的镜像时使用 HTTP 协议。如["harbor.example.com"]。
-     * @param string $ResolveConfig 自定义制作镜像缓存过程中容器实例的宿主机上的 DNS。如：
-"nameserver 4.4.4.4\nnameserver 8.8.8.8"
-     * @param array $Tags 腾讯云标签
+     * @var ImageCacheSizeRange <p>镜像缓存盘的动态容量区间</p>
+     */
+    public $ImageCacheSizeRange;
+
+    /**
+     * @param array $Images <p>用于制作镜像缓存的容器镜像列表</p>
+     * @param string $SubnetId <p>实例所属子网 ID</p>
+     * @param string $VpcId <p>实例所属 VPC ID</p>
+     * @param string $ImageCacheName <p>镜像缓存名称</p>
+     * @param array $SecurityGroupIds <p>安全组 ID</p>
+     * @param array $ImageRegistryCredentials <p>镜像仓库凭证数组</p>
+     * @param string $ExistedEipId <p>用来绑定容器实例的已有EIP</p>
+     * @param boolean $AutoCreateEip <p>是否为容器实例自动创建EIP，默认为false。若传true，则此参数和ExistedEipIds互斥</p>
+     * @param EipAttribute $AutoCreateEipAttribute <p>自动创建EIP的可选参数。若传此参数，则会自动创建EIP。<br>另外此参数和ExistedEipIds互斥</p>
+     * @param integer $ImageCacheSize <p>镜像缓存的大小。默认为20 GiB。取值范围参考<a href="https://cloud.tencent.com/document/product/362/2353">云硬盘类型</a>中的高性能云盘类型的大小限制。</p>
+     * @param integer $RetentionDays <p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
+     * @param array $RegistrySkipVerifyList <p>指定拉取镜像仓库的镜像时不校验证书。如[&quot;harbor.example.com&quot;]。</p>
+     * @param array $RegistryHttpEndPointList <p>指定拉取镜像仓库的镜像时使用 HTTP 协议。如[&quot;harbor.example.com&quot;]。</p>
+     * @param string $ResolveConfig <p>自定义制作镜像缓存过程中容器实例的宿主机上的 DNS。如：<br>&quot;nameserver 4.4.4.4\nnameserver 8.8.8.8&quot;</p>
+     * @param array $Tags <p>腾讯云标签</p>
+     * @param ImageCacheSizeRange $ImageCacheSizeRange <p>镜像缓存盘的动态容量区间</p>
      */
     function __construct()
     {
@@ -235,6 +235,11 @@ class CreateImageCacheRequest extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->Tags, $obj);
             }
+        }
+
+        if (array_key_exists("ImageCacheSizeRange",$param) and $param["ImageCacheSizeRange"] !== null) {
+            $this->ImageCacheSizeRange = new ImageCacheSizeRange();
+            $this->ImageCacheSizeRange->deserialize($param["ImageCacheSizeRange"]);
         }
     }
 }

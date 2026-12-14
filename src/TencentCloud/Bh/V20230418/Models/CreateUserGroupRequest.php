@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateUserGroup请求参数结构体
  *
- * @method string getName() 获取用户组名，最大长度32字符
- * @method void setName(string $Name) 设置用户组名，最大长度32字符
- * @method string getDepartmentId() 获取用户组所属部门的ID，如：1.2.3
- * @method void setDepartmentId(string $DepartmentId) 设置用户组所属部门的ID，如：1.2.3
+ * @method string getName() 获取<p>用户组名，最大长度32字符</p>
+ * @method void setName(string $Name) 设置<p>用户组名，最大长度32字符</p>
+ * @method string getDepartmentId() 获取<p>用户组所属部门的ID，如：1.2.3</p><p>若未开启部门管理，不用设置该字段。来源：API接口 DescribeDepartments 结果返回的部门ID</p>
+ * @method void setDepartmentId(string $DepartmentId) 设置<p>用户组所属部门的ID，如：1.2.3</p><p>若未开启部门管理，不用设置该字段。来源：API接口 DescribeDepartments 结果返回的部门ID</p>
  */
 class CreateUserGroupRequest extends AbstractModel
 {
     /**
-     * @var string 用户组名，最大长度32字符
+     * @var string <p>用户组名，最大长度32字符</p>
      */
     public $Name;
 
     /**
-     * @var string 用户组所属部门的ID，如：1.2.3
+     * @var string <p>用户组所属部门的ID，如：1.2.3</p><p>若未开启部门管理，不用设置该字段。来源：API接口 DescribeDepartments 结果返回的部门ID</p>
      */
     public $DepartmentId;
 
     /**
-     * @param string $Name 用户组名，最大长度32字符
-     * @param string $DepartmentId 用户组所属部门的ID，如：1.2.3
+     * @param string $Name <p>用户组名，最大长度32字符</p>
+     * @param string $DepartmentId <p>用户组所属部门的ID，如：1.2.3</p><p>若未开启部门管理，不用设置该字段。来源：API接口 DescribeDepartments 结果返回的部门ID</p>
      */
     function __construct()
     {

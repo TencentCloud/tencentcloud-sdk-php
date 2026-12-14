@@ -22,6 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method array getMetaDBGroupInfo() 获取<p>自定义db数据</p>
  * @method void setMetaDBGroupInfo(array $MetaDBGroupInfo) 设置<p>自定义db数据</p>
+ * @method array getTCQASoftwareList() 获取<p>TCQA元数据信息</p>
+ * @method void setTCQASoftwareList(array $TCQASoftwareList) 设置<p>TCQA元数据信息</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
@@ -33,12 +35,18 @@ class DescribeMetaDBInfoResponse extends AbstractModel
     public $MetaDBGroupInfo;
 
     /**
+     * @var array <p>TCQA元数据信息</p>
+     */
+    public $TCQASoftwareList;
+
+    /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     public $RequestId;
 
     /**
      * @param array $MetaDBGroupInfo <p>自定义db数据</p>
+     * @param array $TCQASoftwareList <p>TCQA元数据信息</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -60,6 +68,15 @@ class DescribeMetaDBInfoResponse extends AbstractModel
                 $obj = new CustomMetaDBInfo();
                 $obj->deserialize($value);
                 array_push($this->MetaDBGroupInfo, $obj);
+            }
+        }
+
+        if (array_key_exists("TCQASoftwareList",$param) and $param["TCQASoftwareList"] !== null) {
+            $this->TCQASoftwareList = [];
+            foreach ($param["TCQASoftwareList"] as $key => $value){
+                $obj = new TCQASoftware();
+                $obj->deserialize($value);
+                array_push($this->TCQASoftwareList, $obj);
             }
         }
 

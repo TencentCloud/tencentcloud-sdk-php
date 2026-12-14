@@ -20,730 +20,746 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DataEngine详细信息
  *
- * @method string getDataEngineName() 获取DataEngine名称
- * @method void setDataEngineName(string $DataEngineName) 设置DataEngine名称
- * @method string getEngineType() 获取引擎类型 spark/presto
- * @method void setEngineType(string $EngineType) 设置引擎类型 spark/presto
- * @method string getClusterType() 获取集群资源类型 spark_private/presto_private/presto_cu/spark_cu
- * @method void setClusterType(string $ClusterType) 设置集群资源类型 spark_private/presto_private/presto_cu/spark_cu
- * @method string getQuotaId() 获取引用ID
- * @method void setQuotaId(string $QuotaId) 设置引用ID
- * @method integer getState() 获取数据引擎状态  -2已删除 -1失败 0初始化中 1挂起 2运行中 3准备删除 4删除中
- * @method void setState(integer $State) 设置数据引擎状态  -2已删除 -1失败 0初始化中 1挂起 2运行中 3准备删除 4删除中
- * @method integer getCreateTime() 获取创建时间
- * @method void setCreateTime(integer $CreateTime) 设置创建时间
- * @method integer getUpdateTime() 获取更新时间
- * @method void setUpdateTime(integer $UpdateTime) 设置更新时间
- * @method integer getSize() 获取集群规格
+ * @method string getDataEngineName() 获取<p>DataEngine名称</p>
+ * @method void setDataEngineName(string $DataEngineName) 设置<p>DataEngine名称</p>
+ * @method string getEngineType() 获取<p>引擎类型 spark/presto</p>
+ * @method void setEngineType(string $EngineType) 设置<p>引擎类型 spark/presto</p>
+ * @method string getClusterType() 获取<p>集群资源类型 spark_private/presto_private/presto_cu/spark_cu</p>
+ * @method void setClusterType(string $ClusterType) 设置<p>集群资源类型 spark_private/presto_private/presto_cu/spark_cu</p>
+ * @method string getQuotaId() 获取<p>引用ID</p>
+ * @method void setQuotaId(string $QuotaId) 设置<p>引用ID</p>
+ * @method integer getState() 获取<p>数据引擎状态  -2已删除 -1失败 0初始化中 1挂起 2运行中 3准备删除 4删除中</p>
+ * @method void setState(integer $State) 设置<p>数据引擎状态  -2已删除 -1失败 0初始化中 1挂起 2运行中 3准备删除 4删除中</p>
+ * @method integer getCreateTime() 获取<p>创建时间</p>
+ * @method void setCreateTime(integer $CreateTime) 设置<p>创建时间</p>
+ * @method integer getUpdateTime() 获取<p>更新时间</p>
+ * @method void setUpdateTime(integer $UpdateTime) 设置<p>更新时间</p>
+ * @method integer getSize() 获取<p>集群规格</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setSize(integer $Size) 设置集群规格
+ * @method void setSize(integer $Size) 设置<p>集群规格</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getMode() 获取计费模式 0共享模式 1按量计费 2包年包月
- * @method void setMode(integer $Mode) 设置计费模式 0共享模式 1按量计费 2包年包月
- * @method integer getMinClusters() 获取最小集群数
+ * @method integer getMode() 获取<p>计费模式 0共享模式 1按量计费 2包年包月</p>
+ * @method void setMode(integer $Mode) 设置<p>计费模式 0共享模式 1按量计费 2包年包月</p>
+ * @method integer getMinClusters() 获取<p>最小集群数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setMinClusters(integer $MinClusters) 设置最小集群数
+ * @method void setMinClusters(integer $MinClusters) 设置<p>最小集群数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getMaxClusters() 获取最大集群数
+ * @method integer getMaxClusters() 获取<p>最大集群数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setMaxClusters(integer $MaxClusters) 设置最大集群数
+ * @method void setMaxClusters(integer $MaxClusters) 设置<p>最大集群数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method boolean getAutoResume() 获取是否自动恢复
+ * @method boolean getAutoResume() 获取<p>是否自动恢复</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setAutoResume(boolean $AutoResume) 设置是否自动恢复
+ * @method void setAutoResume(boolean $AutoResume) 设置<p>是否自动恢复</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getSpendAfter() 获取自动恢复时间
+ * @method integer getSpendAfter() 获取<p>自动恢复时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setSpendAfter(integer $SpendAfter) 设置自动恢复时间
+ * @method void setSpendAfter(integer $SpendAfter) 设置<p>自动恢复时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getCidrBlock() 获取集群网段
+ * @method string getCidrBlock() 获取<p>集群网段</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setCidrBlock(string $CidrBlock) 设置集群网段
+ * @method void setCidrBlock(string $CidrBlock) 设置<p>集群网段</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method boolean getDefaultDataEngine() 获取是否为默认引擎
+ * @method boolean getDefaultDataEngine() 获取<p>是否为默认引擎</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setDefaultDataEngine(boolean $DefaultDataEngine) 设置是否为默认引擎
+ * @method void setDefaultDataEngine(boolean $DefaultDataEngine) 设置<p>是否为默认引擎</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getMessage() 获取返回信息
+ * @method string getMessage() 获取<p>返回信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setMessage(string $Message) 设置返回信息
+ * @method void setMessage(string $Message) 设置<p>返回信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getDataEngineId() 获取引擎id
- * @method void setDataEngineId(string $DataEngineId) 设置引擎id
- * @method string getSubAccountUin() 获取操作者
- * @method void setSubAccountUin(string $SubAccountUin) 设置操作者
- * @method string getExpireTime() 获取到期时间
- * @method void setExpireTime(string $ExpireTime) 设置到期时间
- * @method string getIsolatedTime() 获取隔离时间
- * @method void setIsolatedTime(string $IsolatedTime) 设置隔离时间
- * @method string getReversalTime() 获取冲正时间
- * @method void setReversalTime(string $ReversalTime) 设置冲正时间
- * @method string getUserAlias() 获取用户名称
+ * @method string getDataEngineId() 获取<p>引擎id</p>
+ * @method void setDataEngineId(string $DataEngineId) 设置<p>引擎id</p>
+ * @method string getSubAccountUin() 获取<p>操作者</p>
+ * @method void setSubAccountUin(string $SubAccountUin) 设置<p>操作者</p>
+ * @method string getExpireTime() 获取<p>到期时间</p>
+ * @method void setExpireTime(string $ExpireTime) 设置<p>到期时间</p>
+ * @method string getIsolatedTime() 获取<p>隔离时间</p>
+ * @method void setIsolatedTime(string $IsolatedTime) 设置<p>隔离时间</p>
+ * @method string getReversalTime() 获取<p>冲正时间</p>
+ * @method void setReversalTime(string $ReversalTime) 设置<p>冲正时间</p>
+ * @method string getUserAlias() 获取<p>用户名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setUserAlias(string $UserAlias) 设置用户名称
+ * @method void setUserAlias(string $UserAlias) 设置<p>用户名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method array getTagList() 获取标签对集合
+ * @method array getTagList() 获取<p>标签对集合</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTagList(array $TagList) 设置标签对集合
+ * @method void setTagList(array $TagList) 设置<p>标签对集合</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method array getPermissions() 获取引擎拥有的权限
+ * @method array getPermissions() 获取<p>引擎拥有的权限</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setPermissions(array $Permissions) 设置引擎拥有的权限
+ * @method void setPermissions(array $Permissions) 设置<p>引擎拥有的权限</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method boolean getAutoSuspend() 获取是否自定挂起集群：false（默认）：不自动挂起、true：自动挂起
+ * @method boolean getAutoSuspend() 获取<p>是否自定挂起集群：false（默认）：不自动挂起、true：自动挂起</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setAutoSuspend(boolean $AutoSuspend) 设置是否自定挂起集群：false（默认）：不自动挂起、true：自动挂起
+ * @method void setAutoSuspend(boolean $AutoSuspend) 设置<p>是否自定挂起集群：false（默认）：不自动挂起、true：自动挂起</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getCrontabResumeSuspend() 获取定时启停集群策略：0（默认）：关闭定时策略、1：开启定时策略（注：定时启停策略与自动挂起策略互斥）
+ * @method integer getCrontabResumeSuspend() 获取<p>定时启停集群策略：0（默认）：关闭定时策略、1：开启定时策略（注：定时启停策略与自动挂起策略互斥）</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setCrontabResumeSuspend(integer $CrontabResumeSuspend) 设置定时启停集群策略：0（默认）：关闭定时策略、1：开启定时策略（注：定时启停策略与自动挂起策略互斥）
+ * @method void setCrontabResumeSuspend(integer $CrontabResumeSuspend) 设置<p>定时启停集群策略：0（默认）：关闭定时策略、1：开启定时策略（注：定时启停策略与自动挂起策略互斥）</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method CrontabResumeSuspendStrategy getCrontabResumeSuspendStrategy() 获取定时启停策略，复杂类型：包含启停时间、挂起集群策略
+ * @method CrontabResumeSuspendStrategy getCrontabResumeSuspendStrategy() 获取<p>定时启停策略，复杂类型：包含启停时间、挂起集群策略</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setCrontabResumeSuspendStrategy(CrontabResumeSuspendStrategy $CrontabResumeSuspendStrategy) 设置定时启停策略，复杂类型：包含启停时间、挂起集群策略
+ * @method void setCrontabResumeSuspendStrategy(CrontabResumeSuspendStrategy $CrontabResumeSuspendStrategy) 设置<p>定时启停策略，复杂类型：包含启停时间、挂起集群策略</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getEngineExecType() 获取引擎执行任务类型，有效值：SQL/BATCH
+ * @method string getEngineExecType() 获取<p>引擎执行任务类型，有效值：SQL/BATCH</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setEngineExecType(string $EngineExecType) 设置引擎执行任务类型，有效值：SQL/BATCH
+ * @method void setEngineExecType(string $EngineExecType) 设置<p>引擎执行任务类型，有效值：SQL/BATCH</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getRenewFlag() 获取自动续费标志，0，初始状态，默认不自动续费，若用户有预付费不停服特权，自动续费。1：自动续费。2：明确不自动续费
+ * @method integer getRenewFlag() 获取<p>自动续费标志，0，初始状态，默认不自动续费，若用户有预付费不停服特权，自动续费。1：自动续费。2：明确不自动续费</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setRenewFlag(integer $RenewFlag) 设置自动续费标志，0，初始状态，默认不自动续费，若用户有预付费不停服特权，自动续费。1：自动续费。2：明确不自动续费
+ * @method void setRenewFlag(integer $RenewFlag) 设置<p>自动续费标志，0，初始状态，默认不自动续费，若用户有预付费不停服特权，自动续费。1：自动续费。2：明确不自动续费</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getAutoSuspendTime() 获取集群自动挂起时间
+ * @method integer getAutoSuspendTime() 获取<p>集群自动挂起时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setAutoSuspendTime(integer $AutoSuspendTime) 设置集群自动挂起时间
+ * @method void setAutoSuspendTime(integer $AutoSuspendTime) 设置<p>集群自动挂起时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method array getNetworkConnectionSet() 获取网络连接配置
+ * @method array getNetworkConnectionSet() 获取<p>网络连接配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setNetworkConnectionSet(array $NetworkConnectionSet) 设置网络连接配置
+ * @method void setNetworkConnectionSet(array $NetworkConnectionSet) 设置<p>网络连接配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getUiURL() 获取ui的跳转地址
+ * @method string getUiURL() 获取<p>ui的跳转地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setUiURL(string $UiURL) 设置ui的跳转地址
+ * @method void setUiURL(string $UiURL) 设置<p>ui的跳转地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getResourceType() 获取引擎的资源类型
+ * @method string getResourceType() 获取<p>引擎的资源类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setResourceType(string $ResourceType) 设置引擎的资源类型
+ * @method void setResourceType(string $ResourceType) 设置<p>引擎的资源类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getImageVersionId() 获取集群镜像版本ID
+ * @method string getImageVersionId() 获取<p>集群镜像版本ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setImageVersionId(string $ImageVersionId) 设置集群镜像版本ID
+ * @method void setImageVersionId(string $ImageVersionId) 设置<p>集群镜像版本ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getChildImageVersionId() 获取集群镜像小版本ID
+ * @method string getChildImageVersionId() 获取<p>集群镜像小版本ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setChildImageVersionId(string $ChildImageVersionId) 设置集群镜像小版本ID
+ * @method void setChildImageVersionId(string $ChildImageVersionId) 设置<p>集群镜像小版本ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getImageVersionName() 获取集群镜像版本名字
+ * @method string getImageVersionName() 获取<p>集群镜像版本名字</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setImageVersionName(string $ImageVersionName) 设置集群镜像版本名字
+ * @method void setImageVersionName(string $ImageVersionName) 设置<p>集群镜像版本名字</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method boolean getStartStandbyCluster() 获取是否开启备集群
+ * @method boolean getStartStandbyCluster() 获取<p>是否开启备集群</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setStartStandbyCluster(boolean $StartStandbyCluster) 设置是否开启备集群
+ * @method void setStartStandbyCluster(boolean $StartStandbyCluster) 设置<p>是否开启备集群</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method boolean getElasticSwitch() 获取spark jar 包年包月集群是否开启弹性
+ * @method boolean getElasticSwitch() 获取<p>spark jar 包年包月集群是否开启弹性</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setElasticSwitch(boolean $ElasticSwitch) 设置spark jar 包年包月集群是否开启弹性
+ * @method void setElasticSwitch(boolean $ElasticSwitch) 设置<p>spark jar 包年包月集群是否开启弹性</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getElasticLimit() 获取spark jar 包年包月集群弹性上限
+ * @method integer getElasticLimit() 获取<p>spark jar 包年包月集群弹性上限</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setElasticLimit(integer $ElasticLimit) 设置spark jar 包年包月集群弹性上限
+ * @method void setElasticLimit(integer $ElasticLimit) 设置<p>spark jar 包年包月集群弹性上限</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method boolean getDefaultHouse() 获取是否为默认引擎
+ * @method boolean getDefaultHouse() 获取<p>是否为默认引擎</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setDefaultHouse(boolean $DefaultHouse) 设置是否为默认引擎
+ * @method void setDefaultHouse(boolean $DefaultHouse) 设置<p>是否为默认引擎</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getMaxConcurrency() 获取单个集群任务最大并发数
+ * @method integer getMaxConcurrency() 获取<p>单个集群任务最大并发数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setMaxConcurrency(integer $MaxConcurrency) 设置单个集群任务最大并发数
+ * @method void setMaxConcurrency(integer $MaxConcurrency) 设置<p>单个集群任务最大并发数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getTolerableQueueTime() 获取任务排队上限时间
+ * @method integer getTolerableQueueTime() 获取<p>任务排队上限时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTolerableQueueTime(integer $TolerableQueueTime) 设置任务排队上限时间
+ * @method void setTolerableQueueTime(integer $TolerableQueueTime) 设置<p>任务排队上限时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getUserAppId() 获取用户appid
+ * @method integer getUserAppId() 获取<p>用户appid</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setUserAppId(integer $UserAppId) 设置用户appid
+ * @method void setUserAppId(integer $UserAppId) 设置<p>用户appid</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getUserUin() 获取用户uin
+ * @method string getUserUin() 获取<p>用户uin</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setUserUin(string $UserUin) 设置用户uin
+ * @method void setUserUin(string $UserUin) 设置<p>用户uin</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method SessionResourceTemplate getSessionResourceTemplate() 获取SessionResourceTemplate
+ * @method SessionResourceTemplate getSessionResourceTemplate() 获取<p>SessionResourceTemplate</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setSessionResourceTemplate(SessionResourceTemplate $SessionResourceTemplate) 设置SessionResourceTemplate
+ * @method void setSessionResourceTemplate(SessionResourceTemplate $SessionResourceTemplate) 设置<p>SessionResourceTemplate</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method boolean getAutoAuthorization() 获取自动授权开关
+ * @method boolean getAutoAuthorization() 获取<p>自动授权开关</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setAutoAuthorization(boolean $AutoAuthorization) 设置自动授权开关
+ * @method void setAutoAuthorization(boolean $AutoAuthorization) 设置<p>自动授权开关</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getEngineGeneration() 获取引擎版本，支持Native/SuperSQL
+ * @method string getEngineGeneration() 获取<p>引擎版本，支持Native/SuperSQL</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setEngineGeneration(string $EngineGeneration) 设置引擎版本，支持Native/SuperSQL
+ * @method void setEngineGeneration(string $EngineGeneration) 设置<p>引擎版本，支持Native/SuperSQL</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getEngineTypeDetail() 获取引擎详细类型，支持：SparkSQL/SparkBatch/PrestoSQL/Kyuubi
+ * @method string getEngineTypeDetail() 获取<p>引擎详细类型，支持：SparkSQL/SparkBatch/PrestoSQL/Kyuubi</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setEngineTypeDetail(string $EngineTypeDetail) 设置引擎详细类型，支持：SparkSQL/SparkBatch/PrestoSQL/Kyuubi
+ * @method void setEngineTypeDetail(string $EngineTypeDetail) 设置<p>引擎详细类型，支持：SparkSQL/SparkBatch/PrestoSQL/Kyuubi</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getEngineNetworkId() 获取引擎网络ID
+ * @method string getEngineNetworkId() 获取<p>引擎网络ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setEngineNetworkId(string $EngineNetworkId) 设置引擎网络ID
+ * @method void setEngineNetworkId(string $EngineNetworkId) 设置<p>引擎网络ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getEngineResourceGroupCount() 获取标准引擎关联的资源组个数
+ * @method integer getEngineResourceGroupCount() 获取<p>标准引擎关联的资源组个数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setEngineResourceGroupCount(integer $EngineResourceGroupCount) 设置标准引擎关联的资源组个数
+ * @method void setEngineResourceGroupCount(integer $EngineResourceGroupCount) 设置<p>标准引擎关联的资源组个数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getEngineResourceUsedCU() 获取引擎当前使用量（Cu）
+ * @method integer getEngineResourceUsedCU() 获取<p>引擎当前使用量（Cu）</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setEngineResourceUsedCU(integer $EngineResourceUsedCU) 设置引擎当前使用量（Cu）
+ * @method void setEngineResourceUsedCU(integer $EngineResourceUsedCU) 设置<p>引擎当前使用量（Cu）</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method array getAccessInfos() 获取引擎的访问信息
+ * @method array getAccessInfos() 获取<p>引擎的访问信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setAccessInfos(array $AccessInfos) 设置引擎的访问信息
+ * @method void setAccessInfos(array $AccessInfos) 设置<p>引擎的访问信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getEngineNetworkName() 获取引擎所在网络名称
+ * @method string getEngineNetworkName() 获取<p>引擎所在网络名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setEngineNetworkName(string $EngineNetworkName) 设置引擎所在网络名称
+ * @method void setEngineNetworkName(string $EngineNetworkName) 设置<p>引擎所在网络名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getIsPoolMode() 获取是否使用预留池
+ * @method string getIsPoolMode() 获取<p>是否使用预留池</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setIsPoolMode(string $IsPoolMode) 设置是否使用预留池
+ * @method void setIsPoolMode(string $IsPoolMode) 设置<p>是否使用预留池</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method boolean getIsSupportAI() 获取是否支持AI，false: 不支持；true：支持
+ * @method boolean getIsSupportAI() 获取<p>是否支持AI，false: 不支持；true：支持</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setIsSupportAI(boolean $IsSupportAI) 设置是否支持AI，false: 不支持；true：支持
+ * @method void setIsSupportAI(boolean $IsSupportAI) 设置<p>是否支持AI，false: 不支持；true：支持</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getGatewayId() 获取网关id
+ * @method string getGatewayId() 获取<p>网关id</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setGatewayId(string $GatewayId) 设置网关id
+ * @method void setGatewayId(string $GatewayId) 设置<p>网关id</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getGatewayState() 获取网关状态
+ * @method integer getGatewayState() 获取<p>网关状态</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setGatewayState(integer $GatewayState) 设置网关状态
+ * @method void setGatewayState(integer $GatewayState) 设置<p>网关状态</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method boolean getIsAIGateway() 获取是否能执行AI任务
+ * @method boolean getIsAIGateway() 获取<p>是否能执行AI任务</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setIsAIGateway(boolean $IsAIGateway) 设置是否能执行AI任务
+ * @method void setIsAIGateway(boolean $IsAIGateway) 设置<p>是否能执行AI任务</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getIsAIEngine() 获取1:AI引擎，0:非AI引擎
+ * @method integer getIsAIEngine() 获取<p>1:AI引擎，0:非AI引擎</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setIsAIEngine(integer $IsAIEngine) 设置1:AI引擎，0:非AI引擎
+ * @method void setIsAIEngine(integer $IsAIEngine) 设置<p>1:AI引擎，0:非AI引擎</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method ScheduleElasticityConf getScheduleElasticityConf() 获取引擎资源弹性伸缩策略
- * @method void setScheduleElasticityConf(ScheduleElasticityConf $ScheduleElasticityConf) 设置引擎资源弹性伸缩策略
- * @method GPUInfo getGPUInfo() 获取GPU 信息
- * @method void setGPUInfo(GPUInfo $GPUInfo) 设置GPU 信息
- * @method integer getEngineResourceUsedGPU() 获取GPU 使用量
- * @method void setEngineResourceUsedGPU(integer $EngineResourceUsedGPU) 设置GPU 使用量
- * @method integer getGPUTotalSize() 获取GPU 总规格
- * @method void setGPUTotalSize(integer $GPUTotalSize) 设置GPU 总规格
- * @method string getInstanceModel() 获取GPU 机型
- * @method void setInstanceModel(string $InstanceModel) 设置GPU 机型
- * @method integer getNodeNum() 获取节点数量
- * @method void setNodeNum(integer $NodeNum) 设置节点数量
- * @method integer getSizeWithElastic() 获取引擎规格，包含负载弹性或分时弹性
- * @method void setSizeWithElastic(integer $SizeWithElastic) 设置引擎规格，包含负载弹性或分时弹性
- * @method integer getMaxElasticSize() 获取最大弹性值，包含负载弹性或分时弹性
- * @method void setMaxElasticSize(integer $MaxElasticSize) 设置最大弹性值，包含负载弹性或分时弹性
+ * @method ScheduleElasticityConf getScheduleElasticityConf() 获取<p>引擎资源弹性伸缩策略</p>
+ * @method void setScheduleElasticityConf(ScheduleElasticityConf $ScheduleElasticityConf) 设置<p>引擎资源弹性伸缩策略</p>
+ * @method GPUInfo getGPUInfo() 获取<p>GPU 信息</p>
+ * @method void setGPUInfo(GPUInfo $GPUInfo) 设置<p>GPU 信息</p>
+ * @method integer getEngineResourceUsedGPU() 获取<p>GPU 使用量</p>
+ * @method void setEngineResourceUsedGPU(integer $EngineResourceUsedGPU) 设置<p>GPU 使用量</p>
+ * @method integer getGPUTotalSize() 获取<p>GPU 总规格</p>
+ * @method void setGPUTotalSize(integer $GPUTotalSize) 设置<p>GPU 总规格</p>
+ * @method string getInstanceModel() 获取<p>GPU 机型</p>
+ * @method void setInstanceModel(string $InstanceModel) 设置<p>GPU 机型</p>
+ * @method integer getNodeNum() 获取<p>节点数量</p>
+ * @method void setNodeNum(integer $NodeNum) 设置<p>节点数量</p>
+ * @method integer getSizeWithElastic() 获取<p>引擎规格，包含负载弹性或分时弹性</p>
+ * @method void setSizeWithElastic(integer $SizeWithElastic) 设置<p>引擎规格，包含负载弹性或分时弹性</p>
+ * @method integer getMaxElasticSize() 获取<p>最大弹性值，包含负载弹性或分时弹性</p>
+ * @method void setMaxElasticSize(integer $MaxElasticSize) 设置<p>最大弹性值，包含负载弹性或分时弹性</p>
+ * @method integer getEngineTenantType() 获取<p>当前查询身份及地域的租户类型</p><p>枚举值：</p><ul><li>0： Hybris</li><li>1： TCC单租</li><li>2： TCC多租</li></ul>
+ * @method void setEngineTenantType(integer $EngineTenantType) 设置<p>当前查询身份及地域的租户类型</p><p>枚举值：</p><ul><li>0： Hybris</li><li>1： TCC单租</li><li>2： TCC多租</li></ul>
+ * @method boolean getSupportTccMultiTenant() 获取<p>是否支持多租</p>
+ * @method void setSupportTccMultiTenant(boolean $SupportTccMultiTenant) 设置<p>是否支持多租</p>
  */
 class DataEngineInfo extends AbstractModel
 {
     /**
-     * @var string DataEngine名称
+     * @var string <p>DataEngine名称</p>
      */
     public $DataEngineName;
 
     /**
-     * @var string 引擎类型 spark/presto
+     * @var string <p>引擎类型 spark/presto</p>
      */
     public $EngineType;
 
     /**
-     * @var string 集群资源类型 spark_private/presto_private/presto_cu/spark_cu
+     * @var string <p>集群资源类型 spark_private/presto_private/presto_cu/spark_cu</p>
      */
     public $ClusterType;
 
     /**
-     * @var string 引用ID
+     * @var string <p>引用ID</p>
      */
     public $QuotaId;
 
     /**
-     * @var integer 数据引擎状态  -2已删除 -1失败 0初始化中 1挂起 2运行中 3准备删除 4删除中
+     * @var integer <p>数据引擎状态  -2已删除 -1失败 0初始化中 1挂起 2运行中 3准备删除 4删除中</p>
      */
     public $State;
 
     /**
-     * @var integer 创建时间
+     * @var integer <p>创建时间</p>
      */
     public $CreateTime;
 
     /**
-     * @var integer 更新时间
+     * @var integer <p>更新时间</p>
      */
     public $UpdateTime;
 
     /**
-     * @var integer 集群规格
+     * @var integer <p>集群规格</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Size;
 
     /**
-     * @var integer 计费模式 0共享模式 1按量计费 2包年包月
+     * @var integer <p>计费模式 0共享模式 1按量计费 2包年包月</p>
      */
     public $Mode;
 
     /**
-     * @var integer 最小集群数
+     * @var integer <p>最小集群数</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $MinClusters;
 
     /**
-     * @var integer 最大集群数
+     * @var integer <p>最大集群数</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $MaxClusters;
 
     /**
-     * @var boolean 是否自动恢复
+     * @var boolean <p>是否自动恢复</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $AutoResume;
 
     /**
-     * @var integer 自动恢复时间
+     * @var integer <p>自动恢复时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $SpendAfter;
 
     /**
-     * @var string 集群网段
+     * @var string <p>集群网段</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $CidrBlock;
 
     /**
-     * @var boolean 是否为默认引擎
+     * @var boolean <p>是否为默认引擎</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $DefaultDataEngine;
 
     /**
-     * @var string 返回信息
+     * @var string <p>返回信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Message;
 
     /**
-     * @var string 引擎id
+     * @var string <p>引擎id</p>
      */
     public $DataEngineId;
 
     /**
-     * @var string 操作者
+     * @var string <p>操作者</p>
      */
     public $SubAccountUin;
 
     /**
-     * @var string 到期时间
+     * @var string <p>到期时间</p>
      */
     public $ExpireTime;
 
     /**
-     * @var string 隔离时间
+     * @var string <p>隔离时间</p>
      */
     public $IsolatedTime;
 
     /**
-     * @var string 冲正时间
+     * @var string <p>冲正时间</p>
      */
     public $ReversalTime;
 
     /**
-     * @var string 用户名称
+     * @var string <p>用户名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $UserAlias;
 
     /**
-     * @var array 标签对集合
+     * @var array <p>标签对集合</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TagList;
 
     /**
-     * @var array 引擎拥有的权限
+     * @var array <p>引擎拥有的权限</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Permissions;
 
     /**
-     * @var boolean 是否自定挂起集群：false（默认）：不自动挂起、true：自动挂起
+     * @var boolean <p>是否自定挂起集群：false（默认）：不自动挂起、true：自动挂起</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $AutoSuspend;
 
     /**
-     * @var integer 定时启停集群策略：0（默认）：关闭定时策略、1：开启定时策略（注：定时启停策略与自动挂起策略互斥）
+     * @var integer <p>定时启停集群策略：0（默认）：关闭定时策略、1：开启定时策略（注：定时启停策略与自动挂起策略互斥）</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $CrontabResumeSuspend;
 
     /**
-     * @var CrontabResumeSuspendStrategy 定时启停策略，复杂类型：包含启停时间、挂起集群策略
+     * @var CrontabResumeSuspendStrategy <p>定时启停策略，复杂类型：包含启停时间、挂起集群策略</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $CrontabResumeSuspendStrategy;
 
     /**
-     * @var string 引擎执行任务类型，有效值：SQL/BATCH
+     * @var string <p>引擎执行任务类型，有效值：SQL/BATCH</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $EngineExecType;
 
     /**
-     * @var integer 自动续费标志，0，初始状态，默认不自动续费，若用户有预付费不停服特权，自动续费。1：自动续费。2：明确不自动续费
+     * @var integer <p>自动续费标志，0，初始状态，默认不自动续费，若用户有预付费不停服特权，自动续费。1：自动续费。2：明确不自动续费</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $RenewFlag;
 
     /**
-     * @var integer 集群自动挂起时间
+     * @var integer <p>集群自动挂起时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $AutoSuspendTime;
 
     /**
-     * @var array 网络连接配置
+     * @var array <p>网络连接配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $NetworkConnectionSet;
 
     /**
-     * @var string ui的跳转地址
+     * @var string <p>ui的跳转地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $UiURL;
 
     /**
-     * @var string 引擎的资源类型
+     * @var string <p>引擎的资源类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ResourceType;
 
     /**
-     * @var string 集群镜像版本ID
+     * @var string <p>集群镜像版本ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ImageVersionId;
 
     /**
-     * @var string 集群镜像小版本ID
+     * @var string <p>集群镜像小版本ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ChildImageVersionId;
 
     /**
-     * @var string 集群镜像版本名字
+     * @var string <p>集群镜像版本名字</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ImageVersionName;
 
     /**
-     * @var boolean 是否开启备集群
+     * @var boolean <p>是否开启备集群</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $StartStandbyCluster;
 
     /**
-     * @var boolean spark jar 包年包月集群是否开启弹性
+     * @var boolean <p>spark jar 包年包月集群是否开启弹性</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ElasticSwitch;
 
     /**
-     * @var integer spark jar 包年包月集群弹性上限
+     * @var integer <p>spark jar 包年包月集群弹性上限</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ElasticLimit;
 
     /**
-     * @var boolean 是否为默认引擎
+     * @var boolean <p>是否为默认引擎</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $DefaultHouse;
 
     /**
-     * @var integer 单个集群任务最大并发数
+     * @var integer <p>单个集群任务最大并发数</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $MaxConcurrency;
 
     /**
-     * @var integer 任务排队上限时间
+     * @var integer <p>任务排队上限时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TolerableQueueTime;
 
     /**
-     * @var integer 用户appid
+     * @var integer <p>用户appid</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $UserAppId;
 
     /**
-     * @var string 用户uin
+     * @var string <p>用户uin</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $UserUin;
 
     /**
-     * @var SessionResourceTemplate SessionResourceTemplate
+     * @var SessionResourceTemplate <p>SessionResourceTemplate</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $SessionResourceTemplate;
 
     /**
-     * @var boolean 自动授权开关
+     * @var boolean <p>自动授权开关</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $AutoAuthorization;
 
     /**
-     * @var string 引擎版本，支持Native/SuperSQL
+     * @var string <p>引擎版本，支持Native/SuperSQL</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $EngineGeneration;
 
     /**
-     * @var string 引擎详细类型，支持：SparkSQL/SparkBatch/PrestoSQL/Kyuubi
+     * @var string <p>引擎详细类型，支持：SparkSQL/SparkBatch/PrestoSQL/Kyuubi</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $EngineTypeDetail;
 
     /**
-     * @var string 引擎网络ID
+     * @var string <p>引擎网络ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $EngineNetworkId;
 
     /**
-     * @var integer 标准引擎关联的资源组个数
+     * @var integer <p>标准引擎关联的资源组个数</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $EngineResourceGroupCount;
 
     /**
-     * @var integer 引擎当前使用量（Cu）
+     * @var integer <p>引擎当前使用量（Cu）</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $EngineResourceUsedCU;
 
     /**
-     * @var array 引擎的访问信息
+     * @var array <p>引擎的访问信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $AccessInfos;
 
     /**
-     * @var string 引擎所在网络名称
+     * @var string <p>引擎所在网络名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $EngineNetworkName;
 
     /**
-     * @var string 是否使用预留池
+     * @var string <p>是否使用预留池</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $IsPoolMode;
 
     /**
-     * @var boolean 是否支持AI，false: 不支持；true：支持
+     * @var boolean <p>是否支持AI，false: 不支持；true：支持</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $IsSupportAI;
 
     /**
-     * @var string 网关id
+     * @var string <p>网关id</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $GatewayId;
 
     /**
-     * @var integer 网关状态
+     * @var integer <p>网关状态</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $GatewayState;
 
     /**
-     * @var boolean 是否能执行AI任务
+     * @var boolean <p>是否能执行AI任务</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $IsAIGateway;
 
     /**
-     * @var integer 1:AI引擎，0:非AI引擎
+     * @var integer <p>1:AI引擎，0:非AI引擎</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $IsAIEngine;
 
     /**
-     * @var ScheduleElasticityConf 引擎资源弹性伸缩策略
+     * @var ScheduleElasticityConf <p>引擎资源弹性伸缩策略</p>
      */
     public $ScheduleElasticityConf;
 
     /**
-     * @var GPUInfo GPU 信息
+     * @var GPUInfo <p>GPU 信息</p>
      */
     public $GPUInfo;
 
     /**
-     * @var integer GPU 使用量
+     * @var integer <p>GPU 使用量</p>
      */
     public $EngineResourceUsedGPU;
 
     /**
-     * @var integer GPU 总规格
+     * @var integer <p>GPU 总规格</p>
      */
     public $GPUTotalSize;
 
     /**
-     * @var string GPU 机型
+     * @var string <p>GPU 机型</p>
      */
     public $InstanceModel;
 
     /**
-     * @var integer 节点数量
+     * @var integer <p>节点数量</p>
      */
     public $NodeNum;
 
     /**
-     * @var integer 引擎规格，包含负载弹性或分时弹性
+     * @var integer <p>引擎规格，包含负载弹性或分时弹性</p>
      */
     public $SizeWithElastic;
 
     /**
-     * @var integer 最大弹性值，包含负载弹性或分时弹性
+     * @var integer <p>最大弹性值，包含负载弹性或分时弹性</p>
      */
     public $MaxElasticSize;
 
     /**
-     * @param string $DataEngineName DataEngine名称
-     * @param string $EngineType 引擎类型 spark/presto
-     * @param string $ClusterType 集群资源类型 spark_private/presto_private/presto_cu/spark_cu
-     * @param string $QuotaId 引用ID
-     * @param integer $State 数据引擎状态  -2已删除 -1失败 0初始化中 1挂起 2运行中 3准备删除 4删除中
-     * @param integer $CreateTime 创建时间
-     * @param integer $UpdateTime 更新时间
-     * @param integer $Size 集群规格
+     * @var integer <p>当前查询身份及地域的租户类型</p><p>枚举值：</p><ul><li>0： Hybris</li><li>1： TCC单租</li><li>2： TCC多租</li></ul>
+     */
+    public $EngineTenantType;
+
+    /**
+     * @var boolean <p>是否支持多租</p>
+     */
+    public $SupportTccMultiTenant;
+
+    /**
+     * @param string $DataEngineName <p>DataEngine名称</p>
+     * @param string $EngineType <p>引擎类型 spark/presto</p>
+     * @param string $ClusterType <p>集群资源类型 spark_private/presto_private/presto_cu/spark_cu</p>
+     * @param string $QuotaId <p>引用ID</p>
+     * @param integer $State <p>数据引擎状态  -2已删除 -1失败 0初始化中 1挂起 2运行中 3准备删除 4删除中</p>
+     * @param integer $CreateTime <p>创建时间</p>
+     * @param integer $UpdateTime <p>更新时间</p>
+     * @param integer $Size <p>集群规格</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $Mode 计费模式 0共享模式 1按量计费 2包年包月
-     * @param integer $MinClusters 最小集群数
+     * @param integer $Mode <p>计费模式 0共享模式 1按量计费 2包年包月</p>
+     * @param integer $MinClusters <p>最小集群数</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $MaxClusters 最大集群数
+     * @param integer $MaxClusters <p>最大集群数</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param boolean $AutoResume 是否自动恢复
+     * @param boolean $AutoResume <p>是否自动恢复</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $SpendAfter 自动恢复时间
+     * @param integer $SpendAfter <p>自动恢复时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $CidrBlock 集群网段
+     * @param string $CidrBlock <p>集群网段</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param boolean $DefaultDataEngine 是否为默认引擎
+     * @param boolean $DefaultDataEngine <p>是否为默认引擎</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $Message 返回信息
+     * @param string $Message <p>返回信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $DataEngineId 引擎id
-     * @param string $SubAccountUin 操作者
-     * @param string $ExpireTime 到期时间
-     * @param string $IsolatedTime 隔离时间
-     * @param string $ReversalTime 冲正时间
-     * @param string $UserAlias 用户名称
+     * @param string $DataEngineId <p>引擎id</p>
+     * @param string $SubAccountUin <p>操作者</p>
+     * @param string $ExpireTime <p>到期时间</p>
+     * @param string $IsolatedTime <p>隔离时间</p>
+     * @param string $ReversalTime <p>冲正时间</p>
+     * @param string $UserAlias <p>用户名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param array $TagList 标签对集合
+     * @param array $TagList <p>标签对集合</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param array $Permissions 引擎拥有的权限
+     * @param array $Permissions <p>引擎拥有的权限</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param boolean $AutoSuspend 是否自定挂起集群：false（默认）：不自动挂起、true：自动挂起
+     * @param boolean $AutoSuspend <p>是否自定挂起集群：false（默认）：不自动挂起、true：自动挂起</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $CrontabResumeSuspend 定时启停集群策略：0（默认）：关闭定时策略、1：开启定时策略（注：定时启停策略与自动挂起策略互斥）
+     * @param integer $CrontabResumeSuspend <p>定时启停集群策略：0（默认）：关闭定时策略、1：开启定时策略（注：定时启停策略与自动挂起策略互斥）</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param CrontabResumeSuspendStrategy $CrontabResumeSuspendStrategy 定时启停策略，复杂类型：包含启停时间、挂起集群策略
+     * @param CrontabResumeSuspendStrategy $CrontabResumeSuspendStrategy <p>定时启停策略，复杂类型：包含启停时间、挂起集群策略</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $EngineExecType 引擎执行任务类型，有效值：SQL/BATCH
+     * @param string $EngineExecType <p>引擎执行任务类型，有效值：SQL/BATCH</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $RenewFlag 自动续费标志，0，初始状态，默认不自动续费，若用户有预付费不停服特权，自动续费。1：自动续费。2：明确不自动续费
+     * @param integer $RenewFlag <p>自动续费标志，0，初始状态，默认不自动续费，若用户有预付费不停服特权，自动续费。1：自动续费。2：明确不自动续费</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $AutoSuspendTime 集群自动挂起时间
+     * @param integer $AutoSuspendTime <p>集群自动挂起时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param array $NetworkConnectionSet 网络连接配置
+     * @param array $NetworkConnectionSet <p>网络连接配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $UiURL ui的跳转地址
+     * @param string $UiURL <p>ui的跳转地址</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $ResourceType 引擎的资源类型
+     * @param string $ResourceType <p>引擎的资源类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $ImageVersionId 集群镜像版本ID
+     * @param string $ImageVersionId <p>集群镜像版本ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $ChildImageVersionId 集群镜像小版本ID
+     * @param string $ChildImageVersionId <p>集群镜像小版本ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $ImageVersionName 集群镜像版本名字
+     * @param string $ImageVersionName <p>集群镜像版本名字</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param boolean $StartStandbyCluster 是否开启备集群
+     * @param boolean $StartStandbyCluster <p>是否开启备集群</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param boolean $ElasticSwitch spark jar 包年包月集群是否开启弹性
+     * @param boolean $ElasticSwitch <p>spark jar 包年包月集群是否开启弹性</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $ElasticLimit spark jar 包年包月集群弹性上限
+     * @param integer $ElasticLimit <p>spark jar 包年包月集群弹性上限</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param boolean $DefaultHouse 是否为默认引擎
+     * @param boolean $DefaultHouse <p>是否为默认引擎</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $MaxConcurrency 单个集群任务最大并发数
+     * @param integer $MaxConcurrency <p>单个集群任务最大并发数</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $TolerableQueueTime 任务排队上限时间
+     * @param integer $TolerableQueueTime <p>任务排队上限时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $UserAppId 用户appid
+     * @param integer $UserAppId <p>用户appid</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $UserUin 用户uin
+     * @param string $UserUin <p>用户uin</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param SessionResourceTemplate $SessionResourceTemplate SessionResourceTemplate
+     * @param SessionResourceTemplate $SessionResourceTemplate <p>SessionResourceTemplate</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param boolean $AutoAuthorization 自动授权开关
+     * @param boolean $AutoAuthorization <p>自动授权开关</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $EngineGeneration 引擎版本，支持Native/SuperSQL
+     * @param string $EngineGeneration <p>引擎版本，支持Native/SuperSQL</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $EngineTypeDetail 引擎详细类型，支持：SparkSQL/SparkBatch/PrestoSQL/Kyuubi
+     * @param string $EngineTypeDetail <p>引擎详细类型，支持：SparkSQL/SparkBatch/PrestoSQL/Kyuubi</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $EngineNetworkId 引擎网络ID
+     * @param string $EngineNetworkId <p>引擎网络ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $EngineResourceGroupCount 标准引擎关联的资源组个数
+     * @param integer $EngineResourceGroupCount <p>标准引擎关联的资源组个数</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $EngineResourceUsedCU 引擎当前使用量（Cu）
+     * @param integer $EngineResourceUsedCU <p>引擎当前使用量（Cu）</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param array $AccessInfos 引擎的访问信息
+     * @param array $AccessInfos <p>引擎的访问信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $EngineNetworkName 引擎所在网络名称
+     * @param string $EngineNetworkName <p>引擎所在网络名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $IsPoolMode 是否使用预留池
+     * @param string $IsPoolMode <p>是否使用预留池</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param boolean $IsSupportAI 是否支持AI，false: 不支持；true：支持
+     * @param boolean $IsSupportAI <p>是否支持AI，false: 不支持；true：支持</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $GatewayId 网关id
+     * @param string $GatewayId <p>网关id</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $GatewayState 网关状态
+     * @param integer $GatewayState <p>网关状态</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param boolean $IsAIGateway 是否能执行AI任务
+     * @param boolean $IsAIGateway <p>是否能执行AI任务</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $IsAIEngine 1:AI引擎，0:非AI引擎
+     * @param integer $IsAIEngine <p>1:AI引擎，0:非AI引擎</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param ScheduleElasticityConf $ScheduleElasticityConf 引擎资源弹性伸缩策略
-     * @param GPUInfo $GPUInfo GPU 信息
-     * @param integer $EngineResourceUsedGPU GPU 使用量
-     * @param integer $GPUTotalSize GPU 总规格
-     * @param string $InstanceModel GPU 机型
-     * @param integer $NodeNum 节点数量
-     * @param integer $SizeWithElastic 引擎规格，包含负载弹性或分时弹性
-     * @param integer $MaxElasticSize 最大弹性值，包含负载弹性或分时弹性
+     * @param ScheduleElasticityConf $ScheduleElasticityConf <p>引擎资源弹性伸缩策略</p>
+     * @param GPUInfo $GPUInfo <p>GPU 信息</p>
+     * @param integer $EngineResourceUsedGPU <p>GPU 使用量</p>
+     * @param integer $GPUTotalSize <p>GPU 总规格</p>
+     * @param string $InstanceModel <p>GPU 机型</p>
+     * @param integer $NodeNum <p>节点数量</p>
+     * @param integer $SizeWithElastic <p>引擎规格，包含负载弹性或分时弹性</p>
+     * @param integer $MaxElasticSize <p>最大弹性值，包含负载弹性或分时弹性</p>
+     * @param integer $EngineTenantType <p>当前查询身份及地域的租户类型</p><p>枚举值：</p><ul><li>0： Hybris</li><li>1： TCC单租</li><li>2： TCC多租</li></ul>
+     * @param boolean $SupportTccMultiTenant <p>是否支持多租</p>
      */
     function __construct()
     {
@@ -1043,6 +1059,14 @@ class DataEngineInfo extends AbstractModel
 
         if (array_key_exists("MaxElasticSize",$param) and $param["MaxElasticSize"] !== null) {
             $this->MaxElasticSize = $param["MaxElasticSize"];
+        }
+
+        if (array_key_exists("EngineTenantType",$param) and $param["EngineTenantType"] !== null) {
+            $this->EngineTenantType = $param["EngineTenantType"];
+        }
+
+        if (array_key_exists("SupportTccMultiTenant",$param) and $param["SupportTccMultiTenant"] !== null) {
+            $this->SupportTccMultiTenant = $param["SupportTccMultiTenant"];
         }
     }
 }

@@ -42,6 +42,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setLlmResults(array $LlmResults) 设置<p>大模型后处理结果</p>
  * @method string getSpeakerContextId() 获取<p>说话人上下文 ID</p>
  * @method void setSpeakerContextId(string $SpeakerContextId) 设置<p>说话人上下文 ID</p>
+ * @method string getLangType() 获取<p>本音频的语种（仅用于 16k_auto_lang）</p>
+ * @method void setLangType(string $LangType) 设置<p>本音频的语种（仅用于 16k_auto_lang）</p>
+ * @method string getEngineModelType() 获取<p>本音频识别使用的引擎名（仅用于 16k_auto_lang）</p>
+ * @method void setEngineModelType(string $EngineModelType) 设置<p>本音频识别使用的引擎名（仅用于 16k_auto_lang）</p>
  */
 class TaskStatus extends AbstractModel
 {
@@ -93,6 +97,16 @@ class TaskStatus extends AbstractModel
     public $SpeakerContextId;
 
     /**
+     * @var string <p>本音频的语种（仅用于 16k_auto_lang）</p>
+     */
+    public $LangType;
+
+    /**
+     * @var string <p>本音频识别使用的引擎名（仅用于 16k_auto_lang）</p>
+     */
+    public $EngineModelType;
+
+    /**
      * @param integer $TaskId <p>任务标识。注意：TaskId数据类型为uint64。</p>
      * @param integer $Status <p>任务状态码，0：任务等待，1：任务执行中，2：任务成功，3：任务失败。</p>
      * @param string $StatusStr <p>任务状态，waiting：任务等待，doing：任务执行中，success：任务成功，failed：任务失败。</p>
@@ -104,6 +118,8 @@ class TaskStatus extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param array $LlmResults <p>大模型后处理结果</p>
      * @param string $SpeakerContextId <p>说话人上下文 ID</p>
+     * @param string $LangType <p>本音频的语种（仅用于 16k_auto_lang）</p>
+     * @param string $EngineModelType <p>本音频识别使用的引擎名（仅用于 16k_auto_lang）</p>
      */
     function __construct()
     {
@@ -162,6 +178,14 @@ class TaskStatus extends AbstractModel
 
         if (array_key_exists("SpeakerContextId",$param) and $param["SpeakerContextId"] !== null) {
             $this->SpeakerContextId = $param["SpeakerContextId"];
+        }
+
+        if (array_key_exists("LangType",$param) and $param["LangType"] !== null) {
+            $this->LangType = $param["LangType"];
+        }
+
+        if (array_key_exists("EngineModelType",$param) and $param["EngineModelType"] !== null) {
+            $this->EngineModelType = $param["EngineModelType"];
         }
     }
 }

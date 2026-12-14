@@ -40,8 +40,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setResourceIdSet(array $ResourceIdSet) 设置<p>过滤条件，资产绑定的堡垒机服务ID集合</p>
  * @method array getKindSet() 获取<p>可提供按照多种类型过滤, 1 - Linux, 2 - Windows, 3 - MySQL, 4 - SQLServer</p>
  * @method void setKindSet(array $KindSet) 设置<p>可提供按照多种类型过滤, 1 - Linux, 2 - Windows, 3 - MySQL, 4 - SQLServer</p>
- * @method string getManagedAccount() 获取<p>资产是否包含托管账号。1，包含；0，不包含</p>
- * @method void setManagedAccount(string $ManagedAccount) 设置<p>资产是否包含托管账号。1，包含；0，不包含</p>
+ * @method string getManagedAccount() 获取<p>资产是否包含托管账号。1，包含；0，不包含</p><p>已废弃</p>
+ * @method void setManagedAccount(string $ManagedAccount) 设置<p>资产是否包含托管账号。1，包含；0，不包含</p><p>已废弃</p>
  * @method string getDepartmentId() 获取<p>过滤条件，可按照部门ID进行过滤</p>
  * @method void setDepartmentId(string $DepartmentId) 设置<p>过滤条件，可按照部门ID进行过滤</p>
  * @method array getAccountIdSet() 获取<p>资产所属云账号id</p>
@@ -110,7 +110,7 @@ class DescribeDevicesRequest extends AbstractModel
     public $KindSet;
 
     /**
-     * @var string <p>资产是否包含托管账号。1，包含；0，不包含</p>
+     * @var string <p>资产是否包含托管账号。1，包含；0，不包含</p><p>已废弃</p>
      */
     public $ManagedAccount;
 
@@ -160,7 +160,7 @@ class DescribeDevicesRequest extends AbstractModel
      * @param array $AuthorizedUserIdSet <p>有该资产访问权限的用户ID集合</p>
      * @param array $ResourceIdSet <p>过滤条件，资产绑定的堡垒机服务ID集合</p>
      * @param array $KindSet <p>可提供按照多种类型过滤, 1 - Linux, 2 - Windows, 3 - MySQL, 4 - SQLServer</p>
-     * @param string $ManagedAccount <p>资产是否包含托管账号。1，包含；0，不包含</p>
+     * @param string $ManagedAccount <p>资产是否包含托管账号。1，包含；0，不包含</p><p>已废弃</p>
      * @param string $DepartmentId <p>过滤条件，可按照部门ID进行过滤</p>
      * @param array $AccountIdSet <p>资产所属云账号id</p>
      * @param array $ProviderTypeSet <p>云厂商类型，1-腾讯云，2-阿里云</p>

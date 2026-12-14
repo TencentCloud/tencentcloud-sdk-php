@@ -60,6 +60,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setNeedCdbAudit(integer $NeedCdbAudit) 设置<p>0:不开通审计；1:开通审计</p>
  * @method array getMetaDBGroupInfo() 获取<p>自定义db数据</p>
  * @method void setMetaDBGroupInfo(array $MetaDBGroupInfo) 设置<p>自定义db数据</p>
+ * @method string getKdcSource() 获取<p>kdc来源</p>
+ * @method void setKdcSource(string $KdcSource) 设置<p>kdc来源</p>
+ * @method ExternalKdcInfo getExternalKdcInfo() 获取<p>外部kdc信息</p>
+ * @method void setExternalKdcInfo(ExternalKdcInfo $ExternalKdcInfo) 设置<p>外部kdc信息</p>
  */
 class InquiryPriceCreateInstanceRequest extends AbstractModel
 {
@@ -164,6 +168,16 @@ class InquiryPriceCreateInstanceRequest extends AbstractModel
     public $MetaDBGroupInfo;
 
     /**
+     * @var string <p>kdc来源</p>
+     */
+    public $KdcSource;
+
+    /**
+     * @var ExternalKdcInfo <p>外部kdc信息</p>
+     */
+    public $ExternalKdcInfo;
+
+    /**
      * @param string $TimeUnit <p>购买实例的时间单位。取值范围：</p><li>s：表示秒。PayMode取值为0时，TimeUnit只能取值为s。</li><li>m：表示月份。PayMode取值为1时，TimeUnit只能取值为m。</li>
      * @param integer $TimeSpan <p>购买实例的时长。结合TimeUnit一起使用。</p><li>TimeUnit为s时，该参数只能填写3600，表示按量计费实例。</li><li>TimeUnit为m时，该参数填写的数字表示包年包月实例的购买时长，如1表示购买一个月</li>
      * @param string $Currency <p>货币种类。取值范围：</p><li>CNY：表示人民币。</li>
@@ -184,6 +198,8 @@ class InquiryPriceCreateInstanceRequest extends AbstractModel
      * @param string $DefaultMetaVersion <p>数据库版本</p>
      * @param integer $NeedCdbAudit <p>0:不开通审计；1:开通审计</p>
      * @param array $MetaDBGroupInfo <p>自定义db数据</p>
+     * @param string $KdcSource <p>kdc来源</p>
+     * @param ExternalKdcInfo $ExternalKdcInfo <p>外部kdc信息</p>
      */
     function __construct()
     {
@@ -295,6 +311,15 @@ class InquiryPriceCreateInstanceRequest extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->MetaDBGroupInfo, $obj);
             }
+        }
+
+        if (array_key_exists("KdcSource",$param) and $param["KdcSource"] !== null) {
+            $this->KdcSource = $param["KdcSource"];
+        }
+
+        if (array_key_exists("ExternalKdcInfo",$param) and $param["ExternalKdcInfo"] !== null) {
+            $this->ExternalKdcInfo = new ExternalKdcInfo();
+            $this->ExternalKdcInfo->deserialize($param["ExternalKdcInfo"]);
         }
     }
 }

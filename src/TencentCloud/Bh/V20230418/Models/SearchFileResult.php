@@ -50,8 +50,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setFromIp(string $FromIp) 设置<p>来源id</p>
  * @method string getProtocol() 获取<p>协议</p>
  * @method void setProtocol(string $Protocol) 设置<p>协议</p>
- * @method integer getSize() 获取<p>文件大小</p>
- * @method void setSize(integer $Size) 设置<p>文件大小</p>
+ * @method integer getSize() 获取<p>文件大小</p><p>单位：Byte</p>
+ * @method void setSize(integer $Size) 设置<p>文件大小</p><p>单位：Byte</p>
  * @method string getConfirmTime() 获取<p>复核时间</p>
  * @method void setConfirmTime(string $ConfirmTime) 设置<p>复核时间</p>
  * @method string getUserDepartmentId() 获取<p>用户部门id</p>
@@ -143,7 +143,7 @@ class SearchFileResult extends AbstractModel
     public $Protocol;
 
     /**
-     * @var integer <p>文件大小</p>
+     * @var integer <p>文件大小</p><p>单位：Byte</p>
      */
     public $Size;
 
@@ -193,7 +193,7 @@ class SearchFileResult extends AbstractModel
      * @param string $Account <p>账号</p>
      * @param string $FromIp <p>来源id</p>
      * @param string $Protocol <p>协议</p>
-     * @param integer $Size <p>文件大小</p>
+     * @param integer $Size <p>文件大小</p><p>单位：Byte</p>
      * @param string $ConfirmTime <p>复核时间</p>
      * @param string $UserDepartmentId <p>用户部门id</p>
      * @param string $UserDepartmentName <p>用户部门name</p>

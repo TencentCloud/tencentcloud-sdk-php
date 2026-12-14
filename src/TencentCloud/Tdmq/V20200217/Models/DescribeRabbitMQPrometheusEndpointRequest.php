@@ -20,14 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeRabbitMQPrometheusEndpoint请求参数结构体
  *
-
+ * @method string getInstanceId() 获取<p>RabbitMQ 实例 ID，形如 amqp-xxxxxxxx</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>RabbitMQ 实例 ID，形如 amqp-xxxxxxxx</p>
  */
 class DescribeRabbitMQPrometheusEndpointRequest extends AbstractModel
 {
-
+    /**
+     * @var string <p>RabbitMQ 实例 ID，形如 amqp-xxxxxxxx</p>
+     */
+    public $InstanceId;
 
     /**
-
+     * @param string $InstanceId <p>RabbitMQ 实例 ID，形如 amqp-xxxxxxxx</p>
      */
     function __construct()
     {
@@ -42,6 +46,8 @@ class DescribeRabbitMQPrometheusEndpointRequest extends AbstractModel
         if ($param === null) {
             return;
         }
-
+        if (array_key_exists("InstanceId",$param) and $param["InstanceId"] !== null) {
+            $this->InstanceId = $param["InstanceId"];
+        }
     }
 }

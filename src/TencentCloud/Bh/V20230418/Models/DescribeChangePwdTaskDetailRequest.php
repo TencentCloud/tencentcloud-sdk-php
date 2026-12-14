@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeChangePwdTaskDetail请求参数结构体
  *
- * @method string getOperationId() 获取改密任务Id
- * @method void setOperationId(string $OperationId) 设置改密任务Id
- * @method string getDepartmentId() 获取所属部门ID，如：“1.2.3”
- * @method void setDepartmentId(string $DepartmentId) 设置所属部门ID，如：“1.2.3”
- * @method array getFilters() 获取过滤数组，支持：InstanceId 资产ID，DeviceName 资产名称，Ip 内外IP，Account 资产账号，LastChangeStatus 上次改密状态。
- * @method void setFilters(array $Filters) 设置过滤数组，支持：InstanceId 资产ID，DeviceName 资产名称，Ip 内外IP，Account 资产账号，LastChangeStatus 上次改密状态。
- * @method integer getOffset() 获取分页偏移位置，默认0
- * @method void setOffset(integer $Offset) 设置分页偏移位置，默认0
- * @method integer getLimit() 获取每页条目。默认20
- * @method void setLimit(integer $Limit) 设置每页条目。默认20
+ * @method string getOperationId() 获取<p>改密任务Id</p>
+ * @method void setOperationId(string $OperationId) 设置<p>改密任务Id</p>
+ * @method string getDepartmentId() 获取<p>所属部门ID</p><p>若未开启部门管理，不用设置该字段。来源：API接口 DescribeDepartments 结果返回的部门ID</p>
+ * @method void setDepartmentId(string $DepartmentId) 设置<p>所属部门ID</p><p>若未开启部门管理，不用设置该字段。来源：API接口 DescribeDepartments 结果返回的部门ID</p>
+ * @method array getFilters() 获取<p>过滤数组，支持：InstanceId 资产ID，DeviceName 资产名称，Ip 内外IP，Account 资产账号，LastChangeStatus 上次改密状态。</p>
+ * @method void setFilters(array $Filters) 设置<p>过滤数组，支持：InstanceId 资产ID，DeviceName 资产名称，Ip 内外IP，Account 资产账号，LastChangeStatus 上次改密状态。</p>
+ * @method integer getOffset() 获取<p>分页偏移位置，默认0</p>
+ * @method void setOffset(integer $Offset) 设置<p>分页偏移位置，默认0</p>
+ * @method integer getLimit() 获取<p>每页条目。默认20</p>
+ * @method void setLimit(integer $Limit) 设置<p>每页条目。默认20</p>
  */
 class DescribeChangePwdTaskDetailRequest extends AbstractModel
 {
     /**
-     * @var string 改密任务Id
+     * @var string <p>改密任务Id</p>
      */
     public $OperationId;
 
     /**
-     * @var string 所属部门ID，如：“1.2.3”
+     * @var string <p>所属部门ID</p><p>若未开启部门管理，不用设置该字段。来源：API接口 DescribeDepartments 结果返回的部门ID</p>
      */
     public $DepartmentId;
 
     /**
-     * @var array 过滤数组，支持：InstanceId 资产ID，DeviceName 资产名称，Ip 内外IP，Account 资产账号，LastChangeStatus 上次改密状态。
+     * @var array <p>过滤数组，支持：InstanceId 资产ID，DeviceName 资产名称，Ip 内外IP，Account 资产账号，LastChangeStatus 上次改密状态。</p>
      */
     public $Filters;
 
     /**
-     * @var integer 分页偏移位置，默认0
+     * @var integer <p>分页偏移位置，默认0</p>
      */
     public $Offset;
 
     /**
-     * @var integer 每页条目。默认20
+     * @var integer <p>每页条目。默认20</p>
      */
     public $Limit;
 
     /**
-     * @param string $OperationId 改密任务Id
-     * @param string $DepartmentId 所属部门ID，如：“1.2.3”
-     * @param array $Filters 过滤数组，支持：InstanceId 资产ID，DeviceName 资产名称，Ip 内外IP，Account 资产账号，LastChangeStatus 上次改密状态。
-     * @param integer $Offset 分页偏移位置，默认0
-     * @param integer $Limit 每页条目。默认20
+     * @param string $OperationId <p>改密任务Id</p>
+     * @param string $DepartmentId <p>所属部门ID</p><p>若未开启部门管理，不用设置该字段。来源：API接口 DescribeDepartments 结果返回的部门ID</p>
+     * @param array $Filters <p>过滤数组，支持：InstanceId 资产ID，DeviceName 资产名称，Ip 内外IP，Account 资产账号，LastChangeStatus 上次改密状态。</p>
+     * @param integer $Offset <p>分页偏移位置，默认0</p>
+     * @param integer $Limit <p>每页条目。默认20</p>
      */
     function __construct()
     {

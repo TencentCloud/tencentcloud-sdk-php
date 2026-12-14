@@ -20,26 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 任务参数描述
  *
- * @method string getPKey() 获取参数key
- * @method void setPKey(string $PKey) 设置参数key
- * @method string getPValue() 获取参数value
- * @method void setPValue(string $PValue) 设置参数value
+ * @method string getPKey() 获取<p>参数key</p>
+ * @method void setPKey(string $PKey) 设置<p>参数key</p>
+ * @method string getPValue() 获取<p>参数value</p>
+ * @method void setPValue(string $PValue) 设置<p>参数value</p>
+ * @method string getTips() 获取<p>提示信息</p>
+ * @method void setTips(string $Tips) 设置<p>提示信息</p>
  */
 class FlowParamsDesc extends AbstractModel
 {
     /**
-     * @var string 参数key
+     * @var string <p>参数key</p>
      */
     public $PKey;
 
     /**
-     * @var string 参数value
+     * @var string <p>参数value</p>
      */
     public $PValue;
 
     /**
-     * @param string $PKey 参数key
-     * @param string $PValue 参数value
+     * @var string <p>提示信息</p>
+     */
+    public $Tips;
+
+    /**
+     * @param string $PKey <p>参数key</p>
+     * @param string $PValue <p>参数value</p>
+     * @param string $Tips <p>提示信息</p>
      */
     function __construct()
     {
@@ -60,6 +68,10 @@ class FlowParamsDesc extends AbstractModel
 
         if (array_key_exists("PValue",$param) and $param["PValue"] !== null) {
             $this->PValue = $param["PValue"];
+        }
+
+        if (array_key_exists("Tips",$param) and $param["Tips"] !== null) {
+            $this->Tips = $param["Tips"];
         }
     }
 }

@@ -20,114 +20,114 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeAcls请求参数结构体
  *
- * @method array getIdSet() 获取访问权限ID集合
- * @method void setIdSet(array $IdSet) 设置访问权限ID集合
- * @method string getName() 获取访问权限名称，模糊查询，最长64字符
- * @method void setName(string $Name) 设置访问权限名称，模糊查询，最长64字符
- * @method integer getOffset() 获取分页偏移位置，默认值为0
- * @method void setOffset(integer $Offset) 设置分页偏移位置，默认值为0
- * @method integer getLimit() 获取每页条目数量，默认20，最大500
- * @method void setLimit(integer $Limit) 设置每页条目数量，默认20，最大500
- * @method boolean getExact() 获取是否根据Name进行精确查询，默认值false
- * @method void setExact(boolean $Exact) 设置是否根据Name进行精确查询，默认值false
- * @method array getAuthorizedUserIdSet() 获取有访问权限的用户ID集合
- * @method void setAuthorizedUserIdSet(array $AuthorizedUserIdSet) 设置有访问权限的用户ID集合
- * @method array getAuthorizedDeviceIdSet() 获取有访问权限的资产ID集合
- * @method void setAuthorizedDeviceIdSet(array $AuthorizedDeviceIdSet) 设置有访问权限的资产ID集合
- * @method array getAuthorizedAppAssetIdSet() 获取有访问权限的应用资产ID集合
- * @method void setAuthorizedAppAssetIdSet(array $AuthorizedAppAssetIdSet) 设置有访问权限的应用资产ID集合
- * @method integer getStatus() 获取访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
- * @method void setStatus(integer $Status) 设置访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
- * @method array getStatusSet() 获取访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
- * @method void setStatusSet(array $StatusSet) 设置访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
- * @method string getDepartmentId() 获取部门ID，用于过滤属于某个部门的访问权限
- * @method void setDepartmentId(string $DepartmentId) 设置部门ID，用于过滤属于某个部门的访问权限
- * @method boolean getExactAccount() 获取是否根据AuthorizedDeviceIdSet,对资产账号进行精确匹配，默认false, 设置true时，确保AuthorizedDeviceIdSet只有一个元素
- * @method void setExactAccount(boolean $ExactAccount) 设置是否根据AuthorizedDeviceIdSet,对资产账号进行精确匹配，默认false, 设置true时，确保AuthorizedDeviceIdSet只有一个元素
- * @method array getFilters() 获取过滤数组
- * @method void setFilters(array $Filters) 设置过滤数组
+ * @method array getIdSet() 获取<p>访问权限ID集合</p>
+ * @method void setIdSet(array $IdSet) 设置<p>访问权限ID集合</p>
+ * @method string getName() 获取<p>访问权限名称，模糊查询，最长64字符</p>
+ * @method void setName(string $Name) 设置<p>访问权限名称，模糊查询，最长64字符</p>
+ * @method integer getOffset() 获取<p>分页偏移位置，默认值为0</p>
+ * @method void setOffset(integer $Offset) 设置<p>分页偏移位置，默认值为0</p>
+ * @method integer getLimit() 获取<p>每页条目数量，默认20，最大500</p>
+ * @method void setLimit(integer $Limit) 设置<p>每页条目数量，默认20，最大500</p>
+ * @method boolean getExact() 获取<p>是否根据Name进行精确查询，默认值false</p>
+ * @method void setExact(boolean $Exact) 设置<p>是否根据Name进行精确查询，默认值false</p>
+ * @method array getAuthorizedUserIdSet() 获取<p>有访问权限的用户ID集合</p>
+ * @method void setAuthorizedUserIdSet(array $AuthorizedUserIdSet) 设置<p>有访问权限的用户ID集合</p>
+ * @method array getAuthorizedDeviceIdSet() 获取<p>有访问权限的资产ID集合</p>
+ * @method void setAuthorizedDeviceIdSet(array $AuthorizedDeviceIdSet) 设置<p>有访问权限的资产ID集合</p>
+ * @method array getAuthorizedAppAssetIdSet() 获取<p>有访问权限的应用资产ID集合</p>
+ * @method void setAuthorizedAppAssetIdSet(array $AuthorizedAppAssetIdSet) 设置<p>有访问权限的应用资产ID集合</p>
+ * @method integer getStatus() 获取<p>访问权限状态</p><p>枚举值：</p><ul><li>0： 所有状态</li><li>1： 已生效</li><li>2： 未生效</li><li>3： 已过期</li></ul><p>默认值：0</p>
+ * @method void setStatus(integer $Status) 设置<p>访问权限状态</p><p>枚举值：</p><ul><li>0： 所有状态</li><li>1： 已生效</li><li>2： 未生效</li><li>3： 已过期</li></ul><p>默认值：0</p>
+ * @method array getStatusSet() 获取<p>访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期</p>
+ * @method void setStatusSet(array $StatusSet) 设置<p>访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期</p>
+ * @method string getDepartmentId() 获取<p>部门ID，用于过滤属于某个部门的访问权限</p>
+ * @method void setDepartmentId(string $DepartmentId) 设置<p>部门ID，用于过滤属于某个部门的访问权限</p>
+ * @method boolean getExactAccount() 获取<p>是否根据AuthorizedDeviceIdSet,对资产账号进行精确匹配，默认false, 设置true时，确保AuthorizedDeviceIdSet只有一个元素</p>
+ * @method void setExactAccount(boolean $ExactAccount) 设置<p>是否根据AuthorizedDeviceIdSet,对资产账号进行精确匹配，默认false, 设置true时，确保AuthorizedDeviceIdSet只有一个元素</p>
+ * @method array getFilters() 获取<p>过滤数组</p>
+ * @method void setFilters(array $Filters) 设置<p>过滤数组</p>
  */
 class DescribeAclsRequest extends AbstractModel
 {
     /**
-     * @var array 访问权限ID集合
+     * @var array <p>访问权限ID集合</p>
      */
     public $IdSet;
 
     /**
-     * @var string 访问权限名称，模糊查询，最长64字符
+     * @var string <p>访问权限名称，模糊查询，最长64字符</p>
      */
     public $Name;
 
     /**
-     * @var integer 分页偏移位置，默认值为0
+     * @var integer <p>分页偏移位置，默认值为0</p>
      */
     public $Offset;
 
     /**
-     * @var integer 每页条目数量，默认20，最大500
+     * @var integer <p>每页条目数量，默认20，最大500</p>
      */
     public $Limit;
 
     /**
-     * @var boolean 是否根据Name进行精确查询，默认值false
+     * @var boolean <p>是否根据Name进行精确查询，默认值false</p>
      */
     public $Exact;
 
     /**
-     * @var array 有访问权限的用户ID集合
+     * @var array <p>有访问权限的用户ID集合</p>
      */
     public $AuthorizedUserIdSet;
 
     /**
-     * @var array 有访问权限的资产ID集合
+     * @var array <p>有访问权限的资产ID集合</p>
      */
     public $AuthorizedDeviceIdSet;
 
     /**
-     * @var array 有访问权限的应用资产ID集合
+     * @var array <p>有访问权限的应用资产ID集合</p>
      */
     public $AuthorizedAppAssetIdSet;
 
     /**
-     * @var integer 访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
+     * @var integer <p>访问权限状态</p><p>枚举值：</p><ul><li>0： 所有状态</li><li>1： 已生效</li><li>2： 未生效</li><li>3： 已过期</li></ul><p>默认值：0</p>
      */
     public $Status;
 
     /**
-     * @var array 访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
+     * @var array <p>访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期</p>
      */
     public $StatusSet;
 
     /**
-     * @var string 部门ID，用于过滤属于某个部门的访问权限
+     * @var string <p>部门ID，用于过滤属于某个部门的访问权限</p>
      */
     public $DepartmentId;
 
     /**
-     * @var boolean 是否根据AuthorizedDeviceIdSet,对资产账号进行精确匹配，默认false, 设置true时，确保AuthorizedDeviceIdSet只有一个元素
+     * @var boolean <p>是否根据AuthorizedDeviceIdSet,对资产账号进行精确匹配，默认false, 设置true时，确保AuthorizedDeviceIdSet只有一个元素</p>
      */
     public $ExactAccount;
 
     /**
-     * @var array 过滤数组
+     * @var array <p>过滤数组</p>
      */
     public $Filters;
 
     /**
-     * @param array $IdSet 访问权限ID集合
-     * @param string $Name 访问权限名称，模糊查询，最长64字符
-     * @param integer $Offset 分页偏移位置，默认值为0
-     * @param integer $Limit 每页条目数量，默认20，最大500
-     * @param boolean $Exact 是否根据Name进行精确查询，默认值false
-     * @param array $AuthorizedUserIdSet 有访问权限的用户ID集合
-     * @param array $AuthorizedDeviceIdSet 有访问权限的资产ID集合
-     * @param array $AuthorizedAppAssetIdSet 有访问权限的应用资产ID集合
-     * @param integer $Status 访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
-     * @param array $StatusSet 访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
-     * @param string $DepartmentId 部门ID，用于过滤属于某个部门的访问权限
-     * @param boolean $ExactAccount 是否根据AuthorizedDeviceIdSet,对资产账号进行精确匹配，默认false, 设置true时，确保AuthorizedDeviceIdSet只有一个元素
-     * @param array $Filters 过滤数组
+     * @param array $IdSet <p>访问权限ID集合</p>
+     * @param string $Name <p>访问权限名称，模糊查询，最长64字符</p>
+     * @param integer $Offset <p>分页偏移位置，默认值为0</p>
+     * @param integer $Limit <p>每页条目数量，默认20，最大500</p>
+     * @param boolean $Exact <p>是否根据Name进行精确查询，默认值false</p>
+     * @param array $AuthorizedUserIdSet <p>有访问权限的用户ID集合</p>
+     * @param array $AuthorizedDeviceIdSet <p>有访问权限的资产ID集合</p>
+     * @param array $AuthorizedAppAssetIdSet <p>有访问权限的应用资产ID集合</p>
+     * @param integer $Status <p>访问权限状态</p><p>枚举值：</p><ul><li>0： 所有状态</li><li>1： 已生效</li><li>2： 未生效</li><li>3： 已过期</li></ul><p>默认值：0</p>
+     * @param array $StatusSet <p>访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期</p>
+     * @param string $DepartmentId <p>部门ID，用于过滤属于某个部门的访问权限</p>
+     * @param boolean $ExactAccount <p>是否根据AuthorizedDeviceIdSet,对资产账号进行精确匹配，默认false, 设置true时，确保AuthorizedDeviceIdSet只有一个元素</p>
+     * @param array $Filters <p>过滤数组</p>
      */
     function __construct()
     {

@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * BindDeviceAccountKubeconfig请求参数结构体
  *
- * @method integer getId() 获取容器账号Id
- * @method void setId(integer $Id) 设置容器账号Id
- * @method string getKubeconfig() 获取容器账号凭据
- * @method void setKubeconfig(string $Kubeconfig) 设置容器账号凭据
- * @method integer getManageDimension() 获取托管维度。1-集群
- * @method void setManageDimension(integer $ManageDimension) 设置托管维度。1-集群
+ * @method integer getId() 获取<p>容器账号Id</p>
+ * @method void setId(integer $Id) 设置<p>容器账号Id</p>
+ * @method string getKubeconfig() 获取<p>容器账号凭据</p>
+ * @method void setKubeconfig(string $Kubeconfig) 设置<p>容器账号凭据</p>
+ * @method integer getManageDimension() 获取<p>托管维度（未使用）</p>
+ * @method void setManageDimension(integer $ManageDimension) 设置<p>托管维度（未使用）</p>
  */
 class BindDeviceAccountKubeconfigRequest extends AbstractModel
 {
     /**
-     * @var integer 容器账号Id
+     * @var integer <p>容器账号Id</p>
      */
     public $Id;
 
     /**
-     * @var string 容器账号凭据
+     * @var string <p>容器账号凭据</p>
      */
     public $Kubeconfig;
 
     /**
-     * @var integer 托管维度。1-集群
+     * @var integer <p>托管维度（未使用）</p>
      */
     public $ManageDimension;
 
     /**
-     * @param integer $Id 容器账号Id
-     * @param string $Kubeconfig 容器账号凭据
-     * @param integer $ManageDimension 托管维度。1-集群
+     * @param integer $Id <p>容器账号Id</p>
+     * @param string $Kubeconfig <p>容器账号凭据</p>
+     * @param integer $ManageDimension <p>托管维度（未使用）</p>
      */
     function __construct()
     {

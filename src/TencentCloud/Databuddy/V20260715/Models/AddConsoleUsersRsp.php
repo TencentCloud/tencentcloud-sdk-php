@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 添加控制台用户响应
  *
- * @method boolean getStatus() 获取操作是否成功
- * @method void setStatus(boolean $Status) 设置操作是否成功
+ * @method boolean getStatus() 获取<p>操作是否成功</p>
+ * @method void setStatus(boolean $Status) 设置<p>操作是否成功</p>
  */
 class AddConsoleUsersRsp extends AbstractModel
 {
     /**
-     * @var boolean 操作是否成功
+     * @var boolean <p>操作是否成功</p>
      */
     public $Status;
 
     /**
-     * @param boolean $Status 操作是否成功
+     * @param boolean $Status <p>操作是否成功</p>
      */
     function __construct()
     {

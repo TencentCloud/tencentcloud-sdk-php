@@ -26,8 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setVpcId(string $VpcId) 设置<p>部署堡垒机的VpcId</p>
  * @method string getSubnetId() 获取<p>部署堡垒机的SubnetId</p>
  * @method void setSubnetId(string $SubnetId) 设置<p>部署堡垒机的SubnetId</p>
- * @method string getResourceEdition() 获取<p>资源类型。取值:standard/pro</p>
- * @method void setResourceEdition(string $ResourceEdition) 设置<p>资源类型。取值:standard/pro</p>
+ * @method string getResourceEdition() 获取<p>资源类型</p><p>枚举值：</p><ul><li>free： 免费版</li><li>standard： 标准版</li><li>pro： 专业版</li><li>gm： 国密版</li></ul>
+ * @method void setResourceEdition(string $ResourceEdition) 设置<p>资源类型</p><p>枚举值：</p><ul><li>free： 免费版</li><li>standard： 标准版</li><li>pro： 专业版</li><li>gm： 国密版</li></ul>
  * @method integer getResourceNode() 获取<p>资源节点数</p>
  * @method void setResourceNode(integer $ResourceNode) 设置<p>资源节点数</p>
  * @method string getTimeUnit() 获取<p>计费周期</p>
@@ -69,7 +69,7 @@ class CreateResourceRequest extends AbstractModel
     public $SubnetId;
 
     /**
-     * @var string <p>资源类型。取值:standard/pro</p>
+     * @var string <p>资源类型</p><p>枚举值：</p><ul><li>free： 免费版</li><li>standard： 标准版</li><li>pro： 专业版</li><li>gm： 国密版</li></ul>
      */
     public $ResourceEdition;
 
@@ -132,7 +132,7 @@ class CreateResourceRequest extends AbstractModel
      * @param string $DeployRegion <p>部署region</p>
      * @param string $VpcId <p>部署堡垒机的VpcId</p>
      * @param string $SubnetId <p>部署堡垒机的SubnetId</p>
-     * @param string $ResourceEdition <p>资源类型。取值:standard/pro</p>
+     * @param string $ResourceEdition <p>资源类型</p><p>枚举值：</p><ul><li>free： 免费版</li><li>standard： 标准版</li><li>pro： 专业版</li><li>gm： 国密版</li></ul>
      * @param integer $ResourceNode <p>资源节点数</p>
      * @param string $TimeUnit <p>计费周期</p>
      * @param integer $TimeSpan <p>计费时长</p>

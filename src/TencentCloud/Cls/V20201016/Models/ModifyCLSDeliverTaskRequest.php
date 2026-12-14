@@ -34,6 +34,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setEnable(integer $Enable) 设置<p>状态</p><p>枚举值：</p><ul><li>0： 运行</li><li>1： 暂停</li></ul>
  * @method integer getHasServicesLog() 获取<p>是否开启投递服务日志。</p><p>枚举值：</p><ul><li>1： 关闭</li><li>2： 开启</li></ul>
  * @method void setHasServicesLog(integer $HasServicesLog) 设置<p>是否开启投递服务日志。</p><p>枚举值：</p><ul><li>1： 关闭</li><li>2： 开启</li></ul>
+ * @method AppendFieldConfigInfo getAppendFieldConfig() 获取<p>日志附加信息配置</p>
+ * @method void setAppendFieldConfig(AppendFieldConfigInfo $AppendFieldConfig) 设置<p>日志附加信息配置</p>
  */
 class ModifyCLSDeliverTaskRequest extends AbstractModel
 {
@@ -73,6 +75,11 @@ class ModifyCLSDeliverTaskRequest extends AbstractModel
     public $HasServicesLog;
 
     /**
+     * @var AppendFieldConfigInfo <p>日志附加信息配置</p>
+     */
+    public $AppendFieldConfig;
+
+    /**
      * @param string $TaskId <p>任务id</p>
      * @param string $TaskName <p>任务名称</p><p>参数格式：<code>^[a-zA-Z0-9_-]{1,64}$</code></p>
      * @param SourceTopicConfig $SourceTopicConfig <p>源主题信息</p>
@@ -80,6 +87,7 @@ class ModifyCLSDeliverTaskRequest extends AbstractModel
      * @param DeliverRule $DeliverRule <p>投递规则</p>
      * @param integer $Enable <p>状态</p><p>枚举值：</p><ul><li>0： 运行</li><li>1： 暂停</li></ul>
      * @param integer $HasServicesLog <p>是否开启投递服务日志。</p><p>枚举值：</p><ul><li>1： 关闭</li><li>2： 开启</li></ul>
+     * @param AppendFieldConfigInfo $AppendFieldConfig <p>日志附加信息配置</p>
      */
     function __construct()
     {
@@ -123,6 +131,11 @@ class ModifyCLSDeliverTaskRequest extends AbstractModel
 
         if (array_key_exists("HasServicesLog",$param) and $param["HasServicesLog"] !== null) {
             $this->HasServicesLog = $param["HasServicesLog"];
+        }
+
+        if (array_key_exists("AppendFieldConfig",$param) and $param["AppendFieldConfig"] !== null) {
+            $this->AppendFieldConfig = new AppendFieldConfigInfo();
+            $this->AppendFieldConfig->deserialize($param["AppendFieldConfig"]);
         }
     }
 }

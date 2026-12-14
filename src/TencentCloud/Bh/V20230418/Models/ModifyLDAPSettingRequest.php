@@ -44,8 +44,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAutoSync(boolean $AutoSync) 设置<p>自动同步，false-不开启，true-开启</p>
  * @method boolean getOverwrite() 获取<p>覆盖用户信息，false-不开启，true-开启</p>
  * @method void setOverwrite(boolean $Overwrite) 设置<p>覆盖用户信息，false-不开启，true-开启</p>
- * @method integer getSyncPeriod() 获取<p>同步周期，30～60000之间的整数</p>
- * @method void setSyncPeriod(integer $SyncPeriod) 设置<p>同步周期，30～60000之间的整数</p>
+ * @method integer getSyncPeriod() 获取<p>同步周期</p><p>取值范围：[30, 60000]</p><p>单位：分</p>
+ * @method void setSyncPeriod(integer $SyncPeriod) 设置<p>同步周期</p><p>取值范围：[30, 60000]</p><p>单位：分</p>
  * @method boolean getSyncAll() 获取<p>是否同步全部，false-不开启，true-开启</p>
  * @method void setSyncAll(boolean $SyncAll) 设置<p>是否同步全部，false-不开启，true-开启</p>
  * @method array getSyncUnitSet() 获取<p>同步OU列表，SyncAll为false时必传</p>
@@ -126,7 +126,7 @@ class ModifyLDAPSettingRequest extends AbstractModel
     public $Overwrite;
 
     /**
-     * @var integer <p>同步周期，30～60000之间的整数</p>
+     * @var integer <p>同步周期</p><p>取值范围：[30, 60000]</p><p>单位：分</p>
      */
     public $SyncPeriod;
 
@@ -183,7 +183,7 @@ class ModifyLDAPSettingRequest extends AbstractModel
      * @param string $AttributeUserName <p>用户名属性</p>
      * @param boolean $AutoSync <p>自动同步，false-不开启，true-开启</p>
      * @param boolean $Overwrite <p>覆盖用户信息，false-不开启，true-开启</p>
-     * @param integer $SyncPeriod <p>同步周期，30～60000之间的整数</p>
+     * @param integer $SyncPeriod <p>同步周期</p><p>取值范围：[30, 60000]</p><p>单位：分</p>
      * @param boolean $SyncAll <p>是否同步全部，false-不开启，true-开启</p>
      * @param array $SyncUnitSet <p>同步OU列表，SyncAll为false时必传</p>
      * @param string $AttributeUnit <p>组织单元属性</p>

@@ -46,6 +46,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setImagePullSecret(ImagePullSecret $ImagePullSecret) 设置<p>镜像拉取密钥</p>
  * @method string getImagePullPolicy() 获取<p>镜像拉取策略</p>
  * @method void setImagePullPolicy(string $ImagePullPolicy) 设置<p>镜像拉取策略</p>
+ * @method string getUserName() 获取<p>用户名</p>
+ * @method void setUserName(string $UserName) 设置<p>用户名</p>
  */
 class ImageInfoV2 extends AbstractModel
 {
@@ -115,6 +117,11 @@ class ImageInfoV2 extends AbstractModel
     public $ImagePullPolicy;
 
     /**
+     * @var string <p>用户名</p>
+     */
+    public $UserName;
+
+    /**
      * @param string $ImageMode <p>镜像类型</p><p>枚举值：</p><ul><li>official： 官方镜像</li><li>custom： 自定义镜像</li><li>imageUrl： 镜像地址</li></ul>
      * @param string $Region <p>地域</p>
      * @param boolean $LegacyCCR <p>是否是存量镜像</p>
@@ -128,6 +135,7 @@ class ImageInfoV2 extends AbstractModel
      * @param string $Password <p>密码</p>
      * @param ImagePullSecret $ImagePullSecret <p>镜像拉取密钥</p>
      * @param string $ImagePullPolicy <p>镜像拉取策略</p>
+     * @param string $UserName <p>用户名</p>
      */
     function __construct()
     {
@@ -193,6 +201,10 @@ class ImageInfoV2 extends AbstractModel
 
         if (array_key_exists("ImagePullPolicy",$param) and $param["ImagePullPolicy"] !== null) {
             $this->ImagePullPolicy = $param["ImagePullPolicy"];
+        }
+
+        if (array_key_exists("UserName",$param) and $param["UserName"] !== null) {
+            $this->UserName = $param["UserName"];
         }
     }
 }

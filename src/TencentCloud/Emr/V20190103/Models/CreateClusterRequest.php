@@ -80,6 +80,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setEnableCbsSysEncryptFlag(boolean $EnableCbsSysEncryptFlag) 设置<p>系统盘是否加密</p>
  * @method array getMetaDBGroupInfo() 获取<p>自定义metadb数据</p>
  * @method void setMetaDBGroupInfo(array $MetaDBGroupInfo) 设置<p>自定义metadb数据</p>
+ * @method array getCFSVolumes() 获取<p>CFS信息</p>
+ * @method void setCFSVolumes(array $CFSVolumes) 设置<p>CFS信息</p>
+ * @method string getKdcSource() 获取<p>kdc来源</p>
+ * @method void setKdcSource(string $KdcSource) 设置<p>kdc来源</p>
+ * @method ExternalKdcInfo getExternalKdcInfo() 获取<p>外部kdc信息</p>
+ * @method void setExternalKdcInfo(ExternalKdcInfo $ExternalKdcInfo) 设置<p>外部kdc信息</p>
  */
 class CreateClusterRequest extends AbstractModel
 {
@@ -234,6 +240,21 @@ class CreateClusterRequest extends AbstractModel
     public $MetaDBGroupInfo;
 
     /**
+     * @var array <p>CFS信息</p>
+     */
+    public $CFSVolumes;
+
+    /**
+     * @var string <p>kdc来源</p>
+     */
+    public $KdcSource;
+
+    /**
+     * @var ExternalKdcInfo <p>外部kdc信息</p>
+     */
+    public $ExternalKdcInfo;
+
+    /**
      * @param string $ProductVersion <p>EMR产品版本名称如EMR-V2.3.0 表示2.3.0版本的EMR， 当前支持产品版本名称查询：<a href="https://cloud.tencent.com/document/product/589/66338">产品版本名称</a></p>
      * @param boolean $EnableSupportHAFlag <p>是否开启节点高可用。取值范围：</p><li>true：表示开启节点高可用。</li><li>false：表示不开启节点高可用。</li>
      * @param string $InstanceName <p>实例名称。</p><li>长度限制为6-36个字符。</li><li>只允许包含中文、字母、数字、-、_。</li>
@@ -264,6 +285,9 @@ class CreateClusterRequest extends AbstractModel
      * @param integer $WebUiVersion <p>服务ui地址</p><p>枚举值：</p><ul><li>0： 服务ui地址，只返回1条服务ui地址</li><li>1： 服务ui地址，如果服务含有多个ui地址将全部返回，例如impala的Impalad、StateStore、Catalogd</li></ul><p>默认值：0</p>
      * @param boolean $EnableCbsSysEncryptFlag <p>系统盘是否加密</p>
      * @param array $MetaDBGroupInfo <p>自定义metadb数据</p>
+     * @param array $CFSVolumes <p>CFS信息</p>
+     * @param string $KdcSource <p>kdc来源</p>
+     * @param ExternalKdcInfo $ExternalKdcInfo <p>外部kdc信息</p>
      */
     function __construct()
     {
@@ -430,6 +454,24 @@ class CreateClusterRequest extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->MetaDBGroupInfo, $obj);
             }
+        }
+
+        if (array_key_exists("CFSVolumes",$param) and $param["CFSVolumes"] !== null) {
+            $this->CFSVolumes = [];
+            foreach ($param["CFSVolumes"] as $key => $value){
+                $obj = new CFSVolume();
+                $obj->deserialize($value);
+                array_push($this->CFSVolumes, $obj);
+            }
+        }
+
+        if (array_key_exists("KdcSource",$param) and $param["KdcSource"] !== null) {
+            $this->KdcSource = $param["KdcSource"];
+        }
+
+        if (array_key_exists("ExternalKdcInfo",$param) and $param["ExternalKdcInfo"] !== null) {
+            $this->ExternalKdcInfo = new ExternalKdcInfo();
+            $this->ExternalKdcInfo->deserialize($param["ExternalKdcInfo"]);
         }
     }
 }

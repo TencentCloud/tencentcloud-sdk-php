@@ -20,174 +20,190 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 数据源信息
  *
- * @method integer getId() 获取数据源数字Id
- * @method void setId(integer $Id) 设置数据源数字Id
- * @method string getDatasourceConnectionId() 获取数据源字符串Id
- * @method void setDatasourceConnectionId(string $DatasourceConnectionId) 设置数据源字符串Id
- * @method string getDatasourceConnectionName() 获取数据源名称
- * @method void setDatasourceConnectionName(string $DatasourceConnectionName) 设置数据源名称
- * @method string getDatasourceConnectionDesc() 获取数据源描述
- * @method void setDatasourceConnectionDesc(string $DatasourceConnectionDesc) 设置数据源描述
- * @method string getDatasourceConnectionType() 获取数据源类型，支持DataLakeCatalog、IcebergCatalog、Result、Mysql、HiveCos、HiveHdfs
- * @method void setDatasourceConnectionType(string $DatasourceConnectionType) 设置数据源类型，支持DataLakeCatalog、IcebergCatalog、Result、Mysql、HiveCos、HiveHdfs
- * @method DatasourceConnectionConfig getDatasourceConnectionConfig() 获取数据源属性
+ * @method integer getId() 获取<p>数据源数字Id</p>
+ * @method void setId(integer $Id) 设置<p>数据源数字Id</p>
+ * @method string getDatasourceConnectionId() 获取<p>数据源字符串Id</p>
+ * @method void setDatasourceConnectionId(string $DatasourceConnectionId) 设置<p>数据源字符串Id</p>
+ * @method string getDatasourceConnectionName() 获取<p>数据源名称</p>
+ * @method void setDatasourceConnectionName(string $DatasourceConnectionName) 设置<p>数据源名称</p>
+ * @method string getDatasourceConnectionDesc() 获取<p>数据源描述</p>
+ * @method void setDatasourceConnectionDesc(string $DatasourceConnectionDesc) 设置<p>数据源描述</p>
+ * @method string getDatasourceConnectionType() 获取<p>数据源类型，支持DataLakeCatalog、IcebergCatalog、Result、Mysql、HiveCos、HiveHdfs</p>
+ * @method void setDatasourceConnectionType(string $DatasourceConnectionType) 设置<p>数据源类型，支持DataLakeCatalog、IcebergCatalog、Result、Mysql、HiveCos、HiveHdfs</p>
+ * @method DatasourceConnectionConfig getDatasourceConnectionConfig() 获取<p>数据源属性</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setDatasourceConnectionConfig(DatasourceConnectionConfig $DatasourceConnectionConfig) 设置数据源属性
+ * @method void setDatasourceConnectionConfig(DatasourceConnectionConfig $DatasourceConnectionConfig) 设置<p>数据源属性</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getState() 获取数据源状态：0（初始化）、1（成功）、-1（已删除）、-2（失败）、-3（删除中）
- * @method void setState(integer $State) 设置数据源状态：0（初始化）、1（成功）、-1（已删除）、-2（失败）、-3（删除中）
- * @method string getRegion() 获取地域
- * @method void setRegion(string $Region) 设置地域
- * @method string getAppId() 获取用户AppId
- * @method void setAppId(string $AppId) 设置用户AppId
- * @method string getCreateTime() 获取数据源创建时间
- * @method void setCreateTime(string $CreateTime) 设置数据源创建时间
- * @method string getUpdateTime() 获取数据源最近一次更新时间
- * @method void setUpdateTime(string $UpdateTime) 设置数据源最近一次更新时间
- * @method string getMessage() 获取数据源同步失败原因
- * @method void setMessage(string $Message) 设置数据源同步失败原因
- * @method array getDataEngines() 获取数据源绑定的计算引擎信息
+ * @method integer getState() 获取<p>数据源状态：0（初始化）、1（成功）、-1（已删除）、-2（失败）、-3（删除中）</p>
+ * @method void setState(integer $State) 设置<p>数据源状态：0（初始化）、1（成功）、-1（已删除）、-2（失败）、-3（删除中）</p>
+ * @method string getRegion() 获取<p>地域</p>
+ * @method void setRegion(string $Region) 设置<p>地域</p>
+ * @method string getAppId() 获取<p>用户AppId</p>
+ * @method void setAppId(string $AppId) 设置<p>用户AppId</p>
+ * @method string getCreateTime() 获取<p>数据源创建时间</p>
+ * @method void setCreateTime(string $CreateTime) 设置<p>数据源创建时间</p>
+ * @method string getUpdateTime() 获取<p>数据源最近一次更新时间</p>
+ * @method void setUpdateTime(string $UpdateTime) 设置<p>数据源最近一次更新时间</p>
+ * @method string getMessage() 获取<p>数据源同步失败原因</p>
+ * @method void setMessage(string $Message) 设置<p>数据源同步失败原因</p>
+ * @method array getDataEngines() 获取<p>数据源绑定的计算引擎信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setDataEngines(array $DataEngines) 设置数据源绑定的计算引擎信息
+ * @method void setDataEngines(array $DataEngines) 设置<p>数据源绑定的计算引擎信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getUserAlias() 获取创建人
- * @method void setUserAlias(string $UserAlias) 设置创建人
- * @method array getNetworkConnectionSet() 获取网络配置列表
+ * @method string getUserAlias() 获取<p>创建人</p>
+ * @method void setUserAlias(string $UserAlias) 设置<p>创建人</p>
+ * @method array getNetworkConnectionSet() 获取<p>网络配置列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setNetworkConnectionSet(array $NetworkConnectionSet) 设置网络配置列表
+ * @method void setNetworkConnectionSet(array $NetworkConnectionSet) 设置<p>网络配置列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getConnectivityState() 获取连通性状态：0（未测试，默认）、1（正常）、2（失败）
- * @method void setConnectivityState(integer $ConnectivityState) 设置连通性状态：0（未测试，默认）、1（正常）、2（失败）
- * @method string getConnectivityTips() 获取连通性测试提示信息
- * @method void setConnectivityTips(string $ConnectivityTips) 设置连通性测试提示信息
- * @method array getCustomConfig() 获取自定义参数
- * @method void setCustomConfig(array $CustomConfig) 设置自定义参数
- * @method boolean getAllowRollback() 获取是否允许回退
- * @method void setAllowRollback(boolean $AllowRollback) 设置是否允许回退
+ * @method integer getConnectivityState() 获取<p>连通性状态：0（未测试，默认）、1（正常）、2（失败）</p>
+ * @method void setConnectivityState(integer $ConnectivityState) 设置<p>连通性状态：0（未测试，默认）、1（正常）、2（失败）</p>
+ * @method string getConnectivityTips() 获取<p>连通性测试提示信息</p>
+ * @method void setConnectivityTips(string $ConnectivityTips) 设置<p>连通性测试提示信息</p>
+ * @method array getCustomConfig() 获取<p>自定义参数</p>
+ * @method void setCustomConfig(array $CustomConfig) 设置<p>自定义参数</p>
+ * @method boolean getAllowRollback() 获取<p>是否允许回退</p>
+ * @method void setAllowRollback(boolean $AllowRollback) 设置<p>是否允许回退</p>
+ * @method integer getCatalogTenantType() 获取<p>当前 Catalog 场景的租户类型</p><p>枚举值：</p><ul><li>0： Hybris</li><li>1： TCC单租</li><li>2： TCC多租</li></ul>
+ * @method void setCatalogTenantType(integer $CatalogTenantType) 设置<p>当前 Catalog 场景的租户类型</p><p>枚举值：</p><ul><li>0： Hybris</li><li>1： TCC单租</li><li>2： TCC多租</li></ul>
+ * @method boolean getSupportTccMultiTenant() 获取<p>是否支持多租</p>
+ * @method void setSupportTccMultiTenant(boolean $SupportTccMultiTenant) 设置<p>是否支持多租</p>
  */
 class DatasourceConnectionInfo extends AbstractModel
 {
     /**
-     * @var integer 数据源数字Id
+     * @var integer <p>数据源数字Id</p>
      */
     public $Id;
 
     /**
-     * @var string 数据源字符串Id
+     * @var string <p>数据源字符串Id</p>
      */
     public $DatasourceConnectionId;
 
     /**
-     * @var string 数据源名称
+     * @var string <p>数据源名称</p>
      */
     public $DatasourceConnectionName;
 
     /**
-     * @var string 数据源描述
+     * @var string <p>数据源描述</p>
      */
     public $DatasourceConnectionDesc;
 
     /**
-     * @var string 数据源类型，支持DataLakeCatalog、IcebergCatalog、Result、Mysql、HiveCos、HiveHdfs
+     * @var string <p>数据源类型，支持DataLakeCatalog、IcebergCatalog、Result、Mysql、HiveCos、HiveHdfs</p>
      */
     public $DatasourceConnectionType;
 
     /**
-     * @var DatasourceConnectionConfig 数据源属性
+     * @var DatasourceConnectionConfig <p>数据源属性</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $DatasourceConnectionConfig;
 
     /**
-     * @var integer 数据源状态：0（初始化）、1（成功）、-1（已删除）、-2（失败）、-3（删除中）
+     * @var integer <p>数据源状态：0（初始化）、1（成功）、-1（已删除）、-2（失败）、-3（删除中）</p>
      */
     public $State;
 
     /**
-     * @var string 地域
+     * @var string <p>地域</p>
      */
     public $Region;
 
     /**
-     * @var string 用户AppId
+     * @var string <p>用户AppId</p>
      */
     public $AppId;
 
     /**
-     * @var string 数据源创建时间
+     * @var string <p>数据源创建时间</p>
      */
     public $CreateTime;
 
     /**
-     * @var string 数据源最近一次更新时间
+     * @var string <p>数据源最近一次更新时间</p>
      */
     public $UpdateTime;
 
     /**
-     * @var string 数据源同步失败原因
+     * @var string <p>数据源同步失败原因</p>
      */
     public $Message;
 
     /**
-     * @var array 数据源绑定的计算引擎信息
+     * @var array <p>数据源绑定的计算引擎信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $DataEngines;
 
     /**
-     * @var string 创建人
+     * @var string <p>创建人</p>
      */
     public $UserAlias;
 
     /**
-     * @var array 网络配置列表
+     * @var array <p>网络配置列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $NetworkConnectionSet;
 
     /**
-     * @var integer 连通性状态：0（未测试，默认）、1（正常）、2（失败）
+     * @var integer <p>连通性状态：0（未测试，默认）、1（正常）、2（失败）</p>
      */
     public $ConnectivityState;
 
     /**
-     * @var string 连通性测试提示信息
+     * @var string <p>连通性测试提示信息</p>
      */
     public $ConnectivityTips;
 
     /**
-     * @var array 自定义参数
+     * @var array <p>自定义参数</p>
      */
     public $CustomConfig;
 
     /**
-     * @var boolean 是否允许回退
+     * @var boolean <p>是否允许回退</p>
      */
     public $AllowRollback;
 
     /**
-     * @param integer $Id 数据源数字Id
-     * @param string $DatasourceConnectionId 数据源字符串Id
-     * @param string $DatasourceConnectionName 数据源名称
-     * @param string $DatasourceConnectionDesc 数据源描述
-     * @param string $DatasourceConnectionType 数据源类型，支持DataLakeCatalog、IcebergCatalog、Result、Mysql、HiveCos、HiveHdfs
-     * @param DatasourceConnectionConfig $DatasourceConnectionConfig 数据源属性
+     * @var integer <p>当前 Catalog 场景的租户类型</p><p>枚举值：</p><ul><li>0： Hybris</li><li>1： TCC单租</li><li>2： TCC多租</li></ul>
+     */
+    public $CatalogTenantType;
+
+    /**
+     * @var boolean <p>是否支持多租</p>
+     */
+    public $SupportTccMultiTenant;
+
+    /**
+     * @param integer $Id <p>数据源数字Id</p>
+     * @param string $DatasourceConnectionId <p>数据源字符串Id</p>
+     * @param string $DatasourceConnectionName <p>数据源名称</p>
+     * @param string $DatasourceConnectionDesc <p>数据源描述</p>
+     * @param string $DatasourceConnectionType <p>数据源类型，支持DataLakeCatalog、IcebergCatalog、Result、Mysql、HiveCos、HiveHdfs</p>
+     * @param DatasourceConnectionConfig $DatasourceConnectionConfig <p>数据源属性</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $State 数据源状态：0（初始化）、1（成功）、-1（已删除）、-2（失败）、-3（删除中）
-     * @param string $Region 地域
-     * @param string $AppId 用户AppId
-     * @param string $CreateTime 数据源创建时间
-     * @param string $UpdateTime 数据源最近一次更新时间
-     * @param string $Message 数据源同步失败原因
-     * @param array $DataEngines 数据源绑定的计算引擎信息
+     * @param integer $State <p>数据源状态：0（初始化）、1（成功）、-1（已删除）、-2（失败）、-3（删除中）</p>
+     * @param string $Region <p>地域</p>
+     * @param string $AppId <p>用户AppId</p>
+     * @param string $CreateTime <p>数据源创建时间</p>
+     * @param string $UpdateTime <p>数据源最近一次更新时间</p>
+     * @param string $Message <p>数据源同步失败原因</p>
+     * @param array $DataEngines <p>数据源绑定的计算引擎信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $UserAlias 创建人
-     * @param array $NetworkConnectionSet 网络配置列表
+     * @param string $UserAlias <p>创建人</p>
+     * @param array $NetworkConnectionSet <p>网络配置列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $ConnectivityState 连通性状态：0（未测试，默认）、1（正常）、2（失败）
-     * @param string $ConnectivityTips 连通性测试提示信息
-     * @param array $CustomConfig 自定义参数
-     * @param boolean $AllowRollback 是否允许回退
+     * @param integer $ConnectivityState <p>连通性状态：0（未测试，默认）、1（正常）、2（失败）</p>
+     * @param string $ConnectivityTips <p>连通性测试提示信息</p>
+     * @param array $CustomConfig <p>自定义参数</p>
+     * @param boolean $AllowRollback <p>是否允许回退</p>
+     * @param integer $CatalogTenantType <p>当前 Catalog 场景的租户类型</p><p>枚举值：</p><ul><li>0： Hybris</li><li>1： TCC单租</li><li>2： TCC多租</li></ul>
+     * @param boolean $SupportTccMultiTenant <p>是否支持多租</p>
      */
     function __construct()
     {
@@ -292,6 +308,14 @@ class DatasourceConnectionInfo extends AbstractModel
 
         if (array_key_exists("AllowRollback",$param) and $param["AllowRollback"] !== null) {
             $this->AllowRollback = $param["AllowRollback"];
+        }
+
+        if (array_key_exists("CatalogTenantType",$param) and $param["CatalogTenantType"] !== null) {
+            $this->CatalogTenantType = $param["CatalogTenantType"];
+        }
+
+        if (array_key_exists("SupportTccMultiTenant",$param) and $param["SupportTccMultiTenant"] !== null) {
+            $this->SupportTccMultiTenant = $param["SupportTccMultiTenant"];
         }
     }
 }

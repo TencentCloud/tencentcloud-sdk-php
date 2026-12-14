@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeAcls返回参数结构体
  *
- * @method integer getTotalCount() 获取访问权限总数
- * @method void setTotalCount(integer $TotalCount) 设置访问权限总数
- * @method array getAclSet() 获取访问权限列表
- * @method void setAclSet(array $AclSet) 设置访问权限列表
+ * @method integer getTotalCount() 获取<p>访问权限总数</p>
+ * @method void setTotalCount(integer $TotalCount) 设置<p>访问权限总数</p>
+ * @method array getAclSet() 获取<p>访问权限列表</p>
+ * @method void setAclSet(array $AclSet) 设置<p>访问权限列表</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeAclsResponse extends AbstractModel
 {
     /**
-     * @var integer 访问权限总数
+     * @var integer <p>访问权限总数</p>
      */
     public $TotalCount;
 
     /**
-     * @var array 访问权限列表
+     * @var array <p>访问权限列表</p>
      */
     public $AclSet;
 
@@ -45,8 +45,8 @@ class DescribeAclsResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $TotalCount 访问权限总数
-     * @param array $AclSet 访问权限列表
+     * @param integer $TotalCount <p>访问权限总数</p>
+     * @param array $AclSet <p>访问权限列表</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

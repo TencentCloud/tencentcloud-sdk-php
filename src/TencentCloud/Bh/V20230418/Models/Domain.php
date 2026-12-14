@@ -20,82 +20,82 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 网络域
  *
- * @method integer getId() 获取自增id
- * @method void setId(integer $Id) 设置自增id
- * @method string getDomainId() 获取网络域id
- * @method void setDomainId(string $DomainId) 设置网络域id
- * @method string getDomainName() 获取网络域名称
- * @method void setDomainName(string $DomainName) 设置网络域名称
- * @method string getResourceId() 获取堡垒机id
- * @method void setResourceId(string $ResourceId) 设置堡垒机id
- * @method array getWhiteIpSet() 获取ip，网段
- * @method void setWhiteIpSet(array $WhiteIpSet) 设置ip，网段
- * @method integer getEnabled() 获取是否启用  默认 1启用 0禁用
- * @method void setEnabled(integer $Enabled) 设置是否启用  默认 1启用 0禁用
- * @method integer getStatus() 获取状态 0-已断开  1-已连接
- * @method void setStatus(integer $Status) 设置状态 0-已断开  1-已连接
- * @method string getCreateTime() 获取网络域创建时间
- * @method void setCreateTime(string $CreateTime) 设置网络域创建时间
- * @method integer getDefault() 获取是否资源默认网络域 1-资源默认网络域 0-用户添加网络域
- * @method void setDefault(integer $Default) 设置是否资源默认网络域 1-资源默认网络域 0-用户添加网络域
+ * @method integer getId() 获取<p>自增id</p>
+ * @method void setId(integer $Id) 设置<p>自增id</p>
+ * @method string getDomainId() 获取<p>网络域id</p>
+ * @method void setDomainId(string $DomainId) 设置<p>网络域id</p>
+ * @method string getDomainName() 获取<p>网络域名称</p>
+ * @method void setDomainName(string $DomainName) 设置<p>网络域名称</p>
+ * @method string getResourceId() 获取<p>堡垒机id</p>
+ * @method void setResourceId(string $ResourceId) 设置<p>堡垒机id</p>
+ * @method array getWhiteIpSet() 获取<p>ip或网段</p><p>参数格式：ip：192.168.0.1；网段 192.168.0.0/24</p>
+ * @method void setWhiteIpSet(array $WhiteIpSet) 设置<p>ip或网段</p><p>参数格式：ip：192.168.0.1；网段 192.168.0.0/24</p>
+ * @method integer getEnabled() 获取<p>是否启用  默认 1启用 0禁用</p>
+ * @method void setEnabled(integer $Enabled) 设置<p>是否启用  默认 1启用 0禁用</p>
+ * @method integer getStatus() 获取<p>状态 0-已断开  1-已连接</p>
+ * @method void setStatus(integer $Status) 设置<p>状态 0-已断开  1-已连接</p>
+ * @method string getCreateTime() 获取<p>网络域创建时间</p>
+ * @method void setCreateTime(string $CreateTime) 设置<p>网络域创建时间</p>
+ * @method integer getDefault() 获取<p>是否资源默认网络域 1-资源默认网络域 0-用户添加网络域</p>
+ * @method void setDefault(integer $Default) 设置<p>是否资源默认网络域 1-资源默认网络域 0-用户添加网络域</p>
  */
 class Domain extends AbstractModel
 {
     /**
-     * @var integer 自增id
+     * @var integer <p>自增id</p>
      */
     public $Id;
 
     /**
-     * @var string 网络域id
+     * @var string <p>网络域id</p>
      */
     public $DomainId;
 
     /**
-     * @var string 网络域名称
+     * @var string <p>网络域名称</p>
      */
     public $DomainName;
 
     /**
-     * @var string 堡垒机id
+     * @var string <p>堡垒机id</p>
      */
     public $ResourceId;
 
     /**
-     * @var array ip，网段
+     * @var array <p>ip或网段</p><p>参数格式：ip：192.168.0.1；网段 192.168.0.0/24</p>
      */
     public $WhiteIpSet;
 
     /**
-     * @var integer 是否启用  默认 1启用 0禁用
+     * @var integer <p>是否启用  默认 1启用 0禁用</p>
      */
     public $Enabled;
 
     /**
-     * @var integer 状态 0-已断开  1-已连接
+     * @var integer <p>状态 0-已断开  1-已连接</p>
      */
     public $Status;
 
     /**
-     * @var string 网络域创建时间
+     * @var string <p>网络域创建时间</p>
      */
     public $CreateTime;
 
     /**
-     * @var integer 是否资源默认网络域 1-资源默认网络域 0-用户添加网络域
+     * @var integer <p>是否资源默认网络域 1-资源默认网络域 0-用户添加网络域</p>
      */
     public $Default;
 
     /**
-     * @param integer $Id 自增id
-     * @param string $DomainId 网络域id
-     * @param string $DomainName 网络域名称
-     * @param string $ResourceId 堡垒机id
-     * @param array $WhiteIpSet ip，网段
-     * @param integer $Enabled 是否启用  默认 1启用 0禁用
-     * @param integer $Status 状态 0-已断开  1-已连接
-     * @param string $CreateTime 网络域创建时间
-     * @param integer $Default 是否资源默认网络域 1-资源默认网络域 0-用户添加网络域
+     * @param integer $Id <p>自增id</p>
+     * @param string $DomainId <p>网络域id</p>
+     * @param string $DomainName <p>网络域名称</p>
+     * @param string $ResourceId <p>堡垒机id</p>
+     * @param array $WhiteIpSet <p>ip或网段</p><p>参数格式：ip：192.168.0.1；网段 192.168.0.0/24</p>
+     * @param integer $Enabled <p>是否启用  默认 1启用 0禁用</p>
+     * @param integer $Status <p>状态 0-已断开  1-已连接</p>
+     * @param string $CreateTime <p>网络域创建时间</p>
+     * @param integer $Default <p>是否资源默认网络域 1-资源默认网络域 0-用户添加网络域</p>
      */
     function __construct()
     {

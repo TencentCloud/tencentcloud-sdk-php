@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getApCode() 获取<p>地域码, 如: ap-guangzhou</p>
  * @method void setApCode(string $ApCode) 设置<p>地域码, 如: ap-guangzhou</p>
- * @method string getVpcId() 获取<p>按照堡垒机开通的 VPC 实例ID查询</p>
- * @method void setVpcId(string $VpcId) 设置<p>按照堡垒机开通的 VPC 实例ID查询</p>
+ * @method string getVpcId() 获取<p>堡垒机开通时指定的VPC ID</p>
+ * @method void setVpcId(string $VpcId) 设置<p>堡垒机开通时指定的VPC ID</p>
  * @method array getResourceIds() 获取<p>资源ID集合，当传入ID集合时忽略 ApCode 和 VpcId</p>
  * @method void setResourceIds(array $ResourceIds) 设置<p>资源ID集合，当传入ID集合时忽略 ApCode 和 VpcId</p>
  * @method integer getLimit() 获取<p>每页条目数量</p>
@@ -39,7 +39,7 @@ class DescribeResourcesRequest extends AbstractModel
     public $ApCode;
 
     /**
-     * @var string <p>按照堡垒机开通的 VPC 实例ID查询</p>
+     * @var string <p>堡垒机开通时指定的VPC ID</p>
      */
     public $VpcId;
 
@@ -60,7 +60,7 @@ class DescribeResourcesRequest extends AbstractModel
 
     /**
      * @param string $ApCode <p>地域码, 如: ap-guangzhou</p>
-     * @param string $VpcId <p>按照堡垒机开通的 VPC 实例ID查询</p>
+     * @param string $VpcId <p>堡垒机开通时指定的VPC ID</p>
      * @param array $ResourceIds <p>资源ID集合，当传入ID集合时忽略 ApCode 和 VpcId</p>
      * @param integer $Limit <p>每页条目数量</p>
      * @param integer $Offset <p>分页偏移位置</p>

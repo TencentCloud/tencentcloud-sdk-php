@@ -40,8 +40,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setFileCurr(string $FileCurr) 设置<p>method为上传、下载、删除时文件在服务器上的位置, 或重命名、移动文件前文件的位置</p>
  * @method string getFileNew() 获取<p>method为重命名、移动文件时代表移动后的新位置.其他情况为null</p>
  * @method void setFileNew(string $FileNew) 设置<p>method为重命名、移动文件时代表移动后的新位置.其他情况为null</p>
- * @method integer getSize() 获取<p>method为上传文件、下载文件、删除文件时显示文件大小。其他情况为null</p>
- * @method void setSize(integer $Size) 设置<p>method为上传文件、下载文件、删除文件时显示文件大小。其他情况为null</p>
+ * @method integer getSize() 获取<p>文件大小</p><p>单位：Byte</p><p>仅method为上传文件、下载文件、删除文件时显示文件大小。其他情况为0</p>
+ * @method void setSize(integer $Size) 设置<p>文件大小</p><p>单位：Byte</p><p>仅method为上传文件、下载文件、删除文件时显示文件大小。其他情况为0</p>
  * @method integer getAction() 获取<p>堡垒机拦截情况, 1-已放行，  2-已阻断</p>
  * @method void setAction(integer $Action) 设置<p>堡垒机拦截情况, 1-已放行，  2-已阻断</p>
  * @method string getConfirmTime() 获取<p>复核时间，当Action是3时，需有复核时间</p>
@@ -110,7 +110,7 @@ class SearchFileBySidResult extends AbstractModel
     public $FileNew;
 
     /**
-     * @var integer <p>method为上传文件、下载文件、删除文件时显示文件大小。其他情况为null</p>
+     * @var integer <p>文件大小</p><p>单位：Byte</p><p>仅method为上传文件、下载文件、删除文件时显示文件大小。其他情况为0</p>
      */
     public $Size;
 
@@ -160,7 +160,7 @@ class SearchFileBySidResult extends AbstractModel
      * @param string $Protocol <p>文件传输协议</p>
      * @param string $FileCurr <p>method为上传、下载、删除时文件在服务器上的位置, 或重命名、移动文件前文件的位置</p>
      * @param string $FileNew <p>method为重命名、移动文件时代表移动后的新位置.其他情况为null</p>
-     * @param integer $Size <p>method为上传文件、下载文件、删除文件时显示文件大小。其他情况为null</p>
+     * @param integer $Size <p>文件大小</p><p>单位：Byte</p><p>仅method为上传文件、下载文件、删除文件时显示文件大小。其他情况为0</p>
      * @param integer $Action <p>堡垒机拦截情况, 1-已放行，  2-已阻断</p>
      * @param string $ConfirmTime <p>复核时间，当Action是3时，需有复核时间</p>
      * @param string $UserDepartmentId <p>用户部门Id</p>

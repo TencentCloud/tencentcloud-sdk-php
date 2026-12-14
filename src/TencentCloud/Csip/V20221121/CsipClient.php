@@ -197,6 +197,8 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeAIAgentAssetListResponse DescribeAIAgentAssetList(Models\DescribeAIAgentAssetListRequest $req) 获取 AI agent 资产列表
  * @method Models\DescribeAIAgentCredentialListResponse DescribeAIAgentCredentialList(Models\DescribeAIAgentCredentialListRequest $req) 获取 AIAgent 资产凭据扫描列表
  * @method Models\DescribeAIAgentCredentialLocationListResponse DescribeAIAgentCredentialLocationList(Models\DescribeAIAgentCredentialLocationListRequest $req) 按凭据组行 ID 分页查询单个凭据的泄露位置列表。用于配合 DescribeAIAgentCredentialList 接口拆分后的展开场景，避免单接口在数据倾斜场景下一次拉取几十万行 location 导致性能问题。
+ * @method Models\DescribeAIAgentHostListResponse DescribeAIAgentHostList(Models\DescribeAIAgentHostListRequest $req) 获取 AI Agent 主机列表，含主机标识、主机基础信息（机器类型、公网/内网 IP、标签、云主机唯一标识和地域）、主机上的 Agent 列表（名称/模型）、元数据风险、识别时间与识别方式、沙箱信息（插件状态、各模块规则生效状态/规则数/未处理告警数）、技能扫描未处理告警数与付费版本。筛选支持：InstanceID/InstanceId（精确）、InstanceName（模糊，按资产名搜索）、AgentName（精确，多值 OR）、Quuid（云主机唯一标识，多值 OR）、MachineType（机器类型，多值 OR）、Region（地域，精确）、TagList（资产标签名，多值 OR；出参为 TagItems 结构化标签列表）、PayStatus（付费版本，多值 OR，可选值与出参枚举一致：BASIC/PRO/ULTIMATE/CHEAP_PRO）；多维筛选之间为 AND
+ * @method Models\DescribeAIAgentOverviewResponse DescribeAIAgentOverview(Models\DescribeAIAgentOverviewRequest $req) 获取 AI Agent 概览统计数据，含 AI Agent 资产统计、沙箱模块规则开启/生效覆盖与告警统计、技能扫描告警统计、资产凭据统计
  * @method Models\DescribeAIAgentSkillListResponse DescribeAIAgentSkillList(Models\DescribeAIAgentSkillListRequest $req) 获取 AI Agent skill 列表
  * @method Models\DescribeAIAnalysisFileDownloadURLResponse DescribeAIAnalysisFileDownloadURL(Models\DescribeAIAnalysisFileDownloadURLRequest $req) 获取 AI 分析文件的临时下载链接。
 

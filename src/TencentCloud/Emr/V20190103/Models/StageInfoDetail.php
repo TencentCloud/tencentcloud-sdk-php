@@ -20,146 +20,162 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 任务步骤详情
  *
- * @method string getStage() 获取步骤
- * @method void setStage(string $Stage) 设置步骤
- * @method string getName() 获取步骤名
- * @method void setName(string $Name) 设置步骤名
- * @method boolean getIsShow() 获取是否展示
- * @method void setIsShow(boolean $IsShow) 设置是否展示
- * @method boolean getIsSubFlow() 获取是否子流程
- * @method void setIsSubFlow(boolean $IsSubFlow) 设置是否子流程
- * @method string getSubFlowFlag() 获取子流程标签
- * @method void setSubFlowFlag(string $SubFlowFlag) 设置子流程标签
- * @method integer getStatus() 获取步骤运行状态：0:未开始 1:进行中 2:已完成 3:部分完成  -1:失败
- * @method void setStatus(integer $Status) 设置步骤运行状态：0:未开始 1:进行中 2:已完成 3:部分完成  -1:失败
- * @method string getDesc() 获取步骤运行状态描述
- * @method void setDesc(string $Desc) 设置步骤运行状态描述
- * @method float getProgress() 获取运行进度
- * @method void setProgress(float $Progress) 设置运行进度
- * @method string getStarttime() 获取开始时间
+ * @method string getStage() 获取<p>步骤</p>
+ * @method void setStage(string $Stage) 设置<p>步骤</p>
+ * @method string getName() 获取<p>步骤名</p>
+ * @method void setName(string $Name) 设置<p>步骤名</p>
+ * @method boolean getIsShow() 获取<p>是否展示</p>
+ * @method void setIsShow(boolean $IsShow) 设置<p>是否展示</p>
+ * @method boolean getIsSubFlow() 获取<p>是否子流程</p>
+ * @method void setIsSubFlow(boolean $IsSubFlow) 设置<p>是否子流程</p>
+ * @method string getSubFlowFlag() 获取<p>子流程标签</p>
+ * @method void setSubFlowFlag(string $SubFlowFlag) 设置<p>子流程标签</p>
+ * @method integer getStatus() 获取<p>步骤运行状态：0:未开始 1:进行中 2:已完成 3:部分完成  -1:失败</p>
+ * @method void setStatus(integer $Status) 设置<p>步骤运行状态：0:未开始 1:进行中 2:已完成 3:部分完成  -1:失败</p>
+ * @method string getDesc() 获取<p>步骤运行状态描述</p>
+ * @method void setDesc(string $Desc) 设置<p>步骤运行状态描述</p>
+ * @method float getProgress() 获取<p>运行进度</p>
+ * @method void setProgress(float $Progress) 设置<p>运行进度</p>
+ * @method string getStarttime() 获取<p>结束时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setStarttime(string $Starttime) 设置开始时间
+ * @method void setStarttime(string $Starttime) 设置<p>结束时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getEndtime() 获取结束时间
+ * @method string getEndtime() 获取<p>开始时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setEndtime(string $Endtime) 设置结束时间
+ * @method void setEndtime(string $Endtime) 设置<p>开始时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method boolean getHadWoodDetail() 获取是否有详情信息
- * @method void setHadWoodDetail(boolean $HadWoodDetail) 设置是否有详情信息
- * @method integer getWoodJobId() 获取Wood子流程Id
- * @method void setWoodJobId(integer $WoodJobId) 设置Wood子流程Id
- * @method string getLanguageKey() 获取多语言版本Key
- * @method void setLanguageKey(string $LanguageKey) 设置多语言版本Key
- * @method string getFailedReason() 获取如果stage失败，失败原因
- * @method void setFailedReason(string $FailedReason) 设置如果stage失败，失败原因
- * @method string getTimeConsuming() 获取步骤耗时
- * @method void setTimeConsuming(string $TimeConsuming) 设置步骤耗时
- * @method integer getId() 获取id，前端用
- * @method void setId(integer $Id) 设置id，前端用
+ * @method boolean getHadWoodDetail() 获取<p>是否有详情信息</p>
+ * @method void setHadWoodDetail(boolean $HadWoodDetail) 设置<p>是否有详情信息</p>
+ * @method integer getWoodJobId() 获取<p>Wood子流程Id</p>
+ * @method void setWoodJobId(integer $WoodJobId) 设置<p>Wood子流程Id</p>
+ * @method string getLanguageKey() 获取<p>多语言版本Key</p>
+ * @method void setLanguageKey(string $LanguageKey) 设置<p>多语言版本Key</p>
+ * @method string getFailedReason() 获取<p>如果stage失败，失败原因</p>
+ * @method void setFailedReason(string $FailedReason) 设置<p>如果stage失败，失败原因</p>
+ * @method string getTimeConsuming() 获取<p>步骤耗时</p>
+ * @method void setTimeConsuming(string $TimeConsuming) 设置<p>步骤耗时</p>
+ * @method integer getId() 获取<p>id，前端用</p>
+ * @method void setId(integer $Id) 设置<p>id，前端用</p>
+ * @method string getEndTime() 获取<p>开始时间</p>
+ * @method void setEndTime(string $EndTime) 设置<p>开始时间</p>
+ * @method string getStartTime() 获取<p>结束时间</p>
+ * @method void setStartTime(string $StartTime) 设置<p>结束时间</p>
  */
 class StageInfoDetail extends AbstractModel
 {
     /**
-     * @var string 步骤
+     * @var string <p>步骤</p>
      */
     public $Stage;
 
     /**
-     * @var string 步骤名
+     * @var string <p>步骤名</p>
      */
     public $Name;
 
     /**
-     * @var boolean 是否展示
+     * @var boolean <p>是否展示</p>
      */
     public $IsShow;
 
     /**
-     * @var boolean 是否子流程
+     * @var boolean <p>是否子流程</p>
      */
     public $IsSubFlow;
 
     /**
-     * @var string 子流程标签
+     * @var string <p>子流程标签</p>
      */
     public $SubFlowFlag;
 
     /**
-     * @var integer 步骤运行状态：0:未开始 1:进行中 2:已完成 3:部分完成  -1:失败
+     * @var integer <p>步骤运行状态：0:未开始 1:进行中 2:已完成 3:部分完成  -1:失败</p>
      */
     public $Status;
 
     /**
-     * @var string 步骤运行状态描述
+     * @var string <p>步骤运行状态描述</p>
      */
     public $Desc;
 
     /**
-     * @var float 运行进度
+     * @var float <p>运行进度</p>
      */
     public $Progress;
 
     /**
-     * @var string 开始时间
+     * @var string <p>结束时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Starttime;
 
     /**
-     * @var string 结束时间
+     * @var string <p>开始时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Endtime;
 
     /**
-     * @var boolean 是否有详情信息
+     * @var boolean <p>是否有详情信息</p>
      */
     public $HadWoodDetail;
 
     /**
-     * @var integer Wood子流程Id
+     * @var integer <p>Wood子流程Id</p>
      */
     public $WoodJobId;
 
     /**
-     * @var string 多语言版本Key
+     * @var string <p>多语言版本Key</p>
      */
     public $LanguageKey;
 
     /**
-     * @var string 如果stage失败，失败原因
+     * @var string <p>如果stage失败，失败原因</p>
      */
     public $FailedReason;
 
     /**
-     * @var string 步骤耗时
+     * @var string <p>步骤耗时</p>
      */
     public $TimeConsuming;
 
     /**
-     * @var integer id，前端用
+     * @var integer <p>id，前端用</p>
      */
     public $Id;
 
     /**
-     * @param string $Stage 步骤
-     * @param string $Name 步骤名
-     * @param boolean $IsShow 是否展示
-     * @param boolean $IsSubFlow 是否子流程
-     * @param string $SubFlowFlag 子流程标签
-     * @param integer $Status 步骤运行状态：0:未开始 1:进行中 2:已完成 3:部分完成  -1:失败
-     * @param string $Desc 步骤运行状态描述
-     * @param float $Progress 运行进度
-     * @param string $Starttime 开始时间
+     * @var string <p>开始时间</p>
+     */
+    public $EndTime;
+
+    /**
+     * @var string <p>结束时间</p>
+     */
+    public $StartTime;
+
+    /**
+     * @param string $Stage <p>步骤</p>
+     * @param string $Name <p>步骤名</p>
+     * @param boolean $IsShow <p>是否展示</p>
+     * @param boolean $IsSubFlow <p>是否子流程</p>
+     * @param string $SubFlowFlag <p>子流程标签</p>
+     * @param integer $Status <p>步骤运行状态：0:未开始 1:进行中 2:已完成 3:部分完成  -1:失败</p>
+     * @param string $Desc <p>步骤运行状态描述</p>
+     * @param float $Progress <p>运行进度</p>
+     * @param string $Starttime <p>结束时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $Endtime 结束时间
+     * @param string $Endtime <p>开始时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param boolean $HadWoodDetail 是否有详情信息
-     * @param integer $WoodJobId Wood子流程Id
-     * @param string $LanguageKey 多语言版本Key
-     * @param string $FailedReason 如果stage失败，失败原因
-     * @param string $TimeConsuming 步骤耗时
-     * @param integer $Id id，前端用
+     * @param boolean $HadWoodDetail <p>是否有详情信息</p>
+     * @param integer $WoodJobId <p>Wood子流程Id</p>
+     * @param string $LanguageKey <p>多语言版本Key</p>
+     * @param string $FailedReason <p>如果stage失败，失败原因</p>
+     * @param string $TimeConsuming <p>步骤耗时</p>
+     * @param integer $Id <p>id，前端用</p>
+     * @param string $EndTime <p>开始时间</p>
+     * @param string $StartTime <p>结束时间</p>
      */
     function __construct()
     {
@@ -236,6 +252,14 @@ class StageInfoDetail extends AbstractModel
 
         if (array_key_exists("Id",$param) and $param["Id"] !== null) {
             $this->Id = $param["Id"];
+        }
+
+        if (array_key_exists("EndTime",$param) and $param["EndTime"] !== null) {
+            $this->EndTime = $param["EndTime"];
+        }
+
+        if (array_key_exists("StartTime",$param) and $param["StartTime"] !== null) {
+            $this->StartTime = $param["StartTime"];
         }
     }
 }

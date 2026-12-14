@@ -36,6 +36,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDefaultMetaVersion(string $DefaultMetaVersion) 设置<p>metadb版本</p>
  * @method string getLinkInstanceId() 获取<p>CDBId</p>
  * @method void setLinkInstanceId(string $LinkInstanceId) 设置<p>CDBId</p>
+ * @method string getClustertype() 获取
+ * @method void setClustertype(string $Clustertype) 设置
  */
 class CustomMetaDBInfo extends AbstractModel
 {
@@ -80,6 +82,12 @@ class CustomMetaDBInfo extends AbstractModel
     public $LinkInstanceId;
 
     /**
+     * @var string 
+     * @deprecated
+     */
+    public $Clustertype;
+
+    /**
      * @param string $MetaDataJdbcUrl <p>自定义MetaDB的JDBC连接，示例: jdbc:mysql://10.10.10.10:3306/dbname</p>
      * @param string $MetaDataUser <p>自定义MetaDB用户名</p>
      * @param string $MetaDataPass <p>自定义MetaDB密码</p>
@@ -88,6 +96,7 @@ class CustomMetaDBInfo extends AbstractModel
      * @param array $Components <p>组件</p>
      * @param string $DefaultMetaVersion <p>metadb版本</p>
      * @param string $LinkInstanceId <p>CDBId</p>
+     * @param string $Clustertype 
      */
     function __construct()
     {
@@ -132,6 +141,10 @@ class CustomMetaDBInfo extends AbstractModel
 
         if (array_key_exists("LinkInstanceId",$param) and $param["LinkInstanceId"] !== null) {
             $this->LinkInstanceId = $param["LinkInstanceId"];
+        }
+
+        if (array_key_exists("Clustertype",$param) and $param["Clustertype"] !== null) {
+            $this->Clustertype = $param["Clustertype"];
         }
     }
 }

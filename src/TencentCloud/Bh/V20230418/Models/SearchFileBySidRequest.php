@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * SearchFileBySid请求参数结构体
  *
- * @method string getSid() 获取<p>若入参为Id，则其他入参字段不作为搜索依据，仅按照Id来搜索会话</p>
- * @method void setSid(string $Sid) 设置<p>若入参为Id，则其他入参字段不作为搜索依据，仅按照Id来搜索会话</p>
+ * @method string getSid() 获取<p>会话Id</p><p>若该字段设置值，则其他入参字段不作为搜索依据，仅按照Id值作为唯一过滤条件搜索会话信息</p>
+ * @method void setSid(string $Sid) 设置<p>会话Id</p><p>若该字段设置值，则其他入参字段不作为搜索依据，仅按照Id值作为唯一过滤条件搜索会话信息</p>
  * @method boolean getAuditLog() 获取<p>是否创建审计日志,通过查看按钮调用时为true,其他为false</p>
  * @method void setAuditLog(boolean $AuditLog) 设置<p>是否创建审计日志,通过查看按钮调用时为true,其他为false</p>
  * @method integer getLimit() 获取<p>分页的页内记录数，默认为20，最大200</p>
@@ -40,7 +40,7 @@ use TencentCloud\Common\AbstractModel;
 class SearchFileBySidRequest extends AbstractModel
 {
     /**
-     * @var string <p>若入参为Id，则其他入参字段不作为搜索依据，仅按照Id来搜索会话</p>
+     * @var string <p>会话Id</p><p>若该字段设置值，则其他入参字段不作为搜索依据，仅按照Id值作为唯一过滤条件搜索会话信息</p>
      */
     public $Sid;
 
@@ -80,7 +80,7 @@ class SearchFileBySidRequest extends AbstractModel
     public $TypeFilters;
 
     /**
-     * @param string $Sid <p>若入参为Id，则其他入参字段不作为搜索依据，仅按照Id来搜索会话</p>
+     * @param string $Sid <p>会话Id</p><p>若该字段设置值，则其他入参字段不作为搜索依据，仅按照Id值作为唯一过滤条件搜索会话信息</p>
      * @param boolean $AuditLog <p>是否创建审计日志,通过查看按钮调用时为true,其他为false</p>
      * @param integer $Limit <p>分页的页内记录数，默认为20，最大200</p>
      * @param string $FileName <p>可填写路径名或文件名</p>

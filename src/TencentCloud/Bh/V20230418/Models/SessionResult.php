@@ -20,242 +20,242 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 搜索字符或图形会话时返回的SessionResul结构体
  *
- * @method string getUserName() 获取用户名
- * @method void setUserName(string $UserName) 设置用户名
- * @method string getRealName() 获取姓名
- * @method void setRealName(string $RealName) 设置姓名
- * @method string getAccount() 获取主机账号
- * @method void setAccount(string $Account) 设置主机账号
- * @method string getStartTime() 获取开始时间
- * @method void setStartTime(string $StartTime) 设置开始时间
- * @method string getEndTime() 获取结束时间
- * @method void setEndTime(string $EndTime) 设置结束时间
- * @method integer getSize() 获取会话大小
- * @method void setSize(integer $Size) 设置会话大小
- * @method string getInstanceId() 获取设备ID
- * @method void setInstanceId(string $InstanceId) 设置设备ID
- * @method string getDeviceName() 获取设备名
- * @method void setDeviceName(string $DeviceName) 设置设备名
- * @method string getPrivateIp() 获取内部Ip
- * @method void setPrivateIp(string $PrivateIp) 设置内部Ip
- * @method string getPublicIp() 获取外部Ip
- * @method void setPublicIp(string $PublicIp) 设置外部Ip
- * @method string getFromIp() 获取来源Ip
- * @method void setFromIp(string $FromIp) 设置来源Ip
- * @method float getDuration() 获取会话持续时长
- * @method void setDuration(float $Duration) 设置会话持续时长
- * @method integer getCount() 获取该会话内命令数量 ，搜索图形会话时该字段无意义
- * @method void setCount(integer $Count) 设置该会话内命令数量 ，搜索图形会话时该字段无意义
- * @method integer getDangerCount() 获取该会话内高危命令数，搜索图形时该字段无意义
- * @method void setDangerCount(integer $DangerCount) 设置该会话内高危命令数，搜索图形时该字段无意义
- * @method integer getStatus() 获取会话状态，如1会话活跃  2会话结束  3强制离线  4其他错误
- * @method void setStatus(integer $Status) 设置会话状态，如1会话活跃  2会话结束  3强制离线  4其他错误
- * @method string getId() 获取会话Id
- * @method void setId(string $Id) 设置会话Id
- * @method string getApCode() 获取设备所属的地域
- * @method void setApCode(string $ApCode) 设置设备所属的地域
- * @method string getProtocol() 获取会话协议
- * @method void setProtocol(string $Protocol) 设置会话协议
- * @method integer getAppAssetKind() 获取应用资产类型：1-web
- * @method void setAppAssetKind(integer $AppAssetKind) 设置应用资产类型：1-web
- * @method string getAppAssetUrl() 获取应用资产url
- * @method void setAppAssetUrl(string $AppAssetUrl) 设置应用资产url
- * @method integer getReplayType() 获取回放类型 默认0, 1-rfb 2-mp4 3-ssh
- * @method void setReplayType(integer $ReplayType) 设置回放类型 默认0, 1-rfb 2-mp4 3-ssh
- * @method string getDeviceKind() 获取会话资产类型
- * @method void setDeviceKind(string $DeviceKind) 设置会话资产类型
- * @method string getNamespace() 获取K8S集群命名空间
- * @method void setNamespace(string $Namespace) 设置K8S集群命名空间
- * @method string getWorkload() 获取K8S集群工作负载
- * @method void setWorkload(string $Workload) 设置K8S集群工作负载
- * @method string getPodName() 获取K8S集群容器名称
- * @method void setPodName(string $PodName) 设置K8S集群容器名称
- * @method integer getMode() 获取访问方式 1-直链 2-客户端 3-web 大部分情况下是2
- * @method void setMode(integer $Mode) 设置访问方式 1-直链 2-客户端 3-web 大部分情况下是2
- * @method integer getDisableMonitor() 获取是否禁用会话监控。0-不禁用；1-禁用会话，仅展示中断；2-禁用会话，不展示中断
- * @method void setDisableMonitor(integer $DisableMonitor) 设置是否禁用会话监控。0-不禁用；1-禁用会话，仅展示中断；2-禁用会话，不展示中断
- * @method float getRealTimeBandwidthIn() 获取实时入带宽，单位Mbps
- * @method void setRealTimeBandwidthIn(float $RealTimeBandwidthIn) 设置实时入带宽，单位Mbps
- * @method float getRealTimeBandwidthOut() 获取实时出带宽，单位Mbps
- * @method void setRealTimeBandwidthOut(float $RealTimeBandwidthOut) 设置实时出带宽，单位Mbps
+ * @method string getUserName() 获取<p>用户名</p>
+ * @method void setUserName(string $UserName) 设置<p>用户名</p>
+ * @method string getRealName() 获取<p>姓名</p>
+ * @method void setRealName(string $RealName) 设置<p>姓名</p>
+ * @method string getAccount() 获取<p>主机账号</p>
+ * @method void setAccount(string $Account) 设置<p>主机账号</p>
+ * @method string getStartTime() 获取<p>开始时间</p>
+ * @method void setStartTime(string $StartTime) 设置<p>开始时间</p>
+ * @method string getEndTime() 获取<p>结束时间</p>
+ * @method void setEndTime(string $EndTime) 设置<p>结束时间</p>
+ * @method integer getSize() 获取<p>会话大小</p><p>单位：Byte</p>
+ * @method void setSize(integer $Size) 设置<p>会话大小</p><p>单位：Byte</p>
+ * @method string getInstanceId() 获取<p>设备ID</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>设备ID</p>
+ * @method string getDeviceName() 获取<p>设备名</p>
+ * @method void setDeviceName(string $DeviceName) 设置<p>设备名</p>
+ * @method string getPrivateIp() 获取<p>内部Ip</p>
+ * @method void setPrivateIp(string $PrivateIp) 设置<p>内部Ip</p>
+ * @method string getPublicIp() 获取<p>外部Ip</p>
+ * @method void setPublicIp(string $PublicIp) 设置<p>外部Ip</p>
+ * @method string getFromIp() 获取<p>来源Ip</p>
+ * @method void setFromIp(string $FromIp) 设置<p>来源Ip</p>
+ * @method float getDuration() 获取<p>会话持续时长</p><p>单位：秒</p>
+ * @method void setDuration(float $Duration) 设置<p>会话持续时长</p><p>单位：秒</p>
+ * @method integer getCount() 获取<p>该会话内命令数量 ，搜索图形会话时该字段无意义</p>
+ * @method void setCount(integer $Count) 设置<p>该会话内命令数量 ，搜索图形会话时该字段无意义</p>
+ * @method integer getDangerCount() 获取<p>该会话内高危命令数，搜索图形时该字段无意义</p>
+ * @method void setDangerCount(integer $DangerCount) 设置<p>该会话内高危命令数，搜索图形时该字段无意义</p>
+ * @method integer getStatus() 获取<p>会话状态，如1会话活跃  2会话结束  3强制离线  4其他错误</p>
+ * @method void setStatus(integer $Status) 设置<p>会话状态，如1会话活跃  2会话结束  3强制离线  4其他错误</p>
+ * @method string getId() 获取<p>会话Id</p>
+ * @method void setId(string $Id) 设置<p>会话Id</p>
+ * @method string getApCode() 获取<p>设备所属的地域</p>
+ * @method void setApCode(string $ApCode) 设置<p>设备所属的地域</p>
+ * @method string getProtocol() 获取<p>会话协议</p>
+ * @method void setProtocol(string $Protocol) 设置<p>会话协议</p>
+ * @method integer getAppAssetKind() 获取<p>应用资产类型：1-web</p>
+ * @method void setAppAssetKind(integer $AppAssetKind) 设置<p>应用资产类型：1-web</p>
+ * @method string getAppAssetUrl() 获取<p>应用资产url</p>
+ * @method void setAppAssetUrl(string $AppAssetUrl) 设置<p>应用资产url</p>
+ * @method integer getReplayType() 获取<p>回放类型 默认0, 1-rfb 2-mp4 3-ssh</p>
+ * @method void setReplayType(integer $ReplayType) 设置<p>回放类型 默认0, 1-rfb 2-mp4 3-ssh</p>
+ * @method string getDeviceKind() 获取<p>会话资产类型</p>
+ * @method void setDeviceKind(string $DeviceKind) 设置<p>会话资产类型</p>
+ * @method string getNamespace() 获取<p>K8S集群命名空间</p>
+ * @method void setNamespace(string $Namespace) 设置<p>K8S集群命名空间</p>
+ * @method string getWorkload() 获取<p>K8S集群工作负载</p>
+ * @method void setWorkload(string $Workload) 设置<p>K8S集群工作负载</p>
+ * @method string getPodName() 获取<p>K8S集群容器名称</p>
+ * @method void setPodName(string $PodName) 设置<p>K8S集群容器名称</p>
+ * @method integer getMode() 获取<p>访问方式 1-直链 2-客户端 3-web 大部分情况下是2</p>
+ * @method void setMode(integer $Mode) 设置<p>访问方式 1-直链 2-客户端 3-web 大部分情况下是2</p>
+ * @method integer getDisableMonitor() 获取<p>是否禁用会话监控。0-不禁用；1-禁用会话，仅展示中断；2-禁用会话，不展示中断</p>
+ * @method void setDisableMonitor(integer $DisableMonitor) 设置<p>是否禁用会话监控。0-不禁用；1-禁用会话，仅展示中断；2-禁用会话，不展示中断</p>
+ * @method float getRealTimeBandwidthIn() 获取<p>实时入带宽，单位Mbps</p>
+ * @method void setRealTimeBandwidthIn(float $RealTimeBandwidthIn) 设置<p>实时入带宽，单位Mbps</p>
+ * @method float getRealTimeBandwidthOut() 获取<p>实时出带宽，单位Mbps</p>
+ * @method void setRealTimeBandwidthOut(float $RealTimeBandwidthOut) 设置<p>实时出带宽，单位Mbps</p>
  */
 class SessionResult extends AbstractModel
 {
     /**
-     * @var string 用户名
+     * @var string <p>用户名</p>
      */
     public $UserName;
 
     /**
-     * @var string 姓名
+     * @var string <p>姓名</p>
      */
     public $RealName;
 
     /**
-     * @var string 主机账号
+     * @var string <p>主机账号</p>
      */
     public $Account;
 
     /**
-     * @var string 开始时间
+     * @var string <p>开始时间</p>
      */
     public $StartTime;
 
     /**
-     * @var string 结束时间
+     * @var string <p>结束时间</p>
      */
     public $EndTime;
 
     /**
-     * @var integer 会话大小
+     * @var integer <p>会话大小</p><p>单位：Byte</p>
      */
     public $Size;
 
     /**
-     * @var string 设备ID
+     * @var string <p>设备ID</p>
      */
     public $InstanceId;
 
     /**
-     * @var string 设备名
+     * @var string <p>设备名</p>
      */
     public $DeviceName;
 
     /**
-     * @var string 内部Ip
+     * @var string <p>内部Ip</p>
      */
     public $PrivateIp;
 
     /**
-     * @var string 外部Ip
+     * @var string <p>外部Ip</p>
      */
     public $PublicIp;
 
     /**
-     * @var string 来源Ip
+     * @var string <p>来源Ip</p>
      */
     public $FromIp;
 
     /**
-     * @var float 会话持续时长
+     * @var float <p>会话持续时长</p><p>单位：秒</p>
      */
     public $Duration;
 
     /**
-     * @var integer 该会话内命令数量 ，搜索图形会话时该字段无意义
+     * @var integer <p>该会话内命令数量 ，搜索图形会话时该字段无意义</p>
      */
     public $Count;
 
     /**
-     * @var integer 该会话内高危命令数，搜索图形时该字段无意义
+     * @var integer <p>该会话内高危命令数，搜索图形时该字段无意义</p>
      */
     public $DangerCount;
 
     /**
-     * @var integer 会话状态，如1会话活跃  2会话结束  3强制离线  4其他错误
+     * @var integer <p>会话状态，如1会话活跃  2会话结束  3强制离线  4其他错误</p>
      */
     public $Status;
 
     /**
-     * @var string 会话Id
+     * @var string <p>会话Id</p>
      */
     public $Id;
 
     /**
-     * @var string 设备所属的地域
+     * @var string <p>设备所属的地域</p>
      */
     public $ApCode;
 
     /**
-     * @var string 会话协议
+     * @var string <p>会话协议</p>
      */
     public $Protocol;
 
     /**
-     * @var integer 应用资产类型：1-web
+     * @var integer <p>应用资产类型：1-web</p>
      */
     public $AppAssetKind;
 
     /**
-     * @var string 应用资产url
+     * @var string <p>应用资产url</p>
      */
     public $AppAssetUrl;
 
     /**
-     * @var integer 回放类型 默认0, 1-rfb 2-mp4 3-ssh
+     * @var integer <p>回放类型 默认0, 1-rfb 2-mp4 3-ssh</p>
      */
     public $ReplayType;
 
     /**
-     * @var string 会话资产类型
+     * @var string <p>会话资产类型</p>
      */
     public $DeviceKind;
 
     /**
-     * @var string K8S集群命名空间
+     * @var string <p>K8S集群命名空间</p>
      */
     public $Namespace;
 
     /**
-     * @var string K8S集群工作负载
+     * @var string <p>K8S集群工作负载</p>
      */
     public $Workload;
 
     /**
-     * @var string K8S集群容器名称
+     * @var string <p>K8S集群容器名称</p>
      */
     public $PodName;
 
     /**
-     * @var integer 访问方式 1-直链 2-客户端 3-web 大部分情况下是2
+     * @var integer <p>访问方式 1-直链 2-客户端 3-web 大部分情况下是2</p>
      */
     public $Mode;
 
     /**
-     * @var integer 是否禁用会话监控。0-不禁用；1-禁用会话，仅展示中断；2-禁用会话，不展示中断
+     * @var integer <p>是否禁用会话监控。0-不禁用；1-禁用会话，仅展示中断；2-禁用会话，不展示中断</p>
      */
     public $DisableMonitor;
 
     /**
-     * @var float 实时入带宽，单位Mbps
+     * @var float <p>实时入带宽，单位Mbps</p>
      */
     public $RealTimeBandwidthIn;
 
     /**
-     * @var float 实时出带宽，单位Mbps
+     * @var float <p>实时出带宽，单位Mbps</p>
      */
     public $RealTimeBandwidthOut;
 
     /**
-     * @param string $UserName 用户名
-     * @param string $RealName 姓名
-     * @param string $Account 主机账号
-     * @param string $StartTime 开始时间
-     * @param string $EndTime 结束时间
-     * @param integer $Size 会话大小
-     * @param string $InstanceId 设备ID
-     * @param string $DeviceName 设备名
-     * @param string $PrivateIp 内部Ip
-     * @param string $PublicIp 外部Ip
-     * @param string $FromIp 来源Ip
-     * @param float $Duration 会话持续时长
-     * @param integer $Count 该会话内命令数量 ，搜索图形会话时该字段无意义
-     * @param integer $DangerCount 该会话内高危命令数，搜索图形时该字段无意义
-     * @param integer $Status 会话状态，如1会话活跃  2会话结束  3强制离线  4其他错误
-     * @param string $Id 会话Id
-     * @param string $ApCode 设备所属的地域
-     * @param string $Protocol 会话协议
-     * @param integer $AppAssetKind 应用资产类型：1-web
-     * @param string $AppAssetUrl 应用资产url
-     * @param integer $ReplayType 回放类型 默认0, 1-rfb 2-mp4 3-ssh
-     * @param string $DeviceKind 会话资产类型
-     * @param string $Namespace K8S集群命名空间
-     * @param string $Workload K8S集群工作负载
-     * @param string $PodName K8S集群容器名称
-     * @param integer $Mode 访问方式 1-直链 2-客户端 3-web 大部分情况下是2
-     * @param integer $DisableMonitor 是否禁用会话监控。0-不禁用；1-禁用会话，仅展示中断；2-禁用会话，不展示中断
-     * @param float $RealTimeBandwidthIn 实时入带宽，单位Mbps
-     * @param float $RealTimeBandwidthOut 实时出带宽，单位Mbps
+     * @param string $UserName <p>用户名</p>
+     * @param string $RealName <p>姓名</p>
+     * @param string $Account <p>主机账号</p>
+     * @param string $StartTime <p>开始时间</p>
+     * @param string $EndTime <p>结束时间</p>
+     * @param integer $Size <p>会话大小</p><p>单位：Byte</p>
+     * @param string $InstanceId <p>设备ID</p>
+     * @param string $DeviceName <p>设备名</p>
+     * @param string $PrivateIp <p>内部Ip</p>
+     * @param string $PublicIp <p>外部Ip</p>
+     * @param string $FromIp <p>来源Ip</p>
+     * @param float $Duration <p>会话持续时长</p><p>单位：秒</p>
+     * @param integer $Count <p>该会话内命令数量 ，搜索图形会话时该字段无意义</p>
+     * @param integer $DangerCount <p>该会话内高危命令数，搜索图形时该字段无意义</p>
+     * @param integer $Status <p>会话状态，如1会话活跃  2会话结束  3强制离线  4其他错误</p>
+     * @param string $Id <p>会话Id</p>
+     * @param string $ApCode <p>设备所属的地域</p>
+     * @param string $Protocol <p>会话协议</p>
+     * @param integer $AppAssetKind <p>应用资产类型：1-web</p>
+     * @param string $AppAssetUrl <p>应用资产url</p>
+     * @param integer $ReplayType <p>回放类型 默认0, 1-rfb 2-mp4 3-ssh</p>
+     * @param string $DeviceKind <p>会话资产类型</p>
+     * @param string $Namespace <p>K8S集群命名空间</p>
+     * @param string $Workload <p>K8S集群工作负载</p>
+     * @param string $PodName <p>K8S集群容器名称</p>
+     * @param integer $Mode <p>访问方式 1-直链 2-客户端 3-web 大部分情况下是2</p>
+     * @param integer $DisableMonitor <p>是否禁用会话监控。0-不禁用；1-禁用会话，仅展示中断；2-禁用会话，不展示中断</p>
+     * @param float $RealTimeBandwidthIn <p>实时入带宽，单位Mbps</p>
+     * @param float $RealTimeBandwidthOut <p>实时出带宽，单位Mbps</p>
      */
     function __construct()
     {

@@ -20,258 +20,250 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateAcl请求参数结构体
  *
- * @method string getName() 获取权限名称，最大32字符，不能包含空白字符
- * @method void setName(string $Name) 设置权限名称，最大32字符，不能包含空白字符
- * @method boolean getAllowDiskRedirect() 获取是否开启磁盘映射
- * @method void setAllowDiskRedirect(boolean $AllowDiskRedirect) 设置是否开启磁盘映射
- * @method boolean getAllowAnyAccount() 获取是否允许任意账号登录
- * @method void setAllowAnyAccount(boolean $AllowAnyAccount) 设置是否允许任意账号登录
- * @method boolean getAllowClipFileUp() 获取是否开启剪贴板文件上行
- * @method void setAllowClipFileUp(boolean $AllowClipFileUp) 设置是否开启剪贴板文件上行
- * @method boolean getAllowClipFileDown() 获取是否开启剪贴板文件下行
- * @method void setAllowClipFileDown(boolean $AllowClipFileDown) 设置是否开启剪贴板文件下行
- * @method boolean getAllowClipTextUp() 获取是否开启剪贴板文本（含图片）上行
- * @method void setAllowClipTextUp(boolean $AllowClipTextUp) 设置是否开启剪贴板文本（含图片）上行
- * @method boolean getAllowClipTextDown() 获取是否开启剪贴板文本（含图片）下行
- * @method void setAllowClipTextDown(boolean $AllowClipTextDown) 设置是否开启剪贴板文本（含图片）下行
- * @method boolean getAllowFileUp() 获取是否开启 SFTP 文件上传
- * @method void setAllowFileUp(boolean $AllowFileUp) 设置是否开启 SFTP 文件上传
- * @method integer getMaxFileUpSize() 获取文件传输上传大小限制（预留参数，目前暂未使用）
- * @method void setMaxFileUpSize(integer $MaxFileUpSize) 设置文件传输上传大小限制（预留参数，目前暂未使用）
- * @method boolean getAllowFileDown() 获取是否开启 SFTP 文件下载
- * @method void setAllowFileDown(boolean $AllowFileDown) 设置是否开启 SFTP 文件下载
- * @method integer getMaxFileDownSize() 获取文件传输下载大小限制（预留参数，目前暂未使用）
- * @method void setMaxFileDownSize(integer $MaxFileDownSize) 设置文件传输下载大小限制（预留参数，目前暂未使用）
- * @method array getUserIdSet() 获取关联的用户ID集合
- * @method void setUserIdSet(array $UserIdSet) 设置关联的用户ID集合
- * @method array getUserGroupIdSet() 获取关联的用户组ID
- * @method void setUserGroupIdSet(array $UserGroupIdSet) 设置关联的用户组ID
- * @method array getDeviceIdSet() 获取关联的资产ID集合
- * @method void setDeviceIdSet(array $DeviceIdSet) 设置关联的资产ID集合
- * @method array getAppAssetIdSet() 获取关联的应用资产ID集合
- * @method void setAppAssetIdSet(array $AppAssetIdSet) 设置关联的应用资产ID集合
- * @method array getDeviceGroupIdSet() 获取关联的资产组ID
- * @method void setDeviceGroupIdSet(array $DeviceGroupIdSet) 设置关联的资产组ID
- * @method array getAccountSet() 获取关联的账号
- * @method void setAccountSet(array $AccountSet) 设置关联的账号
- * @method array getCmdTemplateIdSet() 获取关联的高危命令模板ID
- * @method void setCmdTemplateIdSet(array $CmdTemplateIdSet) 设置关联的高危命令模板ID
- * @method array getACTemplateIdSet() 获取关联高危DB模板ID
- * @method void setACTemplateIdSet(array $ACTemplateIdSet) 设置关联高危DB模板ID
- * @method boolean getAllowDiskFileUp() 获取是否开启rdp磁盘映射文件上传
- * @method void setAllowDiskFileUp(boolean $AllowDiskFileUp) 设置是否开启rdp磁盘映射文件上传
- * @method boolean getAllowDiskFileDown() 获取是否开启rdp磁盘映射文件下载
- * @method void setAllowDiskFileDown(boolean $AllowDiskFileDown) 设置是否开启rdp磁盘映射文件下载
- * @method boolean getAllowShellFileUp() 获取是否开启rz sz文件上传
- * @method void setAllowShellFileUp(boolean $AllowShellFileUp) 设置是否开启rz sz文件上传
- * @method boolean getAllowShellFileDown() 获取是否开启rz sz文件下载
- * @method void setAllowShellFileDown(boolean $AllowShellFileDown) 设置是否开启rz sz文件下载
- * @method boolean getAllowFileDel() 获取是否开启 SFTP 文件删除
- * @method void setAllowFileDel(boolean $AllowFileDel) 设置是否开启 SFTP 文件删除
- * @method string getValidateFrom() 获取访问权限生效时间，如:"2021-09-22T00:00:00+00:00"
-生效、失效时间不填则访问权限长期有效
- * @method void setValidateFrom(string $ValidateFrom) 设置访问权限生效时间，如:"2021-09-22T00:00:00+00:00"
-生效、失效时间不填则访问权限长期有效
- * @method string getValidateTo() 获取访问权限失效时间，如:"2021-09-23T00:00:00+00:00"
-生效、失效时间不填则访问权限长期有效
- * @method void setValidateTo(string $ValidateTo) 设置访问权限失效时间，如:"2021-09-23T00:00:00+00:00"
-生效、失效时间不填则访问权限长期有效
- * @method string getDepartmentId() 获取访问权限所属部门的ID
- * @method void setDepartmentId(string $DepartmentId) 设置访问权限所属部门的ID
- * @method boolean getAllowAccessCredential() 获取是否允许使用访问串，默认允许
- * @method void setAllowAccessCredential(boolean $AllowAccessCredential) 设置是否允许使用访问串，默认允许
- * @method boolean getAllowKeyboardLogger() 获取是否允许键盘记录
- * @method void setAllowKeyboardLogger(boolean $AllowKeyboardLogger) 设置是否允许键盘记录
- * @method integer getMaxAccessCredentialDuration() 获取访问串有效期最大时长，秒数，允许使用访问串时需大于0且必须为86400整数倍
- * @method void setMaxAccessCredentialDuration(integer $MaxAccessCredentialDuration) 设置访问串有效期最大时长，秒数，允许使用访问串时需大于0且必须为86400整数倍
+ * @method string getName() 获取<p>权限名称，最大32字符，不能包含空白字符</p>
+ * @method void setName(string $Name) 设置<p>权限名称，最大32字符，不能包含空白字符</p>
+ * @method boolean getAllowDiskRedirect() 获取<p>是否开启磁盘映射</p>
+ * @method void setAllowDiskRedirect(boolean $AllowDiskRedirect) 设置<p>是否开启磁盘映射</p>
+ * @method boolean getAllowAnyAccount() 获取<p>是否允许任意账号登录</p>
+ * @method void setAllowAnyAccount(boolean $AllowAnyAccount) 设置<p>是否允许任意账号登录</p>
+ * @method boolean getAllowClipFileUp() 获取<p>是否开启剪贴板文件上行</p>
+ * @method void setAllowClipFileUp(boolean $AllowClipFileUp) 设置<p>是否开启剪贴板文件上行</p>
+ * @method boolean getAllowClipFileDown() 获取<p>是否开启剪贴板文件下行</p>
+ * @method void setAllowClipFileDown(boolean $AllowClipFileDown) 设置<p>是否开启剪贴板文件下行</p>
+ * @method boolean getAllowClipTextUp() 获取<p>是否开启剪贴板文本（含图片）上行</p>
+ * @method void setAllowClipTextUp(boolean $AllowClipTextUp) 设置<p>是否开启剪贴板文本（含图片）上行</p>
+ * @method boolean getAllowClipTextDown() 获取<p>是否开启剪贴板文本（含图片）下行</p>
+ * @method void setAllowClipTextDown(boolean $AllowClipTextDown) 设置<p>是否开启剪贴板文本（含图片）下行</p>
+ * @method boolean getAllowFileUp() 获取<p>是否开启 SFTP 文件上传</p>
+ * @method void setAllowFileUp(boolean $AllowFileUp) 设置<p>是否开启 SFTP 文件上传</p>
+ * @method integer getMaxFileUpSize() 获取<p>文件传输上传大小限制（预留参数，目前暂未使用）</p><p>单位：Byte</p>
+ * @method void setMaxFileUpSize(integer $MaxFileUpSize) 设置<p>文件传输上传大小限制（预留参数，目前暂未使用）</p><p>单位：Byte</p>
+ * @method boolean getAllowFileDown() 获取<p>是否开启 SFTP 文件下载</p>
+ * @method void setAllowFileDown(boolean $AllowFileDown) 设置<p>是否开启 SFTP 文件下载</p>
+ * @method integer getMaxFileDownSize() 获取<p>文件传输下载大小限制（预留参数，目前暂未使用）</p><p>单位：Byte</p>
+ * @method void setMaxFileDownSize(integer $MaxFileDownSize) 设置<p>文件传输下载大小限制（预留参数，目前暂未使用）</p><p>单位：Byte</p>
+ * @method array getUserIdSet() 获取<p>关联的用户ID集合</p>
+ * @method void setUserIdSet(array $UserIdSet) 设置<p>关联的用户ID集合</p>
+ * @method array getUserGroupIdSet() 获取<p>关联的用户组ID</p>
+ * @method void setUserGroupIdSet(array $UserGroupIdSet) 设置<p>关联的用户组ID</p>
+ * @method array getDeviceIdSet() 获取<p>关联的资产ID集合</p>
+ * @method void setDeviceIdSet(array $DeviceIdSet) 设置<p>关联的资产ID集合</p>
+ * @method array getAppAssetIdSet() 获取<p>关联的应用资产ID集合</p>
+ * @method void setAppAssetIdSet(array $AppAssetIdSet) 设置<p>关联的应用资产ID集合</p>
+ * @method array getDeviceGroupIdSet() 获取<p>关联的资产组ID</p>
+ * @method void setDeviceGroupIdSet(array $DeviceGroupIdSet) 设置<p>关联的资产组ID</p>
+ * @method array getAccountSet() 获取<p>关联的账号</p>
+ * @method void setAccountSet(array $AccountSet) 设置<p>关联的账号</p>
+ * @method array getCmdTemplateIdSet() 获取<p>关联的高危命令模板ID</p>
+ * @method void setCmdTemplateIdSet(array $CmdTemplateIdSet) 设置<p>关联的高危命令模板ID</p>
+ * @method array getACTemplateIdSet() 获取<p>关联高危DB模板ID</p>
+ * @method void setACTemplateIdSet(array $ACTemplateIdSet) 设置<p>关联高危DB模板ID</p>
+ * @method boolean getAllowDiskFileUp() 获取<p>是否开启rdp磁盘映射文件上传</p>
+ * @method void setAllowDiskFileUp(boolean $AllowDiskFileUp) 设置<p>是否开启rdp磁盘映射文件上传</p>
+ * @method boolean getAllowDiskFileDown() 获取<p>是否开启rdp磁盘映射文件下载</p>
+ * @method void setAllowDiskFileDown(boolean $AllowDiskFileDown) 设置<p>是否开启rdp磁盘映射文件下载</p>
+ * @method boolean getAllowShellFileUp() 获取<p>是否开启rz sz文件上传</p>
+ * @method void setAllowShellFileUp(boolean $AllowShellFileUp) 设置<p>是否开启rz sz文件上传</p>
+ * @method boolean getAllowShellFileDown() 获取<p>是否开启rz sz文件下载</p>
+ * @method void setAllowShellFileDown(boolean $AllowShellFileDown) 设置<p>是否开启rz sz文件下载</p>
+ * @method boolean getAllowFileDel() 获取<p>是否开启 SFTP 文件删除</p>
+ * @method void setAllowFileDel(boolean $AllowFileDel) 设置<p>是否开启 SFTP 文件删除</p>
+ * @method string getValidateFrom() 获取<p>访问权限生效时间，如:&quot;2021-09-22T00:00:00+00:00&quot;<br>生效、失效时间不填则访问权限长期有效</p>
+ * @method void setValidateFrom(string $ValidateFrom) 设置<p>访问权限生效时间，如:&quot;2021-09-22T00:00:00+00:00&quot;<br>生效、失效时间不填则访问权限长期有效</p>
+ * @method string getValidateTo() 获取<p>访问权限失效时间，如:&quot;2021-09-23T00:00:00+00:00&quot;<br>生效、失效时间不填则访问权限长期有效</p>
+ * @method void setValidateTo(string $ValidateTo) 设置<p>访问权限失效时间，如:&quot;2021-09-23T00:00:00+00:00&quot;<br>生效、失效时间不填则访问权限长期有效</p>
+ * @method string getDepartmentId() 获取<p>访问权限所属部门的ID</p>
+ * @method void setDepartmentId(string $DepartmentId) 设置<p>访问权限所属部门的ID</p>
+ * @method boolean getAllowAccessCredential() 获取<p>是否允许使用访问串，默认允许</p>
+ * @method void setAllowAccessCredential(boolean $AllowAccessCredential) 设置<p>是否允许使用访问串，默认允许</p>
+ * @method boolean getAllowKeyboardLogger() 获取<p>是否允许键盘记录</p>
+ * @method void setAllowKeyboardLogger(boolean $AllowKeyboardLogger) 设置<p>是否允许键盘记录</p>
+ * @method integer getMaxAccessCredentialDuration() 获取<p>访问串有效期最大时长，秒数，允许使用访问串时需大于0且必须为86400整数倍</p>
+ * @method void setMaxAccessCredentialDuration(integer $MaxAccessCredentialDuration) 设置<p>访问串有效期最大时长，秒数，允许使用访问串时需大于0且必须为86400整数倍</p>
  */
 class CreateAclRequest extends AbstractModel
 {
     /**
-     * @var string 权限名称，最大32字符，不能包含空白字符
+     * @var string <p>权限名称，最大32字符，不能包含空白字符</p>
      */
     public $Name;
 
     /**
-     * @var boolean 是否开启磁盘映射
+     * @var boolean <p>是否开启磁盘映射</p>
      */
     public $AllowDiskRedirect;
 
     /**
-     * @var boolean 是否允许任意账号登录
+     * @var boolean <p>是否允许任意账号登录</p>
      */
     public $AllowAnyAccount;
 
     /**
-     * @var boolean 是否开启剪贴板文件上行
+     * @var boolean <p>是否开启剪贴板文件上行</p>
      */
     public $AllowClipFileUp;
 
     /**
-     * @var boolean 是否开启剪贴板文件下行
+     * @var boolean <p>是否开启剪贴板文件下行</p>
      */
     public $AllowClipFileDown;
 
     /**
-     * @var boolean 是否开启剪贴板文本（含图片）上行
+     * @var boolean <p>是否开启剪贴板文本（含图片）上行</p>
      */
     public $AllowClipTextUp;
 
     /**
-     * @var boolean 是否开启剪贴板文本（含图片）下行
+     * @var boolean <p>是否开启剪贴板文本（含图片）下行</p>
      */
     public $AllowClipTextDown;
 
     /**
-     * @var boolean 是否开启 SFTP 文件上传
+     * @var boolean <p>是否开启 SFTP 文件上传</p>
      */
     public $AllowFileUp;
 
     /**
-     * @var integer 文件传输上传大小限制（预留参数，目前暂未使用）
+     * @var integer <p>文件传输上传大小限制（预留参数，目前暂未使用）</p><p>单位：Byte</p>
      */
     public $MaxFileUpSize;
 
     /**
-     * @var boolean 是否开启 SFTP 文件下载
+     * @var boolean <p>是否开启 SFTP 文件下载</p>
      */
     public $AllowFileDown;
 
     /**
-     * @var integer 文件传输下载大小限制（预留参数，目前暂未使用）
+     * @var integer <p>文件传输下载大小限制（预留参数，目前暂未使用）</p><p>单位：Byte</p>
      */
     public $MaxFileDownSize;
 
     /**
-     * @var array 关联的用户ID集合
+     * @var array <p>关联的用户ID集合</p>
      */
     public $UserIdSet;
 
     /**
-     * @var array 关联的用户组ID
+     * @var array <p>关联的用户组ID</p>
      */
     public $UserGroupIdSet;
 
     /**
-     * @var array 关联的资产ID集合
+     * @var array <p>关联的资产ID集合</p>
      */
     public $DeviceIdSet;
 
     /**
-     * @var array 关联的应用资产ID集合
+     * @var array <p>关联的应用资产ID集合</p>
      */
     public $AppAssetIdSet;
 
     /**
-     * @var array 关联的资产组ID
+     * @var array <p>关联的资产组ID</p>
      */
     public $DeviceGroupIdSet;
 
     /**
-     * @var array 关联的账号
+     * @var array <p>关联的账号</p>
      */
     public $AccountSet;
 
     /**
-     * @var array 关联的高危命令模板ID
+     * @var array <p>关联的高危命令模板ID</p>
      */
     public $CmdTemplateIdSet;
 
     /**
-     * @var array 关联高危DB模板ID
+     * @var array <p>关联高危DB模板ID</p>
      */
     public $ACTemplateIdSet;
 
     /**
-     * @var boolean 是否开启rdp磁盘映射文件上传
+     * @var boolean <p>是否开启rdp磁盘映射文件上传</p>
      */
     public $AllowDiskFileUp;
 
     /**
-     * @var boolean 是否开启rdp磁盘映射文件下载
+     * @var boolean <p>是否开启rdp磁盘映射文件下载</p>
      */
     public $AllowDiskFileDown;
 
     /**
-     * @var boolean 是否开启rz sz文件上传
+     * @var boolean <p>是否开启rz sz文件上传</p>
      */
     public $AllowShellFileUp;
 
     /**
-     * @var boolean 是否开启rz sz文件下载
+     * @var boolean <p>是否开启rz sz文件下载</p>
      */
     public $AllowShellFileDown;
 
     /**
-     * @var boolean 是否开启 SFTP 文件删除
+     * @var boolean <p>是否开启 SFTP 文件删除</p>
      */
     public $AllowFileDel;
 
     /**
-     * @var string 访问权限生效时间，如:"2021-09-22T00:00:00+00:00"
-生效、失效时间不填则访问权限长期有效
+     * @var string <p>访问权限生效时间，如:&quot;2021-09-22T00:00:00+00:00&quot;<br>生效、失效时间不填则访问权限长期有效</p>
      */
     public $ValidateFrom;
 
     /**
-     * @var string 访问权限失效时间，如:"2021-09-23T00:00:00+00:00"
-生效、失效时间不填则访问权限长期有效
+     * @var string <p>访问权限失效时间，如:&quot;2021-09-23T00:00:00+00:00&quot;<br>生效、失效时间不填则访问权限长期有效</p>
      */
     public $ValidateTo;
 
     /**
-     * @var string 访问权限所属部门的ID
+     * @var string <p>访问权限所属部门的ID</p>
      */
     public $DepartmentId;
 
     /**
-     * @var boolean 是否允许使用访问串，默认允许
+     * @var boolean <p>是否允许使用访问串，默认允许</p>
      */
     public $AllowAccessCredential;
 
     /**
-     * @var boolean 是否允许键盘记录
+     * @var boolean <p>是否允许键盘记录</p>
      */
     public $AllowKeyboardLogger;
 
     /**
-     * @var integer 访问串有效期最大时长，秒数，允许使用访问串时需大于0且必须为86400整数倍
+     * @var integer <p>访问串有效期最大时长，秒数，允许使用访问串时需大于0且必须为86400整数倍</p>
      */
     public $MaxAccessCredentialDuration;
 
     /**
-     * @param string $Name 权限名称，最大32字符，不能包含空白字符
-     * @param boolean $AllowDiskRedirect 是否开启磁盘映射
-     * @param boolean $AllowAnyAccount 是否允许任意账号登录
-     * @param boolean $AllowClipFileUp 是否开启剪贴板文件上行
-     * @param boolean $AllowClipFileDown 是否开启剪贴板文件下行
-     * @param boolean $AllowClipTextUp 是否开启剪贴板文本（含图片）上行
-     * @param boolean $AllowClipTextDown 是否开启剪贴板文本（含图片）下行
-     * @param boolean $AllowFileUp 是否开启 SFTP 文件上传
-     * @param integer $MaxFileUpSize 文件传输上传大小限制（预留参数，目前暂未使用）
-     * @param boolean $AllowFileDown 是否开启 SFTP 文件下载
-     * @param integer $MaxFileDownSize 文件传输下载大小限制（预留参数，目前暂未使用）
-     * @param array $UserIdSet 关联的用户ID集合
-     * @param array $UserGroupIdSet 关联的用户组ID
-     * @param array $DeviceIdSet 关联的资产ID集合
-     * @param array $AppAssetIdSet 关联的应用资产ID集合
-     * @param array $DeviceGroupIdSet 关联的资产组ID
-     * @param array $AccountSet 关联的账号
-     * @param array $CmdTemplateIdSet 关联的高危命令模板ID
-     * @param array $ACTemplateIdSet 关联高危DB模板ID
-     * @param boolean $AllowDiskFileUp 是否开启rdp磁盘映射文件上传
-     * @param boolean $AllowDiskFileDown 是否开启rdp磁盘映射文件下载
-     * @param boolean $AllowShellFileUp 是否开启rz sz文件上传
-     * @param boolean $AllowShellFileDown 是否开启rz sz文件下载
-     * @param boolean $AllowFileDel 是否开启 SFTP 文件删除
-     * @param string $ValidateFrom 访问权限生效时间，如:"2021-09-22T00:00:00+00:00"
-生效、失效时间不填则访问权限长期有效
-     * @param string $ValidateTo 访问权限失效时间，如:"2021-09-23T00:00:00+00:00"
-生效、失效时间不填则访问权限长期有效
-     * @param string $DepartmentId 访问权限所属部门的ID
-     * @param boolean $AllowAccessCredential 是否允许使用访问串，默认允许
-     * @param boolean $AllowKeyboardLogger 是否允许键盘记录
-     * @param integer $MaxAccessCredentialDuration 访问串有效期最大时长，秒数，允许使用访问串时需大于0且必须为86400整数倍
+     * @param string $Name <p>权限名称，最大32字符，不能包含空白字符</p>
+     * @param boolean $AllowDiskRedirect <p>是否开启磁盘映射</p>
+     * @param boolean $AllowAnyAccount <p>是否允许任意账号登录</p>
+     * @param boolean $AllowClipFileUp <p>是否开启剪贴板文件上行</p>
+     * @param boolean $AllowClipFileDown <p>是否开启剪贴板文件下行</p>
+     * @param boolean $AllowClipTextUp <p>是否开启剪贴板文本（含图片）上行</p>
+     * @param boolean $AllowClipTextDown <p>是否开启剪贴板文本（含图片）下行</p>
+     * @param boolean $AllowFileUp <p>是否开启 SFTP 文件上传</p>
+     * @param integer $MaxFileUpSize <p>文件传输上传大小限制（预留参数，目前暂未使用）</p><p>单位：Byte</p>
+     * @param boolean $AllowFileDown <p>是否开启 SFTP 文件下载</p>
+     * @param integer $MaxFileDownSize <p>文件传输下载大小限制（预留参数，目前暂未使用）</p><p>单位：Byte</p>
+     * @param array $UserIdSet <p>关联的用户ID集合</p>
+     * @param array $UserGroupIdSet <p>关联的用户组ID</p>
+     * @param array $DeviceIdSet <p>关联的资产ID集合</p>
+     * @param array $AppAssetIdSet <p>关联的应用资产ID集合</p>
+     * @param array $DeviceGroupIdSet <p>关联的资产组ID</p>
+     * @param array $AccountSet <p>关联的账号</p>
+     * @param array $CmdTemplateIdSet <p>关联的高危命令模板ID</p>
+     * @param array $ACTemplateIdSet <p>关联高危DB模板ID</p>
+     * @param boolean $AllowDiskFileUp <p>是否开启rdp磁盘映射文件上传</p>
+     * @param boolean $AllowDiskFileDown <p>是否开启rdp磁盘映射文件下载</p>
+     * @param boolean $AllowShellFileUp <p>是否开启rz sz文件上传</p>
+     * @param boolean $AllowShellFileDown <p>是否开启rz sz文件下载</p>
+     * @param boolean $AllowFileDel <p>是否开启 SFTP 文件删除</p>
+     * @param string $ValidateFrom <p>访问权限生效时间，如:&quot;2021-09-22T00:00:00+00:00&quot;<br>生效、失效时间不填则访问权限长期有效</p>
+     * @param string $ValidateTo <p>访问权限失效时间，如:&quot;2021-09-23T00:00:00+00:00&quot;<br>生效、失效时间不填则访问权限长期有效</p>
+     * @param string $DepartmentId <p>访问权限所属部门的ID</p>
+     * @param boolean $AllowAccessCredential <p>是否允许使用访问串，默认允许</p>
+     * @param boolean $AllowKeyboardLogger <p>是否允许键盘记录</p>
+     * @param integer $MaxAccessCredentialDuration <p>访问串有效期最大时长，秒数，允许使用访问串时需大于0且必须为86400整数倍</p>
      */
     function __construct()
     {

@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyAccessWhiteListAutoStatus请求参数结构体
  *
- * @method boolean getAllowAuto() 获取true：放开自动添加IP；false：不放开自动添加IP
- * @method void setAllowAuto(boolean $AllowAuto) 设置true：放开自动添加IP；false：不放开自动添加IP
+ * @method boolean getAllowAuto() 获取<p>是否放开自动添加IP</p><p>枚举值：</p><ul><li>true： 放开</li><li>false： 不放开</li></ul>
+ * @method void setAllowAuto(boolean $AllowAuto) 设置<p>是否放开自动添加IP</p><p>枚举值：</p><ul><li>true： 放开</li><li>false： 不放开</li></ul>
  */
 class ModifyAccessWhiteListAutoStatusRequest extends AbstractModel
 {
     /**
-     * @var boolean true：放开自动添加IP；false：不放开自动添加IP
+     * @var boolean <p>是否放开自动添加IP</p><p>枚举值：</p><ul><li>true： 放开</li><li>false： 不放开</li></ul>
      */
     public $AllowAuto;
 
     /**
-     * @param boolean $AllowAuto true：放开自动添加IP；false：不放开自动添加IP
+     * @param boolean $AllowAuto <p>是否放开自动添加IP</p><p>枚举值：</p><ul><li>true： 放开</li><li>false： 不放开</li></ul>
      */
     function __construct()
     {

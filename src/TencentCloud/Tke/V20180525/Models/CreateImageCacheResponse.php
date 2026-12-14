@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateImageCache返回参数结构体
  *
- * @method string getImageCacheId() 获取镜像缓存Id
- * @method void setImageCacheId(string $ImageCacheId) 设置镜像缓存Id
+ * @method string getImageCacheId() 获取<p>镜像缓存Id</p>
+ * @method void setImageCacheId(string $ImageCacheId) 设置<p>镜像缓存Id</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class CreateImageCacheResponse extends AbstractModel
 {
     /**
-     * @var string 镜像缓存Id
+     * @var string <p>镜像缓存Id</p>
      */
     public $ImageCacheId;
 
@@ -38,7 +38,7 @@ class CreateImageCacheResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $ImageCacheId 镜像缓存Id
+     * @param string $ImageCacheId <p>镜像缓存Id</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

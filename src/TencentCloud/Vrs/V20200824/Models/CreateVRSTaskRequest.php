@@ -26,8 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setVoiceName(string $VoiceName) 设置<p>音色名称</p>
  * @method integer getVoiceGender() 获取<p>音色性别:</p><p>1-male</p><p>2-female</p>
  * @method void setVoiceGender(integer $VoiceGender) 设置<p>音色性别:</p><p>1-male</p><p>2-female</p>
- * @method integer getVoiceLanguage() 获取<p>语言类型：</p><p>1-中文</p>
- * @method void setVoiceLanguage(integer $VoiceLanguage) 设置<p>语言类型：</p><p>1-中文</p>
+ * @method integer getVoiceLanguage() 获取<p>语言类型：</p><p>1-中文<br>2-英文<br>3-粤语</p><p>说明：3-粤语仅当 EngineType 为 YTLX_V2 时支持。</p>
+ * @method void setVoiceLanguage(integer $VoiceLanguage) 设置<p>语言类型：</p><p>1-中文<br>2-英文<br>3-粤语</p><p>说明：3-粤语仅当 EngineType 为 YTLX_V2 时支持。</p>
  * @method array getAudioIdList() 获取<p>音频ID集合。（一句话声音复刻仅需填写一个音质检测接口返回的AudioId）</p>
  * @method void setAudioIdList(array $AudioIdList) 设置<p>音频ID集合。（一句话声音复刻仅需填写一个音质检测接口返回的AudioId）</p>
  * @method integer getSampleRate() 获取<p>音频采样率：</p><p>16000：16k</p>
@@ -65,7 +65,7 @@ class CreateVRSTaskRequest extends AbstractModel
     public $VoiceGender;
 
     /**
-     * @var integer <p>语言类型：</p><p>1-中文</p>
+     * @var integer <p>语言类型：</p><p>1-中文<br>2-英文<br>3-粤语</p><p>说明：3-粤语仅当 EngineType 为 YTLX_V2 时支持。</p>
      */
     public $VoiceLanguage;
 
@@ -118,7 +118,7 @@ class CreateVRSTaskRequest extends AbstractModel
      * @param string $SessionId <p>唯一请求 ID</p>
      * @param string $VoiceName <p>音色名称</p>
      * @param integer $VoiceGender <p>音色性别:</p><p>1-male</p><p>2-female</p>
-     * @param integer $VoiceLanguage <p>语言类型：</p><p>1-中文</p>
+     * @param integer $VoiceLanguage <p>语言类型：</p><p>1-中文<br>2-英文<br>3-粤语</p><p>说明：3-粤语仅当 EngineType 为 YTLX_V2 时支持。</p>
      * @param array $AudioIdList <p>音频ID集合。（一句话声音复刻仅需填写一个音质检测接口返回的AudioId）</p>
      * @param integer $SampleRate <p>音频采样率：</p><p>16000：16k</p>
      * @param string $Codec <p>音频格式，音频类型(wav,mp3,aac,m4a)</p>

@@ -20,50 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 添加的用户信息列表
  *
- * @method string getUserName() 获取用户名
- * @method void setUserName(string $UserName) 设置用户名
- * @method string getUserGroup() 获取用户所属的组
- * @method void setUserGroup(string $UserGroup) 设置用户所属的组
- * @method string getPassWord() 获取密码
- * @method void setPassWord(string $PassWord) 设置密码
- * @method string getReMark() 获取备注
- * @method void setReMark(string $ReMark) 设置备注
- * @method array getGroups() 获取用户副组
- * @method void setGroups(array $Groups) 设置用户副组
+ * @method string getUserName() 获取<p>用户名</p>
+ * @method void setUserName(string $UserName) 设置<p>用户名</p>
+ * @method string getUserGroup() 获取<p>用户所属的组</p>
+ * @method void setUserGroup(string $UserGroup) 设置<p>用户所属的组</p>
+ * @method string getPassWord() 获取<p>密码</p>
+ * @method void setPassWord(string $PassWord) 设置<p>密码</p>
+ * @method string getReMark() 获取<p>备注</p>
+ * @method void setReMark(string $ReMark) 设置<p>备注</p>
+ * @method array getGroups() 获取<p>用户副组</p>
+ * @method void setGroups(array $Groups) 设置<p>用户副组</p>
+ * @method string getPassword() 获取<p>密码</p>
+ * @method void setPassword(string $Password) 设置<p>密码</p>
+ * @method string getRemark() 获取<p>备注</p>
+ * @method void setRemark(string $Remark) 设置<p>备注</p>
  */
 class UserInfoForUserManager extends AbstractModel
 {
     /**
-     * @var string 用户名
+     * @var string <p>用户名</p>
      */
     public $UserName;
 
     /**
-     * @var string 用户所属的组
+     * @var string <p>用户所属的组</p>
      */
     public $UserGroup;
 
     /**
-     * @var string 密码
+     * @var string <p>密码</p>
      */
     public $PassWord;
 
     /**
-     * @var string 备注
+     * @var string <p>备注</p>
      */
     public $ReMark;
 
     /**
-     * @var array 用户副组
+     * @var array <p>用户副组</p>
      */
     public $Groups;
 
     /**
-     * @param string $UserName 用户名
-     * @param string $UserGroup 用户所属的组
-     * @param string $PassWord 密码
-     * @param string $ReMark 备注
-     * @param array $Groups 用户副组
+     * @var string <p>密码</p>
+     */
+    public $Password;
+
+    /**
+     * @var string <p>备注</p>
+     */
+    public $Remark;
+
+    /**
+     * @param string $UserName <p>用户名</p>
+     * @param string $UserGroup <p>用户所属的组</p>
+     * @param string $PassWord <p>密码</p>
+     * @param string $ReMark <p>备注</p>
+     * @param array $Groups <p>用户副组</p>
+     * @param string $Password <p>密码</p>
+     * @param string $Remark <p>备注</p>
      */
     function __construct()
     {
@@ -96,6 +112,14 @@ class UserInfoForUserManager extends AbstractModel
 
         if (array_key_exists("Groups",$param) and $param["Groups"] !== null) {
             $this->Groups = $param["Groups"];
+        }
+
+        if (array_key_exists("Password",$param) and $param["Password"] !== null) {
+            $this->Password = $param["Password"];
+        }
+
+        if (array_key_exists("Remark",$param) and $param["Remark"] !== null) {
+            $this->Remark = $param["Remark"];
         }
     }
 }

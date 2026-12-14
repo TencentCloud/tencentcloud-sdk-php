@@ -20,74 +20,82 @@ use TencentCloud\Common\AbstractModel;
 /**
  * UpdateImageCache请求参数结构体
  *
- * @method string getImageCacheId() 获取镜像缓存ID
- * @method void setImageCacheId(string $ImageCacheId) 设置镜像缓存ID
- * @method string getImageCacheName() 获取镜像缓存名称
- * @method void setImageCacheName(string $ImageCacheName) 设置镜像缓存名称
- * @method array getImageRegistryCredentials() 获取镜像仓库凭证数组
- * @method void setImageRegistryCredentials(array $ImageRegistryCredentials) 设置镜像仓库凭证数组
- * @method array getImages() 获取用于制作镜像缓存的容器镜像列表
- * @method void setImages(array $Images) 设置用于制作镜像缓存的容器镜像列表
- * @method integer getImageCacheSize() 获取镜像缓存的大小。默认为20 GiB。取值范围参考[云硬盘类型](https://cloud.tencent.com/document/product/362/2353)中的高性能云盘类型的大小限制。
- * @method void setImageCacheSize(integer $ImageCacheSize) 设置镜像缓存的大小。默认为20 GiB。取值范围参考[云硬盘类型](https://cloud.tencent.com/document/product/362/2353)中的高性能云盘类型的大小限制。
- * @method integer getRetentionDays() 获取镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
- * @method void setRetentionDays(integer $RetentionDays) 设置镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
- * @method array getSecurityGroupIds() 获取安全组Id
- * @method void setSecurityGroupIds(array $SecurityGroupIds) 设置安全组Id
- * @method array getTags() 获取腾讯云标签
- * @method void setTags(array $Tags) 设置腾讯云标签
+ * @method string getImageCacheId() 获取<p>镜像缓存ID</p>
+ * @method void setImageCacheId(string $ImageCacheId) 设置<p>镜像缓存ID</p>
+ * @method string getImageCacheName() 获取<p>镜像缓存名称</p>
+ * @method void setImageCacheName(string $ImageCacheName) 设置<p>镜像缓存名称</p>
+ * @method array getImageRegistryCredentials() 获取<p>镜像仓库凭证数组</p>
+ * @method void setImageRegistryCredentials(array $ImageRegistryCredentials) 设置<p>镜像仓库凭证数组</p>
+ * @method array getImages() 获取<p>用于制作镜像缓存的容器镜像列表</p>
+ * @method void setImages(array $Images) 设置<p>用于制作镜像缓存的容器镜像列表</p>
+ * @method integer getImageCacheSize() 获取<p>镜像缓存的大小。默认为20 GiB。取值范围参考<a href="https://cloud.tencent.com/document/product/362/2353">云硬盘类型</a>中的高性能云盘类型的大小限制。</p>
+ * @method void setImageCacheSize(integer $ImageCacheSize) 设置<p>镜像缓存的大小。默认为20 GiB。取值范围参考<a href="https://cloud.tencent.com/document/product/362/2353">云硬盘类型</a>中的高性能云盘类型的大小限制。</p>
+ * @method integer getRetentionDays() 获取<p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
+ * @method void setRetentionDays(integer $RetentionDays) 设置<p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
+ * @method array getSecurityGroupIds() 获取<p>安全组Id</p>
+ * @method void setSecurityGroupIds(array $SecurityGroupIds) 设置<p>安全组Id</p>
+ * @method array getTags() 获取<p>腾讯云标签</p>
+ * @method void setTags(array $Tags) 设置<p>腾讯云标签</p>
+ * @method ImageCacheSizeRange getImageCacheSizeRange() 获取<p>镜像缓存盘的动态容量区间</p>
+ * @method void setImageCacheSizeRange(ImageCacheSizeRange $ImageCacheSizeRange) 设置<p>镜像缓存盘的动态容量区间</p>
  */
 class UpdateImageCacheRequest extends AbstractModel
 {
     /**
-     * @var string 镜像缓存ID
+     * @var string <p>镜像缓存ID</p>
      */
     public $ImageCacheId;
 
     /**
-     * @var string 镜像缓存名称
+     * @var string <p>镜像缓存名称</p>
      */
     public $ImageCacheName;
 
     /**
-     * @var array 镜像仓库凭证数组
+     * @var array <p>镜像仓库凭证数组</p>
      */
     public $ImageRegistryCredentials;
 
     /**
-     * @var array 用于制作镜像缓存的容器镜像列表
+     * @var array <p>用于制作镜像缓存的容器镜像列表</p>
      */
     public $Images;
 
     /**
-     * @var integer 镜像缓存的大小。默认为20 GiB。取值范围参考[云硬盘类型](https://cloud.tencent.com/document/product/362/2353)中的高性能云盘类型的大小限制。
+     * @var integer <p>镜像缓存的大小。默认为20 GiB。取值范围参考<a href="https://cloud.tencent.com/document/product/362/2353">云硬盘类型</a>中的高性能云盘类型的大小限制。</p>
      */
     public $ImageCacheSize;
 
     /**
-     * @var integer 镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
+     * @var integer <p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
      */
     public $RetentionDays;
 
     /**
-     * @var array 安全组Id
+     * @var array <p>安全组Id</p>
      */
     public $SecurityGroupIds;
 
     /**
-     * @var array 腾讯云标签
+     * @var array <p>腾讯云标签</p>
      */
     public $Tags;
 
     /**
-     * @param string $ImageCacheId 镜像缓存ID
-     * @param string $ImageCacheName 镜像缓存名称
-     * @param array $ImageRegistryCredentials 镜像仓库凭证数组
-     * @param array $Images 用于制作镜像缓存的容器镜像列表
-     * @param integer $ImageCacheSize 镜像缓存的大小。默认为20 GiB。取值范围参考[云硬盘类型](https://cloud.tencent.com/document/product/362/2353)中的高性能云盘类型的大小限制。
-     * @param integer $RetentionDays 镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
-     * @param array $SecurityGroupIds 安全组Id
-     * @param array $Tags 腾讯云标签
+     * @var ImageCacheSizeRange <p>镜像缓存盘的动态容量区间</p>
+     */
+    public $ImageCacheSizeRange;
+
+    /**
+     * @param string $ImageCacheId <p>镜像缓存ID</p>
+     * @param string $ImageCacheName <p>镜像缓存名称</p>
+     * @param array $ImageRegistryCredentials <p>镜像仓库凭证数组</p>
+     * @param array $Images <p>用于制作镜像缓存的容器镜像列表</p>
+     * @param integer $ImageCacheSize <p>镜像缓存的大小。默认为20 GiB。取值范围参考<a href="https://cloud.tencent.com/document/product/362/2353">云硬盘类型</a>中的高性能云盘类型的大小限制。</p>
+     * @param integer $RetentionDays <p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
+     * @param array $SecurityGroupIds <p>安全组Id</p>
+     * @param array $Tags <p>腾讯云标签</p>
+     * @param ImageCacheSizeRange $ImageCacheSizeRange <p>镜像缓存盘的动态容量区间</p>
      */
     function __construct()
     {
@@ -142,6 +150,11 @@ class UpdateImageCacheRequest extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->Tags, $obj);
             }
+        }
+
+        if (array_key_exists("ImageCacheSizeRange",$param) and $param["ImageCacheSizeRange"] !== null) {
+            $this->ImageCacheSizeRange = new ImageCacheSizeRange();
+            $this->ImageCacheSizeRange->deserialize($param["ImageCacheSizeRange"]);
         }
     }
 }

@@ -46,6 +46,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCreateTime(integer $CreateTime) 设置<p>创建时间。</p><p>单位：秒级时间戳</p>
  * @method integer getUpdateTime() 获取<p>更新时间</p><p>单位：秒级时间戳</p>
  * @method void setUpdateTime(integer $UpdateTime) 设置<p>更新时间</p><p>单位：秒级时间戳</p>
+ * @method AppendFieldConfigInfo getAppendFieldConfig() 获取<p>日志附加信息配置</p>
+ * @method void setAppendFieldConfig(AppendFieldConfigInfo $AppendFieldConfig) 设置<p>日志附加信息配置</p>
  */
 class CLSDeliverTaskInfo extends AbstractModel
 {
@@ -115,6 +117,11 @@ class CLSDeliverTaskInfo extends AbstractModel
     public $UpdateTime;
 
     /**
+     * @var AppendFieldConfigInfo <p>日志附加信息配置</p>
+     */
+    public $AppendFieldConfig;
+
+    /**
      * @param string $TaskId <p>任务id</p>
      * @param string $TaskName <p>任务名称</p>
      * @param integer $Uin <p>主账号id</p>
@@ -128,6 +135,7 @@ class CLSDeliverTaskInfo extends AbstractModel
      * @param integer $HasServicesLog <p>是否开启投递服务日志。</p><p>枚举值：</p><ul><li>1： 关闭</li><li>2： 开启</li></ul>
      * @param integer $CreateTime <p>创建时间。</p><p>单位：秒级时间戳</p>
      * @param integer $UpdateTime <p>更新时间</p><p>单位：秒级时间戳</p>
+     * @param AppendFieldConfigInfo $AppendFieldConfig <p>日志附加信息配置</p>
      */
     function __construct()
     {
@@ -195,6 +203,11 @@ class CLSDeliverTaskInfo extends AbstractModel
 
         if (array_key_exists("UpdateTime",$param) and $param["UpdateTime"] !== null) {
             $this->UpdateTime = $param["UpdateTime"];
+        }
+
+        if (array_key_exists("AppendFieldConfig",$param) and $param["AppendFieldConfig"] !== null) {
+            $this->AppendFieldConfig = new AppendFieldConfigInfo();
+            $this->AppendFieldConfig->deserialize($param["AppendFieldConfig"]);
         }
     }
 }

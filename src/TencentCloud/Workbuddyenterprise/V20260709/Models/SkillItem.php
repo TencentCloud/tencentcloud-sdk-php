@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Skill 列表项（按列表页展示裁剪：名称/版本/描述/状态/操作五列 + 编排所需的 Source 与 DownloadUrl）
  *
- * @method string getSource() 获取技能来源：BUILTIN（内置）/ CUSTOM（自建）/ AUTHORIZED（企业授权）
- * @method void setSource(string $Source) 设置技能来源：BUILTIN（内置）/ CUSTOM（自建）/ AUTHORIZED（企业授权）
+ * @method string getSource() 获取<p>技能来源：builtin、custom</p>
+ * @method void setSource(string $Source) 设置<p>技能来源：builtin、custom</p>
  * @method string getName() 获取<p>slug（仅 custom 返回）</p>
  * @method void setName(string $Name) 设置<p>slug（仅 custom 返回）</p>
  * @method string getDisplayName() 获取<p>展示名</p>
@@ -40,15 +40,19 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setSkillVersion(string $SkillVersion) 设置<p>当前生效版本号</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getCreateTime() 获取创建时间，RFC3339 UTC 格式（如 2026-08-11T09:23:10Z）
- * @method void setCreateTime(string $CreateTime) 设置创建时间，RFC3339 UTC 格式（如 2026-08-11T09:23:10Z）
- * @method string getUpdateTime() 获取更新时间，RFC3339 UTC 格式（如 2026-09-15T06:51:26Z）
- * @method void setUpdateTime(string $UpdateTime) 设置更新时间，RFC3339 UTC 格式（如 2026-09-15T06:51:26Z）
+ * @method string getCreateTime() 获取<p>创建时间</p><p>参数格式：YYYY-mm-dd HH:mm:ss</p>
+ * @method void setCreateTime(string $CreateTime) 设置<p>创建时间</p><p>参数格式：YYYY-mm-dd HH:mm:ss</p>
+ * @method string getUpdateTime() 获取<p>更新时间</p><p>参数格式：YYYY-mm-dd HH:mm:ss</p>
+ * @method void setUpdateTime(string $UpdateTime) 设置<p>更新时间</p><p>参数格式：YYYY-mm-dd HH:mm:ss</p>
+ * @method string getStatus() 获取<p>启停状态：enabled、disabled</p>
+ * @method void setStatus(string $Status) 设置<p>启停状态：enabled、disabled</p>
+ * @method string getScanStatus() 获取<p>扫描状态</p><p>枚举值：</p><ul><li>CHECKING： 检查中</li><li>INVALID： 失效</li><li>READY： 已准备</li></ul>
+ * @method void setScanStatus(string $ScanStatus) 设置<p>扫描状态</p><p>枚举值：</p><ul><li>CHECKING： 检查中</li><li>INVALID： 失效</li><li>READY： 已准备</li></ul>
  */
 class SkillItem extends AbstractModel
 {
     /**
-     * @var string 技能来源：BUILTIN（内置）/ CUSTOM（自建）/ AUTHORIZED（企业授权）
+     * @var string <p>技能来源：builtin、custom</p>
      */
     public $Source;
 
@@ -94,17 +98,27 @@ class SkillItem extends AbstractModel
     public $SkillVersion;
 
     /**
-     * @var string 创建时间，RFC3339 UTC 格式（如 2026-08-11T09:23:10Z）
+     * @var string <p>创建时间</p><p>参数格式：YYYY-mm-dd HH:mm:ss</p>
      */
     public $CreateTime;
 
     /**
-     * @var string 更新时间，RFC3339 UTC 格式（如 2026-09-15T06:51:26Z）
+     * @var string <p>更新时间</p><p>参数格式：YYYY-mm-dd HH:mm:ss</p>
      */
     public $UpdateTime;
 
     /**
-     * @param string $Source 技能来源：BUILTIN（内置）/ CUSTOM（自建）/ AUTHORIZED（企业授权）
+     * @var string <p>启停状态：enabled、disabled</p>
+     */
+    public $Status;
+
+    /**
+     * @var string <p>扫描状态</p><p>枚举值：</p><ul><li>CHECKING： 检查中</li><li>INVALID： 失效</li><li>READY： 已准备</li></ul>
+     */
+    public $ScanStatus;
+
+    /**
+     * @param string $Source <p>技能来源：builtin、custom</p>
      * @param string $Name <p>slug（仅 custom 返回）</p>
      * @param string $DisplayName <p>展示名</p>
      * @param string $Description <p>描述</p>
@@ -114,8 +128,10 @@ class SkillItem extends AbstractModel
      * @param string $SkillId <p>技能标识</p>
      * @param string $SkillVersion <p>当前生效版本号</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $CreateTime 创建时间，RFC3339 UTC 格式（如 2026-08-11T09:23:10Z）
-     * @param string $UpdateTime 更新时间，RFC3339 UTC 格式（如 2026-09-15T06:51:26Z）
+     * @param string $CreateTime <p>创建时间</p><p>参数格式：YYYY-mm-dd HH:mm:ss</p>
+     * @param string $UpdateTime <p>更新时间</p><p>参数格式：YYYY-mm-dd HH:mm:ss</p>
+     * @param string $Status <p>启停状态：enabled、disabled</p>
+     * @param string $ScanStatus <p>扫描状态</p><p>枚举值：</p><ul><li>CHECKING： 检查中</li><li>INVALID： 失效</li><li>READY： 已准备</li></ul>
      */
     function __construct()
     {
@@ -172,6 +188,14 @@ class SkillItem extends AbstractModel
 
         if (array_key_exists("UpdateTime",$param) and $param["UpdateTime"] !== null) {
             $this->UpdateTime = $param["UpdateTime"];
+        }
+
+        if (array_key_exists("Status",$param) and $param["Status"] !== null) {
+            $this->Status = $param["Status"];
+        }
+
+        if (array_key_exists("ScanStatus",$param) and $param["ScanStatus"] !== null) {
+            $this->ScanStatus = $param["ScanStatus"];
         }
     }
 }

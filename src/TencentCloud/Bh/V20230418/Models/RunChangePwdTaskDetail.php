@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 立即执行改密任务的入参
  *
- * @method integer getDeviceId() 获取资产id
- * @method void setDeviceId(integer $DeviceId) 设置资产id
- * @method string getAccount() 获取资产账号
- * @method void setAccount(string $Account) 设置资产账号
+ * @method integer getDeviceId() 获取<p>资产id</p>
+ * @method void setDeviceId(integer $DeviceId) 设置<p>资产id</p>
+ * @method string getAccount() 获取<p>资产账号</p>
+ * @method void setAccount(string $Account) 设置<p>资产账号</p>
  */
 class RunChangePwdTaskDetail extends AbstractModel
 {
     /**
-     * @var integer 资产id
+     * @var integer <p>资产id</p>
      */
     public $DeviceId;
 
     /**
-     * @var string 资产账号
+     * @var string <p>资产账号</p>
      */
     public $Account;
 
     /**
-     * @param integer $DeviceId 资产id
-     * @param string $Account 资产账号
+     * @param integer $DeviceId <p>资产id</p>
+     * @param string $Account <p>资产账号</p>
      */
     function __construct()
     {

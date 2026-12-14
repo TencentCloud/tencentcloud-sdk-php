@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeDeviceAccounts请求参数结构体
  *
- * @method array getIdSet() 获取主机账号ID集合，非必需，如果使用IdSet则忽略其他过滤参数
- * @method void setIdSet(array $IdSet) 设置主机账号ID集合，非必需，如果使用IdSet则忽略其他过滤参数
- * @method string getAccount() 获取主机账号名，模糊查询，不能单独出现，必须于DeviceId一起提交
- * @method void setAccount(string $Account) 设置主机账号名，模糊查询，不能单独出现，必须于DeviceId一起提交
- * @method integer getDeviceId() 获取主机ID，未使用IdSet时必须携带
- * @method void setDeviceId(integer $DeviceId) 设置主机ID，未使用IdSet时必须携带
- * @method integer getOffset() 获取分页偏移位置，默认值为0
- * @method void setOffset(integer $Offset) 设置分页偏移位置，默认值为0
- * @method integer getLimit() 获取每页条目数量，默认20
- * @method void setLimit(integer $Limit) 设置每页条目数量，默认20
+ * @method array getIdSet() 获取<p>主机账号ID集合，非必需，如果使用IdSet则忽略其他过滤参数</p>
+ * @method void setIdSet(array $IdSet) 设置<p>主机账号ID集合，非必需，如果使用IdSet则忽略其他过滤参数</p>
+ * @method string getAccount() 获取<p>主机账号名</p><p>模糊查询，不能单独出现，必须与入参 DeviceId 一起提交</p>
+ * @method void setAccount(string $Account) 设置<p>主机账号名</p><p>模糊查询，不能单独出现，必须与入参 DeviceId 一起提交</p>
+ * @method integer getDeviceId() 获取<p>主机ID，未使用IdSet时必须携带</p>
+ * @method void setDeviceId(integer $DeviceId) 设置<p>主机ID，未使用IdSet时必须携带</p>
+ * @method integer getOffset() 获取<p>分页偏移位置，默认值为0</p>
+ * @method void setOffset(integer $Offset) 设置<p>分页偏移位置，默认值为0</p>
+ * @method integer getLimit() 获取<p>每页条目数量，默认20</p>
+ * @method void setLimit(integer $Limit) 设置<p>每页条目数量，默认20</p>
  */
 class DescribeDeviceAccountsRequest extends AbstractModel
 {
     /**
-     * @var array 主机账号ID集合，非必需，如果使用IdSet则忽略其他过滤参数
+     * @var array <p>主机账号ID集合，非必需，如果使用IdSet则忽略其他过滤参数</p>
      */
     public $IdSet;
 
     /**
-     * @var string 主机账号名，模糊查询，不能单独出现，必须于DeviceId一起提交
+     * @var string <p>主机账号名</p><p>模糊查询，不能单独出现，必须与入参 DeviceId 一起提交</p>
      */
     public $Account;
 
     /**
-     * @var integer 主机ID，未使用IdSet时必须携带
+     * @var integer <p>主机ID，未使用IdSet时必须携带</p>
      */
     public $DeviceId;
 
     /**
-     * @var integer 分页偏移位置，默认值为0
+     * @var integer <p>分页偏移位置，默认值为0</p>
      */
     public $Offset;
 
     /**
-     * @var integer 每页条目数量，默认20
+     * @var integer <p>每页条目数量，默认20</p>
      */
     public $Limit;
 
     /**
-     * @param array $IdSet 主机账号ID集合，非必需，如果使用IdSet则忽略其他过滤参数
-     * @param string $Account 主机账号名，模糊查询，不能单独出现，必须于DeviceId一起提交
-     * @param integer $DeviceId 主机ID，未使用IdSet时必须携带
-     * @param integer $Offset 分页偏移位置，默认值为0
-     * @param integer $Limit 每页条目数量，默认20
+     * @param array $IdSet <p>主机账号ID集合，非必需，如果使用IdSet则忽略其他过滤参数</p>
+     * @param string $Account <p>主机账号名</p><p>模糊查询，不能单独出现，必须与入参 DeviceId 一起提交</p>
+     * @param integer $DeviceId <p>主机ID，未使用IdSet时必须携带</p>
+     * @param integer $Offset <p>分页偏移位置，默认值为0</p>
+     * @param integer $Limit <p>每页条目数量，默认20</p>
      */
     function __construct()
     {

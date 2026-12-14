@@ -170,6 +170,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setInstanceType(string $InstanceType) 设置<p>实例规格</p>
  * @method boolean getAgentInstalled() 获取<p>是否已安装EMR Agent</p>
  * @method void setAgentInstalled(boolean $AgentInstalled) 设置<p>是否已安装EMR Agent</p>
+ * @method string getAutoScaleGroupName() 获取<p>弹性伸缩组名称</p>
+ * @method void setAutoScaleGroupName(string $AutoScaleGroupName) 设置<p>弹性伸缩组名称</p>
  */
 class NodeHardwareInfo extends AbstractModel
 {
@@ -533,6 +535,11 @@ class NodeHardwareInfo extends AbstractModel
     public $AgentInstalled;
 
     /**
+     * @var string <p>弹性伸缩组名称</p>
+     */
+    public $AutoScaleGroupName;
+
+    /**
      * @param integer $AppId <p>用户APPID</p>
      * @param string $SerialNo <p>序列号</p>
      * @param string $OrderNo <p>机器实例ID</p>
@@ -608,6 +615,7 @@ class NodeHardwareInfo extends AbstractModel
      * @param string $CUDNNVersion <p>CUDNN版本</p>
      * @param string $InstanceType <p>实例规格</p>
      * @param boolean $AgentInstalled <p>是否已安装EMR Agent</p>
+     * @param string $AutoScaleGroupName <p>弹性伸缩组名称</p>
      */
     function __construct()
     {
@@ -921,6 +929,10 @@ class NodeHardwareInfo extends AbstractModel
 
         if (array_key_exists("AgentInstalled",$param) and $param["AgentInstalled"] !== null) {
             $this->AgentInstalled = $param["AgentInstalled"];
+        }
+
+        if (array_key_exists("AutoScaleGroupName",$param) and $param["AutoScaleGroupName"] !== null) {
+            $this->AutoScaleGroupName = $param["AutoScaleGroupName"];
         }
     }
 }

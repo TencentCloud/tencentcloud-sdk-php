@@ -24,6 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setUsername(string $Username) 设置<p>用户名</p>
  * @method string getToken() 获取<p>用户凭证</p>
  * @method void setToken(string $Token) 设置<p>用户凭证</p>
+ * @method string getUserName() 获取<p>用户名</p>
+ * @method void setUserName(string $UserName) 设置<p>用户名</p>
  */
 class AirflowGitCredentialInput extends AbstractModel
 {
@@ -38,8 +40,14 @@ class AirflowGitCredentialInput extends AbstractModel
     public $Token;
 
     /**
+     * @var string <p>用户名</p>
+     */
+    public $UserName;
+
+    /**
      * @param string $Username <p>用户名</p>
      * @param string $Token <p>用户凭证</p>
+     * @param string $UserName <p>用户名</p>
      */
     function __construct()
     {
@@ -60,6 +68,10 @@ class AirflowGitCredentialInput extends AbstractModel
 
         if (array_key_exists("Token",$param) and $param["Token"] !== null) {
             $this->Token = $param["Token"];
+        }
+
+        if (array_key_exists("UserName",$param) and $param["UserName"] !== null) {
+            $this->UserName = $param["UserName"];
         }
     }
 }

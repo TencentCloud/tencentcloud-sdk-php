@@ -36,6 +36,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAccountId(string $AccountId) 设置<p>绑定的 OneID 企业账号 ID。非空时必须是当前主账号已在企业授权表（t_managed_agent_enterprise_authorization）中授权的租户，否则返回 UnauthorizedOperation.AccountNotAuthorized。绑定后不可修改。TrimSpace 后长度 1~64 字符</p>
  * @method boolean getMemoryEnabled() 获取<p>记忆开关</p>
  * @method void setMemoryEnabled(boolean $MemoryEnabled) 设置<p>记忆开关</p>
+ * @method CapabilityIntro getCapabilityIntro() 获取<p>能力介绍（Agent 级属性，不跟版本）。结构为有序块数组 {Blocks:[...]}；缺省 / null / Blocks 为空数组 = 未配置，读侧回退 Description。最多 8 块、图片块 ≤6、视频块 ≤1、序列化后 ≤32 KB；图片/视频地址必须是 DescribeUploadCredential（Kind=PUBLIC）返回的 PublicUrl 前缀下的 http(s) 地址，否则返回 InvalidParameter.CapabilityIntro</p>
+ * @method void setCapabilityIntro(CapabilityIntro $CapabilityIntro) 设置<p>能力介绍（Agent 级属性，不跟版本）。结构为有序块数组 {Blocks:[...]}；缺省 / null / Blocks 为空数组 = 未配置，读侧回退 Description。最多 8 块、图片块 ≤6、视频块 ≤1、序列化后 ≤32 KB；图片/视频地址必须是 DescribeUploadCredential（Kind=PUBLIC）返回的 PublicUrl 前缀下的 http(s) 地址，否则返回 InvalidParameter.CapabilityIntro</p>
  */
 class CreateAgentRequest extends AbstractModel
 {
@@ -80,6 +82,11 @@ class CreateAgentRequest extends AbstractModel
     public $MemoryEnabled;
 
     /**
+     * @var CapabilityIntro <p>能力介绍（Agent 级属性，不跟版本）。结构为有序块数组 {Blocks:[...]}；缺省 / null / Blocks 为空数组 = 未配置，读侧回退 Description。最多 8 块、图片块 ≤6、视频块 ≤1、序列化后 ≤32 KB；图片/视频地址必须是 DescribeUploadCredential（Kind=PUBLIC）返回的 PublicUrl 前缀下的 http(s) 地址，否则返回 InvalidParameter.CapabilityIntro</p>
+     */
+    public $CapabilityIntro;
+
+    /**
      * @param string $AgentName <p>Agent 名称</p>
      * @param string $Description <p>Agent 描述</p>
      * @param string $AvatarUrl <p>头像 URL</p>
@@ -88,6 +95,7 @@ class CreateAgentRequest extends AbstractModel
      * @param array $ConnectorSet <p>该 Agent 最终绑定的连接器集合（全量覆盖语义）：缺省 = 不绑定连接器；非空 = 物化为 manifest v2 mcp_servers 网关条目。ConnectorSet 非空时 Manifest 不可为空，否则返回 InvalidParameter</p>
      * @param string $AccountId <p>绑定的 OneID 企业账号 ID。非空时必须是当前主账号已在企业授权表（t_managed_agent_enterprise_authorization）中授权的租户，否则返回 UnauthorizedOperation.AccountNotAuthorized。绑定后不可修改。TrimSpace 后长度 1~64 字符</p>
      * @param boolean $MemoryEnabled <p>记忆开关</p>
+     * @param CapabilityIntro $CapabilityIntro <p>能力介绍（Agent 级属性，不跟版本）。结构为有序块数组 {Blocks:[...]}；缺省 / null / Blocks 为空数组 = 未配置，读侧回退 Description。最多 8 块、图片块 ≤6、视频块 ≤1、序列化后 ≤32 KB；图片/视频地址必须是 DescribeUploadCredential（Kind=PUBLIC）返回的 PublicUrl 前缀下的 http(s) 地址，否则返回 InvalidParameter.CapabilityIntro</p>
      */
     function __construct()
     {
@@ -137,6 +145,11 @@ class CreateAgentRequest extends AbstractModel
 
         if (array_key_exists("MemoryEnabled",$param) and $param["MemoryEnabled"] !== null) {
             $this->MemoryEnabled = $param["MemoryEnabled"];
+        }
+
+        if (array_key_exists("CapabilityIntro",$param) and $param["CapabilityIntro"] !== null) {
+            $this->CapabilityIntro = new CapabilityIntro();
+            $this->CapabilityIntro->deserialize($param["CapabilityIntro"]);
         }
     }
 }

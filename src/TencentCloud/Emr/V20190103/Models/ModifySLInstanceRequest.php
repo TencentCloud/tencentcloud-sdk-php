@@ -30,6 +30,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setClientToken(string $ClientToken) 设置<p>唯一随机标识，时效性为5分钟，需要调用者指定 防止客户端重复创建资源，例如 a9a90aa6-<strong><strong>-</strong></strong>-****-fae360632808</p>
  * @method integer getDiskSize() 获取<p>存储空间大小，需要是100的倍数，且不允许比当前存储空间小（只允许扩容）</p><p>单位：GB</p>
  * @method void setDiskSize(integer $DiskSize) 设置<p>存储空间大小，需要是100的倍数，且不允许比当前存储空间小（只允许扩容）</p><p>单位：GB</p>
+ * @method string getNodeType() 获取<p>实例节点规格，可填写4C16G、8C32G、16C64G、32C128G，不区分大小写。</p>
+ * @method void setNodeType(string $NodeType) 设置<p>实例节点规格，可填写4C16G、8C32G、16C64G、32C128G，不区分大小写。</p>
  */
 class ModifySLInstanceRequest extends AbstractModel
 {
@@ -59,11 +61,17 @@ class ModifySLInstanceRequest extends AbstractModel
     public $DiskSize;
 
     /**
+     * @var string <p>实例节点规格，可填写4C16G、8C32G、16C64G、32C128G，不区分大小写。</p>
+     */
+    public $NodeType;
+
+    /**
      * @param string $InstanceId <p>实例唯一标识符（字符串表示）。</p>
      * @param string $Zone <p>需要变更的区域名称。</p>
      * @param integer $NodeNum <p>该区域变配后的目标节点数量，所有区域节点总数应大于等于3，小于等于50。</p>
      * @param string $ClientToken <p>唯一随机标识，时效性为5分钟，需要调用者指定 防止客户端重复创建资源，例如 a9a90aa6-<strong><strong>-</strong></strong>-****-fae360632808</p>
      * @param integer $DiskSize <p>存储空间大小，需要是100的倍数，且不允许比当前存储空间小（只允许扩容）</p><p>单位：GB</p>
+     * @param string $NodeType <p>实例节点规格，可填写4C16G、8C32G、16C64G、32C128G，不区分大小写。</p>
      */
     function __construct()
     {
@@ -96,6 +104,10 @@ class ModifySLInstanceRequest extends AbstractModel
 
         if (array_key_exists("DiskSize",$param) and $param["DiskSize"] !== null) {
             $this->DiskSize = $param["DiskSize"];
+        }
+
+        if (array_key_exists("NodeType",$param) and $param["NodeType"] !== null) {
+            $this->NodeType = $param["NodeType"];
         }
     }
 }

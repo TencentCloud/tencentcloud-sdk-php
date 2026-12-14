@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Emr集群列表实例自定义查询过滤
  *
- * @method string getName() 获取字段名称
- * @method void setName(string $Name) 设置字段名称
- * @method array getValues() 获取过滤字段值
- * @method void setValues(array $Values) 设置过滤字段值
+ * @method string getName() 获取<p>字段名称</p>
+ * @method void setName(string $Name) 设置<p>字段名称</p>
+ * @method array getValues() 获取<p>过滤字段值</p>
+ * @method void setValues(array $Values) 设置<p>过滤字段值</p>
  */
 class Filters extends AbstractModel
 {
     /**
-     * @var string 字段名称
+     * @var string <p>字段名称</p>
      */
     public $Name;
 
     /**
-     * @var array 过滤字段值
+     * @var array <p>过滤字段值</p>
      */
     public $Values;
 
     /**
-     * @param string $Name 字段名称
-     * @param array $Values 过滤字段值
+     * @param string $Name <p>字段名称</p>
+     * @param array $Values <p>过滤字段值</p>
      */
     function __construct()
     {

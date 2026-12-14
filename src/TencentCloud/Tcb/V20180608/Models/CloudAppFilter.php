@@ -22,6 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method array getServiceNameList() 获取<p>云应用过滤列表</p>
  * @method void setServiceNameList(array $ServiceNameList) 设置<p>云应用过滤列表</p>
+ * @method array getDeployTypes() 获取<p>同时过滤多种类型资源</p>
+ * @method void setDeployTypes(array $DeployTypes) 设置<p>同时过滤多种类型资源</p>
  */
 class CloudAppFilter extends AbstractModel
 {
@@ -31,7 +33,13 @@ class CloudAppFilter extends AbstractModel
     public $ServiceNameList;
 
     /**
+     * @var array <p>同时过滤多种类型资源</p>
+     */
+    public $DeployTypes;
+
+    /**
      * @param array $ServiceNameList <p>云应用过滤列表</p>
+     * @param array $DeployTypes <p>同时过滤多种类型资源</p>
      */
     function __construct()
     {
@@ -48,6 +56,10 @@ class CloudAppFilter extends AbstractModel
         }
         if (array_key_exists("ServiceNameList",$param) and $param["ServiceNameList"] !== null) {
             $this->ServiceNameList = $param["ServiceNameList"];
+        }
+
+        if (array_key_exists("DeployTypes",$param) and $param["DeployTypes"] !== null) {
+            $this->DeployTypes = $param["DeployTypes"];
         }
     }
 }

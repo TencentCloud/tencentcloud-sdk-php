@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeDataRepositoryTasks返回参数结构体
  *
- * @method array getDataRepositoryTaskList() 获取数据流通任务列表
- * @method void setDataRepositoryTaskList(array $DataRepositoryTaskList) 设置数据流通任务列表
- * @method integer getTotalCount() 获取任务总数
- * @method void setTotalCount(integer $TotalCount) 设置任务总数
+ * @method array getDataRepositoryTaskList() 获取<p>数据流动任务列表</p>
+ * @method void setDataRepositoryTaskList(array $DataRepositoryTaskList) 设置<p>数据流动任务列表</p>
+ * @method integer getTotalCount() 获取<p>任务总数</p>
+ * @method void setTotalCount(integer $TotalCount) 设置<p>任务总数</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeDataRepositoryTasksResponse extends AbstractModel
 {
     /**
-     * @var array 数据流通任务列表
+     * @var array <p>数据流动任务列表</p>
      */
     public $DataRepositoryTaskList;
 
     /**
-     * @var integer 任务总数
+     * @var integer <p>任务总数</p>
      */
     public $TotalCount;
 
@@ -45,8 +45,8 @@ class DescribeDataRepositoryTasksResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param array $DataRepositoryTaskList 数据流通任务列表
-     * @param integer $TotalCount 任务总数
+     * @param array $DataRepositoryTaskList <p>数据流动任务列表</p>
+     * @param integer $TotalCount <p>任务总数</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeBatchCustomRuleList返回参数结构体
  *
- * @method BatchCustomRuleListData getData() 获取操作成功
- * @method void setData(BatchCustomRuleListData $Data) 设置操作成功
+ * @method BatchCustomRuleListData getData() 获取批量自定义规则列表数据
+ * @method void setData(BatchCustomRuleListData $Data) 设置批量自定义规则列表数据
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeBatchCustomRuleListResponse extends AbstractModel
 {
     /**
-     * @var BatchCustomRuleListData 操作成功
+     * @var BatchCustomRuleListData 批量自定义规则列表数据
      */
     public $Data;
 
@@ -38,7 +38,7 @@ class DescribeBatchCustomRuleListResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param BatchCustomRuleListData $Data 操作成功
+     * @param BatchCustomRuleListData $Data 批量自定义规则列表数据
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

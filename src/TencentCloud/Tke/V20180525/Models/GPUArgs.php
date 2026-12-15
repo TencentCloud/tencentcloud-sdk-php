@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GPU相关的参数，包括驱动版本，CUDA版本，cuDNN版本以及是否开启MIG
  *
- * @method DriverVersion getCUDA() 获取CUDA版本信息
- * @method void setCUDA(DriverVersion $CUDA) 设置CUDA版本信息
- * @method CUDNN getCUDNN() 获取cuDNN版本信息
- * @method void setCUDNN(CUDNN $CUDNN) 设置cuDNN版本信息
- * @method CustomDriver getCustomDriver() 获取自定义GPU驱动信息
- * @method void setCustomDriver(CustomDriver $CustomDriver) 设置自定义GPU驱动信息
- * @method DriverVersion getDriver() 获取GPU驱动版本信息
- * @method void setDriver(DriverVersion $Driver) 设置GPU驱动版本信息
- * @method boolean getMIGEnable() 获取是否启用MIG特性
- * @method void setMIGEnable(boolean $MIGEnable) 设置是否启用MIG特性
+ * @method DriverVersion getCUDA() 获取<p>CUDA版本信息</p>
+ * @method void setCUDA(DriverVersion $CUDA) 设置<p>CUDA版本信息</p>
+ * @method CUDNN getCUDNN() 获取<p>cuDNN版本信息</p>
+ * @method void setCUDNN(CUDNN $CUDNN) 设置<p>cuDNN版本信息</p>
+ * @method CustomDriver getCustomDriver() 获取<p>自定义GPU驱动信息</p>
+ * @method void setCustomDriver(CustomDriver $CustomDriver) 设置<p>自定义GPU驱动信息</p>
+ * @method DriverVersion getDriver() 获取<p>GPU驱动版本信息</p>
+ * @method void setDriver(DriverVersion $Driver) 设置<p>GPU驱动版本信息</p>
+ * @method boolean getMIGEnable() 获取<p>是否启用MIG特性</p>
+ * @method void setMIGEnable(boolean $MIGEnable) 设置<p>是否启用MIG特性</p>
  */
 class GPUArgs extends AbstractModel
 {
     /**
-     * @var DriverVersion CUDA版本信息
+     * @var DriverVersion <p>CUDA版本信息</p>
      */
     public $CUDA;
 
     /**
-     * @var CUDNN cuDNN版本信息
+     * @var CUDNN <p>cuDNN版本信息</p>
      */
     public $CUDNN;
 
     /**
-     * @var CustomDriver 自定义GPU驱动信息
+     * @var CustomDriver <p>自定义GPU驱动信息</p>
      */
     public $CustomDriver;
 
     /**
-     * @var DriverVersion GPU驱动版本信息
+     * @var DriverVersion <p>GPU驱动版本信息</p>
      */
     public $Driver;
 
     /**
-     * @var boolean 是否启用MIG特性
+     * @var boolean <p>是否启用MIG特性</p>
      */
     public $MIGEnable;
 
     /**
-     * @param DriverVersion $CUDA CUDA版本信息
-     * @param CUDNN $CUDNN cuDNN版本信息
-     * @param CustomDriver $CustomDriver 自定义GPU驱动信息
-     * @param DriverVersion $Driver GPU驱动版本信息
-     * @param boolean $MIGEnable 是否启用MIG特性
+     * @param DriverVersion $CUDA <p>CUDA版本信息</p>
+     * @param CUDNN $CUDNN <p>cuDNN版本信息</p>
+     * @param CustomDriver $CustomDriver <p>自定义GPU驱动信息</p>
+     * @param DriverVersion $Driver <p>GPU驱动版本信息</p>
+     * @param boolean $MIGEnable <p>是否启用MIG特性</p>
      */
     function __construct()
     {

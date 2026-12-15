@@ -20,42 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 攻击日志详情
  *
- * @method string getContent() 获取攻击日志的详情内容
- * @method void setContent(string $Content) 设置攻击日志的详情内容
- * @method string getFileName() 获取CLS返回内容
- * @method void setFileName(string $FileName) 设置CLS返回内容
- * @method string getSource() 获取CLS返回内容
- * @method void setSource(string $Source) 设置CLS返回内容
- * @method string getTimeStamp() 获取CLS返回内容
- * @method void setTimeStamp(string $TimeStamp) 设置CLS返回内容
+ * @method string getContent() 获取<p>攻击日志的详情内容</p>
+ * @method void setContent(string $Content) 设置<p>攻击日志的详情内容</p>
+ * @method string getFileName() 获取<p>日志文件名称</p>
+ * @method void setFileName(string $FileName) 设置<p>日志文件名称</p>
+ * @method string getSource() 获取<p>日志来源</p>
+ * @method void setSource(string $Source) 设置<p>日志来源</p>
+ * @method string getTimeStamp() 获取<p>日志时间</p>
+ * @method void setTimeStamp(string $TimeStamp) 设置<p>日志时间</p>
  */
 class AttackLogInfo extends AbstractModel
 {
     /**
-     * @var string 攻击日志的详情内容
+     * @var string <p>攻击日志的详情内容</p>
      */
     public $Content;
 
     /**
-     * @var string CLS返回内容
+     * @var string <p>日志文件名称</p>
      */
     public $FileName;
 
     /**
-     * @var string CLS返回内容
+     * @var string <p>日志来源</p>
      */
     public $Source;
 
     /**
-     * @var string CLS返回内容
+     * @var string <p>日志时间</p>
      */
     public $TimeStamp;
 
     /**
-     * @param string $Content 攻击日志的详情内容
-     * @param string $FileName CLS返回内容
-     * @param string $Source CLS返回内容
-     * @param string $TimeStamp CLS返回内容
+     * @param string $Content <p>攻击日志的详情内容</p>
+     * @param string $FileName <p>日志文件名称</p>
+     * @param string $Source <p>日志来源</p>
+     * @param string $TimeStamp <p>日志时间</p>
      */
     function __construct()
     {

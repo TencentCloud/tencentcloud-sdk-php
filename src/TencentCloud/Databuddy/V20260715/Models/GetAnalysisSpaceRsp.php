@@ -66,6 +66,14 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setAvatar(string $Avatar) 设置<p>用户头像</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method AnalysisAgentHealth getHealth() 获取健康度汇总（2026-11）；HealthStatus=UNCHECKED 表示从未成功检查过或结果已过期。
+ * @method void setHealth(AnalysisAgentHealth $Health) 设置健康度汇总（2026-11）；HealthStatus=UNCHECKED 表示从未成功检查过或结果已过期。
+ * @method string getPrepareStatus() 获取<p>数据资产准备状态：READY（就绪）/ PREPARING（准备中，不能对话、不能再次编辑资源）/ FAILED（准备失败，资源已回滚到提交前）</p>
+ * @method void setPrepareStatus(string $PrepareStatus) 设置<p>数据资产准备状态：READY（就绪）/ PREPARING（准备中，不能对话、不能再次编辑资源）/ FAILED（准备失败，资源已回滚到提交前）</p>
+ * @method string getPrepareError() 获取<p>最近一次准备失败的原因，仅 FAILED 时有值</p>
+ * @method void setPrepareError(string $PrepareError) 设置<p>最近一次准备失败的原因，仅 FAILED 时有值</p>
+ * @method string getReportStyle() 获取<p>分析报告偏好：TRACEABLE=分析溯源，PRESENTATION=汇报与分享。</p>
+ * @method void setReportStyle(string $ReportStyle) 设置<p>分析报告偏好：TRACEABLE=分析溯源，PRESENTATION=汇报与分享。</p>
  */
 class GetAnalysisSpaceRsp extends AbstractModel
 {
@@ -165,6 +173,26 @@ class GetAnalysisSpaceRsp extends AbstractModel
     public $Avatar;
 
     /**
+     * @var AnalysisAgentHealth 健康度汇总（2026-11）；HealthStatus=UNCHECKED 表示从未成功检查过或结果已过期。
+     */
+    public $Health;
+
+    /**
+     * @var string <p>数据资产准备状态：READY（就绪）/ PREPARING（准备中，不能对话、不能再次编辑资源）/ FAILED（准备失败，资源已回滚到提交前）</p>
+     */
+    public $PrepareStatus;
+
+    /**
+     * @var string <p>最近一次准备失败的原因，仅 FAILED 时有值</p>
+     */
+    public $PrepareError;
+
+    /**
+     * @var string <p>分析报告偏好：TRACEABLE=分析溯源，PRESENTATION=汇报与分享。</p>
+     */
+    public $ReportStyle;
+
+    /**
      * @param string $AnalysisSpaceId <p>分析空间唯一标识。由 CreateAnalysisSpace 创建成功后返回；也可从 ListAnalysisSpaces 列表项或 GetAnalysisSpace 返回值获取。</p>
      * @param string $Name <p>分析空间名称</p>
      * @param string $Description <p>分析空间描述（可能为空串）</p>
@@ -188,6 +216,10 @@ class GetAnalysisSpaceRsp extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $Avatar <p>用户头像</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param AnalysisAgentHealth $Health 健康度汇总（2026-11）；HealthStatus=UNCHECKED 表示从未成功检查过或结果已过期。
+     * @param string $PrepareStatus <p>数据资产准备状态：READY（就绪）/ PREPARING（准备中，不能对话、不能再次编辑资源）/ FAILED（准备失败，资源已回滚到提交前）</p>
+     * @param string $PrepareError <p>最近一次准备失败的原因，仅 FAILED 时有值</p>
+     * @param string $ReportStyle <p>分析报告偏好：TRACEABLE=分析溯源，PRESENTATION=汇报与分享。</p>
      */
     function __construct()
     {
@@ -273,6 +305,23 @@ class GetAnalysisSpaceRsp extends AbstractModel
 
         if (array_key_exists("Avatar",$param) and $param["Avatar"] !== null) {
             $this->Avatar = $param["Avatar"];
+        }
+
+        if (array_key_exists("Health",$param) and $param["Health"] !== null) {
+            $this->Health = new AnalysisAgentHealth();
+            $this->Health->deserialize($param["Health"]);
+        }
+
+        if (array_key_exists("PrepareStatus",$param) and $param["PrepareStatus"] !== null) {
+            $this->PrepareStatus = $param["PrepareStatus"];
+        }
+
+        if (array_key_exists("PrepareError",$param) and $param["PrepareError"] !== null) {
+            $this->PrepareError = $param["PrepareError"];
+        }
+
+        if (array_key_exists("ReportStyle",$param) and $param["ReportStyle"] !== null) {
+            $this->ReportStyle = $param["ReportStyle"];
         }
     }
 }

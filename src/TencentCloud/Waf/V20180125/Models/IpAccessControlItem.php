@@ -36,8 +36,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setValidTs(integer $ValidTs) 设置有效截止时间戳
  * @method integer getValidStatus() 获取生效状态
  * @method void setValidStatus(integer $ValidStatus) 设置生效状态
- * @method integer getRuleId() 获取55000001
- * @method void setRuleId(integer $RuleId) 设置55000001
+ * @method integer getRuleId() 获取黑白名单规则ID
+ * @method void setRuleId(integer $RuleId) 设置黑白名单规则ID
  * @method array getIpList() 获取IP列表
  * @method void setIpList(array $IpList) 设置IP列表
  * @method integer getCreateTime() 获取规则创建时间
@@ -92,7 +92,7 @@ class IpAccessControlItem extends AbstractModel
     public $ValidStatus;
 
     /**
-     * @var integer 55000001
+     * @var integer 黑白名单规则ID
      */
     public $RuleId;
 
@@ -130,7 +130,7 @@ class IpAccessControlItem extends AbstractModel
      * @param integer $TsVersion 更新时间戳
      * @param integer $ValidTs 有效截止时间戳
      * @param integer $ValidStatus 生效状态
-     * @param integer $RuleId 55000001
+     * @param integer $RuleId 黑白名单规则ID
      * @param array $IpList IP列表
      * @param integer $CreateTime 规则创建时间
      * @param string $JobType 定时任务类型

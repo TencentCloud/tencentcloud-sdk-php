@@ -40,6 +40,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDNSConfig(DNSConfig $DNSConfig) 设置<p>沙箱 DNS 配置</p>
  * @method SecurityContext getSecurityContext() 获取<p>沙箱安全上下文</p>
  * @method void setSecurityContext(SecurityContext $SecurityContext) 设置<p>沙箱安全上下文</p>
+ * @method LivenessProbeConfiguration getLivenessProbe() 获取<p>业务容器运行期间的存活探针</p><p>入参限制：仅支持 HTTP GET，必须指定 HttpGet 的路径和端口。</p><p>启动实例时，省略此项会继承工具配置，指定此项会整体替换工具的存活探针。更新工具仅影响后续新启动的实例。重启策略为 Never 时仅保存配置。</p>
+ * @method void setLivenessProbe(LivenessProbeConfiguration $LivenessProbe) 设置<p>业务容器运行期间的存活探针</p><p>入参限制：仅支持 HTTP GET，必须指定 HttpGet 的路径和端口。</p><p>启动实例时，省略此项会继承工具配置，指定此项会整体替换工具的存活探针。更新工具仅影响后续新启动的实例。重启策略为 Never 时仅保存配置。</p>
+ * @method string getRestartPolicy() 获取<p>业务容器重启策略</p><p>枚举值：</p><ul><li>Always： 存活探测连续失败达到阈值时，按重启配置自动重启业务容器。</li><li>Never： 不自动重启业务容器。当前仅保存存活探针配置，不执行业务存活探测。</li></ul><p>启动实例时，实例指定的策略优先，未指定时沿用工具策略。合并后若已指定 LivenessProbe 或 RestartConfig 且未指定策略，按 Always 处理。三项均未设置时沿用原有规则。</p>
+ * @method void setRestartPolicy(string $RestartPolicy) 设置<p>业务容器重启策略</p><p>枚举值：</p><ul><li>Always： 存活探测连续失败达到阈值时，按重启配置自动重启业务容器。</li><li>Never： 不自动重启业务容器。当前仅保存存活探针配置，不执行业务存活探测。</li></ul><p>启动实例时，实例指定的策略优先，未指定时沿用工具策略。合并后若已指定 LivenessProbe 或 RestartConfig 且未指定策略，按 Always 处理。三项均未设置时沿用原有规则。</p>
+ * @method RestartConfiguration getRestartConfig() 获取<p>业务容器自动重启的次数限制和退避配置</p><p>启动实例时，未指定的字段沿用工具配置。自动重启需要有效的存活探针。重启策略为 Never 时仅保存配置。</p>
+ * @method void setRestartConfig(RestartConfiguration $RestartConfig) 设置<p>业务容器自动重启的次数限制和退避配置</p><p>启动实例时，未指定的字段沿用工具配置。自动重启需要有效的存活探针。重启策略为 Never 时仅保存配置。</p>
  */
 class CustomConfiguration extends AbstractModel
 {
@@ -94,6 +100,21 @@ class CustomConfiguration extends AbstractModel
     public $SecurityContext;
 
     /**
+     * @var LivenessProbeConfiguration <p>业务容器运行期间的存活探针</p><p>入参限制：仅支持 HTTP GET，必须指定 HttpGet 的路径和端口。</p><p>启动实例时，省略此项会继承工具配置，指定此项会整体替换工具的存活探针。更新工具仅影响后续新启动的实例。重启策略为 Never 时仅保存配置。</p>
+     */
+    public $LivenessProbe;
+
+    /**
+     * @var string <p>业务容器重启策略</p><p>枚举值：</p><ul><li>Always： 存活探测连续失败达到阈值时，按重启配置自动重启业务容器。</li><li>Never： 不自动重启业务容器。当前仅保存存活探针配置，不执行业务存活探测。</li></ul><p>启动实例时，实例指定的策略优先，未指定时沿用工具策略。合并后若已指定 LivenessProbe 或 RestartConfig 且未指定策略，按 Always 处理。三项均未设置时沿用原有规则。</p>
+     */
+    public $RestartPolicy;
+
+    /**
+     * @var RestartConfiguration <p>业务容器自动重启的次数限制和退避配置</p><p>启动实例时，未指定的字段沿用工具配置。自动重启需要有效的存活探针。重启策略为 Never 时仅保存配置。</p>
+     */
+    public $RestartConfig;
+
+    /**
      * @param string $Image <p>镜像地址</p>
      * @param string $ImageRegistryType <p>镜像仓库类型：<code>enterprise</code>、<code>personal</code>、<code>custom</code></p><p>枚举值：</p><ul><li>enterprise： tcr 企业容器镜像服务</li><li>personal： ccr 个人容器镜像服务</li></ul>
      * @param array $Command <p>启动命令</p>
@@ -104,6 +125,9 @@ class CustomConfiguration extends AbstractModel
      * @param ProbeConfiguration $Probe <p>探针配置</p>
      * @param DNSConfig $DNSConfig <p>沙箱 DNS 配置</p>
      * @param SecurityContext $SecurityContext <p>沙箱安全上下文</p>
+     * @param LivenessProbeConfiguration $LivenessProbe <p>业务容器运行期间的存活探针</p><p>入参限制：仅支持 HTTP GET，必须指定 HttpGet 的路径和端口。</p><p>启动实例时，省略此项会继承工具配置，指定此项会整体替换工具的存活探针。更新工具仅影响后续新启动的实例。重启策略为 Never 时仅保存配置。</p>
+     * @param string $RestartPolicy <p>业务容器重启策略</p><p>枚举值：</p><ul><li>Always： 存活探测连续失败达到阈值时，按重启配置自动重启业务容器。</li><li>Never： 不自动重启业务容器。当前仅保存存活探针配置，不执行业务存活探测。</li></ul><p>启动实例时，实例指定的策略优先，未指定时沿用工具策略。合并后若已指定 LivenessProbe 或 RestartConfig 且未指定策略，按 Always 处理。三项均未设置时沿用原有规则。</p>
+     * @param RestartConfiguration $RestartConfig <p>业务容器自动重启的次数限制和退避配置</p><p>启动实例时，未指定的字段沿用工具配置。自动重启需要有效的存活探针。重启策略为 Never 时仅保存配置。</p>
      */
     function __construct()
     {
@@ -170,6 +194,20 @@ class CustomConfiguration extends AbstractModel
         if (array_key_exists("SecurityContext",$param) and $param["SecurityContext"] !== null) {
             $this->SecurityContext = new SecurityContext();
             $this->SecurityContext->deserialize($param["SecurityContext"]);
+        }
+
+        if (array_key_exists("LivenessProbe",$param) and $param["LivenessProbe"] !== null) {
+            $this->LivenessProbe = new LivenessProbeConfiguration();
+            $this->LivenessProbe->deserialize($param["LivenessProbe"]);
+        }
+
+        if (array_key_exists("RestartPolicy",$param) and $param["RestartPolicy"] !== null) {
+            $this->RestartPolicy = $param["RestartPolicy"];
+        }
+
+        if (array_key_exists("RestartConfig",$param) and $param["RestartConfig"] !== null) {
+            $this->RestartConfig = new RestartConfiguration();
+            $this->RestartConfig->deserialize($param["RestartConfig"]);
         }
     }
 }

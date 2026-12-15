@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * BindBusinessResourceConnectorGroup请求参数结构体
  *
- * @method integer getServiceId() 获取要绑定连接器的业务资源id，创建时候响应会返回，修改调用端自己获取传递
- * @method void setServiceId(integer $ServiceId) 设置要绑定连接器的业务资源id，创建时候响应会返回，修改调用端自己获取传递
- * @method string getConnectorGroupId() 获取业务资源要绑定的连接器id
- * @method void setConnectorGroupId(string $ConnectorGroupId) 设置业务资源要绑定的连接器id
+ * @method integer getServiceId() 获取<p>要绑定连接器的业务资源id，创建时候响应会返回，修改调用端自己获取传递</p>
+ * @method void setServiceId(integer $ServiceId) 设置<p>要绑定连接器的业务资源id，创建时候响应会返回，修改调用端自己获取传递</p>
+ * @method string getConnectorGroupId() 获取<p>业务资源要绑定的连接器 ID，可通过查询连接器分组列表接口获取，或在控制台查看</p>
+ * @method void setConnectorGroupId(string $ConnectorGroupId) 设置<p>业务资源要绑定的连接器 ID，可通过查询连接器分组列表接口获取，或在控制台查看</p>
  */
 class BindBusinessResourceConnectorGroupRequest extends AbstractModel
 {
     /**
-     * @var integer 要绑定连接器的业务资源id，创建时候响应会返回，修改调用端自己获取传递
+     * @var integer <p>要绑定连接器的业务资源id，创建时候响应会返回，修改调用端自己获取传递</p>
      */
     public $ServiceId;
 
     /**
-     * @var string 业务资源要绑定的连接器id
+     * @var string <p>业务资源要绑定的连接器 ID，可通过查询连接器分组列表接口获取，或在控制台查看</p>
      */
     public $ConnectorGroupId;
 
     /**
-     * @param integer $ServiceId 要绑定连接器的业务资源id，创建时候响应会返回，修改调用端自己获取传递
-     * @param string $ConnectorGroupId 业务资源要绑定的连接器id
+     * @param integer $ServiceId <p>要绑定连接器的业务资源id，创建时候响应会返回，修改调用端自己获取传递</p>
+     * @param string $ConnectorGroupId <p>业务资源要绑定的连接器 ID，可通过查询连接器分组列表接口获取，或在控制台查看</p>
      */
     function __construct()
     {

@@ -32,6 +32,10 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setMongodbObjects(array $MongodbObjects) 设置<p>MongoDB 产品表级（集合级）空间对象列表。当产品为 mongodb 时返回。</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method array getSqlServerObjects() 获取<p>SQL Server 产品表级空间对象列表。当产品为 sqlserver 时返回。字段结构与 MysqlSpaceObjectItem 同构（TableName 为库内限定名 schema.table）。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setSqlServerObjects(array $SqlServerObjects) 设置<p>SQL Server 产品表级空间对象列表。当产品为 sqlserver 时返回。字段结构与 MysqlSpaceObjectItem 同构（TableName 为库内限定名 schema.table）。</p>
+注意：此字段可能返回 null，表示取不到有效值。
  * @method integer getTimestamp() 获取<p>数据采集时间戳（秒）。</p>
  * @method void setTimestamp(integer $Timestamp) 设置<p>数据采集时间戳（秒）。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -58,6 +62,12 @@ class DescribeTopSpaceTablesV2Response extends AbstractModel
     public $MongodbObjects;
 
     /**
+     * @var array <p>SQL Server 产品表级空间对象列表。当产品为 sqlserver 时返回。字段结构与 MysqlSpaceObjectItem 同构（TableName 为库内限定名 schema.table）。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $SqlServerObjects;
+
+    /**
      * @var integer <p>数据采集时间戳（秒）。</p>
      */
     public $Timestamp;
@@ -73,6 +83,8 @@ class DescribeTopSpaceTablesV2Response extends AbstractModel
      * @param array $PostgresObjects <p>PostgreSQL 产品表级空间对象列表。当产品为 postgres 时返回。字段语义与 MySQL 不同：使用 RelationSize / TableSize / IndexSize / TotalRelationSize / TableBloat 等 PG 特有指标。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param array $MongodbObjects <p>MongoDB 产品表级（集合级）空间对象列表。当产品为 mongodb 时返回。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $SqlServerObjects <p>SQL Server 产品表级空间对象列表。当产品为 sqlserver 时返回。字段结构与 MysqlSpaceObjectItem 同构（TableName 为库内限定名 schema.table）。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param integer $Timestamp <p>数据采集时间戳（秒）。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -114,6 +126,15 @@ class DescribeTopSpaceTablesV2Response extends AbstractModel
                 $obj = new MongoDBTableSpaceItem();
                 $obj->deserialize($value);
                 array_push($this->MongodbObjects, $obj);
+            }
+        }
+
+        if (array_key_exists("SqlServerObjects",$param) and $param["SqlServerObjects"] !== null) {
+            $this->SqlServerObjects = [];
+            foreach ($param["SqlServerObjects"] as $key => $value){
+                $obj = new SqlServerSpaceObjectItem();
+                $obj->deserialize($value);
+                array_push($this->SqlServerObjects, $obj);
             }
         }
 

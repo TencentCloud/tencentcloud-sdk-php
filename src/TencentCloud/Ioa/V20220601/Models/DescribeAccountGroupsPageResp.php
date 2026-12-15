@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 账户分组详情响应数据
  *
- * @method array getItems() 获取账户分响应对象集合
- * @method void setItems(array $Items) 设置账户分响应对象集合
+ * @method array getItems() 获取<p>账户分组响应对象集合</p>
+ * @method void setItems(array $Items) 设置<p>账户分组响应对象集合</p>
  * @method Paging getPage() 获取分页公共对象
  * @method void setPage(Paging $Page) 设置分页公共对象
  */
 class DescribeAccountGroupsPageResp extends AbstractModel
 {
     /**
-     * @var array 账户分响应对象集合
+     * @var array <p>账户分组响应对象集合</p>
      */
     public $Items;
 
@@ -38,7 +38,7 @@ class DescribeAccountGroupsPageResp extends AbstractModel
     public $Page;
 
     /**
-     * @param array $Items 账户分响应对象集合
+     * @param array $Items <p>账户分组响应对象集合</p>
      * @param Paging $Page 分页公共对象
      */
     function __construct()

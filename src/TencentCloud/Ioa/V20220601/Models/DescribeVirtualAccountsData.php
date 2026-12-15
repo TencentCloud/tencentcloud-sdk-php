@@ -40,9 +40,9 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setGroupName(string $GroupName) 设置<p>账户组名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getAccountId() 获取<p>关联服务器名称(只支持32位)</p>
+ * @method integer getAccountId() 获取<p>账户 ID（只支持 32 位）</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setAccountId(integer $AccountId) 设置<p>关联服务器名称(只支持32位)</p>
+ * @method void setAccountId(integer $AccountId) 设置<p>账户 ID（只支持 32 位）</p>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method integer getSource() 获取<p>账户源(只支持32位)</p>
 注意：此字段可能返回 null，表示取不到有效值。
@@ -114,7 +114,7 @@ class DescribeVirtualAccountsData extends AbstractModel
     public $GroupName;
 
     /**
-     * @var integer <p>关联服务器名称(只支持32位)</p>
+     * @var integer <p>账户 ID（只支持 32 位）</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $AccountId;
@@ -184,7 +184,7 @@ class DescribeVirtualAccountsData extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $GroupName <p>账户组名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $AccountId <p>关联服务器名称(只支持32位)</p>
+     * @param integer $AccountId <p>账户 ID（只支持 32 位）</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param integer $Source <p>账户源(只支持32位)</p>
 注意：此字段可能返回 null，表示取不到有效值。

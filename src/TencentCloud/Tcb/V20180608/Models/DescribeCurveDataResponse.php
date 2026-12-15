@@ -36,6 +36,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setNewValues(array $NewValues) 设置<p>有效的监控数据, 每个有效监控数据的上报时间可以从时间数组中的对应位置上获取到</p>
  * @method string getStatistics() 获取<p>聚合方式， &quot;last&quot;  表示取时间段内最后一个值，“max”表示取时间段内最大值，“avg”表示取时间段内的平均值</p>
  * @method void setStatistics(string $Statistics) 设置<p>聚合方式， &quot;last&quot;  表示取时间段内最后一个值，“max”表示取时间段内最大值，“avg”表示取时间段内的平均值</p>
+ * @method array getCurveDataList() 获取<p>批量返回的资源的监控曲线列表</p>
+ * @method void setCurveDataList(array $CurveDataList) 设置<p>批量返回的资源的监控曲线列表</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
@@ -82,6 +84,11 @@ class DescribeCurveDataResponse extends AbstractModel
     public $Statistics;
 
     /**
+     * @var array <p>批量返回的资源的监控曲线列表</p>
+     */
+    public $CurveDataList;
+
+    /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     public $RequestId;
@@ -95,6 +102,7 @@ class DescribeCurveDataResponse extends AbstractModel
      * @param array $Time <p>各数据点的时间戳数组（Unix 时间戳，秒级），与  Values  一一对应</p>
      * @param array $NewValues <p>有效的监控数据, 每个有效监控数据的上报时间可以从时间数组中的对应位置上获取到</p>
      * @param string $Statistics <p>聚合方式， &quot;last&quot;  表示取时间段内最后一个值，“max”表示取时间段内最大值，“avg”表示取时间段内的平均值</p>
+     * @param array $CurveDataList <p>批量返回的资源的监控曲线列表</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -140,6 +148,15 @@ class DescribeCurveDataResponse extends AbstractModel
 
         if (array_key_exists("Statistics",$param) and $param["Statistics"] !== null) {
             $this->Statistics = $param["Statistics"];
+        }
+
+        if (array_key_exists("CurveDataList",$param) and $param["CurveDataList"] !== null) {
+            $this->CurveDataList = [];
+            foreach ($param["CurveDataList"] as $key => $value){
+                $obj = new CurveDataItem();
+                $obj->deserialize($value);
+                array_push($this->CurveDataList, $obj);
+            }
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

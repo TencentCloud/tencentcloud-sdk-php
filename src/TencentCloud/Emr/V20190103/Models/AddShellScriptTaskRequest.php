@@ -30,6 +30,14 @@ use TencentCloud\Common\AbstractModel;
  * @method void setShellFileList(array $ShellFileList) 设置<p>脚本描述信息</p>
  * @method integer getTimeOut() 获取<p>单节点的任务超时时间</p>
  * @method void setTimeOut(integer $TimeOut) 设置<p>单节点的任务超时时间</p>
+ * @method Cycle getCycle() 获取<p>周期任务设置</p>
+ * @method void setCycle(Cycle $Cycle) 设置<p>周期任务设置</p>
+ * @method string getStartDate() 获取<p>周期开始时间</p>
+ * @method void setStartDate(string $StartDate) 设置<p>周期开始时间</p>
+ * @method string getEndDate() 获取<p>周期结束时间</p>
+ * @method void setEndDate(string $EndDate) 设置<p>周期结束时间</p>
+ * @method integer getExecuteType() 获取<p>周期任务/单次任务</p><p>枚举值：</p><ul><li>0： 单次任务</li><li>1： 周期任务</li></ul>
+ * @method void setExecuteType(integer $ExecuteType) 设置<p>周期任务/单次任务</p><p>枚举值：</p><ul><li>0： 单次任务</li><li>1： 周期任务</li></ul>
  */
 class AddShellScriptTaskRequest extends AbstractModel
 {
@@ -59,11 +67,35 @@ class AddShellScriptTaskRequest extends AbstractModel
     public $TimeOut;
 
     /**
+     * @var Cycle <p>周期任务设置</p>
+     */
+    public $Cycle;
+
+    /**
+     * @var string <p>周期开始时间</p>
+     */
+    public $StartDate;
+
+    /**
+     * @var string <p>周期结束时间</p>
+     */
+    public $EndDate;
+
+    /**
+     * @var integer <p>周期任务/单次任务</p><p>枚举值：</p><ul><li>0： 单次任务</li><li>1： 周期任务</li></ul>
+     */
+    public $ExecuteType;
+
+    /**
      * @param string $InstanceId <p>集群实例ID</p>
      * @param array $HostUUIDList <p>执行脚本的节点UUID列表</p>
      * @param string $CustomTaskName <p>任务名</p>
      * @param array $ShellFileList <p>脚本描述信息</p>
      * @param integer $TimeOut <p>单节点的任务超时时间</p>
+     * @param Cycle $Cycle <p>周期任务设置</p>
+     * @param string $StartDate <p>周期开始时间</p>
+     * @param string $EndDate <p>周期结束时间</p>
+     * @param integer $ExecuteType <p>周期任务/单次任务</p><p>枚举值：</p><ul><li>0： 单次任务</li><li>1： 周期任务</li></ul>
      */
     function __construct()
     {
@@ -101,6 +133,23 @@ class AddShellScriptTaskRequest extends AbstractModel
 
         if (array_key_exists("TimeOut",$param) and $param["TimeOut"] !== null) {
             $this->TimeOut = $param["TimeOut"];
+        }
+
+        if (array_key_exists("Cycle",$param) and $param["Cycle"] !== null) {
+            $this->Cycle = new Cycle();
+            $this->Cycle->deserialize($param["Cycle"]);
+        }
+
+        if (array_key_exists("StartDate",$param) and $param["StartDate"] !== null) {
+            $this->StartDate = $param["StartDate"];
+        }
+
+        if (array_key_exists("EndDate",$param) and $param["EndDate"] !== null) {
+            $this->EndDate = $param["EndDate"];
+        }
+
+        if (array_key_exists("ExecuteType",$param) and $param["ExecuteType"] !== null) {
+            $this->ExecuteType = $param["ExecuteType"];
         }
     }
 }

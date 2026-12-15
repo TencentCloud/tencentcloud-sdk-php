@@ -23,7 +23,7 @@ use TencentCloud\Common\Credential;
 use TencentCloud\Ioa\V20220601\Models as Models;
 
 /**
- * @method Models\BindBusinessResourceConnectorGroupResponse BindBusinessResourceConnectorGroup(Models\BindBusinessResourceConnectorGroupRequest $req) saas版本，创建/修改业务资源后，调用绑定连接器接口,私有化调用path为：capi/GatewayResource/BindBusinessResourceConnectorGroup
+ * @method Models\BindBusinessResourceConnectorGroupResponse BindBusinessResourceConnectorGroup(Models\BindBusinessResourceConnectorGroupRequest $req) saas版本，创建/修改业务资源后，调用绑定连接器接口，私有化调用path为：capi/GatewayResource/BindBusinessResourceConnectorGroup
  * @method Models\BindVirtualAccountsResponse BindVirtualAccounts(Models\BindVirtualAccountsRequest $req) 关联账户到虚拟组上，支持批量，私有化调用path为：capi/Assets/BindVirtualAccount，从7.x版本开始支持
  * @method Models\CreateBusinessResourceResponse CreateBusinessResource(Models\CreateBusinessResourceRequest $req) 创建业务资源
  * @method Models\CreateCompanyDirectoryConfigResponse CreateCompanyDirectoryConfig(Models\CreateCompanyDirectoryConfigRequest $req) 创建企业目录配置

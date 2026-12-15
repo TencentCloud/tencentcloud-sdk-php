@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getDomain() 获取域名
  * @method void setDomain(string $Domain) 设置域名
- * @method string getEdition() 获取clb-waf 或者 sprta-waf
- * @method void setEdition(string $Edition) 设置clb-waf 或者 sprta-waf
+ * @method string getEdition() 获取clb-waf 或者 sparta-waf
+ * @method void setEdition(string $Edition) 设置clb-waf 或者 sparta-waf
  * @method integer getSessionID() 获取要删除的SessionID
  * @method void setSessionID(integer $SessionID) 设置要删除的SessionID
  */
@@ -35,7 +35,7 @@ class DeleteSessionRequest extends AbstractModel
     public $Domain;
 
     /**
-     * @var string clb-waf 或者 sprta-waf
+     * @var string clb-waf 或者 sparta-waf
      */
     public $Edition;
 
@@ -46,7 +46,7 @@ class DeleteSessionRequest extends AbstractModel
 
     /**
      * @param string $Domain 域名
-     * @param string $Edition clb-waf 或者 sprta-waf
+     * @param string $Edition clb-waf 或者 sparta-waf
      * @param integer $SessionID 要删除的SessionID
      */
     function __construct()

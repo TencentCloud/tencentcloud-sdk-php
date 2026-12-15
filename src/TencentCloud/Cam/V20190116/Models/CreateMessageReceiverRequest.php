@@ -22,10 +22,10 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getName() 获取<p>消息接收人的用户名</p>
  * @method void setName(string $Name) 设置<p>消息接收人的用户名</p>
- * @method string getCountryCode() 获取<p>手机号国际区号，国内为86</p>
- * @method void setCountryCode(string $CountryCode) 设置<p>手机号国际区号，国内为86</p>
  * @method string getEmail() 获取<p>邮箱，例如：57<strong>*</strong>@qq.com</p>
  * @method void setEmail(string $Email) 设置<p>邮箱，例如：57<strong>*</strong>@qq.com</p>
+ * @method string getCountryCode() 获取<p>手机号国际区号，国内为86</p>
+ * @method void setCountryCode(string $CountryCode) 设置<p>手机号国际区号，国内为86</p>
  * @method string getPhoneNumber() 获取<p>手机号码, 例如：132****2492</p>
  * @method void setPhoneNumber(string $PhoneNumber) 设置<p>手机号码, 例如：132****2492</p>
  * @method string getRemark() 获取<p>消息接收人的备注，选填</p>
@@ -39,14 +39,14 @@ class CreateMessageReceiverRequest extends AbstractModel
     public $Name;
 
     /**
-     * @var string <p>手机号国际区号，国内为86</p>
-     */
-    public $CountryCode;
-
-    /**
      * @var string <p>邮箱，例如：57<strong>*</strong>@qq.com</p>
      */
     public $Email;
+
+    /**
+     * @var string <p>手机号国际区号，国内为86</p>
+     */
+    public $CountryCode;
 
     /**
      * @var string <p>手机号码, 例如：132****2492</p>
@@ -60,8 +60,8 @@ class CreateMessageReceiverRequest extends AbstractModel
 
     /**
      * @param string $Name <p>消息接收人的用户名</p>
-     * @param string $CountryCode <p>手机号国际区号，国内为86</p>
      * @param string $Email <p>邮箱，例如：57<strong>*</strong>@qq.com</p>
+     * @param string $CountryCode <p>手机号国际区号，国内为86</p>
      * @param string $PhoneNumber <p>手机号码, 例如：132****2492</p>
      * @param string $Remark <p>消息接收人的备注，选填</p>
      */
@@ -82,12 +82,12 @@ class CreateMessageReceiverRequest extends AbstractModel
             $this->Name = $param["Name"];
         }
 
-        if (array_key_exists("CountryCode",$param) and $param["CountryCode"] !== null) {
-            $this->CountryCode = $param["CountryCode"];
-        }
-
         if (array_key_exists("Email",$param) and $param["Email"] !== null) {
             $this->Email = $param["Email"];
+        }
+
+        if (array_key_exists("CountryCode",$param) and $param["CountryCode"] !== null) {
+            $this->CountryCode = $param["CountryCode"];
         }
 
         if (array_key_exists("PhoneNumber",$param) and $param["PhoneNumber"] !== null) {

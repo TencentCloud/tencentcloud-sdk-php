@@ -18,7 +18,7 @@ namespace TencentCloud\Goosefs\V20220519\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 数据流通任务属性
+ * 数据流动任务属性
  *
  * @method string getTaskType() 获取<p>数据流通任务类型, FS_TO_COS(文件系统到COS Bucket),或者Bucket到文件系统(COS_TO_FS)</p>
  * @method void setTaskType(string $TaskType) 设置<p>数据流通任务类型, FS_TO_COS(文件系统到COS Bucket),或者Bucket到文件系统(COS_TO_FS)</p>
@@ -80,6 +80,10 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setCustomSrcPath(string $CustomSrcPath) 设置<p>自定义数据源路径(暂时仅支持清单过滤使用)</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method integer getFilePerSec() 获取<p>每秒完成文件数（非实时速率）</p><p>单位：Count</p>
+ * @method void setFilePerSec(integer $FilePerSec) 设置<p>每秒完成文件数（非实时速率）</p><p>单位：Count</p>
+ * @method integer getBytesPerSec() 获取<p>每秒完成字节数（非实时速率）</p><p>单位：B/s</p>
+ * @method void setBytesPerSec(integer $BytesPerSec) 设置<p>每秒完成字节数（非实时速率）</p><p>单位：B/s</p>
  */
 class DataRepositoryTaskAttribute extends AbstractModel
 {
@@ -216,6 +220,16 @@ class DataRepositoryTaskAttribute extends AbstractModel
     public $CustomSrcPath;
 
     /**
+     * @var integer <p>每秒完成文件数（非实时速率）</p><p>单位：Count</p>
+     */
+    public $FilePerSec;
+
+    /**
+     * @var integer <p>每秒完成字节数（非实时速率）</p><p>单位：B/s</p>
+     */
+    public $BytesPerSec;
+
+    /**
      * @param string $TaskType <p>数据流通任务类型, FS_TO_COS(文件系统到COS Bucket),或者Bucket到文件系统(COS_TO_FS)</p>
      * @param string $Bucket <p>bucket名</p>
      * @param string $TaskPath <p>bucket路径</p>
@@ -246,6 +260,8 @@ class DataRepositoryTaskAttribute extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $CustomSrcPath <p>自定义数据源路径(暂时仅支持清单过滤使用)</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $FilePerSec <p>每秒完成文件数（非实时速率）</p><p>单位：Count</p>
+     * @param integer $BytesPerSec <p>每秒完成字节数（非实时速率）</p><p>单位：B/s</p>
      */
     function __construct()
     {
@@ -358,6 +374,14 @@ class DataRepositoryTaskAttribute extends AbstractModel
 
         if (array_key_exists("CustomSrcPath",$param) and $param["CustomSrcPath"] !== null) {
             $this->CustomSrcPath = $param["CustomSrcPath"];
+        }
+
+        if (array_key_exists("FilePerSec",$param) and $param["FilePerSec"] !== null) {
+            $this->FilePerSec = $param["FilePerSec"];
+        }
+
+        if (array_key_exists("BytesPerSec",$param) and $param["BytesPerSec"] !== null) {
+            $this->BytesPerSec = $param["BytesPerSec"];
         }
     }
 }

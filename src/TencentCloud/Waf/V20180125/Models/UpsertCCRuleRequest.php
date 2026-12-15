@@ -70,12 +70,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setActionRatio(integer $ActionRatio) 设置动作灰度比例，默认值100
  * @method string getSource() 获取规则来源
  * @method void setSource(string $Source) 设置规则来源
- * @method string getJobType() 获取forever
- * @method void setJobType(string $JobType) 设置forever
- * @method JobDateTime getJobDateTime() 获取无
- * @method void setJobDateTime(JobDateTime $JobDateTime) 设置无
- * @method integer getExpireTime() 获取0
- * @method void setExpireTime(integer $ExpireTime) 设置0
+ * @method string getJobType() 获取定时任务类型：forever（永久生效）、TimedJob（定时执行）、CronJob（周期执行）
+ * @method void setJobType(string $JobType) 设置定时任务类型：forever（永久生效）、TimedJob（定时执行）、CronJob（周期执行）
+ * @method JobDateTime getJobDateTime() 获取定时或周期任务时间配置
+ * @method void setJobDateTime(JobDateTime $JobDateTime) 设置定时或周期任务时间配置
+ * @method integer getExpireTime() 获取规则过期时间（秒级Unix时间戳），0表示永不过期
+ * @method void setExpireTime(integer $ExpireTime) 设置规则过期时间（秒级Unix时间戳），0表示永不过期
  * @method integer getValidStatus() 获取有效性
  * @method void setValidStatus(integer $ValidStatus) 设置有效性
  */
@@ -207,17 +207,17 @@ class UpsertCCRuleRequest extends AbstractModel
     public $Source;
 
     /**
-     * @var string forever
+     * @var string 定时任务类型：forever（永久生效）、TimedJob（定时执行）、CronJob（周期执行）
      */
     public $JobType;
 
     /**
-     * @var JobDateTime 无
+     * @var JobDateTime 定时或周期任务时间配置
      */
     public $JobDateTime;
 
     /**
-     * @var integer 0
+     * @var integer 规则过期时间（秒级Unix时间戳），0表示永不过期
      */
     public $ExpireTime;
 
@@ -252,9 +252,9 @@ class UpsertCCRuleRequest extends AbstractModel
      * @param string $PageId 页面ID
      * @param integer $ActionRatio 动作灰度比例，默认值100
      * @param string $Source 规则来源
-     * @param string $JobType forever
-     * @param JobDateTime $JobDateTime 无
-     * @param integer $ExpireTime 0
+     * @param string $JobType 定时任务类型：forever（永久生效）、TimedJob（定时执行）、CronJob（周期执行）
+     * @param JobDateTime $JobDateTime 定时或周期任务时间配置
+     * @param integer $ExpireTime 规则过期时间（秒级Unix时间戳），0表示永不过期
      * @param integer $ValidStatus 有效性
      */
     function __construct()

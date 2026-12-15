@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteDomainWhiteRules返回参数结构体
  *
- * @method string getData() 获取出参
- * @method void setData(string $Data) 设置出参
+ * @method string getData() 获取删除结果信息，正常情况下为null
+ * @method void setData(string $Data) 设置删除结果信息，正常情况下为null
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DeleteDomainWhiteRulesResponse extends AbstractModel
 {
     /**
-     * @var string 出参
+     * @var string 删除结果信息，正常情况下为null
      */
     public $Data;
 
@@ -38,7 +38,7 @@ class DeleteDomainWhiteRulesResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $Data 出参
+     * @param string $Data 删除结果信息，正常情况下为null
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

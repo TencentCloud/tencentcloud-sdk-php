@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 免鉴权信息
  *
- * @method array getOperations() 获取操作列表，支持trackLog(JS/HTTP上传日志  )和realtimeProducer(kafka协议上传日志)
- * @method void setOperations(array $Operations) 设置操作列表，支持trackLog(JS/HTTP上传日志  )和realtimeProducer(kafka协议上传日志)
- * @method array getConditions() 获取条件列表
- * @method void setConditions(array $Conditions) 设置条件列表
+ * @method array getOperations() 获取<p>操作列表，支持trackLog(JS/HTTP上传日志  )和realtimeProducer(kafka协议上传日志)</p>
+ * @method void setOperations(array $Operations) 设置<p>操作列表，支持trackLog(JS/HTTP上传日志  )和realtimeProducer(kafka协议上传日志)</p>
+ * @method array getConditions() 获取<p>条件列表</p>
+ * @method void setConditions(array $Conditions) 设置<p>条件列表</p>
  */
 class AnonymousInfo extends AbstractModel
 {
     /**
-     * @var array 操作列表，支持trackLog(JS/HTTP上传日志  )和realtimeProducer(kafka协议上传日志)
+     * @var array <p>操作列表，支持trackLog(JS/HTTP上传日志  )和realtimeProducer(kafka协议上传日志)</p>
      */
     public $Operations;
 
     /**
-     * @var array 条件列表
+     * @var array <p>条件列表</p>
      */
     public $Conditions;
 
     /**
-     * @param array $Operations 操作列表，支持trackLog(JS/HTTP上传日志  )和realtimeProducer(kafka协议上传日志)
-     * @param array $Conditions 条件列表
+     * @param array $Operations <p>操作列表，支持trackLog(JS/HTTP上传日志  )和realtimeProducer(kafka协议上传日志)</p>
+     * @param array $Conditions <p>条件列表</p>
      */
     function __construct()
     {

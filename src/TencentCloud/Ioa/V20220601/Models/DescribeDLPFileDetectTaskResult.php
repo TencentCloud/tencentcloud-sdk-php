@@ -26,58 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setFileName(string $FileName) 设置提交任务时的文件名
  * @method integer getStatus() 获取检测执行状态：0未执行 1等待执行 2执行中 3执行失败 4执行完成 
  * @method void setStatus(integer $Status) 设置检测执行状态：0未执行 1等待执行 2执行中 3执行失败 4执行完成 
- * @method string getDetectResult() 获取    FileAbstract:文件摘要
-    FileAttr:文件属性
-    FileCategory:命中分级分类 array
-    FileContent:命中信息json(array)
-	            RuleId:规则Id
-				RuleName:规则名称
-				RuleLevel:规则等级
-				Hits：命中词库内容
-				    LibraryId：词库Id
-					LibraryType:词库类型
-					LibraryName:词库名称
-					Attribute: 命中属性 doc.Content文件内容|doc.FileSize文件大小|doc.Name文件名|doc.Type文件类型
-					String  待匹配内容
-					Content 命中内容
-                HitsTotal 规则命中次数
-    FileMd5 文件ND5
-    FileName 文件名
-    FileSize 文件大小
-    FileType 文件后缀
-    FileTypeName 文件类型名称
-    FinalDataLevel 命中最高等级
-    NodeId 节点唯一Id
-    NodeIp 节点IP
-    NodeName 节点名称
-    OperateTime 文件操作时间
-    Url 文件下载Url
- * @method void setDetectResult(string $DetectResult) 设置    FileAbstract:文件摘要
-    FileAttr:文件属性
-    FileCategory:命中分级分类 array
-    FileContent:命中信息json(array)
-	            RuleId:规则Id
-				RuleName:规则名称
-				RuleLevel:规则等级
-				Hits：命中词库内容
-				    LibraryId：词库Id
-					LibraryType:词库类型
-					LibraryName:词库名称
-					Attribute: 命中属性 doc.Content文件内容|doc.FileSize文件大小|doc.Name文件名|doc.Type文件类型
-					String  待匹配内容
-					Content 命中内容
-                HitsTotal 规则命中次数
-    FileMd5 文件ND5
-    FileName 文件名
-    FileSize 文件大小
-    FileType 文件后缀
-    FileTypeName 文件类型名称
-    FinalDataLevel 命中最高等级
-    NodeId 节点唯一Id
-    NodeIp 节点IP
-    NodeName 节点名称
-    OperateTime 文件操作时间
-    Url 文件下载Url
+ * @method string getDetectResult() 获取<p>FileAbstract:文件摘要<br>    FileAttr:文件属性<br>    FileCategory:命中分级分类 array<br>    FileContent:命中信息json(array)<br>                RuleId:规则Id<br>                RuleName:规则名称<br>                RuleLevel:规则等级<br>                Hits：命中词库内容<br>                    LibraryId：词库Id<br>                    LibraryType:词库类型<br>                    LibraryName:词库名称<br>                    Attribute: 命中属性 doc.Content文件内容|doc.FileSize文件大小|doc.Name文件名|doc.Type文件类型<br>                    String  待匹配内容<br>                    Content 命中内容<br>                HitsTotal 规则命中次数<br>    FileMd5 文件MD5<br>    FileName 文件名<br>    FileSize 文件大小<br>    FileType 文件后缀<br>    FileTypeName 文件类型名称<br>    FinalDataLevel 命中最高等级<br>    NodeId 节点唯一Id<br>    NodeIp 节点IP<br>    NodeName 节点名称<br>    OperateTime 文件操作时间<br>    Url 文件下载Url</p>
+ * @method void setDetectResult(string $DetectResult) 设置<p>FileAbstract:文件摘要<br>    FileAttr:文件属性<br>    FileCategory:命中分级分类 array<br>    FileContent:命中信息json(array)<br>                RuleId:规则Id<br>                RuleName:规则名称<br>                RuleLevel:规则等级<br>                Hits：命中词库内容<br>                    LibraryId：词库Id<br>                    LibraryType:词库类型<br>                    LibraryName:词库名称<br>                    Attribute: 命中属性 doc.Content文件内容|doc.FileSize文件大小|doc.Name文件名|doc.Type文件类型<br>                    String  待匹配内容<br>                    Content 命中内容<br>                HitsTotal 规则命中次数<br>    FileMd5 文件MD5<br>    FileName 文件名<br>    FileSize 文件大小<br>    FileType 文件后缀<br>    FileTypeName 文件类型名称<br>    FinalDataLevel 命中最高等级<br>    NodeId 节点唯一Id<br>    NodeIp 节点IP<br>    NodeName 节点名称<br>    OperateTime 文件操作时间<br>    Url 文件下载Url</p>
  * @method string getMessage() 获取检测执行状态描述
  * @method void setMessage(string $Message) 设置检测执行状态描述
  */
@@ -99,32 +49,7 @@ class DescribeDLPFileDetectTaskResult extends AbstractModel
     public $Status;
 
     /**
-     * @var string     FileAbstract:文件摘要
-    FileAttr:文件属性
-    FileCategory:命中分级分类 array
-    FileContent:命中信息json(array)
-	            RuleId:规则Id
-				RuleName:规则名称
-				RuleLevel:规则等级
-				Hits：命中词库内容
-				    LibraryId：词库Id
-					LibraryType:词库类型
-					LibraryName:词库名称
-					Attribute: 命中属性 doc.Content文件内容|doc.FileSize文件大小|doc.Name文件名|doc.Type文件类型
-					String  待匹配内容
-					Content 命中内容
-                HitsTotal 规则命中次数
-    FileMd5 文件ND5
-    FileName 文件名
-    FileSize 文件大小
-    FileType 文件后缀
-    FileTypeName 文件类型名称
-    FinalDataLevel 命中最高等级
-    NodeId 节点唯一Id
-    NodeIp 节点IP
-    NodeName 节点名称
-    OperateTime 文件操作时间
-    Url 文件下载Url
+     * @var string <p>FileAbstract:文件摘要<br>    FileAttr:文件属性<br>    FileCategory:命中分级分类 array<br>    FileContent:命中信息json(array)<br>                RuleId:规则Id<br>                RuleName:规则名称<br>                RuleLevel:规则等级<br>                Hits：命中词库内容<br>                    LibraryId：词库Id<br>                    LibraryType:词库类型<br>                    LibraryName:词库名称<br>                    Attribute: 命中属性 doc.Content文件内容|doc.FileSize文件大小|doc.Name文件名|doc.Type文件类型<br>                    String  待匹配内容<br>                    Content 命中内容<br>                HitsTotal 规则命中次数<br>    FileMd5 文件MD5<br>    FileName 文件名<br>    FileSize 文件大小<br>    FileType 文件后缀<br>    FileTypeName 文件类型名称<br>    FinalDataLevel 命中最高等级<br>    NodeId 节点唯一Id<br>    NodeIp 节点IP<br>    NodeName 节点名称<br>    OperateTime 文件操作时间<br>    Url 文件下载Url</p>
      */
     public $DetectResult;
 
@@ -137,32 +62,7 @@ class DescribeDLPFileDetectTaskResult extends AbstractModel
      * @param string $FileMd5 提交任务时的文件md5
      * @param string $FileName 提交任务时的文件名
      * @param integer $Status 检测执行状态：0未执行 1等待执行 2执行中 3执行失败 4执行完成 
-     * @param string $DetectResult     FileAbstract:文件摘要
-    FileAttr:文件属性
-    FileCategory:命中分级分类 array
-    FileContent:命中信息json(array)
-	            RuleId:规则Id
-				RuleName:规则名称
-				RuleLevel:规则等级
-				Hits：命中词库内容
-				    LibraryId：词库Id
-					LibraryType:词库类型
-					LibraryName:词库名称
-					Attribute: 命中属性 doc.Content文件内容|doc.FileSize文件大小|doc.Name文件名|doc.Type文件类型
-					String  待匹配内容
-					Content 命中内容
-                HitsTotal 规则命中次数
-    FileMd5 文件ND5
-    FileName 文件名
-    FileSize 文件大小
-    FileType 文件后缀
-    FileTypeName 文件类型名称
-    FinalDataLevel 命中最高等级
-    NodeId 节点唯一Id
-    NodeIp 节点IP
-    NodeName 节点名称
-    OperateTime 文件操作时间
-    Url 文件下载Url
+     * @param string $DetectResult <p>FileAbstract:文件摘要<br>    FileAttr:文件属性<br>    FileCategory:命中分级分类 array<br>    FileContent:命中信息json(array)<br>                RuleId:规则Id<br>                RuleName:规则名称<br>                RuleLevel:规则等级<br>                Hits：命中词库内容<br>                    LibraryId：词库Id<br>                    LibraryType:词库类型<br>                    LibraryName:词库名称<br>                    Attribute: 命中属性 doc.Content文件内容|doc.FileSize文件大小|doc.Name文件名|doc.Type文件类型<br>                    String  待匹配内容<br>                    Content 命中内容<br>                HitsTotal 规则命中次数<br>    FileMd5 文件MD5<br>    FileName 文件名<br>    FileSize 文件大小<br>    FileType 文件后缀<br>    FileTypeName 文件类型名称<br>    FinalDataLevel 命中最高等级<br>    NodeId 节点唯一Id<br>    NodeIp 节点IP<br>    NodeName 节点名称<br>    OperateTime 文件操作时间<br>    Url 文件下载Url</p>
      * @param string $Message 检测执行状态描述
      */
     function __construct()

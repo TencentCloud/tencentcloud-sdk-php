@@ -36,6 +36,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setMaxUserConnections(integer $MaxUserConnections) 设置<p>用户最大可用实例连接数</p>
  * @method boolean getOpenCam() 获取<p>用户账号是否开启了密码轮转</p>
  * @method void setOpenCam(boolean $OpenCam) 设置<p>用户账号是否开启了密码轮转</p>
+ * @method string getAccountLockStatus() 获取<p>账号锁定状态</p><p>枚举值：</p><ul><li>locked： 账号已锁定</li><li>normal： 账号正常</li><li>not_supported： 此实例的账号不支持锁定</li></ul><p>MySQL5.7版本及以上支持此功能</p>
+ * @method void setAccountLockStatus(string $AccountLockStatus) 设置<p>账号锁定状态</p><p>枚举值：</p><ul><li>locked： 账号已锁定</li><li>normal： 账号正常</li><li>not_supported： 此实例的账号不支持锁定</li></ul><p>MySQL5.7版本及以上支持此功能</p>
  */
 class AccountInfo extends AbstractModel
 {
@@ -81,6 +83,11 @@ class AccountInfo extends AbstractModel
     public $OpenCam;
 
     /**
+     * @var string <p>账号锁定状态</p><p>枚举值：</p><ul><li>locked： 账号已锁定</li><li>normal： 账号正常</li><li>not_supported： 此实例的账号不支持锁定</li></ul><p>MySQL5.7版本及以上支持此功能</p>
+     */
+    public $AccountLockStatus;
+
+    /**
      * @param string $Notes <p>账号备注信息</p>
      * @param string $Host <p>账号的域名</p>
      * @param string $User <p>账号的名称</p>
@@ -89,6 +96,7 @@ class AccountInfo extends AbstractModel
      * @param string $CreateTime <p>该值已废弃</p>
      * @param integer $MaxUserConnections <p>用户最大可用实例连接数</p>
      * @param boolean $OpenCam <p>用户账号是否开启了密码轮转</p>
+     * @param string $AccountLockStatus <p>账号锁定状态</p><p>枚举值：</p><ul><li>locked： 账号已锁定</li><li>normal： 账号正常</li><li>not_supported： 此实例的账号不支持锁定</li></ul><p>MySQL5.7版本及以上支持此功能</p>
      */
     function __construct()
     {
@@ -133,6 +141,10 @@ class AccountInfo extends AbstractModel
 
         if (array_key_exists("OpenCam",$param) and $param["OpenCam"] !== null) {
             $this->OpenCam = $param["OpenCam"];
+        }
+
+        if (array_key_exists("AccountLockStatus",$param) and $param["AccountLockStatus"] !== null) {
+            $this->AccountLockStatus = $param["AccountLockStatus"];
         }
     }
 }

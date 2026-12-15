@@ -54,6 +54,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setIsolateTime(string $IsolateTime) 设置<p>隔离时间</p>
  * @method string getMessage() 获取<p>消息</p>
  * @method void setMessage(string $Message) 设置<p>消息</p>
+ * @method boolean getDeleteProtected() 获取<p>是否开启删除保护</p>
+ * @method void setDeleteProtected(boolean $DeleteProtected) 设置<p>是否开启删除保护</p>
  */
 class HPCCluster extends AbstractModel
 {
@@ -143,6 +145,11 @@ class HPCCluster extends AbstractModel
     public $Message;
 
     /**
+     * @var boolean <p>是否开启删除保护</p>
+     */
+    public $DeleteProtected;
+
+    /**
      * @param string $ClusterId <p>集群ID</p>
      * @param string $Name <p>名称</p>
      * @param string $Description <p>描述</p>
@@ -160,6 +167,7 @@ class HPCCluster extends AbstractModel
      * @param string $StatusReason <p>状态原因</p>
      * @param string $IsolateTime <p>隔离时间</p>
      * @param string $Message <p>消息</p>
+     * @param boolean $DeleteProtected <p>是否开启删除保护</p>
      */
     function __construct()
     {
@@ -245,6 +253,10 @@ class HPCCluster extends AbstractModel
 
         if (array_key_exists("Message",$param) and $param["Message"] !== null) {
             $this->Message = $param["Message"];
+        }
+
+        if (array_key_exists("DeleteProtected",$param) and $param["DeleteProtected"] !== null) {
+            $this->DeleteProtected = $param["DeleteProtected"];
         }
     }
 }

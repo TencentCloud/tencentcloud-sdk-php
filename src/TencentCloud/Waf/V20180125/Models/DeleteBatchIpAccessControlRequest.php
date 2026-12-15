@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteBatchIpAccessControl请求参数结构体
  *
- * @method array getIds() 获取规则ID列表，支持批量删除
- * @method void setIds(array $Ids) 设置规则ID列表，支持批量删除
+ * @method array getIds() 获取规则ID列表，支持批量删除，可通过查询批量IP黑白名单接口（DescribeBatchIpAccessControl）获取或在控制台查看
+ * @method void setIds(array $Ids) 设置规则ID列表，支持批量删除，可通过查询批量IP黑白名单接口（DescribeBatchIpAccessControl）获取或在控制台查看
  */
 class DeleteBatchIpAccessControlRequest extends AbstractModel
 {
     /**
-     * @var array 规则ID列表，支持批量删除
+     * @var array 规则ID列表，支持批量删除，可通过查询批量IP黑白名单接口（DescribeBatchIpAccessControl）获取或在控制台查看
      */
     public $Ids;
 
     /**
-     * @param array $Ids 规则ID列表，支持批量删除
+     * @param array $Ids 规则ID列表，支持批量删除，可通过查询批量IP黑白名单接口（DescribeBatchIpAccessControl）获取或在控制台查看
      */
     function __construct()
     {

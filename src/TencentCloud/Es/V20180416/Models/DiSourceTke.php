@@ -20,90 +20,90 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 数据接入tke数据源
  *
- * @method string getVpcId() 获取数据源所属vpc id，创建后不允许修改
- * @method void setVpcId(string $VpcId) 设置数据源所属vpc id，创建后不允许修改
- * @method string getTkeId() 获取tke实例id，创建后不允许修改
- * @method void setTkeId(string $TkeId) 设置tke实例id，创建后不允许修改
- * @method array getIncludeNamespaces() 获取tke包含的命名空间
- * @method void setIncludeNamespaces(array $IncludeNamespaces) 设置tke包含的命名空间
- * @method array getExcludeNamespaces() 获取tke不包含的命名空间
- * @method void setExcludeNamespaces(array $ExcludeNamespaces) 设置tke不包含的命名空间
- * @method string getContainerName() 获取tke容器名称
- * @method void setContainerName(string $ContainerName) 设置tke容器名称
- * @method string getLogFilters() 获取tke日志内容过滤
- * @method void setLogFilters(string $LogFilters) 设置tke日志内容过滤
- * @method string getConfigContent() 获取tke beats配置项
- * @method void setConfigContent(string $ConfigContent) 设置tke beats配置项
- * @method array getPodLabel() 获取tke pod标签
- * @method void setPodLabel(array $PodLabel) 设置tke pod标签
- * @method string getInputType() 获取/
- * @method void setInputType(string $InputType) 设置/
- * @method string getInputPath() 获取tke 日志采集路径
- * @method void setInputPath(string $InputPath) 设置tke 日志采集路径
+ * @method string getVpcId() 获取<p>数据源所属vpc id，创建后不允许修改</p>
+ * @method void setVpcId(string $VpcId) 设置<p>数据源所属vpc id，创建后不允许修改</p>
+ * @method string getTkeId() 获取<p>tke实例id，创建后不允许修改</p>
+ * @method void setTkeId(string $TkeId) 设置<p>tke实例id，创建后不允许修改</p>
+ * @method array getIncludeNamespaces() 获取<p>tke包含的命名空间</p>
+ * @method void setIncludeNamespaces(array $IncludeNamespaces) 设置<p>tke包含的命名空间</p>
+ * @method array getExcludeNamespaces() 获取<p>tke不包含的命名空间</p>
+ * @method void setExcludeNamespaces(array $ExcludeNamespaces) 设置<p>tke不包含的命名空间</p>
+ * @method string getContainerName() 获取<p>tke容器名称</p>
+ * @method void setContainerName(string $ContainerName) 设置<p>tke容器名称</p>
+ * @method string getLogFilters() 获取<p>tke日志内容过滤</p>
+ * @method void setLogFilters(string $LogFilters) 设置<p>tke日志内容过滤</p>
+ * @method string getConfigContent() 获取<p>tke beats配置项</p>
+ * @method void setConfigContent(string $ConfigContent) 设置<p>tke beats配置项</p>
+ * @method array getPodLabel() 获取<p>tke pod标签</p>
+ * @method void setPodLabel(array $PodLabel) 设置<p>tke pod标签</p>
+ * @method string getInputType() 获取<p>/</p>
+ * @method void setInputType(string $InputType) 设置<p>/</p>
+ * @method string getInputPath() 获取<p>tke 日志采集路径</p>
+ * @method void setInputPath(string $InputPath) 设置<p>tke 日志采集路径</p>
  */
 class DiSourceTke extends AbstractModel
 {
     /**
-     * @var string 数据源所属vpc id，创建后不允许修改
+     * @var string <p>数据源所属vpc id，创建后不允许修改</p>
      */
     public $VpcId;
 
     /**
-     * @var string tke实例id，创建后不允许修改
+     * @var string <p>tke实例id，创建后不允许修改</p>
      */
     public $TkeId;
 
     /**
-     * @var array tke包含的命名空间
+     * @var array <p>tke包含的命名空间</p>
      */
     public $IncludeNamespaces;
 
     /**
-     * @var array tke不包含的命名空间
+     * @var array <p>tke不包含的命名空间</p>
      */
     public $ExcludeNamespaces;
 
     /**
-     * @var string tke容器名称
+     * @var string <p>tke容器名称</p>
      */
     public $ContainerName;
 
     /**
-     * @var string tke日志内容过滤
+     * @var string <p>tke日志内容过滤</p>
      */
     public $LogFilters;
 
     /**
-     * @var string tke beats配置项
+     * @var string <p>tke beats配置项</p>
      */
     public $ConfigContent;
 
     /**
-     * @var array tke pod标签
+     * @var array <p>tke pod标签</p>
      */
     public $PodLabel;
 
     /**
-     * @var string /
+     * @var string <p>/</p>
      */
     public $InputType;
 
     /**
-     * @var string tke 日志采集路径
+     * @var string <p>tke 日志采集路径</p>
      */
     public $InputPath;
 
     /**
-     * @param string $VpcId 数据源所属vpc id，创建后不允许修改
-     * @param string $TkeId tke实例id，创建后不允许修改
-     * @param array $IncludeNamespaces tke包含的命名空间
-     * @param array $ExcludeNamespaces tke不包含的命名空间
-     * @param string $ContainerName tke容器名称
-     * @param string $LogFilters tke日志内容过滤
-     * @param string $ConfigContent tke beats配置项
-     * @param array $PodLabel tke pod标签
-     * @param string $InputType /
-     * @param string $InputPath tke 日志采集路径
+     * @param string $VpcId <p>数据源所属vpc id，创建后不允许修改</p>
+     * @param string $TkeId <p>tke实例id，创建后不允许修改</p>
+     * @param array $IncludeNamespaces <p>tke包含的命名空间</p>
+     * @param array $ExcludeNamespaces <p>tke不包含的命名空间</p>
+     * @param string $ContainerName <p>tke容器名称</p>
+     * @param string $LogFilters <p>tke日志内容过滤</p>
+     * @param string $ConfigContent <p>tke beats配置项</p>
+     * @param array $PodLabel <p>tke pod标签</p>
+     * @param string $InputType <p>/</p>
+     * @param string $InputPath <p>tke 日志采集路径</p>
      */
     function __construct()
     {

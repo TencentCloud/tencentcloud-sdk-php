@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDomain(string $Domain) 设置域名
  * @method integer getValue() 获取状态值
  * @method void setValue(integer $Value) 设置状态值
- * @method string getEdition() 获取版本：clb-waf, spart-waf
- * @method void setEdition(string $Edition) 设置版本：clb-waf, spart-waf
+ * @method string getEdition() 获取版本：clb-waf, sparta-waf
+ * @method void setEdition(string $Edition) 设置版本：clb-waf, sparta-waf
  */
 class UpsertCCAutoStatusRequest extends AbstractModel
 {
@@ -40,14 +40,14 @@ class UpsertCCAutoStatusRequest extends AbstractModel
     public $Value;
 
     /**
-     * @var string 版本：clb-waf, spart-waf
+     * @var string 版本：clb-waf, sparta-waf
      */
     public $Edition;
 
     /**
      * @param string $Domain 域名
      * @param integer $Value 状态值
-     * @param string $Edition 版本：clb-waf, spart-waf
+     * @param string $Edition 版本：clb-waf, sparta-waf
      */
     function __construct()
     {

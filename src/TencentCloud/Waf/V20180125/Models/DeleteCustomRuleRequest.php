@@ -22,10 +22,10 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getDomain() 获取删除的域名
  * @method void setDomain(string $Domain) 设置删除的域名
- * @method string getRuleId() 获取删除的规则ID
+ * @method string getRuleId() 获取删除的规则ID，可通过查询自定义规则列表接口（DescribeCustomRuleList）获取或在控制台查看
 说明：支持批量删除，多个规则ID用英文逗号分隔
 与DomainRuleIdList二选一，优先使用DomainRuleIdList
- * @method void setRuleId(string $RuleId) 设置删除的规则ID
+ * @method void setRuleId(string $RuleId) 设置删除的规则ID，可通过查询自定义规则列表接口（DescribeCustomRuleList）获取或在控制台查看
 说明：支持批量删除，多个规则ID用英文逗号分隔
 与DomainRuleIdList二选一，优先使用DomainRuleIdList
  * @method string getEdition() 获取WAF的版本，clb-waf代表负载均衡WAF、sparta-waf代表SaaS WAF，默认是sparta-waf。
@@ -43,7 +43,7 @@ class DeleteCustomRuleRequest extends AbstractModel
     public $Domain;
 
     /**
-     * @var string 删除的规则ID
+     * @var string 删除的规则ID，可通过查询自定义规则列表接口（DescribeCustomRuleList）获取或在控制台查看
 说明：支持批量删除，多个规则ID用英文逗号分隔
 与DomainRuleIdList二选一，优先使用DomainRuleIdList
      */
@@ -62,7 +62,7 @@ class DeleteCustomRuleRequest extends AbstractModel
 
     /**
      * @param string $Domain 删除的域名
-     * @param string $RuleId 删除的规则ID
+     * @param string $RuleId 删除的规则ID，可通过查询自定义规则列表接口（DescribeCustomRuleList）获取或在控制台查看
 说明：支持批量删除，多个规则ID用英文逗号分隔
 与DomainRuleIdList二选一，优先使用DomainRuleIdList
      * @param string $Edition WAF的版本，clb-waf代表负载均衡WAF、sparta-waf代表SaaS WAF，默认是sparta-waf。

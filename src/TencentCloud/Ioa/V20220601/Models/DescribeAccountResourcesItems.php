@@ -68,9 +68,9 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setId(integer $Id) 设置关系id(只支持32位)
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getAreaName() 获取资源名称
+ * @method string getAreaName() 获取<p>所属资源组名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setAreaName(string $AreaName) 设置资源名称
+ * @method void setAreaName(string $AreaName) 设置<p>所属资源组名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class DescribeAccountResourcesItems extends AbstractModel
@@ -148,7 +148,7 @@ class DescribeAccountResourcesItems extends AbstractModel
     public $Id;
 
     /**
-     * @var string 资源名称
+     * @var string <p>所属资源组名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $AreaName;
@@ -178,7 +178,7 @@ class DescribeAccountResourcesItems extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param integer $Id 关系id(只支持32位)
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $AreaName 资源名称
+     * @param string $AreaName <p>所属资源组名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()

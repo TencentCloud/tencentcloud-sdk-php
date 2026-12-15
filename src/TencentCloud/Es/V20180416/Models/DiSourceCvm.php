@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 数据接入cvm数据源
  *
- * @method string getVpcId() 获取数据源所属vpc id，创建后不允许修改
- * @method void setVpcId(string $VpcId) 设置数据源所属vpc id，创建后不允许修改
- * @method array getCvmIds() 获取cvm列表
- * @method void setCvmIds(array $CvmIds) 设置cvm列表
- * @method array getLogPaths() 获取采集路径列表，支持通配符
- * @method void setLogPaths(array $LogPaths) 设置采集路径列表，支持通配符
+ * @method string getVpcId() 获取<p>数据源所属vpc id，创建后不允许修改</p>
+ * @method void setVpcId(string $VpcId) 设置<p>数据源所属vpc id，创建后不允许修改</p>
+ * @method array getCvmIds() 获取<p>cvm列表</p>
+ * @method void setCvmIds(array $CvmIds) 设置<p>cvm列表</p>
+ * @method array getLogPaths() 获取<p>采集路径列表，支持通配符</p>
+ * @method void setLogPaths(array $LogPaths) 设置<p>采集路径列表，支持通配符</p>
  */
 class DiSourceCvm extends AbstractModel
 {
     /**
-     * @var string 数据源所属vpc id，创建后不允许修改
+     * @var string <p>数据源所属vpc id，创建后不允许修改</p>
      */
     public $VpcId;
 
     /**
-     * @var array cvm列表
+     * @var array <p>cvm列表</p>
      */
     public $CvmIds;
 
     /**
-     * @var array 采集路径列表，支持通配符
+     * @var array <p>采集路径列表，支持通配符</p>
      */
     public $LogPaths;
 
     /**
-     * @param string $VpcId 数据源所属vpc id，创建后不允许修改
-     * @param array $CvmIds cvm列表
-     * @param array $LogPaths 采集路径列表，支持通配符
+     * @param string $VpcId <p>数据源所属vpc id，创建后不允许修改</p>
+     * @param array $CvmIds <p>cvm列表</p>
+     * @param array $LogPaths <p>采集路径列表，支持通配符</p>
      */
     function __construct()
     {

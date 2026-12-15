@@ -18,119 +18,131 @@ namespace TencentCloud\Dbbrain\V20210527\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * SQL Server 产品空间对象项（单表明细）。字段命名与 MySQL 同构（TableSchema/TableName/Engine/TableRows/TotalLength/DataLength/IndexLength/DataFree，单位 MB），无 FragRatio / PhysicalFileSize。
+ * SQL Server 产品空间对象项。字段结构与 MysqlSpaceObjectItem 同构，无 FragRatio / PhysicalFileSize。库级查询额外返回 LogLength（日志空间，MB），恒等式：DataLength + LogLength = TotalLength。
  *
- * @method string getTableSchema() 获取<p>数据库名。</p>
+ * @method string getTableSchema() 获取数据库名。
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTableSchema(string $TableSchema) 设置<p>数据库名。</p>
+ * @method void setTableSchema(string $TableSchema) 设置数据库名。
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getTableName() 获取<p>表名（库内限定名 schema.table，如 dbo.users）。</p>
+ * @method string getTableName() 获取表名（Level=TABLE 时返回），库内限定名 schema.table。
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTableName(string $TableName) 设置<p>表名（库内限定名 schema.table，如 dbo.users）。</p>
+ * @method void setTableName(string $TableName) 设置表名（Level=TABLE 时返回），库内限定名 schema.table。
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getEngine() 获取<p>存储引擎标识，固定为 SqlServer。</p>
+ * @method string getEngine() 获取存储引擎标识（Level=TABLE 时返回），固定为 SqlServer。
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setEngine(string $Engine) 设置<p>存储引擎标识，固定为 SqlServer。</p>
+ * @method void setEngine(string $Engine) 设置存储引擎标识（Level=TABLE 时返回），固定为 SqlServer。
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getTableStatus() 获取<p>表状态（仅单表查询 DescribeTableSpaceDataV2 返回；取值：-1 表示库表最新一次采集不到或实例超限不拉取，0 正在拉取，1 拉取完成；该字段仅针对实例级别）。</p>
+ * @method integer getTableStatus() 获取表状态（仅单表查询返回；取值：-1 库表最新一次采集不到或实例超限不拉取，0 正在拉取，1 拉取完成；该字段仅针对实例级别）。
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTableStatus(integer $TableStatus) 设置<p>表状态（仅单表查询 DescribeTableSpaceDataV2 返回；取值：-1 表示库表最新一次采集不到或实例超限不拉取，0 正在拉取，1 拉取完成；该字段仅针对实例级别）。</p>
+ * @method void setTableStatus(integer $TableStatus) 设置表状态（仅单表查询返回；取值：-1 库表最新一次采集不到或实例超限不拉取，0 正在拉取，1 拉取完成；该字段仅针对实例级别）。
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getTableRows() 获取<p>行数。</p>
+ * @method integer getTableRows() 获取行数。
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTableRows(integer $TableRows) 设置<p>行数。</p>
+ * @method void setTableRows(integer $TableRows) 设置行数。
 注意：此字段可能返回 null，表示取不到有效值。
- * @method float getTotalLength() 获取<p>总使用空间（MB）。</p>
+ * @method float getTotalLength() 获取总使用空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTotalLength(float $TotalLength) 设置<p>总使用空间（MB）。</p>
+ * @method void setTotalLength(float $TotalLength) 设置总使用空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
- * @method float getDataLength() 获取<p>数据空间（MB）。</p>
+ * @method float getDataLength() 获取数据空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setDataLength(float $DataLength) 设置<p>数据空间（MB）。</p>
+ * @method void setDataLength(float $DataLength) 设置数据空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
- * @method float getIndexLength() 获取<p>索引空间（MB）。</p>
+ * @method float getIndexLength() 获取索引空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setIndexLength(float $IndexLength) 设置<p>索引空间（MB）。</p>
+ * @method void setIndexLength(float $IndexLength) 设置索引空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
- * @method float getDataFree() 获取<p>碎片空间（MB），对应保留空洞 reserved-used。</p>
+ * @method float getLogLength() 获取日志空间（MB），SQL Server 库级查询独有指标；恒等式：DataLength + LogLength = TotalLength。
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setDataFree(float $DataFree) 设置<p>碎片空间（MB），对应保留空洞 reserved-used。</p>
+ * @method void setLogLength(float $LogLength) 设置日志空间（MB），SQL Server 库级查询独有指标；恒等式：DataLength + LogLength = TotalLength。
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method float getDataFree() 获取碎片空间（MB），对应保留空洞 reserved-used。
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setDataFree(float $DataFree) 设置碎片空间（MB），对应保留空洞 reserved-used。
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class SqlServerSpaceObjectItem extends AbstractModel
 {
     /**
-     * @var string <p>数据库名。</p>
+     * @var string 数据库名。
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TableSchema;
 
     /**
-     * @var string <p>表名（库内限定名 schema.table，如 dbo.users）。</p>
+     * @var string 表名（Level=TABLE 时返回），库内限定名 schema.table。
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TableName;
 
     /**
-     * @var string <p>存储引擎标识，固定为 SqlServer。</p>
+     * @var string 存储引擎标识（Level=TABLE 时返回），固定为 SqlServer。
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Engine;
 
     /**
-     * @var integer <p>表状态（仅单表查询 DescribeTableSpaceDataV2 返回；取值：-1 表示库表最新一次采集不到或实例超限不拉取，0 正在拉取，1 拉取完成；该字段仅针对实例级别）。</p>
+     * @var integer 表状态（仅单表查询返回；取值：-1 库表最新一次采集不到或实例超限不拉取，0 正在拉取，1 拉取完成；该字段仅针对实例级别）。
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TableStatus;
 
     /**
-     * @var integer <p>行数。</p>
+     * @var integer 行数。
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TableRows;
 
     /**
-     * @var float <p>总使用空间（MB）。</p>
+     * @var float 总使用空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TotalLength;
 
     /**
-     * @var float <p>数据空间（MB）。</p>
+     * @var float 数据空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $DataLength;
 
     /**
-     * @var float <p>索引空间（MB）。</p>
+     * @var float 索引空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $IndexLength;
 
     /**
-     * @var float <p>碎片空间（MB），对应保留空洞 reserved-used。</p>
+     * @var float 日志空间（MB），SQL Server 库级查询独有指标；恒等式：DataLength + LogLength = TotalLength。
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $LogLength;
+
+    /**
+     * @var float 碎片空间（MB），对应保留空洞 reserved-used。
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $DataFree;
 
     /**
-     * @param string $TableSchema <p>数据库名。</p>
+     * @param string $TableSchema 数据库名。
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $TableName <p>表名（库内限定名 schema.table，如 dbo.users）。</p>
+     * @param string $TableName 表名（Level=TABLE 时返回），库内限定名 schema.table。
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $Engine <p>存储引擎标识，固定为 SqlServer。</p>
+     * @param string $Engine 存储引擎标识（Level=TABLE 时返回），固定为 SqlServer。
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $TableStatus <p>表状态（仅单表查询 DescribeTableSpaceDataV2 返回；取值：-1 表示库表最新一次采集不到或实例超限不拉取，0 正在拉取，1 拉取完成；该字段仅针对实例级别）。</p>
+     * @param integer $TableStatus 表状态（仅单表查询返回；取值：-1 库表最新一次采集不到或实例超限不拉取，0 正在拉取，1 拉取完成；该字段仅针对实例级别）。
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $TableRows <p>行数。</p>
+     * @param integer $TableRows 行数。
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param float $TotalLength <p>总使用空间（MB）。</p>
+     * @param float $TotalLength 总使用空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param float $DataLength <p>数据空间（MB）。</p>
+     * @param float $DataLength 数据空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param float $IndexLength <p>索引空间（MB）。</p>
+     * @param float $IndexLength 索引空间（MB）。
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param float $DataFree <p>碎片空间（MB），对应保留空洞 reserved-used。</p>
+     * @param float $LogLength 日志空间（MB），SQL Server 库级查询独有指标；恒等式：DataLength + LogLength = TotalLength。
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param float $DataFree 碎片空间（MB），对应保留空洞 reserved-used。
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -176,6 +188,10 @@ class SqlServerSpaceObjectItem extends AbstractModel
 
         if (array_key_exists("IndexLength",$param) and $param["IndexLength"] !== null) {
             $this->IndexLength = $param["IndexLength"];
+        }
+
+        if (array_key_exists("LogLength",$param) and $param["LogLength"] !== null) {
+            $this->LogLength = $param["LogLength"];
         }
 
         if (array_key_exists("DataFree",$param) and $param["DataFree"] !== null) {

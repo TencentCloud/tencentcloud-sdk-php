@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeDataRepositoryTasks请求参数结构体
  *
- * @method string getFileSystemId() 获取文件系统ID
- * @method void setFileSystemId(string $FileSystemId) 设置文件系统ID
- * @method integer getOffset() 获取偏移量
- * @method void setOffset(integer $Offset) 设置偏移量
- * @method integer getLimit() 获取最大返回数量
- * @method void setLimit(integer $Limit) 设置最大返回数量
+ * @method string getFileSystemId() 获取<p>文件系统ID</p>
+ * @method void setFileSystemId(string $FileSystemId) 设置<p>文件系统ID</p>
+ * @method integer getOffset() 获取<p>偏移量</p>
+ * @method void setOffset(integer $Offset) 设置<p>偏移量</p>
+ * @method integer getLimit() 获取<p>最大返回数量</p>
+ * @method void setLimit(integer $Limit) 设置<p>最大返回数量</p>
  */
 class DescribeDataRepositoryTasksRequest extends AbstractModel
 {
     /**
-     * @var string 文件系统ID
+     * @var string <p>文件系统ID</p>
      */
     public $FileSystemId;
 
     /**
-     * @var integer 偏移量
+     * @var integer <p>偏移量</p>
      */
     public $Offset;
 
     /**
-     * @var integer 最大返回数量
+     * @var integer <p>最大返回数量</p>
      */
     public $Limit;
 
     /**
-     * @param string $FileSystemId 文件系统ID
-     * @param integer $Offset 偏移量
-     * @param integer $Limit 最大返回数量
+     * @param string $FileSystemId <p>文件系统ID</p>
+     * @param integer $Offset <p>偏移量</p>
+     * @param integer $Limit <p>最大返回数量</p>
      */
     function __construct()
     {

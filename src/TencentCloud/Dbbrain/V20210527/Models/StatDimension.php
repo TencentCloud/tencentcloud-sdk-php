@@ -18,48 +18,28 @@ namespace TencentCloud\Dbbrain\V20210527\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 会话统计的维度信息,可以多个维度
+ * 会话统计维度定义。
  *
- * @method string getDimension() 获取维度名称，目前仅支持：SqlTag。
- * @method void setDimension(string $Dimension) 设置维度名称，目前仅支持：SqlTag。
- * @method array getData() 获取SQL 标签过滤与统计信息
-示例：
-
-示例 1：[p=position] 统计包含 p=position 标签的 SQL 会话。
-示例 2：[p] 统计包含 p 标签的 SQL 会话。
-示例 3：[p=position, c=idCard] 统计同时包含 p=position 标签和 c=idCard 标签的 SQL 会话。
- * @method void setData(array $Data) 设置SQL 标签过滤与统计信息
-示例：
-
-示例 1：[p=position] 统计包含 p=position 标签的 SQL 会话。
-示例 2：[p] 统计包含 p 标签的 SQL 会话。
-示例 3：[p=position, c=idCard] 统计同时包含 p=position 标签和 c=idCard 标签的 SQL 会话。
+ * @method string getDimension() 获取<p>维度名称，目前仅支持：SqlTag。</p>
+ * @method void setDimension(string $Dimension) 设置<p>维度名称，目前仅支持：SqlTag。</p>
+ * @method array getData() 获取<p>SQL 标签过滤与统计信息。示例：[&quot;p=position&quot;,&quot;c=idCard&quot;]。</p>
+ * @method void setData(array $Data) 设置<p>SQL 标签过滤与统计信息。示例：[&quot;p=position&quot;,&quot;c=idCard&quot;]。</p>
  */
 class StatDimension extends AbstractModel
 {
     /**
-     * @var string 维度名称，目前仅支持：SqlTag。
+     * @var string <p>维度名称，目前仅支持：SqlTag。</p>
      */
     public $Dimension;
 
     /**
-     * @var array SQL 标签过滤与统计信息
-示例：
-
-示例 1：[p=position] 统计包含 p=position 标签的 SQL 会话。
-示例 2：[p] 统计包含 p 标签的 SQL 会话。
-示例 3：[p=position, c=idCard] 统计同时包含 p=position 标签和 c=idCard 标签的 SQL 会话。
+     * @var array <p>SQL 标签过滤与统计信息。示例：[&quot;p=position&quot;,&quot;c=idCard&quot;]。</p>
      */
     public $Data;
 
     /**
-     * @param string $Dimension 维度名称，目前仅支持：SqlTag。
-     * @param array $Data SQL 标签过滤与统计信息
-示例：
-
-示例 1：[p=position] 统计包含 p=position 标签的 SQL 会话。
-示例 2：[p] 统计包含 p 标签的 SQL 会话。
-示例 3：[p=position, c=idCard] 统计同时包含 p=position 标签和 c=idCard 标签的 SQL 会话。
+     * @param string $Dimension <p>维度名称，目前仅支持：SqlTag。</p>
+     * @param array $Data <p>SQL 标签过滤与统计信息。示例：[&quot;p=position&quot;,&quot;c=idCard&quot;]。</p>
      */
     function __construct()
     {

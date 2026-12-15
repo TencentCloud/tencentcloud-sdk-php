@@ -42,8 +42,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setOverlap(GeneralCardWarnInfo $Overlap) 设置<p>是否重叠</p>
  * @method GeneralCardWarnInfo getWatermark() 获取<p>是否水印</p>
  * @method void setWatermark(GeneralCardWarnInfo $Watermark) 设置<p>是否水印</p>
- * @method GeneralCardWarnInfo getElectron() 获取<p>是否电子证照（目前仅支持电子身份证、电子营业执照识别</p>
- * @method void setElectron(GeneralCardWarnInfo $Electron) 设置<p>是否电子证照（目前仅支持电子身份证、电子营业执照识别</p>
+ * @method GeneralCardWarnInfo getElectron() 获取<p>是否电子证照（目前仅支持电子身份证、电子营业执照识别、电子行驶证、电子驾驶证）</p>
+ * @method void setElectron(GeneralCardWarnInfo $Electron) 设置<p>是否电子证照（目前仅支持电子身份证、电子营业执照识别、电子行驶证、电子驾驶证）</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
@@ -105,7 +105,7 @@ class RecognizeGeneralCardWarnResponse extends AbstractModel
     public $Watermark;
 
     /**
-     * @var GeneralCardWarnInfo <p>是否电子证照（目前仅支持电子身份证、电子营业执照识别</p>
+     * @var GeneralCardWarnInfo <p>是否电子证照（目前仅支持电子身份证、电子营业执照识别、电子行驶证、电子驾驶证）</p>
      */
     public $Electron;
 
@@ -126,7 +126,7 @@ class RecognizeGeneralCardWarnResponse extends AbstractModel
      * @param GeneralCardWarnInfo $Cover <p>是否遮挡</p>
      * @param GeneralCardWarnInfo $Overlap <p>是否重叠</p>
      * @param GeneralCardWarnInfo $Watermark <p>是否水印</p>
-     * @param GeneralCardWarnInfo $Electron <p>是否电子证照（目前仅支持电子身份证、电子营业执照识别</p>
+     * @param GeneralCardWarnInfo $Electron <p>是否电子证照（目前仅支持电子身份证、电子营业执照识别、电子行驶证、电子驾驶证）</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

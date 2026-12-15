@@ -78,6 +78,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setBillingMode(integer $BillingMode) 设置<p>当前计费模式</p><p>枚举值：</p><ul><li>0： 按使用功能计费</li><li>1： 按原始日志量计费（目前仅面向少部分客户支持）</li></ul>
  * @method integer getNewBillingMode() 获取<p>如果有异步任务，任务成功后的新计费模式</p><p>枚举值：</p><ul><li>0： 按使用功能计费</li><li>1： 按原始日志量计费（目前仅面向少部分客户支持）</li></ul>
  * @method void setNewBillingMode(integer $NewBillingMode) 设置<p>如果有异步任务，任务成功后的新计费模式</p><p>枚举值：</p><ul><li>0： 按使用功能计费</li><li>1： 按原始日志量计费（目前仅面向少部分客户支持）</li></ul>
+ * @method boolean getEnableClsAuditLog() 获取<p>是否开启查询记录日志</p>
+ * @method void setEnableClsAuditLog(boolean $EnableClsAuditLog) 设置<p>是否开启查询记录日志</p>
  */
 class TopicInfo extends AbstractModel
 {
@@ -227,6 +229,11 @@ class TopicInfo extends AbstractModel
     public $NewBillingMode;
 
     /**
+     * @var boolean <p>是否开启查询记录日志</p>
+     */
+    public $EnableClsAuditLog;
+
+    /**
      * @param string $LogsetId <p>日志集ID</p>
      * @param string $TopicId <p>主题ID</p>
      * @param string $TopicName <p>主题名称</p>
@@ -256,6 +263,7 @@ class TopicInfo extends AbstractModel
      * @param boolean $IsSourceFrom <p>IsSourceFrom 开启记录公网来源ip和服务端接收时间</p>
      * @param integer $BillingMode <p>当前计费模式</p><p>枚举值：</p><ul><li>0： 按使用功能计费</li><li>1： 按原始日志量计费（目前仅面向少部分客户支持）</li></ul>
      * @param integer $NewBillingMode <p>如果有异步任务，任务成功后的新计费模式</p><p>枚举值：</p><ul><li>0： 按使用功能计费</li><li>1： 按原始日志量计费（目前仅面向少部分客户支持）</li></ul>
+     * @param boolean $EnableClsAuditLog <p>是否开启查询记录日志</p>
      */
     function __construct()
     {
@@ -391,6 +399,10 @@ class TopicInfo extends AbstractModel
 
         if (array_key_exists("NewBillingMode",$param) and $param["NewBillingMode"] !== null) {
             $this->NewBillingMode = $param["NewBillingMode"];
+        }
+
+        if (array_key_exists("EnableClsAuditLog",$param) and $param["EnableClsAuditLog"] !== null) {
+            $this->EnableClsAuditLog = $param["EnableClsAuditLog"];
         }
     }
 }

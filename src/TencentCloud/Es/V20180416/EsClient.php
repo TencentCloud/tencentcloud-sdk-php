@@ -123,6 +123,7 @@ use TencentCloud\Es\V20180416\Models as Models;
  * @method Models\UpdateLogstashPipelineDescResponse UpdateLogstashPipelineDesc(Models\UpdateLogstashPipelineDescRequest $req) 用于更新管道描述信息
  * @method Models\UpdatePluginsResponse UpdatePlugins(Models\UpdatePluginsRequest $req) 变更插件列表
  * @method Models\UpdateRequestTargetNodeTypesResponse UpdateRequestTargetNodeTypes(Models\UpdateRequestTargetNodeTypesRequest $req) 更新接收客户端请求的节点类型
+ * @method Models\UpdateServerlessDiResponse UpdateServerlessDi(Models\UpdateServerlessDiRequest $req) 更新serverless数据接入
  * @method Models\UpdateServerlessInstanceResponse UpdateServerlessInstance(Models\UpdateServerlessInstanceRequest $req) 更新Serverless索引
  * @method Models\UpdateServerlessSpaceResponse UpdateServerlessSpace(Models\UpdateServerlessSpaceRequest $req) 更新Serverless索引空间
  * @method Models\UpgradeInstanceResponse UpgradeInstance(Models\UpgradeInstanceRequest $req) 升级ES集群版本

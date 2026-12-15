@@ -42,6 +42,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDNSConfig(DNSConfig $DNSConfig) 设置<p>沙箱 DNS 配置</p>
  * @method SecurityContext getSecurityContext() 获取<p>沙箱安全上下文</p>
  * @method void setSecurityContext(SecurityContext $SecurityContext) 设置<p>沙箱安全上下文</p>
+ * @method LivenessProbeConfiguration getLivenessProbe() 获取<p>已保存的业务容器 HTTP 存活探针配置</p><p>未声明时省略此字段。重启策略为 Never 时，返回配置不代表正在执行存活探测。</p>
+ * @method void setLivenessProbe(LivenessProbeConfiguration $LivenessProbe) 设置<p>已保存的业务容器 HTTP 存活探针配置</p><p>未声明时省略此字段。重启策略为 Never 时，返回配置不代表正在执行存活探测。</p>
+ * @method string getRestartPolicy() 获取<p>已保存的业务容器重启策略</p><p>枚举值：</p><ul><li>Always： 存活探测连续失败达到阈值时，按重启配置自动重启业务容器。</li><li>Never： 不自动重启业务容器。当前仅保存存活探针配置，不执行业务存活探测。</li></ul><p>未声明策略时可省略此字段。</p>
+ * @method void setRestartPolicy(string $RestartPolicy) 设置<p>已保存的业务容器重启策略</p><p>枚举值：</p><ul><li>Always： 存活探测连续失败达到阈值时，按重启配置自动重启业务容器。</li><li>Never： 不自动重启业务容器。当前仅保存存活探针配置，不执行业务存活探测。</li></ul><p>未声明策略时可省略此字段。</p>
+ * @method RestartConfiguration getRestartConfig() 获取<p>已保存的业务容器自动重启配置</p><p>未指定的子字段不返回。MaxRestarts 为 0 表示重启次数不限。</p>
+ * @method void setRestartConfig(RestartConfiguration $RestartConfig) 设置<p>已保存的业务容器自动重启配置</p><p>未指定的子字段不返回。MaxRestarts 为 0 表示重启次数不限。</p>
  */
 class CustomConfigurationDetail extends AbstractModel
 {
@@ -101,6 +107,21 @@ class CustomConfigurationDetail extends AbstractModel
     public $SecurityContext;
 
     /**
+     * @var LivenessProbeConfiguration <p>已保存的业务容器 HTTP 存活探针配置</p><p>未声明时省略此字段。重启策略为 Never 时，返回配置不代表正在执行存活探测。</p>
+     */
+    public $LivenessProbe;
+
+    /**
+     * @var string <p>已保存的业务容器重启策略</p><p>枚举值：</p><ul><li>Always： 存活探测连续失败达到阈值时，按重启配置自动重启业务容器。</li><li>Never： 不自动重启业务容器。当前仅保存存活探针配置，不执行业务存活探测。</li></ul><p>未声明策略时可省略此字段。</p>
+     */
+    public $RestartPolicy;
+
+    /**
+     * @var RestartConfiguration <p>已保存的业务容器自动重启配置</p><p>未指定的子字段不返回。MaxRestarts 为 0 表示重启次数不限。</p>
+     */
+    public $RestartConfig;
+
+    /**
      * @param string $Image <p>镜像地址</p>
      * @param string $ImageRegistryType <p>镜像仓库类型：<code>enterprise</code>、<code>personal</code>、<code>custom</code>。</p><p>枚举值：</p><ul><li>enterprise： TCR 企业容器镜像服务</li><li>personal： CCR 个人容器镜像服务</li></ul>
      * @param string $ImageDigest <p>镜像 Digest</p>
@@ -112,6 +133,9 @@ class CustomConfigurationDetail extends AbstractModel
      * @param ProbeConfiguration $Probe <p>探针配置</p>
      * @param DNSConfig $DNSConfig <p>沙箱 DNS 配置</p>
      * @param SecurityContext $SecurityContext <p>沙箱安全上下文</p>
+     * @param LivenessProbeConfiguration $LivenessProbe <p>已保存的业务容器 HTTP 存活探针配置</p><p>未声明时省略此字段。重启策略为 Never 时，返回配置不代表正在执行存活探测。</p>
+     * @param string $RestartPolicy <p>已保存的业务容器重启策略</p><p>枚举值：</p><ul><li>Always： 存活探测连续失败达到阈值时，按重启配置自动重启业务容器。</li><li>Never： 不自动重启业务容器。当前仅保存存活探针配置，不执行业务存活探测。</li></ul><p>未声明策略时可省略此字段。</p>
+     * @param RestartConfiguration $RestartConfig <p>已保存的业务容器自动重启配置</p><p>未指定的子字段不返回。MaxRestarts 为 0 表示重启次数不限。</p>
      */
     function __construct()
     {
@@ -182,6 +206,20 @@ class CustomConfigurationDetail extends AbstractModel
         if (array_key_exists("SecurityContext",$param) and $param["SecurityContext"] !== null) {
             $this->SecurityContext = new SecurityContext();
             $this->SecurityContext->deserialize($param["SecurityContext"]);
+        }
+
+        if (array_key_exists("LivenessProbe",$param) and $param["LivenessProbe"] !== null) {
+            $this->LivenessProbe = new LivenessProbeConfiguration();
+            $this->LivenessProbe->deserialize($param["LivenessProbe"]);
+        }
+
+        if (array_key_exists("RestartPolicy",$param) and $param["RestartPolicy"] !== null) {
+            $this->RestartPolicy = $param["RestartPolicy"];
+        }
+
+        if (array_key_exists("RestartConfig",$param) and $param["RestartConfig"] !== null) {
+            $this->RestartConfig = new RestartConfiguration();
+            $this->RestartConfig->deserialize($param["RestartConfig"]);
         }
     }
 }

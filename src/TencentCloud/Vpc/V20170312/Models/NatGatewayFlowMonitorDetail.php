@@ -20,66 +20,82 @@ use TencentCloud\Common\AbstractModel;
 /**
  * nat网关流量监控明细。
  *
- * @method string getPrivateIpAddress() 获取来源`IP`。
- * @method void setPrivateIpAddress(string $PrivateIpAddress) 设置来源`IP`。
- * @method integer getInPkg() 获取入包量。
- * @method void setInPkg(integer $InPkg) 设置入包量。
- * @method integer getOutPkg() 获取出包量。
- * @method void setOutPkg(integer $OutPkg) 设置出包量。
- * @method integer getInTraffic() 获取入流量，单位：`Byte`。
- * @method void setInTraffic(integer $InTraffic) 设置入流量，单位：`Byte`。
- * @method integer getOutTraffic() 获取出流量，单位：`Byte`。
- * @method void setOutTraffic(integer $OutTraffic) 设置出流量，单位：`Byte`。
- * @method integer getConcurrentConnectionCount() 获取并发连接数。仅标准型nat支持此参数。
- * @method void setConcurrentConnectionCount(integer $ConcurrentConnectionCount) 设置并发连接数。仅标准型nat支持此参数。
- * @method integer getNewConnectionRate() 获取新建连接速率。仅标准型nat支持此参数。
- * @method void setNewConnectionRate(integer $NewConnectionRate) 设置新建连接速率。仅标准型nat支持此参数。
+ * @method string getPrivateIpAddress() 获取<p>来源<code>IP</code>。</p>
+ * @method void setPrivateIpAddress(string $PrivateIpAddress) 设置<p>来源<code>IP</code>。</p>
+ * @method integer getInPkg() 获取<p>入包量。</p>
+ * @method void setInPkg(integer $InPkg) 设置<p>入包量。</p>
+ * @method integer getOutPkg() 获取<p>出包量。</p>
+ * @method void setOutPkg(integer $OutPkg) 设置<p>出包量。</p>
+ * @method integer getInTraffic() 获取<p>入流量，单位：<code>Byte</code>。</p>
+ * @method void setInTraffic(integer $InTraffic) 设置<p>入流量，单位：<code>Byte</code>。</p>
+ * @method integer getOutTraffic() 获取<p>出流量，单位：<code>Byte</code>。</p>
+ * @method void setOutTraffic(integer $OutTraffic) 设置<p>出流量，单位：<code>Byte</code>。</p>
+ * @method integer getConcurrentConnectionCount() 获取<p>并发连接数。仅标准型nat支持此参数。</p>
+ * @method void setConcurrentConnectionCount(integer $ConcurrentConnectionCount) 设置<p>并发连接数。仅标准型nat支持此参数。</p>
+ * @method integer getNewConnectionRate() 获取<p>新建连接速率。仅标准型nat支持此参数。</p>
+ * @method void setNewConnectionRate(integer $NewConnectionRate) 设置<p>新建连接速率。仅标准型nat支持此参数。</p>
+ * @method float getInBandwidthLimit() 获取<p>入方向带宽限速值。当值为 -1 时，表示未限速；当值大于等于 0 时，表示入方向带宽限速上限。</p><p>单位：Mbps</p><p>默认值：-1</p>
+ * @method void setInBandwidthLimit(float $InBandwidthLimit) 设置<p>入方向带宽限速值。当值为 -1 时，表示未限速；当值大于等于 0 时，表示入方向带宽限速上限。</p><p>单位：Mbps</p><p>默认值：-1</p>
+ * @method float getOutBandwidthLimit() 获取<p>出方向带宽限速值。当值为 -1 时，表示未限速；当值大于等于 0 时，表示出方向带宽限速上限。</p><p>单位：Mbps</p><p>默认值：-1</p>
+ * @method void setOutBandwidthLimit(float $OutBandwidthLimit) 设置<p>出方向带宽限速值。当值为 -1 时，表示未限速；当值大于等于 0 时，表示出方向带宽限速上限。</p><p>单位：Mbps</p><p>默认值：-1</p>
  */
 class NatGatewayFlowMonitorDetail extends AbstractModel
 {
     /**
-     * @var string 来源`IP`。
+     * @var string <p>来源<code>IP</code>。</p>
      */
     public $PrivateIpAddress;
 
     /**
-     * @var integer 入包量。
+     * @var integer <p>入包量。</p>
      */
     public $InPkg;
 
     /**
-     * @var integer 出包量。
+     * @var integer <p>出包量。</p>
      */
     public $OutPkg;
 
     /**
-     * @var integer 入流量，单位：`Byte`。
+     * @var integer <p>入流量，单位：<code>Byte</code>。</p>
      */
     public $InTraffic;
 
     /**
-     * @var integer 出流量，单位：`Byte`。
+     * @var integer <p>出流量，单位：<code>Byte</code>。</p>
      */
     public $OutTraffic;
 
     /**
-     * @var integer 并发连接数。仅标准型nat支持此参数。
+     * @var integer <p>并发连接数。仅标准型nat支持此参数。</p>
      */
     public $ConcurrentConnectionCount;
 
     /**
-     * @var integer 新建连接速率。仅标准型nat支持此参数。
+     * @var integer <p>新建连接速率。仅标准型nat支持此参数。</p>
      */
     public $NewConnectionRate;
 
     /**
-     * @param string $PrivateIpAddress 来源`IP`。
-     * @param integer $InPkg 入包量。
-     * @param integer $OutPkg 出包量。
-     * @param integer $InTraffic 入流量，单位：`Byte`。
-     * @param integer $OutTraffic 出流量，单位：`Byte`。
-     * @param integer $ConcurrentConnectionCount 并发连接数。仅标准型nat支持此参数。
-     * @param integer $NewConnectionRate 新建连接速率。仅标准型nat支持此参数。
+     * @var float <p>入方向带宽限速值。当值为 -1 时，表示未限速；当值大于等于 0 时，表示入方向带宽限速上限。</p><p>单位：Mbps</p><p>默认值：-1</p>
+     */
+    public $InBandwidthLimit;
+
+    /**
+     * @var float <p>出方向带宽限速值。当值为 -1 时，表示未限速；当值大于等于 0 时，表示出方向带宽限速上限。</p><p>单位：Mbps</p><p>默认值：-1</p>
+     */
+    public $OutBandwidthLimit;
+
+    /**
+     * @param string $PrivateIpAddress <p>来源<code>IP</code>。</p>
+     * @param integer $InPkg <p>入包量。</p>
+     * @param integer $OutPkg <p>出包量。</p>
+     * @param integer $InTraffic <p>入流量，单位：<code>Byte</code>。</p>
+     * @param integer $OutTraffic <p>出流量，单位：<code>Byte</code>。</p>
+     * @param integer $ConcurrentConnectionCount <p>并发连接数。仅标准型nat支持此参数。</p>
+     * @param integer $NewConnectionRate <p>新建连接速率。仅标准型nat支持此参数。</p>
+     * @param float $InBandwidthLimit <p>入方向带宽限速值。当值为 -1 时，表示未限速；当值大于等于 0 时，表示入方向带宽限速上限。</p><p>单位：Mbps</p><p>默认值：-1</p>
+     * @param float $OutBandwidthLimit <p>出方向带宽限速值。当值为 -1 时，表示未限速；当值大于等于 0 时，表示出方向带宽限速上限。</p><p>单位：Mbps</p><p>默认值：-1</p>
      */
     function __construct()
     {
@@ -120,6 +136,14 @@ class NatGatewayFlowMonitorDetail extends AbstractModel
 
         if (array_key_exists("NewConnectionRate",$param) and $param["NewConnectionRate"] !== null) {
             $this->NewConnectionRate = $param["NewConnectionRate"];
+        }
+
+        if (array_key_exists("InBandwidthLimit",$param) and $param["InBandwidthLimit"] !== null) {
+            $this->InBandwidthLimit = $param["InBandwidthLimit"];
+        }
+
+        if (array_key_exists("OutBandwidthLimit",$param) and $param["OutBandwidthLimit"] !== null) {
+            $this->OutBandwidthLimit = $param["OutBandwidthLimit"];
         }
     }
 }

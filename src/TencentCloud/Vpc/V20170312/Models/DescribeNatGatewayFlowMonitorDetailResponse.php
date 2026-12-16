@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeNatGatewayFlowMonitorDetail返回参数结构体
  *
- * @method integer getTotalCount() 获取符合条件的对象数。
- * @method void setTotalCount(integer $TotalCount) 设置符合条件的对象数。
- * @method array getNatGatewayFlowMonitorDetailSet() 获取网关流量监控明细。
- * @method void setNatGatewayFlowMonitorDetailSet(array $NatGatewayFlowMonitorDetailSet) 设置网关流量监控明细。
+ * @method integer getTotalCount() 获取<p>符合条件的对象数。</p>
+ * @method void setTotalCount(integer $TotalCount) 设置<p>符合条件的对象数。</p>
+ * @method array getNatGatewayFlowMonitorDetailSet() 获取<p>网关流量监控明细。</p>
+ * @method void setNatGatewayFlowMonitorDetailSet(array $NatGatewayFlowMonitorDetailSet) 设置<p>网关流量监控明细。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeNatGatewayFlowMonitorDetailResponse extends AbstractModel
 {
     /**
-     * @var integer 符合条件的对象数。
+     * @var integer <p>符合条件的对象数。</p>
      */
     public $TotalCount;
 
     /**
-     * @var array 网关流量监控明细。
+     * @var array <p>网关流量监控明细。</p>
      */
     public $NatGatewayFlowMonitorDetailSet;
 
@@ -45,8 +45,8 @@ class DescribeNatGatewayFlowMonitorDetailResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $TotalCount 符合条件的对象数。
-     * @param array $NatGatewayFlowMonitorDetailSet 网关流量监控明细。
+     * @param integer $TotalCount <p>符合条件的对象数。</p>
+     * @param array $NatGatewayFlowMonitorDetailSet <p>网关流量监控明细。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

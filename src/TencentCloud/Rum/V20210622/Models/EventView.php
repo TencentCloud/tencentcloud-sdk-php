@@ -110,6 +110,8 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setTags(array $Tags) 设置<p>标签</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getRawResourceUrl() 获取<p>原始URL</p>
+ * @method void setRawResourceUrl(string $RawResourceUrl) 设置<p>原始URL</p>
  */
 class EventView extends AbstractModel
 {
@@ -319,6 +321,11 @@ class EventView extends AbstractModel
     public $Tags;
 
     /**
+     * @var string <p>原始URL</p>
+     */
+    public $RawResourceUrl;
+
+    /**
      * @param string $AppId <p>应用 ID</p>
      * @param string $EventId <p>事件 ID</p>
      * @param string $ViewId <p>视图 ID</p>
@@ -364,6 +371,7 @@ class EventView extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param array $Tags <p>标签</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $RawResourceUrl <p>原始URL</p>
      */
     function __construct()
     {
@@ -561,6 +569,10 @@ class EventView extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->Tags, $obj);
             }
+        }
+
+        if (array_key_exists("RawResourceUrl",$param) and $param["RawResourceUrl"] !== null) {
+            $this->RawResourceUrl = $param["RawResourceUrl"];
         }
     }
 }

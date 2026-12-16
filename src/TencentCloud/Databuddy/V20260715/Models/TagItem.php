@@ -48,6 +48,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSecurityTypes(array $SecurityTypes) 设置安全规范类型（仅Type=4有效）；枚举值：PII/GDPR/HIPAA/PCI-DSS/CCPA/PDPA
  * @method TagMaskPolicyBrief getMaskPolicy() 获取关联的脱敏策略简要信息（仅Type=4时回填）
  * @method void setMaskPolicy(TagMaskPolicyBrief $MaskPolicy) 设置关联的脱敏策略简要信息（仅Type=4时回填）
+ * @method boolean getIsDeleted() 获取是否已软删进回收站（v3.5 新增）；ListTags 恒返回 false（回收站不通过 OpenAPI 暴露）
+ * @method void setIsDeleted(boolean $IsDeleted) 设置是否已软删进回收站（v3.5 新增）；ListTags 恒返回 false（回收站不通过 OpenAPI 暴露）
+ * @method string getDeletedBy() 获取删除人 UIN（仅 IsDeleted=true 时有值）
+ * @method void setDeletedBy(string $DeletedBy) 设置删除人 UIN（仅 IsDeleted=true 时有值）
+ * @method string getDeletedTime() 获取删除时间（13 位毫秒时间戳，仅 IsDeleted=true 时有值；0 表示未知）
+ * @method void setDeletedTime(string $DeletedTime) 设置删除时间（13 位毫秒时间戳，仅 IsDeleted=true 时有值；0 表示未知）
  */
 class TagItem extends AbstractModel
 {
@@ -122,6 +128,21 @@ class TagItem extends AbstractModel
     public $MaskPolicy;
 
     /**
+     * @var boolean 是否已软删进回收站（v3.5 新增）；ListTags 恒返回 false（回收站不通过 OpenAPI 暴露）
+     */
+    public $IsDeleted;
+
+    /**
+     * @var string 删除人 UIN（仅 IsDeleted=true 时有值）
+     */
+    public $DeletedBy;
+
+    /**
+     * @var string 删除时间（13 位毫秒时间戳，仅 IsDeleted=true 时有值；0 表示未知）
+     */
+    public $DeletedTime;
+
+    /**
      * @param string $TagId 标签主键ID
      * @param string $TagName 标签名称
      * @param string $Description 标签描述
@@ -136,6 +157,9 @@ class TagItem extends AbstractModel
      * @param integer $SourceType 标签来源类型：1-系统，2-自定义
      * @param array $SecurityTypes 安全规范类型（仅Type=4有效）；枚举值：PII/GDPR/HIPAA/PCI-DSS/CCPA/PDPA
      * @param TagMaskPolicyBrief $MaskPolicy 关联的脱敏策略简要信息（仅Type=4时回填）
+     * @param boolean $IsDeleted 是否已软删进回收站（v3.5 新增）；ListTags 恒返回 false（回收站不通过 OpenAPI 暴露）
+     * @param string $DeletedBy 删除人 UIN（仅 IsDeleted=true 时有值）
+     * @param string $DeletedTime 删除时间（13 位毫秒时间戳，仅 IsDeleted=true 时有值；0 表示未知）
      */
     function __construct()
     {
@@ -210,6 +234,18 @@ class TagItem extends AbstractModel
         if (array_key_exists("MaskPolicy",$param) and $param["MaskPolicy"] !== null) {
             $this->MaskPolicy = new TagMaskPolicyBrief();
             $this->MaskPolicy->deserialize($param["MaskPolicy"]);
+        }
+
+        if (array_key_exists("IsDeleted",$param) and $param["IsDeleted"] !== null) {
+            $this->IsDeleted = $param["IsDeleted"];
+        }
+
+        if (array_key_exists("DeletedBy",$param) and $param["DeletedBy"] !== null) {
+            $this->DeletedBy = $param["DeletedBy"];
+        }
+
+        if (array_key_exists("DeletedTime",$param) and $param["DeletedTime"] !== null) {
+            $this->DeletedTime = $param["DeletedTime"];
         }
     }
 }

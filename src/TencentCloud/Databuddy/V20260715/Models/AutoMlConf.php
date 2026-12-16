@@ -18,12 +18,12 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * AutoML配置
+ * AutoML配置（仅 Type 为 CLASSIFICATION/REGRESSION/FORECASTING 时需要）。未传时默认值：MaxRuntimeMinutes=60、MaxRunCount=100、MaxConcurrency=1；EvaluationMetric 与 SearchSpace 的默认值见字段说明
  *
- * @method string getEvaluationMetric() 获取评估指标：acc/auc/f1/mse/mae/rmse
- * @method void setEvaluationMetric(string $EvaluationMetric) 设置评估指标：acc/auc/f1/mse/mae/rmse
- * @method array getSearchSpace() 获取搜索空间列表
- * @method void setSearchSpace(array $SearchSpace) 设置搜索空间列表
+ * @method string getEvaluationMetric() 获取评估指标（必填）。取值范围随实验类型不同：CLASSIFICATION：auto/f1/log_loss/precision/accuracy/roc_auc/rmse/mae（默认 auto，等价 log_loss）；REGRESSION：auto/deviance/rmse/mae/r2/mse（默认 auto，等价 deviance）；FORECASTING：smape/mse/rmse/mae/mdape（默认 smape）
+ * @method void setEvaluationMetric(string $EvaluationMetric) 设置评估指标（必填）。取值范围随实验类型不同：CLASSIFICATION：auto/f1/log_loss/precision/accuracy/roc_auc/rmse/mae（默认 auto，等价 log_loss）；REGRESSION：auto/deviance/rmse/mae/r2/mse（默认 auto，等价 deviance）；FORECASTING：smape/mse/rmse/mae/mdape（默认 smape）
+ * @method array getSearchSpace() 获取搜索空间算法框架列表（必填）。取值范围随实验类型不同：CLASSIFICATION、REGRESSION：sklearn/xgboost/lightgbm；FORECASTING：Prophet/ARIMA/Deep-AR。未传或为空时默认使用该实验类型支持的全部算法
+ * @method void setSearchSpace(array $SearchSpace) 设置搜索空间算法框架列表（必填）。取值范围随实验类型不同：CLASSIFICATION、REGRESSION：sklearn/xgboost/lightgbm；FORECASTING：Prophet/ARIMA/Deep-AR。未传或为空时默认使用该实验类型支持的全部算法
  * @method integer getMaxRuntimeMinutes() 获取最大运行时间（分钟），默认60
  * @method void setMaxRuntimeMinutes(integer $MaxRuntimeMinutes) 设置最大运行时间（分钟），默认60
  * @method integer getMaxRunCount() 获取最大运行次数，默认100
@@ -34,12 +34,12 @@ use TencentCloud\Common\AbstractModel;
 class AutoMlConf extends AbstractModel
 {
     /**
-     * @var string 评估指标：acc/auc/f1/mse/mae/rmse
+     * @var string 评估指标（必填）。取值范围随实验类型不同：CLASSIFICATION：auto/f1/log_loss/precision/accuracy/roc_auc/rmse/mae（默认 auto，等价 log_loss）；REGRESSION：auto/deviance/rmse/mae/r2/mse（默认 auto，等价 deviance）；FORECASTING：smape/mse/rmse/mae/mdape（默认 smape）
      */
     public $EvaluationMetric;
 
     /**
-     * @var array 搜索空间列表
+     * @var array 搜索空间算法框架列表（必填）。取值范围随实验类型不同：CLASSIFICATION、REGRESSION：sklearn/xgboost/lightgbm；FORECASTING：Prophet/ARIMA/Deep-AR。未传或为空时默认使用该实验类型支持的全部算法
      */
     public $SearchSpace;
 
@@ -59,8 +59,8 @@ class AutoMlConf extends AbstractModel
     public $MaxConcurrency;
 
     /**
-     * @param string $EvaluationMetric 评估指标：acc/auc/f1/mse/mae/rmse
-     * @param array $SearchSpace 搜索空间列表
+     * @param string $EvaluationMetric 评估指标（必填）。取值范围随实验类型不同：CLASSIFICATION：auto/f1/log_loss/precision/accuracy/roc_auc/rmse/mae（默认 auto，等价 log_loss）；REGRESSION：auto/deviance/rmse/mae/r2/mse（默认 auto，等价 deviance）；FORECASTING：smape/mse/rmse/mae/mdape（默认 smape）
+     * @param array $SearchSpace 搜索空间算法框架列表（必填）。取值范围随实验类型不同：CLASSIFICATION、REGRESSION：sklearn/xgboost/lightgbm；FORECASTING：Prophet/ARIMA/Deep-AR。未传或为空时默认使用该实验类型支持的全部算法
      * @param integer $MaxRuntimeMinutes 最大运行时间（分钟），默认60
      * @param integer $MaxRunCount 最大运行次数，默认100
      * @param integer $MaxConcurrency 最大运行并发，默认1，最大100

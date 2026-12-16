@@ -18,28 +18,28 @@ namespace TencentCloud\Databuddy\V20260715\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 实验标签
+ * 实验标签（调用方自定义的 key/value 键值对，非数据资产标签）
  *
- * @method string getKey() 获取标签键
- * @method void setKey(string $Key) 设置标签键
- * @method string getValue() 获取标签值
- * @method void setValue(string $Value) 设置标签值
+ * @method string getKey() 获取标签键（调用方自定义，系统保留 key 会被忽略）
+ * @method void setKey(string $Key) 设置标签键（调用方自定义，系统保留 key 会被忽略）
+ * @method string getValue() 获取标签值（调用方自定义）
+ * @method void setValue(string $Value) 设置标签值（调用方自定义）
  */
 class ExperimentTag extends AbstractModel
 {
     /**
-     * @var string 标签键
+     * @var string 标签键（调用方自定义，系统保留 key 会被忽略）
      */
     public $Key;
 
     /**
-     * @var string 标签值
+     * @var string 标签值（调用方自定义）
      */
     public $Value;
 
     /**
-     * @param string $Key 标签键
-     * @param string $Value 标签值
+     * @param string $Key 标签键（调用方自定义，系统保留 key 会被忽略）
+     * @param string $Value 标签值（调用方自定义）
      */
     function __construct()
     {

@@ -57,6 +57,7 @@ use TencentCloud\Trtc\V20190722\Models as Models;
 * 指定存储参数（SliceStorageParams）来指定上传到您希望的云存储，目前支持腾讯云（对象存储COS）和第三方AWS
  * @method Models\CreateCloudTranscriptionResponse CreateCloudTranscription(Models\CreateCloudTranscriptionRequest $req) 接口说明：
 启动云端转录功能。
+ * @method Models\CreateImageModerationSyncResponse CreateImageModerationSync(Models\CreateImageModerationSyncRequest $req) 图片同步内容理解接口
  * @method Models\CreateLiveStreamModerationResponse CreateLiveStreamModeration(Models\CreateLiveStreamModerationRequest $req) 启动一路直播流审核。服务端异步拉流、定频截帧、音频切片、送审，通过回调返回结果。一次一个任务（一路流）。您可以通过此接口实现如下目标：
 ●指定内容参数（LiveModerationParams）来指定内容理解需要的详细参数。
 ●指定存储参数（LiveModerationStorageParams）将命中的切片文件指定上传到您希望的云存储，目前支持腾讯云（对象存储COS）以及第三方AWS（S3）和阿里云（OSS）

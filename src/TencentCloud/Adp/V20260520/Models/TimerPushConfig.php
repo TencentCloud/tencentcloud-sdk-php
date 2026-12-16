@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * TimerPushConfig
  *
- * @method integer getPushChannel() 获取<p>枚举值:<br>| uint | 描述 |<br>| --- | --- |<br>| 0 |  |<br>| 1 | 不推送 |<br>| 2 | 微信公众号 |<br>| 3 | 企业微信 AI 机器人 |</p>
- * @method void setPushChannel(integer $PushChannel) 设置<p>枚举值:<br>| uint | 描述 |<br>| --- | --- |<br>| 0 |  |<br>| 1 | 不推送 |<br>| 2 | 微信公众号 |<br>| 3 | 企业微信 AI 机器人 |</p>
+ * @method integer getPushChannel() 获取<p>枚举值:<br>| uint | 描述 |<br>| --- | --- |<br>| 0 |  |<br>| 1 | 不推送 |<br>| 2 | 微信公众号 |<br>| 3 | 企业微信 AI 机器人 |<br>| 4 | 企业微信 webhook 推送机器人 |<br>| 5 | 钉钉机器人 |<br>| 6 | 飞书机器人 |</p>
+ * @method void setPushChannel(integer $PushChannel) 设置<p>枚举值:<br>| uint | 描述 |<br>| --- | --- |<br>| 0 |  |<br>| 1 | 不推送 |<br>| 2 | 微信公众号 |<br>| 3 | 企业微信 AI 机器人 |<br>| 4 | 企业微信 webhook 推送机器人 |<br>| 5 | 钉钉机器人 |<br>| 6 | 飞书机器人 |</p>
  * @method string getPushTargetId() 获取<p>推送会话ID</p>
  * @method void setPushTargetId(string $PushTargetId) 设置<p>推送会话ID</p>
  * @method integer getPushTargetType() 获取<p>枚举值:<br>| uint | 描述 |<br>| --- | --- |<br>| 0 |  |<br>| 1 | 用户 (微信公众号 openid) |<br>| 2 | 群聊 (企微机器人 chat_id) |</p>
@@ -32,7 +32,7 @@ use TencentCloud\Common\AbstractModel;
 class TimerPushConfig extends AbstractModel
 {
     /**
-     * @var integer <p>枚举值:<br>| uint | 描述 |<br>| --- | --- |<br>| 0 |  |<br>| 1 | 不推送 |<br>| 2 | 微信公众号 |<br>| 3 | 企业微信 AI 机器人 |</p>
+     * @var integer <p>枚举值:<br>| uint | 描述 |<br>| --- | --- |<br>| 0 |  |<br>| 1 | 不推送 |<br>| 2 | 微信公众号 |<br>| 3 | 企业微信 AI 机器人 |<br>| 4 | 企业微信 webhook 推送机器人 |<br>| 5 | 钉钉机器人 |<br>| 6 | 飞书机器人 |</p>
      */
     public $PushChannel;
 
@@ -52,7 +52,7 @@ class TimerPushConfig extends AbstractModel
     public $PushWebhookUrl;
 
     /**
-     * @param integer $PushChannel <p>枚举值:<br>| uint | 描述 |<br>| --- | --- |<br>| 0 |  |<br>| 1 | 不推送 |<br>| 2 | 微信公众号 |<br>| 3 | 企业微信 AI 机器人 |</p>
+     * @param integer $PushChannel <p>枚举值:<br>| uint | 描述 |<br>| --- | --- |<br>| 0 |  |<br>| 1 | 不推送 |<br>| 2 | 微信公众号 |<br>| 3 | 企业微信 AI 机器人 |<br>| 4 | 企业微信 webhook 推送机器人 |<br>| 5 | 钉钉机器人 |<br>| 6 | 飞书机器人 |</p>
      * @param string $PushTargetId <p>推送会话ID</p>
      * @param integer $PushTargetType <p>枚举值:<br>| uint | 描述 |<br>| --- | --- |<br>| 0 |  |<br>| 1 | 用户 (微信公众号 openid) |<br>| 2 | 群聊 (企微机器人 chat_id) |</p>
      * @param string $PushWebhookUrl <p>推送webhook的url</p>

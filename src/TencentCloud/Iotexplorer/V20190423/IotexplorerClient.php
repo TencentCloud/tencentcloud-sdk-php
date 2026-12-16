@@ -114,6 +114,7 @@ use TencentCloud\Iotexplorer\V20190423\Models as Models;
  * @method Models\CreateTopicPolicyResponse CreateTopicPolicy(Models\CreateTopicPolicyRequest $req) 本接口（CreateTopicPolicy）用于创建一个Topic
  * @method Models\CreateTopicRuleResponse CreateTopicRule(Models\CreateTopicRuleRequest $req) 创建规则
  * @method Models\DeleteCloudStorageEventResponse DeleteCloudStorageEvent(Models\DeleteCloudStorageEventRequest $req) 删除云存事件
+ * @method Models\DeleteCloudStorageVideoResponse DeleteCloudStorageVideo(Models\DeleteCloudStorageVideoRequest $req) 删除云存视频
  * @method Models\DeleteDeviceResponse DeleteDevice(Models\DeleteDeviceRequest $req) 删除设备
  * @method Models\DeleteDeviceSDPResponse DeleteDeviceSDP(Models\DeleteDeviceSDPRequest $req) 删除设备SDP应答，此接口调用是手动结束设备后台推拉流信息，快速响应挂断需求。
  * @method Models\DeleteDevicesResponse DeleteDevices(Models\DeleteDevicesRequest $req) 批量删除设备

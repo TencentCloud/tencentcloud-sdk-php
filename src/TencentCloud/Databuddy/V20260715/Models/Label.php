@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 标签列信息
  *
- * @method string getColumnName() 获取列名
- * @method void setColumnName(string $ColumnName) 设置列名
+ * @method string getColumnName() 获取列名，可通过 GetTable 接口获取（返回 Table.Columns[].Name）
+ * @method void setColumnName(string $ColumnName) 设置列名，可通过 GetTable 接口获取（返回 Table.Columns[].Name）
  * @method string getMissingValueImputation() 获取缺失值填充
  * @method void setMissingValueImputation(string $MissingValueImputation) 设置缺失值填充
  * @method string getFormat() 获取数据格式
@@ -30,7 +30,7 @@ use TencentCloud\Common\AbstractModel;
 class Label extends AbstractModel
 {
     /**
-     * @var string 列名
+     * @var string 列名，可通过 GetTable 接口获取（返回 Table.Columns[].Name）
      */
     public $ColumnName;
 
@@ -45,7 +45,7 @@ class Label extends AbstractModel
     public $Format;
 
     /**
-     * @param string $ColumnName 列名
+     * @param string $ColumnName 列名，可通过 GetTable 接口获取（返回 Table.Columns[].Name）
      * @param string $MissingValueImputation 缺失值填充
      * @param string $Format 数据格式
      */

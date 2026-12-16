@@ -98,6 +98,8 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method array getTags() 获取<p>事件标签列表。APM 全链路时包含 Key=trace_id，Value 为 32 位 hex TraceId（不是整段 traceparent）。无标签时省略或空数组。</p>
  * @method void setTags(array $Tags) 设置<p>事件标签列表。APM 全链路时包含 Key=trace_id，Value 为 32 位 hex TraceId（不是整段 traceparent）。无标签时省略或空数组。</p>
+ * @method string getRawResourceUrl() 获取<p>原始URL</p>
+ * @method void setRawResourceUrl(string $RawResourceUrl) 设置<p>原始URL</p>
  */
 class ExplorationEventItem extends AbstractModel
 {
@@ -281,6 +283,11 @@ class ExplorationEventItem extends AbstractModel
     public $Tags;
 
     /**
+     * @var string <p>原始URL</p>
+     */
+    public $RawResourceUrl;
+
+    /**
      * @param string $EventId <p>事件 ID</p>
      * @param string $EventType <p>事件类型</p>
      * @param string $EventName <p>事件名</p>
@@ -320,6 +327,7 @@ class ExplorationEventItem extends AbstractModel
      * @param array $ExceptionStacks <p>异常栈摘要</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param array $Tags <p>事件标签列表。APM 全链路时包含 Key=trace_id，Value 为 32 位 hex TraceId（不是整段 traceparent）。无标签时省略或空数组。</p>
+     * @param string $RawResourceUrl <p>原始URL</p>
      */
     function __construct()
     {
@@ -492,6 +500,10 @@ class ExplorationEventItem extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->Tags, $obj);
             }
+        }
+
+        if (array_key_exists("RawResourceUrl",$param) and $param["RawResourceUrl"] !== null) {
+            $this->RawResourceUrl = $param["RawResourceUrl"];
         }
     }
 }

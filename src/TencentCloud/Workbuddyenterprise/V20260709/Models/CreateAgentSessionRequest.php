@@ -26,6 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setVersionId(string $VersionId) 设置<p>指定版本 ID（可选）。非空且合法时固定使用该版本，跳过 routing_config 权重挑选；指定版本需归属同一 Agent 且未被废弃</p>
  * @method string getMetricEntry() 获取<p>会话创建来源，仅用于监控统计，不参与鉴权。</p><p>page 表示页面端，adk 表示 ADK/API；不传或无法识别时统计为 unknown。</p>
  * @method void setMetricEntry(string $MetricEntry) 设置<p>会话创建来源，仅用于监控统计，不参与鉴权。</p><p>page 表示页面端，adk 表示 ADK/API；不传或无法识别时统计为 unknown。</p>
+ * @method SessionConfig getSessionConfig() 获取会话级临时配置（可选），六类：Skills / Experts / Mcp / SystemPrompt / Model / Envs；只叠加到当前会话，不改 Agent 发布版本、不影响其他会话。
+ * @method void setSessionConfig(SessionConfig $SessionConfig) 设置会话级临时配置（可选），六类：Skills / Experts / Mcp / SystemPrompt / Model / Envs；只叠加到当前会话，不改 Agent 发布版本、不影响其他会话。
  */
 class CreateAgentSessionRequest extends AbstractModel
 {
@@ -45,9 +47,15 @@ class CreateAgentSessionRequest extends AbstractModel
     public $MetricEntry;
 
     /**
+     * @var SessionConfig 会话级临时配置（可选），六类：Skills / Experts / Mcp / SystemPrompt / Model / Envs；只叠加到当前会话，不改 Agent 发布版本、不影响其他会话。
+     */
+    public $SessionConfig;
+
+    /**
      * @param string $AgentId <p>Agent 业务 ID</p>
      * @param string $VersionId <p>指定版本 ID（可选）。非空且合法时固定使用该版本，跳过 routing_config 权重挑选；指定版本需归属同一 Agent 且未被废弃</p>
      * @param string $MetricEntry <p>会话创建来源，仅用于监控统计，不参与鉴权。</p><p>page 表示页面端，adk 表示 ADK/API；不传或无法识别时统计为 unknown。</p>
+     * @param SessionConfig $SessionConfig 会话级临时配置（可选），六类：Skills / Experts / Mcp / SystemPrompt / Model / Envs；只叠加到当前会话，不改 Agent 发布版本、不影响其他会话。
      */
     function __construct()
     {
@@ -72,6 +80,11 @@ class CreateAgentSessionRequest extends AbstractModel
 
         if (array_key_exists("MetricEntry",$param) and $param["MetricEntry"] !== null) {
             $this->MetricEntry = $param["MetricEntry"];
+        }
+
+        if (array_key_exists("SessionConfig",$param) and $param["SessionConfig"] !== null) {
+            $this->SessionConfig = new SessionConfig();
+            $this->SessionConfig->deserialize($param["SessionConfig"]);
         }
     }
 }

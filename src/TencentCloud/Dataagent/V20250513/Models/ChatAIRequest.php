@@ -42,6 +42,14 @@ use TencentCloud\Common\AbstractModel;
  * @method void setKnowledgeBaseIds(array $KnowledgeBaseIds) 设置<p>知识库id列表</p>
  * @method string getArchVersion() 获取<p>版本信息</p>
  * @method void setArchVersion(string $ArchVersion) 设置<p>版本信息</p>
+ * @method string getClientRequestId() 获取<p>新增。提交幂等键：前端生成并持久化，断线重试必须保持原值；不填时后台自动生成，但重试将无法命中幂等（可能重复提交）。冲突时后台返回 409</p>
+ * @method void setClientRequestId(string $ClientRequestId) 设置<p>新增。提交幂等键：前端生成并持久化，断线重试必须保持原值；不填时后台自动生成，但重试将无法命中幂等（可能重复提交）。冲突时后台返回 409</p>
+ * @method string getOperation() 获取<p>队列操作</p><p>枚举值：</p><ul><li>submit： 默认，发消息/运行中自动入队</li><li>run_now： 立即执行排队消息</li></ul>
+ * @method void setOperation(string $Operation) 设置<p>队列操作</p><p>枚举值：</p><ul><li>submit： 默认，发消息/运行中自动入队</li><li>run_now： 立即执行排队消息</li></ul>
+ * @method string getQueueId() 获取<p>目标排队消息 ID，run_now 必填</p>
+ * @method void setQueueId(string $QueueId) 设置<p>目标排队消息 ID，run_now 必填</p>
+ * @method string getCommandId() 获取<p>立即执行幂等键，重试保持不变，run_now 必填</p>
+ * @method void setCommandId(string $CommandId) 设置<p>立即执行幂等键，重试保持不变，run_now 必填</p>
  */
 class ChatAIRequest extends AbstractModel
 {
@@ -101,6 +109,26 @@ class ChatAIRequest extends AbstractModel
     public $ArchVersion;
 
     /**
+     * @var string <p>新增。提交幂等键：前端生成并持久化，断线重试必须保持原值；不填时后台自动生成，但重试将无法命中幂等（可能重复提交）。冲突时后台返回 409</p>
+     */
+    public $ClientRequestId;
+
+    /**
+     * @var string <p>队列操作</p><p>枚举值：</p><ul><li>submit： 默认，发消息/运行中自动入队</li><li>run_now： 立即执行排队消息</li></ul>
+     */
+    public $Operation;
+
+    /**
+     * @var string <p>目标排队消息 ID，run_now 必填</p>
+     */
+    public $QueueId;
+
+    /**
+     * @var string <p>立即执行幂等键，重试保持不变，run_now 必填</p>
+     */
+    public $CommandId;
+
+    /**
      * @param string $SessionId <p>会话ID</p>
      * @param string $InstanceId <p>实例ID</p>
      * @param string $Question <p>问题内容</p>
@@ -112,6 +140,10 @@ class ChatAIRequest extends AbstractModel
      * @param string $OldRecordId <p>需要重新生成答案的记录ID</p>
      * @param array $KnowledgeBaseIds <p>知识库id列表</p>
      * @param string $ArchVersion <p>版本信息</p>
+     * @param string $ClientRequestId <p>新增。提交幂等键：前端生成并持久化，断线重试必须保持原值；不填时后台自动生成，但重试将无法命中幂等（可能重复提交）。冲突时后台返回 409</p>
+     * @param string $Operation <p>队列操作</p><p>枚举值：</p><ul><li>submit： 默认，发消息/运行中自动入队</li><li>run_now： 立即执行排队消息</li></ul>
+     * @param string $QueueId <p>目标排队消息 ID，run_now 必填</p>
+     * @param string $CommandId <p>立即执行幂等键，重试保持不变，run_now 必填</p>
      */
     function __construct()
     {
@@ -168,6 +200,22 @@ class ChatAIRequest extends AbstractModel
 
         if (array_key_exists("ArchVersion",$param) and $param["ArchVersion"] !== null) {
             $this->ArchVersion = $param["ArchVersion"];
+        }
+
+        if (array_key_exists("ClientRequestId",$param) and $param["ClientRequestId"] !== null) {
+            $this->ClientRequestId = $param["ClientRequestId"];
+        }
+
+        if (array_key_exists("Operation",$param) and $param["Operation"] !== null) {
+            $this->Operation = $param["Operation"];
+        }
+
+        if (array_key_exists("QueueId",$param) and $param["QueueId"] !== null) {
+            $this->QueueId = $param["QueueId"];
+        }
+
+        if (array_key_exists("CommandId",$param) and $param["CommandId"] !== null) {
+            $this->CommandId = $param["CommandId"];
         }
     }
 }

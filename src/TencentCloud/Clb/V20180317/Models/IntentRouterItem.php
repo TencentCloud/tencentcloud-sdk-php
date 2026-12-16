@@ -36,6 +36,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDecisionModelConfig(IntentRouterDecisionModelConfig $DecisionModelConfig) 设置<p>意图路由使用决策模型配置</p>
  * @method string getUpdatedTime() 获取<p>更新时间（ISO 8601格式）。</p>
  * @method void setUpdatedTime(string $UpdatedTime) 设置<p>更新时间（ISO 8601格式）。</p>
+ * @method float getDecisionThreshold() 获取<p>兜底置信度阈值，范围 [0, 1]。</p><p>取值范围：[0, 1]</p>
+ * @method void setDecisionThreshold(float $DecisionThreshold) 设置<p>兜底置信度阈值，范围 [0, 1]。</p><p>取值范围：[0, 1]</p>
  */
 class IntentRouterItem extends AbstractModel
 {
@@ -80,6 +82,11 @@ class IntentRouterItem extends AbstractModel
     public $UpdatedTime;
 
     /**
+     * @var float <p>兜底置信度阈值，范围 [0, 1]。</p><p>取值范围：[0, 1]</p>
+     */
+    public $DecisionThreshold;
+
+    /**
      * @param string $CreatedTime <p>创建时间（ISO 8601格式）。</p>
      * @param string $IntentRouterId <p>意图路由ID（ir-xxx格式）。</p>
      * @param string $RouteName <p>路由名称（例如 IntentRouter/customer-support）。</p>
@@ -88,6 +95,7 @@ class IntentRouterItem extends AbstractModel
      * @param array $Tiers <p>分层配置列表。</p>
      * @param IntentRouterDecisionModelConfig $DecisionModelConfig <p>意图路由使用决策模型配置</p>
      * @param string $UpdatedTime <p>更新时间（ISO 8601格式）。</p>
+     * @param float $DecisionThreshold <p>兜底置信度阈值，范围 [0, 1]。</p><p>取值范围：[0, 1]</p>
      */
     function __construct()
     {
@@ -138,6 +146,10 @@ class IntentRouterItem extends AbstractModel
 
         if (array_key_exists("UpdatedTime",$param) and $param["UpdatedTime"] !== null) {
             $this->UpdatedTime = $param["UpdatedTime"];
+        }
+
+        if (array_key_exists("DecisionThreshold",$param) and $param["DecisionThreshold"] !== null) {
+            $this->DecisionThreshold = $param["DecisionThreshold"];
         }
     }
 }

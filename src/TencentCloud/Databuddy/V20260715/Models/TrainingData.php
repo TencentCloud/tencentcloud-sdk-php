@@ -20,62 +20,62 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 训练数据配置
  *
- * @method string getCatalog() 获取Catalog名称
- * @method void setCatalog(string $Catalog) 设置Catalog名称
- * @method string getSchema() 获取Schema名称
- * @method void setSchema(string $Schema) 设置Schema名称
- * @method string getTable() 获取Table名称
- * @method void setTable(string $Table) 设置Table名称
- * @method Label getTargetLabel() 获取目标标签列
- * @method void setTargetLabel(Label $TargetLabel) 设置目标标签列
- * @method array getDiscardedLabels() 获取忽略的列
- * @method void setDiscardedLabels(array $DiscardedLabels) 设置忽略的列
- * @method Label getPredictionLabel() 获取预测列
- * @method void setPredictionLabel(Label $PredictionLabel) 设置预测列
+ * @method string getCatalog() 获取Catalog名称（必填，三段式第一部分），可通过 ListCatalogs 接口获取（返回 Items[].Name）
+ * @method void setCatalog(string $Catalog) 设置Catalog名称（必填，三段式第一部分），可通过 ListCatalogs 接口获取（返回 Items[].Name）
+ * @method string getSchema() 获取Schema名称（必填，三段式第二部分），可通过 ListSchemas 接口获取（返回 Items[].Name）
+ * @method void setSchema(string $Schema) 设置Schema名称（必填，三段式第二部分），可通过 ListSchemas 接口获取（返回 Items[].Name）
+ * @method string getTable() 获取Table名称（必填，三段式第三部分），可通过 ListTables 接口获取（返回 Items[].Name）
+ * @method void setTable(string $Table) 设置Table名称（必填，三段式第三部分），可通过 ListTables 接口获取（返回 Items[].Name）
+ * @method Label getTargetLabel() 获取目标标签列（必填），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）；分类为结果列、回归为标签列、时序预测为预测目标列
+ * @method void setTargetLabel(Label $TargetLabel) 设置目标标签列（必填），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）；分类为结果列、回归为标签列、时序预测为预测目标列
+ * @method array getDiscardedLabels() 获取忽略的列（可选），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
+ * @method void setDiscardedLabels(array $DiscardedLabels) 设置忽略的列（可选），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
+ * @method Label getPredictionLabel() 获取时序预测 时间列（可选，仅预测类型需要），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
+ * @method void setPredictionLabel(Label $PredictionLabel) 设置时序预测 时间列（可选，仅预测类型需要），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
  * @method string getEvaluationInterval() 获取时间间隔单位
  * @method void setEvaluationInterval(string $EvaluationInterval) 设置时间间隔单位
  * @method integer getForecastHorizon() 获取时序步长
  * @method void setForecastHorizon(integer $ForecastHorizon) 设置时序步长
- * @method string getStorageCatalog() 获取结果集Catalog名称
- * @method void setStorageCatalog(string $StorageCatalog) 设置结果集Catalog名称
- * @method string getStorageSchema() 获取结果集Schema名称
- * @method void setStorageSchema(string $StorageSchema) 设置结果集Schema名称
- * @method string getStorageTable() 获取结果集Table名称
- * @method void setStorageTable(string $StorageTable) 设置结果集Table名称
- * @method array getSelectedLabels() 获取选中的列
- * @method void setSelectedLabels(array $SelectedLabels) 设置选中的列
+ * @method string getStorageCatalog() 获取结果集Catalog名称（可选，三段式第一部分），可通过 ListCatalogs 接口获取（返回 Items[].Name）
+ * @method void setStorageCatalog(string $StorageCatalog) 设置结果集Catalog名称（可选，三段式第一部分），可通过 ListCatalogs 接口获取（返回 Items[].Name）
+ * @method string getStorageSchema() 获取结果集Schema名称（可选，三段式第二部分），可通过 ListSchemas 接口获取（返回 Items[].Name）
+ * @method void setStorageSchema(string $StorageSchema) 设置结果集Schema名称（可选，三段式第二部分），可通过 ListSchemas 接口获取（返回 Items[].Name）
+ * @method string getStorageTable() 获取结果集Table名称（可选，三段式第三部分），可通过 ListTables 接口获取（返回 Items[].Name）
+ * @method void setStorageTable(string $StorageTable) 设置结果集Table名称（可选，三段式第三部分），可通过 ListTables 接口获取（返回 Items[].Name）
+ * @method array getSelectedLabels() 获取选中的列（可选），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
+ * @method void setSelectedLabels(array $SelectedLabels) 设置选中的列（可选），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
  * @method array getFeatureLookup() 获取特征查找配置
  * @method void setFeatureLookup(array $FeatureLookup) 设置特征查找配置
  */
 class TrainingData extends AbstractModel
 {
     /**
-     * @var string Catalog名称
+     * @var string Catalog名称（必填，三段式第一部分），可通过 ListCatalogs 接口获取（返回 Items[].Name）
      */
     public $Catalog;
 
     /**
-     * @var string Schema名称
+     * @var string Schema名称（必填，三段式第二部分），可通过 ListSchemas 接口获取（返回 Items[].Name）
      */
     public $Schema;
 
     /**
-     * @var string Table名称
+     * @var string Table名称（必填，三段式第三部分），可通过 ListTables 接口获取（返回 Items[].Name）
      */
     public $Table;
 
     /**
-     * @var Label 目标标签列
+     * @var Label 目标标签列（必填），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）；分类为结果列、回归为标签列、时序预测为预测目标列
      */
     public $TargetLabel;
 
     /**
-     * @var array 忽略的列
+     * @var array 忽略的列（可选），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
      */
     public $DiscardedLabels;
 
     /**
-     * @var Label 预测列
+     * @var Label 时序预测 时间列（可选，仅预测类型需要），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
      */
     public $PredictionLabel;
 
@@ -90,22 +90,22 @@ class TrainingData extends AbstractModel
     public $ForecastHorizon;
 
     /**
-     * @var string 结果集Catalog名称
+     * @var string 结果集Catalog名称（可选，三段式第一部分），可通过 ListCatalogs 接口获取（返回 Items[].Name）
      */
     public $StorageCatalog;
 
     /**
-     * @var string 结果集Schema名称
+     * @var string 结果集Schema名称（可选，三段式第二部分），可通过 ListSchemas 接口获取（返回 Items[].Name）
      */
     public $StorageSchema;
 
     /**
-     * @var string 结果集Table名称
+     * @var string 结果集Table名称（可选，三段式第三部分），可通过 ListTables 接口获取（返回 Items[].Name）
      */
     public $StorageTable;
 
     /**
-     * @var array 选中的列
+     * @var array 选中的列（可选），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
      */
     public $SelectedLabels;
 
@@ -115,18 +115,18 @@ class TrainingData extends AbstractModel
     public $FeatureLookup;
 
     /**
-     * @param string $Catalog Catalog名称
-     * @param string $Schema Schema名称
-     * @param string $Table Table名称
-     * @param Label $TargetLabel 目标标签列
-     * @param array $DiscardedLabels 忽略的列
-     * @param Label $PredictionLabel 预测列
+     * @param string $Catalog Catalog名称（必填，三段式第一部分），可通过 ListCatalogs 接口获取（返回 Items[].Name）
+     * @param string $Schema Schema名称（必填，三段式第二部分），可通过 ListSchemas 接口获取（返回 Items[].Name）
+     * @param string $Table Table名称（必填，三段式第三部分），可通过 ListTables 接口获取（返回 Items[].Name）
+     * @param Label $TargetLabel 目标标签列（必填），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）；分类为结果列、回归为标签列、时序预测为预测目标列
+     * @param array $DiscardedLabels 忽略的列（可选），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
+     * @param Label $PredictionLabel 时序预测 时间列（可选，仅预测类型需要），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
      * @param string $EvaluationInterval 时间间隔单位
      * @param integer $ForecastHorizon 时序步长
-     * @param string $StorageCatalog 结果集Catalog名称
-     * @param string $StorageSchema 结果集Schema名称
-     * @param string $StorageTable 结果集Table名称
-     * @param array $SelectedLabels 选中的列
+     * @param string $StorageCatalog 结果集Catalog名称（可选，三段式第一部分），可通过 ListCatalogs 接口获取（返回 Items[].Name）
+     * @param string $StorageSchema 结果集Schema名称（可选，三段式第二部分），可通过 ListSchemas 接口获取（返回 Items[].Name）
+     * @param string $StorageTable 结果集Table名称（可选，三段式第三部分），可通过 ListTables 接口获取（返回 Items[].Name）
+     * @param array $SelectedLabels 选中的列（可选），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
      * @param array $FeatureLookup 特征查找配置
      */
     function __construct()

@@ -18,68 +18,68 @@ namespace TencentCloud\Nexa\V20260713\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * <p>SearchSpec 搜索引擎规格（searchmaster + search + searchDashboard 三类组件）。传入本结构即视为启用搜索引擎；Cpu 与 Memory 须命中 DescribeSpecs（Engine=Search）返回的售卖档位，searchmaster 的副本数由实例的 DeployMode 决定。</p>
+ * SearchSpec 搜索引擎规格（SearchMaster + Search + SearchDashboard）
  *
- * @method boolean getEnable() 获取<p>是否启用搜索引擎。注意：创建流程按 Search 结构是否存在判断，传入本结构即启用，本字段当前不参与判断。</p>
- * @method void setEnable(boolean $Enable) 设置<p>是否启用搜索引擎。注意：创建流程按 Search 结构是否存在判断，传入本结构即启用，本字段当前不参与判断。</p>
- * @method integer getCpu() 获取<p>search 数据面组件的 CPU 核数，单位：核。必填，须为大于 0 的整数，且与 Memory 组合命中 DescribeSpecs（Engine=Search）返回的档位，否则返回 InvalidParameterValue.Spec。</p>
- * @method void setCpu(integer $Cpu) 设置<p>search 数据面组件的 CPU 核数，单位：核。必填，须为大于 0 的整数，且与 Memory 组合命中 DescribeSpecs（Engine=Search）返回的档位，否则返回 InvalidParameterValue.Spec。</p>
- * @method integer getMemory() 获取<p>search 数据面组件的内存大小，单位：GB。必填，须为大于 0 的整数，且与 Cpu 组合命中售卖档位。</p>
- * @method void setMemory(integer $Memory) 设置<p>search 数据面组件的内存大小，单位：GB。必填，须为大于 0 的整数，且与 Cpu 组合命中售卖档位。</p>
- * @method integer getNodeCount() 获取<p>search 数据面组件的节点数，单位：个，最小 1。searchmaster 为管控组件，其副本数由实例的 DeployMode 决定（高可用版 3、单节点版 1），不取本字段。</p>
- * @method void setNodeCount(integer $NodeCount) 设置<p>search 数据面组件的节点数，单位：个，最小 1。searchmaster 为管控组件，其副本数由实例的 DeployMode 决定（高可用版 3、单节点版 1），不取本字段。</p>
- * @method integer getDiskSize() 获取<p>search 数据面组件的磁盘容量，单位：GB；不传时使用默认值 20GB。仅作用于 search 组件，searchmaster 始终使用管控侧默认磁盘。</p>
- * @method void setDiskSize(integer $DiskSize) 设置<p>search 数据面组件的磁盘容量，单位：GB；不传时使用默认值 20GB。仅作用于 search 组件，searchmaster 始终使用管控侧默认磁盘。</p>
- * @method string getStorageType() 获取<p>Search 数据面组件的存储类型，取值须在该引擎 DescribeSpecs（Engine=Search）返回的 DiskTypes 内，常见 CLOUD_PREMIUM、CLOUD_SSD、CLOUD_HSSD、LOCAL_SSD。不传默认 CLOUD_SSD，不会沿用实例顶层 DiskType</p>
- * @method void setStorageType(string $StorageType) 设置<p>Search 数据面组件的存储类型，取值须在该引擎 DescribeSpecs（Engine=Search）返回的 DiskTypes 内，常见 CLOUD_PREMIUM、CLOUD_SSD、CLOUD_HSSD、LOCAL_SSD。不传默认 CLOUD_SSD，不会沿用实例顶层 DiskType</p>
- * @method boolean getEnableDashboard() 获取<p>是否额外部署 SearchDashboard（Kibana 类）组件，默认 false。该组件规格固定为 1C1G 单节点，不接受调用方指定。</p>
- * @method void setEnableDashboard(boolean $EnableDashboard) 设置<p>是否额外部署 SearchDashboard（Kibana 类）组件，默认 false。该组件规格固定为 1C1G 单节点，不接受调用方指定。</p>
+ * @method boolean getEnable() 获取是否启用搜索引擎
+ * @method void setEnable(boolean $Enable) 设置是否启用搜索引擎
+ * @method integer getCpu() 获取CPU核数
+ * @method void setCpu(integer $Cpu) 设置CPU核数
+ * @method integer getMemory() 获取内存大小(GB)
+ * @method void setMemory(integer $Memory) 设置内存大小(GB)
+ * @method integer getNodeCount() 获取节点数量
+ * @method void setNodeCount(integer $NodeCount) 设置节点数量
+ * @method integer getDiskSize() 获取磁盘大小(GB)，不传时使用默认值
+ * @method void setDiskSize(integer $DiskSize) 设置磁盘大小(GB)，不传时使用默认值
+ * @method string getStorageType() 获取存储类型，不传时默认云盘（CLOUD_SSD）
+ * @method void setStorageType(string $StorageType) 设置存储类型，不传时默认云盘（CLOUD_SSD）
+ * @method boolean getEnableDashboard() 获取是否启用 SearchDashboard 组件，默认关闭
+ * @method void setEnableDashboard(boolean $EnableDashboard) 设置是否启用 SearchDashboard 组件，默认关闭
  */
 class SearchSpec extends AbstractModel
 {
     /**
-     * @var boolean <p>是否启用搜索引擎。注意：创建流程按 Search 结构是否存在判断，传入本结构即启用，本字段当前不参与判断。</p>
+     * @var boolean 是否启用搜索引擎
      */
     public $Enable;
 
     /**
-     * @var integer <p>search 数据面组件的 CPU 核数，单位：核。必填，须为大于 0 的整数，且与 Memory 组合命中 DescribeSpecs（Engine=Search）返回的档位，否则返回 InvalidParameterValue.Spec。</p>
+     * @var integer CPU核数
      */
     public $Cpu;
 
     /**
-     * @var integer <p>search 数据面组件的内存大小，单位：GB。必填，须为大于 0 的整数，且与 Cpu 组合命中售卖档位。</p>
+     * @var integer 内存大小(GB)
      */
     public $Memory;
 
     /**
-     * @var integer <p>search 数据面组件的节点数，单位：个，最小 1。searchmaster 为管控组件，其副本数由实例的 DeployMode 决定（高可用版 3、单节点版 1），不取本字段。</p>
+     * @var integer 节点数量
      */
     public $NodeCount;
 
     /**
-     * @var integer <p>search 数据面组件的磁盘容量，单位：GB；不传时使用默认值 20GB。仅作用于 search 组件，searchmaster 始终使用管控侧默认磁盘。</p>
+     * @var integer 磁盘大小(GB)，不传时使用默认值
      */
     public $DiskSize;
 
     /**
-     * @var string <p>Search 数据面组件的存储类型，取值须在该引擎 DescribeSpecs（Engine=Search）返回的 DiskTypes 内，常见 CLOUD_PREMIUM、CLOUD_SSD、CLOUD_HSSD、LOCAL_SSD。不传默认 CLOUD_SSD，不会沿用实例顶层 DiskType</p>
+     * @var string 存储类型，不传时默认云盘（CLOUD_SSD）
      */
     public $StorageType;
 
     /**
-     * @var boolean <p>是否额外部署 SearchDashboard（Kibana 类）组件，默认 false。该组件规格固定为 1C1G 单节点，不接受调用方指定。</p>
+     * @var boolean 是否启用 SearchDashboard 组件，默认关闭
      */
     public $EnableDashboard;
 
     /**
-     * @param boolean $Enable <p>是否启用搜索引擎。注意：创建流程按 Search 结构是否存在判断，传入本结构即启用，本字段当前不参与判断。</p>
-     * @param integer $Cpu <p>search 数据面组件的 CPU 核数，单位：核。必填，须为大于 0 的整数，且与 Memory 组合命中 DescribeSpecs（Engine=Search）返回的档位，否则返回 InvalidParameterValue.Spec。</p>
-     * @param integer $Memory <p>search 数据面组件的内存大小，单位：GB。必填，须为大于 0 的整数，且与 Cpu 组合命中售卖档位。</p>
-     * @param integer $NodeCount <p>search 数据面组件的节点数，单位：个，最小 1。searchmaster 为管控组件，其副本数由实例的 DeployMode 决定（高可用版 3、单节点版 1），不取本字段。</p>
-     * @param integer $DiskSize <p>search 数据面组件的磁盘容量，单位：GB；不传时使用默认值 20GB。仅作用于 search 组件，searchmaster 始终使用管控侧默认磁盘。</p>
-     * @param string $StorageType <p>Search 数据面组件的存储类型，取值须在该引擎 DescribeSpecs（Engine=Search）返回的 DiskTypes 内，常见 CLOUD_PREMIUM、CLOUD_SSD、CLOUD_HSSD、LOCAL_SSD。不传默认 CLOUD_SSD，不会沿用实例顶层 DiskType</p>
-     * @param boolean $EnableDashboard <p>是否额外部署 SearchDashboard（Kibana 类）组件，默认 false。该组件规格固定为 1C1G 单节点，不接受调用方指定。</p>
+     * @param boolean $Enable 是否启用搜索引擎
+     * @param integer $Cpu CPU核数
+     * @param integer $Memory 内存大小(GB)
+     * @param integer $NodeCount 节点数量
+     * @param integer $DiskSize 磁盘大小(GB)，不传时使用默认值
+     * @param string $StorageType 存储类型，不传时默认云盘（CLOUD_SSD）
+     * @param boolean $EnableDashboard 是否启用 SearchDashboard 组件，默认关闭
      */
     function __construct()
     {

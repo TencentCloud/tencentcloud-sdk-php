@@ -22,10 +22,10 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getGlobalAcceleratorId() 获取<p>全球加速实例ID。</p>
  * @method void setGlobalAcceleratorId(string $GlobalAcceleratorId) 设置<p>全球加速实例ID。</p>
- * @method integer getOffset() 获取<p>偏移量。默认值为0。</p>
- * @method void setOffset(integer $Offset) 设置<p>偏移量。默认值为0。</p>
- * @method string getLimit() 获取<p>返回数量，默认值为20，最大值为200。</p>
- * @method void setLimit(string $Limit) 设置<p>返回数量，默认值为20，最大值为200。</p>
+ * @method integer getOffset() 获取<p>偏移量</p><p>默认值：0</p>
+ * @method void setOffset(integer $Offset) 设置<p>偏移量</p><p>默认值：0</p>
+ * @method string getLimit() 获取<p>返回数量</p><p>入参限制：取值范围：[1, 200]</p><p>默认值：20</p>
+ * @method void setLimit(string $Limit) 设置<p>返回数量</p><p>入参限制：取值范围：[1, 200]</p><p>默认值：20</p>
  */
 class DescribeGlobalAcceleratorAclPoliciesRequest extends AbstractModel
 {
@@ -35,19 +35,19 @@ class DescribeGlobalAcceleratorAclPoliciesRequest extends AbstractModel
     public $GlobalAcceleratorId;
 
     /**
-     * @var integer <p>偏移量。默认值为0。</p>
+     * @var integer <p>偏移量</p><p>默认值：0</p>
      */
     public $Offset;
 
     /**
-     * @var string <p>返回数量，默认值为20，最大值为200。</p>
+     * @var string <p>返回数量</p><p>入参限制：取值范围：[1, 200]</p><p>默认值：20</p>
      */
     public $Limit;
 
     /**
      * @param string $GlobalAcceleratorId <p>全球加速实例ID。</p>
-     * @param integer $Offset <p>偏移量。默认值为0。</p>
-     * @param string $Limit <p>返回数量，默认值为20，最大值为200。</p>
+     * @param integer $Offset <p>偏移量</p><p>默认值：0</p>
+     * @param string $Limit <p>返回数量</p><p>入参限制：取值范围：[1, 200]</p><p>默认值：20</p>
      */
     function __construct()
     {

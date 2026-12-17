@@ -26,8 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setListenerId(string $ListenerId) 设置<p>监听器ID。</p>
  * @method string getForwardingPolicyId() 获取<p>策略ID。</p>
  * @method void setForwardingPolicyId(string $ForwardingPolicyId) 设置<p>策略ID。</p>
- * @method string getHost() 获取<p>域名。</p><p>入参限制：长度范围在1-80。</p><p>格式必须满足正则表达式：^(<a href="?:[a-z0-9-]{0,61}[a-z0-9]">a-z0-9</a>?.)+[a-z]{2,}$</p>
- * @method void setHost(string $Host) 设置<p>域名。</p><p>入参限制：长度范围在1-80。</p><p>格式必须满足正则表达式：^(<a href="?:[a-z0-9-]{0,61}[a-z0-9]">a-z0-9</a>?.)+[a-z]{2,}$</p>
+ * @method string getHost() 获取<p>域名。</p><p>参数格式：必须满足正则表达式：^(?:*.)?(<a href="?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9]">a-zA-Z0-9</a>?.)+[a-zA-Z]{2,}$</p><p>入参限制：长度范围在1-128</p>
+ * @method void setHost(string $Host) 设置<p>域名。</p><p>参数格式：必须满足正则表达式：^(?:*.)?(<a href="?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9]">a-zA-Z0-9</a>?.)+[a-zA-Z]{2,}$</p><p>入参限制：长度范围在1-128</p>
  */
 class ModifyForwardingPolicyRequest extends AbstractModel
 {
@@ -47,7 +47,7 @@ class ModifyForwardingPolicyRequest extends AbstractModel
     public $ForwardingPolicyId;
 
     /**
-     * @var string <p>域名。</p><p>入参限制：长度范围在1-80。</p><p>格式必须满足正则表达式：^(<a href="?:[a-z0-9-]{0,61}[a-z0-9]">a-z0-9</a>?.)+[a-z]{2,}$</p>
+     * @var string <p>域名。</p><p>参数格式：必须满足正则表达式：^(?:*.)?(<a href="?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9]">a-zA-Z0-9</a>?.)+[a-zA-Z]{2,}$</p><p>入参限制：长度范围在1-128</p>
      */
     public $Host;
 
@@ -55,7 +55,7 @@ class ModifyForwardingPolicyRequest extends AbstractModel
      * @param string $GlobalAcceleratorId <p>全球加速实例ID。</p>
      * @param string $ListenerId <p>监听器ID。</p>
      * @param string $ForwardingPolicyId <p>策略ID。</p>
-     * @param string $Host <p>域名。</p><p>入参限制：长度范围在1-80。</p><p>格式必须满足正则表达式：^(<a href="?:[a-z0-9-]{0,61}[a-z0-9]">a-z0-9</a>?.)+[a-z]{2,}$</p>
+     * @param string $Host <p>域名。</p><p>参数格式：必须满足正则表达式：^(?:*.)?(<a href="?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9]">a-zA-Z0-9</a>?.)+[a-zA-Z]{2,}$</p><p>入参限制：长度范围在1-128</p>
      */
     function __construct()
     {

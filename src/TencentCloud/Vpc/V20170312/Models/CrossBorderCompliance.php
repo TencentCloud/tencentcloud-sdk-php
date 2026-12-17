@@ -20,210 +20,218 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 合规化审批单
  *
- * @method string getServiceProvider() 获取服务商，可选值：`UNICOM`。
- * @method void setServiceProvider(string $ServiceProvider) 设置服务商，可选值：`UNICOM`。
- * @method integer getComplianceId() 获取合规化审批单`ID`。
- * @method void setComplianceId(integer $ComplianceId) 设置合规化审批单`ID`。
- * @method string getCompany() 获取公司全称。
- * @method void setCompany(string $Company) 设置公司全称。
- * @method string getUniformSocialCreditCode() 获取统一社会信用代码。
- * @method void setUniformSocialCreditCode(string $UniformSocialCreditCode) 设置统一社会信用代码。
- * @method string getLegalPerson() 获取法定代表人。
- * @method void setLegalPerson(string $LegalPerson) 设置法定代表人。
- * @method string getIssuingAuthority() 获取发证机关。
- * @method void setIssuingAuthority(string $IssuingAuthority) 设置发证机关。
- * @method string getBusinessLicense() 获取营业执照。
- * @method void setBusinessLicense(string $BusinessLicense) 设置营业执照。
- * @method string getBusinessAddress() 获取营业执照住所。
- * @method void setBusinessAddress(string $BusinessAddress) 设置营业执照住所。
- * @method integer getPostCode() 获取邮编。
- * @method void setPostCode(integer $PostCode) 设置邮编。
- * @method string getManager() 获取经办人。
- * @method void setManager(string $Manager) 设置经办人。
- * @method string getManagerId() 获取经办人身份证号。
- * @method void setManagerId(string $ManagerId) 设置经办人身份证号。
- * @method string getManagerIdCard() 获取经办人身份证。
- * @method void setManagerIdCard(string $ManagerIdCard) 设置经办人身份证。
- * @method string getManagerAddress() 获取经办人身份证地址。
- * @method void setManagerAddress(string $ManagerAddress) 设置经办人身份证地址。
- * @method string getManagerTelephone() 获取经办人联系电话。
- * @method void setManagerTelephone(string $ManagerTelephone) 设置经办人联系电话。
- * @method string getEmail() 获取电子邮箱。
- * @method void setEmail(string $Email) 设置电子邮箱。
- * @method string getServiceHandlingForm() 获取服务受理单。
- * @method void setServiceHandlingForm(string $ServiceHandlingForm) 设置服务受理单。
- * @method string getAuthorizationLetter() 获取授权函。
- * @method void setAuthorizationLetter(string $AuthorizationLetter) 设置授权函。
- * @method string getSafetyCommitment() 获取信息安全承诺书。
- * @method void setSafetyCommitment(string $SafetyCommitment) 设置信息安全承诺书。
- * @method string getServiceStartDate() 获取服务开始时间。
- * @method void setServiceStartDate(string $ServiceStartDate) 设置服务开始时间。
- * @method string getServiceEndDate() 获取服务截止时间。
- * @method void setServiceEndDate(string $ServiceEndDate) 设置服务截止时间。
- * @method string getState() 获取状态。待审批：`PENDING`，已通过：`APPROVED`，已拒绝：`DENY`。
- * @method void setState(string $State) 设置状态。待审批：`PENDING`，已通过：`APPROVED`，已拒绝：`DENY`。
- * @method string getCreatedTime() 获取审批单创建时间。
- * @method void setCreatedTime(string $CreatedTime) 设置审批单创建时间。
- * @method string getLegalPersonId() 获取法定代表人身份证号。
- * @method void setLegalPersonId(string $LegalPersonId) 设置法定代表人身份证号。
- * @method string getLegalPersonIdCard() 获取法定代表人身份证。
- * @method void setLegalPersonIdCard(string $LegalPersonIdCard) 设置法定代表人身份证。
- * @method boolean getWhiteListFlag() 获取白名单开关是否开启
- * @method void setWhiteListFlag(boolean $WhiteListFlag) 设置白名单开关是否开启
+ * @method string getServiceProvider() 获取<p>服务商，可选值：<code>UNICOM</code>。</p>
+ * @method void setServiceProvider(string $ServiceProvider) 设置<p>服务商，可选值：<code>UNICOM</code>。</p>
+ * @method integer getComplianceId() 获取<p>合规化审批单<code>ID</code>。</p>
+ * @method void setComplianceId(integer $ComplianceId) 设置<p>合规化审批单<code>ID</code>。</p>
+ * @method string getCompany() 获取<p>公司全称。</p>
+ * @method void setCompany(string $Company) 设置<p>公司全称。</p>
+ * @method string getUniformSocialCreditCode() 获取<p>统一社会信用代码。</p>
+ * @method void setUniformSocialCreditCode(string $UniformSocialCreditCode) 设置<p>统一社会信用代码。</p>
+ * @method string getLegalPerson() 获取<p>法定代表人。</p>
+ * @method void setLegalPerson(string $LegalPerson) 设置<p>法定代表人。</p>
+ * @method string getIssuingAuthority() 获取<p>发证机关。</p>
+ * @method void setIssuingAuthority(string $IssuingAuthority) 设置<p>发证机关。</p>
+ * @method string getBusinessLicense() 获取<p>营业执照。</p>
+ * @method void setBusinessLicense(string $BusinessLicense) 设置<p>营业执照。</p>
+ * @method string getBusinessAddress() 获取<p>营业执照住所。</p>
+ * @method void setBusinessAddress(string $BusinessAddress) 设置<p>营业执照住所。</p>
+ * @method integer getPostCode() 获取<p>邮编。</p>
+ * @method void setPostCode(integer $PostCode) 设置<p>邮编。</p>
+ * @method string getManager() 获取<p>经办人。</p>
+ * @method void setManager(string $Manager) 设置<p>经办人。</p>
+ * @method string getManagerId() 获取<p>经办人身份证号。</p>
+ * @method void setManagerId(string $ManagerId) 设置<p>经办人身份证号。</p>
+ * @method string getManagerIdCard() 获取<p>经办人身份证。</p>
+ * @method void setManagerIdCard(string $ManagerIdCard) 设置<p>经办人身份证。</p>
+ * @method string getManagerAddress() 获取<p>经办人身份证地址。</p>
+ * @method void setManagerAddress(string $ManagerAddress) 设置<p>经办人身份证地址。</p>
+ * @method string getManagerTelephone() 获取<p>经办人联系电话。</p>
+ * @method void setManagerTelephone(string $ManagerTelephone) 设置<p>经办人联系电话。</p>
+ * @method string getEmail() 获取<p>电子邮箱。</p>
+ * @method void setEmail(string $Email) 设置<p>电子邮箱。</p>
+ * @method string getServiceHandlingForm() 获取<p>服务受理单。</p>
+ * @method void setServiceHandlingForm(string $ServiceHandlingForm) 设置<p>服务受理单。</p>
+ * @method string getAuthorizationLetter() 获取<p>授权函。</p>
+ * @method void setAuthorizationLetter(string $AuthorizationLetter) 设置<p>授权函。</p>
+ * @method string getSafetyCommitment() 获取<p>信息安全承诺书。</p>
+ * @method void setSafetyCommitment(string $SafetyCommitment) 设置<p>信息安全承诺书。</p>
+ * @method string getServiceStartDate() 获取<p>服务开始时间。</p>
+ * @method void setServiceStartDate(string $ServiceStartDate) 设置<p>服务开始时间。</p>
+ * @method string getServiceEndDate() 获取<p>服务截止时间。</p>
+ * @method void setServiceEndDate(string $ServiceEndDate) 设置<p>服务截止时间。</p>
+ * @method string getState() 获取<p>状态。待审批：<code>PENDING</code>，已通过：<code>APPROVED</code>，已拒绝：<code>DENY</code>。</p>
+ * @method void setState(string $State) 设置<p>状态。待审批：<code>PENDING</code>，已通过：<code>APPROVED</code>，已拒绝：<code>DENY</code>。</p>
+ * @method string getCreatedTime() 获取<p>审批单创建时间。</p>
+ * @method void setCreatedTime(string $CreatedTime) 设置<p>审批单创建时间。</p>
+ * @method string getLegalPersonId() 获取<p>法定代表人身份证号。</p>
+ * @method void setLegalPersonId(string $LegalPersonId) 设置<p>法定代表人身份证号。</p>
+ * @method string getLegalPersonIdCard() 获取<p>法定代表人身份证。</p>
+ * @method void setLegalPersonIdCard(string $LegalPersonIdCard) 设置<p>法定代表人身份证。</p>
+ * @method boolean getWhiteListFlag() 获取<p>白名单开关是否开启</p>
+ * @method void setWhiteListFlag(boolean $WhiteListFlag) 设置<p>白名单开关是否开启</p>
+ * @method string getAccountType() 获取<p>账户类型</p><p>枚举值：</p><ul><li>DOMESTIC： 国内站</li><li>INTERNATIONAL： 国际站</li></ul>
+ * @method void setAccountType(string $AccountType) 设置<p>账户类型</p><p>枚举值：</p><ul><li>DOMESTIC： 国内站</li><li>INTERNATIONAL： 国际站</li></ul>
  */
 class CrossBorderCompliance extends AbstractModel
 {
     /**
-     * @var string 服务商，可选值：`UNICOM`。
+     * @var string <p>服务商，可选值：<code>UNICOM</code>。</p>
      */
     public $ServiceProvider;
 
     /**
-     * @var integer 合规化审批单`ID`。
+     * @var integer <p>合规化审批单<code>ID</code>。</p>
      */
     public $ComplianceId;
 
     /**
-     * @var string 公司全称。
+     * @var string <p>公司全称。</p>
      */
     public $Company;
 
     /**
-     * @var string 统一社会信用代码。
+     * @var string <p>统一社会信用代码。</p>
      */
     public $UniformSocialCreditCode;
 
     /**
-     * @var string 法定代表人。
+     * @var string <p>法定代表人。</p>
      */
     public $LegalPerson;
 
     /**
-     * @var string 发证机关。
+     * @var string <p>发证机关。</p>
      */
     public $IssuingAuthority;
 
     /**
-     * @var string 营业执照。
+     * @var string <p>营业执照。</p>
      */
     public $BusinessLicense;
 
     /**
-     * @var string 营业执照住所。
+     * @var string <p>营业执照住所。</p>
      */
     public $BusinessAddress;
 
     /**
-     * @var integer 邮编。
+     * @var integer <p>邮编。</p>
      */
     public $PostCode;
 
     /**
-     * @var string 经办人。
+     * @var string <p>经办人。</p>
      */
     public $Manager;
 
     /**
-     * @var string 经办人身份证号。
+     * @var string <p>经办人身份证号。</p>
      */
     public $ManagerId;
 
     /**
-     * @var string 经办人身份证。
+     * @var string <p>经办人身份证。</p>
      */
     public $ManagerIdCard;
 
     /**
-     * @var string 经办人身份证地址。
+     * @var string <p>经办人身份证地址。</p>
      */
     public $ManagerAddress;
 
     /**
-     * @var string 经办人联系电话。
+     * @var string <p>经办人联系电话。</p>
      */
     public $ManagerTelephone;
 
     /**
-     * @var string 电子邮箱。
+     * @var string <p>电子邮箱。</p>
      */
     public $Email;
 
     /**
-     * @var string 服务受理单。
+     * @var string <p>服务受理单。</p>
      */
     public $ServiceHandlingForm;
 
     /**
-     * @var string 授权函。
+     * @var string <p>授权函。</p>
      */
     public $AuthorizationLetter;
 
     /**
-     * @var string 信息安全承诺书。
+     * @var string <p>信息安全承诺书。</p>
      */
     public $SafetyCommitment;
 
     /**
-     * @var string 服务开始时间。
+     * @var string <p>服务开始时间。</p>
      */
     public $ServiceStartDate;
 
     /**
-     * @var string 服务截止时间。
+     * @var string <p>服务截止时间。</p>
      */
     public $ServiceEndDate;
 
     /**
-     * @var string 状态。待审批：`PENDING`，已通过：`APPROVED`，已拒绝：`DENY`。
+     * @var string <p>状态。待审批：<code>PENDING</code>，已通过：<code>APPROVED</code>，已拒绝：<code>DENY</code>。</p>
      */
     public $State;
 
     /**
-     * @var string 审批单创建时间。
+     * @var string <p>审批单创建时间。</p>
      */
     public $CreatedTime;
 
     /**
-     * @var string 法定代表人身份证号。
+     * @var string <p>法定代表人身份证号。</p>
      */
     public $LegalPersonId;
 
     /**
-     * @var string 法定代表人身份证。
+     * @var string <p>法定代表人身份证。</p>
      */
     public $LegalPersonIdCard;
 
     /**
-     * @var boolean 白名单开关是否开启
+     * @var boolean <p>白名单开关是否开启</p>
      */
     public $WhiteListFlag;
 
     /**
-     * @param string $ServiceProvider 服务商，可选值：`UNICOM`。
-     * @param integer $ComplianceId 合规化审批单`ID`。
-     * @param string $Company 公司全称。
-     * @param string $UniformSocialCreditCode 统一社会信用代码。
-     * @param string $LegalPerson 法定代表人。
-     * @param string $IssuingAuthority 发证机关。
-     * @param string $BusinessLicense 营业执照。
-     * @param string $BusinessAddress 营业执照住所。
-     * @param integer $PostCode 邮编。
-     * @param string $Manager 经办人。
-     * @param string $ManagerId 经办人身份证号。
-     * @param string $ManagerIdCard 经办人身份证。
-     * @param string $ManagerAddress 经办人身份证地址。
-     * @param string $ManagerTelephone 经办人联系电话。
-     * @param string $Email 电子邮箱。
-     * @param string $ServiceHandlingForm 服务受理单。
-     * @param string $AuthorizationLetter 授权函。
-     * @param string $SafetyCommitment 信息安全承诺书。
-     * @param string $ServiceStartDate 服务开始时间。
-     * @param string $ServiceEndDate 服务截止时间。
-     * @param string $State 状态。待审批：`PENDING`，已通过：`APPROVED`，已拒绝：`DENY`。
-     * @param string $CreatedTime 审批单创建时间。
-     * @param string $LegalPersonId 法定代表人身份证号。
-     * @param string $LegalPersonIdCard 法定代表人身份证。
-     * @param boolean $WhiteListFlag 白名单开关是否开启
+     * @var string <p>账户类型</p><p>枚举值：</p><ul><li>DOMESTIC： 国内站</li><li>INTERNATIONAL： 国际站</li></ul>
+     */
+    public $AccountType;
+
+    /**
+     * @param string $ServiceProvider <p>服务商，可选值：<code>UNICOM</code>。</p>
+     * @param integer $ComplianceId <p>合规化审批单<code>ID</code>。</p>
+     * @param string $Company <p>公司全称。</p>
+     * @param string $UniformSocialCreditCode <p>统一社会信用代码。</p>
+     * @param string $LegalPerson <p>法定代表人。</p>
+     * @param string $IssuingAuthority <p>发证机关。</p>
+     * @param string $BusinessLicense <p>营业执照。</p>
+     * @param string $BusinessAddress <p>营业执照住所。</p>
+     * @param integer $PostCode <p>邮编。</p>
+     * @param string $Manager <p>经办人。</p>
+     * @param string $ManagerId <p>经办人身份证号。</p>
+     * @param string $ManagerIdCard <p>经办人身份证。</p>
+     * @param string $ManagerAddress <p>经办人身份证地址。</p>
+     * @param string $ManagerTelephone <p>经办人联系电话。</p>
+     * @param string $Email <p>电子邮箱。</p>
+     * @param string $ServiceHandlingForm <p>服务受理单。</p>
+     * @param string $AuthorizationLetter <p>授权函。</p>
+     * @param string $SafetyCommitment <p>信息安全承诺书。</p>
+     * @param string $ServiceStartDate <p>服务开始时间。</p>
+     * @param string $ServiceEndDate <p>服务截止时间。</p>
+     * @param string $State <p>状态。待审批：<code>PENDING</code>，已通过：<code>APPROVED</code>，已拒绝：<code>DENY</code>。</p>
+     * @param string $CreatedTime <p>审批单创建时间。</p>
+     * @param string $LegalPersonId <p>法定代表人身份证号。</p>
+     * @param string $LegalPersonIdCard <p>法定代表人身份证。</p>
+     * @param boolean $WhiteListFlag <p>白名单开关是否开启</p>
+     * @param string $AccountType <p>账户类型</p><p>枚举值：</p><ul><li>DOMESTIC： 国内站</li><li>INTERNATIONAL： 国际站</li></ul>
      */
     function __construct()
     {
@@ -336,6 +344,10 @@ class CrossBorderCompliance extends AbstractModel
 
         if (array_key_exists("WhiteListFlag",$param) and $param["WhiteListFlag"] !== null) {
             $this->WhiteListFlag = $param["WhiteListFlag"];
+        }
+
+        if (array_key_exists("AccountType",$param) and $param["AccountType"] !== null) {
+            $this->AccountType = $param["AccountType"];
         }
     }
 }

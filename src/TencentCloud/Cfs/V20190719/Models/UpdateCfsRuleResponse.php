@@ -20,52 +20,59 @@ use TencentCloud\Common\AbstractModel;
 /**
  * UpdateCfsRule返回参数结构体
  *
- * @method string getPGroupId() 获取权限组 ID
- * @method void setPGroupId(string $PGroupId) 设置权限组 ID
- * @method string getRuleId() 获取规则 ID
- * @method void setRuleId(string $RuleId) 设置规则 ID
- * @method string getAuthClientIp() 获取允许访问的客户端 IP 或者 IP 段
- * @method void setAuthClientIp(string $AuthClientIp) 设置允许访问的客户端 IP 或者 IP 段
- * @method string getRWPermission() 获取读写权限
- * @method void setRWPermission(string $RWPermission) 设置读写权限
- * @method string getUserPermission() 获取用户权限
- * @method void setUserPermission(string $UserPermission) 设置用户权限
- * @method integer getPriority() 获取优先级
- * @method void setPriority(integer $Priority) 设置优先级
+ * @method string getPGroupId() 获取<p>权限组 ID</p>
+ * @method void setPGroupId(string $PGroupId) 设置<p>权限组 ID</p>
+ * @method string getRuleId() 获取<p>规则 ID</p>
+ * @method void setRuleId(string $RuleId) 设置<p>规则 ID</p>
+ * @method string getAuthClientIp() 获取<p>允许访问的客户端 IP 或者 IP 段</p>
+ * @method void setAuthClientIp(string $AuthClientIp) 设置<p>允许访问的客户端 IP 或者 IP 段</p>
+ * @method string getRWPermission() 获取<p>读写权限</p>
+ * @method void setRWPermission(string $RWPermission) 设置<p>读写权限</p>
+ * @method string getUserPermission() 获取<p>用户权限</p>
+ * @method void setUserPermission(string $UserPermission) 设置<p>用户权限</p>
+ * @method integer getPriority() 获取<p>优先级</p>
+ * @method void setPriority(integer $Priority) 设置<p>优先级</p>
+ * @method string getRuleDescription() 获取<p>权限组规则备注描述</p>
+ * @method void setRuleDescription(string $RuleDescription) 设置<p>权限组规则备注描述</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class UpdateCfsRuleResponse extends AbstractModel
 {
     /**
-     * @var string 权限组 ID
+     * @var string <p>权限组 ID</p>
      */
     public $PGroupId;
 
     /**
-     * @var string 规则 ID
+     * @var string <p>规则 ID</p>
      */
     public $RuleId;
 
     /**
-     * @var string 允许访问的客户端 IP 或者 IP 段
+     * @var string <p>允许访问的客户端 IP 或者 IP 段</p>
      */
     public $AuthClientIp;
 
     /**
-     * @var string 读写权限
+     * @var string <p>读写权限</p>
      */
     public $RWPermission;
 
     /**
-     * @var string 用户权限
+     * @var string <p>用户权限</p>
      */
     public $UserPermission;
 
     /**
-     * @var integer 优先级
+     * @var integer <p>优先级</p>
      */
     public $Priority;
+
+    /**
+     * @var string <p>权限组规则备注描述</p>
+     */
+    public $RuleDescription;
 
     /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -73,12 +80,13 @@ class UpdateCfsRuleResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $PGroupId 权限组 ID
-     * @param string $RuleId 规则 ID
-     * @param string $AuthClientIp 允许访问的客户端 IP 或者 IP 段
-     * @param string $RWPermission 读写权限
-     * @param string $UserPermission 用户权限
-     * @param integer $Priority 优先级
+     * @param string $PGroupId <p>权限组 ID</p>
+     * @param string $RuleId <p>规则 ID</p>
+     * @param string $AuthClientIp <p>允许访问的客户端 IP 或者 IP 段</p>
+     * @param string $RWPermission <p>读写权限</p>
+     * @param string $UserPermission <p>用户权限</p>
+     * @param integer $Priority <p>优先级</p>
+     * @param string $RuleDescription <p>权限组规则备注描述</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -116,6 +124,10 @@ class UpdateCfsRuleResponse extends AbstractModel
 
         if (array_key_exists("Priority",$param) and $param["Priority"] !== null) {
             $this->Priority = $param["Priority"];
+        }
+
+        if (array_key_exists("RuleDescription",$param) and $param["RuleDescription"] !== null) {
+            $this->RuleDescription = $param["RuleDescription"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

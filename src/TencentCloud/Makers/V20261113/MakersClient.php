@@ -24,18 +24,22 @@ use TencentCloud\Makers\V20261113\Models as Models;
 
 /**
  * @method Models\BindDatabaseResponse BindDatabase(Models\BindDatabaseRequest $req) 把 READY 的库绑到同站点项目。下次部署按别名注入 {Alias}_URL、{Alias}_PUBLISHABLE_KEY、{Alias}_SECRET_KEY。别名缺省 MY_PG。
+ * @method Models\BindKVNamespaceToProjectResponse BindKVNamespaceToProject(Models\BindKVNamespaceToProjectRequest $req) 将当前账号和站点下的新 KV 命名空间按变量名绑定到同站点的存活项目；不接受旧 KV 命名空间。成功时无业务返回字段。
  * @method Models\BlockProjectResponse BlockProject(Models\BlockProjectRequest $req) 封禁或解封当前账号指定站点下的项目及域名。Status 支持 Ban或Normal。
  * @method Models\CancelDeploymentResponse CancelDeployment(Models\CancelDeploymentRequest $req) 取消 Pending 或 Process 状态的部署。
  * @method Models\CreateDatabaseResponse CreateDatabase(Models\CreateDatabaseRequest $req) 创建平台托管 PostgreSQL。同步完成，成功时 Status 为 READY。库地域用 DatabaseRegion，不能用公共参数 Region。可选在就绪后绑定到项目。
  * @method Models\CreateDeploymentResponse CreateDeployment(Models\CreateDeploymentRequest $req) 创建部署。上传制品时 ViaMeta 和 Provider 传 Upload，TempBucketPath 传已上传对象的路径。
  * @method Models\CreateEnvironmentResponse CreateEnvironment(Models\CreateEnvironmentRequest $req) 为项目创建自定义环境（Custom 类型）。可指定环境标识 Slug、关联 Git 分支、自动部署开关及环境专属环境变量。自定义环境数量受站点套餐限制，免费版不支持；分支规则不能与项目内其他环境重叠。
  * @method Models\CreateEventSubscriptionsResponse CreateEventSubscriptions(Models\CreateEventSubscriptionsRequest $req) 在站点下创建事件订阅，项目部署、项目变更、域名变更等事件发生时按通知方式推送。每个站点每种通知方式只能创建一个订阅。Webhook 方式需提供推送地址，推送时通过 WebhookToken 供接收方校验来源，未指定时自动生成。
+ * @method Models\CreateKVNamespaceResponse CreateKVNamespace(Models\CreateKVNamespaceRequest $req) 在显式指定的站点创建新 KV 命名空间，返回其 NamespaceId；创建时不可传入 NamespaceId。
  * @method Models\CreateProjectResponse CreateProject(Models\CreateProjectRequest $req) 创建项目。上传制品时 Provider 传 Upload，Channel 传 Custom。
  * @method Models\CreateTenantTokenResponse CreateTenantToken(Models\CreateTenantTokenRequest $req) 为租户签发子 API Token（Type 为 tenant）。子 Token 只能访问 TenantId 相同的项目。同一租户只有一个子 Token，再次签发会按新的 Expired 续期并返回同一个 Token。可用 DeleteTokens 接口按 TenantId 删除。
  * @method Models\CreateZoneCustomDomainResponse CreateZoneCustomDomain(Models\CreateZoneCustomDomainRequest $req) 把一个自定义域名绑到项目的指定环境。
  * @method Models\DeleteDatabaseResponse DeleteDatabase(Models\DeleteDatabaseRequest $req) 删除平台托管 PostgreSQL。已经是 DELETED 时直接成功。MIGRATING 时拒绝。
  * @method Models\DeleteEnvironmentResponse DeleteEnvironment(Models\DeleteEnvironmentRequest $req) 删除项目的自定义环境，内置环境（Production、Preview）不可删除。删除后该环境下的部署记录归入 Preview 环境；仅作用于该环境的环境变量被删除，多环境共享的变量仅移除该环境作用域。
  * @method Models\DeleteEventSubscriptionsResponse DeleteEventSubscriptions(Models\DeleteEventSubscriptionsRequest $req) 批量删除站点下的事件订阅，单次最多 100 个，重复 ID 自动去重。任一订阅不存在或不属于该站点时整批不删除并返回错误。
+ * @method Models\DeleteKVNamespaceResponse DeleteKVNamespace(Models\DeleteKVNamespaceRequest $req) 删除指定站点内已无项目绑定的新 KV 命名空间。仍被任何项目绑定时返回 ResourceInUse.KVNamespaceBound，须先解除全部绑定；不支持 Force 参数，不级联解绑。命名空间不存在时返回错误，不按删除成功处理。成功时无业务返回字段。
+ * @method Models\DeleteKVRecordResponse DeleteKVRecord(Models\DeleteKVRecordRequest $req) 按完整键名删除单条记录，成功时无业务返回字段。已确认键不存在也视为成功；命名空间不存在、无权限或服务出错不视为成功。
  * @method Models\DeleteProjectResponse DeleteProject(Models\DeleteProjectRequest $req) 删除项目。进行中的构建会阻止删除。
  * @method Models\DeleteProjectCustomDomainsResponse DeleteProjectCustomDomains(Models\DeleteProjectCustomDomainsRequest $req) 按域名解绑项目的自定义域名。
  * @method Models\DeleteProjectEnvsResponse DeleteProjectEnvs(Models\DeleteProjectEnvsRequest $req) 按 EnvVars 删除环境变量。按 Id 或 Key 匹配。Value 必填但不参与匹配，可传任意值。
@@ -54,6 +58,10 @@ use TencentCloud\Makers\V20261113\Models as Models;
  * @method Models\DescribeDeploymentsResponse DescribeDeployments(Models\DescribeDeploymentsRequest $req) 查询项目的部署记录。
  * @method Models\DescribeEnvironmentsResponse DescribeEnvironments(Models\DescribeEnvironmentsRequest $req) 查询项目下的环境，含内置 Production、Preview 和自定义环境。
  * @method Models\DescribeEventSubscriptionsResponse DescribeEventSubscriptions(Models\DescribeEventSubscriptionsRequest $req) 分页查询站点下的事件订阅，支持按项目、事件类型、通知方式和启用状态筛选，按订阅 ID 升序返回。
+ * @method Models\DescribeKVBindingsResponse DescribeKVBindings(Models\DescribeKVBindingsRequest $req) 查询当前账号在指定站点的新 KV 项目绑定。省略所有过滤条件时列出本站新 KV 的绑定；同时传入 NamespaceId 和 ProjectId 时取交集。按 ProjectId 查询时，项目校验可能返回 ResourceNotFound。
+ * @method Models\DescribeKVKeysResponse DescribeKVKeys(Models\DescribeKVKeysRequest $req) 在指定命名空间内分页列出键名，可按前缀过滤；不返回值。NextCursor 为空字符串时停止翻页。
+ * @method Models\DescribeKVNamespacesResponse DescribeKVNamespaces(Models\DescribeKVNamespacesRequest $req) 查询当前账号在指定站点的新 KV 命名空间。省略所有过滤条件时列出本站新 KV；同时传入 NamespaceId 和 Name 时取交集，Name 精确相等，不支持 LIKE 模糊匹配。
+ * @method Models\DescribeKVRecordResponse DescribeKVRecord(Models\DescribeKVRecordRequest $req) 按完整键名读取单条记录。仅确认键不存在时返回 Found=false、Value=null；无权限、命名空间不存在或服务出错均不算缺键。
  * @method Models\DescribeProjectDatabasesResponse DescribeProjectDatabases(Models\DescribeProjectDatabasesRequest $req) 列出某项目已绑定的库，按绑定时间降序。已删除的库不出现。
  * @method Models\DescribeProjectEnvsResponse DescribeProjectEnvs(Models\DescribeProjectEnvsRequest $req) 查询项目环境变量。不传 Env 时返回全部作用域。
  * @method Models\DescribeProjectsResponse DescribeProjects(Models\DescribeProjectsRequest $req) 分页查询站点下的项目。Offset 是页码偏移，后端按 Offset * Limit 跳过。
@@ -69,10 +77,12 @@ use TencentCloud\Makers\V20261113\Models as Models;
  * @method Models\ModifyProjectResponse ModifyProject(Models\ModifyProjectRequest $req) 修改项目名称和构建配置。未传的字段保持原值。
  * @method Models\ModifyProjectEnvsResponse ModifyProjectEnvs(Models\ModifyProjectEnvsRequest $req) 按传入的 EnvVars 写入环境变量。
  * @method Models\ModifyZoneCustomDomainEnvResponse ModifyZoneCustomDomainEnv(Models\ModifyZoneCustomDomainEnvRequest $req) 把已绑定的自定义域名切到另一个环境。
+ * @method Models\PutKVRecordResponse PutKVRecord(Models\PutKVRecordRequest $req) 写入单条文本记录；键已存在时覆盖其值。不支持设置过期时间。存储容量限制只阻止写入；同时达到写操作配额时优先返回 LimitExceeded.CreateKvStorageQuotaExceeded。成功时无业务返回字段。
  * @method Models\RevealDatabaseCredentialResponse RevealDatabaseCredential(Models\RevealDatabaseCredentialRequest $req) 下发 Data API 的 pk_、sk_ 和地址。库必须 READY。Scope 只接受 authenticator。不返回数据库密码。
  * @method Models\RevertDeploymentResponse RevertDeployment(Models\RevertDeploymentRequest $req) 把生产环境切到指定的历史部署：预设域名和 Production 自定义域名指向它，并设为当前生产版本。只能切到 Env 为 Production 且 Status 为 Success 的部署，否则返回 ResourceNotFound。
  * @method Models\RotateDatabaseCredentialResponse RotateDatabaseCredential(Models\RotateDatabaseCredentialRequest $req) 更新密钥信息 PUBLISHABLE_KEY ，SECRET_KEY，更新后旧密钥立即失效。项目需要重新部署才能更新到新的密钥，过程中访问会中断。
  * @method Models\UnbindDatabaseResponse UnbindDatabase(Models\UnbindDatabaseRequest $req) 删除一条数据库和项目的绑定。不删库、不删项目。没有这条绑定返回 ResourceNotFound。
+ * @method Models\UnbindKVNamespaceFromProjectResponse UnbindKVNamespaceFromProject(Models\UnbindKVNamespaceFromProjectRequest $req) 解除指定站点内新 KV 命名空间与项目的绑定。两者均仍有效时，即使绑定已不存在，重复解绑也成功；项目校验可能返回 ResourceNotFound。解绑只修改管理面配置，不会实时撤销已部署版本的访问权；原部署需重新部署或刷新相关配置后才生效。成功时无业务返回字段。
  */
 
 class MakersClient extends AbstractClient

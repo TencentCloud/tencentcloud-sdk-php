@@ -29,6 +29,7 @@ use TencentCloud\Databuddy\V20260715\Models as Models;
  * @method Models\BatchAttachAssetTagResponse BatchAttachAssetTag(Models\BatchAttachAssetTagRequest $req) 对多个资产批量打标，按资产维度独立处理，支持资产级标签和字段级标签同时更新。
  * @method Models\CreateAnalysisSpaceResponse CreateAnalysisSpace(Models\CreateAnalysisSpaceRequest $req) 创建分析空间，可同时绑定 TABLE、SEMANTIC_MODEL、ENTITY、LOGICAL_VIEW 四类资源。后端会按资源类型校验 ResourceId 格式及上游资源有效性；创建成功后返回 AnalysisSpaceId。
  * @method Models\CreateCatalogResponse CreateCatalog(Models\CreateCatalogRequest $req) 创建数据目录接口
+ * @method Models\CreateComputeResponse CreateCompute(Models\CreateComputeRequest $req) 创建计算资源
  * @method Models\CreateConsoleGroupResponse CreateConsoleGroup(Models\CreateConsoleGroupRequest $req) 创建控制台用户组，该接口为控制台级接口，仅支持在中心地域调用：国内站请传入 ap-guangzhou，国际站请传入 ap-singapore；其他地域调用将返回 UnsupportedRegion。
  * @method Models\CreateExperimentResponse CreateExperiment(Models\CreateExperimentRequest $req) 创建实验。实验是 MLflow 训练跟踪的容器，用于承载训练运行记录与已记录模型。支持 MACHINE_LEARNING/CLASSIFICATION/REGRESSION/FORECASTING/AGENT 五种类型；AutoML 类型（分类/回归/时序预测）需同时传入 AutoMlConf、TrainingData 与 ResourceGroupId。
  * @method Models\CreateFileResponse CreateFile(Models\CreateFileRequest $req) 在Studio（统一开发 IDE）的工作空间文件树中新建一个文件（Notebook/SQL/Python等），创建成功后返回文件的完整元信息。
@@ -97,6 +98,7 @@ use TencentCloud\Databuddy\V20260715\Models as Models;
  * @method Models\GetAnalysisSpaceResponse GetAnalysisSpace(Models\GetAnalysisSpaceRequest $req) 获取分析空间详情（仅基础信息，不含资源列表）。资源列表请调用 ListAnalysisSpaceResources。
  * @method Models\GetAssetTagsResponse GetAssetTags(Models\GetAssetTagsRequest $req) 批量查询资产的标签信息。
  * @method Models\GetCatalogResponse GetCatalog(Models\GetCatalogRequest $req) 查询catalog详情
+ * @method Models\GetComputeResponse GetCompute(Models\GetComputeRequest $req) 查询计算资源详情
  * @method Models\GetFileResponse GetFile(Models\GetFileRequest $req) 获取文件的元信息，可选包含文件内容，支持按版本读取历史快照。
 
 **前置条件**
@@ -193,6 +195,7 @@ use TencentCloud\Databuddy\V20260715\Models as Models;
  * @method Models\UpdateCatalogResponse UpdateCatalog(Models\UpdateCatalogRequest $req) 修改数据目录信息
 使用场景：修改数据目录的注释，按需传入NewComment字段
 前置条件：数据目录必须存在
+ * @method Models\UpdateComputeResponse UpdateCompute(Models\UpdateComputeRequest $req) 更新计算资源
  * @method Models\UpdateConsoleGroupResponse UpdateConsoleGroup(Models\UpdateConsoleGroupRequest $req) 修改控制台用户组，该接口为控制台级接口，仅支持在中心地域调用：国内站请传入 ap-guangzhou，国际站请传入 ap-singapore；其他地域调用将返回 UnsupportedRegion。
  * @method Models\UpdateConsoleUsersResponse UpdateConsoleUsers(Models\UpdateConsoleUsersRequest $req) 修改控制台用户角色，该接口为控制台级接口，仅支持在中心地域调用：国内站请传入 ap-guangzhou，国际站请传入 ap-singapore；其他地域调用将返回 UnsupportedRegion。
  * @method Models\UpdateEntityPermissionResponse UpdateEntityPermission(Models\UpdateEntityPermissionRequest $req) 批量更新实体操作权限

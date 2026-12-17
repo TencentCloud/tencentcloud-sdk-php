@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DestroyInstances请求参数结构体
  *
- * @method array getInstanceIds() 获取<p>待销毁的实例ID列表，至少 1 个。不存在的实例当前会被静默跳过，建议调用后按实例ID查询状态确认</p>
- * @method void setInstanceIds(array $InstanceIds) 设置<p>待销毁的实例ID列表，至少 1 个。不存在的实例当前会被静默跳过，建议调用后按实例ID查询状态确认</p>
+ * @method array getInstanceIds() 获取<p>待销毁的实例ID列表，至少 1 个。不存在的实例会被静默跳过，建议调用后按实例ID查询状态确认</p>
+ * @method void setInstanceIds(array $InstanceIds) 设置<p>待销毁的实例ID列表，至少 1 个。不存在的实例会被静默跳过，建议调用后按实例ID查询状态确认</p>
  */
 class DestroyInstancesRequest extends AbstractModel
 {
     /**
-     * @var array <p>待销毁的实例ID列表，至少 1 个。不存在的实例当前会被静默跳过，建议调用后按实例ID查询状态确认</p>
+     * @var array <p>待销毁的实例ID列表，至少 1 个。不存在的实例会被静默跳过，建议调用后按实例ID查询状态确认</p>
      */
     public $InstanceIds;
 
     /**
-     * @param array $InstanceIds <p>待销毁的实例ID列表，至少 1 个。不存在的实例当前会被静默跳过，建议调用后按实例ID查询状态确认</p>
+     * @param array $InstanceIds <p>待销毁的实例ID列表，至少 1 个。不存在的实例会被静默跳过，建议调用后按实例ID查询状态确认</p>
      */
     function __construct()
     {

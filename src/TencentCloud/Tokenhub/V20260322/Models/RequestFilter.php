@@ -18,36 +18,36 @@ namespace TencentCloud\Tokenhub\V20260322\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 过滤条件
+ * <p>过滤条件</p>
  *
- * @method string getName() 获取过滤字段名称。
- * @method void setName(string $Name) 设置过滤字段名称。
- * @method string getOp() 获取过滤操作符。取值：EXACT（精确匹配）、FUZZY（模糊匹配）、NOT（排除匹配）。
- * @method void setOp(string $Op) 设置过滤操作符。取值：EXACT（精确匹配）、FUZZY（模糊匹配）、NOT（排除匹配）。
- * @method array getValues() 获取过滤值列表。最多支持 10 个。
- * @method void setValues(array $Values) 设置过滤值列表。最多支持 10 个。
+ * @method string getName() 获取<p>过滤字段名称。</p>
+ * @method void setName(string $Name) 设置<p>过滤字段名称。</p>
+ * @method string getOp() 获取<p>过滤操作符。取值：EXACT（精确匹配）、FUZZY（模糊匹配）、NOT（排除匹配）。</p>
+ * @method void setOp(string $Op) 设置<p>过滤操作符。取值：EXACT（精确匹配）、FUZZY（模糊匹配）、NOT（排除匹配）。</p>
+ * @method array getValues() 获取<p>过滤值列表。最多支持 10 个。</p>
+ * @method void setValues(array $Values) 设置<p>过滤值列表。最多支持 10 个。</p>
  */
 class RequestFilter extends AbstractModel
 {
     /**
-     * @var string 过滤字段名称。
+     * @var string <p>过滤字段名称。</p>
      */
     public $Name;
 
     /**
-     * @var string 过滤操作符。取值：EXACT（精确匹配）、FUZZY（模糊匹配）、NOT（排除匹配）。
+     * @var string <p>过滤操作符。取值：EXACT（精确匹配）、FUZZY（模糊匹配）、NOT（排除匹配）。</p>
      */
     public $Op;
 
     /**
-     * @var array 过滤值列表。最多支持 10 个。
+     * @var array <p>过滤值列表。最多支持 10 个。</p>
      */
     public $Values;
 
     /**
-     * @param string $Name 过滤字段名称。
-     * @param string $Op 过滤操作符。取值：EXACT（精确匹配）、FUZZY（模糊匹配）、NOT（排除匹配）。
-     * @param array $Values 过滤值列表。最多支持 10 个。
+     * @param string $Name <p>过滤字段名称。</p>
+     * @param string $Op <p>过滤操作符。取值：EXACT（精确匹配）、FUZZY（模糊匹配）、NOT（排除匹配）。</p>
+     * @param array $Values <p>过滤值列表。最多支持 10 个。</p>
      */
     function __construct()
     {

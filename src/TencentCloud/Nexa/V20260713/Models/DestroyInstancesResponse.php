@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DestroyInstances返回参数结构体
  *
- * @method string getFlowId() 获取<p>异步任务流ID，格式为 {InstanceId}-destroy-instance-{唯一后缀}。批量销毁时按请求中第一个实例ID生成，仅用于日志追踪，不代表整批任务的进度</p>
- * @method void setFlowId(string $FlowId) 设置<p>异步任务流ID，格式为 {InstanceId}-destroy-instance-{唯一后缀}。批量销毁时按请求中第一个实例ID生成，仅用于日志追踪，不代表整批任务的进度</p>
+ * @method string getFlowId() 获取<p>异步任务流ID，为第一个实际启动成功的销毁流程ID，格式为 {InstanceId}-destroy-instance-{唯一后缀}；不存在或未启动任何流程时为空字符串。仅用于日志追踪，不代表整批任务的进度</p>
+ * @method void setFlowId(string $FlowId) 设置<p>异步任务流ID，为第一个实际启动成功的销毁流程ID，格式为 {InstanceId}-destroy-instance-{唯一后缀}；不存在或未启动任何流程时为空字符串。仅用于日志追踪，不代表整批任务的进度</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DestroyInstancesResponse extends AbstractModel
 {
     /**
-     * @var string <p>异步任务流ID，格式为 {InstanceId}-destroy-instance-{唯一后缀}。批量销毁时按请求中第一个实例ID生成，仅用于日志追踪，不代表整批任务的进度</p>
+     * @var string <p>异步任务流ID，为第一个实际启动成功的销毁流程ID，格式为 {InstanceId}-destroy-instance-{唯一后缀}；不存在或未启动任何流程时为空字符串。仅用于日志追踪，不代表整批任务的进度</p>
      */
     public $FlowId;
 
@@ -38,7 +38,7 @@ class DestroyInstancesResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $FlowId <p>异步任务流ID，格式为 {InstanceId}-destroy-instance-{唯一后缀}。批量销毁时按请求中第一个实例ID生成，仅用于日志追踪，不代表整批任务的进度</p>
+     * @param string $FlowId <p>异步任务流ID，为第一个实际启动成功的销毁流程ID，格式为 {InstanceId}-destroy-instance-{唯一后缀}；不存在或未启动任何流程时为空字符串。仅用于日志追踪，不代表整批任务的进度</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

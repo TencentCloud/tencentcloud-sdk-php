@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getGlobalAcceleratorId() 获取<p>全球加速实例ID。</p>
  * @method void setGlobalAcceleratorId(string $GlobalAcceleratorId) 设置<p>全球加速实例ID。</p>
- * @method integer getOffset() 获取<p>偏移量，默认为0。</p>
- * @method void setOffset(integer $Offset) 设置<p>偏移量，默认为0。</p>
+ * @method integer getOffset() 获取<p>偏移量</p><p>默认值：0</p>
+ * @method void setOffset(integer $Offset) 设置<p>偏移量</p><p>默认值：0</p>
  * @method integer getLimit() 获取<p>返回数量。</p><p>取值范围：[1, 200]</p><p>默认值：20</p>
  * @method void setLimit(integer $Limit) 设置<p>返回数量。</p><p>取值范围：[1, 200]</p><p>默认值：20</p>
  * @method array getFilters() 获取<p>过滤条件。  listener-id- String -（过滤条件）监听器实例ID。</p>
@@ -37,7 +37,7 @@ class DescribeListenersRequest extends AbstractModel
     public $GlobalAcceleratorId;
 
     /**
-     * @var integer <p>偏移量，默认为0。</p>
+     * @var integer <p>偏移量</p><p>默认值：0</p>
      */
     public $Offset;
 
@@ -53,7 +53,7 @@ class DescribeListenersRequest extends AbstractModel
 
     /**
      * @param string $GlobalAcceleratorId <p>全球加速实例ID。</p>
-     * @param integer $Offset <p>偏移量，默认为0。</p>
+     * @param integer $Offset <p>偏移量</p><p>默认值：0</p>
      * @param integer $Limit <p>返回数量。</p><p>取值范围：[1, 200]</p><p>默认值：20</p>
      * @param array $Filters <p>过滤条件。  listener-id- String -（过滤条件）监听器实例ID。</p>
      */

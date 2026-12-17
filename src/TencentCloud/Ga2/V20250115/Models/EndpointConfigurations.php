@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 终端节点配置
  *
- * @method string getEndpointType() 获取<p>域名类型。可选值&#39;Domain&#39;, &#39;PublicIp&#39;。</p>
- * @method void setEndpointType(string $EndpointType) 设置<p>域名类型。可选值&#39;Domain&#39;, &#39;PublicIp&#39;。</p>
+ * @method string getEndpointType() 获取<p>终端节点服务类型</p><p>枚举值：</p><ul><li>CustomDomain： 自定义域名</li><li>CustomPublicIp： 自定义公网IP</li><li>VpcPrivateIp： 自定义私网IP</li><li>CVM： CVM实例。</li><li>ENI： 弹性网卡</li><li>CLB： 负载均衡</li><li>COS： 对象存储</li></ul>
+ * @method void setEndpointType(string $EndpointType) 设置<p>终端节点服务类型</p><p>枚举值：</p><ul><li>CustomDomain： 自定义域名</li><li>CustomPublicIp： 自定义公网IP</li><li>VpcPrivateIp： 自定义私网IP</li><li>CVM： CVM实例。</li><li>ENI： 弹性网卡</li><li>CLB： 负载均衡</li><li>COS： 对象存储</li></ul>
  * @method string getEndpointService() 获取<p>域名。</p>
  * @method void setEndpointService(string $EndpointService) 设置<p>域名。</p>
  * @method integer getWeight() 获取<p>权重。</p>
@@ -32,7 +32,7 @@ use TencentCloud\Common\AbstractModel;
 class EndpointConfigurations extends AbstractModel
 {
     /**
-     * @var string <p>域名类型。可选值&#39;Domain&#39;, &#39;PublicIp&#39;。</p>
+     * @var string <p>终端节点服务类型</p><p>枚举值：</p><ul><li>CustomDomain： 自定义域名</li><li>CustomPublicIp： 自定义公网IP</li><li>VpcPrivateIp： 自定义私网IP</li><li>CVM： CVM实例。</li><li>ENI： 弹性网卡</li><li>CLB： 负载均衡</li><li>COS： 对象存储</li></ul>
      */
     public $EndpointType;
 
@@ -52,7 +52,7 @@ class EndpointConfigurations extends AbstractModel
     public $HealthCheckStatus;
 
     /**
-     * @param string $EndpointType <p>域名类型。可选值&#39;Domain&#39;, &#39;PublicIp&#39;。</p>
+     * @param string $EndpointType <p>终端节点服务类型</p><p>枚举值：</p><ul><li>CustomDomain： 自定义域名</li><li>CustomPublicIp： 自定义公网IP</li><li>VpcPrivateIp： 自定义私网IP</li><li>CVM： CVM实例。</li><li>ENI： 弹性网卡</li><li>CLB： 负载均衡</li><li>COS： 对象存储</li></ul>
      * @param string $EndpointService <p>域名。</p>
      * @param integer $Weight <p>权重。</p>
      * @param string $HealthCheckStatus <p>健康检查状态；HEALTH：健康；UNHEALTH：不健康。</p>

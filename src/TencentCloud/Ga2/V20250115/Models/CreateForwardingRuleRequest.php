@@ -32,10 +32,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRuleActions(array $RuleActions) 设置<p>七层转发规则行为信息。</p><p>数组长度最大不能超过1。</p>
  * @method array getOriginHeaders() 获取<p>回源Header信息。</p><p>数组长度最大不能超过5。当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
  * @method void setOriginHeaders(array $OriginHeaders) 设置<p>回源Header信息。</p><p>数组长度最大不能超过5。当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
- * @method boolean getEnableOriginSni() 获取<p>是否开启回源sni。</p><p>默认值：False</p><p>当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
- * @method void setEnableOriginSni(boolean $EnableOriginSni) 设置<p>是否开启回源sni。</p><p>默认值：False</p><p>当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
- * @method string getOriginSni() 获取<p>回源sni。</p><p>入参限制：长度不能超过80。</p><p>当EnableOriginSni为True时，此字段必传。当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
- * @method void setOriginSni(string $OriginSni) 设置<p>回源sni。</p><p>入参限制：长度不能超过80。</p><p>当EnableOriginSni为True时，此字段必传。当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
+ * @method boolean getEnableOriginSni() 获取<p>是否开启回源sni。</p><p>默认值：True</p>
+ * @method void setEnableOriginSni(boolean $EnableOriginSni) 设置<p>是否开启回源sni。</p><p>默认值：True</p>
+ * @method string getOriginSni() 获取<p>回源sni。长度不能超过80。</p><p>默认值：$host</p>
+ * @method void setOriginSni(string $OriginSni) 设置<p>回源sni。长度不能超过80。</p><p>默认值：$host</p>
  * @method string getOriginHost() 获取<p>回源host。</p><p>入参限制：长度不超过80。</p><p>当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
  * @method void setOriginHost(string $OriginHost) 设置<p>回源host。</p><p>入参限制：长度不超过80。</p><p>当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
  * @method array getResponseHeaders() 获取<p>源站响应头</p><p>数组长度不超过5。可以传空数组，代表清空配置。</p>
@@ -76,12 +76,12 @@ class CreateForwardingRuleRequest extends AbstractModel
     public $OriginHeaders;
 
     /**
-     * @var boolean <p>是否开启回源sni。</p><p>默认值：False</p><p>当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
+     * @var boolean <p>是否开启回源sni。</p><p>默认值：True</p>
      */
     public $EnableOriginSni;
 
     /**
-     * @var string <p>回源sni。</p><p>入参限制：长度不能超过80。</p><p>当EnableOriginSni为True时，此字段必传。当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
+     * @var string <p>回源sni。长度不能超过80。</p><p>默认值：$host</p>
      */
     public $OriginSni;
 
@@ -107,8 +107,8 @@ class CreateForwardingRuleRequest extends AbstractModel
      * @param array $RuleConditions <p>七层转发规则条件信息。</p><p>数组长度最大不能超过1。</p>
      * @param array $RuleActions <p>七层转发规则行为信息。</p><p>数组长度最大不能超过1。</p>
      * @param array $OriginHeaders <p>回源Header信息。</p><p>数组长度最大不能超过5。当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
-     * @param boolean $EnableOriginSni <p>是否开启回源sni。</p><p>默认值：False</p><p>当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
-     * @param string $OriginSni <p>回源sni。</p><p>入参限制：长度不能超过80。</p><p>当EnableOriginSni为True时，此字段必传。当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
+     * @param boolean $EnableOriginSni <p>是否开启回源sni。</p><p>默认值：True</p>
+     * @param string $OriginSni <p>回源sni。长度不能超过80。</p><p>默认值：$host</p>
      * @param string $OriginHost <p>回源host。</p><p>入参限制：长度不超过80。</p><p>当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
      * @param array $ResponseHeaders <p>源站响应头</p><p>数组长度不超过5。可以传空数组，代表清空配置。</p>
      * @param array $HideResponseHeaders <p>删除源站响应头</p><p>数组长度不超过5。可以传空数组，代表清空配置。</p>

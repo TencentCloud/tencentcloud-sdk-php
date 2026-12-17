@@ -23,7 +23,7 @@ use TencentCloud\Common\Credential;
 use TencentCloud\Nexa\V20260713\Models as Models;
 
 /**
- * @method Models\CreateInstanceAccountResponse CreateInstanceAccount(Models\CreateInstanceAccountRequest $req) <p>在指定实例上创建数据库账号。账号在实例当前运行的数据面节点上执行创建，创建成功后自动授予全局全部权限（GRANT ALL PRIVILEGES ON *.*.*）；实例未运行到可连接状态或节点不可达时创建失败</p>
+ * @method Models\CreateInstanceAccountResponse CreateInstanceAccount(Models\CreateInstanceAccountRequest $req) <p>在指定实例上创建数据库账号。账号在实例当前运行的数据面节点上执行创建，创建成功后自动授予全局全部权限（GRANT ALL PRIVILEGES ON *.*.*）；实例未运行到可连接状态或节点不可达时创建失败；同名同可登录主机（Host）的账号已存在时返回 InvalidParameterValue.AccountExists</p>
  * @method Models\CreateInstancesResponse CreateInstances(Models\CreateInstancesRequest $req) <p>在指定地域与可用区下新开一套 Nexa 实例，异步执行：调用成功后立即返回实例ID列表与流程ID，实例状态置为 creating，资源创建、组件部署与初始化由后台流程完成，可调用 DescribeInstances 或 DescribeInstanceDetail 按 InstanceId 轮询直至 running。支持在创建时一并开通搜索引擎、分析引擎、宽表引擎、NTS 传输服务与 AI 计算引擎，并可启用 GooseFS 缓存加速。地域与可用区需为已开放售卖的组合（见 DescribeSaleInfo），Cpu 与 Memory 需命中 DescribeSpecs 返回的售卖档位。当前版本一次请求只创建一个实例。</p>
  * @method Models\DescribeInstanceAccountsResponse DescribeInstanceAccounts(Models\DescribeInstanceAccountsRequest $req) <p>查询指定实例下的数据库账号列表。不返回引擎内置账号（root、nexa）；支持按账号名精确筛选与分页，账号信息实时来自引擎</p>
  * @method Models\DescribeInstanceConnectionResponse DescribeInstanceConnection(Models\DescribeInstanceConnectionRequest $req) <p>查询实例各引擎的接入地址和开通状态，结果按 Nexa、Search、Analysis 和 WideTable 四个引擎分别返回。</p>
@@ -39,10 +39,10 @@ use TencentCloud\Nexa\V20260713\Models as Models;
  * @method Models\DescribeSpecsResponse DescribeSpecs(Models\DescribeSpecsRequest $req) <p>查询指定引擎在购买页可选的售卖规格，包括 CPU、内存、磁盘范围和节点数范围。宽表引擎（Engine=WideTable）的档位由上游 TDSQL-B 提供，查询依赖上游服务可用；其余引擎的档位由 Nexa 维护</p>
  * @method Models\DescribeVersionsResponse DescribeVersions(Models\DescribeVersionsRequest $req) <p>查询当前可供购买和使用的内核版本列表。仅返回已开放使用且属于本产品的版本，新录入的版本排在前面</p>
  * @method Models\DescribeWideTableEngineResponse DescribeWideTableEngine(Models\DescribeWideTableEngineRequest $req) <p>查询实例所带宽表引擎的详情，包括集群实例ID、连接地址、状态、规格与逐节点磁盘明细。宽表引擎由 Nexa 代持创建外部 TDSQL-B 集群，未启用或未建成时返回 Enabled=false 且其余字段为空值；上游 TDSQL-B 不可达时不报错，返回 UpstreamUnreachable=true，上游来源的字段为零值，本地字段仍可用</p>
- * @method Models\DestroyInstancesResponse DestroyInstances(Models\DestroyInstancesRequest $req) <p>销毁实例（批量）。对每个实例启动一个独立的异步销毁流程，流程内部调用云巢执行真实删除；调用成功即返回，实例状态随后收敛为 destroying → destroyed。销毁不可逆，数据按产品规则保留。当前实现注意：不存在的实例会被静默跳过且不报错；不校验实例当前状态，creating 中的实例也可发起销毁；批量时 FlowId 固定按请求中第一个实例ID生成，各实例进度请按 InstanceId 查询</p>
- * @method Models\IsolateInstancesResponse IsolateInstances(Models\IsolateInstancesRequest $req) <p>隔离实例（批量）。把运行中的实例置为 isolated，隔离后实例不可访问但资源保留，可调用 ReleaseIsolatedInstances 解隔离。当前实现按状态 running 做条件更新：若更新成功则计入 SuccessInstanceIds，数据库报错则计入 FailedInstanceIds</p>
+ * @method Models\DestroyInstancesResponse DestroyInstances(Models\DestroyInstancesRequest $req) <p>销毁实例（批量）。对每个实例启动一个独立的异步销毁流程，流程内部调用云巢执行真实删除；调用成功即返回，实例状态随后收敛为 destroying → destroyed。销毁不可逆，数据按产品规则保留。当前实现注意：不存在的实例会被静默跳过且不报错，若没有任何实例启动销毁流程则返回空 FlowId；不校验实例当前状态，creating 中的实例也可发起销毁；批量时对实例ID排序去重后逐个启动，FlowId 为第一个实际启动成功的销毁流程ID，各实例进度请按 InstanceId 查询</p>
+ * @method Models\IsolateInstancesResponse IsolateInstances(Models\IsolateInstancesRequest $req) <p>隔离实例（批量）。把运行中的实例置为 isolated，隔离后实例不可访问但资源保留，可调用 ReleaseIsolatedInstances 解隔离。按状态 running 做条件更新：更新成功计入 SuccessInstanceIds；实例不存在、状态不是 running 或数据库报错均计入 FailedInstanceIds</p>
  * @method Models\ModifyInstanceAccountPasswordResponse ModifyInstanceAccountPassword(Models\ModifyInstanceAccountPasswordRequest $req) <p>修改指定实例下某个数据库账号的密码，修改后旧密码立即失效。内置 root 账号不允许通过本接口改密；账号不存在时返回 ResourceNotFound.Account</p>
- * @method Models\ReleaseIsolatedInstancesResponse ReleaseIsolatedInstances(Models\ReleaseIsolatedInstancesRequest $req) <p>解隔离实例（批量）。把已隔离（isolated）的实例恢复为 running，恢复后实例重新可访问。当前实现按状态 isolated 做条件更新：更新成功计入 SuccessInstanceIds，数据库报错计入 FailedInstanceIds</p>
+ * @method Models\ReleaseIsolatedInstancesResponse ReleaseIsolatedInstances(Models\ReleaseIsolatedInstancesRequest $req) <p>解隔离实例（批量）。把已隔离（isolated）的实例恢复为 running，恢复后实例重新可访问。按状态 isolated 做条件更新：更新成功计入 SuccessInstanceIds；实例不存在、状态不是 isolated 或数据库报错均计入 FailedInstanceIds</p>
  */
 
 class NexaClient extends AbstractClient

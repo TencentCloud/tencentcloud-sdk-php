@@ -29,11 +29,13 @@ use TencentCloud\Waf\V20180125\Models as Models;
  * @method Models\AddAttackWhiteRuleResponse AddAttackWhiteRule(Models\AddAttackWhiteRuleRequest $req) 供用户控制台调用，增加Tiga规则引擎白名单。
  * @method Models\AddBatchCustomRuleResponse AddBatchCustomRule(Models\AddBatchCustomRuleRequest $req) 批量新增自定义规则接口
  * @method Models\AddBatchCustomWhiteRuleResponse AddBatchCustomWhiteRule(Models\AddBatchCustomWhiteRuleRequest $req) 增加批量精准白名单规则
+ * @method Models\AddBlockPageResponse AddBlockPage(Models\AddBlockPageRequest $req) 添加自定义拦截页面，每个用户最多允许添加5个自定义拦截页面，添加完后需要审核通过才可以应用到域名。
  * @method Models\AddBypassAllRuleResponse AddBypassAllRule(Models\AddBypassAllRuleRequest $req) 添加一键bypass能力支持,直接添加APPID
  * @method Models\AddCustomRuleResponse AddCustomRule(Models\AddCustomRuleRequest $req) 增加访问控制（自定义策略）
  * @method Models\AddCustomWhiteRuleResponse AddCustomWhiteRule(Models\AddCustomWhiteRuleRequest $req) 增加精准白名单规则
  * @method Models\AddDomainWhiteRuleResponse AddDomainWhiteRule(Models\AddDomainWhiteRuleRequest $req) 增加域名规则白名单
  * @method Models\AddLLMSdkAccessResponse AddLLMSdkAccess(Models\AddLLMSdkAccessRequest $req) llmwaf-sdk新增接入配置接口
+ * @method Models\AddResponsePageResponse AddResponsePage(Models\AddResponsePageRequest $req) 添加自定义响应页面，每个用户最多允许添加5个自定义响应页面，添加完后需要审核通过才可以应用到域名。
  * @method Models\AddSpartaProtectionResponse AddSpartaProtection(Models\AddSpartaProtectionRequest $req) 添加SaaS型WAF防护域名
  * @method Models\BatchOperateUserSignatureRulesResponse BatchOperateUserSignatureRules(Models\BatchOperateUserSignatureRulesRequest $req) 批量操作tiga子规则
  * @method Models\CreateAccessExportResponse CreateAccessExport(Models\CreateAccessExportRequest $req) 本接口用于创建访问日志导出
@@ -57,6 +59,7 @@ use TencentCloud\Waf\V20180125\Models as Models;
  * @method Models\DeleteBatchCustomRuleResponse DeleteBatchCustomRule(Models\DeleteBatchCustomRuleRequest $req) [自定义规则]-批量删除接口
  * @method Models\DeleteBatchCustomWhiteRuleResponse DeleteBatchCustomWhiteRule(Models\DeleteBatchCustomWhiteRuleRequest $req) 删除批量精准白名单规则
  * @method Models\DeleteBatchIpAccessControlResponse DeleteBatchIpAccessControl(Models\DeleteBatchIpAccessControlRequest $req) 批量黑白名单删除接口
+ * @method Models\DeleteBlockPageResponse DeleteBlockPage(Models\DeleteBlockPageRequest $req) 删除自定义拦截页面，所有应用了该拦截页面的域名都会自动删除该拦截页面。
  * @method Models\DeleteBotSceneUCBRuleResponse DeleteBotSceneUCBRule(Models\DeleteBotSceneUCBRuleRequest $req) 场景化后删除Bot的UCB自定义规则
  * @method Models\DeleteCCRuleResponse DeleteCCRule(Models\DeleteCCRuleRequest $req) Waf  CC V2 Delete接口
  * @method Models\DeleteCustomRuleResponse DeleteCustomRule(Models\DeleteCustomRuleRequest $req) 删除自定义规则
@@ -74,6 +77,7 @@ use TencentCloud\Waf\V20180125\Models as Models;
  * @method Models\DeleteProtectGroupResponse DeleteProtectGroup(Models\DeleteProtectGroupRequest $req) 删除防护对象组
  * @method Models\DeleteProtectGroupDomainResponse DeleteProtectGroupDomain(Models\DeleteProtectGroupDomainRequest $req) 解除防护对象组中的域名绑定
  * @method Models\DeleteRateLimitsV2Response DeleteRateLimitsV2(Models\DeleteRateLimitsV2Request $req) 删除自研版限流规则
+ * @method Models\DeleteResponsePageResponse DeleteResponsePage(Models\DeleteResponsePageRequest $req) 删除自定义响应页面，所有应用了该响应页面的域名都会自动删除该响应页面。
  * @method Models\DeleteSessionResponse DeleteSession(Models\DeleteSessionRequest $req) 删除CC攻击的session设置
  * @method Models\DeleteSpartaProtectionResponse DeleteSpartaProtection(Models\DeleteSpartaProtectionRequest $req) SaaS型WAF删除防护域名
  * @method Models\DescribeAccessExportsResponse DescribeAccessExports(Models\DescribeAccessExportsRequest $req) 本接口用于获取访问日志导出列表
@@ -118,6 +122,8 @@ use TencentCloud\Waf\V20180125\Models as Models;
  * @method Models\DescribeCCRuleListResponse DescribeCCRuleList(Models\DescribeCCRuleListRequest $req) 根据多条件查询CC规则
  * @method Models\DescribeCertificateVerifyResultResponse DescribeCertificateVerifyResult(Models\DescribeCertificateVerifyResultRequest $req) 获取证书的检查结果
  * @method Models\DescribeCiphersDetailResponse DescribeCiphersDetail(Models\DescribeCiphersDetailRequest $req) Saas型WAF接入查询加密套件信息
+ * @method Models\DescribeCustomPageResponse DescribeCustomPage(Models\DescribeCustomPageRequest $req) 展示自定义页面
+ * @method Models\DescribeCustomPageRuleResponse DescribeCustomPageRule(Models\DescribeCustomPageRuleRequest $req) 展示自定义页面的引用规则
  * @method Models\DescribeCustomRuleListResponse DescribeCustomRuleList(Models\DescribeCustomRuleListRequest $req) 获取防护配置中的访问控制策略列表
  * @method Models\DescribeCustomWhiteRuleResponse DescribeCustomWhiteRule(Models\DescribeCustomWhiteRuleRequest $req) 获取防护配置中的精准白名单策略列表
  * @method Models\DescribeDomainCountInfoResponse DescribeDomainCountInfo(Models\DescribeDomainCountInfoRequest $req) 获取域名概况

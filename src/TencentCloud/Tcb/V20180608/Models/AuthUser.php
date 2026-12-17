@@ -36,14 +36,30 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPhoneConfirmedAt(string $PhoneConfirmedAt) 设置<p>手机确认时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
  * @method string getConfirmedAt() 获取<p>用户首次确认时间</p>
  * @method void setConfirmedAt(string $ConfirmedAt) 设置<p>用户首次确认时间</p>
+ * @method string getConfirmationSentAt() 获取<p>上次确认邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+ * @method void setConfirmationSentAt(string $ConfirmationSentAt) 设置<p>上次确认邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+ * @method string getRecoverySentAt() 获取<p>上次恢复邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+ * @method void setRecoverySentAt(string $RecoverySentAt) 设置<p>上次恢复邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+ * @method string getEmailChangeSentAt() 获取<p>上次邮箱变更邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+ * @method void setEmailChangeSentAt(string $EmailChangeSentAt) 设置<p>上次邮箱变更邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
  * @method string getAppMetadata() 获取<p>管理员维度metadata(用户不可改)。因云API不支持对象类型，此处传 JSON 字符串，如 {&quot;role&quot;:&quot;admin&quot;}</p>
  * @method void setAppMetadata(string $AppMetadata) 设置<p>管理员维度metadata(用户不可改)。因云API不支持对象类型，此处传 JSON 字符串，如 {&quot;role&quot;:&quot;admin&quot;}</p>
  * @method string getUserMetadata() 获取<p>用户自定义资料。因云API不支持对象类型，此处传 JSON 字符串，如 {&quot;username&quot;:&quot;alice&quot;}</p>
  * @method void setUserMetadata(string $UserMetadata) 设置<p>用户自定义资料。因云API不支持对象类型，此处传 JSON 字符串，如 {&quot;username&quot;:&quot;alice&quot;}</p>
+ * @method string getBannedUntil() 获取<p>封禁截止时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+ * @method void setBannedUntil(string $BannedUntil) 设置<p>封禁截止时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+ * @method boolean getIsAnonymous() 获取<p>是否匿名用户</p>
+ * @method void setIsAnonymous(boolean $IsAnonymous) 设置<p>是否匿名用户</p>
+ * @method boolean getIsSsoUser() 获取<p>是否SSO用户</p>
+ * @method void setIsSsoUser(boolean $IsSsoUser) 设置<p>是否SSO用户</p>
  * @method string getCreatedAt() 获取<p>创建时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
  * @method void setCreatedAt(string $CreatedAt) 设置<p>创建时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
  * @method string getUpdatedAt() 获取<p>更新时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
  * @method void setUpdatedAt(string $UpdatedAt) 设置<p>更新时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+ * @method string getLastSignInAt() 获取<p>最近登录时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+ * @method void setLastSignInAt(string $LastSignInAt) 设置<p>最近登录时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+ * @method string getDeletedAt() 获取<p>软删除时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+ * @method void setDeletedAt(string $DeletedAt) 设置<p>软删除时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
  * @method array getIdentities() 获取<p>用户的身份（登录方式）列表，一个用户可绑定多个 identity。</p>
  * @method void setIdentities(array $Identities) 设置<p>用户的身份（登录方式）列表，一个用户可绑定多个 identity。</p>
  */
@@ -90,6 +106,21 @@ class AuthUser extends AbstractModel
     public $ConfirmedAt;
 
     /**
+     * @var string <p>上次确认邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+     */
+    public $ConfirmationSentAt;
+
+    /**
+     * @var string <p>上次恢复邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+     */
+    public $RecoverySentAt;
+
+    /**
+     * @var string <p>上次邮箱变更邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+     */
+    public $EmailChangeSentAt;
+
+    /**
      * @var string <p>管理员维度metadata(用户不可改)。因云API不支持对象类型，此处传 JSON 字符串，如 {&quot;role&quot;:&quot;admin&quot;}</p>
      */
     public $AppMetadata;
@@ -100,6 +131,21 @@ class AuthUser extends AbstractModel
     public $UserMetadata;
 
     /**
+     * @var string <p>封禁截止时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+     */
+    public $BannedUntil;
+
+    /**
+     * @var boolean <p>是否匿名用户</p>
+     */
+    public $IsAnonymous;
+
+    /**
+     * @var boolean <p>是否SSO用户</p>
+     */
+    public $IsSsoUser;
+
+    /**
      * @var string <p>创建时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
      */
     public $CreatedAt;
@@ -108,6 +154,16 @@ class AuthUser extends AbstractModel
      * @var string <p>更新时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
      */
     public $UpdatedAt;
+
+    /**
+     * @var string <p>最近登录时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+     */
+    public $LastSignInAt;
+
+    /**
+     * @var string <p>软删除时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+     */
+    public $DeletedAt;
 
     /**
      * @var array <p>用户的身份（登录方式）列表，一个用户可绑定多个 identity。</p>
@@ -123,10 +179,18 @@ class AuthUser extends AbstractModel
      * @param string $Phone <p>手机号</p>
      * @param string $PhoneConfirmedAt <p>手机确认时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
      * @param string $ConfirmedAt <p>用户首次确认时间</p>
+     * @param string $ConfirmationSentAt <p>上次确认邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+     * @param string $RecoverySentAt <p>上次恢复邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+     * @param string $EmailChangeSentAt <p>上次邮箱变更邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
      * @param string $AppMetadata <p>管理员维度metadata(用户不可改)。因云API不支持对象类型，此处传 JSON 字符串，如 {&quot;role&quot;:&quot;admin&quot;}</p>
      * @param string $UserMetadata <p>用户自定义资料。因云API不支持对象类型，此处传 JSON 字符串，如 {&quot;username&quot;:&quot;alice&quot;}</p>
+     * @param string $BannedUntil <p>封禁截止时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+     * @param boolean $IsAnonymous <p>是否匿名用户</p>
+     * @param boolean $IsSsoUser <p>是否SSO用户</p>
      * @param string $CreatedAt <p>创建时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
      * @param string $UpdatedAt <p>更新时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+     * @param string $LastSignInAt <p>最近登录时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+     * @param string $DeletedAt <p>软删除时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
      * @param array $Identities <p>用户的身份（登录方式）列表，一个用户可绑定多个 identity。</p>
      */
     function __construct()
@@ -174,6 +238,18 @@ class AuthUser extends AbstractModel
             $this->ConfirmedAt = $param["ConfirmedAt"];
         }
 
+        if (array_key_exists("ConfirmationSentAt",$param) and $param["ConfirmationSentAt"] !== null) {
+            $this->ConfirmationSentAt = $param["ConfirmationSentAt"];
+        }
+
+        if (array_key_exists("RecoverySentAt",$param) and $param["RecoverySentAt"] !== null) {
+            $this->RecoverySentAt = $param["RecoverySentAt"];
+        }
+
+        if (array_key_exists("EmailChangeSentAt",$param) and $param["EmailChangeSentAt"] !== null) {
+            $this->EmailChangeSentAt = $param["EmailChangeSentAt"];
+        }
+
         if (array_key_exists("AppMetadata",$param) and $param["AppMetadata"] !== null) {
             $this->AppMetadata = $param["AppMetadata"];
         }
@@ -182,12 +258,32 @@ class AuthUser extends AbstractModel
             $this->UserMetadata = $param["UserMetadata"];
         }
 
+        if (array_key_exists("BannedUntil",$param) and $param["BannedUntil"] !== null) {
+            $this->BannedUntil = $param["BannedUntil"];
+        }
+
+        if (array_key_exists("IsAnonymous",$param) and $param["IsAnonymous"] !== null) {
+            $this->IsAnonymous = $param["IsAnonymous"];
+        }
+
+        if (array_key_exists("IsSsoUser",$param) and $param["IsSsoUser"] !== null) {
+            $this->IsSsoUser = $param["IsSsoUser"];
+        }
+
         if (array_key_exists("CreatedAt",$param) and $param["CreatedAt"] !== null) {
             $this->CreatedAt = $param["CreatedAt"];
         }
 
         if (array_key_exists("UpdatedAt",$param) and $param["UpdatedAt"] !== null) {
             $this->UpdatedAt = $param["UpdatedAt"];
+        }
+
+        if (array_key_exists("LastSignInAt",$param) and $param["LastSignInAt"] !== null) {
+            $this->LastSignInAt = $param["LastSignInAt"];
+        }
+
+        if (array_key_exists("DeletedAt",$param) and $param["DeletedAt"] !== null) {
+            $this->DeletedAt = $param["DeletedAt"];
         }
 
         if (array_key_exists("Identities",$param) and $param["Identities"] !== null) {

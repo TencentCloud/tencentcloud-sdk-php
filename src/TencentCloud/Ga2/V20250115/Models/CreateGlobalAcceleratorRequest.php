@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getName() 获取<p>名称。</p><p>参数格式：以字母或中文开头，长度 2–128 个字符，支持字母、数字、中文、. - _</p>
  * @method void setName(string $Name) 设置<p>名称。</p><p>参数格式：以字母或中文开头，长度 2–128 个字符，支持字母、数字、中文、. - _</p>
- * @method string getInstanceChargeType() 获取<p>计费模式，PREPAID：表示预付费，即包年包月，POSTPAID：表示后付费，即按量计费。默认：POSTPAID。当前仅支持后付费。</p>
- * @method void setInstanceChargeType(string $InstanceChargeType) 设置<p>计费模式，PREPAID：表示预付费，即包年包月，POSTPAID：表示后付费，即按量计费。默认：POSTPAID。当前仅支持后付费。</p>
+ * @method string getInstanceChargeType() 获取<p>计费模式。</p><p>枚举值：</p><ul><li>POSTPAID： 按量计费。</li></ul><p>默认值：POSTPAID</p>
+ * @method void setInstanceChargeType(string $InstanceChargeType) 设置<p>计费模式。</p><p>枚举值：</p><ul><li>POSTPAID： 按量计费。</li></ul><p>默认值：POSTPAID</p>
  * @method string getDescription() 获取<p>描述信息。</p><p>参数格式：最大长度不超过100 个字符。</p>
  * @method void setDescription(string $Description) 设置<p>描述信息。</p><p>参数格式：最大长度不超过100 个字符。</p>
  * @method string getCrossBorderType() 获取<p>跨境类型；HighQuality：精品BGP-IP跨境；Unicom：联通专线跨境。</p>
@@ -41,7 +41,7 @@ class CreateGlobalAcceleratorRequest extends AbstractModel
     public $Name;
 
     /**
-     * @var string <p>计费模式，PREPAID：表示预付费，即包年包月，POSTPAID：表示后付费，即按量计费。默认：POSTPAID。当前仅支持后付费。</p>
+     * @var string <p>计费模式。</p><p>枚举值：</p><ul><li>POSTPAID： 按量计费。</li></ul><p>默认值：POSTPAID</p>
      */
     public $InstanceChargeType;
 
@@ -67,7 +67,7 @@ class CreateGlobalAcceleratorRequest extends AbstractModel
 
     /**
      * @param string $Name <p>名称。</p><p>参数格式：以字母或中文开头，长度 2–128 个字符，支持字母、数字、中文、. - _</p>
-     * @param string $InstanceChargeType <p>计费模式，PREPAID：表示预付费，即包年包月，POSTPAID：表示后付费，即按量计费。默认：POSTPAID。当前仅支持后付费。</p>
+     * @param string $InstanceChargeType <p>计费模式。</p><p>枚举值：</p><ul><li>POSTPAID： 按量计费。</li></ul><p>默认值：POSTPAID</p>
      * @param string $Description <p>描述信息。</p><p>参数格式：最大长度不超过100 个字符。</p>
      * @param string $CrossBorderType <p>跨境类型；HighQuality：精品BGP-IP跨境；Unicom：联通专线跨境。</p>
      * @param boolean $CrossBorderPromiseFlag <p>此Flag代表签署跨境服务承诺书。当使用跨境服务时候，此字段必传。True：代表签署。</p>

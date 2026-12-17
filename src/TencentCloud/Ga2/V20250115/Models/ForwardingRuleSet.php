@@ -28,8 +28,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setEnableOriginSni(boolean $EnableOriginSni) 设置<p>是否开启回源Sni。</p>
  * @method string getOriginSni() 获取<p>回源Sni。</p>
  * @method void setOriginSni(string $OriginSni) 设置<p>回源Sni。</p>
- * @method array getOriginHeaders() 获取<p>回源Herder信息。</p>
- * @method void setOriginHeaders(array $OriginHeaders) 设置<p>回源Herder信息。</p>
+ * @method array getOriginHeaders() 获取<p>回源Header信息。</p>
+ * @method void setOriginHeaders(array $OriginHeaders) 设置<p>回源Header信息。</p>
  * @method string getOriginHost() 获取<p>回源Host。</p>
  * @method void setOriginHost(string $OriginHost) 设置<p>回源Host。</p>
  * @method string getGlobalAcceleratorId() 获取<p>全球加速实例ID。</p>
@@ -40,10 +40,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setForwardingPolicyId(string $ForwardingPolicyId) 设置<p>七层转发策略ID。</p>
  * @method string getForwardingRuleId() 获取<p>七层转发规则ID。</p>
  * @method void setForwardingRuleId(string $ForwardingRuleId) 设置<p>七层转发规则ID。</p>
- * @method array getHideResponseHeaders() 获取<p>源站响应头</p>
- * @method void setHideResponseHeaders(array $HideResponseHeaders) 设置<p>源站响应头</p>
- * @method array getResponseHeaders() 获取<p>删除源站响应头</p>
- * @method void setResponseHeaders(array $ResponseHeaders) 设置<p>删除源站响应头</p>
+ * @method array getHideResponseHeaders() 获取<p>删除源站响应头</p>
+ * @method void setHideResponseHeaders(array $HideResponseHeaders) 设置<p>删除源站响应头</p>
+ * @method array getResponseHeaders() 获取<p>源站响应头</p>
+ * @method void setResponseHeaders(array $ResponseHeaders) 设置<p>源站响应头</p>
  */
 class ForwardingRuleSet extends AbstractModel
 {
@@ -68,7 +68,7 @@ class ForwardingRuleSet extends AbstractModel
     public $OriginSni;
 
     /**
-     * @var array <p>回源Herder信息。</p>
+     * @var array <p>回源Header信息。</p>
      */
     public $OriginHeaders;
 
@@ -98,12 +98,12 @@ class ForwardingRuleSet extends AbstractModel
     public $ForwardingRuleId;
 
     /**
-     * @var array <p>源站响应头</p>
+     * @var array <p>删除源站响应头</p>
      */
     public $HideResponseHeaders;
 
     /**
-     * @var array <p>删除源站响应头</p>
+     * @var array <p>源站响应头</p>
      */
     public $ResponseHeaders;
 
@@ -112,14 +112,14 @@ class ForwardingRuleSet extends AbstractModel
      * @param array $RuleAction <p>七层转发规则行为信息。</p>
      * @param boolean $EnableOriginSni <p>是否开启回源Sni。</p>
      * @param string $OriginSni <p>回源Sni。</p>
-     * @param array $OriginHeaders <p>回源Herder信息。</p>
+     * @param array $OriginHeaders <p>回源Header信息。</p>
      * @param string $OriginHost <p>回源Host。</p>
      * @param string $GlobalAcceleratorId <p>全球加速实例ID。</p>
      * @param string $ListenerId <p>监听器ID。</p>
      * @param string $ForwardingPolicyId <p>七层转发策略ID。</p>
      * @param string $ForwardingRuleId <p>七层转发规则ID。</p>
-     * @param array $HideResponseHeaders <p>源站响应头</p>
-     * @param array $ResponseHeaders <p>删除源站响应头</p>
+     * @param array $HideResponseHeaders <p>删除源站响应头</p>
+     * @param array $ResponseHeaders <p>源站响应头</p>
      */
     function __construct()
     {

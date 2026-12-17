@@ -20,68 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateCfsRule请求参数结构体
  *
- * @method string getPGroupId() 获取权限组 ID，可通过[DescribeCfsPGroups接口](https://cloud.tencent.com/document/api/582/38157)获取
- * @method void setPGroupId(string $PGroupId) 设置权限组 ID，可通过[DescribeCfsPGroups接口](https://cloud.tencent.com/document/api/582/38157)获取
- * @method string getAuthClientIp() 获取可以填写单个 IP 或者单个网段，例如 10.1.10.11 或者 10.10.1.0/24。默认来访地址为*表示允许所有。同时需要注意，此处需填写 CVM 的内网 IP。
- * @method void setAuthClientIp(string $AuthClientIp) 设置可以填写单个 IP 或者单个网段，例如 10.1.10.11 或者 10.10.1.0/24。默认来访地址为*表示允许所有。同时需要注意，此处需填写 CVM 的内网 IP。
- * @method integer getPriority() 获取规则优先级，参数范围1-100。 其中 1 为最高，100为最低
- * @method void setPriority(integer $Priority) 设置规则优先级，参数范围1-100。 其中 1 为最高，100为最低
- * @method string getRWPermission() 获取读写权限, 值为 RO、RW；其中 RO 为只读，RW 为读写，不填默认为只读
- * @method void setRWPermission(string $RWPermission) 设置读写权限, 值为 RO、RW；其中 RO 为只读，RW 为读写，不填默认为只读
- * @method string getUserPermission() 获取用户权限，值为 all_squash、no_all_squash、root_squash、no_root_squash。默认值为root_squash
-all_squash：所有访问用户（含 root 用户）都会被映射为匿名用户或用户组。
-no_all_squash：所有访问用户（含 root 用户）均保持原有的 UID/GID 信息。
-root_squash：将来访的 root 用户映射为匿名用户或用户组，非 root 用户保持原有的 UID/GID 信息。
-no_root_squash：与 no_all_squash 效果一致，所有访问用户（含 root 用户）均保持原有的 UID/GID 信息
-
- * @method void setUserPermission(string $UserPermission) 设置用户权限，值为 all_squash、no_all_squash、root_squash、no_root_squash。默认值为root_squash
-all_squash：所有访问用户（含 root 用户）都会被映射为匿名用户或用户组。
-no_all_squash：所有访问用户（含 root 用户）均保持原有的 UID/GID 信息。
-root_squash：将来访的 root 用户映射为匿名用户或用户组，非 root 用户保持原有的 UID/GID 信息。
-no_root_squash：与 no_all_squash 效果一致，所有访问用户（含 root 用户）均保持原有的 UID/GID 信息
+ * @method string getPGroupId() 获取<p>权限组 ID，可通过<a href="https://cloud.tencent.com/document/api/582/38157">DescribeCfsPGroups接口</a>获取</p>
+ * @method void setPGroupId(string $PGroupId) 设置<p>权限组 ID，可通过<a href="https://cloud.tencent.com/document/api/582/38157">DescribeCfsPGroups接口</a>获取</p>
+ * @method string getAuthClientIp() 获取<p>可以填写单个 IP 或者单个网段，例如 10.1.10.11 或者 10.10.1.0/24。默认来访地址为*表示允许所有。同时需要注意，此处需填写 CVM 的内网 IP。</p>
+ * @method void setAuthClientIp(string $AuthClientIp) 设置<p>可以填写单个 IP 或者单个网段，例如 10.1.10.11 或者 10.10.1.0/24。默认来访地址为*表示允许所有。同时需要注意，此处需填写 CVM 的内网 IP。</p>
+ * @method integer getPriority() 获取<p>规则优先级，参数范围1-100。 其中 1 为最高，100为最低</p>
+ * @method void setPriority(integer $Priority) 设置<p>规则优先级，参数范围1-100。 其中 1 为最高，100为最低</p>
+ * @method string getRWPermission() 获取<p>读写权限, 值为 RO、RW；其中 RO 为只读，RW 为读写，不填默认为只读</p>
+ * @method void setRWPermission(string $RWPermission) 设置<p>读写权限, 值为 RO、RW；其中 RO 为只读，RW 为读写，不填默认为只读</p>
+ * @method string getUserPermission() 获取<p>用户权限，值为 all_squash、no_all_squash、root_squash、no_root_squash。默认值为root_squash<br>all_squash：所有访问用户（含 root 用户）都会被映射为匿名用户或用户组。<br>no_all_squash：所有访问用户（含 root 用户）均保持原有的 UID/GID 信息。<br>root_squash：将来访的 root 用户映射为匿名用户或用户组，非 root 用户保持原有的 UID/GID 信息。<br>no_root_squash：与 no_all_squash 效果一致，所有访问用户（含 root 用户）均保持原有的 UID/GID 信息</p>
+ * @method void setUserPermission(string $UserPermission) 设置<p>用户权限，值为 all_squash、no_all_squash、root_squash、no_root_squash。默认值为root_squash<br>all_squash：所有访问用户（含 root 用户）都会被映射为匿名用户或用户组。<br>no_all_squash：所有访问用户（含 root 用户）均保持原有的 UID/GID 信息。<br>root_squash：将来访的 root 用户映射为匿名用户或用户组，非 root 用户保持原有的 UID/GID 信息。<br>no_root_squash：与 no_all_squash 效果一致，所有访问用户（含 root 用户）均保持原有的 UID/GID 信息</p>
+ * @method string getRuleDescription() 获取<p>权限组规则备注说明。</p><p>入参限制：1-255个字符</p>
+ * @method void setRuleDescription(string $RuleDescription) 设置<p>权限组规则备注说明。</p><p>入参限制：1-255个字符</p>
  */
 class CreateCfsRuleRequest extends AbstractModel
 {
     /**
-     * @var string 权限组 ID，可通过[DescribeCfsPGroups接口](https://cloud.tencent.com/document/api/582/38157)获取
+     * @var string <p>权限组 ID，可通过<a href="https://cloud.tencent.com/document/api/582/38157">DescribeCfsPGroups接口</a>获取</p>
      */
     public $PGroupId;
 
     /**
-     * @var string 可以填写单个 IP 或者单个网段，例如 10.1.10.11 或者 10.10.1.0/24。默认来访地址为*表示允许所有。同时需要注意，此处需填写 CVM 的内网 IP。
+     * @var string <p>可以填写单个 IP 或者单个网段，例如 10.1.10.11 或者 10.10.1.0/24。默认来访地址为*表示允许所有。同时需要注意，此处需填写 CVM 的内网 IP。</p>
      */
     public $AuthClientIp;
 
     /**
-     * @var integer 规则优先级，参数范围1-100。 其中 1 为最高，100为最低
+     * @var integer <p>规则优先级，参数范围1-100。 其中 1 为最高，100为最低</p>
      */
     public $Priority;
 
     /**
-     * @var string 读写权限, 值为 RO、RW；其中 RO 为只读，RW 为读写，不填默认为只读
+     * @var string <p>读写权限, 值为 RO、RW；其中 RO 为只读，RW 为读写，不填默认为只读</p>
      */
     public $RWPermission;
 
     /**
-     * @var string 用户权限，值为 all_squash、no_all_squash、root_squash、no_root_squash。默认值为root_squash
-all_squash：所有访问用户（含 root 用户）都会被映射为匿名用户或用户组。
-no_all_squash：所有访问用户（含 root 用户）均保持原有的 UID/GID 信息。
-root_squash：将来访的 root 用户映射为匿名用户或用户组，非 root 用户保持原有的 UID/GID 信息。
-no_root_squash：与 no_all_squash 效果一致，所有访问用户（含 root 用户）均保持原有的 UID/GID 信息
-
+     * @var string <p>用户权限，值为 all_squash、no_all_squash、root_squash、no_root_squash。默认值为root_squash<br>all_squash：所有访问用户（含 root 用户）都会被映射为匿名用户或用户组。<br>no_all_squash：所有访问用户（含 root 用户）均保持原有的 UID/GID 信息。<br>root_squash：将来访的 root 用户映射为匿名用户或用户组，非 root 用户保持原有的 UID/GID 信息。<br>no_root_squash：与 no_all_squash 效果一致，所有访问用户（含 root 用户）均保持原有的 UID/GID 信息</p>
      */
     public $UserPermission;
 
     /**
-     * @param string $PGroupId 权限组 ID，可通过[DescribeCfsPGroups接口](https://cloud.tencent.com/document/api/582/38157)获取
-     * @param string $AuthClientIp 可以填写单个 IP 或者单个网段，例如 10.1.10.11 或者 10.10.1.0/24。默认来访地址为*表示允许所有。同时需要注意，此处需填写 CVM 的内网 IP。
-     * @param integer $Priority 规则优先级，参数范围1-100。 其中 1 为最高，100为最低
-     * @param string $RWPermission 读写权限, 值为 RO、RW；其中 RO 为只读，RW 为读写，不填默认为只读
-     * @param string $UserPermission 用户权限，值为 all_squash、no_all_squash、root_squash、no_root_squash。默认值为root_squash
-all_squash：所有访问用户（含 root 用户）都会被映射为匿名用户或用户组。
-no_all_squash：所有访问用户（含 root 用户）均保持原有的 UID/GID 信息。
-root_squash：将来访的 root 用户映射为匿名用户或用户组，非 root 用户保持原有的 UID/GID 信息。
-no_root_squash：与 no_all_squash 效果一致，所有访问用户（含 root 用户）均保持原有的 UID/GID 信息
+     * @var string <p>权限组规则备注说明。</p><p>入参限制：1-255个字符</p>
+     */
+    public $RuleDescription;
+
+    /**
+     * @param string $PGroupId <p>权限组 ID，可通过<a href="https://cloud.tencent.com/document/api/582/38157">DescribeCfsPGroups接口</a>获取</p>
+     * @param string $AuthClientIp <p>可以填写单个 IP 或者单个网段，例如 10.1.10.11 或者 10.10.1.0/24。默认来访地址为*表示允许所有。同时需要注意，此处需填写 CVM 的内网 IP。</p>
+     * @param integer $Priority <p>规则优先级，参数范围1-100。 其中 1 为最高，100为最低</p>
+     * @param string $RWPermission <p>读写权限, 值为 RO、RW；其中 RO 为只读，RW 为读写，不填默认为只读</p>
+     * @param string $UserPermission <p>用户权限，值为 all_squash、no_all_squash、root_squash、no_root_squash。默认值为root_squash<br>all_squash：所有访问用户（含 root 用户）都会被映射为匿名用户或用户组。<br>no_all_squash：所有访问用户（含 root 用户）均保持原有的 UID/GID 信息。<br>root_squash：将来访的 root 用户映射为匿名用户或用户组，非 root 用户保持原有的 UID/GID 信息。<br>no_root_squash：与 no_all_squash 效果一致，所有访问用户（含 root 用户）均保持原有的 UID/GID 信息</p>
+     * @param string $RuleDescription <p>权限组规则备注说明。</p><p>入参限制：1-255个字符</p>
      */
     function __construct()
     {
@@ -114,6 +104,10 @@ no_root_squash：与 no_all_squash 效果一致，所有访问用户（含 root 
 
         if (array_key_exists("UserPermission",$param) and $param["UserPermission"] !== null) {
             $this->UserPermission = $param["UserPermission"];
+        }
+
+        if (array_key_exists("RuleDescription",$param) and $param["RuleDescription"] !== null) {
+            $this->RuleDescription = $param["RuleDescription"];
         }
     }
 }

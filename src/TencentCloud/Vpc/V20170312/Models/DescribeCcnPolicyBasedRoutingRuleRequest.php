@@ -20,34 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeCcnPolicyBasedRoutingRule请求参数结构体
  *
- * @method string getCcnId() 获取云联网 ID
- * @method void setCcnId(string $CcnId) 设置云联网 ID
- * @method integer getOffset() 获取偏移量
- * @method void setOffset(integer $Offset) 设置偏移量
- * @method integer getLimit() 获取返回数量
- * @method void setLimit(integer $Limit) 设置返回数量
+ * @method string getCcnId() 获取<p>云联网 ID</p>
+ * @method void setCcnId(string $CcnId) 设置<p>云联网 ID</p>
+ * @method array getFilters() 获取<p>过滤条件</p>
+ * @method void setFilters(array $Filters) 设置<p>过滤条件</p>
+ * @method integer getOffset() 获取<p>偏移量</p>
+ * @method void setOffset(integer $Offset) 设置<p>偏移量</p>
+ * @method integer getLimit() 获取<p>返回数量</p>
+ * @method void setLimit(integer $Limit) 设置<p>返回数量</p>
  */
 class DescribeCcnPolicyBasedRoutingRuleRequest extends AbstractModel
 {
     /**
-     * @var string 云联网 ID
+     * @var string <p>云联网 ID</p>
      */
     public $CcnId;
 
     /**
-     * @var integer 偏移量
+     * @var array <p>过滤条件</p>
+     */
+    public $Filters;
+
+    /**
+     * @var integer <p>偏移量</p>
      */
     public $Offset;
 
     /**
-     * @var integer 返回数量
+     * @var integer <p>返回数量</p>
      */
     public $Limit;
 
     /**
-     * @param string $CcnId 云联网 ID
-     * @param integer $Offset 偏移量
-     * @param integer $Limit 返回数量
+     * @param string $CcnId <p>云联网 ID</p>
+     * @param array $Filters <p>过滤条件</p>
+     * @param integer $Offset <p>偏移量</p>
+     * @param integer $Limit <p>返回数量</p>
      */
     function __construct()
     {
@@ -64,6 +72,15 @@ class DescribeCcnPolicyBasedRoutingRuleRequest extends AbstractModel
         }
         if (array_key_exists("CcnId",$param) and $param["CcnId"] !== null) {
             $this->CcnId = $param["CcnId"];
+        }
+
+        if (array_key_exists("Filters",$param) and $param["Filters"] !== null) {
+            $this->Filters = [];
+            foreach ($param["Filters"] as $key => $value){
+                $obj = new Filter();
+                $obj->deserialize($value);
+                array_push($this->Filters, $obj);
+            }
         }
 
         if (array_key_exists("Offset",$param) and $param["Offset"] !== null) {

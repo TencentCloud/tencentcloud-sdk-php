@@ -233,7 +233,7 @@ class EndpointGroupConfiguration extends AbstractModel
         if (array_key_exists("EndpointConfigurations",$param) and $param["EndpointConfigurations"] !== null) {
             $this->EndpointConfigurations = [];
             foreach ($param["EndpointConfigurations"] as $key => $value){
-                $obj = new EndpointConfigurations();
+                $obj = new EndpointConfigurationInfo();
                 $obj->deserialize($value);
                 array_push($this->EndpointConfigurations, $obj);
             }

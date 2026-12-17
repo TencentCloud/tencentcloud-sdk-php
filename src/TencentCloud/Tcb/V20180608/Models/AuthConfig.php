@@ -38,8 +38,18 @@ use TencentCloud\Common\AbstractModel;
  * @method void setExternalEmailEnabled(boolean $ExternalEmailEnabled) 设置<p>启用邮箱登录</p>
  * @method boolean getExternalEmailMagicLinkEnabled() 获取<p>启用邮箱MagicLink</p>
  * @method void setExternalEmailMagicLinkEnabled(boolean $ExternalEmailMagicLinkEnabled) 设置<p>启用邮箱MagicLink</p>
+ * @method string getExternalGithubClientId() 获取<p>github OAuth client id</p>
+ * @method void setExternalGithubClientId(string $ExternalGithubClientId) 设置<p>github OAuth client id</p>
+ * @method boolean getExternalGithubEnabled() 获取<p>github 启用开关</p>
+ * @method void setExternalGithubEnabled(boolean $ExternalGithubEnabled) 设置<p>github 启用开关</p>
+ * @method string getExternalGithubSecret() 获取<p>github OAuth client secret(敏感)</p>
+ * @method void setExternalGithubSecret(string $ExternalGithubSecret) 设置<p>github OAuth client secret(敏感)</p>
  * @method boolean getExternalPhoneEnabled() 获取<p>启用手机号登录</p>
  * @method void setExternalPhoneEnabled(boolean $ExternalPhoneEnabled) 设置<p>启用手机号登录</p>
+ * @method string getExternalRedirectUrl() 获取<p>OAuth默认回调URL</p>
+ * @method void setExternalRedirectUrl(string $ExternalRedirectUrl) 设置<p>OAuth默认回调URL</p>
+ * @method integer getJwtExp() 获取<p>JWT过期时间(秒)</p>
+ * @method void setJwtExp(integer $JwtExp) 设置<p>JWT过期时间(秒)</p>
  * @method boolean getMailerAllowUnverifiedEmailSignIns() 获取<p>允许未验证邮箱登录</p>
  * @method void setMailerAllowUnverifiedEmailSignIns(boolean $MailerAllowUnverifiedEmailSignIns) 设置<p>允许未验证邮箱登录</p>
  * @method boolean getMailerAUTOCONFIRM() 获取<p>免邮箱验证</p>
@@ -50,6 +60,84 @@ use TencentCloud\Common\AbstractModel;
  * @method void setMailerOtpLength(integer $MailerOtpLength) 设置<p>邮件OTP长度</p>
  * @method boolean getMailerSecureEmailChangeEnabled() 获取<p>安全邮箱变更</p>
  * @method void setMailerSecureEmailChangeEnabled(boolean $MailerSecureEmailChangeEnabled) 设置<p>安全邮箱变更</p>
+ * @method string getMailerSubjectsConfirmation() 获取<p>确认邮件主题</p>
+ * @method void setMailerSubjectsConfirmation(string $MailerSubjectsConfirmation) 设置<p>确认邮件主题</p>
+ * @method string getMailerSubjectsEmailChange() 获取<p>邮箱变更邮件主题</p>
+ * @method void setMailerSubjectsEmailChange(string $MailerSubjectsEmailChange) 设置<p>邮箱变更邮件主题</p>
+ * @method string getMailerSubjectsInvite() 获取<p>邀请邮件主题</p>
+ * @method void setMailerSubjectsInvite(string $MailerSubjectsInvite) 设置<p>邀请邮件主题</p>
+ * @method string getMailerSubjectsMagicLink() 获取<p>魔法链接邮件主题</p>
+ * @method void setMailerSubjectsMagicLink(string $MailerSubjectsMagicLink) 设置<p>魔法链接邮件主题</p>
+ * @method string getMailerSubjectsREAUTHENTICATION() 获取<p>重认证邮件主题</p>
+ * @method void setMailerSubjectsREAUTHENTICATION(string $MailerSubjectsREAUTHENTICATION) 设置<p>重认证邮件主题</p>
+ * @method string getMailerSubjectsRecovery() 获取<p>密码恢复邮件主题</p>
+ * @method void setMailerSubjectsRecovery(string $MailerSubjectsRecovery) 设置<p>密码恢复邮件主题</p>
+ * @method string getMailerSubjectsPasswordChangedNotification() 获取<p>密码已变更通知邮件主题</p>
+ * @method void setMailerSubjectsPasswordChangedNotification(string $MailerSubjectsPasswordChangedNotification) 设置<p>密码已变更通知邮件主题</p>
+ * @method string getMailerSubjectsEmailChangedNotification() 获取<p>邮箱已变更通知邮件主题</p>
+ * @method void setMailerSubjectsEmailChangedNotification(string $MailerSubjectsEmailChangedNotification) 设置<p>邮箱已变更通知邮件主题</p>
+ * @method string getMailerSubjectsPhoneChangedNotification() 获取<p>手机号已变更通知邮件主题</p>
+ * @method void setMailerSubjectsPhoneChangedNotification(string $MailerSubjectsPhoneChangedNotification) 设置<p>手机号已变更通知邮件主题</p>
+ * @method string getMailerSubjectsIdentityLinkedNotification() 获取<p>身份已绑定通知邮件主题</p>
+ * @method void setMailerSubjectsIdentityLinkedNotification(string $MailerSubjectsIdentityLinkedNotification) 设置<p>身份已绑定通知邮件主题</p>
+ * @method string getMailerSubjectsIdentityUnLinkedNotification() 获取<p>身份已解绑通知邮件主题</p>
+ * @method void setMailerSubjectsIdentityUnLinkedNotification(string $MailerSubjectsIdentityUnLinkedNotification) 设置<p>身份已解绑通知邮件主题</p>
+ * @method string getMailerSubjectsMfaFactorEnrolledNotification() 获取<p>MFA因子已绑定通知邮件主题</p>
+ * @method void setMailerSubjectsMfaFactorEnrolledNotification(string $MailerSubjectsMfaFactorEnrolledNotification) 设置<p>MFA因子已绑定通知邮件主题</p>
+ * @method string getMailerSubjectsMfaFactorUnEnrolledNotification() 获取<p>MFA因子已解绑通知邮件主题</p>
+ * @method void setMailerSubjectsMfaFactorUnEnrolledNotification(string $MailerSubjectsMfaFactorUnEnrolledNotification) 设置<p>MFA因子已解绑通知邮件主题</p>
+ * @method string getMailerTemplatesConfirmationContent() 获取<p>确认邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_CONFIRMATION_CONTENT;非空时直接作邮件正文)</p>
+ * @method void setMailerTemplatesConfirmationContent(string $MailerTemplatesConfirmationContent) 设置<p>确认邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_CONFIRMATION_CONTENT;非空时直接作邮件正文)</p>
+ * @method string getMailerTemplatesEmailChangeContent() 获取<p>邮箱变更邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_EMAIL_CHANGE_CONTENT;非空时直接作邮件正文)</p>
+ * @method void setMailerTemplatesEmailChangeContent(string $MailerTemplatesEmailChangeContent) 设置<p>邮箱变更邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_EMAIL_CHANGE_CONTENT;非空时直接作邮件正文)</p>
+ * @method string getMailerTemplatesInviteContent() 获取<p>邀请邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_INVITE_CONTENT;非空时直接作邮件正文)</p>
+ * @method void setMailerTemplatesInviteContent(string $MailerTemplatesInviteContent) 设置<p>邀请邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_INVITE_CONTENT;非空时直接作邮件正文)</p>
+ * @method string getMailerTemplatesMagicLinkContent() 获取<p>魔法链接邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MAGIC_LINK_CONTENT;非空时直接作邮件正文)</p>
+ * @method void setMailerTemplatesMagicLinkContent(string $MailerTemplatesMagicLinkContent) 设置<p>魔法链接邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MAGIC_LINK_CONTENT;非空时直接作邮件正文)</p>
+ * @method string getMailerTemplatesREAUTHENTICATIONContent() 获取<p>重认证邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_REAUTHENTICATION_CONTENT;非空时直接作邮件正文)</p>
+ * @method void setMailerTemplatesREAUTHENTICATIONContent(string $MailerTemplatesREAUTHENTICATIONContent) 设置<p>重认证邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_REAUTHENTICATION_CONTENT;非空时直接作邮件正文)</p>
+ * @method string getMailerTemplatesRecoveryContent() 获取<p>密码恢复邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_RECOVERY_CONTENT;非空时直接作邮件正文)</p>
+ * @method void setMailerTemplatesRecoveryContent(string $MailerTemplatesRecoveryContent) 设置<p>密码恢复邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_RECOVERY_CONTENT;非空时直接作邮件正文)</p>
+ * @method string getMailerTemplatesPasswordChangedNotificationContent() 获取<p>密码已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_PASSWORD_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+ * @method void setMailerTemplatesPasswordChangedNotificationContent(string $MailerTemplatesPasswordChangedNotificationContent) 设置<p>密码已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_PASSWORD_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+ * @method string getMailerTemplatesEmailChangedNotificationContent() 获取<p>邮箱已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_EMAIL_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+ * @method void setMailerTemplatesEmailChangedNotificationContent(string $MailerTemplatesEmailChangedNotificationContent) 设置<p>邮箱已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_EMAIL_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+ * @method string getMailerTemplatesPhoneChangedNotificationContent() 获取<p>手机号已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_PHONE_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+ * @method void setMailerTemplatesPhoneChangedNotificationContent(string $MailerTemplatesPhoneChangedNotificationContent) 设置<p>手机号已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_PHONE_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+ * @method string getMailerTemplatesIdentityLinkedNotificationContent() 获取<p>身份已绑定通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_IDENTITY_LINKED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+ * @method void setMailerTemplatesIdentityLinkedNotificationContent(string $MailerTemplatesIdentityLinkedNotificationContent) 设置<p>身份已绑定通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_IDENTITY_LINKED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+ * @method string getMailerTemplatesIdentityUnLinkedNotificationContent() 获取<p>身份已解绑通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_IDENTITY_UNLINKED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+ * @method void setMailerTemplatesIdentityUnLinkedNotificationContent(string $MailerTemplatesIdentityUnLinkedNotificationContent) 设置<p>身份已解绑通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_IDENTITY_UNLINKED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+ * @method string getMailerTemplatesMfaFactorEnrolledNotificationContent() 获取<p>MFA因子已绑定通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MFA_FACTOR_ENROLLED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+ * @method void setMailerTemplatesMfaFactorEnrolledNotificationContent(string $MailerTemplatesMfaFactorEnrolledNotificationContent) 设置<p>MFA因子已绑定通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MFA_FACTOR_ENROLLED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+ * @method string getMailerTemplatesMfaFactorUnEnrolledNotificationContent() 获取<p>MFA因子已解绑通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MFA_FACTOR_UNENROLLED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+ * @method void setMailerTemplatesMfaFactorUnEnrolledNotificationContent(string $MailerTemplatesMfaFactorUnEnrolledNotificationContent) 设置<p>MFA因子已解绑通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MFA_FACTOR_UNENROLLED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+ * @method boolean getMailerNotificationsPasswordChangedEnabled() 获取<p>启用密码已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_PASSWORD_CHANGED_ENABLED)</p>
+ * @method void setMailerNotificationsPasswordChangedEnabled(boolean $MailerNotificationsPasswordChangedEnabled) 设置<p>启用密码已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_PASSWORD_CHANGED_ENABLED)</p>
+ * @method boolean getMailerNotificationsEmailChangedEnabled() 获取<p>启用邮箱已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_EMAIL_CHANGED_ENABLED)</p>
+ * @method void setMailerNotificationsEmailChangedEnabled(boolean $MailerNotificationsEmailChangedEnabled) 设置<p>启用邮箱已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_EMAIL_CHANGED_ENABLED)</p>
+ * @method boolean getMailerNotificationsPhoneChangedEnabled() 获取<p>启用手机号已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_PHONE_CHANGED_ENABLED)</p>
+ * @method void setMailerNotificationsPhoneChangedEnabled(boolean $MailerNotificationsPhoneChangedEnabled) 设置<p>启用手机号已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_PHONE_CHANGED_ENABLED)</p>
+ * @method boolean getMailerNotificationsIdentityLinkedEnabled() 获取<p>启用身份已绑定通知邮件(对齐Supabase MAILER_NOTIFICATIONS_IDENTITY_LINKED_ENABLED)</p>
+ * @method void setMailerNotificationsIdentityLinkedEnabled(boolean $MailerNotificationsIdentityLinkedEnabled) 设置<p>启用身份已绑定通知邮件(对齐Supabase MAILER_NOTIFICATIONS_IDENTITY_LINKED_ENABLED)</p>
+ * @method boolean getMailerNotificationsIdentityUnLinkedEnabled() 获取<p>启用身份已解绑通知邮件(对齐Supabase MAILER_NOTIFICATIONS_IDENTITY_UNLINKED_ENABLED)</p>
+ * @method void setMailerNotificationsIdentityUnLinkedEnabled(boolean $MailerNotificationsIdentityUnLinkedEnabled) 设置<p>启用身份已解绑通知邮件(对齐Supabase MAILER_NOTIFICATIONS_IDENTITY_UNLINKED_ENABLED)</p>
+ * @method boolean getMailerNotificationsMfaFactorEnrolledEnabled() 获取<p>启用MFA因子已绑定通知邮件(对齐Supabase MAILER_NOTIFICATIONS_MFA_FACTOR_ENROLLED_ENABLED)</p>
+ * @method void setMailerNotificationsMfaFactorEnrolledEnabled(boolean $MailerNotificationsMfaFactorEnrolledEnabled) 设置<p>启用MFA因子已绑定通知邮件(对齐Supabase MAILER_NOTIFICATIONS_MFA_FACTOR_ENROLLED_ENABLED)</p>
+ * @method boolean getMailerNotificationsMfaFactorUnEnrolledEnabled() 获取<p>启用MFA因子已解绑通知邮件(对齐Supabase MAILER_NOTIFICATIONS_MFA_FACTOR_UNENROLLED_ENABLED)</p>
+ * @method void setMailerNotificationsMfaFactorUnEnrolledEnabled(boolean $MailerNotificationsMfaFactorUnEnrolledEnabled) 设置<p>启用MFA因子已解绑通知邮件(对齐Supabase MAILER_NOTIFICATIONS_MFA_FACTOR_UNENROLLED_ENABLED)</p>
+ * @method string getMailerUrlPathsConfirmation() 获取<p>确认邮件回跳URL相对路径</p>
+ * @method void setMailerUrlPathsConfirmation(string $MailerUrlPathsConfirmation) 设置<p>确认邮件回跳URL相对路径</p>
+ * @method string getMailerUrlPathsEmailChange() 获取<p>邮箱变更邮件回跳URL相对路径</p>
+ * @method void setMailerUrlPathsEmailChange(string $MailerUrlPathsEmailChange) 设置<p>邮箱变更邮件回跳URL相对路径</p>
+ * @method string getMailerUrlPathsInvite() 获取<p>邀请邮件回跳URL相对路径</p>
+ * @method void setMailerUrlPathsInvite(string $MailerUrlPathsInvite) 设置<p>邀请邮件回跳URL相对路径</p>
+ * @method string getMailerUrlPathsRecovery() 获取<p>密码恢复邮件回跳URL相对路径</p>
+ * @method void setMailerUrlPathsRecovery(string $MailerUrlPathsRecovery) 设置<p>密码恢复邮件回跳URL相对路径</p>
+ * @method integer getPasswordMinLength() 获取<p>密码最短长度</p>
+ * @method void setPasswordMinLength(integer $PasswordMinLength) 设置<p>密码最短长度</p>
+ * @method string getPasswordRequiredCharacters() 获取<p>密码必需字符类别</p>
+ * @method void setPasswordRequiredCharacters(string $PasswordRequiredCharacters) 设置<p>密码必需字符类别</p>
  * @method integer getRateLimitAnonymousUsers() 获取<p>匿名用户请求上限</p>
  * @method void setRateLimitAnonymousUsers(integer $RateLimitAnonymousUsers) 设置<p>匿名用户请求上限</p>
  * @method integer getRateLimitEmailSent() 获取<p>每小时发信上限</p>
@@ -62,8 +150,30 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRateLimitTokenRefresh(integer $RateLimitTokenRefresh) 设置<p>5分钟token refresh上限</p>
  * @method integer getRateLimitVerify() 获取<p>5分钟verify上限</p>
  * @method void setRateLimitVerify(integer $RateLimitVerify) 设置<p>5分钟verify上限</p>
+ * @method boolean getSamlAllowEncryptedAssertions() 获取<p>允许加密断言</p>
+ * @method void setSamlAllowEncryptedAssertions(boolean $SamlAllowEncryptedAssertions) 设置<p>允许加密断言</p>
+ * @method boolean getSamlEnabled() 获取<p>启用SAML</p>
+ * @method void setSamlEnabled(boolean $SamlEnabled) 设置<p>启用SAML</p>
+ * @method string getSamlExternalUrl() 获取<p>SAML对外URL</p>
+ * @method void setSamlExternalUrl(string $SamlExternalUrl) 设置<p>SAML对外URL</p>
+ * @method boolean getSecurityCaptchaEnabled() 获取<p>启用CAPTCHA</p>
+ * @method void setSecurityCaptchaEnabled(boolean $SecurityCaptchaEnabled) 设置<p>启用CAPTCHA</p>
+ * @method string getSecurityCaptchaProvider() 获取<p>CAPTCHA提供商(hcaptcha/turnstile)</p>
+ * @method void setSecurityCaptchaProvider(string $SecurityCaptchaProvider) 设置<p>CAPTCHA提供商(hcaptcha/turnstile)</p>
+ * @method string getSecurityCaptchaSecret() 获取<p>CAPTCHA密钥(敏感)</p>
+ * @method void setSecurityCaptchaSecret(string $SecurityCaptchaSecret) 设置<p>CAPTCHA密钥(敏感)</p>
+ * @method boolean getSecurityManualLinkingEnabled() 获取<p>允许手动绑定identity</p>
+ * @method void setSecurityManualLinkingEnabled(boolean $SecurityManualLinkingEnabled) 设置<p>允许手动绑定identity</p>
+ * @method integer getSecurityRefreshTokenReuseInterval() 获取<p>refresh token复用窗口(秒)</p>
+ * @method void setSecurityRefreshTokenReuseInterval(integer $SecurityRefreshTokenReuseInterval) 设置<p>refresh token复用窗口(秒)</p>
+ * @method boolean getSecurityUpdatePwdReAuth() 获取<p>SecurityUpdatePwdReAuth</p>
+ * @method void setSecurityUpdatePwdReAuth(boolean $SecurityUpdatePwdReAuth) 设置<p>SecurityUpdatePwdReAuth</p>
+ * @method string getSiteUrl() 获取<p>主站URL</p>
+ * @method void setSiteUrl(string $SiteUrl) 设置<p>主站URL</p>
  * @method boolean getSmsAUTOCONFIRM() 获取<p>是否免短信验证直接确认手机号</p>
  * @method void setSmsAUTOCONFIRM(boolean $SmsAUTOCONFIRM) 设置<p>是否免短信验证直接确认手机号</p>
+ * @method integer getSmsMaxFrequency() 获取<p>同一手机号最短发信间隔(秒)</p>
+ * @method void setSmsMaxFrequency(integer $SmsMaxFrequency) 设置<p>同一手机号最短发信间隔(秒)</p>
  * @method integer getSmsOtpExp() 获取<p>短信OTP过期时间(秒)</p>
  * @method void setSmsOtpExp(integer $SmsOtpExp) 设置<p>短信OTP过期时间(秒)</p>
  * @method integer getSmsOtpLength() 获取<p>短信OTP长度</p>
@@ -179,9 +289,34 @@ class AuthConfig extends AbstractModel
     public $ExternalEmailMagicLinkEnabled;
 
     /**
+     * @var string <p>github OAuth client id</p>
+     */
+    public $ExternalGithubClientId;
+
+    /**
+     * @var boolean <p>github 启用开关</p>
+     */
+    public $ExternalGithubEnabled;
+
+    /**
+     * @var string <p>github OAuth client secret(敏感)</p>
+     */
+    public $ExternalGithubSecret;
+
+    /**
      * @var boolean <p>启用手机号登录</p>
      */
     public $ExternalPhoneEnabled;
+
+    /**
+     * @var string <p>OAuth默认回调URL</p>
+     */
+    public $ExternalRedirectUrl;
+
+    /**
+     * @var integer <p>JWT过期时间(秒)</p>
+     */
+    public $JwtExp;
 
     /**
      * @var boolean <p>允许未验证邮箱登录</p>
@@ -207,6 +342,201 @@ class AuthConfig extends AbstractModel
      * @var boolean <p>安全邮箱变更</p>
      */
     public $MailerSecureEmailChangeEnabled;
+
+    /**
+     * @var string <p>确认邮件主题</p>
+     */
+    public $MailerSubjectsConfirmation;
+
+    /**
+     * @var string <p>邮箱变更邮件主题</p>
+     */
+    public $MailerSubjectsEmailChange;
+
+    /**
+     * @var string <p>邀请邮件主题</p>
+     */
+    public $MailerSubjectsInvite;
+
+    /**
+     * @var string <p>魔法链接邮件主题</p>
+     */
+    public $MailerSubjectsMagicLink;
+
+    /**
+     * @var string <p>重认证邮件主题</p>
+     */
+    public $MailerSubjectsREAUTHENTICATION;
+
+    /**
+     * @var string <p>密码恢复邮件主题</p>
+     */
+    public $MailerSubjectsRecovery;
+
+    /**
+     * @var string <p>密码已变更通知邮件主题</p>
+     */
+    public $MailerSubjectsPasswordChangedNotification;
+
+    /**
+     * @var string <p>邮箱已变更通知邮件主题</p>
+     */
+    public $MailerSubjectsEmailChangedNotification;
+
+    /**
+     * @var string <p>手机号已变更通知邮件主题</p>
+     */
+    public $MailerSubjectsPhoneChangedNotification;
+
+    /**
+     * @var string <p>身份已绑定通知邮件主题</p>
+     */
+    public $MailerSubjectsIdentityLinkedNotification;
+
+    /**
+     * @var string <p>身份已解绑通知邮件主题</p>
+     */
+    public $MailerSubjectsIdentityUnLinkedNotification;
+
+    /**
+     * @var string <p>MFA因子已绑定通知邮件主题</p>
+     */
+    public $MailerSubjectsMfaFactorEnrolledNotification;
+
+    /**
+     * @var string <p>MFA因子已解绑通知邮件主题</p>
+     */
+    public $MailerSubjectsMfaFactorUnEnrolledNotification;
+
+    /**
+     * @var string <p>确认邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_CONFIRMATION_CONTENT;非空时直接作邮件正文)</p>
+     */
+    public $MailerTemplatesConfirmationContent;
+
+    /**
+     * @var string <p>邮箱变更邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_EMAIL_CHANGE_CONTENT;非空时直接作邮件正文)</p>
+     */
+    public $MailerTemplatesEmailChangeContent;
+
+    /**
+     * @var string <p>邀请邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_INVITE_CONTENT;非空时直接作邮件正文)</p>
+     */
+    public $MailerTemplatesInviteContent;
+
+    /**
+     * @var string <p>魔法链接邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MAGIC_LINK_CONTENT;非空时直接作邮件正文)</p>
+     */
+    public $MailerTemplatesMagicLinkContent;
+
+    /**
+     * @var string <p>重认证邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_REAUTHENTICATION_CONTENT;非空时直接作邮件正文)</p>
+     */
+    public $MailerTemplatesREAUTHENTICATIONContent;
+
+    /**
+     * @var string <p>密码恢复邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_RECOVERY_CONTENT;非空时直接作邮件正文)</p>
+     */
+    public $MailerTemplatesRecoveryContent;
+
+    /**
+     * @var string <p>密码已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_PASSWORD_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+     */
+    public $MailerTemplatesPasswordChangedNotificationContent;
+
+    /**
+     * @var string <p>邮箱已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_EMAIL_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+     */
+    public $MailerTemplatesEmailChangedNotificationContent;
+
+    /**
+     * @var string <p>手机号已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_PHONE_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+     */
+    public $MailerTemplatesPhoneChangedNotificationContent;
+
+    /**
+     * @var string <p>身份已绑定通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_IDENTITY_LINKED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+     */
+    public $MailerTemplatesIdentityLinkedNotificationContent;
+
+    /**
+     * @var string <p>身份已解绑通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_IDENTITY_UNLINKED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+     */
+    public $MailerTemplatesIdentityUnLinkedNotificationContent;
+
+    /**
+     * @var string <p>MFA因子已绑定通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MFA_FACTOR_ENROLLED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+     */
+    public $MailerTemplatesMfaFactorEnrolledNotificationContent;
+
+    /**
+     * @var string <p>MFA因子已解绑通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MFA_FACTOR_UNENROLLED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+     */
+    public $MailerTemplatesMfaFactorUnEnrolledNotificationContent;
+
+    /**
+     * @var boolean <p>启用密码已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_PASSWORD_CHANGED_ENABLED)</p>
+     */
+    public $MailerNotificationsPasswordChangedEnabled;
+
+    /**
+     * @var boolean <p>启用邮箱已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_EMAIL_CHANGED_ENABLED)</p>
+     */
+    public $MailerNotificationsEmailChangedEnabled;
+
+    /**
+     * @var boolean <p>启用手机号已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_PHONE_CHANGED_ENABLED)</p>
+     */
+    public $MailerNotificationsPhoneChangedEnabled;
+
+    /**
+     * @var boolean <p>启用身份已绑定通知邮件(对齐Supabase MAILER_NOTIFICATIONS_IDENTITY_LINKED_ENABLED)</p>
+     */
+    public $MailerNotificationsIdentityLinkedEnabled;
+
+    /**
+     * @var boolean <p>启用身份已解绑通知邮件(对齐Supabase MAILER_NOTIFICATIONS_IDENTITY_UNLINKED_ENABLED)</p>
+     */
+    public $MailerNotificationsIdentityUnLinkedEnabled;
+
+    /**
+     * @var boolean <p>启用MFA因子已绑定通知邮件(对齐Supabase MAILER_NOTIFICATIONS_MFA_FACTOR_ENROLLED_ENABLED)</p>
+     */
+    public $MailerNotificationsMfaFactorEnrolledEnabled;
+
+    /**
+     * @var boolean <p>启用MFA因子已解绑通知邮件(对齐Supabase MAILER_NOTIFICATIONS_MFA_FACTOR_UNENROLLED_ENABLED)</p>
+     */
+    public $MailerNotificationsMfaFactorUnEnrolledEnabled;
+
+    /**
+     * @var string <p>确认邮件回跳URL相对路径</p>
+     */
+    public $MailerUrlPathsConfirmation;
+
+    /**
+     * @var string <p>邮箱变更邮件回跳URL相对路径</p>
+     */
+    public $MailerUrlPathsEmailChange;
+
+    /**
+     * @var string <p>邀请邮件回跳URL相对路径</p>
+     */
+    public $MailerUrlPathsInvite;
+
+    /**
+     * @var string <p>密码恢复邮件回跳URL相对路径</p>
+     */
+    public $MailerUrlPathsRecovery;
+
+    /**
+     * @var integer <p>密码最短长度</p>
+     */
+    public $PasswordMinLength;
+
+    /**
+     * @var string <p>密码必需字符类别</p>
+     */
+    public $PasswordRequiredCharacters;
 
     /**
      * @var integer <p>匿名用户请求上限</p>
@@ -239,9 +569,64 @@ class AuthConfig extends AbstractModel
     public $RateLimitVerify;
 
     /**
+     * @var boolean <p>允许加密断言</p>
+     */
+    public $SamlAllowEncryptedAssertions;
+
+    /**
+     * @var boolean <p>启用SAML</p>
+     */
+    public $SamlEnabled;
+
+    /**
+     * @var string <p>SAML对外URL</p>
+     */
+    public $SamlExternalUrl;
+
+    /**
+     * @var boolean <p>启用CAPTCHA</p>
+     */
+    public $SecurityCaptchaEnabled;
+
+    /**
+     * @var string <p>CAPTCHA提供商(hcaptcha/turnstile)</p>
+     */
+    public $SecurityCaptchaProvider;
+
+    /**
+     * @var string <p>CAPTCHA密钥(敏感)</p>
+     */
+    public $SecurityCaptchaSecret;
+
+    /**
+     * @var boolean <p>允许手动绑定identity</p>
+     */
+    public $SecurityManualLinkingEnabled;
+
+    /**
+     * @var integer <p>refresh token复用窗口(秒)</p>
+     */
+    public $SecurityRefreshTokenReuseInterval;
+
+    /**
+     * @var boolean <p>SecurityUpdatePwdReAuth</p>
+     */
+    public $SecurityUpdatePwdReAuth;
+
+    /**
+     * @var string <p>主站URL</p>
+     */
+    public $SiteUrl;
+
+    /**
      * @var boolean <p>是否免短信验证直接确认手机号</p>
      */
     public $SmsAUTOCONFIRM;
+
+    /**
+     * @var integer <p>同一手机号最短发信间隔(秒)</p>
+     */
+    public $SmsMaxFrequency;
 
     /**
      * @var integer <p>短信OTP过期时间(秒)</p>
@@ -418,19 +803,74 @@ class AuthConfig extends AbstractModel
      * @param string $ExternalAppleSecret <p>apple OAuth client secret(敏感)</p>
      * @param boolean $ExternalEmailEnabled <p>启用邮箱登录</p>
      * @param boolean $ExternalEmailMagicLinkEnabled <p>启用邮箱MagicLink</p>
+     * @param string $ExternalGithubClientId <p>github OAuth client id</p>
+     * @param boolean $ExternalGithubEnabled <p>github 启用开关</p>
+     * @param string $ExternalGithubSecret <p>github OAuth client secret(敏感)</p>
      * @param boolean $ExternalPhoneEnabled <p>启用手机号登录</p>
+     * @param string $ExternalRedirectUrl <p>OAuth默认回调URL</p>
+     * @param integer $JwtExp <p>JWT过期时间(秒)</p>
      * @param boolean $MailerAllowUnverifiedEmailSignIns <p>允许未验证邮箱登录</p>
      * @param boolean $MailerAUTOCONFIRM <p>免邮箱验证</p>
      * @param integer $MailerOtpExp <p>邮件OTP过期(秒)</p>
      * @param integer $MailerOtpLength <p>邮件OTP长度</p>
      * @param boolean $MailerSecureEmailChangeEnabled <p>安全邮箱变更</p>
+     * @param string $MailerSubjectsConfirmation <p>确认邮件主题</p>
+     * @param string $MailerSubjectsEmailChange <p>邮箱变更邮件主题</p>
+     * @param string $MailerSubjectsInvite <p>邀请邮件主题</p>
+     * @param string $MailerSubjectsMagicLink <p>魔法链接邮件主题</p>
+     * @param string $MailerSubjectsREAUTHENTICATION <p>重认证邮件主题</p>
+     * @param string $MailerSubjectsRecovery <p>密码恢复邮件主题</p>
+     * @param string $MailerSubjectsPasswordChangedNotification <p>密码已变更通知邮件主题</p>
+     * @param string $MailerSubjectsEmailChangedNotification <p>邮箱已变更通知邮件主题</p>
+     * @param string $MailerSubjectsPhoneChangedNotification <p>手机号已变更通知邮件主题</p>
+     * @param string $MailerSubjectsIdentityLinkedNotification <p>身份已绑定通知邮件主题</p>
+     * @param string $MailerSubjectsIdentityUnLinkedNotification <p>身份已解绑通知邮件主题</p>
+     * @param string $MailerSubjectsMfaFactorEnrolledNotification <p>MFA因子已绑定通知邮件主题</p>
+     * @param string $MailerSubjectsMfaFactorUnEnrolledNotification <p>MFA因子已解绑通知邮件主题</p>
+     * @param string $MailerTemplatesConfirmationContent <p>确认邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_CONFIRMATION_CONTENT;非空时直接作邮件正文)</p>
+     * @param string $MailerTemplatesEmailChangeContent <p>邮箱变更邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_EMAIL_CHANGE_CONTENT;非空时直接作邮件正文)</p>
+     * @param string $MailerTemplatesInviteContent <p>邀请邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_INVITE_CONTENT;非空时直接作邮件正文)</p>
+     * @param string $MailerTemplatesMagicLinkContent <p>魔法链接邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MAGIC_LINK_CONTENT;非空时直接作邮件正文)</p>
+     * @param string $MailerTemplatesREAUTHENTICATIONContent <p>重认证邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_REAUTHENTICATION_CONTENT;非空时直接作邮件正文)</p>
+     * @param string $MailerTemplatesRecoveryContent <p>密码恢复邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_RECOVERY_CONTENT;非空时直接作邮件正文)</p>
+     * @param string $MailerTemplatesPasswordChangedNotificationContent <p>密码已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_PASSWORD_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+     * @param string $MailerTemplatesEmailChangedNotificationContent <p>邮箱已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_EMAIL_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+     * @param string $MailerTemplatesPhoneChangedNotificationContent <p>手机号已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_PHONE_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+     * @param string $MailerTemplatesIdentityLinkedNotificationContent <p>身份已绑定通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_IDENTITY_LINKED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+     * @param string $MailerTemplatesIdentityUnLinkedNotificationContent <p>身份已解绑通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_IDENTITY_UNLINKED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+     * @param string $MailerTemplatesMfaFactorEnrolledNotificationContent <p>MFA因子已绑定通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MFA_FACTOR_ENROLLED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+     * @param string $MailerTemplatesMfaFactorUnEnrolledNotificationContent <p>MFA因子已解绑通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MFA_FACTOR_UNENROLLED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+     * @param boolean $MailerNotificationsPasswordChangedEnabled <p>启用密码已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_PASSWORD_CHANGED_ENABLED)</p>
+     * @param boolean $MailerNotificationsEmailChangedEnabled <p>启用邮箱已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_EMAIL_CHANGED_ENABLED)</p>
+     * @param boolean $MailerNotificationsPhoneChangedEnabled <p>启用手机号已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_PHONE_CHANGED_ENABLED)</p>
+     * @param boolean $MailerNotificationsIdentityLinkedEnabled <p>启用身份已绑定通知邮件(对齐Supabase MAILER_NOTIFICATIONS_IDENTITY_LINKED_ENABLED)</p>
+     * @param boolean $MailerNotificationsIdentityUnLinkedEnabled <p>启用身份已解绑通知邮件(对齐Supabase MAILER_NOTIFICATIONS_IDENTITY_UNLINKED_ENABLED)</p>
+     * @param boolean $MailerNotificationsMfaFactorEnrolledEnabled <p>启用MFA因子已绑定通知邮件(对齐Supabase MAILER_NOTIFICATIONS_MFA_FACTOR_ENROLLED_ENABLED)</p>
+     * @param boolean $MailerNotificationsMfaFactorUnEnrolledEnabled <p>启用MFA因子已解绑通知邮件(对齐Supabase MAILER_NOTIFICATIONS_MFA_FACTOR_UNENROLLED_ENABLED)</p>
+     * @param string $MailerUrlPathsConfirmation <p>确认邮件回跳URL相对路径</p>
+     * @param string $MailerUrlPathsEmailChange <p>邮箱变更邮件回跳URL相对路径</p>
+     * @param string $MailerUrlPathsInvite <p>邀请邮件回跳URL相对路径</p>
+     * @param string $MailerUrlPathsRecovery <p>密码恢复邮件回跳URL相对路径</p>
+     * @param integer $PasswordMinLength <p>密码最短长度</p>
+     * @param string $PasswordRequiredCharacters <p>密码必需字符类别</p>
      * @param integer $RateLimitAnonymousUsers <p>匿名用户请求上限</p>
      * @param integer $RateLimitEmailSent <p>每小时发信上限</p>
      * @param integer $RateLimitOtp <p>每小时OTP上限</p>
      * @param integer $RateLimitSmsSent <p>每小时发短信上限</p>
      * @param integer $RateLimitTokenRefresh <p>5分钟token refresh上限</p>
      * @param integer $RateLimitVerify <p>5分钟verify上限</p>
+     * @param boolean $SamlAllowEncryptedAssertions <p>允许加密断言</p>
+     * @param boolean $SamlEnabled <p>启用SAML</p>
+     * @param string $SamlExternalUrl <p>SAML对外URL</p>
+     * @param boolean $SecurityCaptchaEnabled <p>启用CAPTCHA</p>
+     * @param string $SecurityCaptchaProvider <p>CAPTCHA提供商(hcaptcha/turnstile)</p>
+     * @param string $SecurityCaptchaSecret <p>CAPTCHA密钥(敏感)</p>
+     * @param boolean $SecurityManualLinkingEnabled <p>允许手动绑定identity</p>
+     * @param integer $SecurityRefreshTokenReuseInterval <p>refresh token复用窗口(秒)</p>
+     * @param boolean $SecurityUpdatePwdReAuth <p>SecurityUpdatePwdReAuth</p>
+     * @param string $SiteUrl <p>主站URL</p>
      * @param boolean $SmsAUTOCONFIRM <p>是否免短信验证直接确认手机号</p>
+     * @param integer $SmsMaxFrequency <p>同一手机号最短发信间隔(秒)</p>
      * @param integer $SmsOtpExp <p>短信OTP过期时间(秒)</p>
      * @param integer $SmsOtpLength <p>短信OTP长度</p>
      * @param string $SmsProvider <p>短信服务商(twilio/messagebird/textlocal/vonage等)</p>
@@ -514,8 +954,28 @@ class AuthConfig extends AbstractModel
             $this->ExternalEmailMagicLinkEnabled = $param["ExternalEmailMagicLinkEnabled"];
         }
 
+        if (array_key_exists("ExternalGithubClientId",$param) and $param["ExternalGithubClientId"] !== null) {
+            $this->ExternalGithubClientId = $param["ExternalGithubClientId"];
+        }
+
+        if (array_key_exists("ExternalGithubEnabled",$param) and $param["ExternalGithubEnabled"] !== null) {
+            $this->ExternalGithubEnabled = $param["ExternalGithubEnabled"];
+        }
+
+        if (array_key_exists("ExternalGithubSecret",$param) and $param["ExternalGithubSecret"] !== null) {
+            $this->ExternalGithubSecret = $param["ExternalGithubSecret"];
+        }
+
         if (array_key_exists("ExternalPhoneEnabled",$param) and $param["ExternalPhoneEnabled"] !== null) {
             $this->ExternalPhoneEnabled = $param["ExternalPhoneEnabled"];
+        }
+
+        if (array_key_exists("ExternalRedirectUrl",$param) and $param["ExternalRedirectUrl"] !== null) {
+            $this->ExternalRedirectUrl = $param["ExternalRedirectUrl"];
+        }
+
+        if (array_key_exists("JwtExp",$param) and $param["JwtExp"] !== null) {
+            $this->JwtExp = $param["JwtExp"];
         }
 
         if (array_key_exists("MailerAllowUnverifiedEmailSignIns",$param) and $param["MailerAllowUnverifiedEmailSignIns"] !== null) {
@@ -536,6 +996,162 @@ class AuthConfig extends AbstractModel
 
         if (array_key_exists("MailerSecureEmailChangeEnabled",$param) and $param["MailerSecureEmailChangeEnabled"] !== null) {
             $this->MailerSecureEmailChangeEnabled = $param["MailerSecureEmailChangeEnabled"];
+        }
+
+        if (array_key_exists("MailerSubjectsConfirmation",$param) and $param["MailerSubjectsConfirmation"] !== null) {
+            $this->MailerSubjectsConfirmation = $param["MailerSubjectsConfirmation"];
+        }
+
+        if (array_key_exists("MailerSubjectsEmailChange",$param) and $param["MailerSubjectsEmailChange"] !== null) {
+            $this->MailerSubjectsEmailChange = $param["MailerSubjectsEmailChange"];
+        }
+
+        if (array_key_exists("MailerSubjectsInvite",$param) and $param["MailerSubjectsInvite"] !== null) {
+            $this->MailerSubjectsInvite = $param["MailerSubjectsInvite"];
+        }
+
+        if (array_key_exists("MailerSubjectsMagicLink",$param) and $param["MailerSubjectsMagicLink"] !== null) {
+            $this->MailerSubjectsMagicLink = $param["MailerSubjectsMagicLink"];
+        }
+
+        if (array_key_exists("MailerSubjectsREAUTHENTICATION",$param) and $param["MailerSubjectsREAUTHENTICATION"] !== null) {
+            $this->MailerSubjectsREAUTHENTICATION = $param["MailerSubjectsREAUTHENTICATION"];
+        }
+
+        if (array_key_exists("MailerSubjectsRecovery",$param) and $param["MailerSubjectsRecovery"] !== null) {
+            $this->MailerSubjectsRecovery = $param["MailerSubjectsRecovery"];
+        }
+
+        if (array_key_exists("MailerSubjectsPasswordChangedNotification",$param) and $param["MailerSubjectsPasswordChangedNotification"] !== null) {
+            $this->MailerSubjectsPasswordChangedNotification = $param["MailerSubjectsPasswordChangedNotification"];
+        }
+
+        if (array_key_exists("MailerSubjectsEmailChangedNotification",$param) and $param["MailerSubjectsEmailChangedNotification"] !== null) {
+            $this->MailerSubjectsEmailChangedNotification = $param["MailerSubjectsEmailChangedNotification"];
+        }
+
+        if (array_key_exists("MailerSubjectsPhoneChangedNotification",$param) and $param["MailerSubjectsPhoneChangedNotification"] !== null) {
+            $this->MailerSubjectsPhoneChangedNotification = $param["MailerSubjectsPhoneChangedNotification"];
+        }
+
+        if (array_key_exists("MailerSubjectsIdentityLinkedNotification",$param) and $param["MailerSubjectsIdentityLinkedNotification"] !== null) {
+            $this->MailerSubjectsIdentityLinkedNotification = $param["MailerSubjectsIdentityLinkedNotification"];
+        }
+
+        if (array_key_exists("MailerSubjectsIdentityUnLinkedNotification",$param) and $param["MailerSubjectsIdentityUnLinkedNotification"] !== null) {
+            $this->MailerSubjectsIdentityUnLinkedNotification = $param["MailerSubjectsIdentityUnLinkedNotification"];
+        }
+
+        if (array_key_exists("MailerSubjectsMfaFactorEnrolledNotification",$param) and $param["MailerSubjectsMfaFactorEnrolledNotification"] !== null) {
+            $this->MailerSubjectsMfaFactorEnrolledNotification = $param["MailerSubjectsMfaFactorEnrolledNotification"];
+        }
+
+        if (array_key_exists("MailerSubjectsMfaFactorUnEnrolledNotification",$param) and $param["MailerSubjectsMfaFactorUnEnrolledNotification"] !== null) {
+            $this->MailerSubjectsMfaFactorUnEnrolledNotification = $param["MailerSubjectsMfaFactorUnEnrolledNotification"];
+        }
+
+        if (array_key_exists("MailerTemplatesConfirmationContent",$param) and $param["MailerTemplatesConfirmationContent"] !== null) {
+            $this->MailerTemplatesConfirmationContent = $param["MailerTemplatesConfirmationContent"];
+        }
+
+        if (array_key_exists("MailerTemplatesEmailChangeContent",$param) and $param["MailerTemplatesEmailChangeContent"] !== null) {
+            $this->MailerTemplatesEmailChangeContent = $param["MailerTemplatesEmailChangeContent"];
+        }
+
+        if (array_key_exists("MailerTemplatesInviteContent",$param) and $param["MailerTemplatesInviteContent"] !== null) {
+            $this->MailerTemplatesInviteContent = $param["MailerTemplatesInviteContent"];
+        }
+
+        if (array_key_exists("MailerTemplatesMagicLinkContent",$param) and $param["MailerTemplatesMagicLinkContent"] !== null) {
+            $this->MailerTemplatesMagicLinkContent = $param["MailerTemplatesMagicLinkContent"];
+        }
+
+        if (array_key_exists("MailerTemplatesREAUTHENTICATIONContent",$param) and $param["MailerTemplatesREAUTHENTICATIONContent"] !== null) {
+            $this->MailerTemplatesREAUTHENTICATIONContent = $param["MailerTemplatesREAUTHENTICATIONContent"];
+        }
+
+        if (array_key_exists("MailerTemplatesRecoveryContent",$param) and $param["MailerTemplatesRecoveryContent"] !== null) {
+            $this->MailerTemplatesRecoveryContent = $param["MailerTemplatesRecoveryContent"];
+        }
+
+        if (array_key_exists("MailerTemplatesPasswordChangedNotificationContent",$param) and $param["MailerTemplatesPasswordChangedNotificationContent"] !== null) {
+            $this->MailerTemplatesPasswordChangedNotificationContent = $param["MailerTemplatesPasswordChangedNotificationContent"];
+        }
+
+        if (array_key_exists("MailerTemplatesEmailChangedNotificationContent",$param) and $param["MailerTemplatesEmailChangedNotificationContent"] !== null) {
+            $this->MailerTemplatesEmailChangedNotificationContent = $param["MailerTemplatesEmailChangedNotificationContent"];
+        }
+
+        if (array_key_exists("MailerTemplatesPhoneChangedNotificationContent",$param) and $param["MailerTemplatesPhoneChangedNotificationContent"] !== null) {
+            $this->MailerTemplatesPhoneChangedNotificationContent = $param["MailerTemplatesPhoneChangedNotificationContent"];
+        }
+
+        if (array_key_exists("MailerTemplatesIdentityLinkedNotificationContent",$param) and $param["MailerTemplatesIdentityLinkedNotificationContent"] !== null) {
+            $this->MailerTemplatesIdentityLinkedNotificationContent = $param["MailerTemplatesIdentityLinkedNotificationContent"];
+        }
+
+        if (array_key_exists("MailerTemplatesIdentityUnLinkedNotificationContent",$param) and $param["MailerTemplatesIdentityUnLinkedNotificationContent"] !== null) {
+            $this->MailerTemplatesIdentityUnLinkedNotificationContent = $param["MailerTemplatesIdentityUnLinkedNotificationContent"];
+        }
+
+        if (array_key_exists("MailerTemplatesMfaFactorEnrolledNotificationContent",$param) and $param["MailerTemplatesMfaFactorEnrolledNotificationContent"] !== null) {
+            $this->MailerTemplatesMfaFactorEnrolledNotificationContent = $param["MailerTemplatesMfaFactorEnrolledNotificationContent"];
+        }
+
+        if (array_key_exists("MailerTemplatesMfaFactorUnEnrolledNotificationContent",$param) and $param["MailerTemplatesMfaFactorUnEnrolledNotificationContent"] !== null) {
+            $this->MailerTemplatesMfaFactorUnEnrolledNotificationContent = $param["MailerTemplatesMfaFactorUnEnrolledNotificationContent"];
+        }
+
+        if (array_key_exists("MailerNotificationsPasswordChangedEnabled",$param) and $param["MailerNotificationsPasswordChangedEnabled"] !== null) {
+            $this->MailerNotificationsPasswordChangedEnabled = $param["MailerNotificationsPasswordChangedEnabled"];
+        }
+
+        if (array_key_exists("MailerNotificationsEmailChangedEnabled",$param) and $param["MailerNotificationsEmailChangedEnabled"] !== null) {
+            $this->MailerNotificationsEmailChangedEnabled = $param["MailerNotificationsEmailChangedEnabled"];
+        }
+
+        if (array_key_exists("MailerNotificationsPhoneChangedEnabled",$param) and $param["MailerNotificationsPhoneChangedEnabled"] !== null) {
+            $this->MailerNotificationsPhoneChangedEnabled = $param["MailerNotificationsPhoneChangedEnabled"];
+        }
+
+        if (array_key_exists("MailerNotificationsIdentityLinkedEnabled",$param) and $param["MailerNotificationsIdentityLinkedEnabled"] !== null) {
+            $this->MailerNotificationsIdentityLinkedEnabled = $param["MailerNotificationsIdentityLinkedEnabled"];
+        }
+
+        if (array_key_exists("MailerNotificationsIdentityUnLinkedEnabled",$param) and $param["MailerNotificationsIdentityUnLinkedEnabled"] !== null) {
+            $this->MailerNotificationsIdentityUnLinkedEnabled = $param["MailerNotificationsIdentityUnLinkedEnabled"];
+        }
+
+        if (array_key_exists("MailerNotificationsMfaFactorEnrolledEnabled",$param) and $param["MailerNotificationsMfaFactorEnrolledEnabled"] !== null) {
+            $this->MailerNotificationsMfaFactorEnrolledEnabled = $param["MailerNotificationsMfaFactorEnrolledEnabled"];
+        }
+
+        if (array_key_exists("MailerNotificationsMfaFactorUnEnrolledEnabled",$param) and $param["MailerNotificationsMfaFactorUnEnrolledEnabled"] !== null) {
+            $this->MailerNotificationsMfaFactorUnEnrolledEnabled = $param["MailerNotificationsMfaFactorUnEnrolledEnabled"];
+        }
+
+        if (array_key_exists("MailerUrlPathsConfirmation",$param) and $param["MailerUrlPathsConfirmation"] !== null) {
+            $this->MailerUrlPathsConfirmation = $param["MailerUrlPathsConfirmation"];
+        }
+
+        if (array_key_exists("MailerUrlPathsEmailChange",$param) and $param["MailerUrlPathsEmailChange"] !== null) {
+            $this->MailerUrlPathsEmailChange = $param["MailerUrlPathsEmailChange"];
+        }
+
+        if (array_key_exists("MailerUrlPathsInvite",$param) and $param["MailerUrlPathsInvite"] !== null) {
+            $this->MailerUrlPathsInvite = $param["MailerUrlPathsInvite"];
+        }
+
+        if (array_key_exists("MailerUrlPathsRecovery",$param) and $param["MailerUrlPathsRecovery"] !== null) {
+            $this->MailerUrlPathsRecovery = $param["MailerUrlPathsRecovery"];
+        }
+
+        if (array_key_exists("PasswordMinLength",$param) and $param["PasswordMinLength"] !== null) {
+            $this->PasswordMinLength = $param["PasswordMinLength"];
+        }
+
+        if (array_key_exists("PasswordRequiredCharacters",$param) and $param["PasswordRequiredCharacters"] !== null) {
+            $this->PasswordRequiredCharacters = $param["PasswordRequiredCharacters"];
         }
 
         if (array_key_exists("RateLimitAnonymousUsers",$param) and $param["RateLimitAnonymousUsers"] !== null) {
@@ -562,8 +1178,52 @@ class AuthConfig extends AbstractModel
             $this->RateLimitVerify = $param["RateLimitVerify"];
         }
 
+        if (array_key_exists("SamlAllowEncryptedAssertions",$param) and $param["SamlAllowEncryptedAssertions"] !== null) {
+            $this->SamlAllowEncryptedAssertions = $param["SamlAllowEncryptedAssertions"];
+        }
+
+        if (array_key_exists("SamlEnabled",$param) and $param["SamlEnabled"] !== null) {
+            $this->SamlEnabled = $param["SamlEnabled"];
+        }
+
+        if (array_key_exists("SamlExternalUrl",$param) and $param["SamlExternalUrl"] !== null) {
+            $this->SamlExternalUrl = $param["SamlExternalUrl"];
+        }
+
+        if (array_key_exists("SecurityCaptchaEnabled",$param) and $param["SecurityCaptchaEnabled"] !== null) {
+            $this->SecurityCaptchaEnabled = $param["SecurityCaptchaEnabled"];
+        }
+
+        if (array_key_exists("SecurityCaptchaProvider",$param) and $param["SecurityCaptchaProvider"] !== null) {
+            $this->SecurityCaptchaProvider = $param["SecurityCaptchaProvider"];
+        }
+
+        if (array_key_exists("SecurityCaptchaSecret",$param) and $param["SecurityCaptchaSecret"] !== null) {
+            $this->SecurityCaptchaSecret = $param["SecurityCaptchaSecret"];
+        }
+
+        if (array_key_exists("SecurityManualLinkingEnabled",$param) and $param["SecurityManualLinkingEnabled"] !== null) {
+            $this->SecurityManualLinkingEnabled = $param["SecurityManualLinkingEnabled"];
+        }
+
+        if (array_key_exists("SecurityRefreshTokenReuseInterval",$param) and $param["SecurityRefreshTokenReuseInterval"] !== null) {
+            $this->SecurityRefreshTokenReuseInterval = $param["SecurityRefreshTokenReuseInterval"];
+        }
+
+        if (array_key_exists("SecurityUpdatePwdReAuth",$param) and $param["SecurityUpdatePwdReAuth"] !== null) {
+            $this->SecurityUpdatePwdReAuth = $param["SecurityUpdatePwdReAuth"];
+        }
+
+        if (array_key_exists("SiteUrl",$param) and $param["SiteUrl"] !== null) {
+            $this->SiteUrl = $param["SiteUrl"];
+        }
+
         if (array_key_exists("SmsAUTOCONFIRM",$param) and $param["SmsAUTOCONFIRM"] !== null) {
             $this->SmsAUTOCONFIRM = $param["SmsAUTOCONFIRM"];
+        }
+
+        if (array_key_exists("SmsMaxFrequency",$param) and $param["SmsMaxFrequency"] !== null) {
+            $this->SmsMaxFrequency = $param["SmsMaxFrequency"];
         }
 
         if (array_key_exists("SmsOtpExp",$param) and $param["SmsOtpExp"] !== null) {

@@ -22,10 +22,10 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getGlobalAcceleratorAclPolicyId() 获取<p>访问控制策略ID。</p>
  * @method void setGlobalAcceleratorAclPolicyId(string $GlobalAcceleratorAclPolicyId) 设置<p>访问控制策略ID。</p>
- * @method integer getOffset() 获取<p>偏移量，默认为0。</p>
- * @method void setOffset(integer $Offset) 设置<p>偏移量，默认为0。</p>
- * @method integer getLimit() 获取<p>返回数量。</p><p>取值范围：[1, 200]</p><p>默认值：20</p>
- * @method void setLimit(integer $Limit) 设置<p>返回数量。</p><p>取值范围：[1, 200]</p><p>默认值：20</p>
+ * @method integer getOffset() 获取<p>偏移量</p><p>默认值：0</p>
+ * @method void setOffset(integer $Offset) 设置<p>偏移量</p><p>默认值：0</p>
+ * @method integer getLimit() 获取<p>返回数量</p><p>取值范围：[1, 200]</p><p>默认值：20</p>
+ * @method void setLimit(integer $Limit) 设置<p>返回数量</p><p>取值范围：[1, 200]</p><p>默认值：20</p>
  * @method array getFilters() 获取<p>过滤条件。<li>global-accelerator-acl-rule-id - String -（过滤条件）ACL规则ID。</li></p>
  * @method void setFilters(array $Filters) 设置<p>过滤条件。<li>global-accelerator-acl-rule-id - String -（过滤条件）ACL规则ID。</li></p>
  */
@@ -37,12 +37,12 @@ class DescribeGlobalAcceleratorAclRulesRequest extends AbstractModel
     public $GlobalAcceleratorAclPolicyId;
 
     /**
-     * @var integer <p>偏移量，默认为0。</p>
+     * @var integer <p>偏移量</p><p>默认值：0</p>
      */
     public $Offset;
 
     /**
-     * @var integer <p>返回数量。</p><p>取值范围：[1, 200]</p><p>默认值：20</p>
+     * @var integer <p>返回数量</p><p>取值范围：[1, 200]</p><p>默认值：20</p>
      */
     public $Limit;
 
@@ -53,8 +53,8 @@ class DescribeGlobalAcceleratorAclRulesRequest extends AbstractModel
 
     /**
      * @param string $GlobalAcceleratorAclPolicyId <p>访问控制策略ID。</p>
-     * @param integer $Offset <p>偏移量，默认为0。</p>
-     * @param integer $Limit <p>返回数量。</p><p>取值范围：[1, 200]</p><p>默认值：20</p>
+     * @param integer $Offset <p>偏移量</p><p>默认值：0</p>
+     * @param integer $Limit <p>返回数量</p><p>取值范围：[1, 200]</p><p>默认值：20</p>
      * @param array $Filters <p>过滤条件。<li>global-accelerator-acl-rule-id - String -（过滤条件）ACL规则ID。</li></p>
      */
     function __construct()

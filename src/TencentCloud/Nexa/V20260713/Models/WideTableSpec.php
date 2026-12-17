@@ -18,52 +18,52 @@ namespace TencentCloud\Nexa\V20260713\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * <p>WideTableSpec 宽表引擎规格的对外契约，创建实例与添加引擎两个入口共用。宽表引擎由 Nexa 代持创建外部 TDSQL-B 集群，用户不感知该集群；StorageType、Cpu、Memory、DiskSize 须命中 DescribeSpecs（Engine=WideTable）返回的盘型与档位，NodeCount 须与实例的 DeployMode 匹配。流程内部规格见 workflow/types.WideTableSpec。</p>
+ * WideTableSpec 宽表引擎规格的对外契约，创建实例与添加引擎两个入口共用；流程内部规格见 workflow/types.WideTableSpec。
  *
- * @method string getStorageType() 获取<p>宽表存储类型。取值：CLOUD_SSD-云盘、LOCAL_SSD-本地SSD盘；兼容别名 CLOUD_HSSD、CLOUD_TCS（内部归一化为对应盘型）。必填，且该盘型须出现在上游档位目录中，否则返回 InvalidParameterValue.Spec。</p>
- * @method void setStorageType(string $StorageType) 设置<p>宽表存储类型。取值：CLOUD_SSD-云盘、LOCAL_SSD-本地SSD盘；兼容别名 CLOUD_HSSD、CLOUD_TCS（内部归一化为对应盘型）。必填，且该盘型须出现在上游档位目录中，否则返回 InvalidParameterValue.Spec。</p>
- * @method integer getCpu() 获取<p>单节点 CPU 核数（整数核），必填。Cpu 与 Memory 必须命中 DescribeSpecs（Engine=WideTable）返回的档位，且内存需为 CPU 的 2 倍或 4 倍，否则返回 InvalidParameterValue.Spec。</p>
- * @method void setCpu(integer $Cpu) 设置<p>单节点 CPU 核数（整数核），必填。Cpu 与 Memory 必须命中 DescribeSpecs（Engine=WideTable）返回的档位，且内存需为 CPU 的 2 倍或 4 倍，否则返回 InvalidParameterValue.Spec。</p>
- * @method integer getMemory() 获取<p>单节点内存大小，单位：GB，必填。需与 Cpu 组成上游档位目录中真实存在的规格。</p>
- * @method void setMemory(integer $Memory) 设置<p>单节点内存大小，单位：GB，必填。需与 Cpu 组成上游档位目录中真实存在的规格。</p>
- * @method integer getDiskSize() 获取<p>单节点磁盘容量，单位：GB，必填；须落在该档位的磁盘上下限（DescribeSpecs 返回的 DiskMin～DiskMax）之间，实例总容量 = 单节点容量 × 节点数。</p>
- * @method void setDiskSize(integer $DiskSize) 设置<p>单节点磁盘容量，单位：GB，必填；须落在该档位的磁盘上下限（DescribeSpecs 返回的 DiskMin～DiskMax）之间，实例总容量 = 单节点容量 × 节点数。</p>
- * @method integer getNodeCount() 获取<p>宽表数据节点数：基础版（DeployMode=SingleNode）必须为 1；高可用版（DeployMode=HighAvailability）必须至少 3，须显式传入。超出该档位的节点数范围时返回 InvalidParameterValue.Spec。</p>
- * @method void setNodeCount(integer $NodeCount) 设置<p>宽表数据节点数：基础版（DeployMode=SingleNode）必须为 1；高可用版（DeployMode=HighAvailability）必须至少 3，须显式传入。超出该档位的节点数范围时返回 InvalidParameterValue.Spec。</p>
+ * @method string getStorageType() 获取存储类型：直管新建支持 CLOUD_HSSD（增强 SSD）与 LOCAL_SSD（本地 SSD）；转发沿用 CLOUD_SSD、LOCAL_SSD 及原有别名
+ * @method void setStorageType(string $StorageType) 设置存储类型：直管新建支持 CLOUD_HSSD（增强 SSD）与 LOCAL_SSD（本地 SSD）；转发沿用 CLOUD_SSD、LOCAL_SSD 及原有别名
+ * @method integer getCpu() 获取CPU核数（整数核）
+ * @method void setCpu(integer $Cpu) 设置CPU核数（整数核）
+ * @method integer getMemory() 获取内存大小(GB)，整数
+ * @method void setMemory(integer $Memory) 设置内存大小(GB)，整数
+ * @method integer getDiskSize() 获取单节点磁盘容量(GB)
+ * @method void setDiskSize(integer $DiskSize) 设置单节点磁盘容量(GB)
+ * @method integer getNodeCount() 获取宽表数据节点数：基础版必须为1；高可用版必须至少3，须显式传入
+ * @method void setNodeCount(integer $NodeCount) 设置宽表数据节点数：基础版必须为1；高可用版必须至少3，须显式传入
  */
 class WideTableSpec extends AbstractModel
 {
     /**
-     * @var string <p>宽表存储类型。取值：CLOUD_SSD-云盘、LOCAL_SSD-本地SSD盘；兼容别名 CLOUD_HSSD、CLOUD_TCS（内部归一化为对应盘型）。必填，且该盘型须出现在上游档位目录中，否则返回 InvalidParameterValue.Spec。</p>
+     * @var string 存储类型：直管新建支持 CLOUD_HSSD（增强 SSD）与 LOCAL_SSD（本地 SSD）；转发沿用 CLOUD_SSD、LOCAL_SSD 及原有别名
      */
     public $StorageType;
 
     /**
-     * @var integer <p>单节点 CPU 核数（整数核），必填。Cpu 与 Memory 必须命中 DescribeSpecs（Engine=WideTable）返回的档位，且内存需为 CPU 的 2 倍或 4 倍，否则返回 InvalidParameterValue.Spec。</p>
+     * @var integer CPU核数（整数核）
      */
     public $Cpu;
 
     /**
-     * @var integer <p>单节点内存大小，单位：GB，必填。需与 Cpu 组成上游档位目录中真实存在的规格。</p>
+     * @var integer 内存大小(GB)，整数
      */
     public $Memory;
 
     /**
-     * @var integer <p>单节点磁盘容量，单位：GB，必填；须落在该档位的磁盘上下限（DescribeSpecs 返回的 DiskMin～DiskMax）之间，实例总容量 = 单节点容量 × 节点数。</p>
+     * @var integer 单节点磁盘容量(GB)
      */
     public $DiskSize;
 
     /**
-     * @var integer <p>宽表数据节点数：基础版（DeployMode=SingleNode）必须为 1；高可用版（DeployMode=HighAvailability）必须至少 3，须显式传入。超出该档位的节点数范围时返回 InvalidParameterValue.Spec。</p>
+     * @var integer 宽表数据节点数：基础版必须为1；高可用版必须至少3，须显式传入
      */
     public $NodeCount;
 
     /**
-     * @param string $StorageType <p>宽表存储类型。取值：CLOUD_SSD-云盘、LOCAL_SSD-本地SSD盘；兼容别名 CLOUD_HSSD、CLOUD_TCS（内部归一化为对应盘型）。必填，且该盘型须出现在上游档位目录中，否则返回 InvalidParameterValue.Spec。</p>
-     * @param integer $Cpu <p>单节点 CPU 核数（整数核），必填。Cpu 与 Memory 必须命中 DescribeSpecs（Engine=WideTable）返回的档位，且内存需为 CPU 的 2 倍或 4 倍，否则返回 InvalidParameterValue.Spec。</p>
-     * @param integer $Memory <p>单节点内存大小，单位：GB，必填。需与 Cpu 组成上游档位目录中真实存在的规格。</p>
-     * @param integer $DiskSize <p>单节点磁盘容量，单位：GB，必填；须落在该档位的磁盘上下限（DescribeSpecs 返回的 DiskMin～DiskMax）之间，实例总容量 = 单节点容量 × 节点数。</p>
-     * @param integer $NodeCount <p>宽表数据节点数：基础版（DeployMode=SingleNode）必须为 1；高可用版（DeployMode=HighAvailability）必须至少 3，须显式传入。超出该档位的节点数范围时返回 InvalidParameterValue.Spec。</p>
+     * @param string $StorageType 存储类型：直管新建支持 CLOUD_HSSD（增强 SSD）与 LOCAL_SSD（本地 SSD）；转发沿用 CLOUD_SSD、LOCAL_SSD 及原有别名
+     * @param integer $Cpu CPU核数（整数核）
+     * @param integer $Memory 内存大小(GB)，整数
+     * @param integer $DiskSize 单节点磁盘容量(GB)
+     * @param integer $NodeCount 宽表数据节点数：基础版必须为1；高可用版必须至少3，须显式传入
      */
     function __construct()
     {

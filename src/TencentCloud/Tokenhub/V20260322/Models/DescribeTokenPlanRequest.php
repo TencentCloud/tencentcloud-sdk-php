@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeTokenPlan请求参数结构体
  *
- * @method string getTeamId() 获取套餐 ID。可通过 DescribeTokenPlanList 接口获取。
- * @method void setTeamId(string $TeamId) 设置套餐 ID。可通过 DescribeTokenPlanList 接口获取。
+ * @method string getTeamId() 获取<p>套餐 ID。可通过 DescribeTokenPlanList 接口获取。</p>
+ * @method void setTeamId(string $TeamId) 设置<p>套餐 ID。可通过 DescribeTokenPlanList 接口获取。</p>
  */
 class DescribeTokenPlanRequest extends AbstractModel
 {
     /**
-     * @var string 套餐 ID。可通过 DescribeTokenPlanList 接口获取。
+     * @var string <p>套餐 ID。可通过 DescribeTokenPlanList 接口获取。</p>
      */
     public $TeamId;
 
     /**
-     * @param string $TeamId 套餐 ID。可通过 DescribeTokenPlanList 接口获取。
+     * @param string $TeamId <p>套餐 ID。可通过 DescribeTokenPlanList 接口获取。</p>
      */
     function __construct()
     {

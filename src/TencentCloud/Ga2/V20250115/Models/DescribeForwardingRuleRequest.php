@@ -26,10 +26,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setListenerId(string $ListenerId) 设置<p>监听器ID。</p>
  * @method string getForwardingPolicyId() 获取<p>七层转发规则ID。</p>
  * @method void setForwardingPolicyId(string $ForwardingPolicyId) 设置<p>七层转发规则ID。</p>
- * @method integer getOffset() 获取<p>偏移量，默认为0。</p>
- * @method void setOffset(integer $Offset) 设置<p>偏移量，默认为0。</p>
- * @method integer getLimit() 获取<p>返回数量，默认为20，最大值为200。</p>
- * @method void setLimit(integer $Limit) 设置<p>返回数量，默认为20，最大值为200。</p>
+ * @method integer getOffset() 获取<p>偏移量</p><p>默认值：0</p>
+ * @method void setOffset(integer $Offset) 设置<p>偏移量</p><p>默认值：0</p>
+ * @method integer getLimit() 获取<p>返回数量</p><p>取值范围：[0, 200]</p><p>默认值：20</p>
+ * @method void setLimit(integer $Limit) 设置<p>返回数量</p><p>取值范围：[0, 200]</p><p>默认值：20</p>
  * @method array getFilters() 获取<p>过滤条件。<li>forwarding-rule-id - String -（过滤条件）规则ID。</li></p>
  * @method void setFilters(array $Filters) 设置<p>过滤条件。<li>forwarding-rule-id - String -（过滤条件）规则ID。</li></p>
  */
@@ -51,12 +51,12 @@ class DescribeForwardingRuleRequest extends AbstractModel
     public $ForwardingPolicyId;
 
     /**
-     * @var integer <p>偏移量，默认为0。</p>
+     * @var integer <p>偏移量</p><p>默认值：0</p>
      */
     public $Offset;
 
     /**
-     * @var integer <p>返回数量，默认为20，最大值为200。</p>
+     * @var integer <p>返回数量</p><p>取值范围：[0, 200]</p><p>默认值：20</p>
      */
     public $Limit;
 
@@ -69,8 +69,8 @@ class DescribeForwardingRuleRequest extends AbstractModel
      * @param string $GlobalAcceleratorId <p>全球加速实例ID。</p>
      * @param string $ListenerId <p>监听器ID。</p>
      * @param string $ForwardingPolicyId <p>七层转发规则ID。</p>
-     * @param integer $Offset <p>偏移量，默认为0。</p>
-     * @param integer $Limit <p>返回数量，默认为20，最大值为200。</p>
+     * @param integer $Offset <p>偏移量</p><p>默认值：0</p>
+     * @param integer $Limit <p>返回数量</p><p>取值范围：[0, 200]</p><p>默认值：20</p>
      * @param array $Filters <p>过滤条件。<li>forwarding-rule-id - String -（过滤条件）规则ID。</li></p>
      */
     function __construct()

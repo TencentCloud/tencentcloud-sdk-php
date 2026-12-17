@@ -24,9 +24,9 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setSuccessInstanceIds(array $SuccessInstanceIds) 设置<p>隔离成功的实例ID列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method array getFailedInstanceIds() 获取<p>隔离失败的实例ID列表，当前实现仅在数据库更新报错时计入；实例不存在或状态不满足时更新 0 行，仍会计入成功列表</p>
+ * @method array getFailedInstanceIds() 获取<p>隔离失败的实例ID列表，包含实例不存在、状态不是 running（更新 0 行）以及数据库更新报错的情况</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setFailedInstanceIds(array $FailedInstanceIds) 设置<p>隔离失败的实例ID列表，当前实现仅在数据库更新报错时计入；实例不存在或状态不满足时更新 0 行，仍会计入成功列表</p>
+ * @method void setFailedInstanceIds(array $FailedInstanceIds) 设置<p>隔离失败的实例ID列表，包含实例不存在、状态不是 running（更新 0 行）以及数据库更新报错的情况</p>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -40,7 +40,7 @@ class IsolateInstancesResponse extends AbstractModel
     public $SuccessInstanceIds;
 
     /**
-     * @var array <p>隔离失败的实例ID列表，当前实现仅在数据库更新报错时计入；实例不存在或状态不满足时更新 0 行，仍会计入成功列表</p>
+     * @var array <p>隔离失败的实例ID列表，包含实例不存在、状态不是 running（更新 0 行）以及数据库更新报错的情况</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $FailedInstanceIds;
@@ -53,7 +53,7 @@ class IsolateInstancesResponse extends AbstractModel
     /**
      * @param array $SuccessInstanceIds <p>隔离成功的实例ID列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param array $FailedInstanceIds <p>隔离失败的实例ID列表，当前实现仅在数据库更新报错时计入；实例不存在或状态不满足时更新 0 行，仍会计入成功列表</p>
+     * @param array $FailedInstanceIds <p>隔离失败的实例ID列表，包含实例不存在、状态不是 running（更新 0 行）以及数据库更新报错的情况</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */

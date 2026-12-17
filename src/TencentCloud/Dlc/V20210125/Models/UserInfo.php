@@ -20,98 +20,114 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 授权用户信息
  *
- * @method string getUserId() 获取用户Id，和子用户uin相同
- * @method void setUserId(string $UserId) 设置用户Id，和子用户uin相同
- * @method string getUserDescription() 获取用户描述信息，方便区分不同用户
- * @method void setUserDescription(string $UserDescription) 设置用户描述信息，方便区分不同用户
- * @method array getPolicySet() 获取单独给用户绑定的权限集合
+ * @method string getUserId() 获取<p>用户Id，和子用户uin相同</p>
+ * @method void setUserId(string $UserId) 设置<p>用户Id，和子用户uin相同</p>
+ * @method string getUserDescription() 获取<p>用户描述信息，方便区分不同用户</p>
+ * @method void setUserDescription(string $UserDescription) 设置<p>用户描述信息，方便区分不同用户</p>
+ * @method array getPolicySet() 获取<p>单独给用户绑定的权限集合</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setPolicySet(array $PolicySet) 设置单独给用户绑定的权限集合
+ * @method void setPolicySet(array $PolicySet) 设置<p>单独给用户绑定的权限集合</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getCreator() 获取当前用户的创建者
- * @method void setCreator(string $Creator) 设置当前用户的创建者
- * @method string getCreateTime() 获取创建时间，格式如2021-07-28 16:19:32
- * @method void setCreateTime(string $CreateTime) 设置创建时间，格式如2021-07-28 16:19:32
- * @method array getWorkGroupSet() 获取关联的工作组集合
+ * @method string getCreator() 获取<p>当前用户的创建者</p>
+ * @method void setCreator(string $Creator) 设置<p>当前用户的创建者</p>
+ * @method string getCreateTime() 获取<p>创建时间，格式如2021-07-28 16:19:32</p>
+ * @method void setCreateTime(string $CreateTime) 设置<p>创建时间，格式如2021-07-28 16:19:32</p>
+ * @method array getWorkGroupSet() 获取<p>关联的工作组集合</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setWorkGroupSet(array $WorkGroupSet) 设置关联的工作组集合
+ * @method void setWorkGroupSet(array $WorkGroupSet) 设置<p>关联的工作组集合</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method boolean getIsOwner() 获取是否是主账号
- * @method void setIsOwner(boolean $IsOwner) 设置是否是主账号
- * @method string getUserType() 获取用户类型。ADMIN：管理员 COMMON：普通用户。
- * @method void setUserType(string $UserType) 设置用户类型。ADMIN：管理员 COMMON：普通用户。
- * @method string getUserAlias() 获取用户别名
- * @method void setUserAlias(string $UserAlias) 设置用户别名
- * @method string getAccountType() 获取账号类型
- * @method void setAccountType(string $AccountType) 设置账号类型
+ * @method boolean getIsOwner() 获取<p>是否是主账号</p>
+ * @method void setIsOwner(boolean $IsOwner) 设置<p>是否是主账号</p>
+ * @method string getUserType() 获取<p>用户类型。ADMIN：管理员 COMMON：普通用户。</p>
+ * @method void setUserType(string $UserType) 设置<p>用户类型。ADMIN：管理员 COMMON：普通用户。</p>
+ * @method string getUserAlias() 获取<p>用户别名</p>
+ * @method void setUserAlias(string $UserAlias) 设置<p>用户别名</p>
+ * @method string getAccountType() 获取<p>账号类型</p>
+ * @method void setAccountType(string $AccountType) 设置<p>账号类型</p>
+ * @method integer getPolicySetLength() 获取<p>policy集合长度</p><p>单位：个</p><p>默认值：1</p>
+ * @method void setPolicySetLength(integer $PolicySetLength) 设置<p>policy集合长度</p><p>单位：个</p><p>默认值：1</p>
+ * @method integer getWorkGroupSetLength() 获取<p>workgroup集合长度</p><p>单位：个</p><p>默认值：1</p>
+ * @method void setWorkGroupSetLength(integer $WorkGroupSetLength) 设置<p>workgroup集合长度</p><p>单位：个</p><p>默认值：1</p>
  */
 class UserInfo extends AbstractModel
 {
     /**
-     * @var string 用户Id，和子用户uin相同
+     * @var string <p>用户Id，和子用户uin相同</p>
      */
     public $UserId;
 
     /**
-     * @var string 用户描述信息，方便区分不同用户
+     * @var string <p>用户描述信息，方便区分不同用户</p>
      */
     public $UserDescription;
 
     /**
-     * @var array 单独给用户绑定的权限集合
+     * @var array <p>单独给用户绑定的权限集合</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $PolicySet;
 
     /**
-     * @var string 当前用户的创建者
+     * @var string <p>当前用户的创建者</p>
      */
     public $Creator;
 
     /**
-     * @var string 创建时间，格式如2021-07-28 16:19:32
+     * @var string <p>创建时间，格式如2021-07-28 16:19:32</p>
      */
     public $CreateTime;
 
     /**
-     * @var array 关联的工作组集合
+     * @var array <p>关联的工作组集合</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $WorkGroupSet;
 
     /**
-     * @var boolean 是否是主账号
+     * @var boolean <p>是否是主账号</p>
      */
     public $IsOwner;
 
     /**
-     * @var string 用户类型。ADMIN：管理员 COMMON：普通用户。
+     * @var string <p>用户类型。ADMIN：管理员 COMMON：普通用户。</p>
      */
     public $UserType;
 
     /**
-     * @var string 用户别名
+     * @var string <p>用户别名</p>
      */
     public $UserAlias;
 
     /**
-     * @var string 账号类型
+     * @var string <p>账号类型</p>
      */
     public $AccountType;
 
     /**
-     * @param string $UserId 用户Id，和子用户uin相同
-     * @param string $UserDescription 用户描述信息，方便区分不同用户
-     * @param array $PolicySet 单独给用户绑定的权限集合
+     * @var integer <p>policy集合长度</p><p>单位：个</p><p>默认值：1</p>
+     */
+    public $PolicySetLength;
+
+    /**
+     * @var integer <p>workgroup集合长度</p><p>单位：个</p><p>默认值：1</p>
+     */
+    public $WorkGroupSetLength;
+
+    /**
+     * @param string $UserId <p>用户Id，和子用户uin相同</p>
+     * @param string $UserDescription <p>用户描述信息，方便区分不同用户</p>
+     * @param array $PolicySet <p>单独给用户绑定的权限集合</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $Creator 当前用户的创建者
-     * @param string $CreateTime 创建时间，格式如2021-07-28 16:19:32
-     * @param array $WorkGroupSet 关联的工作组集合
+     * @param string $Creator <p>当前用户的创建者</p>
+     * @param string $CreateTime <p>创建时间，格式如2021-07-28 16:19:32</p>
+     * @param array $WorkGroupSet <p>关联的工作组集合</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param boolean $IsOwner 是否是主账号
-     * @param string $UserType 用户类型。ADMIN：管理员 COMMON：普通用户。
-     * @param string $UserAlias 用户别名
-     * @param string $AccountType 账号类型
+     * @param boolean $IsOwner <p>是否是主账号</p>
+     * @param string $UserType <p>用户类型。ADMIN：管理员 COMMON：普通用户。</p>
+     * @param string $UserAlias <p>用户别名</p>
+     * @param string $AccountType <p>账号类型</p>
+     * @param integer $PolicySetLength <p>policy集合长度</p><p>单位：个</p><p>默认值：1</p>
+     * @param integer $WorkGroupSetLength <p>workgroup集合长度</p><p>单位：个</p><p>默认值：1</p>
      */
     function __construct()
     {
@@ -174,6 +190,14 @@ class UserInfo extends AbstractModel
 
         if (array_key_exists("AccountType",$param) and $param["AccountType"] !== null) {
             $this->AccountType = $param["AccountType"];
+        }
+
+        if (array_key_exists("PolicySetLength",$param) and $param["PolicySetLength"] !== null) {
+            $this->PolicySetLength = $param["PolicySetLength"];
+        }
+
+        if (array_key_exists("WorkGroupSetLength",$param) and $param["WorkGroupSetLength"] !== null) {
+            $this->WorkGroupSetLength = $param["WorkGroupSetLength"];
         }
     }
 }

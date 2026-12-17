@@ -44,6 +44,8 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setPodSSHInfo(PodSSHInfo $PodSSHInfo) 设置<p>POD访问信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method boolean getDisableSharedPublicAccess() 获取<p>是否关闭 SSH 共享公网访问。仅在 SSHConfig.Enable=true 时生效。false 或未传表示使用共享公网入口；true 表示只开启任务 SSH，不申请共享公网入口。</p><p>默认值：false</p>
+ * @method void setDisableSharedPublicAccess(boolean $DisableSharedPublicAccess) 设置<p>是否关闭 SSH 共享公网访问。仅在 SSHConfig.Enable=true 时生效。false 或未传表示使用共享公网入口；true 表示只开启任务 SSH，不申请共享公网入口。</p><p>默认值：false</p>
  */
 class SSHConfig extends AbstractModel
 {
@@ -84,6 +86,11 @@ class SSHConfig extends AbstractModel
     public $PodSSHInfo;
 
     /**
+     * @var boolean <p>是否关闭 SSH 共享公网访问。仅在 SSHConfig.Enable=true 时生效。false 或未传表示使用共享公网入口；true 表示只开启任务 SSH，不申请共享公网入口。</p><p>默认值：false</p>
+     */
+    public $DisableSharedPublicAccess;
+
+    /**
      * @param boolean $Enable <p>是否开启ssh</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $PublicKey <p>公钥信息</p>
@@ -96,6 +103,7 @@ class SSHConfig extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param PodSSHInfo $PodSSHInfo <p>POD访问信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param boolean $DisableSharedPublicAccess <p>是否关闭 SSH 共享公网访问。仅在 SSHConfig.Enable=true 时生效。false 或未传表示使用共享公网入口；true 表示只开启任务 SSH，不申请共享公网入口。</p><p>默认值：false</p>
      */
     function __construct()
     {
@@ -133,6 +141,10 @@ class SSHConfig extends AbstractModel
         if (array_key_exists("PodSSHInfo",$param) and $param["PodSSHInfo"] !== null) {
             $this->PodSSHInfo = new PodSSHInfo();
             $this->PodSSHInfo->deserialize($param["PodSSHInfo"]);
+        }
+
+        if (array_key_exists("DisableSharedPublicAccess",$param) and $param["DisableSharedPublicAccess"] !== null) {
+            $this->DisableSharedPublicAccess = $param["DisableSharedPublicAccess"];
         }
     }
 }

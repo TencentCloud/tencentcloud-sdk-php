@@ -18,28 +18,28 @@ namespace TencentCloud\Tokenhub\V20260322\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 排序条件
+ * <p>排序条件</p>
  *
- * @method string getName() 获取排序字段名称。
- * @method void setName(string $Name) 设置排序字段名称。
- * @method string getOrder() 获取排序方向。取值：ASC（升序）、DESC（降序）。
- * @method void setOrder(string $Order) 设置排序方向。取值：ASC（升序）、DESC（降序）。
+ * @method string getName() 获取<p>排序字段名称。</p>
+ * @method void setName(string $Name) 设置<p>排序字段名称。</p>
+ * @method string getOrder() 获取<p>排序方向。取值：ASC（升序）、DESC（降序）。</p>
+ * @method void setOrder(string $Order) 设置<p>排序方向。取值：ASC（升序）、DESC（降序）。</p>
  */
 class RequestSort extends AbstractModel
 {
     /**
-     * @var string 排序字段名称。
+     * @var string <p>排序字段名称。</p>
      */
     public $Name;
 
     /**
-     * @var string 排序方向。取值：ASC（升序）、DESC（降序）。
+     * @var string <p>排序方向。取值：ASC（升序）、DESC（降序）。</p>
      */
     public $Order;
 
     /**
-     * @param string $Name 排序字段名称。
-     * @param string $Order 排序方向。取值：ASC（升序）、DESC（降序）。
+     * @param string $Name <p>排序字段名称。</p>
+     * @param string $Order <p>排序方向。取值：ASC（升序）、DESC（降序）。</p>
      */
     function __construct()
     {

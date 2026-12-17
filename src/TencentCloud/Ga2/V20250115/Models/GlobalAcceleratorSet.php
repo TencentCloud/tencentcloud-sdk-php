@@ -48,6 +48,8 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method array getTagSet() 获取<p>标签信息。</p>
  * @method void setTagSet(array $TagSet) 设置<p>标签信息。</p>
+ * @method array getWafProtectRegionType() 获取<p>WAF防护地域类型</p><p>枚举值：</p><ul><li>0： 未关联</li><li>1： 中国大陆</li><li>2： 海外</li></ul>
+ * @method void setWafProtectRegionType(array $WafProtectRegionType) 设置<p>WAF防护地域类型</p><p>枚举值：</p><ul><li>0： 未关联</li><li>1： 中国大陆</li><li>2： 海外</li></ul>
  */
 class GlobalAcceleratorSet extends AbstractModel
 {
@@ -118,6 +120,11 @@ class GlobalAcceleratorSet extends AbstractModel
     public $TagSet;
 
     /**
+     * @var array <p>WAF防护地域类型</p><p>枚举值：</p><ul><li>0： 未关联</li><li>1： 中国大陆</li><li>2： 海外</li></ul>
+     */
+    public $WafProtectRegionType;
+
+    /**
      * @param string $GlobalAcceleratorId <p>全球加速实例ID。</p>
      * @param string $Name <p>全球加速实例名称。</p>
      * @param string $Description <p>全球加速实例描述。</p>
@@ -132,6 +139,7 @@ class GlobalAcceleratorSet extends AbstractModel
      * @param string $CrossBorderType <p>跨境类型；HighQuality（精品跨境）、Unicom（联通跨境）、NotAvailable（未开通）。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param array $TagSet <p>标签信息。</p>
+     * @param array $WafProtectRegionType <p>WAF防护地域类型</p><p>枚举值：</p><ul><li>0： 未关联</li><li>1： 中国大陆</li><li>2： 海外</li></ul>
      */
     function __construct()
     {
@@ -201,6 +209,10 @@ class GlobalAcceleratorSet extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->TagSet, $obj);
             }
+        }
+
+        if (array_key_exists("WafProtectRegionType",$param) and $param["WafProtectRegionType"] !== null) {
+            $this->WafProtectRegionType = $param["WafProtectRegionType"];
         }
     }
 }

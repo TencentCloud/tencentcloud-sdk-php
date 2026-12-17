@@ -20,42 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * AddOrganizationMemberEmail请求参数结构体
  *
- * @method integer getMemberUin() 获取成员Uin。
- * @method void setMemberUin(integer $MemberUin) 设置成员Uin。
- * @method string getEmail() 获取邮箱地址。
- * @method void setEmail(string $Email) 设置邮箱地址。
- * @method string getCountryCode() 获取国际区号。
- * @method void setCountryCode(string $CountryCode) 设置国际区号。
- * @method string getPhone() 获取手机号。
- * @method void setPhone(string $Phone) 设置手机号。
+ * @method integer getMemberUin() 获取<p>成员Uin。</p>
+ * @method void setMemberUin(integer $MemberUin) 设置<p>成员Uin。</p>
+ * @method string getEmail() 获取<p>邮箱地址。</p>
+ * @method void setEmail(string $Email) 设置<p>邮箱地址。</p>
+ * @method string getCountryCode() 获取<p>国际区号。</p>
+ * @method void setCountryCode(string $CountryCode) 设置<p>国际区号。</p>
+ * @method string getPhone() 获取<p>手机号。</p>
+ * @method void setPhone(string $Phone) 设置<p>手机号。</p>
+ * @method boolean getIsSyncReceiver() 获取<p>是否同步联系手机</p><p>枚举值：</p><ul><li>true： 同步</li><li>false： 不同步</li></ul>
+ * @method void setIsSyncReceiver(boolean $IsSyncReceiver) 设置<p>是否同步联系手机</p><p>枚举值：</p><ul><li>true： 同步</li><li>false： 不同步</li></ul>
  */
 class AddOrganizationMemberEmailRequest extends AbstractModel
 {
     /**
-     * @var integer 成员Uin。
+     * @var integer <p>成员Uin。</p>
      */
     public $MemberUin;
 
     /**
-     * @var string 邮箱地址。
+     * @var string <p>邮箱地址。</p>
      */
     public $Email;
 
     /**
-     * @var string 国际区号。
+     * @var string <p>国际区号。</p>
      */
     public $CountryCode;
 
     /**
-     * @var string 手机号。
+     * @var string <p>手机号。</p>
      */
     public $Phone;
 
     /**
-     * @param integer $MemberUin 成员Uin。
-     * @param string $Email 邮箱地址。
-     * @param string $CountryCode 国际区号。
-     * @param string $Phone 手机号。
+     * @var boolean <p>是否同步联系手机</p><p>枚举值：</p><ul><li>true： 同步</li><li>false： 不同步</li></ul>
+     */
+    public $IsSyncReceiver;
+
+    /**
+     * @param integer $MemberUin <p>成员Uin。</p>
+     * @param string $Email <p>邮箱地址。</p>
+     * @param string $CountryCode <p>国际区号。</p>
+     * @param string $Phone <p>手机号。</p>
+     * @param boolean $IsSyncReceiver <p>是否同步联系手机</p><p>枚举值：</p><ul><li>true： 同步</li><li>false： 不同步</li></ul>
      */
     function __construct()
     {
@@ -84,6 +92,10 @@ class AddOrganizationMemberEmailRequest extends AbstractModel
 
         if (array_key_exists("Phone",$param) and $param["Phone"] !== null) {
             $this->Phone = $param["Phone"];
+        }
+
+        if (array_key_exists("IsSyncReceiver",$param) and $param["IsSyncReceiver"] !== null) {
+            $this->IsSyncReceiver = $param["IsSyncReceiver"];
         }
     }
 }

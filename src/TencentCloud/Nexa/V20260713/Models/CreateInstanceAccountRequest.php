@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getInstanceId() 获取<p>实例ID</p>
  * @method void setInstanceId(string $InstanceId) 设置<p>实例ID</p>
- * @method string getName() 获取<p>账号名，长度 1-32 个字符</p>
- * @method void setName(string $Name) 设置<p>账号名，长度 1-32 个字符</p>
+ * @method string getName() 获取<p>账号名，长度 1-32 个字符。同一实例下同名同可登录主机的账号不允许重复创建，重复时返回 InvalidParameterValue.AccountExists</p>
+ * @method void setName(string $Name) 设置<p>账号名，长度 1-32 个字符。同一实例下同名同可登录主机的账号不允许重复创建，重复时返回 InvalidParameterValue.AccountExists</p>
  * @method string getPassword() 获取<p>账号密码，长度 8-64 个字符。复杂度不做前置校验，由引擎的密码策略决定，不合规时返回 FailedOperation.DownstreamError</p>
  * @method void setPassword(string $Password) 设置<p>账号密码，长度 8-64 个字符。复杂度不做前置校验，由引擎的密码策略决定，不合规时返回 FailedOperation.DownstreamError</p>
  * @method string getHost() 获取<p>可登录主机，默认 %（不限制来源）。传具体主机时仅该主机可登录</p>
@@ -37,7 +37,7 @@ class CreateInstanceAccountRequest extends AbstractModel
     public $InstanceId;
 
     /**
-     * @var string <p>账号名，长度 1-32 个字符</p>
+     * @var string <p>账号名，长度 1-32 个字符。同一实例下同名同可登录主机的账号不允许重复创建，重复时返回 InvalidParameterValue.AccountExists</p>
      */
     public $Name;
 
@@ -53,7 +53,7 @@ class CreateInstanceAccountRequest extends AbstractModel
 
     /**
      * @param string $InstanceId <p>实例ID</p>
-     * @param string $Name <p>账号名，长度 1-32 个字符</p>
+     * @param string $Name <p>账号名，长度 1-32 个字符。同一实例下同名同可登录主机的账号不允许重复创建，重复时返回 InvalidParameterValue.AccountExists</p>
      * @param string $Password <p>账号密码，长度 8-64 个字符。复杂度不做前置校验，由引擎的密码策略决定，不合规时返回 FailedOperation.DownstreamError</p>
      * @param string $Host <p>可登录主机，默认 %（不限制来源）。传具体主机时仅该主机可登录</p>
      */

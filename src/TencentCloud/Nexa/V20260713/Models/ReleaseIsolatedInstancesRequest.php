@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ReleaseIsolatedInstances请求参数结构体
  *
- * @method array getInstanceIds() 获取<p>待解隔离的实例ID列表，至少 1 个。只有状态为 isolated 的实例会被恢复；实例不存在或状态不是 isolated 时当前实现不会报错</p>
- * @method void setInstanceIds(array $InstanceIds) 设置<p>待解隔离的实例ID列表，至少 1 个。只有状态为 isolated 的实例会被恢复；实例不存在或状态不是 isolated 时当前实现不会报错</p>
+ * @method array getInstanceIds() 获取<p>待解隔离的实例ID列表，至少 1 个。只有状态为 isolated 的实例会被恢复；实例不存在或状态不是 isolated 时计入 FailedInstanceIds</p>
+ * @method void setInstanceIds(array $InstanceIds) 设置<p>待解隔离的实例ID列表，至少 1 个。只有状态为 isolated 的实例会被恢复；实例不存在或状态不是 isolated 时计入 FailedInstanceIds</p>
  */
 class ReleaseIsolatedInstancesRequest extends AbstractModel
 {
     /**
-     * @var array <p>待解隔离的实例ID列表，至少 1 个。只有状态为 isolated 的实例会被恢复；实例不存在或状态不是 isolated 时当前实现不会报错</p>
+     * @var array <p>待解隔离的实例ID列表，至少 1 个。只有状态为 isolated 的实例会被恢复；实例不存在或状态不是 isolated 时计入 FailedInstanceIds</p>
      */
     public $InstanceIds;
 
     /**
-     * @param array $InstanceIds <p>待解隔离的实例ID列表，至少 1 个。只有状态为 isolated 的实例会被恢复；实例不存在或状态不是 isolated 时当前实现不会报错</p>
+     * @param array $InstanceIds <p>待解隔离的实例ID列表，至少 1 个。只有状态为 isolated 的实例会被恢复；实例不存在或状态不是 isolated 时计入 FailedInstanceIds</p>
      */
     function __construct()
     {

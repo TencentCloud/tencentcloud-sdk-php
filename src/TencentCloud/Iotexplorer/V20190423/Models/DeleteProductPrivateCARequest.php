@@ -22,6 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getProductId() 获取<p>产品ID</p>
  * @method void setProductId(string $ProductId) 设置<p>产品ID</p>
+ * @method string getInstanceId() 获取<p>实例 ID，选填。长度不超过 64 个字符。</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>实例 ID，选填。长度不超过 64 个字符。</p>
  */
 class DeleteProductPrivateCARequest extends AbstractModel
 {
@@ -31,7 +33,13 @@ class DeleteProductPrivateCARequest extends AbstractModel
     public $ProductId;
 
     /**
+     * @var string <p>实例 ID，选填。长度不超过 64 个字符。</p>
+     */
+    public $InstanceId;
+
+    /**
      * @param string $ProductId <p>产品ID</p>
+     * @param string $InstanceId <p>实例 ID，选填。长度不超过 64 个字符。</p>
      */
     function __construct()
     {
@@ -48,6 +56,10 @@ class DeleteProductPrivateCARequest extends AbstractModel
         }
         if (array_key_exists("ProductId",$param) and $param["ProductId"] !== null) {
             $this->ProductId = $param["ProductId"];
+        }
+
+        if (array_key_exists("InstanceId",$param) and $param["InstanceId"] !== null) {
+            $this->InstanceId = $param["InstanceId"];
         }
     }
 }

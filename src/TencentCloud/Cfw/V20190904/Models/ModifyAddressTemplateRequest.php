@@ -20,33 +20,23 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyAddressTemplate请求参数结构体
  *
- * @method string getUuid() 获取地址模板唯一Id
- * @method void setUuid(string $Uuid) 设置地址模板唯一Id
- * @method string getName() 获取模板名称
- * @method void setName(string $Name) 设置模板名称
  * @method string getDetail() 获取模板描述
  * @method void setDetail(string $Detail) 设置模板描述
  * @method string getIpString() 获取Type为1，ip模板eg：1.1.1.1,2.2.2.2；
 Type为5，域名模板eg：www.qq.com,www.tencent.com
  * @method void setIpString(string $IpString) 设置Type为1，ip模板eg：1.1.1.1,2.2.2.2；
 Type为5，域名模板eg：www.qq.com,www.tencent.com
+ * @method string getName() 获取模板名称
+ * @method void setName(string $Name) 设置模板名称
  * @method integer getType() 获取1 ip模板  5 域名模板
  * @method void setType(integer $Type) 设置1 ip模板  5 域名模板
+ * @method string getUuid() 获取地址模板唯一Id
+ * @method void setUuid(string $Uuid) 设置地址模板唯一Id
  * @method string getProtocolType() 获取协议端口模板，协议类型，4:4层协议，7:7层协议。Type=6时必填。
  * @method void setProtocolType(string $ProtocolType) 设置协议端口模板，协议类型，4:4层协议，7:7层协议。Type=6时必填。
  */
 class ModifyAddressTemplateRequest extends AbstractModel
 {
-    /**
-     * @var string 地址模板唯一Id
-     */
-    public $Uuid;
-
-    /**
-     * @var string 模板名称
-     */
-    public $Name;
-
     /**
      * @var string 模板描述
      */
@@ -59,9 +49,19 @@ Type为5，域名模板eg：www.qq.com,www.tencent.com
     public $IpString;
 
     /**
+     * @var string 模板名称
+     */
+    public $Name;
+
+    /**
      * @var integer 1 ip模板  5 域名模板
      */
     public $Type;
+
+    /**
+     * @var string 地址模板唯一Id
+     */
+    public $Uuid;
 
     /**
      * @var string 协议端口模板，协议类型，4:4层协议，7:7层协议。Type=6时必填。
@@ -69,12 +69,12 @@ Type为5，域名模板eg：www.qq.com,www.tencent.com
     public $ProtocolType;
 
     /**
-     * @param string $Uuid 地址模板唯一Id
-     * @param string $Name 模板名称
      * @param string $Detail 模板描述
      * @param string $IpString Type为1，ip模板eg：1.1.1.1,2.2.2.2；
 Type为5，域名模板eg：www.qq.com,www.tencent.com
+     * @param string $Name 模板名称
      * @param integer $Type 1 ip模板  5 域名模板
+     * @param string $Uuid 地址模板唯一Id
      * @param string $ProtocolType 协议端口模板，协议类型，4:4层协议，7:7层协议。Type=6时必填。
      */
     function __construct()
@@ -90,14 +90,6 @@ Type为5，域名模板eg：www.qq.com,www.tencent.com
         if ($param === null) {
             return;
         }
-        if (array_key_exists("Uuid",$param) and $param["Uuid"] !== null) {
-            $this->Uuid = $param["Uuid"];
-        }
-
-        if (array_key_exists("Name",$param) and $param["Name"] !== null) {
-            $this->Name = $param["Name"];
-        }
-
         if (array_key_exists("Detail",$param) and $param["Detail"] !== null) {
             $this->Detail = $param["Detail"];
         }
@@ -106,8 +98,16 @@ Type为5，域名模板eg：www.qq.com,www.tencent.com
             $this->IpString = $param["IpString"];
         }
 
+        if (array_key_exists("Name",$param) and $param["Name"] !== null) {
+            $this->Name = $param["Name"];
+        }
+
         if (array_key_exists("Type",$param) and $param["Type"] !== null) {
             $this->Type = $param["Type"];
+        }
+
+        if (array_key_exists("Uuid",$param) and $param["Uuid"] !== null) {
+            $this->Uuid = $param["Uuid"];
         }
 
         if (array_key_exists("ProtocolType",$param) and $param["ProtocolType"] !== null) {

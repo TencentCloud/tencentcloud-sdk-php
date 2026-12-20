@@ -24,14 +24,14 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDeployRegion(string $DeployRegion) 设置防火墙部署地域
  * @method integer getWidth() 获取带宽，单位：Mbps
  * @method void setWidth(integer $Width) 设置带宽，单位：Mbps
+ * @method string getCdcId() 获取若为cdc防火墙时填充该id
+ * @method void setCdcId(string $CdcId) 设置若为cdc防火墙时填充该id
  * @method integer getCrossAZone() 获取异地灾备 1：使用异地灾备；0：不使用异地灾备；为空则默认不使用异地灾备
  * @method void setCrossAZone(integer $CrossAZone) 设置异地灾备 1：使用异地灾备；0：不使用异地灾备；为空则默认不使用异地灾备
  * @method string getZone() 获取主可用区，为空则选择默认可用区
  * @method void setZone(string $Zone) 设置主可用区，为空则选择默认可用区
  * @method string getZoneBak() 获取备可用区，为空则选择默认可用区
  * @method void setZoneBak(string $ZoneBak) 设置备可用区，为空则选择默认可用区
- * @method string getCdcId() 获取若为cdc防火墙时填充该id
- * @method void setCdcId(string $CdcId) 设置若为cdc防火墙时填充该id
  */
 class FwDeploy extends AbstractModel
 {
@@ -44,6 +44,11 @@ class FwDeploy extends AbstractModel
      * @var integer 带宽，单位：Mbps
      */
     public $Width;
+
+    /**
+     * @var string 若为cdc防火墙时填充该id
+     */
+    public $CdcId;
 
     /**
      * @var integer 异地灾备 1：使用异地灾备；0：不使用异地灾备；为空则默认不使用异地灾备
@@ -61,17 +66,12 @@ class FwDeploy extends AbstractModel
     public $ZoneBak;
 
     /**
-     * @var string 若为cdc防火墙时填充该id
-     */
-    public $CdcId;
-
-    /**
      * @param string $DeployRegion 防火墙部署地域
      * @param integer $Width 带宽，单位：Mbps
+     * @param string $CdcId 若为cdc防火墙时填充该id
      * @param integer $CrossAZone 异地灾备 1：使用异地灾备；0：不使用异地灾备；为空则默认不使用异地灾备
      * @param string $Zone 主可用区，为空则选择默认可用区
      * @param string $ZoneBak 备可用区，为空则选择默认可用区
-     * @param string $CdcId 若为cdc防火墙时填充该id
      */
     function __construct()
     {
@@ -94,6 +94,10 @@ class FwDeploy extends AbstractModel
             $this->Width = $param["Width"];
         }
 
+        if (array_key_exists("CdcId",$param) and $param["CdcId"] !== null) {
+            $this->CdcId = $param["CdcId"];
+        }
+
         if (array_key_exists("CrossAZone",$param) and $param["CrossAZone"] !== null) {
             $this->CrossAZone = $param["CrossAZone"];
         }
@@ -104,10 +108,6 @@ class FwDeploy extends AbstractModel
 
         if (array_key_exists("ZoneBak",$param) and $param["ZoneBak"] !== null) {
             $this->ZoneBak = $param["ZoneBak"];
-        }
-
-        if (array_key_exists("CdcId",$param) and $param["CdcId"] !== null) {
-            $this->CdcId = $param["CdcId"];
         }
     }
 }

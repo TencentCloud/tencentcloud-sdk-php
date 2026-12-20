@@ -22,22 +22,22 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getFwInsId() 获取VPC防火墙实例ID
  * @method void setFwInsId(string $FwInsId) 设置VPC防火墙实例ID
+ * @method integer getBandWidth() 获取防火墙CVM带宽值，单位：Mbps
+ * @method void setBandWidth(integer $BandWidth) 设置防火墙CVM带宽值，单位：Mbps
  * @method string getRegion() 获取CVM所在地域
  * @method void setRegion(string $Region) 设置CVM所在地域
- * @method string getRegionZh() 获取CVM所在地域中文
- * @method void setRegionZh(string $RegionZh) 设置CVM所在地域中文
  * @method string getRegionDetail() 获取CVM所在地域详情
  * @method void setRegionDetail(string $RegionDetail) 设置CVM所在地域详情
- * @method string getZoneZh() 获取主机所在可用区
- * @method void setZoneZh(string $ZoneZh) 设置主机所在可用区
- * @method string getZoneZhBack() 获取备机所在可用区
- * @method void setZoneZhBack(string $ZoneZhBack) 设置备机所在可用区
- * @method integer getBandWidth() 获取防火墙CVM带宽值
- * @method void setBandWidth(integer $BandWidth) 设置防火墙CVM带宽值
+ * @method string getRegionZh() 获取CVM所在地域中文
+ * @method void setRegionZh(string $RegionZh) 设置CVM所在地域中文
  * @method string getZone() 获取实例主机所在可用区
  * @method void setZone(string $Zone) 设置实例主机所在可用区
  * @method string getZoneBak() 获取实例备机所在可用区
  * @method void setZoneBak(string $ZoneBak) 设置实例备机所在可用区
+ * @method string getZoneZh() 获取主机所在可用区
+ * @method void setZoneZh(string $ZoneZh) 设置主机所在可用区
+ * @method string getZoneZhBack() 获取备机所在可用区
+ * @method void setZoneZhBack(string $ZoneZhBack) 设置备机所在可用区
  */
 class VpcFwCvmInsInfo extends AbstractModel
 {
@@ -47,14 +47,14 @@ class VpcFwCvmInsInfo extends AbstractModel
     public $FwInsId;
 
     /**
+     * @var integer 防火墙CVM带宽值，单位：Mbps
+     */
+    public $BandWidth;
+
+    /**
      * @var string CVM所在地域
      */
     public $Region;
-
-    /**
-     * @var string CVM所在地域中文
-     */
-    public $RegionZh;
 
     /**
      * @var string CVM所在地域详情
@@ -62,19 +62,9 @@ class VpcFwCvmInsInfo extends AbstractModel
     public $RegionDetail;
 
     /**
-     * @var string 主机所在可用区
+     * @var string CVM所在地域中文
      */
-    public $ZoneZh;
-
-    /**
-     * @var string 备机所在可用区
-     */
-    public $ZoneZhBack;
-
-    /**
-     * @var integer 防火墙CVM带宽值
-     */
-    public $BandWidth;
+    public $RegionZh;
 
     /**
      * @var string 实例主机所在可用区
@@ -87,15 +77,25 @@ class VpcFwCvmInsInfo extends AbstractModel
     public $ZoneBak;
 
     /**
+     * @var string 主机所在可用区
+     */
+    public $ZoneZh;
+
+    /**
+     * @var string 备机所在可用区
+     */
+    public $ZoneZhBack;
+
+    /**
      * @param string $FwInsId VPC防火墙实例ID
+     * @param integer $BandWidth 防火墙CVM带宽值，单位：Mbps
      * @param string $Region CVM所在地域
-     * @param string $RegionZh CVM所在地域中文
      * @param string $RegionDetail CVM所在地域详情
-     * @param string $ZoneZh 主机所在可用区
-     * @param string $ZoneZhBack 备机所在可用区
-     * @param integer $BandWidth 防火墙CVM带宽值
+     * @param string $RegionZh CVM所在地域中文
      * @param string $Zone 实例主机所在可用区
      * @param string $ZoneBak 实例备机所在可用区
+     * @param string $ZoneZh 主机所在可用区
+     * @param string $ZoneZhBack 备机所在可用区
      */
     function __construct()
     {
@@ -114,28 +114,20 @@ class VpcFwCvmInsInfo extends AbstractModel
             $this->FwInsId = $param["FwInsId"];
         }
 
-        if (array_key_exists("Region",$param) and $param["Region"] !== null) {
-            $this->Region = $param["Region"];
+        if (array_key_exists("BandWidth",$param) and $param["BandWidth"] !== null) {
+            $this->BandWidth = $param["BandWidth"];
         }
 
-        if (array_key_exists("RegionZh",$param) and $param["RegionZh"] !== null) {
-            $this->RegionZh = $param["RegionZh"];
+        if (array_key_exists("Region",$param) and $param["Region"] !== null) {
+            $this->Region = $param["Region"];
         }
 
         if (array_key_exists("RegionDetail",$param) and $param["RegionDetail"] !== null) {
             $this->RegionDetail = $param["RegionDetail"];
         }
 
-        if (array_key_exists("ZoneZh",$param) and $param["ZoneZh"] !== null) {
-            $this->ZoneZh = $param["ZoneZh"];
-        }
-
-        if (array_key_exists("ZoneZhBack",$param) and $param["ZoneZhBack"] !== null) {
-            $this->ZoneZhBack = $param["ZoneZhBack"];
-        }
-
-        if (array_key_exists("BandWidth",$param) and $param["BandWidth"] !== null) {
-            $this->BandWidth = $param["BandWidth"];
+        if (array_key_exists("RegionZh",$param) and $param["RegionZh"] !== null) {
+            $this->RegionZh = $param["RegionZh"];
         }
 
         if (array_key_exists("Zone",$param) and $param["Zone"] !== null) {
@@ -144,6 +136,14 @@ class VpcFwCvmInsInfo extends AbstractModel
 
         if (array_key_exists("ZoneBak",$param) and $param["ZoneBak"] !== null) {
             $this->ZoneBak = $param["ZoneBak"];
+        }
+
+        if (array_key_exists("ZoneZh",$param) and $param["ZoneZh"] !== null) {
+            $this->ZoneZh = $param["ZoneZh"];
+        }
+
+        if (array_key_exists("ZoneZhBack",$param) and $param["ZoneZhBack"] !== null) {
+            $this->ZoneZhBack = $param["ZoneZhBack"];
         }
     }
 }

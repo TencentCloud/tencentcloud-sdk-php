@@ -20,30 +20,30 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeLogs返回参数结构体
  *
+ * @method array getAppProtocolList() 获取七层协议，NTA日志有效
+ * @method void setAppProtocolList(array $AppProtocolList) 设置七层协议，NTA日志有效
  * @method string getData() 获取日志列表
  * @method void setData(string $Data) 设置日志列表
- * @method integer getTotal() 获取总条数
- * @method void setTotal(integer $Total) 设置总条数
  * @method integer getReturnCode() 获取返回状态码 0 成功 非0不成功
  * @method void setReturnCode(integer $ReturnCode) 设置返回状态码 0 成功 非0不成功
  * @method string getReturnMsg() 获取返回信息  success 成功 其他 不成功
  * @method void setReturnMsg(string $ReturnMsg) 设置返回信息  success 成功 其他 不成功
- * @method array getAppProtocolList() 获取七层协议，NTA日志有效
- * @method void setAppProtocolList(array $AppProtocolList) 设置七层协议，NTA日志有效
+ * @method integer getTotal() 获取总条数
+ * @method void setTotal(integer $Total) 设置总条数
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeLogsResponse extends AbstractModel
 {
     /**
+     * @var array 七层协议，NTA日志有效
+     */
+    public $AppProtocolList;
+
+    /**
      * @var string 日志列表
      */
     public $Data;
-
-    /**
-     * @var integer 总条数
-     */
-    public $Total;
 
     /**
      * @var integer 返回状态码 0 成功 非0不成功
@@ -56,9 +56,9 @@ class DescribeLogsResponse extends AbstractModel
     public $ReturnMsg;
 
     /**
-     * @var array 七层协议，NTA日志有效
+     * @var integer 总条数
      */
-    public $AppProtocolList;
+    public $Total;
 
     /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -66,11 +66,11 @@ class DescribeLogsResponse extends AbstractModel
     public $RequestId;
 
     /**
+     * @param array $AppProtocolList 七层协议，NTA日志有效
      * @param string $Data 日志列表
-     * @param integer $Total 总条数
      * @param integer $ReturnCode 返回状态码 0 成功 非0不成功
      * @param string $ReturnMsg 返回信息  success 成功 其他 不成功
-     * @param array $AppProtocolList 七层协议，NTA日志有效
+     * @param integer $Total 总条数
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -86,12 +86,12 @@ class DescribeLogsResponse extends AbstractModel
         if ($param === null) {
             return;
         }
-        if (array_key_exists("Data",$param) and $param["Data"] !== null) {
-            $this->Data = $param["Data"];
+        if (array_key_exists("AppProtocolList",$param) and $param["AppProtocolList"] !== null) {
+            $this->AppProtocolList = $param["AppProtocolList"];
         }
 
-        if (array_key_exists("Total",$param) and $param["Total"] !== null) {
-            $this->Total = $param["Total"];
+        if (array_key_exists("Data",$param) and $param["Data"] !== null) {
+            $this->Data = $param["Data"];
         }
 
         if (array_key_exists("ReturnCode",$param) and $param["ReturnCode"] !== null) {
@@ -102,8 +102,8 @@ class DescribeLogsResponse extends AbstractModel
             $this->ReturnMsg = $param["ReturnMsg"];
         }
 
-        if (array_key_exists("AppProtocolList",$param) and $param["AppProtocolList"] !== null) {
-            $this->AppProtocolList = $param["AppProtocolList"];
+        if (array_key_exists("Total",$param) and $param["Total"] !== null) {
+            $this->Total = $param["Total"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

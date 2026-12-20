@@ -20,30 +20,25 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeNatCcnFwSwitch返回参数结构体
  *
- * @method integer getSwitchMode() 获取<p>开关接入模式，1-自动接入，2-手动接入</p><p>枚举值：</p><ul><li>1： 自动接入</li><li>2： 手动接入</li></ul>
- * @method void setSwitchMode(integer $SwitchMode) 设置<p>开关接入模式，1-自动接入，2-手动接入</p><p>枚举值：</p><ul><li>1： 自动接入</li><li>2： 手动接入</li></ul>
- * @method integer getRoutingMode() 获取<p>引流路由方法，0-多路由表，1-策略路由</p><p>枚举值：</p><ul><li>0： 多路由表</li><li>1： 策略路由</li></ul>
- * @method void setRoutingMode(integer $RoutingMode) 设置<p>引流路由方法，0-多路由表，1-策略路由</p><p>枚举值：</p><ul><li>0： 多路由表</li><li>1： 策略路由</li></ul>
+ * @method array getAccessInstanceList() 获取<p>接入的实例列表</p>
+ * @method void setAccessInstanceList(array $AccessInstanceList) 设置<p>接入的实例列表</p>
  * @method integer getBypass() 获取<p>Bypass状态，0-关闭，1-开启</p><p>枚举值：</p><ul><li>0： 关闭</li><li>1： 开启</li></ul>
  * @method void setBypass(integer $Bypass) 设置<p>Bypass状态，0-关闭，1-开启</p><p>枚举值：</p><ul><li>0： 关闭</li><li>1： 开启</li></ul>
  * @method string getCcnId() 获取<p>云联网实例ID</p>
  * @method void setCcnId(string $CcnId) 设置<p>云联网实例ID</p>
- * @method array getAccessInstanceList() 获取<p>接入的实例列表</p>
- * @method void setAccessInstanceList(array $AccessInstanceList) 设置<p>接入的实例列表</p>
+ * @method integer getRoutingMode() 获取<p>引流路由方法，0-多路由表，1-策略路由</p><p>枚举值：</p><ul><li>0： 多路由表</li><li>1： 策略路由</li></ul>
+ * @method void setRoutingMode(integer $RoutingMode) 设置<p>引流路由方法，0-多路由表，1-策略路由</p><p>枚举值：</p><ul><li>0： 多路由表</li><li>1： 策略路由</li></ul>
+ * @method integer getSwitchMode() 获取<p>开关接入模式，1-自动接入，2-手动接入</p><p>枚举值：</p><ul><li>1： 自动接入</li><li>2： 手动接入</li></ul>
+ * @method void setSwitchMode(integer $SwitchMode) 设置<p>开关接入模式，1-自动接入，2-手动接入</p><p>枚举值：</p><ul><li>1： 自动接入</li><li>2： 手动接入</li></ul>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeNatCcnFwSwitchResponse extends AbstractModel
 {
     /**
-     * @var integer <p>开关接入模式，1-自动接入，2-手动接入</p><p>枚举值：</p><ul><li>1： 自动接入</li><li>2： 手动接入</li></ul>
+     * @var array <p>接入的实例列表</p>
      */
-    public $SwitchMode;
-
-    /**
-     * @var integer <p>引流路由方法，0-多路由表，1-策略路由</p><p>枚举值：</p><ul><li>0： 多路由表</li><li>1： 策略路由</li></ul>
-     */
-    public $RoutingMode;
+    public $AccessInstanceList;
 
     /**
      * @var integer <p>Bypass状态，0-关闭，1-开启</p><p>枚举值：</p><ul><li>0： 关闭</li><li>1： 开启</li></ul>
@@ -56,9 +51,14 @@ class DescribeNatCcnFwSwitchResponse extends AbstractModel
     public $CcnId;
 
     /**
-     * @var array <p>接入的实例列表</p>
+     * @var integer <p>引流路由方法，0-多路由表，1-策略路由</p><p>枚举值：</p><ul><li>0： 多路由表</li><li>1： 策略路由</li></ul>
      */
-    public $AccessInstanceList;
+    public $RoutingMode;
+
+    /**
+     * @var integer <p>开关接入模式，1-自动接入，2-手动接入</p><p>枚举值：</p><ul><li>1： 自动接入</li><li>2： 手动接入</li></ul>
+     */
+    public $SwitchMode;
 
     /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -66,11 +66,11 @@ class DescribeNatCcnFwSwitchResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $SwitchMode <p>开关接入模式，1-自动接入，2-手动接入</p><p>枚举值：</p><ul><li>1： 自动接入</li><li>2： 手动接入</li></ul>
-     * @param integer $RoutingMode <p>引流路由方法，0-多路由表，1-策略路由</p><p>枚举值：</p><ul><li>0： 多路由表</li><li>1： 策略路由</li></ul>
+     * @param array $AccessInstanceList <p>接入的实例列表</p>
      * @param integer $Bypass <p>Bypass状态，0-关闭，1-开启</p><p>枚举值：</p><ul><li>0： 关闭</li><li>1： 开启</li></ul>
      * @param string $CcnId <p>云联网实例ID</p>
-     * @param array $AccessInstanceList <p>接入的实例列表</p>
+     * @param integer $RoutingMode <p>引流路由方法，0-多路由表，1-策略路由</p><p>枚举值：</p><ul><li>0： 多路由表</li><li>1： 策略路由</li></ul>
+     * @param integer $SwitchMode <p>开关接入模式，1-自动接入，2-手动接入</p><p>枚举值：</p><ul><li>1： 自动接入</li><li>2： 手动接入</li></ul>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -86,12 +86,13 @@ class DescribeNatCcnFwSwitchResponse extends AbstractModel
         if ($param === null) {
             return;
         }
-        if (array_key_exists("SwitchMode",$param) and $param["SwitchMode"] !== null) {
-            $this->SwitchMode = $param["SwitchMode"];
-        }
-
-        if (array_key_exists("RoutingMode",$param) and $param["RoutingMode"] !== null) {
-            $this->RoutingMode = $param["RoutingMode"];
+        if (array_key_exists("AccessInstanceList",$param) and $param["AccessInstanceList"] !== null) {
+            $this->AccessInstanceList = [];
+            foreach ($param["AccessInstanceList"] as $key => $value){
+                $obj = new AccessInstanceInfo();
+                $obj->deserialize($value);
+                array_push($this->AccessInstanceList, $obj);
+            }
         }
 
         if (array_key_exists("Bypass",$param) and $param["Bypass"] !== null) {
@@ -102,13 +103,12 @@ class DescribeNatCcnFwSwitchResponse extends AbstractModel
             $this->CcnId = $param["CcnId"];
         }
 
-        if (array_key_exists("AccessInstanceList",$param) and $param["AccessInstanceList"] !== null) {
-            $this->AccessInstanceList = [];
-            foreach ($param["AccessInstanceList"] as $key => $value){
-                $obj = new AccessInstanceInfo();
-                $obj->deserialize($value);
-                array_push($this->AccessInstanceList, $obj);
-            }
+        if (array_key_exists("RoutingMode",$param) and $param["RoutingMode"] !== null) {
+            $this->RoutingMode = $param["RoutingMode"];
+        }
+
+        if (array_key_exists("SwitchMode",$param) and $param["SwitchMode"] !== null) {
+            $this->SwitchMode = $param["SwitchMode"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

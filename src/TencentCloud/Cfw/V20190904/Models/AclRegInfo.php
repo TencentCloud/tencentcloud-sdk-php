@@ -20,50 +20,35 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ACL 地理位置支持地域数据
  *
- * @method string getRegionCode() 获取地域KEY
- * @method void setRegionCode(string $RegionCode) 设置地域KEY
- * @method string getRegionName() 获取地域名称
- * @method void setRegionName(string $RegionName) 设置地域名称
- * @method string getParent() 获取上级地域信息
- * @method void setParent(string $Parent) 设置上级地域信息
- * @method string getZhKey() 获取中文拼音首字母
- * @method void setZhKey(string $ZhKey) 设置中文拼音首字母
- * @method string getEnKey() 获取英文首字母
- * @method void setEnKey(string $EnKey) 设置英文首字母
  * @method integer getArea() 获取是否为地区
  * @method void setArea(integer $Area) 设置是否为地区
+ * @method string getEnKey() 获取英文首字母
+ * @method void setEnKey(string $EnKey) 设置英文首字母
+ * @method integer getForBypass() 获取是否支持旁路
+ * @method void setForBypass(integer $ForBypass) 设置是否支持旁路
+ * @method integer getForNat() 获取是否支持NAT
+ * @method void setForNat(integer $ForNat) 设置是否支持NAT
+ * @method integer getForSerial() 获取是否支持串行
+ * @method void setForSerial(integer $ForSerial) 设置是否支持串行
  * @method integer getIsCity() 获取是否为省份、城市
  * @method void setIsCity(integer $IsCity) 设置是否为省份、城市
  * @method integer getNum() 获取序号
  * @method void setNum(integer $Num) 设置序号
- * @method integer getForBypass() 获取是否支持旁路
- * @method void setForBypass(integer $ForBypass) 设置是否支持旁路
- * @method integer getForSerial() 获取是否支持串行
- * @method void setForSerial(integer $ForSerial) 设置是否支持串行
- * @method integer getForNat() 获取是否支持NAT
- * @method void setForNat(integer $ForNat) 设置是否支持NAT
+ * @method string getParent() 获取上级地域信息
+ * @method void setParent(string $Parent) 设置上级地域信息
+ * @method string getRegionCode() 获取地域KEY
+ * @method void setRegionCode(string $RegionCode) 设置地域KEY
+ * @method string getRegionName() 获取地域名称
+ * @method void setRegionName(string $RegionName) 设置地域名称
+ * @method string getZhKey() 获取中文拼音首字母
+ * @method void setZhKey(string $ZhKey) 设置中文拼音首字母
  */
 class AclRegInfo extends AbstractModel
 {
     /**
-     * @var string 地域KEY
+     * @var integer 是否为地区
      */
-    public $RegionCode;
-
-    /**
-     * @var string 地域名称
-     */
-    public $RegionName;
-
-    /**
-     * @var string 上级地域信息
-     */
-    public $Parent;
-
-    /**
-     * @var string 中文拼音首字母
-     */
-    public $ZhKey;
+    public $Area;
 
     /**
      * @var string 英文首字母
@@ -71,9 +56,19 @@ class AclRegInfo extends AbstractModel
     public $EnKey;
 
     /**
-     * @var integer 是否为地区
+     * @var integer 是否支持旁路
      */
-    public $Area;
+    public $ForBypass;
+
+    /**
+     * @var integer 是否支持NAT
+     */
+    public $ForNat;
+
+    /**
+     * @var integer 是否支持串行
+     */
+    public $ForSerial;
 
     /**
      * @var integer 是否为省份、城市
@@ -86,32 +81,37 @@ class AclRegInfo extends AbstractModel
     public $Num;
 
     /**
-     * @var integer 是否支持旁路
+     * @var string 上级地域信息
      */
-    public $ForBypass;
+    public $Parent;
 
     /**
-     * @var integer 是否支持串行
+     * @var string 地域KEY
      */
-    public $ForSerial;
+    public $RegionCode;
 
     /**
-     * @var integer 是否支持NAT
+     * @var string 地域名称
      */
-    public $ForNat;
+    public $RegionName;
 
     /**
-     * @param string $RegionCode 地域KEY
-     * @param string $RegionName 地域名称
-     * @param string $Parent 上级地域信息
-     * @param string $ZhKey 中文拼音首字母
-     * @param string $EnKey 英文首字母
+     * @var string 中文拼音首字母
+     */
+    public $ZhKey;
+
+    /**
      * @param integer $Area 是否为地区
+     * @param string $EnKey 英文首字母
+     * @param integer $ForBypass 是否支持旁路
+     * @param integer $ForNat 是否支持NAT
+     * @param integer $ForSerial 是否支持串行
      * @param integer $IsCity 是否为省份、城市
      * @param integer $Num 序号
-     * @param integer $ForBypass 是否支持旁路
-     * @param integer $ForSerial 是否支持串行
-     * @param integer $ForNat 是否支持NAT
+     * @param string $Parent 上级地域信息
+     * @param string $RegionCode 地域KEY
+     * @param string $RegionName 地域名称
+     * @param string $ZhKey 中文拼音首字母
      */
     function __construct()
     {
@@ -126,28 +126,24 @@ class AclRegInfo extends AbstractModel
         if ($param === null) {
             return;
         }
-        if (array_key_exists("RegionCode",$param) and $param["RegionCode"] !== null) {
-            $this->RegionCode = $param["RegionCode"];
-        }
-
-        if (array_key_exists("RegionName",$param) and $param["RegionName"] !== null) {
-            $this->RegionName = $param["RegionName"];
-        }
-
-        if (array_key_exists("Parent",$param) and $param["Parent"] !== null) {
-            $this->Parent = $param["Parent"];
-        }
-
-        if (array_key_exists("ZhKey",$param) and $param["ZhKey"] !== null) {
-            $this->ZhKey = $param["ZhKey"];
+        if (array_key_exists("Area",$param) and $param["Area"] !== null) {
+            $this->Area = $param["Area"];
         }
 
         if (array_key_exists("EnKey",$param) and $param["EnKey"] !== null) {
             $this->EnKey = $param["EnKey"];
         }
 
-        if (array_key_exists("Area",$param) and $param["Area"] !== null) {
-            $this->Area = $param["Area"];
+        if (array_key_exists("ForBypass",$param) and $param["ForBypass"] !== null) {
+            $this->ForBypass = $param["ForBypass"];
+        }
+
+        if (array_key_exists("ForNat",$param) and $param["ForNat"] !== null) {
+            $this->ForNat = $param["ForNat"];
+        }
+
+        if (array_key_exists("ForSerial",$param) and $param["ForSerial"] !== null) {
+            $this->ForSerial = $param["ForSerial"];
         }
 
         if (array_key_exists("IsCity",$param) and $param["IsCity"] !== null) {
@@ -158,16 +154,20 @@ class AclRegInfo extends AbstractModel
             $this->Num = $param["Num"];
         }
 
-        if (array_key_exists("ForBypass",$param) and $param["ForBypass"] !== null) {
-            $this->ForBypass = $param["ForBypass"];
+        if (array_key_exists("Parent",$param) and $param["Parent"] !== null) {
+            $this->Parent = $param["Parent"];
         }
 
-        if (array_key_exists("ForSerial",$param) and $param["ForSerial"] !== null) {
-            $this->ForSerial = $param["ForSerial"];
+        if (array_key_exists("RegionCode",$param) and $param["RegionCode"] !== null) {
+            $this->RegionCode = $param["RegionCode"];
         }
 
-        if (array_key_exists("ForNat",$param) and $param["ForNat"] !== null) {
-            $this->ForNat = $param["ForNat"];
+        if (array_key_exists("RegionName",$param) and $param["RegionName"] !== null) {
+            $this->RegionName = $param["RegionName"];
+        }
+
+        if (array_key_exists("ZhKey",$param) and $param["ZhKey"] !== null) {
+            $this->ZhKey = $param["ZhKey"];
         }
     }
 }

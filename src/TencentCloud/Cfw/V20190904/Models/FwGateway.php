@@ -22,10 +22,10 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getGatewayId() 获取防火墙网关id
  * @method void setGatewayId(string $GatewayId) 设置防火墙网关id
- * @method string getVpcId() 获取网关所属vpc id
- * @method void setVpcId(string $VpcId) 设置网关所属vpc id
  * @method string getIpAddress() 获取网关ip地址
  * @method void setIpAddress(string $IpAddress) 设置网关ip地址
+ * @method string getVpcId() 获取网关所属vpc id
+ * @method void setVpcId(string $VpcId) 设置网关所属vpc id
  */
 class FwGateway extends AbstractModel
 {
@@ -35,19 +35,19 @@ class FwGateway extends AbstractModel
     public $GatewayId;
 
     /**
-     * @var string 网关所属vpc id
-     */
-    public $VpcId;
-
-    /**
      * @var string 网关ip地址
      */
     public $IpAddress;
 
     /**
+     * @var string 网关所属vpc id
+     */
+    public $VpcId;
+
+    /**
      * @param string $GatewayId 防火墙网关id
-     * @param string $VpcId 网关所属vpc id
      * @param string $IpAddress 网关ip地址
+     * @param string $VpcId 网关所属vpc id
      */
     function __construct()
     {
@@ -66,12 +66,12 @@ class FwGateway extends AbstractModel
             $this->GatewayId = $param["GatewayId"];
         }
 
-        if (array_key_exists("VpcId",$param) and $param["VpcId"] !== null) {
-            $this->VpcId = $param["VpcId"];
-        }
-
         if (array_key_exists("IpAddress",$param) and $param["IpAddress"] !== null) {
             $this->IpAddress = $param["IpAddress"];
+        }
+
+        if (array_key_exists("VpcId",$param) and $param["VpcId"] !== null) {
+            $this->VpcId = $param["VpcId"];
         }
     }
 }

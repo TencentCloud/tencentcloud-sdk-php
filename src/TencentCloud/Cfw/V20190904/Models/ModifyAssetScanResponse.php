@@ -20,10 +20,10 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyAssetScan返回参数结构体
  *
- * @method string getReturnMsg() 获取接口返回信息
- * @method void setReturnMsg(string $ReturnMsg) 设置接口返回信息
  * @method integer getReturnCode() 获取接口返回错误码，0请求成功  非0失败
  * @method void setReturnCode(integer $ReturnCode) 设置接口返回错误码，0请求成功  非0失败
+ * @method string getReturnMsg() 获取接口返回信息
+ * @method void setReturnMsg(string $ReturnMsg) 设置接口返回信息
  * @method integer getStatus() 获取状态值 0：成功，1 执行扫描中,其他：失败
  * @method void setStatus(integer $Status) 设置状态值 0：成功，1 执行扫描中,其他：失败
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -32,14 +32,14 @@ use TencentCloud\Common\AbstractModel;
 class ModifyAssetScanResponse extends AbstractModel
 {
     /**
-     * @var string 接口返回信息
-     */
-    public $ReturnMsg;
-
-    /**
      * @var integer 接口返回错误码，0请求成功  非0失败
      */
     public $ReturnCode;
+
+    /**
+     * @var string 接口返回信息
+     */
+    public $ReturnMsg;
 
     /**
      * @var integer 状态值 0：成功，1 执行扫描中,其他：失败
@@ -52,8 +52,8 @@ class ModifyAssetScanResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $ReturnMsg 接口返回信息
      * @param integer $ReturnCode 接口返回错误码，0请求成功  非0失败
+     * @param string $ReturnMsg 接口返回信息
      * @param integer $Status 状态值 0：成功，1 执行扫描中,其他：失败
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
@@ -70,12 +70,12 @@ class ModifyAssetScanResponse extends AbstractModel
         if ($param === null) {
             return;
         }
-        if (array_key_exists("ReturnMsg",$param) and $param["ReturnMsg"] !== null) {
-            $this->ReturnMsg = $param["ReturnMsg"];
-        }
-
         if (array_key_exists("ReturnCode",$param) and $param["ReturnCode"] !== null) {
             $this->ReturnCode = $param["ReturnCode"];
+        }
+
+        if (array_key_exists("ReturnMsg",$param) and $param["ReturnMsg"] !== null) {
+            $this->ReturnMsg = $param["ReturnMsg"];
         }
 
         if (array_key_exists("Status",$param) and $param["Status"] !== null) {

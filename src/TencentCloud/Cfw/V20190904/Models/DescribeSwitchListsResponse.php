@@ -20,25 +20,25 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeSwitchLists返回参数结构体
  *
- * @method integer getTotal() 获取总条数
- * @method void setTotal(integer $Total) 设置总条数
- * @method array getData() 获取列表数据
- * @method void setData(array $Data) 设置列表数据
  * @method array getAreaLists() 获取区域列表
  * @method void setAreaLists(array $AreaLists) 设置区域列表
- * @method integer getOnNum() 获取打开个数
- * @method void setOnNum(integer $OnNum) 设置打开个数
+ * @method array getData() 获取列表数据
+ * @method void setData(array $Data) 设置列表数据
  * @method integer getOffNum() 获取关闭个数
  * @method void setOffNum(integer $OffNum) 设置关闭个数
+ * @method integer getOnNum() 获取打开个数
+ * @method void setOnNum(integer $OnNum) 设置打开个数
+ * @method integer getTotal() 获取总条数
+ * @method void setTotal(integer $Total) 设置总条数
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeSwitchListsResponse extends AbstractModel
 {
     /**
-     * @var integer 总条数
+     * @var array 区域列表
      */
-    public $Total;
+    public $AreaLists;
 
     /**
      * @var array 列表数据
@@ -46,9 +46,9 @@ class DescribeSwitchListsResponse extends AbstractModel
     public $Data;
 
     /**
-     * @var array 区域列表
+     * @var integer 关闭个数
      */
-    public $AreaLists;
+    public $OffNum;
 
     /**
      * @var integer 打开个数
@@ -56,9 +56,9 @@ class DescribeSwitchListsResponse extends AbstractModel
     public $OnNum;
 
     /**
-     * @var integer 关闭个数
+     * @var integer 总条数
      */
-    public $OffNum;
+    public $Total;
 
     /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -66,11 +66,11 @@ class DescribeSwitchListsResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param integer $Total 总条数
-     * @param array $Data 列表数据
      * @param array $AreaLists 区域列表
-     * @param integer $OnNum 打开个数
+     * @param array $Data 列表数据
      * @param integer $OffNum 关闭个数
+     * @param integer $OnNum 打开个数
+     * @param integer $Total 总条数
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -86,8 +86,8 @@ class DescribeSwitchListsResponse extends AbstractModel
         if ($param === null) {
             return;
         }
-        if (array_key_exists("Total",$param) and $param["Total"] !== null) {
-            $this->Total = $param["Total"];
+        if (array_key_exists("AreaLists",$param) and $param["AreaLists"] !== null) {
+            $this->AreaLists = $param["AreaLists"];
         }
 
         if (array_key_exists("Data",$param) and $param["Data"] !== null) {
@@ -99,16 +99,16 @@ class DescribeSwitchListsResponse extends AbstractModel
             }
         }
 
-        if (array_key_exists("AreaLists",$param) and $param["AreaLists"] !== null) {
-            $this->AreaLists = $param["AreaLists"];
+        if (array_key_exists("OffNum",$param) and $param["OffNum"] !== null) {
+            $this->OffNum = $param["OffNum"];
         }
 
         if (array_key_exists("OnNum",$param) and $param["OnNum"] !== null) {
             $this->OnNum = $param["OnNum"];
         }
 
-        if (array_key_exists("OffNum",$param) and $param["OffNum"] !== null) {
-            $this->OffNum = $param["OffNum"];
+        if (array_key_exists("Total",$param) and $param["Total"] !== null) {
+            $this->Total = $param["Total"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

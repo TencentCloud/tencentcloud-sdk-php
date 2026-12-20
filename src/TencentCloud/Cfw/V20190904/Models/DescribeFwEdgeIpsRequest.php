@@ -20,23 +20,33 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeFwEdgeIps请求参数结构体
  *
+ * @method string getBy() 获取<p>排序所用到的字段</p>
+ * @method void setBy(string $By) 设置<p>排序所用到的字段</p>
+ * @method string getEndTime() 获取<p>检索的截止时间，可不传</p>
+ * @method void setEndTime(string $EndTime) 设置<p>检索的截止时间，可不传</p>
  * @method array getFilters() 获取<p>过滤条件组合</p>
  * @method void setFilters(array $Filters) 设置<p>过滤条件组合</p>
  * @method integer getLimit() 获取<p>每页条数</p>
  * @method void setLimit(integer $Limit) 设置<p>每页条数</p>
  * @method integer getOffset() 获取<p>偏移值</p>
  * @method void setOffset(integer $Offset) 设置<p>偏移值</p>
- * @method string getStartTime() 获取<p>检索的起始时间，可不传</p>
- * @method void setStartTime(string $StartTime) 设置<p>检索的起始时间，可不传</p>
- * @method string getEndTime() 获取<p>检索的截止时间，可不传</p>
- * @method void setEndTime(string $EndTime) 设置<p>检索的截止时间，可不传</p>
  * @method string getOrder() 获取<p>desc：降序；asc：升序。根据By字段的值进行排序，这里传参的话则By也必须有值</p>
  * @method void setOrder(string $Order) 设置<p>desc：降序；asc：升序。根据By字段的值进行排序，这里传参的话则By也必须有值</p>
- * @method string getBy() 获取<p>排序所用到的字段</p>
- * @method void setBy(string $By) 设置<p>排序所用到的字段</p>
+ * @method string getStartTime() 获取<p>检索的起始时间，可不传</p>
+ * @method void setStartTime(string $StartTime) 设置<p>检索的起始时间，可不传</p>
  */
 class DescribeFwEdgeIpsRequest extends AbstractModel
 {
+    /**
+     * @var string <p>排序所用到的字段</p>
+     */
+    public $By;
+
+    /**
+     * @var string <p>检索的截止时间，可不传</p>
+     */
+    public $EndTime;
+
     /**
      * @var array <p>过滤条件组合</p>
      */
@@ -53,33 +63,23 @@ class DescribeFwEdgeIpsRequest extends AbstractModel
     public $Offset;
 
     /**
-     * @var string <p>检索的起始时间，可不传</p>
-     */
-    public $StartTime;
-
-    /**
-     * @var string <p>检索的截止时间，可不传</p>
-     */
-    public $EndTime;
-
-    /**
      * @var string <p>desc：降序；asc：升序。根据By字段的值进行排序，这里传参的话则By也必须有值</p>
      */
     public $Order;
 
     /**
-     * @var string <p>排序所用到的字段</p>
+     * @var string <p>检索的起始时间，可不传</p>
      */
-    public $By;
+    public $StartTime;
 
     /**
+     * @param string $By <p>排序所用到的字段</p>
+     * @param string $EndTime <p>检索的截止时间，可不传</p>
      * @param array $Filters <p>过滤条件组合</p>
      * @param integer $Limit <p>每页条数</p>
      * @param integer $Offset <p>偏移值</p>
-     * @param string $StartTime <p>检索的起始时间，可不传</p>
-     * @param string $EndTime <p>检索的截止时间，可不传</p>
      * @param string $Order <p>desc：降序；asc：升序。根据By字段的值进行排序，这里传参的话则By也必须有值</p>
-     * @param string $By <p>排序所用到的字段</p>
+     * @param string $StartTime <p>检索的起始时间，可不传</p>
      */
     function __construct()
     {
@@ -94,6 +94,14 @@ class DescribeFwEdgeIpsRequest extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("By",$param) and $param["By"] !== null) {
+            $this->By = $param["By"];
+        }
+
+        if (array_key_exists("EndTime",$param) and $param["EndTime"] !== null) {
+            $this->EndTime = $param["EndTime"];
+        }
+
         if (array_key_exists("Filters",$param) and $param["Filters"] !== null) {
             $this->Filters = [];
             foreach ($param["Filters"] as $key => $value){
@@ -111,20 +119,12 @@ class DescribeFwEdgeIpsRequest extends AbstractModel
             $this->Offset = $param["Offset"];
         }
 
-        if (array_key_exists("StartTime",$param) and $param["StartTime"] !== null) {
-            $this->StartTime = $param["StartTime"];
-        }
-
-        if (array_key_exists("EndTime",$param) and $param["EndTime"] !== null) {
-            $this->EndTime = $param["EndTime"];
-        }
-
         if (array_key_exists("Order",$param) and $param["Order"] !== null) {
             $this->Order = $param["Order"];
         }
 
-        if (array_key_exists("By",$param) and $param["By"] !== null) {
-            $this->By = $param["By"];
+        if (array_key_exists("StartTime",$param) and $param["StartTime"] !== null) {
+            $this->StartTime = $param["StartTime"];
         }
     }
 }

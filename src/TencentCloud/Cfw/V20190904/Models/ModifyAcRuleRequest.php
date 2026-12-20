@@ -22,12 +22,12 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method array getData() 获取规则数组
  * @method void setData(array $Data) 设置规则数组
- * @method string getEdgeId() 获取EdgeId值
- * @method void setEdgeId(string $EdgeId) 设置EdgeId值
- * @method integer getEnable() 获取访问规则状态
- * @method void setEnable(integer $Enable) 设置访问规则状态
  * @method string getArea() 获取NAT地域
  * @method void setArea(string $Area) 设置NAT地域
+ * @method string getEdgeId() 获取VPC 间防火墙两个 VPC 之间的边 ID，可通过 DescribeVpcFwGroupSwitch 或 DescribeVpcAclEdgeRange 接口获取
+ * @method void setEdgeId(string $EdgeId) 设置VPC 间防火墙两个 VPC 之间的边 ID，可通过 DescribeVpcFwGroupSwitch 或 DescribeVpcAclEdgeRange 接口获取
+ * @method integer getEnable() 获取访问规则状态
+ * @method void setEnable(integer $Enable) 设置访问规则状态
  */
 class ModifyAcRuleRequest extends AbstractModel
 {
@@ -37,7 +37,12 @@ class ModifyAcRuleRequest extends AbstractModel
     public $Data;
 
     /**
-     * @var string EdgeId值
+     * @var string NAT地域
+     */
+    public $Area;
+
+    /**
+     * @var string VPC 间防火墙两个 VPC 之间的边 ID，可通过 DescribeVpcFwGroupSwitch 或 DescribeVpcAclEdgeRange 接口获取
      */
     public $EdgeId;
 
@@ -47,15 +52,10 @@ class ModifyAcRuleRequest extends AbstractModel
     public $Enable;
 
     /**
-     * @var string NAT地域
-     */
-    public $Area;
-
-    /**
      * @param array $Data 规则数组
-     * @param string $EdgeId EdgeId值
-     * @param integer $Enable 访问规则状态
      * @param string $Area NAT地域
+     * @param string $EdgeId VPC 间防火墙两个 VPC 之间的边 ID，可通过 DescribeVpcFwGroupSwitch 或 DescribeVpcAclEdgeRange 接口获取
+     * @param integer $Enable 访问规则状态
      */
     function __construct()
     {
@@ -79,16 +79,16 @@ class ModifyAcRuleRequest extends AbstractModel
             }
         }
 
+        if (array_key_exists("Area",$param) and $param["Area"] !== null) {
+            $this->Area = $param["Area"];
+        }
+
         if (array_key_exists("EdgeId",$param) and $param["EdgeId"] !== null) {
             $this->EdgeId = $param["EdgeId"];
         }
 
         if (array_key_exists("Enable",$param) and $param["Enable"] !== null) {
             $this->Enable = $param["Enable"];
-        }
-
-        if (array_key_exists("Area",$param) and $param["Area"] !== null) {
-            $this->Area = $param["Area"];
         }
     }
 }

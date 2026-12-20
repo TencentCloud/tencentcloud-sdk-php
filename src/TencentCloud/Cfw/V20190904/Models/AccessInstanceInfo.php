@@ -20,33 +20,23 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 接入防火墙实例信息
  *
- * @method string getInstanceId() 获取实例ID
- * @method void setInstanceId(string $InstanceId) 设置实例ID
- * @method string getInstanceType() 获取实例类型VPC or DIRECTCONNECT等类型
- * @method void setInstanceType(string $InstanceType) 设置实例类型VPC or DIRECTCONNECT等类型
- * @method string getInstanceRegion() 获取实例所在地域
- * @method void setInstanceRegion(string $InstanceRegion) 设置实例所在地域
- * @method integer getAccessCidrMode() 获取接入防火墙的网段模式：0-不接入，1-接入实例关联的所有网段，2-接入用户自定义的网段
- * @method void setAccessCidrMode(integer $AccessCidrMode) 设置接入防火墙的网段模式：0-不接入，1-接入实例关联的所有网段，2-接入用户自定义的网段
  * @method array getAccessCidrList() 获取接入防火墙的网段列表
  * @method void setAccessCidrList(array $AccessCidrList) 设置接入防火墙的网段列表
+ * @method integer getAccessCidrMode() 获取接入防火墙的网段模式：0-不接入，1-接入实例关联的所有网段，2-接入用户自定义的网段
+ * @method void setAccessCidrMode(integer $AccessCidrMode) 设置接入防火墙的网段模式：0-不接入，1-接入实例关联的所有网段，2-接入用户自定义的网段
+ * @method string getInstanceId() 获取实例ID
+ * @method void setInstanceId(string $InstanceId) 设置实例ID
+ * @method string getInstanceRegion() 获取实例所在地域
+ * @method void setInstanceRegion(string $InstanceRegion) 设置实例所在地域
+ * @method string getInstanceType() 获取实例类型VPC or DIRECTCONNECT等类型
+ * @method void setInstanceType(string $InstanceType) 设置实例类型VPC or DIRECTCONNECT等类型
  */
 class AccessInstanceInfo extends AbstractModel
 {
     /**
-     * @var string 实例ID
+     * @var array 接入防火墙的网段列表
      */
-    public $InstanceId;
-
-    /**
-     * @var string 实例类型VPC or DIRECTCONNECT等类型
-     */
-    public $InstanceType;
-
-    /**
-     * @var string 实例所在地域
-     */
-    public $InstanceRegion;
+    public $AccessCidrList;
 
     /**
      * @var integer 接入防火墙的网段模式：0-不接入，1-接入实例关联的所有网段，2-接入用户自定义的网段
@@ -54,16 +44,26 @@ class AccessInstanceInfo extends AbstractModel
     public $AccessCidrMode;
 
     /**
-     * @var array 接入防火墙的网段列表
+     * @var string 实例ID
      */
-    public $AccessCidrList;
+    public $InstanceId;
 
     /**
-     * @param string $InstanceId 实例ID
-     * @param string $InstanceType 实例类型VPC or DIRECTCONNECT等类型
-     * @param string $InstanceRegion 实例所在地域
-     * @param integer $AccessCidrMode 接入防火墙的网段模式：0-不接入，1-接入实例关联的所有网段，2-接入用户自定义的网段
+     * @var string 实例所在地域
+     */
+    public $InstanceRegion;
+
+    /**
+     * @var string 实例类型VPC or DIRECTCONNECT等类型
+     */
+    public $InstanceType;
+
+    /**
      * @param array $AccessCidrList 接入防火墙的网段列表
+     * @param integer $AccessCidrMode 接入防火墙的网段模式：0-不接入，1-接入实例关联的所有网段，2-接入用户自定义的网段
+     * @param string $InstanceId 实例ID
+     * @param string $InstanceRegion 实例所在地域
+     * @param string $InstanceType 实例类型VPC or DIRECTCONNECT等类型
      */
     function __construct()
     {
@@ -78,24 +78,24 @@ class AccessInstanceInfo extends AbstractModel
         if ($param === null) {
             return;
         }
-        if (array_key_exists("InstanceId",$param) and $param["InstanceId"] !== null) {
-            $this->InstanceId = $param["InstanceId"];
-        }
-
-        if (array_key_exists("InstanceType",$param) and $param["InstanceType"] !== null) {
-            $this->InstanceType = $param["InstanceType"];
-        }
-
-        if (array_key_exists("InstanceRegion",$param) and $param["InstanceRegion"] !== null) {
-            $this->InstanceRegion = $param["InstanceRegion"];
+        if (array_key_exists("AccessCidrList",$param) and $param["AccessCidrList"] !== null) {
+            $this->AccessCidrList = $param["AccessCidrList"];
         }
 
         if (array_key_exists("AccessCidrMode",$param) and $param["AccessCidrMode"] !== null) {
             $this->AccessCidrMode = $param["AccessCidrMode"];
         }
 
-        if (array_key_exists("AccessCidrList",$param) and $param["AccessCidrList"] !== null) {
-            $this->AccessCidrList = $param["AccessCidrList"];
+        if (array_key_exists("InstanceId",$param) and $param["InstanceId"] !== null) {
+            $this->InstanceId = $param["InstanceId"];
+        }
+
+        if (array_key_exists("InstanceRegion",$param) and $param["InstanceRegion"] !== null) {
+            $this->InstanceRegion = $param["InstanceRegion"];
+        }
+
+        if (array_key_exists("InstanceType",$param) and $param["InstanceType"] !== null) {
+            $this->InstanceType = $param["InstanceType"];
         }
     }
 }

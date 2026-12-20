@@ -26,6 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setOffset(integer $Offset) 设置<p>分页偏移量。</p><p>取值范围：[0, 5000000]</p>
  * @method integer getLimit() 获取<p>单次返回的数量。</p><p>取值范围：[1, 200]</p>
  * @method void setLimit(integer $Limit) 设置<p>单次返回的数量。</p><p>取值范围：[1, 200]</p>
+ * @method string getInstanceId() 获取<p>实例 ID，选填。长度不超过 64 个字符。</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>实例 ID，选填。长度不超过 64 个字符。</p>
  */
 class DescribePrivateCABindedProductsRequest extends AbstractModel
 {
@@ -45,9 +47,15 @@ class DescribePrivateCABindedProductsRequest extends AbstractModel
     public $Limit;
 
     /**
+     * @var string <p>实例 ID，选填。长度不超过 64 个字符。</p>
+     */
+    public $InstanceId;
+
+    /**
      * @param string $CertName <p>证书名称，长度 1~32 个字符。</p>
      * @param integer $Offset <p>分页偏移量。</p><p>取值范围：[0, 5000000]</p>
      * @param integer $Limit <p>单次返回的数量。</p><p>取值范围：[1, 200]</p>
+     * @param string $InstanceId <p>实例 ID，选填。长度不超过 64 个字符。</p>
      */
     function __construct()
     {
@@ -72,6 +80,10 @@ class DescribePrivateCABindedProductsRequest extends AbstractModel
 
         if (array_key_exists("Limit",$param) and $param["Limit"] !== null) {
             $this->Limit = $param["Limit"];
+        }
+
+        if (array_key_exists("InstanceId",$param) and $param["InstanceId"] !== null) {
+            $this->InstanceId = $param["InstanceId"];
         }
     }
 }

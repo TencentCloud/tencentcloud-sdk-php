@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method integer getStatus() 获取状态，0：关闭，1：开启
  * @method void setStatus(integer $Status) 设置状态，0：关闭，1：开启
- * @method array getFireWallPublicIPs() 获取选中的防火墙开关Id
- * @method void setFireWallPublicIPs(array $FireWallPublicIPs) 设置选中的防火墙开关Id
+ * @method array getFireWallPublicIPs() 获取选中的防火墙公网 IP 列表
+ * @method void setFireWallPublicIPs(array $FireWallPublicIPs) 设置选中的防火墙公网 IP 列表
  */
 class ModifyAllPublicIPSwitchStatusRequest extends AbstractModel
 {
@@ -33,13 +33,13 @@ class ModifyAllPublicIPSwitchStatusRequest extends AbstractModel
     public $Status;
 
     /**
-     * @var array 选中的防火墙开关Id
+     * @var array 选中的防火墙公网 IP 列表
      */
     public $FireWallPublicIPs;
 
     /**
      * @param integer $Status 状态，0：关闭，1：开启
-     * @param array $FireWallPublicIPs 选中的防火墙开关Id
+     * @param array $FireWallPublicIPs 选中的防火墙公网 IP 列表
      */
     function __construct()
     {

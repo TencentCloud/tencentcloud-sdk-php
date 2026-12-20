@@ -48,6 +48,7 @@ use TencentCloud\Databuddy\V20260715\Models as Models;
  * @method Models\CreateQueryResponse CreateQuery(Models\CreateQueryRequest $req) 创建SQL脚本
  * @method Models\CreateScheduledTaskResponse CreateScheduledTask(Models\CreateScheduledTaskRequest $req) 创建定时任务。
  * @method Models\CreateSchemaResponse CreateSchema(Models\CreateSchemaRequest $req) 创建schema
+ * @method Models\CreateSemanticModelResponse CreateSemanticModel(Models\CreateSemanticModelRequest $req) 创建语义实体（YAML格式）
  * @method Models\CreateTagsResponse CreateTags(Models\CreateTagsRequest $req) 创建标签，支持批量创建标签及其标签值。
  * @method Models\CreateVolumeResponse CreateVolume(Models\CreateVolumeRequest $req) 创建数据卷接口
  * @method Models\CreateWorkflowResponse CreateWorkflow(Models\CreateWorkflowRequest $req) 创建工作流
@@ -238,6 +239,7 @@ use TencentCloud\Databuddy\V20260715\Models as Models;
  * @method Models\UpdateSchemaResponse UpdateSchema(Models\UpdateSchemaRequest $req) 修改schema信息
 使用场景：修改schema的注释，按需传入NewComment字段
 前置条件：schema必须存在
+ * @method Models\UpdateSemanticModelResponse UpdateSemanticModel(Models\UpdateSemanticModelRequest $req) 更新语义实体（YAML格式）
  * @method Models\UpdateTableResponse UpdateTable(Models\UpdateTableRequest $req) 修改表信息
 使用场景：修改表的名称或注释，按需传入NewName/NewComment字段
 前置条件：表必须存在

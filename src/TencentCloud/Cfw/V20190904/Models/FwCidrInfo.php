@@ -22,10 +22,10 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getFwCidrType() 获取防火墙使用的网段类型，值VpcSelf/Assis/Custom分别代表自有网段优先/扩展网段优先/自定义
  * @method void setFwCidrType(string $FwCidrType) 设置防火墙使用的网段类型，值VpcSelf/Assis/Custom分别代表自有网段优先/扩展网段优先/自定义
- * @method array getFwCidrLst() 获取为每个vpc指定防火墙的网段
- * @method void setFwCidrLst(array $FwCidrLst) 设置为每个vpc指定防火墙的网段
  * @method string getComFwCidr() 获取其他防火墙占用网段，一般是防火墙需要独占vpc时指定的网段
  * @method void setComFwCidr(string $ComFwCidr) 设置其他防火墙占用网段，一般是防火墙需要独占vpc时指定的网段
+ * @method array getFwCidrLst() 获取为每个vpc指定防火墙的网段
+ * @method void setFwCidrLst(array $FwCidrLst) 设置为每个vpc指定防火墙的网段
  */
 class FwCidrInfo extends AbstractModel
 {
@@ -35,19 +35,19 @@ class FwCidrInfo extends AbstractModel
     public $FwCidrType;
 
     /**
-     * @var array 为每个vpc指定防火墙的网段
-     */
-    public $FwCidrLst;
-
-    /**
      * @var string 其他防火墙占用网段，一般是防火墙需要独占vpc时指定的网段
      */
     public $ComFwCidr;
 
     /**
+     * @var array 为每个vpc指定防火墙的网段
+     */
+    public $FwCidrLst;
+
+    /**
      * @param string $FwCidrType 防火墙使用的网段类型，值VpcSelf/Assis/Custom分别代表自有网段优先/扩展网段优先/自定义
-     * @param array $FwCidrLst 为每个vpc指定防火墙的网段
      * @param string $ComFwCidr 其他防火墙占用网段，一般是防火墙需要独占vpc时指定的网段
+     * @param array $FwCidrLst 为每个vpc指定防火墙的网段
      */
     function __construct()
     {
@@ -66,6 +66,10 @@ class FwCidrInfo extends AbstractModel
             $this->FwCidrType = $param["FwCidrType"];
         }
 
+        if (array_key_exists("ComFwCidr",$param) and $param["ComFwCidr"] !== null) {
+            $this->ComFwCidr = $param["ComFwCidr"];
+        }
+
         if (array_key_exists("FwCidrLst",$param) and $param["FwCidrLst"] !== null) {
             $this->FwCidrLst = [];
             foreach ($param["FwCidrLst"] as $key => $value){
@@ -73,10 +77,6 @@ class FwCidrInfo extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->FwCidrLst, $obj);
             }
-        }
-
-        if (array_key_exists("ComFwCidr",$param) and $param["ComFwCidr"] !== null) {
-            $this->ComFwCidr = $param["ComFwCidr"];
         }
     }
 }

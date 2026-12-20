@@ -20,24 +20,24 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteVpcFwGroup请求参数结构体
  *
- * @method string getFwGroupId() 获取<p>防火墙(组)Id</p>
- * @method void setFwGroupId(string $FwGroupId) 设置<p>防火墙(组)Id</p>
  * @method integer getDeleteFwGroup() 获取<p>是否删除整个防火墙(组)<br>0：不删除防火墙(组)，只删除单独实例<br>1：删除整个防火墙(组)</p>
  * @method void setDeleteFwGroup(integer $DeleteFwGroup) 设置<p>是否删除整个防火墙(组)<br>0：不删除防火墙(组)，只删除单独实例<br>1：删除整个防火墙(组)</p>
+ * @method string getFwGroupId() 获取<p>防火墙(组)Id</p>
+ * @method void setFwGroupId(string $FwGroupId) 设置<p>防火墙(组)Id</p>
  * @method array getVpcFwInsList() 获取<p>待删除的防火墙实例数组</p>
  * @method void setVpcFwInsList(array $VpcFwInsList) 设置<p>待删除的防火墙实例数组</p>
  */
 class DeleteVpcFwGroupRequest extends AbstractModel
 {
     /**
-     * @var string <p>防火墙(组)Id</p>
-     */
-    public $FwGroupId;
-
-    /**
      * @var integer <p>是否删除整个防火墙(组)<br>0：不删除防火墙(组)，只删除单独实例<br>1：删除整个防火墙(组)</p>
      */
     public $DeleteFwGroup;
+
+    /**
+     * @var string <p>防火墙(组)Id</p>
+     */
+    public $FwGroupId;
 
     /**
      * @var array <p>待删除的防火墙实例数组</p>
@@ -45,8 +45,8 @@ class DeleteVpcFwGroupRequest extends AbstractModel
     public $VpcFwInsList;
 
     /**
-     * @param string $FwGroupId <p>防火墙(组)Id</p>
      * @param integer $DeleteFwGroup <p>是否删除整个防火墙(组)<br>0：不删除防火墙(组)，只删除单独实例<br>1：删除整个防火墙(组)</p>
+     * @param string $FwGroupId <p>防火墙(组)Id</p>
      * @param array $VpcFwInsList <p>待删除的防火墙实例数组</p>
      */
     function __construct()
@@ -62,12 +62,12 @@ class DeleteVpcFwGroupRequest extends AbstractModel
         if ($param === null) {
             return;
         }
-        if (array_key_exists("FwGroupId",$param) and $param["FwGroupId"] !== null) {
-            $this->FwGroupId = $param["FwGroupId"];
-        }
-
         if (array_key_exists("DeleteFwGroup",$param) and $param["DeleteFwGroup"] !== null) {
             $this->DeleteFwGroup = $param["DeleteFwGroup"];
+        }
+
+        if (array_key_exists("FwGroupId",$param) and $param["FwGroupId"] !== null) {
+            $this->FwGroupId = $param["FwGroupId"];
         }
 
         if (array_key_exists("VpcFwInsList",$param) and $param["VpcFwInsList"] !== null) {

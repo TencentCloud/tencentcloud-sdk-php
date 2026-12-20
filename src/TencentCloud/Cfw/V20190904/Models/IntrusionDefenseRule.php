@@ -24,14 +24,14 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDirection(integer $Direction) 设置规则方向，0出站，1入站，3内网间
  * @method string getEndTime() 获取规则结束时间，格式：2006-01-02 15:04:05，必须大于当前时间
  * @method void setEndTime(string $EndTime) 设置规则结束时间，格式：2006-01-02 15:04:05，必须大于当前时间
- * @method string getIP() 获取规则IP地址，IP与Domain必填其中之一
- * @method void setIP(string $IP) 设置规则IP地址，IP与Domain必填其中之一
- * @method string getDomain() 获取规则域名，IP与Domain必填其中之一
- * @method void setDomain(string $Domain) 设置规则域名，IP与Domain必填其中之一
- * @method string getStartTime() 获取规则开始时间
- * @method void setStartTime(string $StartTime) 设置规则开始时间
  * @method string getComment() 获取备注信息，长度不能超过50
  * @method void setComment(string $Comment) 设置备注信息，长度不能超过50
+ * @method string getDomain() 获取规则域名，IP与Domain必填其中之一
+ * @method void setDomain(string $Domain) 设置规则域名，IP与Domain必填其中之一
+ * @method string getIP() 获取规则IP地址，IP与Domain必填其中之一
+ * @method void setIP(string $IP) 设置规则IP地址，IP与Domain必填其中之一
+ * @method string getStartTime() 获取规则开始时间
+ * @method void setStartTime(string $StartTime) 设置规则开始时间
  */
 class IntrusionDefenseRule extends AbstractModel
 {
@@ -46,9 +46,9 @@ class IntrusionDefenseRule extends AbstractModel
     public $EndTime;
 
     /**
-     * @var string 规则IP地址，IP与Domain必填其中之一
+     * @var string 备注信息，长度不能超过50
      */
-    public $IP;
+    public $Comment;
 
     /**
      * @var string 规则域名，IP与Domain必填其中之一
@@ -56,22 +56,22 @@ class IntrusionDefenseRule extends AbstractModel
     public $Domain;
 
     /**
+     * @var string 规则IP地址，IP与Domain必填其中之一
+     */
+    public $IP;
+
+    /**
      * @var string 规则开始时间
      */
     public $StartTime;
 
     /**
-     * @var string 备注信息，长度不能超过50
-     */
-    public $Comment;
-
-    /**
      * @param integer $Direction 规则方向，0出站，1入站，3内网间
      * @param string $EndTime 规则结束时间，格式：2006-01-02 15:04:05，必须大于当前时间
-     * @param string $IP 规则IP地址，IP与Domain必填其中之一
-     * @param string $Domain 规则域名，IP与Domain必填其中之一
-     * @param string $StartTime 规则开始时间
      * @param string $Comment 备注信息，长度不能超过50
+     * @param string $Domain 规则域名，IP与Domain必填其中之一
+     * @param string $IP 规则IP地址，IP与Domain必填其中之一
+     * @param string $StartTime 规则开始时间
      */
     function __construct()
     {
@@ -94,20 +94,20 @@ class IntrusionDefenseRule extends AbstractModel
             $this->EndTime = $param["EndTime"];
         }
 
-        if (array_key_exists("IP",$param) and $param["IP"] !== null) {
-            $this->IP = $param["IP"];
+        if (array_key_exists("Comment",$param) and $param["Comment"] !== null) {
+            $this->Comment = $param["Comment"];
         }
 
         if (array_key_exists("Domain",$param) and $param["Domain"] !== null) {
             $this->Domain = $param["Domain"];
         }
 
-        if (array_key_exists("StartTime",$param) and $param["StartTime"] !== null) {
-            $this->StartTime = $param["StartTime"];
+        if (array_key_exists("IP",$param) and $param["IP"] !== null) {
+            $this->IP = $param["IP"];
         }
 
-        if (array_key_exists("Comment",$param) and $param["Comment"] !== null) {
-            $this->Comment = $param["Comment"];
+        if (array_key_exists("StartTime",$param) and $param["StartTime"] !== null) {
+            $this->StartTime = $param["StartTime"];
         }
     }
 }

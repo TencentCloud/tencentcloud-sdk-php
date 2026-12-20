@@ -24,6 +24,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setChannelId(string $ChannelId) 设置<p>通道ID，通常是待编辑的直播流的源ID</p>
  * @method string getLiveId() 获取<p>实时编辑会话ID</p>
  * @method void setLiveId(string $LiveId) 设置<p>实时编辑会话ID</p>
+ * @method string getSwitchId() 获取<p>本次切换编辑场景的ID</p><p>用于查询编辑结果</p>
+ * @method void setSwitchId(string $SwitchId) 设置<p>本次切换编辑场景的ID</p><p>用于查询编辑结果</p>
+ * @method string getStatus() 获取<p>编辑状态</p><p>枚举值：</p><ul><li>pending： 已受理</li><li>success： 成功</li><li>failed： 失败</li><li>timeout： 超时</li><li>not_found： 无该 SwitchId</li></ul>
+ * @method void setStatus(string $Status) 设置<p>编辑状态</p><p>枚举值：</p><ul><li>pending： 已受理</li><li>success： 成功</li><li>failed： 失败</li><li>timeout： 超时</li><li>not_found： 无该 SwitchId</li></ul>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
@@ -40,6 +44,16 @@ class SwitchAvatarEditingSceneResponse extends AbstractModel
     public $LiveId;
 
     /**
+     * @var string <p>本次切换编辑场景的ID</p><p>用于查询编辑结果</p>
+     */
+    public $SwitchId;
+
+    /**
+     * @var string <p>编辑状态</p><p>枚举值：</p><ul><li>pending： 已受理</li><li>success： 成功</li><li>failed： 失败</li><li>timeout： 超时</li><li>not_found： 无该 SwitchId</li></ul>
+     */
+    public $Status;
+
+    /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     public $RequestId;
@@ -47,6 +61,8 @@ class SwitchAvatarEditingSceneResponse extends AbstractModel
     /**
      * @param string $ChannelId <p>通道ID，通常是待编辑的直播流的源ID</p>
      * @param string $LiveId <p>实时编辑会话ID</p>
+     * @param string $SwitchId <p>本次切换编辑场景的ID</p><p>用于查询编辑结果</p>
+     * @param string $Status <p>编辑状态</p><p>枚举值：</p><ul><li>pending： 已受理</li><li>success： 成功</li><li>failed： 失败</li><li>timeout： 超时</li><li>not_found： 无该 SwitchId</li></ul>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -68,6 +84,14 @@ class SwitchAvatarEditingSceneResponse extends AbstractModel
 
         if (array_key_exists("LiveId",$param) and $param["LiveId"] !== null) {
             $this->LiveId = $param["LiveId"];
+        }
+
+        if (array_key_exists("SwitchId",$param) and $param["SwitchId"] !== null) {
+            $this->SwitchId = $param["SwitchId"];
+        }
+
+        if (array_key_exists("Status",$param) and $param["Status"] !== null) {
+            $this->Status = $param["Status"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

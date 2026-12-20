@@ -20,26 +20,21 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyBlockIgnoreList请求参数结构体
  *
- * @method integer getRuleType() 获取<p>1封禁列表 2 放通列表</p>
- * @method void setRuleType(integer $RuleType) 设置<p>1封禁列表 2 放通列表</p>
  * @method array getIOC() 获取<p>IP、Domain二选一（注：封禁列表，只能填写IP），不能同时为空</p>
  * @method void setIOC(array $IOC) 设置<p>IP、Domain二选一（注：封禁列表，只能填写IP），不能同时为空</p>
  * @method string getIocAction() 获取<p>可选值：delete（删除）、edit（编辑）、add（添加）  其他值无效</p>
  * @method void setIocAction(string $IocAction) 设置<p>可选值：delete（删除）、edit（编辑）、add（添加）  其他值无效</p>
- * @method string getStartTime() 获取<p>时间格式：yyyy-MM-dd HH:mm:ss，IocAction 为edit或add时必填</p>
- * @method void setStartTime(string $StartTime) 设置<p>时间格式：yyyy-MM-dd HH:mm:ss，IocAction 为edit或add时必填</p>
+ * @method integer getRuleType() 获取<p>1封禁列表 2 放通列表</p>
+ * @method void setRuleType(integer $RuleType) 设置<p>1封禁列表 2 放通列表</p>
  * @method string getEndTime() 获取<p>时间格式：yyyy-MM-dd HH:mm:ss，IocAction 为edit或add时必填，必须大于当前时间且大于StartTime</p>
  * @method void setEndTime(string $EndTime) 设置<p>时间格式：yyyy-MM-dd HH:mm:ss，IocAction 为edit或add时必填，必须大于当前时间且大于StartTime</p>
  * @method integer getIsFromWeChat() 获取<p>是否来自微信</p><p>取值范围：[0, 1]</p>
  * @method void setIsFromWeChat(integer $IsFromWeChat) 设置<p>是否来自微信</p><p>取值范围：[0, 1]</p>
+ * @method string getStartTime() 获取<p>时间格式：yyyy-MM-dd HH:mm:ss，IocAction 为edit或add时必填</p>
+ * @method void setStartTime(string $StartTime) 设置<p>时间格式：yyyy-MM-dd HH:mm:ss，IocAction 为edit或add时必填</p>
  */
 class ModifyBlockIgnoreListRequest extends AbstractModel
 {
-    /**
-     * @var integer <p>1封禁列表 2 放通列表</p>
-     */
-    public $RuleType;
-
     /**
      * @var array <p>IP、Domain二选一（注：封禁列表，只能填写IP），不能同时为空</p>
      */
@@ -51,9 +46,9 @@ class ModifyBlockIgnoreListRequest extends AbstractModel
     public $IocAction;
 
     /**
-     * @var string <p>时间格式：yyyy-MM-dd HH:mm:ss，IocAction 为edit或add时必填</p>
+     * @var integer <p>1封禁列表 2 放通列表</p>
      */
-    public $StartTime;
+    public $RuleType;
 
     /**
      * @var string <p>时间格式：yyyy-MM-dd HH:mm:ss，IocAction 为edit或add时必填，必须大于当前时间且大于StartTime</p>
@@ -66,12 +61,17 @@ class ModifyBlockIgnoreListRequest extends AbstractModel
     public $IsFromWeChat;
 
     /**
-     * @param integer $RuleType <p>1封禁列表 2 放通列表</p>
+     * @var string <p>时间格式：yyyy-MM-dd HH:mm:ss，IocAction 为edit或add时必填</p>
+     */
+    public $StartTime;
+
+    /**
      * @param array $IOC <p>IP、Domain二选一（注：封禁列表，只能填写IP），不能同时为空</p>
      * @param string $IocAction <p>可选值：delete（删除）、edit（编辑）、add（添加）  其他值无效</p>
-     * @param string $StartTime <p>时间格式：yyyy-MM-dd HH:mm:ss，IocAction 为edit或add时必填</p>
+     * @param integer $RuleType <p>1封禁列表 2 放通列表</p>
      * @param string $EndTime <p>时间格式：yyyy-MM-dd HH:mm:ss，IocAction 为edit或add时必填，必须大于当前时间且大于StartTime</p>
      * @param integer $IsFromWeChat <p>是否来自微信</p><p>取值范围：[0, 1]</p>
+     * @param string $StartTime <p>时间格式：yyyy-MM-dd HH:mm:ss，IocAction 为edit或add时必填</p>
      */
     function __construct()
     {
@@ -86,10 +86,6 @@ class ModifyBlockIgnoreListRequest extends AbstractModel
         if ($param === null) {
             return;
         }
-        if (array_key_exists("RuleType",$param) and $param["RuleType"] !== null) {
-            $this->RuleType = $param["RuleType"];
-        }
-
         if (array_key_exists("IOC",$param) and $param["IOC"] !== null) {
             $this->IOC = [];
             foreach ($param["IOC"] as $key => $value){
@@ -103,8 +99,8 @@ class ModifyBlockIgnoreListRequest extends AbstractModel
             $this->IocAction = $param["IocAction"];
         }
 
-        if (array_key_exists("StartTime",$param) and $param["StartTime"] !== null) {
-            $this->StartTime = $param["StartTime"];
+        if (array_key_exists("RuleType",$param) and $param["RuleType"] !== null) {
+            $this->RuleType = $param["RuleType"];
         }
 
         if (array_key_exists("EndTime",$param) and $param["EndTime"] !== null) {
@@ -113,6 +109,10 @@ class ModifyBlockIgnoreListRequest extends AbstractModel
 
         if (array_key_exists("IsFromWeChat",$param) and $param["IsFromWeChat"] !== null) {
             $this->IsFromWeChat = $param["IsFromWeChat"];
+        }
+
+        if (array_key_exists("StartTime",$param) and $param["StartTime"] !== null) {
+            $this->StartTime = $param["StartTime"];
         }
     }
 }

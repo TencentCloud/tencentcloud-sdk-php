@@ -20,6 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeLogs请求参数结构体
  *
+ * @method string getEndTime() 获取筛选结束时间
+ * @method void setEndTime(string $EndTime) 设置筛选结束时间
  * @method string getIndex() 获取日志类型标识
 流量日志：互联网边界防火墙netflow_border，NAT边界防火墙netflow_nat，VPC间防火墙vpcnetflow，内网流量日志netflow_fl，流量分析日志netflow_nta
 入侵防御日志rule_threatinfo
@@ -36,13 +38,16 @@ use TencentCloud\Common\AbstractModel;
  * @method void setOffset(integer $Offset) 设置偏移值，最大支持60000
  * @method string getStartTime() 获取筛选开始时间
  * @method void setStartTime(string $StartTime) 设置筛选开始时间
- * @method string getEndTime() 获取筛选结束时间
- * @method void setEndTime(string $EndTime) 设置筛选结束时间
  * @method array getFilters() 获取过滤条件组合，各数组元素间为AND关系，查询字段名Name参考文档https://cloud.tencent.com/document/product/1132/87894，数值类型字段不支持模糊匹配
  * @method void setFilters(array $Filters) 设置过滤条件组合，各数组元素间为AND关系，查询字段名Name参考文档https://cloud.tencent.com/document/product/1132/87894，数值类型字段不支持模糊匹配
  */
 class DescribeLogsRequest extends AbstractModel
 {
+    /**
+     * @var string 筛选结束时间
+     */
+    public $EndTime;
+
     /**
      * @var string 日志类型标识
 流量日志：互联网边界防火墙netflow_border，NAT边界防火墙netflow_nat，VPC间防火墙vpcnetflow，内网流量日志netflow_fl，流量分析日志netflow_nta
@@ -68,16 +73,12 @@ class DescribeLogsRequest extends AbstractModel
     public $StartTime;
 
     /**
-     * @var string 筛选结束时间
-     */
-    public $EndTime;
-
-    /**
      * @var array 过滤条件组合，各数组元素间为AND关系，查询字段名Name参考文档https://cloud.tencent.com/document/product/1132/87894，数值类型字段不支持模糊匹配
      */
     public $Filters;
 
     /**
+     * @param string $EndTime 筛选结束时间
      * @param string $Index 日志类型标识
 流量日志：互联网边界防火墙netflow_border，NAT边界防火墙netflow_nat，VPC间防火墙vpcnetflow，内网流量日志netflow_fl，流量分析日志netflow_nta
 入侵防御日志rule_threatinfo
@@ -86,7 +87,6 @@ class DescribeLogsRequest extends AbstractModel
      * @param integer $Limit 每页条数，最大支持1000
      * @param integer $Offset 偏移值，最大支持60000
      * @param string $StartTime 筛选开始时间
-     * @param string $EndTime 筛选结束时间
      * @param array $Filters 过滤条件组合，各数组元素间为AND关系，查询字段名Name参考文档https://cloud.tencent.com/document/product/1132/87894，数值类型字段不支持模糊匹配
      */
     function __construct()
@@ -102,6 +102,10 @@ class DescribeLogsRequest extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("EndTime",$param) and $param["EndTime"] !== null) {
+            $this->EndTime = $param["EndTime"];
+        }
+
         if (array_key_exists("Index",$param) and $param["Index"] !== null) {
             $this->Index = $param["Index"];
         }
@@ -116,10 +120,6 @@ class DescribeLogsRequest extends AbstractModel
 
         if (array_key_exists("StartTime",$param) and $param["StartTime"] !== null) {
             $this->StartTime = $param["StartTime"];
-        }
-
-        if (array_key_exists("EndTime",$param) and $param["EndTime"] !== null) {
-            $this->EndTime = $param["EndTime"];
         }
 
         if (array_key_exists("Filters",$param) and $param["Filters"] !== null) {

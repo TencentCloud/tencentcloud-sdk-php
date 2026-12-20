@@ -312,6 +312,7 @@ use TencentCloud\Wedata\V20210820\Models as Models;
  * @method Models\ReportSchemaResponse ReportSchema(Models\ReportSchemaRequest $req) 上报schema元数据
  * @method Models\ReportTableResponse ReportTable(Models\ReportTableRequest $req) 上报table元数据,当前列数量限制在300
  * @method Models\ReportTaskLineageResponse ReportTaskLineage(Models\ReportTaskLineageRequest $req) 血缘上报接口
+ * @method Models\RestoreRecycleBinFilesResponse RestoreRecycleBinFiles(Models\RestoreRecycleBinFilesRequest $req) 批量恢复回收站中文件
  * @method Models\ResumeIntegrationTaskResponse ResumeIntegrationTask(Models\ResumeIntegrationTaskRequest $req) 继续集成任务
  * @method Models\RobAndLockIntegrationTaskResponse RobAndLockIntegrationTask(Models\RobAndLockIntegrationTaskRequest $req) 抢占锁定集成任务
  * @method Models\RunForceSucScheduleInstancesResponse RunForceSucScheduleInstances(Models\RunForceSucScheduleInstancesRequest $req) 实例批量置成功

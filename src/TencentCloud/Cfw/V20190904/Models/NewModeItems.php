@@ -22,10 +22,10 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method array getVpcList() 获取新增模式下接入的vpc列表
  * @method void setVpcList(array $VpcList) 设置新增模式下接入的vpc列表
- * @method array getEips() 获取新增模式下绑定的出口弹性公网ip列表，其中Eips和AddCount至少传递一个。
- * @method void setEips(array $Eips) 设置新增模式下绑定的出口弹性公网ip列表，其中Eips和AddCount至少传递一个。
  * @method integer getAddCount() 获取新增模式下新增绑定的出口弹性公网ip个数，其中Eips和AddCount至少传递一个。
  * @method void setAddCount(integer $AddCount) 设置新增模式下新增绑定的出口弹性公网ip个数，其中Eips和AddCount至少传递一个。
+ * @method array getEips() 获取新增模式下绑定的出口弹性公网ip列表，其中Eips和AddCount至少传递一个。
+ * @method void setEips(array $Eips) 设置新增模式下绑定的出口弹性公网ip列表，其中Eips和AddCount至少传递一个。
  */
 class NewModeItems extends AbstractModel
 {
@@ -35,19 +35,19 @@ class NewModeItems extends AbstractModel
     public $VpcList;
 
     /**
-     * @var array 新增模式下绑定的出口弹性公网ip列表，其中Eips和AddCount至少传递一个。
-     */
-    public $Eips;
-
-    /**
      * @var integer 新增模式下新增绑定的出口弹性公网ip个数，其中Eips和AddCount至少传递一个。
      */
     public $AddCount;
 
     /**
+     * @var array 新增模式下绑定的出口弹性公网ip列表，其中Eips和AddCount至少传递一个。
+     */
+    public $Eips;
+
+    /**
      * @param array $VpcList 新增模式下接入的vpc列表
-     * @param array $Eips 新增模式下绑定的出口弹性公网ip列表，其中Eips和AddCount至少传递一个。
      * @param integer $AddCount 新增模式下新增绑定的出口弹性公网ip个数，其中Eips和AddCount至少传递一个。
+     * @param array $Eips 新增模式下绑定的出口弹性公网ip列表，其中Eips和AddCount至少传递一个。
      */
     function __construct()
     {
@@ -66,12 +66,12 @@ class NewModeItems extends AbstractModel
             $this->VpcList = $param["VpcList"];
         }
 
-        if (array_key_exists("Eips",$param) and $param["Eips"] !== null) {
-            $this->Eips = $param["Eips"];
-        }
-
         if (array_key_exists("AddCount",$param) and $param["AddCount"] !== null) {
             $this->AddCount = $param["AddCount"];
+        }
+
+        if (array_key_exists("Eips",$param) and $param["Eips"] !== null) {
+            $this->Eips = $param["Eips"];
         }
     }
 }

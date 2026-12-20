@@ -20,38 +20,28 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyNatFwReSelect请求参数结构体
  *
- * @method integer getMode() 获取<p>模式 1：接入模式；0：新增模式</p>
- * @method void setMode(integer $Mode) 设置<p>模式 1：接入模式；0：新增模式</p>
  * @method string getCfwInstance() 获取<p>防火墙实例id</p>
  * @method void setCfwInstance(string $CfwInstance) 设置<p>防火墙实例id</p>
- * @method array getNatGwList() 获取<p>接入模式重新接入的nat网关列表，其中NatGwList和VpcList只能传递一个。</p>
- * @method void setNatGwList(array $NatGwList) 设置<p>接入模式重新接入的nat网关列表，其中NatGwList和VpcList只能传递一个。</p>
- * @method array getVpcList() 获取<p>新增模式重新接入的vpc列表，其中NatGwList和NatgwList只能传递一个。</p>
- * @method void setVpcList(array $VpcList) 设置<p>新增模式重新接入的vpc列表，其中NatGwList和NatgwList只能传递一个。</p>
+ * @method integer getMode() 获取<p>模式 1：接入模式；0：新增模式</p>
+ * @method void setMode(integer $Mode) 设置<p>模式 1：接入模式；0：新增模式</p>
  * @method FwCidrInfo getFwCidrInfo() 获取<p>指定防火墙使用网段信息</p>
  * @method void setFwCidrInfo(FwCidrInfo $FwCidrInfo) 设置<p>指定防火墙使用网段信息</p>
+ * @method array getNatGwList() 获取<p>接入模式重新接入的nat网关列表，其中NatGwList和VpcList只能传递一个。</p>
+ * @method void setNatGwList(array $NatGwList) 设置<p>接入模式重新接入的nat网关列表，其中NatGwList和VpcList只能传递一个。</p>
+ * @method array getVpcList() 获取<p>新增模式重新接入的vpc列表，其中NatGwList和VpcList只能传递一个。</p>
+ * @method void setVpcList(array $VpcList) 设置<p>新增模式重新接入的vpc列表，其中NatGwList和VpcList只能传递一个。</p>
  */
 class ModifyNatFwReSelectRequest extends AbstractModel
 {
-    /**
-     * @var integer <p>模式 1：接入模式；0：新增模式</p>
-     */
-    public $Mode;
-
     /**
      * @var string <p>防火墙实例id</p>
      */
     public $CfwInstance;
 
     /**
-     * @var array <p>接入模式重新接入的nat网关列表，其中NatGwList和VpcList只能传递一个。</p>
+     * @var integer <p>模式 1：接入模式；0：新增模式</p>
      */
-    public $NatGwList;
-
-    /**
-     * @var array <p>新增模式重新接入的vpc列表，其中NatGwList和NatgwList只能传递一个。</p>
-     */
-    public $VpcList;
+    public $Mode;
 
     /**
      * @var FwCidrInfo <p>指定防火墙使用网段信息</p>
@@ -59,11 +49,21 @@ class ModifyNatFwReSelectRequest extends AbstractModel
     public $FwCidrInfo;
 
     /**
-     * @param integer $Mode <p>模式 1：接入模式；0：新增模式</p>
+     * @var array <p>接入模式重新接入的nat网关列表，其中NatGwList和VpcList只能传递一个。</p>
+     */
+    public $NatGwList;
+
+    /**
+     * @var array <p>新增模式重新接入的vpc列表，其中NatGwList和VpcList只能传递一个。</p>
+     */
+    public $VpcList;
+
+    /**
      * @param string $CfwInstance <p>防火墙实例id</p>
-     * @param array $NatGwList <p>接入模式重新接入的nat网关列表，其中NatGwList和VpcList只能传递一个。</p>
-     * @param array $VpcList <p>新增模式重新接入的vpc列表，其中NatGwList和NatgwList只能传递一个。</p>
+     * @param integer $Mode <p>模式 1：接入模式；0：新增模式</p>
      * @param FwCidrInfo $FwCidrInfo <p>指定防火墙使用网段信息</p>
+     * @param array $NatGwList <p>接入模式重新接入的nat网关列表，其中NatGwList和VpcList只能传递一个。</p>
+     * @param array $VpcList <p>新增模式重新接入的vpc列表，其中NatGwList和VpcList只能传递一个。</p>
      */
     function __construct()
     {
@@ -78,12 +78,17 @@ class ModifyNatFwReSelectRequest extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("CfwInstance",$param) and $param["CfwInstance"] !== null) {
+            $this->CfwInstance = $param["CfwInstance"];
+        }
+
         if (array_key_exists("Mode",$param) and $param["Mode"] !== null) {
             $this->Mode = $param["Mode"];
         }
 
-        if (array_key_exists("CfwInstance",$param) and $param["CfwInstance"] !== null) {
-            $this->CfwInstance = $param["CfwInstance"];
+        if (array_key_exists("FwCidrInfo",$param) and $param["FwCidrInfo"] !== null) {
+            $this->FwCidrInfo = new FwCidrInfo();
+            $this->FwCidrInfo->deserialize($param["FwCidrInfo"]);
         }
 
         if (array_key_exists("NatGwList",$param) and $param["NatGwList"] !== null) {
@@ -92,11 +97,6 @@ class ModifyNatFwReSelectRequest extends AbstractModel
 
         if (array_key_exists("VpcList",$param) and $param["VpcList"] !== null) {
             $this->VpcList = $param["VpcList"];
-        }
-
-        if (array_key_exists("FwCidrInfo",$param) and $param["FwCidrInfo"] !== null) {
-            $this->FwCidrInfo = new FwCidrInfo();
-            $this->FwCidrInfo->deserialize($param["FwCidrInfo"]);
         }
     }
 }

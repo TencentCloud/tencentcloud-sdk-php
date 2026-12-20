@@ -24,16 +24,20 @@ use TencentCloud\Common\AbstractModel;
  * @method void setChannelId(string $ChannelId) 设置<p>通道ID，这里是待编辑的直播流的源ID</p>
  * @method string getImageUrl() 获取<p>各种编辑场景的参考图</p>
  * @method void setImageUrl(string $ImageUrl) 设置<p>各种编辑场景的参考图</p>
- * @method boolean getActionEnabled() 获取<p>创建的实时会话，是否支持动作设置</p><p>枚举值：</p><ul><li>true： 支持</li><li>false： 不支持</li></ul><p>默认值：true</p>
- * @method void setActionEnabled(boolean $ActionEnabled) 设置<p>创建的实时会话，是否支持动作设置</p><p>枚举值：</p><ul><li>true： 支持</li><li>false： 不支持</li></ul><p>默认值：true</p>
- * @method string getActionLibraryId() 获取<p>动作库ID，其中0个系统自带动作库</p><p>默认值：0</p>
- * @method void setActionLibraryId(string $ActionLibraryId) 设置<p>动作库ID，其中0个系统自带动作库</p><p>默认值：0</p>
- * @method string getModeration() 获取<p>内容安全审核</p><p>枚举值：</p><ul><li>disabled： 不审核</li><li>strict： 开启审核</li></ul><p>默认值：disabled</p>
- * @method void setModeration(string $Moderation) 设置<p>内容安全审核</p><p>枚举值：</p><ul><li>disabled： 不审核</li><li>strict： 开启审核</li></ul><p>默认值：disabled</p>
+ * @method string getModel() 获取<p>实时会话模型</p><p>枚举值：</p><ul><li>V-avatar-s2： avatar-s2</li><li>V-avatar-s3： avatar-s3</li></ul><p>默认值：V-avatar-s2</p>
+ * @method void setModel(string $Model) 设置<p>实时会话模型</p><p>枚举值：</p><ul><li>V-avatar-s2： avatar-s2</li><li>V-avatar-s3： avatar-s3</li></ul><p>默认值：V-avatar-s2</p>
+ * @method boolean getActionEnabled() 获取<p>创建的实时会话，是否支持动作设置</p><p>枚举值：</p><ul><li>true： 支持</li><li>false： 不支持</li></ul><p>默认值：true</p><p>只V-avatar-s2支持</p>
+ * @method void setActionEnabled(boolean $ActionEnabled) 设置<p>创建的实时会话，是否支持动作设置</p><p>枚举值：</p><ul><li>true： 支持</li><li>false： 不支持</li></ul><p>默认值：true</p><p>只V-avatar-s2支持</p>
+ * @method string getActionLibraryId() 获取<p>动作库ID，其中0个系统自带动作库</p><p>默认值：0</p><p>只V-avatar-s2模型支持</p>
+ * @method void setActionLibraryId(string $ActionLibraryId) 设置<p>动作库ID，其中0个系统自带动作库</p><p>默认值：0</p><p>只V-avatar-s2模型支持</p>
+ * @method string getModeration() 获取<p>内容安全审核</p><p>枚举值：</p><ul><li>disabled： 不审核</li><li>strict： 开启审核</li></ul><p>默认值：disabled</p><p>只V-avatar-s2模型支持</p>
+ * @method void setModeration(string $Moderation) 设置<p>内容安全审核</p><p>枚举值：</p><ul><li>disabled： 不审核</li><li>strict： 开启审核</li></ul><p>默认值：disabled</p><p>只V-avatar-s2模型支持</p>
  * @method string getIdleMotionEnabled() 获取<p>待机动作</p><p>枚举值：</p><ul><li>true： 开启</li><li>false： 关闭</li></ul>
  * @method void setIdleMotionEnabled(string $IdleMotionEnabled) 设置<p>待机动作</p><p>枚举值：</p><ul><li>true： 开启</li><li>false： 关闭</li></ul>
  * @method string getPublishCdnUrl() 获取<p>转推目标地址：把数字人画面推到客户自己直播账号的推流地址，只支持 rtmp</p>
  * @method void setPublishCdnUrl(string $PublishCdnUrl) 设置<p>转推目标地址：把数字人画面推到客户自己直播账号的推流地址，只支持 rtmp</p>
+ * @method string getPersona() 获取<p>实时会话数字人人设</p><p>只有V-avatar-s3模型支持</p>
+ * @method void setPersona(string $Persona) 设置<p>实时会话数字人人设</p><p>只有V-avatar-s3模型支持</p>
  */
 class CreateAvatarRealtimeSessionRequest extends AbstractModel
 {
@@ -48,17 +52,22 @@ class CreateAvatarRealtimeSessionRequest extends AbstractModel
     public $ImageUrl;
 
     /**
-     * @var boolean <p>创建的实时会话，是否支持动作设置</p><p>枚举值：</p><ul><li>true： 支持</li><li>false： 不支持</li></ul><p>默认值：true</p>
+     * @var string <p>实时会话模型</p><p>枚举值：</p><ul><li>V-avatar-s2： avatar-s2</li><li>V-avatar-s3： avatar-s3</li></ul><p>默认值：V-avatar-s2</p>
+     */
+    public $Model;
+
+    /**
+     * @var boolean <p>创建的实时会话，是否支持动作设置</p><p>枚举值：</p><ul><li>true： 支持</li><li>false： 不支持</li></ul><p>默认值：true</p><p>只V-avatar-s2支持</p>
      */
     public $ActionEnabled;
 
     /**
-     * @var string <p>动作库ID，其中0个系统自带动作库</p><p>默认值：0</p>
+     * @var string <p>动作库ID，其中0个系统自带动作库</p><p>默认值：0</p><p>只V-avatar-s2模型支持</p>
      */
     public $ActionLibraryId;
 
     /**
-     * @var string <p>内容安全审核</p><p>枚举值：</p><ul><li>disabled： 不审核</li><li>strict： 开启审核</li></ul><p>默认值：disabled</p>
+     * @var string <p>内容安全审核</p><p>枚举值：</p><ul><li>disabled： 不审核</li><li>strict： 开启审核</li></ul><p>默认值：disabled</p><p>只V-avatar-s2模型支持</p>
      */
     public $Moderation;
 
@@ -73,13 +82,20 @@ class CreateAvatarRealtimeSessionRequest extends AbstractModel
     public $PublishCdnUrl;
 
     /**
+     * @var string <p>实时会话数字人人设</p><p>只有V-avatar-s3模型支持</p>
+     */
+    public $Persona;
+
+    /**
      * @param string $ChannelId <p>通道ID，这里是待编辑的直播流的源ID</p>
      * @param string $ImageUrl <p>各种编辑场景的参考图</p>
-     * @param boolean $ActionEnabled <p>创建的实时会话，是否支持动作设置</p><p>枚举值：</p><ul><li>true： 支持</li><li>false： 不支持</li></ul><p>默认值：true</p>
-     * @param string $ActionLibraryId <p>动作库ID，其中0个系统自带动作库</p><p>默认值：0</p>
-     * @param string $Moderation <p>内容安全审核</p><p>枚举值：</p><ul><li>disabled： 不审核</li><li>strict： 开启审核</li></ul><p>默认值：disabled</p>
+     * @param string $Model <p>实时会话模型</p><p>枚举值：</p><ul><li>V-avatar-s2： avatar-s2</li><li>V-avatar-s3： avatar-s3</li></ul><p>默认值：V-avatar-s2</p>
+     * @param boolean $ActionEnabled <p>创建的实时会话，是否支持动作设置</p><p>枚举值：</p><ul><li>true： 支持</li><li>false： 不支持</li></ul><p>默认值：true</p><p>只V-avatar-s2支持</p>
+     * @param string $ActionLibraryId <p>动作库ID，其中0个系统自带动作库</p><p>默认值：0</p><p>只V-avatar-s2模型支持</p>
+     * @param string $Moderation <p>内容安全审核</p><p>枚举值：</p><ul><li>disabled： 不审核</li><li>strict： 开启审核</li></ul><p>默认值：disabled</p><p>只V-avatar-s2模型支持</p>
      * @param string $IdleMotionEnabled <p>待机动作</p><p>枚举值：</p><ul><li>true： 开启</li><li>false： 关闭</li></ul>
      * @param string $PublishCdnUrl <p>转推目标地址：把数字人画面推到客户自己直播账号的推流地址，只支持 rtmp</p>
+     * @param string $Persona <p>实时会话数字人人设</p><p>只有V-avatar-s3模型支持</p>
      */
     function __construct()
     {
@@ -102,6 +118,10 @@ class CreateAvatarRealtimeSessionRequest extends AbstractModel
             $this->ImageUrl = $param["ImageUrl"];
         }
 
+        if (array_key_exists("Model",$param) and $param["Model"] !== null) {
+            $this->Model = $param["Model"];
+        }
+
         if (array_key_exists("ActionEnabled",$param) and $param["ActionEnabled"] !== null) {
             $this->ActionEnabled = $param["ActionEnabled"];
         }
@@ -120,6 +140,10 @@ class CreateAvatarRealtimeSessionRequest extends AbstractModel
 
         if (array_key_exists("PublishCdnUrl",$param) and $param["PublishCdnUrl"] !== null) {
             $this->PublishCdnUrl = $param["PublishCdnUrl"];
+        }
+
+        if (array_key_exists("Persona",$param) and $param["Persona"] !== null) {
+            $this->Persona = $param["Persona"];
         }
     }
 }

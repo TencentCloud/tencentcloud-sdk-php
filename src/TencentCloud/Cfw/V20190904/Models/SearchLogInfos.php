@@ -20,27 +20,17 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 多日志主题检索topic信息
  *
- * @method string getTopicId() 获取日志主题ID
- * @method void setTopicId(string $TopicId) 设置日志主题ID
- * @method integer getPeriod() 获取日志存储生命周期
- * @method void setPeriod(integer $Period) 设置日志存储生命周期
  * @method string getContext() 获取透传本次接口返回的Context值，可获取后续更多日志，过期时间1小时
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setContext(string $Context) 设置透传本次接口返回的Context值，可获取后续更多日志，过期时间1小时
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method integer getPeriod() 获取日志存储生命周期，单位：天
+ * @method void setPeriod(integer $Period) 设置日志存储生命周期，单位：天
+ * @method string getTopicId() 获取日志主题ID
+ * @method void setTopicId(string $TopicId) 设置日志主题ID
  */
 class SearchLogInfos extends AbstractModel
 {
-    /**
-     * @var string 日志主题ID
-     */
-    public $TopicId;
-
-    /**
-     * @var integer 日志存储生命周期
-     */
-    public $Period;
-
     /**
      * @var string 透传本次接口返回的Context值，可获取后续更多日志，过期时间1小时
 注意：此字段可能返回 null，表示取不到有效值。
@@ -48,10 +38,20 @@ class SearchLogInfos extends AbstractModel
     public $Context;
 
     /**
-     * @param string $TopicId 日志主题ID
-     * @param integer $Period 日志存储生命周期
+     * @var integer 日志存储生命周期，单位：天
+     */
+    public $Period;
+
+    /**
+     * @var string 日志主题ID
+     */
+    public $TopicId;
+
+    /**
      * @param string $Context 透传本次接口返回的Context值，可获取后续更多日志，过期时间1小时
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $Period 日志存储生命周期，单位：天
+     * @param string $TopicId 日志主题ID
      */
     function __construct()
     {
@@ -66,16 +66,16 @@ class SearchLogInfos extends AbstractModel
         if ($param === null) {
             return;
         }
-        if (array_key_exists("TopicId",$param) and $param["TopicId"] !== null) {
-            $this->TopicId = $param["TopicId"];
+        if (array_key_exists("Context",$param) and $param["Context"] !== null) {
+            $this->Context = $param["Context"];
         }
 
         if (array_key_exists("Period",$param) and $param["Period"] !== null) {
             $this->Period = $param["Period"];
         }
 
-        if (array_key_exists("Context",$param) and $param["Context"] !== null) {
-            $this->Context = $param["Context"];
+        if (array_key_exists("TopicId",$param) and $param["TopicId"] !== null) {
+            $this->TopicId = $param["TopicId"];
         }
     }
 }

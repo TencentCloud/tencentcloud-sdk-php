@@ -24,6 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setProductId(string $ProductId) 设置<p>产品ID。</p>
  * @method string getCertName() 获取<p>证书名称，长度 1~32 个字符。</p>
  * @method void setCertName(string $CertName) 设置<p>证书名称，长度 1~32 个字符。</p>
+ * @method string getInstanceId() 获取<p>实例 ID，选填。长度不超过 64 个字符。</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>实例 ID，选填。长度不超过 64 个字符。</p>
  */
 class UpdateProductPrivateCARequest extends AbstractModel
 {
@@ -38,8 +40,14 @@ class UpdateProductPrivateCARequest extends AbstractModel
     public $CertName;
 
     /**
+     * @var string <p>实例 ID，选填。长度不超过 64 个字符。</p>
+     */
+    public $InstanceId;
+
+    /**
      * @param string $ProductId <p>产品ID。</p>
      * @param string $CertName <p>证书名称，长度 1~32 个字符。</p>
+     * @param string $InstanceId <p>实例 ID，选填。长度不超过 64 个字符。</p>
      */
     function __construct()
     {
@@ -60,6 +68,10 @@ class UpdateProductPrivateCARequest extends AbstractModel
 
         if (array_key_exists("CertName",$param) and $param["CertName"] !== null) {
             $this->CertName = $param["CertName"];
+        }
+
+        if (array_key_exists("InstanceId",$param) and $param["InstanceId"] !== null) {
+            $this->InstanceId = $param["InstanceId"];
         }
     }
 }

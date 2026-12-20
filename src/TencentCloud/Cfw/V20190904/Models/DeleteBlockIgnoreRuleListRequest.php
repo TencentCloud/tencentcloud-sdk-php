@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteBlockIgnoreRuleList请求参数结构体
  *
- * @method array getRules() 获取规则列表
- * @method void setRules(array $Rules) 设置规则列表
  * @method integer getRuleType() 获取规则类型，1封禁，2放通，不支持域名封禁
  * @method void setRuleType(integer $RuleType) 设置规则类型，1封禁，2放通，不支持域名封禁
+ * @method array getRules() 获取规则列表
+ * @method void setRules(array $Rules) 设置规则列表
  */
 class DeleteBlockIgnoreRuleListRequest extends AbstractModel
 {
-    /**
-     * @var array 规则列表
-     */
-    public $Rules;
-
     /**
      * @var integer 规则类型，1封禁，2放通，不支持域名封禁
      */
     public $RuleType;
 
     /**
-     * @param array $Rules 规则列表
+     * @var array 规则列表
+     */
+    public $Rules;
+
+    /**
      * @param integer $RuleType 规则类型，1封禁，2放通，不支持域名封禁
+     * @param array $Rules 规则列表
      */
     function __construct()
     {
@@ -54,6 +54,10 @@ class DeleteBlockIgnoreRuleListRequest extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("RuleType",$param) and $param["RuleType"] !== null) {
+            $this->RuleType = $param["RuleType"];
+        }
+
         if (array_key_exists("Rules",$param) and $param["Rules"] !== null) {
             $this->Rules = [];
             foreach ($param["Rules"] as $key => $value){
@@ -61,10 +65,6 @@ class DeleteBlockIgnoreRuleListRequest extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->Rules, $obj);
             }
-        }
-
-        if (array_key_exists("RuleType",$param) and $param["RuleType"] !== null) {
-            $this->RuleType = $param["RuleType"];
         }
     }
 }

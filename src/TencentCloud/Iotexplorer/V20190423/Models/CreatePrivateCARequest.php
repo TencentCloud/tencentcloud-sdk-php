@@ -26,6 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCertText(string $CertText) 设置<p>证书内容，PEM 格式文本，需为 CA 证书。</p>
  * @method string getVerifyCertText() 获取<p>验证证书内容，PEM 格式文本。须由所上传的 CA 签发，且 CN 为 sha256(&quot;iothub_主账号Uin&quot;) 的小写十六进制值，用于验证您持有 CA 私钥。</p>
  * @method void setVerifyCertText(string $VerifyCertText) 设置<p>验证证书内容，PEM 格式文本。须由所上传的 CA 签发，且 CN 为 sha256(&quot;iothub_主账号Uin&quot;) 的小写十六进制值，用于验证您持有 CA 私钥。</p>
+ * @method string getInstanceId() 获取<p>实例 ID，选填。长度不超过 64 个字符。</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>实例 ID，选填。长度不超过 64 个字符。</p>
  */
 class CreatePrivateCARequest extends AbstractModel
 {
@@ -45,9 +47,15 @@ class CreatePrivateCARequest extends AbstractModel
     public $VerifyCertText;
 
     /**
+     * @var string <p>实例 ID，选填。长度不超过 64 个字符。</p>
+     */
+    public $InstanceId;
+
+    /**
      * @param string $CertName <p>证书名称，长度 1~32 个字符。</p>
      * @param string $CertText <p>证书内容，PEM 格式文本，需为 CA 证书。</p>
      * @param string $VerifyCertText <p>验证证书内容，PEM 格式文本。须由所上传的 CA 签发，且 CN 为 sha256(&quot;iothub_主账号Uin&quot;) 的小写十六进制值，用于验证您持有 CA 私钥。</p>
+     * @param string $InstanceId <p>实例 ID，选填。长度不超过 64 个字符。</p>
      */
     function __construct()
     {
@@ -72,6 +80,10 @@ class CreatePrivateCARequest extends AbstractModel
 
         if (array_key_exists("VerifyCertText",$param) and $param["VerifyCertText"] !== null) {
             $this->VerifyCertText = $param["VerifyCertText"];
+        }
+
+        if (array_key_exists("InstanceId",$param) and $param["InstanceId"] !== null) {
+            $this->InstanceId = $param["InstanceId"];
         }
     }
 }

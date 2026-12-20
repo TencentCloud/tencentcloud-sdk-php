@@ -20,24 +20,24 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeUnHandleEventTabList请求参数结构体
  *
- * @method string getStartTime() 获取开始时间
- * @method void setStartTime(string $StartTime) 设置开始时间
  * @method string getEndTime() 获取结束时间
  * @method void setEndTime(string $EndTime) 设置结束时间
+ * @method string getStartTime() 获取开始时间
+ * @method void setStartTime(string $StartTime) 设置开始时间
  * @method string getAssetID() 获取查询示例ID
  * @method void setAssetID(string $AssetID) 设置查询示例ID
  */
 class DescribeUnHandleEventTabListRequest extends AbstractModel
 {
     /**
-     * @var string 开始时间
-     */
-    public $StartTime;
-
-    /**
      * @var string 结束时间
      */
     public $EndTime;
+
+    /**
+     * @var string 开始时间
+     */
+    public $StartTime;
 
     /**
      * @var string 查询示例ID
@@ -45,8 +45,8 @@ class DescribeUnHandleEventTabListRequest extends AbstractModel
     public $AssetID;
 
     /**
-     * @param string $StartTime 开始时间
      * @param string $EndTime 结束时间
+     * @param string $StartTime 开始时间
      * @param string $AssetID 查询示例ID
      */
     function __construct()
@@ -62,12 +62,12 @@ class DescribeUnHandleEventTabListRequest extends AbstractModel
         if ($param === null) {
             return;
         }
-        if (array_key_exists("StartTime",$param) and $param["StartTime"] !== null) {
-            $this->StartTime = $param["StartTime"];
-        }
-
         if (array_key_exists("EndTime",$param) and $param["EndTime"] !== null) {
             $this->EndTime = $param["EndTime"];
+        }
+
+        if (array_key_exists("StartTime",$param) and $param["StartTime"] !== null) {
+            $this->StartTime = $param["StartTime"];
         }
 
         if (array_key_exists("AssetID",$param) and $param["AssetID"] !== null) {

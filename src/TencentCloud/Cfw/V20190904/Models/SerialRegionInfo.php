@@ -24,24 +24,24 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setRegion(string $Region) 设置<p>地域</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getWidth() 获取<p>分配带宽值 单位Mbps</p>
+ * @method integer getElasticBandwidth() 获取<p>弹性带宽上限，单位Mbps</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setWidth(integer $Width) 设置<p>分配带宽值 单位Mbps</p>
+ * @method void setElasticBandwidth(integer $ElasticBandwidth) 设置<p>弹性带宽上限，单位Mbps</p>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method integer getElasticSwitch() 获取<p>弹性开关</p>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setElasticSwitch(integer $ElasticSwitch) 设置<p>弹性开关</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getElasticBandwidth() 获取<p>弹性带宽上限，单位Mbps</p>
-注意：此字段可能返回 null，表示取不到有效值。
- * @method void setElasticBandwidth(integer $ElasticBandwidth) 设置<p>弹性带宽上限，单位Mbps</p>
-注意：此字段可能返回 null，表示取不到有效值。
+ * @method integer getElasticTrafficSwitch() 获取<p>边界按流量弹性开关</p><p>取值范围：[0, 1]</p><p>默认值：0</p>
+ * @method void setElasticTrafficSwitch(integer $ElasticTrafficSwitch) 设置<p>边界按流量弹性开关</p><p>取值范围：[0, 1]</p><p>默认值：0</p>
  * @method integer getInFlowMax() 获取<p>七天入向峰值带宽，单位bps</p>
  * @method void setInFlowMax(integer $InFlowMax) 设置<p>七天入向峰值带宽，单位bps</p>
  * @method integer getOutFlowMax() 获取<p>七天出向峰值带宽，单位bps</p>
  * @method void setOutFlowMax(integer $OutFlowMax) 设置<p>七天出向峰值带宽，单位bps</p>
- * @method integer getElasticTrafficSwitch() 获取<p>边界按流量弹性开关</p><p>取值范围：[0, 1]</p><p>默认值：0</p>
- * @method void setElasticTrafficSwitch(integer $ElasticTrafficSwitch) 设置<p>边界按流量弹性开关</p><p>取值范围：[0, 1]</p><p>默认值：0</p>
+ * @method integer getWidth() 获取<p>分配带宽值 单位Mbps</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setWidth(integer $Width) 设置<p>分配带宽值 单位Mbps</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class SerialRegionInfo extends AbstractModel
 {
@@ -52,10 +52,10 @@ class SerialRegionInfo extends AbstractModel
     public $Region;
 
     /**
-     * @var integer <p>分配带宽值 单位Mbps</p>
+     * @var integer <p>弹性带宽上限，单位Mbps</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
-    public $Width;
+    public $ElasticBandwidth;
 
     /**
      * @var integer <p>弹性开关</p>
@@ -64,10 +64,9 @@ class SerialRegionInfo extends AbstractModel
     public $ElasticSwitch;
 
     /**
-     * @var integer <p>弹性带宽上限，单位Mbps</p>
-注意：此字段可能返回 null，表示取不到有效值。
+     * @var integer <p>边界按流量弹性开关</p><p>取值范围：[0, 1]</p><p>默认值：0</p>
      */
-    public $ElasticBandwidth;
+    public $ElasticTrafficSwitch;
 
     /**
      * @var integer <p>七天入向峰值带宽，单位bps</p>
@@ -80,22 +79,23 @@ class SerialRegionInfo extends AbstractModel
     public $OutFlowMax;
 
     /**
-     * @var integer <p>边界按流量弹性开关</p><p>取值范围：[0, 1]</p><p>默认值：0</p>
+     * @var integer <p>分配带宽值 单位Mbps</p>
+注意：此字段可能返回 null，表示取不到有效值。
      */
-    public $ElasticTrafficSwitch;
+    public $Width;
 
     /**
      * @param string $Region <p>地域</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $Width <p>分配带宽值 单位Mbps</p>
+     * @param integer $ElasticBandwidth <p>弹性带宽上限，单位Mbps</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param integer $ElasticSwitch <p>弹性开关</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $ElasticBandwidth <p>弹性带宽上限，单位Mbps</p>
-注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $ElasticTrafficSwitch <p>边界按流量弹性开关</p><p>取值范围：[0, 1]</p><p>默认值：0</p>
      * @param integer $InFlowMax <p>七天入向峰值带宽，单位bps</p>
      * @param integer $OutFlowMax <p>七天出向峰值带宽，单位bps</p>
-     * @param integer $ElasticTrafficSwitch <p>边界按流量弹性开关</p><p>取值范围：[0, 1]</p><p>默认值：0</p>
+     * @param integer $Width <p>分配带宽值 单位Mbps</p>
+注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
     {
@@ -114,16 +114,16 @@ class SerialRegionInfo extends AbstractModel
             $this->Region = $param["Region"];
         }
 
-        if (array_key_exists("Width",$param) and $param["Width"] !== null) {
-            $this->Width = $param["Width"];
+        if (array_key_exists("ElasticBandwidth",$param) and $param["ElasticBandwidth"] !== null) {
+            $this->ElasticBandwidth = $param["ElasticBandwidth"];
         }
 
         if (array_key_exists("ElasticSwitch",$param) and $param["ElasticSwitch"] !== null) {
             $this->ElasticSwitch = $param["ElasticSwitch"];
         }
 
-        if (array_key_exists("ElasticBandwidth",$param) and $param["ElasticBandwidth"] !== null) {
-            $this->ElasticBandwidth = $param["ElasticBandwidth"];
+        if (array_key_exists("ElasticTrafficSwitch",$param) and $param["ElasticTrafficSwitch"] !== null) {
+            $this->ElasticTrafficSwitch = $param["ElasticTrafficSwitch"];
         }
 
         if (array_key_exists("InFlowMax",$param) and $param["InFlowMax"] !== null) {
@@ -134,8 +134,8 @@ class SerialRegionInfo extends AbstractModel
             $this->OutFlowMax = $param["OutFlowMax"];
         }
 
-        if (array_key_exists("ElasticTrafficSwitch",$param) and $param["ElasticTrafficSwitch"] !== null) {
-            $this->ElasticTrafficSwitch = $param["ElasticTrafficSwitch"];
+        if (array_key_exists("Width",$param) and $param["Width"] !== null) {
+            $this->Width = $param["Width"];
         }
     }
 }

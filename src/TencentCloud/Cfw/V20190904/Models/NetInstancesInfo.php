@@ -20,17 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 网络实例信息
  *
+ * @method string getInstanceCidr() 获取网络cidr (多段以逗号分隔)
+ * @method void setInstanceCidr(string $InstanceCidr) 设置网络cidr (多段以逗号分隔)
  * @method string getInstanceId() 获取网络实例ID
  * @method void setInstanceId(string $InstanceId) 设置网络实例ID
  * @method string getInstanceName() 获取网络实例名称
  * @method void setInstanceName(string $InstanceName) 设置网络实例名称
- * @method string getInstanceCidr() 获取网络cidr (多段以逗号分隔)
- * @method void setInstanceCidr(string $InstanceCidr) 设置网络cidr (多段以逗号分隔)
  * @method string getRegion() 获取网络实例所在地域
  * @method void setRegion(string $Region) 设置网络实例所在地域
  */
 class NetInstancesInfo extends AbstractModel
 {
+    /**
+     * @var string 网络cidr (多段以逗号分隔)
+     */
+    public $InstanceCidr;
+
     /**
      * @var string 网络实例ID
      */
@@ -42,19 +47,14 @@ class NetInstancesInfo extends AbstractModel
     public $InstanceName;
 
     /**
-     * @var string 网络cidr (多段以逗号分隔)
-     */
-    public $InstanceCidr;
-
-    /**
      * @var string 网络实例所在地域
      */
     public $Region;
 
     /**
+     * @param string $InstanceCidr 网络cidr (多段以逗号分隔)
      * @param string $InstanceId 网络实例ID
      * @param string $InstanceName 网络实例名称
-     * @param string $InstanceCidr 网络cidr (多段以逗号分隔)
      * @param string $Region 网络实例所在地域
      */
     function __construct()
@@ -70,16 +70,16 @@ class NetInstancesInfo extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("InstanceCidr",$param) and $param["InstanceCidr"] !== null) {
+            $this->InstanceCidr = $param["InstanceCidr"];
+        }
+
         if (array_key_exists("InstanceId",$param) and $param["InstanceId"] !== null) {
             $this->InstanceId = $param["InstanceId"];
         }
 
         if (array_key_exists("InstanceName",$param) and $param["InstanceName"] !== null) {
             $this->InstanceName = $param["InstanceName"];
-        }
-
-        if (array_key_exists("InstanceCidr",$param) and $param["InstanceCidr"] !== null) {
-            $this->InstanceCidr = $param["InstanceCidr"];
         }
 
         if (array_key_exists("Region",$param) and $param["Region"] !== null) {

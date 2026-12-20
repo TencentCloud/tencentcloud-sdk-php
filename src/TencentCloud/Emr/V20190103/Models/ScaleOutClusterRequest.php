@@ -60,6 +60,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSubnetId(string $SubnetId) 设置<p>子网，默认是集群创建时的子网</p>
  * @method array getScaleOutServiceConfGroupsInfo() 获取<p>扩容指定配置组</p>
  * @method void setScaleOutServiceConfGroupsInfo(array $ScaleOutServiceConfGroupsInfo) 设置<p>扩容指定配置组</p>
+ * @method string getFromSharedResourceId() 获取<p>从指定共享资源池扩容</p>
+ * @method void setFromSharedResourceId(string $FromSharedResourceId) 设置<p>从指定共享资源池扩容</p>
  * @method NodeMark getNodeMarks() 获取<p>节点标记信息，当前只提供给tf平台使用</p>
  * @method void setNodeMarks(NodeMark $NodeMarks) 设置<p>节点标记信息，当前只提供给tf平台使用</p>
  * @method string getWarehouseName() 获取<p>扩容指定计算组名称</p>
@@ -170,6 +172,11 @@ class ScaleOutClusterRequest extends AbstractModel
     public $ScaleOutServiceConfGroupsInfo;
 
     /**
+     * @var string <p>从指定共享资源池扩容</p>
+     */
+    public $FromSharedResourceId;
+
+    /**
      * @var NodeMark <p>节点标记信息，当前只提供给tf平台使用</p>
      */
     public $NodeMarks;
@@ -205,6 +212,7 @@ class ScaleOutClusterRequest extends AbstractModel
      * @param string $Zone <p>实例所属的可用区，例如ap-guangzhou-1。该参数也可以通过调用<a href="https://cloud.tencent.com/document/product/213/15707">DescribeZones</a> 的返回值中的Zone字段来获取。</p>
      * @param string $SubnetId <p>子网，默认是集群创建时的子网</p>
      * @param array $ScaleOutServiceConfGroupsInfo <p>扩容指定配置组</p>
+     * @param string $FromSharedResourceId <p>从指定共享资源池扩容</p>
      * @param NodeMark $NodeMarks <p>节点标记信息，当前只提供给tf平台使用</p>
      * @param string $WarehouseName <p>扩容指定计算组名称</p>
      * @param integer $PartitionNumber <p>分区置放群组分区</p>
@@ -319,6 +327,10 @@ class ScaleOutClusterRequest extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->ScaleOutServiceConfGroupsInfo, $obj);
             }
+        }
+
+        if (array_key_exists("FromSharedResourceId",$param) and $param["FromSharedResourceId"] !== null) {
+            $this->FromSharedResourceId = $param["FromSharedResourceId"];
         }
 
         if (array_key_exists("NodeMarks",$param) and $param["NodeMarks"] !== null) {

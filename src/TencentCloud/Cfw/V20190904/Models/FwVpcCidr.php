@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * vpc的防火墙网段
  *
- * @method string getVpcId() 获取vpc的id
- * @method void setVpcId(string $VpcId) 设置vpc的id
  * @method string getFwCidr() 获取防火墙网段，最少/24的网段
  * @method void setFwCidr(string $FwCidr) 设置防火墙网段，最少/24的网段
+ * @method string getVpcId() 获取vpc的id
+ * @method void setVpcId(string $VpcId) 设置vpc的id
  */
 class FwVpcCidr extends AbstractModel
 {
-    /**
-     * @var string vpc的id
-     */
-    public $VpcId;
-
     /**
      * @var string 防火墙网段，最少/24的网段
      */
     public $FwCidr;
 
     /**
-     * @param string $VpcId vpc的id
+     * @var string vpc的id
+     */
+    public $VpcId;
+
+    /**
      * @param string $FwCidr 防火墙网段，最少/24的网段
+     * @param string $VpcId vpc的id
      */
     function __construct()
     {
@@ -54,12 +54,12 @@ class FwVpcCidr extends AbstractModel
         if ($param === null) {
             return;
         }
-        if (array_key_exists("VpcId",$param) and $param["VpcId"] !== null) {
-            $this->VpcId = $param["VpcId"];
-        }
-
         if (array_key_exists("FwCidr",$param) and $param["FwCidr"] !== null) {
             $this->FwCidr = $param["FwCidr"];
+        }
+
+        if (array_key_exists("VpcId",$param) and $param["VpcId"] !== null) {
+            $this->VpcId = $param["VpcId"];
         }
     }
 }

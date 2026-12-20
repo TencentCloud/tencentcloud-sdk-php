@@ -20,84 +20,43 @@ use TencentCloud\Common\AbstractModel;
 /**
  * VPC防火墙(组)及防火墙实例详情信息
  *
- * @method string getFwGroupId() 获取防火墙(组)ID
- * @method void setFwGroupId(string $FwGroupId) 设置防火墙(组)ID
- * @method string getFwGroupName() 获取防火墙(组)名称
- * @method void setFwGroupName(string $FwGroupName) 设置防火墙(组)名称
- * @method integer getFwSwitchNum() 获取防火墙组涉及到的开关个数
- * @method void setFwSwitchNum(integer $FwSwitchNum) 设置防火墙组涉及到的开关个数
- * @method array getRegionLst() 获取防火墙(组)部署的地域
- * @method void setRegionLst(array $RegionLst) 设置防火墙(组)部署的地域
- * @method integer getMode() 获取模式 1：CCN云联网模式；0：私有网络模式 2: sase 模式 3：ccn 高级模式 4: 私有网络(跨租户单边模式)
- * @method void setMode(integer $Mode) 设置模式 1：CCN云联网模式；0：私有网络模式 2: sase 模式 3：ccn 高级模式 4: 私有网络(跨租户单边模式)
- * @method integer getSwitchMode() 获取防火墙实例的开关模式 1: 单点互通 2: 多点互通 3: 全互通 4: 自定义路由
- * @method void setSwitchMode(integer $SwitchMode) 设置防火墙实例的开关模式 1: 单点互通 2: 多点互通 3: 全互通 4: 自定义路由
- * @method array getFwInstanceLst() 获取VPC防火墙实例卡片信息数组
- * @method void setFwInstanceLst(array $FwInstanceLst) 设置VPC防火墙实例卡片信息数组
- * @method integer getStatus() 获取防火墙(状态) 0：正常 1: 初始化或操作中
- * @method void setStatus(integer $Status) 设置防火墙(状态) 0：正常 1: 初始化或操作中
- * @method string getFwVpcCidr() 获取auto :自动选择
-如果为网段，则为用户自定义 192.168.0.0/20 
- * @method void setFwVpcCidr(string $FwVpcCidr) 设置auto :自动选择
-如果为网段，则为用户自定义 192.168.0.0/20 
+ * @method string getCcnId() 获取云联网模式下，实例关联的云联网id
+ * @method void setCcnId(string $CcnId) 设置云联网模式下，实例关联的云联网id
  * @method string getCdcId() 获取cdc专用集群场景时表示部署所属的cdc
  * @method void setCdcId(string $CdcId) 设置cdc专用集群场景时表示部署所属的cdc
  * @method string getCdcName() 获取cdc专用集群场景时表示cdc名称
  * @method void setCdcName(string $CdcName) 设置cdc专用集群场景时表示cdc名称
  * @method string getCrossUserMode() 获取跨租户模式 1管理员 2单边 0 非跨租户
  * @method void setCrossUserMode(string $CrossUserMode) 设置跨租户模式 1管理员 2单边 0 非跨租户
+ * @method string getFwGroupId() 获取防火墙(组)ID
+ * @method void setFwGroupId(string $FwGroupId) 设置防火墙(组)ID
+ * @method string getFwGroupName() 获取防火墙(组)名称
+ * @method void setFwGroupName(string $FwGroupName) 设置防火墙(组)名称
+ * @method array getFwInstanceLst() 获取VPC防火墙实例卡片信息数组
+ * @method void setFwInstanceLst(array $FwInstanceLst) 设置VPC防火墙实例卡片信息数组
+ * @method integer getFwSwitchNum() 获取防火墙组涉及到的开关个数
+ * @method void setFwSwitchNum(integer $FwSwitchNum) 设置防火墙组涉及到的开关个数
+ * @method string getFwVpcCidr() 获取auto :自动选择
+如果为网段，则为用户自定义 192.168.0.0/20 
+ * @method void setFwVpcCidr(string $FwVpcCidr) 设置auto :自动选择
+如果为网段，则为用户自定义 192.168.0.0/20 
+ * @method integer getMode() 获取模式 1：CCN云联网模式；0：私有网络模式 2: sase 模式 3：ccn 高级模式 4: 私有网络(跨租户单边模式)
+ * @method void setMode(integer $Mode) 设置模式 1：CCN云联网模式；0：私有网络模式 2: sase 模式 3：ccn 高级模式 4: 私有网络(跨租户单边模式)
  * @method integer getNeedSwitchCcnOverlap() 获取云联网模式下，当前实例是否需要开启重叠路由开关，1：需要开启，0：不需要开启
  * @method void setNeedSwitchCcnOverlap(integer $NeedSwitchCcnOverlap) 设置云联网模式下，当前实例是否需要开启重叠路由开关，1：需要开启，0：不需要开启
- * @method string getCcnId() 获取云联网模式下，实例关联的云联网id
- * @method void setCcnId(string $CcnId) 设置云联网模式下，实例关联的云联网id
+ * @method array getRegionLst() 获取防火墙(组)部署的地域
+ * @method void setRegionLst(array $RegionLst) 设置防火墙(组)部署的地域
+ * @method integer getStatus() 获取防火墙(状态) 0：正常 1: 初始化或操作中
+ * @method void setStatus(integer $Status) 设置防火墙(状态) 0：正常 1: 初始化或操作中
+ * @method integer getSwitchMode() 获取防火墙实例的开关模式 1: 单点互通 2: 多点互通 3: 全互通 4: 自定义路由
+ * @method void setSwitchMode(integer $SwitchMode) 设置防火墙实例的开关模式 1: 单点互通 2: 多点互通 3: 全互通 4: 自定义路由
  */
 class VpcFwGroupInfo extends AbstractModel
 {
     /**
-     * @var string 防火墙(组)ID
+     * @var string 云联网模式下，实例关联的云联网id
      */
-    public $FwGroupId;
-
-    /**
-     * @var string 防火墙(组)名称
-     */
-    public $FwGroupName;
-
-    /**
-     * @var integer 防火墙组涉及到的开关个数
-     */
-    public $FwSwitchNum;
-
-    /**
-     * @var array 防火墙(组)部署的地域
-     */
-    public $RegionLst;
-
-    /**
-     * @var integer 模式 1：CCN云联网模式；0：私有网络模式 2: sase 模式 3：ccn 高级模式 4: 私有网络(跨租户单边模式)
-     */
-    public $Mode;
-
-    /**
-     * @var integer 防火墙实例的开关模式 1: 单点互通 2: 多点互通 3: 全互通 4: 自定义路由
-     */
-    public $SwitchMode;
-
-    /**
-     * @var array VPC防火墙实例卡片信息数组
-     */
-    public $FwInstanceLst;
-
-    /**
-     * @var integer 防火墙(状态) 0：正常 1: 初始化或操作中
-     */
-    public $Status;
-
-    /**
-     * @var string auto :自动选择
-如果为网段，则为用户自定义 192.168.0.0/20 
-     */
-    public $FwVpcCidr;
+    public $CcnId;
 
     /**
      * @var string cdc专用集群场景时表示部署所属的cdc
@@ -115,31 +74,72 @@ class VpcFwGroupInfo extends AbstractModel
     public $CrossUserMode;
 
     /**
+     * @var string 防火墙(组)ID
+     */
+    public $FwGroupId;
+
+    /**
+     * @var string 防火墙(组)名称
+     */
+    public $FwGroupName;
+
+    /**
+     * @var array VPC防火墙实例卡片信息数组
+     */
+    public $FwInstanceLst;
+
+    /**
+     * @var integer 防火墙组涉及到的开关个数
+     */
+    public $FwSwitchNum;
+
+    /**
+     * @var string auto :自动选择
+如果为网段，则为用户自定义 192.168.0.0/20 
+     */
+    public $FwVpcCidr;
+
+    /**
+     * @var integer 模式 1：CCN云联网模式；0：私有网络模式 2: sase 模式 3：ccn 高级模式 4: 私有网络(跨租户单边模式)
+     */
+    public $Mode;
+
+    /**
      * @var integer 云联网模式下，当前实例是否需要开启重叠路由开关，1：需要开启，0：不需要开启
      */
     public $NeedSwitchCcnOverlap;
 
     /**
-     * @var string 云联网模式下，实例关联的云联网id
+     * @var array 防火墙(组)部署的地域
      */
-    public $CcnId;
+    public $RegionLst;
 
     /**
-     * @param string $FwGroupId 防火墙(组)ID
-     * @param string $FwGroupName 防火墙(组)名称
-     * @param integer $FwSwitchNum 防火墙组涉及到的开关个数
-     * @param array $RegionLst 防火墙(组)部署的地域
-     * @param integer $Mode 模式 1：CCN云联网模式；0：私有网络模式 2: sase 模式 3：ccn 高级模式 4: 私有网络(跨租户单边模式)
-     * @param integer $SwitchMode 防火墙实例的开关模式 1: 单点互通 2: 多点互通 3: 全互通 4: 自定义路由
-     * @param array $FwInstanceLst VPC防火墙实例卡片信息数组
-     * @param integer $Status 防火墙(状态) 0：正常 1: 初始化或操作中
-     * @param string $FwVpcCidr auto :自动选择
-如果为网段，则为用户自定义 192.168.0.0/20 
+     * @var integer 防火墙(状态) 0：正常 1: 初始化或操作中
+     */
+    public $Status;
+
+    /**
+     * @var integer 防火墙实例的开关模式 1: 单点互通 2: 多点互通 3: 全互通 4: 自定义路由
+     */
+    public $SwitchMode;
+
+    /**
+     * @param string $CcnId 云联网模式下，实例关联的云联网id
      * @param string $CdcId cdc专用集群场景时表示部署所属的cdc
      * @param string $CdcName cdc专用集群场景时表示cdc名称
      * @param string $CrossUserMode 跨租户模式 1管理员 2单边 0 非跨租户
+     * @param string $FwGroupId 防火墙(组)ID
+     * @param string $FwGroupName 防火墙(组)名称
+     * @param array $FwInstanceLst VPC防火墙实例卡片信息数组
+     * @param integer $FwSwitchNum 防火墙组涉及到的开关个数
+     * @param string $FwVpcCidr auto :自动选择
+如果为网段，则为用户自定义 192.168.0.0/20 
+     * @param integer $Mode 模式 1：CCN云联网模式；0：私有网络模式 2: sase 模式 3：ccn 高级模式 4: 私有网络(跨租户单边模式)
      * @param integer $NeedSwitchCcnOverlap 云联网模式下，当前实例是否需要开启重叠路由开关，1：需要开启，0：不需要开启
-     * @param string $CcnId 云联网模式下，实例关联的云联网id
+     * @param array $RegionLst 防火墙(组)部署的地域
+     * @param integer $Status 防火墙(状态) 0：正常 1: 初始化或操作中
+     * @param integer $SwitchMode 防火墙实例的开关模式 1: 单点互通 2: 多点互通 3: 全互通 4: 自定义路由
      */
     function __construct()
     {
@@ -154,45 +154,8 @@ class VpcFwGroupInfo extends AbstractModel
         if ($param === null) {
             return;
         }
-        if (array_key_exists("FwGroupId",$param) and $param["FwGroupId"] !== null) {
-            $this->FwGroupId = $param["FwGroupId"];
-        }
-
-        if (array_key_exists("FwGroupName",$param) and $param["FwGroupName"] !== null) {
-            $this->FwGroupName = $param["FwGroupName"];
-        }
-
-        if (array_key_exists("FwSwitchNum",$param) and $param["FwSwitchNum"] !== null) {
-            $this->FwSwitchNum = $param["FwSwitchNum"];
-        }
-
-        if (array_key_exists("RegionLst",$param) and $param["RegionLst"] !== null) {
-            $this->RegionLst = $param["RegionLst"];
-        }
-
-        if (array_key_exists("Mode",$param) and $param["Mode"] !== null) {
-            $this->Mode = $param["Mode"];
-        }
-
-        if (array_key_exists("SwitchMode",$param) and $param["SwitchMode"] !== null) {
-            $this->SwitchMode = $param["SwitchMode"];
-        }
-
-        if (array_key_exists("FwInstanceLst",$param) and $param["FwInstanceLst"] !== null) {
-            $this->FwInstanceLst = [];
-            foreach ($param["FwInstanceLst"] as $key => $value){
-                $obj = new VpcFwInstanceInfo();
-                $obj->deserialize($value);
-                array_push($this->FwInstanceLst, $obj);
-            }
-        }
-
-        if (array_key_exists("Status",$param) and $param["Status"] !== null) {
-            $this->Status = $param["Status"];
-        }
-
-        if (array_key_exists("FwVpcCidr",$param) and $param["FwVpcCidr"] !== null) {
-            $this->FwVpcCidr = $param["FwVpcCidr"];
+        if (array_key_exists("CcnId",$param) and $param["CcnId"] !== null) {
+            $this->CcnId = $param["CcnId"];
         }
 
         if (array_key_exists("CdcId",$param) and $param["CdcId"] !== null) {
@@ -207,12 +170,49 @@ class VpcFwGroupInfo extends AbstractModel
             $this->CrossUserMode = $param["CrossUserMode"];
         }
 
+        if (array_key_exists("FwGroupId",$param) and $param["FwGroupId"] !== null) {
+            $this->FwGroupId = $param["FwGroupId"];
+        }
+
+        if (array_key_exists("FwGroupName",$param) and $param["FwGroupName"] !== null) {
+            $this->FwGroupName = $param["FwGroupName"];
+        }
+
+        if (array_key_exists("FwInstanceLst",$param) and $param["FwInstanceLst"] !== null) {
+            $this->FwInstanceLst = [];
+            foreach ($param["FwInstanceLst"] as $key => $value){
+                $obj = new VpcFwInstanceInfo();
+                $obj->deserialize($value);
+                array_push($this->FwInstanceLst, $obj);
+            }
+        }
+
+        if (array_key_exists("FwSwitchNum",$param) and $param["FwSwitchNum"] !== null) {
+            $this->FwSwitchNum = $param["FwSwitchNum"];
+        }
+
+        if (array_key_exists("FwVpcCidr",$param) and $param["FwVpcCidr"] !== null) {
+            $this->FwVpcCidr = $param["FwVpcCidr"];
+        }
+
+        if (array_key_exists("Mode",$param) and $param["Mode"] !== null) {
+            $this->Mode = $param["Mode"];
+        }
+
         if (array_key_exists("NeedSwitchCcnOverlap",$param) and $param["NeedSwitchCcnOverlap"] !== null) {
             $this->NeedSwitchCcnOverlap = $param["NeedSwitchCcnOverlap"];
         }
 
-        if (array_key_exists("CcnId",$param) and $param["CcnId"] !== null) {
-            $this->CcnId = $param["CcnId"];
+        if (array_key_exists("RegionLst",$param) and $param["RegionLst"] !== null) {
+            $this->RegionLst = $param["RegionLst"];
+        }
+
+        if (array_key_exists("Status",$param) and $param["Status"] !== null) {
+            $this->Status = $param["Status"];
+        }
+
+        if (array_key_exists("SwitchMode",$param) and $param["SwitchMode"] !== null) {
+            $this->SwitchMode = $param["SwitchMode"];
         }
     }
 }

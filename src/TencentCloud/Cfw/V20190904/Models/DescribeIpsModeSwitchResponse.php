@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeIpsModeSwitch返回参数结构体
  *
- * @method ModeInfo getData() 获取// Mode 取值校验：0-观察模式, 1-拦截模式, 2-严格模式
- * @method void setData(ModeInfo $Data) 设置// Mode 取值校验：0-观察模式, 1-拦截模式, 2-严格模式
+ * @method ModeInfo getData() 获取入侵防御防护模式信息
+ * @method void setData(ModeInfo $Data) 设置入侵防御防护模式信息
  * @method integer getReturnCode() 获取0 成功 非0失败
  * @method void setReturnCode(integer $ReturnCode) 设置0 成功 非0失败
  * @method string getReturnMsg() 获取success 成功 其他失败
@@ -32,7 +32,7 @@ use TencentCloud\Common\AbstractModel;
 class DescribeIpsModeSwitchResponse extends AbstractModel
 {
     /**
-     * @var ModeInfo // Mode 取值校验：0-观察模式, 1-拦截模式, 2-严格模式
+     * @var ModeInfo 入侵防御防护模式信息
      */
     public $Data;
 
@@ -52,7 +52,7 @@ class DescribeIpsModeSwitchResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param ModeInfo $Data // Mode 取值校验：0-观察模式, 1-拦截模式, 2-严格模式
+     * @param ModeInfo $Data 入侵防御防护模式信息
      * @param integer $ReturnCode 0 成功 非0失败
      * @param string $ReturnMsg success 成功 其他失败
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。

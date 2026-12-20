@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeIPStatusList请求参数结构体
  *
- * @method array getIPList() 获取资产Id
- * @method void setIPList(array $IPList) 设置资产Id
+ * @method array getIPList() 获取待查询防护状态的公网 IP 地址列表
+ * @method void setIPList(array $IPList) 设置待查询防护状态的公网 IP 地址列表
  */
 class DescribeIPStatusListRequest extends AbstractModel
 {
     /**
-     * @var array 资产Id
+     * @var array 待查询防护状态的公网 IP 地址列表
      */
     public $IPList;
 
     /**
-     * @param array $IPList 资产Id
+     * @param array $IPList 待查询防护状态的公网 IP 地址列表
      */
     function __construct()
     {

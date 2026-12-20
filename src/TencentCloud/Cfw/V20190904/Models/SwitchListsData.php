@@ -20,54 +20,39 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 防火墙开关列表对象
  *
- * @method string getPublicIp() 获取公网IP
- * @method void setPublicIp(string $PublicIp) 设置公网IP
- * @method string getIntranetIp() 获取内网IP
- * @method void setIntranetIp(string $IntranetIp) 设置内网IP
- * @method string getInstanceName() 获取实例名
- * @method void setInstanceName(string $InstanceName) 设置实例名
- * @method string getInstanceId() 获取实例ID
- * @method void setInstanceId(string $InstanceId) 设置实例ID
- * @method string getAssetType() 获取资产类型
- * @method void setAssetType(string $AssetType) 设置资产类型
  * @method string getArea() 获取地域
  * @method void setArea(string $Area) 设置地域
- * @method integer getSwitch() 获取防火墙开关
- * @method void setSwitch(integer $Switch) 设置防火墙开关
+ * @method string getAssetType() 获取资产类型
+ * @method void setAssetType(string $AssetType) 设置资产类型
  * @method integer getId() 获取id值
  * @method void setId(integer $Id) 设置id值
- * @method integer getPublicIpType() 获取公网 IP 类型
- * @method void setPublicIpType(integer $PublicIpType) 设置公网 IP 类型
- * @method integer getPortTimes() 获取风险端口数
- * @method void setPortTimes(integer $PortTimes) 设置风险端口数
+ * @method string getInstanceId() 获取实例ID
+ * @method void setInstanceId(string $InstanceId) 设置实例ID
+ * @method string getInstanceName() 获取实例名
+ * @method void setInstanceName(string $InstanceName) 设置实例名
+ * @method string getIntranetIp() 获取内网IP
+ * @method void setIntranetIp(string $IntranetIp) 设置内网IP
  * @method string getLastTime() 获取最近扫描时间
  * @method void setLastTime(string $LastTime) 设置最近扫描时间
+ * @method integer getPortTimes() 获取风险端口数
+ * @method void setPortTimes(integer $PortTimes) 设置风险端口数
+ * @method string getPublicIp() 获取公网IP
+ * @method void setPublicIp(string $PublicIp) 设置公网IP
+ * @method integer getPublicIpType() 获取公网 IP 类型
+ * @method void setPublicIpType(integer $PublicIpType) 设置公网 IP 类型
  * @method string getScanMode() 获取扫描深度
  * @method void setScanMode(string $ScanMode) 设置扫描深度
  * @method integer getScanStatus() 获取扫描状态
  * @method void setScanStatus(integer $ScanStatus) 设置扫描状态
+ * @method integer getSwitch() 获取防火墙开关
+ * @method void setSwitch(integer $Switch) 设置防火墙开关
  */
 class SwitchListsData extends AbstractModel
 {
     /**
-     * @var string 公网IP
+     * @var string 地域
      */
-    public $PublicIp;
-
-    /**
-     * @var string 内网IP
-     */
-    public $IntranetIp;
-
-    /**
-     * @var string 实例名
-     */
-    public $InstanceName;
-
-    /**
-     * @var string 实例ID
-     */
-    public $InstanceId;
+    public $Area;
 
     /**
      * @var string 资产类型
@@ -75,24 +60,29 @@ class SwitchListsData extends AbstractModel
     public $AssetType;
 
     /**
-     * @var string 地域
-     */
-    public $Area;
-
-    /**
-     * @var integer 防火墙开关
-     */
-    public $Switch;
-
-    /**
      * @var integer id值
      */
     public $Id;
 
     /**
-     * @var integer 公网 IP 类型
+     * @var string 实例ID
      */
-    public $PublicIpType;
+    public $InstanceId;
+
+    /**
+     * @var string 实例名
+     */
+    public $InstanceName;
+
+    /**
+     * @var string 内网IP
+     */
+    public $IntranetIp;
+
+    /**
+     * @var string 最近扫描时间
+     */
+    public $LastTime;
 
     /**
      * @var integer 风险端口数
@@ -100,9 +90,14 @@ class SwitchListsData extends AbstractModel
     public $PortTimes;
 
     /**
-     * @var string 最近扫描时间
+     * @var string 公网IP
      */
-    public $LastTime;
+    public $PublicIp;
+
+    /**
+     * @var integer 公网 IP 类型
+     */
+    public $PublicIpType;
 
     /**
      * @var string 扫描深度
@@ -115,19 +110,24 @@ class SwitchListsData extends AbstractModel
     public $ScanStatus;
 
     /**
-     * @param string $PublicIp 公网IP
-     * @param string $IntranetIp 内网IP
-     * @param string $InstanceName 实例名
-     * @param string $InstanceId 实例ID
-     * @param string $AssetType 资产类型
+     * @var integer 防火墙开关
+     */
+    public $Switch;
+
+    /**
      * @param string $Area 地域
-     * @param integer $Switch 防火墙开关
+     * @param string $AssetType 资产类型
      * @param integer $Id id值
-     * @param integer $PublicIpType 公网 IP 类型
-     * @param integer $PortTimes 风险端口数
+     * @param string $InstanceId 实例ID
+     * @param string $InstanceName 实例名
+     * @param string $IntranetIp 内网IP
      * @param string $LastTime 最近扫描时间
+     * @param integer $PortTimes 风险端口数
+     * @param string $PublicIp 公网IP
+     * @param integer $PublicIpType 公网 IP 类型
      * @param string $ScanMode 扫描深度
      * @param integer $ScanStatus 扫描状态
+     * @param integer $Switch 防火墙开关
      */
     function __construct()
     {
@@ -142,48 +142,44 @@ class SwitchListsData extends AbstractModel
         if ($param === null) {
             return;
         }
-        if (array_key_exists("PublicIp",$param) and $param["PublicIp"] !== null) {
-            $this->PublicIp = $param["PublicIp"];
-        }
-
-        if (array_key_exists("IntranetIp",$param) and $param["IntranetIp"] !== null) {
-            $this->IntranetIp = $param["IntranetIp"];
-        }
-
-        if (array_key_exists("InstanceName",$param) and $param["InstanceName"] !== null) {
-            $this->InstanceName = $param["InstanceName"];
-        }
-
-        if (array_key_exists("InstanceId",$param) and $param["InstanceId"] !== null) {
-            $this->InstanceId = $param["InstanceId"];
+        if (array_key_exists("Area",$param) and $param["Area"] !== null) {
+            $this->Area = $param["Area"];
         }
 
         if (array_key_exists("AssetType",$param) and $param["AssetType"] !== null) {
             $this->AssetType = $param["AssetType"];
         }
 
-        if (array_key_exists("Area",$param) and $param["Area"] !== null) {
-            $this->Area = $param["Area"];
-        }
-
-        if (array_key_exists("Switch",$param) and $param["Switch"] !== null) {
-            $this->Switch = $param["Switch"];
-        }
-
         if (array_key_exists("Id",$param) and $param["Id"] !== null) {
             $this->Id = $param["Id"];
         }
 
-        if (array_key_exists("PublicIpType",$param) and $param["PublicIpType"] !== null) {
-            $this->PublicIpType = $param["PublicIpType"];
+        if (array_key_exists("InstanceId",$param) and $param["InstanceId"] !== null) {
+            $this->InstanceId = $param["InstanceId"];
+        }
+
+        if (array_key_exists("InstanceName",$param) and $param["InstanceName"] !== null) {
+            $this->InstanceName = $param["InstanceName"];
+        }
+
+        if (array_key_exists("IntranetIp",$param) and $param["IntranetIp"] !== null) {
+            $this->IntranetIp = $param["IntranetIp"];
+        }
+
+        if (array_key_exists("LastTime",$param) and $param["LastTime"] !== null) {
+            $this->LastTime = $param["LastTime"];
         }
 
         if (array_key_exists("PortTimes",$param) and $param["PortTimes"] !== null) {
             $this->PortTimes = $param["PortTimes"];
         }
 
-        if (array_key_exists("LastTime",$param) and $param["LastTime"] !== null) {
-            $this->LastTime = $param["LastTime"];
+        if (array_key_exists("PublicIp",$param) and $param["PublicIp"] !== null) {
+            $this->PublicIp = $param["PublicIp"];
+        }
+
+        if (array_key_exists("PublicIpType",$param) and $param["PublicIpType"] !== null) {
+            $this->PublicIpType = $param["PublicIpType"];
         }
 
         if (array_key_exists("ScanMode",$param) and $param["ScanMode"] !== null) {
@@ -192,6 +188,10 @@ class SwitchListsData extends AbstractModel
 
         if (array_key_exists("ScanStatus",$param) and $param["ScanStatus"] !== null) {
             $this->ScanStatus = $param["ScanStatus"];
+        }
+
+        if (array_key_exists("Switch",$param) and $param["Switch"] !== null) {
+            $this->Switch = $param["Switch"];
         }
     }
 }

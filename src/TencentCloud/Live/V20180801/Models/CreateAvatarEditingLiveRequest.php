@@ -28,6 +28,14 @@ use TencentCloud\Common\AbstractModel;
  * @method void setEditingType(string $EditingType) 设置<p>支持的编辑类型</p><p>枚举值：</p><ul><li>style_transfer： 整体风格迁移</li><li>virtual_tryon： 虚拟试穿</li><li>subject_replacement： 主体替换</li><li>background_replacement： 背景替换</li></ul><p>默认值：style_transfer</p>
  * @method string getPublishCdnUrl() 获取<p>转推给cdn的url地址</p>
  * @method void setPublishCdnUrl(string $PublishCdnUrl) 设置<p>转推给cdn的url地址</p>
+ * @method string getModel() 获取<p>实时编辑模型</p><p>枚举值：</p><ul><li>V-avatar-s2： avatar-s2</li><li>V-avatar-s3： avatar-s3</li></ul><p>默认值：V-avatar-s2</p>
+ * @method void setModel(string $Model) 设置<p>实时编辑模型</p><p>枚举值：</p><ul><li>V-avatar-s2： avatar-s2</li><li>V-avatar-s3： avatar-s3</li></ul><p>默认值：V-avatar-s2</p>
+ * @method array getImageUrls() 获取<p>编辑所需要的源图片</p>
+ * @method void setImageUrls(array $ImageUrls) 设置<p>编辑所需要的源图片</p>
+ * @method string getPrompt() 获取<p>想编辑的内容提示词</p>
+ * @method void setPrompt(string $Prompt) 设置<p>想编辑的内容提示词</p>
+ * @method string getEnhance() 获取<p>表示开启提示词增强，平台先增强提示词，再开始编辑。</p><p>枚举值：</p><ul><li>true： 开启提示词增强</li><li>false： 关闭提示词增强</li></ul><p>直接使用传入的 prompt。 省略或 null 时默认为 true； 已使用增强接口返回的 prompt 时，传 false，避免重复增强</p>
+ * @method void setEnhance(string $Enhance) 设置<p>表示开启提示词增强，平台先增强提示词，再开始编辑。</p><p>枚举值：</p><ul><li>true： 开启提示词增强</li><li>false： 关闭提示词增强</li></ul><p>直接使用传入的 prompt。 省略或 null 时默认为 true； 已使用增强接口返回的 prompt 时，传 false，避免重复增强</p>
  */
 class CreateAvatarEditingLiveRequest extends AbstractModel
 {
@@ -52,10 +60,34 @@ class CreateAvatarEditingLiveRequest extends AbstractModel
     public $PublishCdnUrl;
 
     /**
+     * @var string <p>实时编辑模型</p><p>枚举值：</p><ul><li>V-avatar-s2： avatar-s2</li><li>V-avatar-s3： avatar-s3</li></ul><p>默认值：V-avatar-s2</p>
+     */
+    public $Model;
+
+    /**
+     * @var array <p>编辑所需要的源图片</p>
+     */
+    public $ImageUrls;
+
+    /**
+     * @var string <p>想编辑的内容提示词</p>
+     */
+    public $Prompt;
+
+    /**
+     * @var string <p>表示开启提示词增强，平台先增强提示词，再开始编辑。</p><p>枚举值：</p><ul><li>true： 开启提示词增强</li><li>false： 关闭提示词增强</li></ul><p>直接使用传入的 prompt。 省略或 null 时默认为 true； 已使用增强接口返回的 prompt 时，传 false，避免重复增强</p>
+     */
+    public $Enhance;
+
+    /**
      * @param string $ChannelId <p>通道ID，这里是待编辑的直播流的源ID</p>
      * @param string $ImageUrl <p>各种编辑场景的参考图</p>
      * @param string $EditingType <p>支持的编辑类型</p><p>枚举值：</p><ul><li>style_transfer： 整体风格迁移</li><li>virtual_tryon： 虚拟试穿</li><li>subject_replacement： 主体替换</li><li>background_replacement： 背景替换</li></ul><p>默认值：style_transfer</p>
      * @param string $PublishCdnUrl <p>转推给cdn的url地址</p>
+     * @param string $Model <p>实时编辑模型</p><p>枚举值：</p><ul><li>V-avatar-s2： avatar-s2</li><li>V-avatar-s3： avatar-s3</li></ul><p>默认值：V-avatar-s2</p>
+     * @param array $ImageUrls <p>编辑所需要的源图片</p>
+     * @param string $Prompt <p>想编辑的内容提示词</p>
+     * @param string $Enhance <p>表示开启提示词增强，平台先增强提示词，再开始编辑。</p><p>枚举值：</p><ul><li>true： 开启提示词增强</li><li>false： 关闭提示词增强</li></ul><p>直接使用传入的 prompt。 省略或 null 时默认为 true； 已使用增强接口返回的 prompt 时，传 false，避免重复增强</p>
      */
     function __construct()
     {
@@ -84,6 +116,22 @@ class CreateAvatarEditingLiveRequest extends AbstractModel
 
         if (array_key_exists("PublishCdnUrl",$param) and $param["PublishCdnUrl"] !== null) {
             $this->PublishCdnUrl = $param["PublishCdnUrl"];
+        }
+
+        if (array_key_exists("Model",$param) and $param["Model"] !== null) {
+            $this->Model = $param["Model"];
+        }
+
+        if (array_key_exists("ImageUrls",$param) and $param["ImageUrls"] !== null) {
+            $this->ImageUrls = $param["ImageUrls"];
+        }
+
+        if (array_key_exists("Prompt",$param) and $param["Prompt"] !== null) {
+            $this->Prompt = $param["Prompt"];
+        }
+
+        if (array_key_exists("Enhance",$param) and $param["Enhance"] !== null) {
+            $this->Enhance = $param["Enhance"];
         }
     }
 }

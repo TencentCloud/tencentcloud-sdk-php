@@ -18,7 +18,7 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 镜像关联主机资产
+ * 镜像关联容器资产
  *
  * @method string getContainerId() 获取<p>容器id</p>
  * @method void setContainerId(string $ContainerId) 设置<p>容器id</p>
@@ -46,6 +46,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPodId(string $PodId) 设置<p>Pod唯一id</p>
  * @method string getClusterCaMd5() 获取<p>集群唯一Id</p>
  * @method void setClusterCaMd5(string $ClusterCaMd5) 设置<p>集群唯一Id</p>
+ * @method string getContainerStatus() 获取<p>容器资产状态</p><p>枚举值：</p><ul><li>Running： 运行中</li><li>Unknown： 未知</li></ul>
+ * @method void setContainerStatus(string $ContainerStatus) 设置<p>容器资产状态</p><p>枚举值：</p><ul><li>Running： 运行中</li><li>Unknown： 未知</li></ul>
  */
 class ImageAssociatedContainer extends AbstractModel
 {
@@ -115,6 +117,11 @@ class ImageAssociatedContainer extends AbstractModel
     public $ClusterCaMd5;
 
     /**
+     * @var string <p>容器资产状态</p><p>枚举值：</p><ul><li>Running： 运行中</li><li>Unknown： 未知</li></ul>
+     */
+    public $ContainerStatus;
+
+    /**
      * @param string $ContainerId <p>容器id</p>
      * @param string $ContainerName <p>容器名</p>
      * @param string $PodName <p>pod名</p>
@@ -128,6 +135,7 @@ class ImageAssociatedContainer extends AbstractModel
      * @param string $Cmd <p>镜像cmd</p>
      * @param string $PodId <p>Pod唯一id</p>
      * @param string $ClusterCaMd5 <p>集群唯一Id</p>
+     * @param string $ContainerStatus <p>容器资产状态</p><p>枚举值：</p><ul><li>Running： 运行中</li><li>Unknown： 未知</li></ul>
      */
     function __construct()
     {
@@ -192,6 +200,10 @@ class ImageAssociatedContainer extends AbstractModel
 
         if (array_key_exists("ClusterCaMd5",$param) and $param["ClusterCaMd5"] !== null) {
             $this->ClusterCaMd5 = $param["ClusterCaMd5"];
+        }
+
+        if (array_key_exists("ContainerStatus",$param) and $param["ContainerStatus"] !== null) {
+            $this->ContainerStatus = $param["ContainerStatus"];
         }
     }
 }

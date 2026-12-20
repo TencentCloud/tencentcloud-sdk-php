@@ -34,6 +34,17 @@ use TencentCloud\Tokenhub\V20260322\Models as Models;
 
 在指定术语库下批量创建术语条目。单次最多创建 100 条。
 单个术语库默认最多总共可以创建10000个术语对
+ * @method Models\CreateLogUsageDetailExportResponse CreateLogUsageDetailExport(Models\CreateLogUsageDetailExportRequest $req) 创建 TokenHub / TokenPlan 调用明细的异步导出任务。
+
+用于将调用明细导出为 CSV 文件，导出内容与 DescribeLogUsageDetail 列表一致（相同的筛选条件），并额外包含 is_postpaid（是否后付费）与 settlement_status（结算状态）两列。
+
+任务创建成功后返回 ExportId，前端通过 DescribeLogUsageDetailExport 轮询任务状态，状态为 Completed 时返回下载链接（COS 签名地址，1 小时有效）。
+
+约束说明：
+- 可导出时间跨度上限为主题实际保留期（通过 DescribeLogUsageDetailExport 的 RetentionDays 获知），超出保留期的部分会被自动裁剪，并在响应中通过 Truncated 标记
+- 若请求的时间范围完全早于保留期，返回 InvalidParameter
+- 导出为异步任务，单次数据量较大时耗时为分钟级，请轮询获取结果
+- 结算状态需调用 billing-api 查询，若其不可用则该列留空，不影响导出本身
  * @method Models\CreateTokenPlanApiKeysResponse CreateTokenPlanApiKeys(Models\CreateTokenPlanApiKeysRequest $req) 批量创建 TokenPlan APIKey。
 
 传入名称前缀和数量，自动按 {ApiKeyName}-{序号} 格式生成名称（如 aaa-1, aaa-2）。允许同名。支持部分成功，最多 100 条。

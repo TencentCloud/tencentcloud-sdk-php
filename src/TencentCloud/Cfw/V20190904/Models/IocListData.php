@@ -20,24 +20,24 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 封禁放通IOC列表
  *
- * @method string getIP() 获取待处置IP地址，IP/Domain字段二选一
- * @method void setIP(string $IP) 设置待处置IP地址，IP/Domain字段二选一
  * @method integer getDirection() 获取只能为0或者1   0代表出站 1代表入站
  * @method void setDirection(integer $Direction) 设置只能为0或者1   0代表出站 1代表入站
+ * @method string getIP() 获取待处置IP地址，IP/Domain字段二选一
+ * @method void setIP(string $IP) 设置待处置IP地址，IP/Domain字段二选一
  * @method string getDomain() 获取待处置域名，IP/Domain字段二选一
  * @method void setDomain(string $Domain) 设置待处置域名，IP/Domain字段二选一
  */
 class IocListData extends AbstractModel
 {
     /**
-     * @var string 待处置IP地址，IP/Domain字段二选一
-     */
-    public $IP;
-
-    /**
      * @var integer 只能为0或者1   0代表出站 1代表入站
      */
     public $Direction;
+
+    /**
+     * @var string 待处置IP地址，IP/Domain字段二选一
+     */
+    public $IP;
 
     /**
      * @var string 待处置域名，IP/Domain字段二选一
@@ -45,8 +45,8 @@ class IocListData extends AbstractModel
     public $Domain;
 
     /**
-     * @param string $IP 待处置IP地址，IP/Domain字段二选一
      * @param integer $Direction 只能为0或者1   0代表出站 1代表入站
+     * @param string $IP 待处置IP地址，IP/Domain字段二选一
      * @param string $Domain 待处置域名，IP/Domain字段二选一
      */
     function __construct()
@@ -62,12 +62,12 @@ class IocListData extends AbstractModel
         if ($param === null) {
             return;
         }
-        if (array_key_exists("IP",$param) and $param["IP"] !== null) {
-            $this->IP = $param["IP"];
-        }
-
         if (array_key_exists("Direction",$param) and $param["Direction"] !== null) {
             $this->Direction = $param["Direction"];
+        }
+
+        if (array_key_exists("IP",$param) and $param["IP"] !== null) {
+            $this->IP = $param["IP"];
         }
 
         if (array_key_exists("Domain",$param) and $param["Domain"] !== null) {

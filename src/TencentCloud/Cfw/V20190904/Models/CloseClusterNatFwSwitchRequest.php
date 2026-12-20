@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CloseClusterNatFwSwitch请求参数结构体
  *
+ * @method string getCcnId() 获取<p>云联网实例ID，可通过云联网 DescribeCcns 接口查询获取，或在云联网控制台查看</p>
+ * @method void setCcnId(string $CcnId) 设置<p>云联网实例ID，可通过云联网 DescribeCcns 接口查询获取，或在云联网控制台查看</p>
  * @method string getNatInsId() 获取<p>NAT防火墙实例ID</p>
  * @method void setNatInsId(string $NatInsId) 设置<p>NAT防火墙实例ID</p>
- * @method string getCcnId() 获取<p>云联网实例ID</p>
- * @method void setCcnId(string $CcnId) 设置<p>云联网实例ID</p>
  */
 class CloseClusterNatFwSwitchRequest extends AbstractModel
 {
+    /**
+     * @var string <p>云联网实例ID，可通过云联网 DescribeCcns 接口查询获取，或在云联网控制台查看</p>
+     */
+    public $CcnId;
+
     /**
      * @var string <p>NAT防火墙实例ID</p>
      */
     public $NatInsId;
 
     /**
-     * @var string <p>云联网实例ID</p>
-     */
-    public $CcnId;
-
-    /**
+     * @param string $CcnId <p>云联网实例ID，可通过云联网 DescribeCcns 接口查询获取，或在云联网控制台查看</p>
      * @param string $NatInsId <p>NAT防火墙实例ID</p>
-     * @param string $CcnId <p>云联网实例ID</p>
      */
     function __construct()
     {
@@ -54,12 +54,12 @@ class CloseClusterNatFwSwitchRequest extends AbstractModel
         if ($param === null) {
             return;
         }
-        if (array_key_exists("NatInsId",$param) and $param["NatInsId"] !== null) {
-            $this->NatInsId = $param["NatInsId"];
-        }
-
         if (array_key_exists("CcnId",$param) and $param["CcnId"] !== null) {
             $this->CcnId = $param["CcnId"];
+        }
+
+        if (array_key_exists("NatInsId",$param) and $param["NatInsId"] !== null) {
+            $this->NatInsId = $param["NatInsId"];
         }
     }
 }

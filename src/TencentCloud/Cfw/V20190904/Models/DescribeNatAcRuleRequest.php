@@ -24,18 +24,18 @@ use TencentCloud\Common\AbstractModel;
  * @method void setLimit(integer $Limit) 设置<p>每页条数</p>
  * @method integer getOffset() 获取<p>偏移值</p>
  * @method void setOffset(integer $Offset) 设置<p>偏移值</p>
- * @method string getIndex() 获取<p>需要查询的索引，特定场景使用，可不填</p>
- * @method void setIndex(string $Index) 设置<p>需要查询的索引，特定场景使用，可不填</p>
- * @method array getFilters() 获取<p>过滤条件组合，Direction 为0时表述查询出向规则，为1时表示查询入向规则</p>
- * @method void setFilters(array $Filters) 设置<p>过滤条件组合，Direction 为0时表述查询出向规则，为1时表示查询入向规则</p>
- * @method string getStartTime() 获取<p>检索的起始时间，规则创建时间，可不传</p><p>参数格式：2022-07-27 16:00:00</p>
- * @method void setStartTime(string $StartTime) 设置<p>检索的起始时间，规则创建时间，可不传</p><p>参数格式：2022-07-27 16:00:00</p>
- * @method string getEndTime() 获取<p>检索的截止时间，规则创建时间，可不传</p><p>参数格式：2022-07-27 16:00:00</p>
- * @method void setEndTime(string $EndTime) 设置<p>检索的截止时间，规则创建时间，可不传</p><p>参数格式：2022-07-27 16:00:00</p>
- * @method string getOrder() 获取<p>desc：降序；asc：升序。根据By字段的值进行排序，这里传参的话则By也必须有值，默认为asc</p>
- * @method void setOrder(string $Order) 设置<p>desc：降序；asc：升序。根据By字段的值进行排序，这里传参的话则By也必须有值，默认为asc</p>
  * @method string getBy() 获取<p>排序所用到的字段，默认为sequence</p>
  * @method void setBy(string $By) 设置<p>排序所用到的字段，默认为sequence</p>
+ * @method string getEndTime() 获取<p>检索的截止时间，规则创建时间，可不传</p><p>参数格式：2022-07-27 16:00:00</p>
+ * @method void setEndTime(string $EndTime) 设置<p>检索的截止时间，规则创建时间，可不传</p><p>参数格式：2022-07-27 16:00:00</p>
+ * @method array getFilters() 获取<p>过滤条件组合，Direction 为0时表示查询出向规则，为1时表示查询入向规则</p>
+ * @method void setFilters(array $Filters) 设置<p>过滤条件组合，Direction 为0时表示查询出向规则，为1时表示查询入向规则</p>
+ * @method string getIndex() 获取<p>需要查询的索引，特定场景使用，可不填</p>
+ * @method void setIndex(string $Index) 设置<p>需要查询的索引，特定场景使用，可不填</p>
+ * @method string getOrder() 获取<p>desc：降序；asc：升序。根据By字段的值进行排序，这里传参的话则By也必须有值，默认为asc</p>
+ * @method void setOrder(string $Order) 设置<p>desc：降序；asc：升序。根据By字段的值进行排序，这里传参的话则By也必须有值，默认为asc</p>
+ * @method string getStartTime() 获取<p>检索的起始时间，规则创建时间，可不传</p><p>参数格式：2022-07-27 16:00:00</p>
+ * @method void setStartTime(string $StartTime) 设置<p>检索的起始时间，规则创建时间，可不传</p><p>参数格式：2022-07-27 16:00:00</p>
  */
 class DescribeNatAcRuleRequest extends AbstractModel
 {
@@ -50,19 +50,9 @@ class DescribeNatAcRuleRequest extends AbstractModel
     public $Offset;
 
     /**
-     * @var string <p>需要查询的索引，特定场景使用，可不填</p>
+     * @var string <p>排序所用到的字段，默认为sequence</p>
      */
-    public $Index;
-
-    /**
-     * @var array <p>过滤条件组合，Direction 为0时表述查询出向规则，为1时表示查询入向规则</p>
-     */
-    public $Filters;
-
-    /**
-     * @var string <p>检索的起始时间，规则创建时间，可不传</p><p>参数格式：2022-07-27 16:00:00</p>
-     */
-    public $StartTime;
+    public $By;
 
     /**
      * @var string <p>检索的截止时间，规则创建时间，可不传</p><p>参数格式：2022-07-27 16:00:00</p>
@@ -70,24 +60,34 @@ class DescribeNatAcRuleRequest extends AbstractModel
     public $EndTime;
 
     /**
+     * @var array <p>过滤条件组合，Direction 为0时表示查询出向规则，为1时表示查询入向规则</p>
+     */
+    public $Filters;
+
+    /**
+     * @var string <p>需要查询的索引，特定场景使用，可不填</p>
+     */
+    public $Index;
+
+    /**
      * @var string <p>desc：降序；asc：升序。根据By字段的值进行排序，这里传参的话则By也必须有值，默认为asc</p>
      */
     public $Order;
 
     /**
-     * @var string <p>排序所用到的字段，默认为sequence</p>
+     * @var string <p>检索的起始时间，规则创建时间，可不传</p><p>参数格式：2022-07-27 16:00:00</p>
      */
-    public $By;
+    public $StartTime;
 
     /**
      * @param integer $Limit <p>每页条数</p>
      * @param integer $Offset <p>偏移值</p>
-     * @param string $Index <p>需要查询的索引，特定场景使用，可不填</p>
-     * @param array $Filters <p>过滤条件组合，Direction 为0时表述查询出向规则，为1时表示查询入向规则</p>
-     * @param string $StartTime <p>检索的起始时间，规则创建时间，可不传</p><p>参数格式：2022-07-27 16:00:00</p>
-     * @param string $EndTime <p>检索的截止时间，规则创建时间，可不传</p><p>参数格式：2022-07-27 16:00:00</p>
-     * @param string $Order <p>desc：降序；asc：升序。根据By字段的值进行排序，这里传参的话则By也必须有值，默认为asc</p>
      * @param string $By <p>排序所用到的字段，默认为sequence</p>
+     * @param string $EndTime <p>检索的截止时间，规则创建时间，可不传</p><p>参数格式：2022-07-27 16:00:00</p>
+     * @param array $Filters <p>过滤条件组合，Direction 为0时表示查询出向规则，为1时表示查询入向规则</p>
+     * @param string $Index <p>需要查询的索引，特定场景使用，可不填</p>
+     * @param string $Order <p>desc：降序；asc：升序。根据By字段的值进行排序，这里传参的话则By也必须有值，默认为asc</p>
+     * @param string $StartTime <p>检索的起始时间，规则创建时间，可不传</p><p>参数格式：2022-07-27 16:00:00</p>
      */
     function __construct()
     {
@@ -110,8 +110,12 @@ class DescribeNatAcRuleRequest extends AbstractModel
             $this->Offset = $param["Offset"];
         }
 
-        if (array_key_exists("Index",$param) and $param["Index"] !== null) {
-            $this->Index = $param["Index"];
+        if (array_key_exists("By",$param) and $param["By"] !== null) {
+            $this->By = $param["By"];
+        }
+
+        if (array_key_exists("EndTime",$param) and $param["EndTime"] !== null) {
+            $this->EndTime = $param["EndTime"];
         }
 
         if (array_key_exists("Filters",$param) and $param["Filters"] !== null) {
@@ -123,20 +127,16 @@ class DescribeNatAcRuleRequest extends AbstractModel
             }
         }
 
-        if (array_key_exists("StartTime",$param) and $param["StartTime"] !== null) {
-            $this->StartTime = $param["StartTime"];
-        }
-
-        if (array_key_exists("EndTime",$param) and $param["EndTime"] !== null) {
-            $this->EndTime = $param["EndTime"];
+        if (array_key_exists("Index",$param) and $param["Index"] !== null) {
+            $this->Index = $param["Index"];
         }
 
         if (array_key_exists("Order",$param) and $param["Order"] !== null) {
             $this->Order = $param["Order"];
         }
 
-        if (array_key_exists("By",$param) and $param["By"] !== null) {
-            $this->By = $param["By"];
+        if (array_key_exists("StartTime",$param) and $param["StartTime"] !== null) {
+            $this->StartTime = $param["StartTime"];
         }
     }
 }

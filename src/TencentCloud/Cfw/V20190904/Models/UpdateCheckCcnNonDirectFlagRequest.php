@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * UpdateCheckCcnNonDirectFlag请求参数结构体
  *
- * @method string getCcnId() 获取<p>云联网ID</p>
- * @method void setCcnId(string $CcnId) 设置<p>云联网ID</p>
+ * @method string getCcnId() 获取<p>云联网实例ID，可通过云联网 DescribeCcns 接口查询获取，或在云联网控制台查看</p>
+ * @method void setCcnId(string $CcnId) 设置<p>云联网实例ID，可通过云联网 DescribeCcns 接口查询获取，或在云联网控制台查看</p>
  */
 class UpdateCheckCcnNonDirectFlagRequest extends AbstractModel
 {
     /**
-     * @var string <p>云联网ID</p>
+     * @var string <p>云联网实例ID，可通过云联网 DescribeCcns 接口查询获取，或在云联网控制台查看</p>
      */
     public $CcnId;
 
     /**
-     * @param string $CcnId <p>云联网ID</p>
+     * @param string $CcnId <p>云联网实例ID，可通过云联网 DescribeCcns 接口查询获取，或在云联网控制台查看</p>
      */
     function __construct()
     {

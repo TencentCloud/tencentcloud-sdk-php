@@ -20,14 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribePrivateCAs请求参数结构体
  *
-
+ * @method string getInstanceId() 获取<p>实例 ID，选填。长度不超过 64 个字符。</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>实例 ID，选填。长度不超过 64 个字符。</p>
  */
 class DescribePrivateCAsRequest extends AbstractModel
 {
-
+    /**
+     * @var string <p>实例 ID，选填。长度不超过 64 个字符。</p>
+     */
+    public $InstanceId;
 
     /**
-
+     * @param string $InstanceId <p>实例 ID，选填。长度不超过 64 个字符。</p>
      */
     function __construct()
     {
@@ -42,6 +46,8 @@ class DescribePrivateCAsRequest extends AbstractModel
         if ($param === null) {
             return;
         }
-
+        if (array_key_exists("InstanceId",$param) and $param["InstanceId"] !== null) {
+            $this->InstanceId = $param["InstanceId"];
+        }
     }
 }

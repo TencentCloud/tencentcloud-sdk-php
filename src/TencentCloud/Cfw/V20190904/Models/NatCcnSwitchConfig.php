@@ -20,14 +20,14 @@ use TencentCloud\Common\AbstractModel;
 /**
  * NAT CCN防火墙开关配置
  *
+ * @method string getCcnId() 获取<p>云联网实例ID，可通过云联网 DescribeCcns 接口查询获取，或在云联网控制台查看</p>
+ * @method void setCcnId(string $CcnId) 设置<p>云联网实例ID，可通过云联网 DescribeCcns 接口查询获取，或在云联网控制台查看</p>
  * @method string getNatInsId() 获取<p>NAT防火墙实例ID</p>
  * @method void setNatInsId(string $NatInsId) 设置<p>NAT防火墙实例ID</p>
- * @method string getCcnId() 获取<p>云联网实例ID</p>
- * @method void setCcnId(string $CcnId) 设置<p>云联网实例ID</p>
- * @method integer getSwitchMode() 获取<p>开关接入模式，1:自动接入，2:手动接入</p>
- * @method void setSwitchMode(integer $SwitchMode) 设置<p>开关接入模式，1:自动接入，2:手动接入</p>
  * @method integer getRoutingMode() 获取<p>引流路由方法，0:多路由表，1:策略路由。自动接入模式仅支持策略路由(1)；手动接入模式支持多路由表(0)和策略路由(1)</p>
  * @method void setRoutingMode(integer $RoutingMode) 设置<p>引流路由方法，0:多路由表，1:策略路由。自动接入模式仅支持策略路由(1)；手动接入模式支持多路由表(0)和策略路由(1)</p>
+ * @method integer getSwitchMode() 获取<p>开关接入模式，1:自动接入，2:手动接入</p>
+ * @method void setSwitchMode(integer $SwitchMode) 设置<p>开关接入模式，1:自动接入，2:手动接入</p>
  * @method array getAccessInstanceList() 获取<p>接入的实例列表</p>
  * @method void setAccessInstanceList(array $AccessInstanceList) 设置<p>接入的实例列表</p>
  * @method string getLeadVpcCidr() 获取<p>引流VPC的CIDR网段</p>
@@ -36,24 +36,24 @@ use TencentCloud\Common\AbstractModel;
 class NatCcnSwitchConfig extends AbstractModel
 {
     /**
+     * @var string <p>云联网实例ID，可通过云联网 DescribeCcns 接口查询获取，或在云联网控制台查看</p>
+     */
+    public $CcnId;
+
+    /**
      * @var string <p>NAT防火墙实例ID</p>
      */
     public $NatInsId;
 
     /**
-     * @var string <p>云联网实例ID</p>
+     * @var integer <p>引流路由方法，0:多路由表，1:策略路由。自动接入模式仅支持策略路由(1)；手动接入模式支持多路由表(0)和策略路由(1)</p>
      */
-    public $CcnId;
+    public $RoutingMode;
 
     /**
      * @var integer <p>开关接入模式，1:自动接入，2:手动接入</p>
      */
     public $SwitchMode;
-
-    /**
-     * @var integer <p>引流路由方法，0:多路由表，1:策略路由。自动接入模式仅支持策略路由(1)；手动接入模式支持多路由表(0)和策略路由(1)</p>
-     */
-    public $RoutingMode;
 
     /**
      * @var array <p>接入的实例列表</p>
@@ -66,10 +66,10 @@ class NatCcnSwitchConfig extends AbstractModel
     public $LeadVpcCidr;
 
     /**
+     * @param string $CcnId <p>云联网实例ID，可通过云联网 DescribeCcns 接口查询获取，或在云联网控制台查看</p>
      * @param string $NatInsId <p>NAT防火墙实例ID</p>
-     * @param string $CcnId <p>云联网实例ID</p>
-     * @param integer $SwitchMode <p>开关接入模式，1:自动接入，2:手动接入</p>
      * @param integer $RoutingMode <p>引流路由方法，0:多路由表，1:策略路由。自动接入模式仅支持策略路由(1)；手动接入模式支持多路由表(0)和策略路由(1)</p>
+     * @param integer $SwitchMode <p>开关接入模式，1:自动接入，2:手动接入</p>
      * @param array $AccessInstanceList <p>接入的实例列表</p>
      * @param string $LeadVpcCidr <p>引流VPC的CIDR网段</p>
      */
@@ -86,20 +86,20 @@ class NatCcnSwitchConfig extends AbstractModel
         if ($param === null) {
             return;
         }
-        if (array_key_exists("NatInsId",$param) and $param["NatInsId"] !== null) {
-            $this->NatInsId = $param["NatInsId"];
-        }
-
         if (array_key_exists("CcnId",$param) and $param["CcnId"] !== null) {
             $this->CcnId = $param["CcnId"];
         }
 
-        if (array_key_exists("SwitchMode",$param) and $param["SwitchMode"] !== null) {
-            $this->SwitchMode = $param["SwitchMode"];
+        if (array_key_exists("NatInsId",$param) and $param["NatInsId"] !== null) {
+            $this->NatInsId = $param["NatInsId"];
         }
 
         if (array_key_exists("RoutingMode",$param) and $param["RoutingMode"] !== null) {
             $this->RoutingMode = $param["RoutingMode"];
+        }
+
+        if (array_key_exists("SwitchMode",$param) and $param["SwitchMode"] !== null) {
+            $this->SwitchMode = $param["SwitchMode"];
         }
 
         if (array_key_exists("AccessInstanceList",$param) and $param["AccessInstanceList"] !== null) {

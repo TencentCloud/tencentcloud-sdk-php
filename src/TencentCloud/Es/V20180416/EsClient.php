@@ -33,6 +33,7 @@ use TencentCloud\Es\V20180416\Models as Models;
  * @method Models\CreateInstanceResponse CreateInstance(Models\CreateInstanceRequest $req) 创建指定规格的ES集群实例
  * @method Models\CreateLogstashInstanceResponse CreateLogstashInstance(Models\CreateLogstashInstanceRequest $req) 用于创建Logstash实例
  * @method Models\CreateServerlessInstanceResponse CreateServerlessInstance(Models\CreateServerlessInstanceRequest $req) 创建Serverless索引
+ * @method Models\CreateServerlessSpaceUserResponse CreateServerlessSpaceUser(Models\CreateServerlessSpaceUserRequest $req) 创建Serverless空间子用户
  * @method Models\CreateServerlessSpaceV2Response CreateServerlessSpaceV2(Models\CreateServerlessSpaceV2Request $req) 创建Serverless索引空间
  * @method Models\DeleteAutoBackUpStrategyResponse DeleteAutoBackUpStrategy(Models\DeleteAutoBackUpStrategyRequest $req) 删除自动备份快照策略
  * @method Models\DeleteClusterSnapshotResponse DeleteClusterSnapshot(Models\DeleteClusterSnapshotRequest $req) 删除快照仓库里备份的快照

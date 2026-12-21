@@ -44,6 +44,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setUpdateTime(integer $UpdateTime) 设置<p>更新时间，Unix 毫秒时间戳。</p>
  * @method AIScheduleUserIdentity getIdentity() 获取<p>身份信息</p>
  * @method void setIdentity(AIScheduleUserIdentity $Identity) 设置<p>身份信息</p>
+ * @method string getScheduleType() 获取<p>定时任务类型：HUNT=狩猎分析定时任务；普通任务不返回该字段（缺省按普通任务处理）</p><p>枚举值：</p><ul><li>HUNT： 狩猎分析定时任务</li></ul><p>默认值：GENERAL</p>
+ * @method void setScheduleType(string $ScheduleType) 设置<p>定时任务类型：HUNT=狩猎分析定时任务；普通任务不返回该字段（缺省按普通任务处理）</p><p>枚举值：</p><ul><li>HUNT： 狩猎分析定时任务</li></ul><p>默认值：GENERAL</p>
+ * @method string getConfigId() 获取<p>狩猎分析定时任务的配置主键，仅 ScheduleType=HUNT 时返回；供编辑态回显与修改任务定位配置记录</p>
+ * @method void setConfigId(string $ConfigId) 设置<p>狩猎分析定时任务的配置主键，仅 ScheduleType=HUNT 时返回；供编辑态回显与修改任务定位配置记录</p>
  */
 class AiScheduleInfo extends AbstractModel
 {
@@ -108,6 +112,16 @@ class AiScheduleInfo extends AbstractModel
     public $Identity;
 
     /**
+     * @var string <p>定时任务类型：HUNT=狩猎分析定时任务；普通任务不返回该字段（缺省按普通任务处理）</p><p>枚举值：</p><ul><li>HUNT： 狩猎分析定时任务</li></ul><p>默认值：GENERAL</p>
+     */
+    public $ScheduleType;
+
+    /**
+     * @var string <p>狩猎分析定时任务的配置主键，仅 ScheduleType=HUNT 时返回；供编辑态回显与修改任务定位配置记录</p>
+     */
+    public $ConfigId;
+
+    /**
      * @param string $ScheduleId <p>AI 定时任务 ID。</p>
      * @param string $Name <p>任务名称。最大 128 字符。</p>
      * @param string $Prompts <p>执行提示词。最大 2048 字符。</p>
@@ -120,6 +134,8 @@ class AiScheduleInfo extends AbstractModel
      * @param integer $CreateTime <p>创建时间，Unix 毫秒时间戳。</p>
      * @param integer $UpdateTime <p>更新时间，Unix 毫秒时间戳。</p>
      * @param AIScheduleUserIdentity $Identity <p>身份信息</p>
+     * @param string $ScheduleType <p>定时任务类型：HUNT=狩猎分析定时任务；普通任务不返回该字段（缺省按普通任务处理）</p><p>枚举值：</p><ul><li>HUNT： 狩猎分析定时任务</li></ul><p>默认值：GENERAL</p>
+     * @param string $ConfigId <p>狩猎分析定时任务的配置主键，仅 ScheduleType=HUNT 时返回；供编辑态回显与修改任务定位配置记录</p>
      */
     function __construct()
     {
@@ -186,6 +202,14 @@ class AiScheduleInfo extends AbstractModel
         if (array_key_exists("Identity",$param) and $param["Identity"] !== null) {
             $this->Identity = new AIScheduleUserIdentity();
             $this->Identity->deserialize($param["Identity"]);
+        }
+
+        if (array_key_exists("ScheduleType",$param) and $param["ScheduleType"] !== null) {
+            $this->ScheduleType = $param["ScheduleType"];
+        }
+
+        if (array_key_exists("ConfigId",$param) and $param["ConfigId"] !== null) {
+            $this->ConfigId = $param["ConfigId"];
         }
     }
 }

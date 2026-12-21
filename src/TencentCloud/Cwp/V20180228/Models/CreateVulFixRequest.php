@@ -20,34 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateVulFix请求参数结构体
  *
- * @method array getCreateVulFixTaskQuuids() 获取漏洞对应要修复的主机列表
- * @method void setCreateVulFixTaskQuuids(array $CreateVulFixTaskQuuids) 设置漏洞对应要修复的主机列表
- * @method integer getSaveDays() 获取快照保存天数，  0 天表示不创建快照。24小时没有快照的主机必须要创建快照才能修复
- * @method void setSaveDays(integer $SaveDays) 设置快照保存天数，  0 天表示不创建快照。24小时没有快照的主机必须要创建快照才能修复
- * @method string getSnapshotName() 获取快照名称
- * @method void setSnapshotName(string $SnapshotName) 设置快照名称
+ * @method array getCreateVulFixTaskQuuids() 获取<p>漏洞对应要修复的主机列表</p>
+ * @method void setCreateVulFixTaskQuuids(array $CreateVulFixTaskQuuids) 设置<p>漏洞对应要修复的主机列表</p>
+ * @method integer getSaveDays() 获取<p>快照保存天数，  0 天表示不创建快照。24小时没有快照的主机必须要创建快照才能修复</p>
+ * @method void setSaveDays(integer $SaveDays) 设置<p>快照保存天数，  0 天表示不创建快照。24小时没有快照的主机必须要创建快照才能修复</p>
+ * @method string getSnapshotName() 获取<p>快照名称</p>
+ * @method void setSnapshotName(string $SnapshotName) 设置<p>快照名称</p>
+ * @method array getSnapshotExceptionQuuids() 获取<p>主机跳过快照并直接修复</p>
+ * @method void setSnapshotExceptionQuuids(array $SnapshotExceptionQuuids) 设置<p>主机跳过快照并直接修复</p>
  */
 class CreateVulFixRequest extends AbstractModel
 {
     /**
-     * @var array 漏洞对应要修复的主机列表
+     * @var array <p>漏洞对应要修复的主机列表</p>
      */
     public $CreateVulFixTaskQuuids;
 
     /**
-     * @var integer 快照保存天数，  0 天表示不创建快照。24小时没有快照的主机必须要创建快照才能修复
+     * @var integer <p>快照保存天数，  0 天表示不创建快照。24小时没有快照的主机必须要创建快照才能修复</p>
      */
     public $SaveDays;
 
     /**
-     * @var string 快照名称
+     * @var string <p>快照名称</p>
      */
     public $SnapshotName;
 
     /**
-     * @param array $CreateVulFixTaskQuuids 漏洞对应要修复的主机列表
-     * @param integer $SaveDays 快照保存天数，  0 天表示不创建快照。24小时没有快照的主机必须要创建快照才能修复
-     * @param string $SnapshotName 快照名称
+     * @var array <p>主机跳过快照并直接修复</p>
+     */
+    public $SnapshotExceptionQuuids;
+
+    /**
+     * @param array $CreateVulFixTaskQuuids <p>漏洞对应要修复的主机列表</p>
+     * @param integer $SaveDays <p>快照保存天数，  0 天表示不创建快照。24小时没有快照的主机必须要创建快照才能修复</p>
+     * @param string $SnapshotName <p>快照名称</p>
+     * @param array $SnapshotExceptionQuuids <p>主机跳过快照并直接修复</p>
      */
     function __construct()
     {
@@ -77,6 +85,10 @@ class CreateVulFixRequest extends AbstractModel
 
         if (array_key_exists("SnapshotName",$param) and $param["SnapshotName"] !== null) {
             $this->SnapshotName = $param["SnapshotName"];
+        }
+
+        if (array_key_exists("SnapshotExceptionQuuids",$param) and $param["SnapshotExceptionQuuids"] !== null) {
+            $this->SnapshotExceptionQuuids = $param["SnapshotExceptionQuuids"];
         }
     }
 }

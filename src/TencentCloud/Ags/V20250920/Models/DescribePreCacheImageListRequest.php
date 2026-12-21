@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribePreCacheImageList请求参数结构体
  *
- * @method array getFilters() 获取<p>查询过滤条件。支持 Image, ImageDigest, ImageRegistryType, Status, SourceType；不同 Filter 之间为 AND，同一 Filter 的 Values 之间为 OR。</p>
- * @method void setFilters(array $Filters) 设置<p>查询过滤条件。支持 Image, ImageDigest, ImageRegistryType, Status, SourceType；不同 Filter 之间为 AND，同一 Filter 的 Values 之间为 OR。</p>
+ * @method array getFilters() 获取<p>查询过滤条件。支持 pre-cache-image-id、image、image-digest、image-registry-type、status 和 source-type。</p><p>入参限制：最多传入 10 项。仅普通镜像支持 pre-cache-image-repository-id，镜像卷不支持该条件。</p><p>不同条件之间为“且”，同一条件的多个取值之间为“或”。image 按前缀匹配，不传 status 时返回所有状态。</p>
+ * @method void setFilters(array $Filters) 设置<p>查询过滤条件。支持 pre-cache-image-id、image、image-digest、image-registry-type、status 和 source-type。</p><p>入参限制：最多传入 10 项。仅普通镜像支持 pre-cache-image-repository-id，镜像卷不支持该条件。</p><p>不同条件之间为“且”，同一条件的多个取值之间为“或”。image 按前缀匹配，不传 status 时返回所有状态。</p>
  * @method integer getMaxResults() 获取<p>返回数据列数</p><p>取值范围：[1, 100]</p><p>默认值：20</p>
  * @method void setMaxResults(integer $MaxResults) 设置<p>返回数据列数</p><p>取值范围：[1, 100]</p><p>默认值：20</p>
  * @method string getNextToken() 获取<p>NextToken是每个页面唯一的分页令牌。使用返回的令牌再次调用以检索下一页。需要保持所有其他参数不变。</p>
@@ -30,13 +30,15 @@ use TencentCloud\Common\AbstractModel;
  * @method void setNeedTotalCount(boolean $NeedTotalCount) 设置<p>默认 false；仅控制是否返回精确总数</p>
  * @method integer getLimit() 获取<p>返回数量</p><p>取值范围：[1, 100]</p><p>默认值：20</p>
  * @method void setLimit(integer $Limit) 设置<p>返回数量</p><p>取值范围：[1, 100]</p><p>默认值：20</p>
- * @method integer getOffset() 获取<p>偏移量</p><p>默认值：0</p>
- * @method void setOffset(integer $Offset) 设置<p>偏移量</p><p>默认值：0</p>
+ * @method integer getOffset() 获取<p>普通分页的起始偏移量</p><p>默认值：0</p><p>取值为非负整数，查询镜像卷时最大为 20000。与 Limit 配合使用，不能与 MaxResults 或 NextToken 同时使用。</p>
+ * @method void setOffset(integer $Offset) 设置<p>普通分页的起始偏移量</p><p>默认值：0</p><p>取值为非负整数，查询镜像卷时最大为 20000。与 Limit 配合使用，不能与 MaxResults 或 NextToken 同时使用。</p>
+ * @method string getPreCacheType() 获取<p>预热资源类型</p><p>枚举值：</p><ul><li>image： 普通镜像</li><li>image_volume： 镜像卷</li></ul><p>默认值：image</p><p>查询镜像卷时请指定 image_volume。一次仅查询一种资源。</p>
+ * @method void setPreCacheType(string $PreCacheType) 设置<p>预热资源类型</p><p>枚举值：</p><ul><li>image： 普通镜像</li><li>image_volume： 镜像卷</li></ul><p>默认值：image</p><p>查询镜像卷时请指定 image_volume。一次仅查询一种资源。</p>
  */
 class DescribePreCacheImageListRequest extends AbstractModel
 {
     /**
-     * @var array <p>查询过滤条件。支持 Image, ImageDigest, ImageRegistryType, Status, SourceType；不同 Filter 之间为 AND，同一 Filter 的 Values 之间为 OR。</p>
+     * @var array <p>查询过滤条件。支持 pre-cache-image-id、image、image-digest、image-registry-type、status 和 source-type。</p><p>入参限制：最多传入 10 项。仅普通镜像支持 pre-cache-image-repository-id，镜像卷不支持该条件。</p><p>不同条件之间为“且”，同一条件的多个取值之间为“或”。image 按前缀匹配，不传 status 时返回所有状态。</p>
      */
     public $Filters;
 
@@ -61,17 +63,23 @@ class DescribePreCacheImageListRequest extends AbstractModel
     public $Limit;
 
     /**
-     * @var integer <p>偏移量</p><p>默认值：0</p>
+     * @var integer <p>普通分页的起始偏移量</p><p>默认值：0</p><p>取值为非负整数，查询镜像卷时最大为 20000。与 Limit 配合使用，不能与 MaxResults 或 NextToken 同时使用。</p>
      */
     public $Offset;
 
     /**
-     * @param array $Filters <p>查询过滤条件。支持 Image, ImageDigest, ImageRegistryType, Status, SourceType；不同 Filter 之间为 AND，同一 Filter 的 Values 之间为 OR。</p>
+     * @var string <p>预热资源类型</p><p>枚举值：</p><ul><li>image： 普通镜像</li><li>image_volume： 镜像卷</li></ul><p>默认值：image</p><p>查询镜像卷时请指定 image_volume。一次仅查询一种资源。</p>
+     */
+    public $PreCacheType;
+
+    /**
+     * @param array $Filters <p>查询过滤条件。支持 pre-cache-image-id、image、image-digest、image-registry-type、status 和 source-type。</p><p>入参限制：最多传入 10 项。仅普通镜像支持 pre-cache-image-repository-id，镜像卷不支持该条件。</p><p>不同条件之间为“且”，同一条件的多个取值之间为“或”。image 按前缀匹配，不传 status 时返回所有状态。</p>
      * @param integer $MaxResults <p>返回数据列数</p><p>取值范围：[1, 100]</p><p>默认值：20</p>
      * @param string $NextToken <p>NextToken是每个页面唯一的分页令牌。使用返回的令牌再次调用以检索下一页。需要保持所有其他参数不变。</p>
      * @param boolean $NeedTotalCount <p>默认 false；仅控制是否返回精确总数</p>
      * @param integer $Limit <p>返回数量</p><p>取值范围：[1, 100]</p><p>默认值：20</p>
-     * @param integer $Offset <p>偏移量</p><p>默认值：0</p>
+     * @param integer $Offset <p>普通分页的起始偏移量</p><p>默认值：0</p><p>取值为非负整数，查询镜像卷时最大为 20000。与 Limit 配合使用，不能与 MaxResults 或 NextToken 同时使用。</p>
+     * @param string $PreCacheType <p>预热资源类型</p><p>枚举值：</p><ul><li>image： 普通镜像</li><li>image_volume： 镜像卷</li></ul><p>默认值：image</p><p>查询镜像卷时请指定 image_volume。一次仅查询一种资源。</p>
      */
     function __construct()
     {
@@ -113,6 +121,10 @@ class DescribePreCacheImageListRequest extends AbstractModel
 
         if (array_key_exists("Offset",$param) and $param["Offset"] !== null) {
             $this->Offset = $param["Offset"];
+        }
+
+        if (array_key_exists("PreCacheType",$param) and $param["PreCacheType"] !== null) {
+            $this->PreCacheType = $param["PreCacheType"];
         }
     }
 }

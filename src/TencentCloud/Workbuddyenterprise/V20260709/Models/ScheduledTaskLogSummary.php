@@ -68,6 +68,10 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setResult(string $Result) 设置<p>执行结果预览（前 50 字符），仅用于列表页展示；完整结果请调用 DescribeScheduledTaskLog</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getCreator() 获取<p>日志所属任务的创建者（内部用户 UUID，与过滤条件 UserId 同源）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setCreator(string $Creator) 设置<p>日志所属任务的创建者（内部用户 UUID，与过滤条件 UserId 同源）</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class ScheduledTaskLogSummary extends AbstractModel
 {
@@ -144,6 +148,12 @@ class ScheduledTaskLogSummary extends AbstractModel
     public $Result;
 
     /**
+     * @var string <p>日志所属任务的创建者（内部用户 UUID，与过滤条件 UserId 同源）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $Creator;
+
+    /**
      * @param string $LogId <p>执行日志 ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $TaskKey <p>任务唯一标识</p>
@@ -167,6 +177,8 @@ class ScheduledTaskLogSummary extends AbstractModel
      * @param string $SessionName <p>会话名称（AgentOS 侧生成的 AI 标题 / 用户改名）；缺失时为空，调用方可兜底展示 SessionId 后缀</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $Result <p>执行结果预览（前 50 字符），仅用于列表页展示；完整结果请调用 DescribeScheduledTaskLog</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $Creator <p>日志所属任务的创建者（内部用户 UUID，与过滤条件 UserId 同源）</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -228,6 +240,10 @@ class ScheduledTaskLogSummary extends AbstractModel
 
         if (array_key_exists("Result",$param) and $param["Result"] !== null) {
             $this->Result = $param["Result"];
+        }
+
+        if (array_key_exists("Creator",$param) and $param["Creator"] !== null) {
+            $this->Creator = $param["Creator"];
         }
     }
 }

@@ -34,8 +34,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSourceLanguage(string $SourceLanguage) 设置<p>Content字段的原始语种，枚举值包括 zh 和 en：</p><ul><li>推荐使用 zh</li><li>en 适用于纯英文内容，耗时较高。若需使用 en，请先通过<a href="https://console.cloud.tencent.com/workorder/category?level1_id=141&amp;level2_id=1287&amp;source=14&amp;data_title=%E6%96%87%E6%9C%AC%E5%86%85%E5%AE%B9%E5%AE%89%E5%85%A8&amp;step=1">反馈工单</a>确认</li></ul>
  * @method string getType() 获取<p>服务类型，枚举值包括 TEXT 和 TEXT_AIGC：<br>TEXT：内容安全<br>TEXT_AIGC：AI生成识别</p>
  * @method void setType(string $Type) 设置<p>服务类型，枚举值包括 TEXT 和 TEXT_AIGC：<br>TEXT：内容安全<br>TEXT_AIGC：AI生成识别</p>
- * @method string getSessionId() 获取<p>适用于上下文关联审核场景，若多条文本内容需要联合审核，通过该字段关联会话。</p>
- * @method void setSessionId(string $SessionId) 设置<p>适用于上下文关联审核场景，若多条文本内容需要联合审核，通过该字段关联会话。</p>
+ * @method string getSessionId() 获取<p>用于上下文关联审核场景。当该字段传入非空字符串时，本次接口调用将自动升级为流式审核：对于相同的 <code>sessionId</code>，审核服务会把同一 session 下的历史文本与本次文本拼接后再送审。</p><p><strong>调用限制</strong></p><ol><li><strong>单次文本长度</strong>：单次调用的原始文本超过 2000 字符时，<code>sessionId</code> 将失效，本次调用降级为普通审核。</li><li><strong>请求串行</strong>：同一 <code>sessionId</code> 的请求需串行发起，即下一次请求须在上一次请求返回后再发起。</li><li><strong>上下文容量</strong>：同一 session 的上下文最多保留 2000 字符，超出部分优先丢弃最早的历史文本。</li></ol>
+ * @method void setSessionId(string $SessionId) 设置<p>用于上下文关联审核场景。当该字段传入非空字符串时，本次接口调用将自动升级为流式审核：对于相同的 <code>sessionId</code>，审核服务会把同一 session 下的历史文本与本次文本拼接后再送审。</p><p><strong>调用限制</strong></p><ol><li><strong>单次文本长度</strong>：单次调用的原始文本超过 2000 字符时，<code>sessionId</code> 将失效，本次调用降级为普通审核。</li><li><strong>请求串行</strong>：同一 <code>sessionId</code> 的请求需串行发起，即下一次请求须在上一次请求返回后再发起。</li><li><strong>上下文容量</strong>：同一 session 的上下文最多保留 2000 字符，超出部分优先丢弃最早的历史文本。</li></ol>
  * @method string getBizTag() 获取<p>该参数是送审客户的自定义参数，可用于标记客户的一些内部信息方便做审核明细取数筛选，没有特殊需求客户可不填写</p>
  * @method void setBizTag(string $BizTag) 设置<p>该参数是送审客户的自定义参数，可用于标记客户的一些内部信息方便做审核明细取数筛选，没有特殊需求客户可不填写</p>
  */
@@ -63,11 +63,13 @@ class TextModerationRequest extends AbstractModel
 
     /**
      * @var Device <p>该字段标识设备信息，传入后可增强甄别有违规风险的发布者设备。</p>
+     * @deprecated
      */
     public $Device;
 
     /**
      * @var string <p>Content字段的原始语种，枚举值包括 zh 和 en：</p><ul><li>推荐使用 zh</li><li>en 适用于纯英文内容，耗时较高。若需使用 en，请先通过<a href="https://console.cloud.tencent.com/workorder/category?level1_id=141&amp;level2_id=1287&amp;source=14&amp;data_title=%E6%96%87%E6%9C%AC%E5%86%85%E5%AE%B9%E5%AE%89%E5%85%A8&amp;step=1">反馈工单</a>确认</li></ul>
+     * @deprecated
      */
     public $SourceLanguage;
 
@@ -77,7 +79,7 @@ class TextModerationRequest extends AbstractModel
     public $Type;
 
     /**
-     * @var string <p>适用于上下文关联审核场景，若多条文本内容需要联合审核，通过该字段关联会话。</p>
+     * @var string <p>用于上下文关联审核场景。当该字段传入非空字符串时，本次接口调用将自动升级为流式审核：对于相同的 <code>sessionId</code>，审核服务会把同一 session 下的历史文本与本次文本拼接后再送审。</p><p><strong>调用限制</strong></p><ol><li><strong>单次文本长度</strong>：单次调用的原始文本超过 2000 字符时，<code>sessionId</code> 将失效，本次调用降级为普通审核。</li><li><strong>请求串行</strong>：同一 <code>sessionId</code> 的请求需串行发起，即下一次请求须在上一次请求返回后再发起。</li><li><strong>上下文容量</strong>：同一 session 的上下文最多保留 2000 字符，超出部分优先丢弃最早的历史文本。</li></ol>
      */
     public $SessionId;
 
@@ -94,7 +96,7 @@ class TextModerationRequest extends AbstractModel
      * @param Device $Device <p>该字段标识设备信息，传入后可增强甄别有违规风险的发布者设备。</p>
      * @param string $SourceLanguage <p>Content字段的原始语种，枚举值包括 zh 和 en：</p><ul><li>推荐使用 zh</li><li>en 适用于纯英文内容，耗时较高。若需使用 en，请先通过<a href="https://console.cloud.tencent.com/workorder/category?level1_id=141&amp;level2_id=1287&amp;source=14&amp;data_title=%E6%96%87%E6%9C%AC%E5%86%85%E5%AE%B9%E5%AE%89%E5%85%A8&amp;step=1">反馈工单</a>确认</li></ul>
      * @param string $Type <p>服务类型，枚举值包括 TEXT 和 TEXT_AIGC：<br>TEXT：内容安全<br>TEXT_AIGC：AI生成识别</p>
-     * @param string $SessionId <p>适用于上下文关联审核场景，若多条文本内容需要联合审核，通过该字段关联会话。</p>
+     * @param string $SessionId <p>用于上下文关联审核场景。当该字段传入非空字符串时，本次接口调用将自动升级为流式审核：对于相同的 <code>sessionId</code>，审核服务会把同一 session 下的历史文本与本次文本拼接后再送审。</p><p><strong>调用限制</strong></p><ol><li><strong>单次文本长度</strong>：单次调用的原始文本超过 2000 字符时，<code>sessionId</code> 将失效，本次调用降级为普通审核。</li><li><strong>请求串行</strong>：同一 <code>sessionId</code> 的请求需串行发起，即下一次请求须在上一次请求返回后再发起。</li><li><strong>上下文容量</strong>：同一 session 的上下文最多保留 2000 字符，超出部分优先丢弃最早的历史文本。</li></ol>
      * @param string $BizTag <p>该参数是送审客户的自定义参数，可用于标记客户的一些内部信息方便做审核明细取数筛选，没有特殊需求客户可不填写</p>
      */
     function __construct()

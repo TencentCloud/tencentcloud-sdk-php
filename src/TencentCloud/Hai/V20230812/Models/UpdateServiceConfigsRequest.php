@@ -26,6 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setTargetReplicas(integer $TargetReplicas) 设置<p>期望副本数</p>
  * @method array getDeploymentConfigs() 获取<p>启动参数、环境变量等参数</p>
  * @method void setDeploymentConfigs(array $DeploymentConfigs) 设置<p>启动参数、环境变量等参数</p>
+ * @method string getServiceName() 获取<p>服务名称</p>
+ * @method void setServiceName(string $ServiceName) 设置<p>服务名称</p>
  */
 class UpdateServiceConfigsRequest extends AbstractModel
 {
@@ -45,9 +47,15 @@ class UpdateServiceConfigsRequest extends AbstractModel
     public $DeploymentConfigs;
 
     /**
+     * @var string <p>服务名称</p>
+     */
+    public $ServiceName;
+
+    /**
      * @param string $ServiceId <p>服务ID</p>
      * @param integer $TargetReplicas <p>期望副本数</p>
      * @param array $DeploymentConfigs <p>启动参数、环境变量等参数</p>
+     * @param string $ServiceName <p>服务名称</p>
      */
     function __construct()
     {
@@ -77,6 +85,10 @@ class UpdateServiceConfigsRequest extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->DeploymentConfigs, $obj);
             }
+        }
+
+        if (array_key_exists("ServiceName",$param) and $param["ServiceName"] !== null) {
+            $this->ServiceName = $param["ServiceName"];
         }
     }
 }

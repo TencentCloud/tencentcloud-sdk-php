@@ -71,6 +71,7 @@ class ListSemanticModelsRequest extends AbstractModel
 
     /**
      * @var string <p>【已废弃，请改用 Keyword】为兼容存量调用方保留，与 Keyword 同时传时以 Keyword 为准</p><p>关键词</p>
+     * @deprecated
      */
     public $KeyWord;
 

@@ -42,6 +42,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setBusinessStatus(string $BusinessStatus) 设置<p>业务状态（组件级计费状态，Gateway/Scheduler 独立判定）：Billing 计费中 / Normal 正常（未计费或已停止计费）/ WhitelistUsing 白名单使用中（免计费）</p>
  * @method string getBillingInfo() 获取<p>费用信息（组件级计费明细 JSON 字符串，格式与 Service.BillingInfo 一致，前端可复用同一渲染逻辑）</p>
  * @method void setBillingInfo(string $BillingInfo) 设置<p>费用信息（组件级计费明细 JSON 字符串，格式与 Service.BillingInfo 一致，前端可复用同一渲染逻辑）</p>
+ * @method array getPodInfos() 获取<p>组件 Pod 列表。Gateway、Scheduler 各自返回未驱逐的实例，结构与 ServiceInfo.PodInfos 相同。IP 取 Pod 状态里的 PodIP，未调度时为空。只在查询响应里返回，创建和修改不读取本字段。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setPodInfos(array $PodInfos) 设置<p>组件 Pod 列表。Gateway、Scheduler 各自返回未驱逐的实例，结构与 ServiceInfo.PodInfos 相同。IP 取 Pod 状态里的 PodIP，未调度时为空。只在查询响应里返回，创建和修改不读取本字段。</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class SmartRouterComponent extends AbstractModel
 {
@@ -89,6 +93,12 @@ class SmartRouterComponent extends AbstractModel
     public $BillingInfo;
 
     /**
+     * @var array <p>组件 Pod 列表。Gateway、Scheduler 各自返回未驱逐的实例，结构与 ServiceInfo.PodInfos 相同。IP 取 Pod 状态里的 PodIP，未调度时为空。只在查询响应里返回，创建和修改不读取本字段。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $PodInfos;
+
+    /**
      * @param string $Name <p>组件名称：{ServiceGroupId}-gateway / {ServiceGroupId}-scheduler</p>
      * @param string $Type <p>组件类型：&quot;Gateway&quot; / &quot;Scheduler&quot;</p>
      * @param ImageInfo $ImageInfo <p>组件镜像（从 K8s Deployment 实时查询）</p>
@@ -100,6 +110,8 @@ class SmartRouterComponent extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $BusinessStatus <p>业务状态（组件级计费状态，Gateway/Scheduler 独立判定）：Billing 计费中 / Normal 正常（未计费或已停止计费）/ WhitelistUsing 白名单使用中（免计费）</p>
      * @param string $BillingInfo <p>费用信息（组件级计费明细 JSON 字符串，格式与 Service.BillingInfo 一致，前端可复用同一渲染逻辑）</p>
+     * @param array $PodInfos <p>组件 Pod 列表。Gateway、Scheduler 各自返回未驱逐的实例，结构与 ServiceInfo.PodInfos 相同。IP 取 Pod 状态里的 PodIP，未调度时为空。只在查询响应里返回，创建和修改不读取本字段。</p>
+注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
     {
@@ -147,6 +159,15 @@ class SmartRouterComponent extends AbstractModel
 
         if (array_key_exists("BillingInfo",$param) and $param["BillingInfo"] !== null) {
             $this->BillingInfo = $param["BillingInfo"];
+        }
+
+        if (array_key_exists("PodInfos",$param) and $param["PodInfos"] !== null) {
+            $this->PodInfos = [];
+            foreach ($param["PodInfos"] as $key => $value){
+                $obj = new Pod();
+                $obj->deserialize($value);
+                array_push($this->PodInfos, $obj);
+            }
         }
     }
 }

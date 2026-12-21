@@ -20,58 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyDBInstanceSSL请求参数结构体
  *
- * @method string getInstanceId() 获取实例ID
- * @method void setInstanceId(string $InstanceId) 设置实例ID
- * @method string getType() 获取操作类型。enable-开启SSL，disable-关闭SSL，renew-更新证书有效期
- * @method void setType(string $Type) 设置操作类型。enable-开启SSL，disable-关闭SSL，renew-更新证书有效期
- * @method integer getWaitSwitch() 获取操作设置。0-立即执行，1- 维护时间内执行，默认取值0。
- * @method void setWaitSwitch(integer $WaitSwitch) 设置操作设置。0-立即执行，1- 维护时间内执行，默认取值0。
- * @method integer getIsKMS() 获取是否被KMS加密保护，0-表示否，1表示被KMS保护，默认取值0
- * @method void setIsKMS(integer $IsKMS) 设置是否被KMS加密保护，0-表示否，1表示被KMS保护，默认取值0
- * @method string getKeyId() 获取IsKMS为1时必填
- * @method void setKeyId(string $KeyId) 设置IsKMS为1时必填
- * @method string getKeyRegion() 获取IsKMS为1时必填
- * @method void setKeyRegion(string $KeyRegion) 设置IsKMS为1时必填
+ * @method string getInstanceId() 获取<p>实例ID</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>实例ID</p>
+ * @method string getType() 获取<p>操作类型。enable-开启SSL，disable-关闭SSL，renew-更新证书有效期</p>
+ * @method void setType(string $Type) 设置<p>操作类型。enable-开启SSL，disable-关闭SSL，renew-更新证书有效期</p>
+ * @method integer getWaitSwitch() 获取<p>操作设置。0-立即执行，1- 维护时间内执行，默认取值0。</p>
+ * @method void setWaitSwitch(integer $WaitSwitch) 设置<p>操作设置。0-立即执行，1- 维护时间内执行，默认取值0。</p>
+ * @method integer getIsKMS() 获取<p>是否被KMS加密保护，0-表示否，1表示被KMS保护，默认取值0</p>
+ * @method void setIsKMS(integer $IsKMS) 设置<p>是否被KMS加密保护，0-表示否，1表示被KMS保护，默认取值0</p>
+ * @method string getKeyId() 获取<p>IsKMS为1时必填</p>
+ * @method void setKeyId(string $KeyId) 设置<p>IsKMS为1时必填</p>
+ * @method string getKeyRegion() 获取<p>IsKMS为1时必填</p>
+ * @method void setKeyRegion(string $KeyRegion) 设置<p>IsKMS为1时必填</p>
  */
 class ModifyDBInstanceSSLRequest extends AbstractModel
 {
     /**
-     * @var string 实例ID
+     * @var string <p>实例ID</p>
      */
     public $InstanceId;
 
     /**
-     * @var string 操作类型。enable-开启SSL，disable-关闭SSL，renew-更新证书有效期
+     * @var string <p>操作类型。enable-开启SSL，disable-关闭SSL，renew-更新证书有效期</p>
      */
     public $Type;
 
     /**
-     * @var integer 操作设置。0-立即执行，1- 维护时间内执行，默认取值0。
+     * @var integer <p>操作设置。0-立即执行，1- 维护时间内执行，默认取值0。</p>
      */
     public $WaitSwitch;
 
     /**
-     * @var integer 是否被KMS加密保护，0-表示否，1表示被KMS保护，默认取值0
+     * @var integer <p>是否被KMS加密保护，0-表示否，1表示被KMS保护，默认取值0</p>
      */
     public $IsKMS;
 
     /**
-     * @var string IsKMS为1时必填
+     * @var string <p>IsKMS为1时必填</p>
      */
     public $KeyId;
 
     /**
-     * @var string IsKMS为1时必填
+     * @var string <p>IsKMS为1时必填</p>
      */
     public $KeyRegion;
 
     /**
-     * @param string $InstanceId 实例ID
-     * @param string $Type 操作类型。enable-开启SSL，disable-关闭SSL，renew-更新证书有效期
-     * @param integer $WaitSwitch 操作设置。0-立即执行，1- 维护时间内执行，默认取值0。
-     * @param integer $IsKMS 是否被KMS加密保护，0-表示否，1表示被KMS保护，默认取值0
-     * @param string $KeyId IsKMS为1时必填
-     * @param string $KeyRegion IsKMS为1时必填
+     * @param string $InstanceId <p>实例ID</p>
+     * @param string $Type <p>操作类型。enable-开启SSL，disable-关闭SSL，renew-更新证书有效期</p>
+     * @param integer $WaitSwitch <p>操作设置。0-立即执行，1- 维护时间内执行，默认取值0。</p>
+     * @param integer $IsKMS <p>是否被KMS加密保护，0-表示否，1表示被KMS保护，默认取值0</p>
+     * @param string $KeyId <p>IsKMS为1时必填</p>
+     * @param string $KeyRegion <p>IsKMS为1时必填</p>
      */
     function __construct()
     {

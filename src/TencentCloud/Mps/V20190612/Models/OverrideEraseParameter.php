@@ -55,6 +55,7 @@ class OverrideEraseParameter extends AbstractModel
 
     /**
      * @var integer <p>擦除压制字幕模板id。</p>
+     * @deprecated
      */
     public $SubtitleEmbedId;
 

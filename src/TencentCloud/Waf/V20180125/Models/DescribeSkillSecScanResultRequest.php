@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeSkillSecScanResult请求参数结构体
  *
- * @method string getServiceId() 获取<p>服务ID</p>
- * @method void setServiceId(string $ServiceId) 设置<p>服务ID</p>
- * @method string getContentHash() 获取<p>ZIP 文件的 SHA256 哈希值，格式为 sha256:hex_digest，请严格遵循文档中的zip打包规范</p>
- * @method void setContentHash(string $ContentHash) 设置<p>ZIP 文件的 SHA256 哈希值，格式为 sha256:hex_digest，请严格遵循文档中的zip打包规范</p>
+ * @method string getServiceId() 获取<p>服务ID，可通过查询大模型SDK接入列表接口（DescribeLLMSdkAccess）获取或在控制台查看</p>
+ * @method void setServiceId(string $ServiceId) 设置<p>服务ID，可通过查询大模型SDK接入列表接口（DescribeLLMSdkAccess）获取或在控制台查看</p>
+ * @method string getContentHash() 获取<p>上传接口 UploadSkillSecScan 返回的检测任务唯一标识</p>
+ * @method void setContentHash(string $ContentHash) 设置<p>上传接口 UploadSkillSecScan 返回的检测任务唯一标识</p>
  * @method string getLang() 获取<p>返回语言。支持 zh / en，默认 zh</p>
  * @method void setLang(string $Lang) 设置<p>返回语言。支持 zh / en，默认 zh</p>
  */
 class DescribeSkillSecScanResultRequest extends AbstractModel
 {
     /**
-     * @var string <p>服务ID</p>
+     * @var string <p>服务ID，可通过查询大模型SDK接入列表接口（DescribeLLMSdkAccess）获取或在控制台查看</p>
      */
     public $ServiceId;
 
     /**
-     * @var string <p>ZIP 文件的 SHA256 哈希值，格式为 sha256:hex_digest，请严格遵循文档中的zip打包规范</p>
+     * @var string <p>上传接口 UploadSkillSecScan 返回的检测任务唯一标识</p>
      */
     public $ContentHash;
 
@@ -45,8 +45,8 @@ class DescribeSkillSecScanResultRequest extends AbstractModel
     public $Lang;
 
     /**
-     * @param string $ServiceId <p>服务ID</p>
-     * @param string $ContentHash <p>ZIP 文件的 SHA256 哈希值，格式为 sha256:hex_digest，请严格遵循文档中的zip打包规范</p>
+     * @param string $ServiceId <p>服务ID，可通过查询大模型SDK接入列表接口（DescribeLLMSdkAccess）获取或在控制台查看</p>
+     * @param string $ContentHash <p>上传接口 UploadSkillSecScan 返回的检测任务唯一标识</p>
      * @param string $Lang <p>返回语言。支持 zh / en，默认 zh</p>
      */
     function __construct()

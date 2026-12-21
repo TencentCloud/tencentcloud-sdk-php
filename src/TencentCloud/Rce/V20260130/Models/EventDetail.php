@@ -74,6 +74,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setBooking(BookingEvent $Booking) 设置<p>预约</p>
  * @method AccountSecurityEvent getAccountSecurity() 获取<p>账号安全</p>
  * @method void setAccountSecurity(AccountSecurityEvent $AccountSecurity) 设置<p>账号安全</p>
+ * @method Activate getActivate() 获取<p>激活</p>
+ * @method void setActivate(Activate $Activate) 设置<p>激活</p>
  */
 class EventDetail extends AbstractModel
 {
@@ -213,6 +215,11 @@ class EventDetail extends AbstractModel
     public $AccountSecurity;
 
     /**
+     * @var Activate <p>激活</p>
+     */
+    public $Activate;
+
+    /**
      * @param LoginEvent $Login <p>登录</p>
      * @param RegisterEvent $Register <p>注册（变更用户信息）</p>
      * @param CreateOrderEvent $CreateOrder <p>创建订单</p>
@@ -240,6 +247,7 @@ class EventDetail extends AbstractModel
      * @param SearchEvent $Search <p>搜索</p>
      * @param BookingEvent $Booking <p>预约</p>
      * @param AccountSecurityEvent $AccountSecurity <p>账号安全</p>
+     * @param Activate $Activate <p>激活</p>
      */
     function __construct()
     {
@@ -387,6 +395,11 @@ class EventDetail extends AbstractModel
         if (array_key_exists("AccountSecurity",$param) and $param["AccountSecurity"] !== null) {
             $this->AccountSecurity = new AccountSecurityEvent();
             $this->AccountSecurity->deserialize($param["AccountSecurity"]);
+        }
+
+        if (array_key_exists("Activate",$param) and $param["Activate"] !== null) {
+            $this->Activate = new Activate();
+            $this->Activate->deserialize($param["Activate"]);
         }
     }
 }

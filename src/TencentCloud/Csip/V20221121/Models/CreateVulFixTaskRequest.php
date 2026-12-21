@@ -22,6 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method array getFixItems() 获取<p>修复项列表，每项指定一个漏洞/KB补丁及其需要修复的主机<br>入参限制：最多100项，总实例数不超过5000</p>
  * @method void setFixItems(array $FixItems) 设置<p>修复项列表，每项指定一个漏洞/KB补丁及其需要修复的主机<br>入参限制：最多100项，总实例数不超过5000</p>
+ * @method array getMemberId() 获取<p>集团账号的成员id</p>
+ * @method void setMemberId(array $MemberId) 设置<p>集团账号的成员id</p>
  * @method integer getTimeout() 获取<p>最大修复时间<br>单位：秒<br>默认值：3600</p>
  * @method void setTimeout(integer $Timeout) 设置<p>最大修复时间<br>单位：秒<br>默认值：3600</p>
  * @method boolean getCreateSnapshot() 获取<p>是否在修复前创建磁盘快照<br>默认值：false</p>
@@ -30,8 +32,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSnapshotName(string $SnapshotName) 设置<p>快照名称，CreateSnapshot为true时有效入参限制：最长60个字符超长自动截断</p>
  * @method integer getSaveDays() 获取<p>快照保存天数，CreateSnapshot为true时有效</p>
  * @method void setSaveDays(integer $SaveDays) 设置<p>快照保存天数，CreateSnapshot为true时有效</p>
- * @method array getMemberId() 获取集团账号的成员id
- * @method void setMemberId(array $MemberId) 设置集团账号的成员id
+ * @method array getSkipSnapshotInstanceIds() 获取<p>不打快照的实例ID</p>
+ * @method void setSkipSnapshotInstanceIds(array $SkipSnapshotInstanceIds) 设置<p>不打快照的实例ID</p>
  */
 class CreateVulFixTaskRequest extends AbstractModel
 {
@@ -39,6 +41,11 @@ class CreateVulFixTaskRequest extends AbstractModel
      * @var array <p>修复项列表，每项指定一个漏洞/KB补丁及其需要修复的主机<br>入参限制：最多100项，总实例数不超过5000</p>
      */
     public $FixItems;
+
+    /**
+     * @var array <p>集团账号的成员id</p>
+     */
+    public $MemberId;
 
     /**
      * @var integer <p>最大修复时间<br>单位：秒<br>默认值：3600</p>
@@ -61,17 +68,18 @@ class CreateVulFixTaskRequest extends AbstractModel
     public $SaveDays;
 
     /**
-     * @var array 集团账号的成员id
+     * @var array <p>不打快照的实例ID</p>
      */
-    public $MemberId;
+    public $SkipSnapshotInstanceIds;
 
     /**
      * @param array $FixItems <p>修复项列表，每项指定一个漏洞/KB补丁及其需要修复的主机<br>入参限制：最多100项，总实例数不超过5000</p>
+     * @param array $MemberId <p>集团账号的成员id</p>
      * @param integer $Timeout <p>最大修复时间<br>单位：秒<br>默认值：3600</p>
      * @param boolean $CreateSnapshot <p>是否在修复前创建磁盘快照<br>默认值：false</p>
      * @param string $SnapshotName <p>快照名称，CreateSnapshot为true时有效入参限制：最长60个字符超长自动截断</p>
      * @param integer $SaveDays <p>快照保存天数，CreateSnapshot为true时有效</p>
-     * @param array $MemberId 集团账号的成员id
+     * @param array $SkipSnapshotInstanceIds <p>不打快照的实例ID</p>
      */
     function __construct()
     {
@@ -95,6 +103,10 @@ class CreateVulFixTaskRequest extends AbstractModel
             }
         }
 
+        if (array_key_exists("MemberId",$param) and $param["MemberId"] !== null) {
+            $this->MemberId = $param["MemberId"];
+        }
+
         if (array_key_exists("Timeout",$param) and $param["Timeout"] !== null) {
             $this->Timeout = $param["Timeout"];
         }
@@ -111,8 +123,8 @@ class CreateVulFixTaskRequest extends AbstractModel
             $this->SaveDays = $param["SaveDays"];
         }
 
-        if (array_key_exists("MemberId",$param) and $param["MemberId"] !== null) {
-            $this->MemberId = $param["MemberId"];
+        if (array_key_exists("SkipSnapshotInstanceIds",$param) and $param["SkipSnapshotInstanceIds"] !== null) {
+            $this->SkipSnapshotInstanceIds = $param["SkipSnapshotInstanceIds"];
         }
     }
 }

@@ -34,7 +34,7 @@ use TencentCloud\Ags\V20250920\Models as Models;
  * @method Models\CreateAPIKeyResponse CreateAPIKey(Models\CreateAPIKeyRequest $req) 创建新的API密钥，用于调用Agent Sandbox接口。相较于腾讯云Secret ID Secret Key支持调用所有接口使用，仅有部分接口支持使用API密钥调用。
  * @method Models\CreateDeploymentResponse CreateDeployment(Models\CreateDeploymentRequest $req) 创建 Deployment
  * @method Models\CreatePreCacheImageCleanupPolicyResponse CreatePreCacheImageCleanupPolicy(Models\CreatePreCacheImageCleanupPolicyRequest $req) 创建镜像预热自动清理策略
- * @method Models\CreatePreCacheImageTaskResponse CreatePreCacheImageTask(Models\CreatePreCacheImageTaskRequest $req) 创建镜像预热任务
+ * @method Models\CreatePreCacheImageTaskResponse CreatePreCacheImageTask(Models\CreatePreCacheImageTaskRequest $req) 创建普通镜像或镜像卷预热任务。默认预热普通镜像，预热镜像卷请将 PreCacheType 设为 image_volume。请求成功表示任务已受理，可使用返回的 PreCacheImageId 查询预热进度。
  * @method Models\CreateRegistryResponse CreateRegistry(Models\CreateRegistryRequest $req) 创建 Agent Registry（注册中心）。
  * @method Models\CreateRegistryRecordResponse CreateRegistryRecord(Models\CreateRegistryRecordRequest $req) 统一创建 Registry Record（含 revision 1）。MCPSource / AgentSource / SkillSource / CustomDescriptors / FileSource 五选一，必须与 DescriptorType 对应。PLUGIN 使用 FileSource.Type=FILE 上传通用文件，Registry 不校验插件内容格式和语义，运行端负责解析和加载。SupportedHarnessVersions 为该版本支持的 HarnessVersionReference 对象列表，每项同时包含 HarnessEngine 和 HarnessEngineVersion，原样使用 DescribeHarnessEngineList 返回的选项；Metadata 为 Name/Value 字符串数组，Name 非空、小写且唯一，服务内部保存 map[string]string；两项属性省略时均保存空列表，不继承其他版本。不接受 RecordId 或 ChangeLog；同名 Record 返回冲突，不隐式追加 Version。追加 Version 请使用 UpdateRegistryRecord。
  * @method Models\CreateSandboxSnapshotResponse CreateSandboxSnapshot(Models\CreateSandboxSnapshotRequest $req) 创建沙箱快照
@@ -50,7 +50,7 @@ use TencentCloud\Ags\V20250920\Models as Models;
  * @method Models\DeleteAPIKeyResponse DeleteAPIKey(Models\DeleteAPIKeyRequest $req) 删除API密钥。注意区别于腾讯云Secret ID Secret Key，本接口删除的是Agent Sandbox专用API key。
  * @method Models\DeleteDeploymentResponse DeleteDeployment(Models\DeleteDeploymentRequest $req) 删除 Deployment
  * @method Models\DeleteGPUResourceGroupResponse DeleteGPUResourceGroup(Models\DeleteGPUResourceGroupRequest $req) 同步删除当前租户的空 GPU 资源组。资源组内不能存在交付中、已生效、已隔离、销毁中或其他未完成清理的 GPU 实例，也不能有剩余占用绑定或未删除的关联沙箱工具，否则返回 ResourceInUse。已销毁或补偿清理完成的历史记录不阻止删除。同租户重复删除已删除的资源组返回成功；资源组不存在或不属于当前租户时返回 ResourceNotFound。本接口仅软删除资源组，不执行退订退款、停止沙箱或释放底层 VM，历史计费记录保留。
- * @method Models\DeletePreCacheImageResponse DeletePreCacheImage(Models\DeletePreCacheImageRequest $req) 删除预热镜像
+ * @method Models\DeletePreCacheImageResponse DeletePreCacheImage(Models\DeletePreCacheImageRequest $req) 删除当前账号的普通镜像预热记录或卸载镜像卷。卸载镜像卷时，请将 PreCacheType 设为 image_volume，并指定卷 ID 或完整的镜像地址、摘要和仓库类型。被工具、实例或模板引用的卷不能卸载。卸载仅移除预热记录，保留底层镜像卷。
  * @method Models\DeletePreCacheImageCleanupPolicyResponse DeletePreCacheImageCleanupPolicy(Models\DeletePreCacheImageCleanupPolicyRequest $req) 删除镜像预热自动卸载策略
  * @method Models\DeleteRegistryResponse DeleteRegistry(Models\DeleteRegistryRequest $req) 删除 Registry。
  * @method Models\DeleteRegistryRecordResponse DeleteRegistryRecord(Models\DeleteRegistryRecordRequest $req) 删除 Registry Record 或指定 Version。省略 VersionId 时对整个 Record 进行软删除；传入 VersionId 时只删除指定 Version（Stable 指向的 Version 不允许删除；仅剩一个 Approved Version 时不允许删除）。取代原 DeleteRegistryRecordVersion。
@@ -73,8 +73,8 @@ use TencentCloud\Ags\V20250920\Models as Models;
  * @method Models\DescribeGPUResourceSpecsResponse DescribeGPUResourceSpecs(Models\DescribeGPUResourceSpecsRequest $req) 查询当前地域可售 GPU 规格与当前租户可购买额度。GPUType、CPU、Memory、GPUNum 必须同时提供或同时省略；精确过滤时按四项匹配。不返回底层机型、资源池或计费标签。总显存为单台全部 GPU 的显存之和。
  * @method Models\DescribeGPUResourcesResponse DescribeGPUResources(Models\DescribeGPUResourcesRequest $req) 查询当前地域、当前租户的逐台 GPU 商业资源及占用状态。仅展示当前资源，不展示已销毁或补偿完成的失败资源；先筛选（含占用状态）再统计和分页。
  * @method Models\DescribePreCacheImageCleanupPolicyListResponse DescribePreCacheImageCleanupPolicyList(Models\DescribePreCacheImageCleanupPolicyListRequest $req) 查询镜像预热自动卸载策略
- * @method Models\DescribePreCacheImageListResponse DescribePreCacheImageList(Models\DescribePreCacheImageListRequest $req) 查询镜像预热列表
- * @method Models\DescribePreCacheImageTaskResponse DescribePreCacheImageTask(Models\DescribePreCacheImageTaskRequest $req) 查询镜像预热任务信息
+ * @method Models\DescribePreCacheImageListResponse DescribePreCacheImageList(Models\DescribePreCacheImageListRequest $req) 查询当前账号的普通镜像或镜像卷预热列表。默认查询普通镜像，查询镜像卷请将 PreCacheType 设为 image_volume。列表包含主动预热和按需挂载后自动登记的资源。游标分页与偏移量分页不能混用。
+ * @method Models\DescribePreCacheImageTaskResponse DescribePreCacheImageTask(Models\DescribePreCacheImageTaskRequest $req) 查询普通镜像或镜像卷的预热状态。查询镜像卷请将 PreCacheType 设为 image_volume。可按预热资源 ID 或镜像参数查询，两种方式互斥。
  * @method Models\DescribeQuotaOverviewResponse DescribeQuotaOverview(Models\DescribeQuotaOverviewRequest $req) 查询当前调用账号的资源配额和当前总用量，以及账号下各配额组的资源配额和当前用量
  * @method Models\DescribeRegistryResponse DescribeRegistry(Models\DescribeRegistryRequest $req) 按 RegistryId 查询 Registry 详情。
  * @method Models\DescribeRegistryAuditLogListResponse DescribeRegistryAuditLogList(Models\DescribeRegistryAuditLogListRequest $req) 分页查询指定Registry / Record / Version的审计日志。

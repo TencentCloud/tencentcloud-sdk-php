@@ -26,14 +26,14 @@ use TencentCloud\Common\AbstractModel;
  * @method void setImageDigest(string $ImageDigest) 设置<p>镜像 Digest</p>
  * @method string getImageRegistryType() 获取<p>镜像仓库类型：<code>enterprise</code>、<code>personal</code>。</p>
  * @method void setImageRegistryType(string $ImageRegistryType) 设置<p>镜像仓库类型：<code>enterprise</code>、<code>personal</code>。</p>
- * @method string getStatus() 获取<p>镜像预热状态</p>
- * @method void setStatus(string $Status) 设置<p>镜像预热状态</p>
+ * @method string getStatus() 获取<p>普通镜像或镜像卷的预热状态。</p><p>枚举值：</p><ul><li>Pending： 等待预热</li><li>Processing： 预热中</li><li>Success： 预热成功</li><li>Failed： 预热失败</li><li>Cancelled： 已取消</li><li>Deleted： 已删除或已卸载</li><li>Isolated： 已隔离，仅适用于普通镜像</li></ul>
+ * @method void setStatus(string $Status) 设置<p>普通镜像或镜像卷的预热状态。</p><p>枚举值：</p><ul><li>Pending： 等待预热</li><li>Processing： 预热中</li><li>Success： 预热成功</li><li>Failed： 预热失败</li><li>Cancelled： 已取消</li><li>Deleted： 已删除或已卸载</li><li>Isolated： 已隔离，仅适用于普通镜像</li></ul>
  * @method string getMessage() 获取<p>镜像预热状态描述</p>
  * @method void setMessage(string $Message) 设置<p>镜像预热状态描述</p>
  * @method string getCreateTime() 获取<p>镜像预热创建时间</p>
  * @method void setCreateTime(string $CreateTime) 设置<p>镜像预热创建时间</p>
- * @method string getPreCacheImageId() 获取<p>镜像预热ID</p>
- * @method void setPreCacheImageId(string $PreCacheImageId) 设置<p>镜像预热ID</p>
+ * @method string getPreCacheImageId() 获取<p>预热资源 ID。普通镜像以 pcimg- 开头，镜像卷以 pcvol- 开头。</p><p>命中已登记的预热资源时返回。仅按镜像参数查到尚未登记的结果时，不返回此字段。</p>
+ * @method void setPreCacheImageId(string $PreCacheImageId) 设置<p>预热资源 ID。普通镜像以 pcimg- 开头，镜像卷以 pcvol- 开头。</p><p>命中已登记的预热资源时返回。仅按镜像参数查到尚未登记的结果时，不返回此字段。</p>
  * @method string getSourceType() 获取<p>镜像预热资源的来源类型，取值为 EXPLICIT、AUTO</p><p>枚举值：</p><ul><li>EXPLICIT： 手动创建</li><li>AUTO： 自动创建</li><li>TCR_AUTO： TCR自动预热</li></ul>
  * @method void setSourceType(string $SourceType) 设置<p>镜像预热资源的来源类型，取值为 EXPLICIT、AUTO</p><p>枚举值：</p><ul><li>EXPLICIT： 手动创建</li><li>AUTO： 自动创建</li><li>TCR_AUTO： TCR自动预热</li></ul>
  * @method integer getCachedImageSizeBytes() 获取<p>镜像预热存储大小</p><p>单位：Byte</p>
@@ -67,7 +67,7 @@ class DescribePreCacheImageTaskResponse extends AbstractModel
     public $ImageRegistryType;
 
     /**
-     * @var string <p>镜像预热状态</p>
+     * @var string <p>普通镜像或镜像卷的预热状态。</p><p>枚举值：</p><ul><li>Pending： 等待预热</li><li>Processing： 预热中</li><li>Success： 预热成功</li><li>Failed： 预热失败</li><li>Cancelled： 已取消</li><li>Deleted： 已删除或已卸载</li><li>Isolated： 已隔离，仅适用于普通镜像</li></ul>
      */
     public $Status;
 
@@ -82,7 +82,7 @@ class DescribePreCacheImageTaskResponse extends AbstractModel
     public $CreateTime;
 
     /**
-     * @var string <p>镜像预热ID</p>
+     * @var string <p>预热资源 ID。普通镜像以 pcimg- 开头，镜像卷以 pcvol- 开头。</p><p>命中已登记的预热资源时返回。仅按镜像参数查到尚未登记的结果时，不返回此字段。</p>
      */
     public $PreCacheImageId;
 
@@ -125,10 +125,10 @@ class DescribePreCacheImageTaskResponse extends AbstractModel
      * @param string $Image <p>镜像地址</p>
      * @param string $ImageDigest <p>镜像 Digest</p>
      * @param string $ImageRegistryType <p>镜像仓库类型：<code>enterprise</code>、<code>personal</code>。</p>
-     * @param string $Status <p>镜像预热状态</p>
+     * @param string $Status <p>普通镜像或镜像卷的预热状态。</p><p>枚举值：</p><ul><li>Pending： 等待预热</li><li>Processing： 预热中</li><li>Success： 预热成功</li><li>Failed： 预热失败</li><li>Cancelled： 已取消</li><li>Deleted： 已删除或已卸载</li><li>Isolated： 已隔离，仅适用于普通镜像</li></ul>
      * @param string $Message <p>镜像预热状态描述</p>
      * @param string $CreateTime <p>镜像预热创建时间</p>
-     * @param string $PreCacheImageId <p>镜像预热ID</p>
+     * @param string $PreCacheImageId <p>预热资源 ID。普通镜像以 pcimg- 开头，镜像卷以 pcvol- 开头。</p><p>命中已登记的预热资源时返回。仅按镜像参数查到尚未登记的结果时，不返回此字段。</p>
      * @param string $SourceType <p>镜像预热资源的来源类型，取值为 EXPLICIT、AUTO</p><p>枚举值：</p><ul><li>EXPLICIT： 手动创建</li><li>AUTO： 自动创建</li><li>TCR_AUTO： TCR自动预热</li></ul>
      * @param integer $CachedImageSizeBytes <p>镜像预热存储大小</p><p>单位：Byte</p>
      * @param string $ReadyTime <p>镜像预热完成时间</p>

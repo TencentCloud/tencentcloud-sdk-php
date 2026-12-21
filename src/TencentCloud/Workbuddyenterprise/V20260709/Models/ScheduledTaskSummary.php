@@ -60,6 +60,22 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setAgentConfig(AgentConfig $AgentConfig) 设置<p>任务 Agent 配置（Prompt/Model/AgentId）</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getDescription() 获取<p>任务描述，与 DescribeScheduledTask 详情同源；有描述返回原文，无描述返回空字符串并保留该键，最长 2000 字符</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setDescription(string $Description) 设置<p>任务描述，与 DescribeScheduledTask 详情同源；有描述返回原文，无描述返回空字符串并保留该键，最长 2000 字符</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getFrequencyType() 获取<p>调度类型：CRON（周期）/ ONCE（单次）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setFrequencyType(string $FrequencyType) 设置<p>调度类型：CRON（周期）/ ONCE（单次）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getScheduleDesc() 获取<p>人类可读的调度描述，按请求语言本地化（如 每天 09:00 / Daily at 09:00）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setScheduleDesc(string $ScheduleDesc) 设置<p>人类可读的调度描述，按请求语言本地化（如 每天 09:00 / Daily at 09:00）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getCreator() 获取<p>任务创建者（内部用户 UUID，与过滤条件 UserId 同源）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setCreator(string $Creator) 设置<p>任务创建者（内部用户 UUID，与过滤条件 UserId 同源）</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class ScheduledTaskSummary extends AbstractModel
 {
@@ -124,6 +140,30 @@ class ScheduledTaskSummary extends AbstractModel
     public $AgentConfig;
 
     /**
+     * @var string <p>任务描述，与 DescribeScheduledTask 详情同源；有描述返回原文，无描述返回空字符串并保留该键，最长 2000 字符</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $Description;
+
+    /**
+     * @var string <p>调度类型：CRON（周期）/ ONCE（单次）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $FrequencyType;
+
+    /**
+     * @var string <p>人类可读的调度描述，按请求语言本地化（如 每天 09:00 / Daily at 09:00）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $ScheduleDesc;
+
+    /**
+     * @var string <p>任务创建者（内部用户 UUID，与过滤条件 UserId 同源）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $Creator;
+
+    /**
      * @param string $TaskId <p>任务 ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $TaskKey <p>任务唯一标识</p>
@@ -143,6 +183,14 @@ class ScheduledTaskSummary extends AbstractModel
      * @param string $CreatedTime <p>创建时间</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param AgentConfig $AgentConfig <p>任务 Agent 配置（Prompt/Model/AgentId）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $Description <p>任务描述，与 DescribeScheduledTask 详情同源；有描述返回原文，无描述返回空字符串并保留该键，最长 2000 字符</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $FrequencyType <p>调度类型：CRON（周期）/ ONCE（单次）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $ScheduleDesc <p>人类可读的调度描述，按请求语言本地化（如 每天 09:00 / Daily at 09:00）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $Creator <p>任务创建者（内部用户 UUID，与过滤条件 UserId 同源）</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -197,6 +245,22 @@ class ScheduledTaskSummary extends AbstractModel
         if (array_key_exists("AgentConfig",$param) and $param["AgentConfig"] !== null) {
             $this->AgentConfig = new AgentConfig();
             $this->AgentConfig->deserialize($param["AgentConfig"]);
+        }
+
+        if (array_key_exists("Description",$param) and $param["Description"] !== null) {
+            $this->Description = $param["Description"];
+        }
+
+        if (array_key_exists("FrequencyType",$param) and $param["FrequencyType"] !== null) {
+            $this->FrequencyType = $param["FrequencyType"];
+        }
+
+        if (array_key_exists("ScheduleDesc",$param) and $param["ScheduleDesc"] !== null) {
+            $this->ScheduleDesc = $param["ScheduleDesc"];
+        }
+
+        if (array_key_exists("Creator",$param) and $param["Creator"] !== null) {
+            $this->Creator = $param["Creator"];
         }
     }
 }

@@ -74,6 +74,14 @@ use TencentCloud\Common\AbstractModel;
  * @method void setEffectiveEnd(string $EffectiveEnd) 设置<p>生效日期结束时间（YYYY-MM-DD 格式），不传时不限制结束时间</p>
  * @method array getDeliveryTargetSet() 获取<p>投递目标集合（BOT_CHANNEL / WEBHOOK 可并存）</p>
  * @method void setDeliveryTargetSet(array $DeliveryTargetSet) 设置<p>投递目标集合（BOT_CHANNEL / WEBHOOK 可并存）</p>
+ * @method string getFrequencyType() 获取<p>调度类型：CRON（周期）/ ONCE（单次）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setFrequencyType(string $FrequencyType) 设置<p>调度类型：CRON（周期）/ ONCE（单次）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getScheduleDesc() 获取<p>人类可读的调度描述，按请求语言本地化（如 每天 09:00 / Daily at 09:00）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setScheduleDesc(string $ScheduleDesc) 设置<p>人类可读的调度描述，按请求语言本地化（如 每天 09:00 / Daily at 09:00）</p>
+注意：此字段可能返回 null，表示取不到有效值。
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
@@ -167,6 +175,18 @@ class DescribeScheduledTaskResponse extends AbstractModel
     public $DeliveryTargetSet;
 
     /**
+     * @var string <p>调度类型：CRON（周期）/ ONCE（单次）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $FrequencyType;
+
+    /**
+     * @var string <p>人类可读的调度描述，按请求语言本地化（如 每天 09:00 / Daily at 09:00）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $ScheduleDesc;
+
+    /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     public $RequestId;
@@ -199,6 +219,10 @@ class DescribeScheduledTaskResponse extends AbstractModel
      * @param string $EffectiveStart <p>生效日期开始时间（YYYY-MM-DD 格式），不传时不限制开始时间</p>
      * @param string $EffectiveEnd <p>生效日期结束时间（YYYY-MM-DD 格式），不传时不限制结束时间</p>
      * @param array $DeliveryTargetSet <p>投递目标集合（BOT_CHANNEL / WEBHOOK 可并存）</p>
+     * @param string $FrequencyType <p>调度类型：CRON（周期）/ ONCE（单次）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $ScheduleDesc <p>人类可读的调度描述，按请求语言本地化（如 每天 09:00 / Daily at 09:00）</p>
+注意：此字段可能返回 null，表示取不到有效值。
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -278,6 +302,14 @@ class DescribeScheduledTaskResponse extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->DeliveryTargetSet, $obj);
             }
+        }
+
+        if (array_key_exists("FrequencyType",$param) and $param["FrequencyType"] !== null) {
+            $this->FrequencyType = $param["FrequencyType"];
+        }
+
+        if (array_key_exists("ScheduleDesc",$param) and $param["ScheduleDesc"] !== null) {
+            $this->ScheduleDesc = $param["ScheduleDesc"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

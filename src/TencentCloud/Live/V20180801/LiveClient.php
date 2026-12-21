@@ -421,6 +421,7 @@ DomainName+AppName+StreamName+TemplateId唯一标识单个转码规则，如需�
 2. 点播源任务的重启，会根据VodRefreshType决定是续播还是从头开始播。
  * @method Models\ResumeDelayLiveStreamResponse ResumeDelayLiveStream(Models\ResumeDelayLiveStreamRequest $req) 取消直播流设置的延时配置，恢复实时直播画面。
  * @method Models\ResumeLiveStreamResponse ResumeLiveStream(Models\ResumeLiveStreamRequest $req) 恢复某条流的推流。
+ * @method Models\SendAvatarRealtimeCommandResponse SendAvatarRealtimeCommand(Models\SendAvatarRealtimeCommandRequest $req) 调用该接口，用于临时驱动数字人播报。
  * @method Models\SendAvatarRealtimeTextResponse SendAvatarRealtimeText(Models\SendAvatarRealtimeTextRequest $req) 调用该接口，用于临时驱动数字人播报。
  * @method Models\SendLiveCloudEffectResponse SendLiveCloudEffect(Models\SendLiveCloudEffectRequest $req) 使用该接口发送云端特效到线上正活跃的直播流，观众可在播放端看到特效从直播流画面中展示。
  * @method Models\SendTemporaryScriptToAvatarRoomResponse SendTemporaryScriptToAvatarRoom(Models\SendTemporaryScriptToAvatarRoomRequest $req) 调用该接口，用于临时驱动数字人播报。

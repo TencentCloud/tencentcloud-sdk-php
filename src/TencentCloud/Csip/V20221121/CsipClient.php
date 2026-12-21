@@ -278,6 +278,7 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeBaselineSystemCategoryListResponse DescribeBaselineSystemCategoryList(Models\DescribeBaselineSystemCategoryListRequest $req) 获取系统内置基线分类树（父分类 → 子分类 → 内置检测项 ID 列表），用于策略编辑页选择基线检测项。
  * @method Models\DescribeBaselineUserOtherConfResponse DescribeBaselineUserOtherConf(Models\DescribeBaselineUserOtherConfRequest $req) 获取当前账号的用户级基线配置。
  * @method Models\DescribeBaselineUserWeakPasswordConfResponse DescribeBaselineUserWeakPasswordConf(Models\DescribeBaselineUserWeakPasswordConfRequest $req) 获取当前账号的“用户弱口令”自定义字典（服务端解密后返回明文）。
+ * @method Models\DescribeBruteAttackConfigEDRResponse DescribeBruteAttackConfigEDR(Models\DescribeBruteAttackConfigEDRRequest $req) 查询密码破解配置，包含判定规则、三个阻断开关、阻断时长以及自定义规则与内置规则各自的生效资产范围；租户未保存过判定规则时返回默认规则（未落库，IsDefault=true）
  * @method Models\DescribeBruteAttackRulesResponse DescribeBruteAttackRules(Models\DescribeBruteAttackRulesRequest $req) 获取爆破破解规则
  * @method Models\DescribeBucketInvokeIpListResponse DescribeBucketInvokeIpList(Models\DescribeBucketInvokeIpListRequest $req) 查看存储桶调用源ip列表
  * @method Models\DescribeCFGRiskReportStatisticsResponse DescribeCFGRiskReportStatistics(Models\DescribeCFGRiskReportStatisticsRequest $req) 云资源配置检查报告风险统计
@@ -589,6 +590,7 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeRiskCenterWebsiteRiskListResponse DescribeRiskCenterWebsiteRiskList(Models\DescribeRiskCenterWebsiteRiskListRequest $req) 获取内容风险列表
  * @method Models\DescribeRiskDetailListResponse DescribeRiskDetailList(Models\DescribeRiskDetailListRequest $req) 风险详情列表示例
  * @method Models\DescribeRiskItemListResponse DescribeRiskItemList(Models\DescribeRiskItemListRequest $req) 获取风险项视角列表
+ * @method Models\DescribeRiskLoginDetectConfigEDRResponse DescribeRiskLoginDetectConfigEDR(Models\DescribeRiskLoginDetectConfigEDRRequest $req) 查询异常登录检测设置；租户无配置记录时返回按付费等级构造的默认配置（不落库）
  * @method Models\DescribeRiskRuleDetailResponse DescribeRiskRuleDetail(Models\DescribeRiskRuleDetailRequest $req) 查询风险规则详情示例
  * @method Models\DescribeRiskRulesResponse DescribeRiskRules(Models\DescribeRiskRulesRequest $req) 高级配置风险规则列表示例
  * @method Models\DescribeRiskScanCronConfigResponse DescribeRiskScanCronConfig(Models\DescribeRiskScanCronConfigRequest $req) 获取风险扫描周期计划
@@ -707,6 +709,7 @@ capi 层处理流程：
  * @method Models\ModifyBaselineUserOtherConfResponse ModifyBaselineUserOtherConf(Models\ModifyBaselineUserOtherConfRequest $req) 更新当前账号的用户级基线配置（允许同步、离线清风险、Agent 扫描超时等）。
  * @method Models\ModifyBaselineUserWeakPasswordConfResponse ModifyBaselineUserWeakPasswordConf(Models\ModifyBaselineUserWeakPasswordConfRequest $req) 更新当前账号的“用户弱口令”自定义字典。字典原文经服务端加密后存储；传空字符串视为清空。
  * @method Models\ModifyBruteAttackBanStatusResponse ModifyBruteAttackBanStatus(Models\ModifyBruteAttackBanStatusRequest $req) 设置暴力破解阻断开关状态
+ * @method Models\ModifyBruteAttackConfigEDRResponse ModifyBruteAttackConfigEDR(Models\ModifyBruteAttackConfigEDRRequest $req) 修改密码破解配置，按AppId全量覆盖保存；判定规则支持1-5条，按5档全量覆盖、未使用档位置0；支持按安全中心标签选择资产范围，Scope=0时标签与对应Quuids为或关系
  * @method Models\ModifyBruteAttackRulesResponse ModifyBruteAttackRules(Models\ModifyBruteAttackRulesRequest $req) 修改暴力破解规则
  * @method Models\ModifyCSIPLicenseBindsResponse ModifyCSIPLicenseBinds(Models\ModifyCSIPLicenseBindsRequest $req) 绑定主机授权或RASP授权到指定订单。异步执行，返回TaskId供查询进度。通过LicenseType指定授权版本（旗舰版/专业版/RASP）。
  * @method Models\ModifyCSIPLicenseUnBindsResponse ModifyCSIPLicenseUnBinds(Models\ModifyCSIPLicenseUnBindsRequest $req) 手动解绑主机授权。同步执行，直接返回结果。仅解绑主机授权（category=0，含专业版/旗舰版）。单订单模式下appid即可定位订单，无需传ResourceId。RASP解绑请用ModifyCSIPRaspLicenseUnBinds。
@@ -803,6 +806,7 @@ capi 层处理流程：
  * @method Models\ModifyReverseShellSystemPolicyConfigResponse ModifyReverseShellSystemPolicyConfig(Models\ModifyReverseShellSystemPolicyConfigRequest $req) 修改反弹Shell内网告警与资产范围配置
  * @method Models\ModifyRiskCenterRiskStatusResponse ModifyRiskCenterRiskStatus(Models\ModifyRiskCenterRiskStatusRequest $req) 修改风险中心风险状态
  * @method Models\ModifyRiskCenterScanTaskResponse ModifyRiskCenterScanTask(Models\ModifyRiskCenterScanTaskRequest $req) 修改风险中心扫描任务
+ * @method Models\ModifyRiskLoginDetectConfigEDRResponse ModifyRiskLoginDetectConfigEDR(Models\ModifyRiskLoginDetectConfigEDRRequest $req) 修改异常登录检测设置，按AppId全量覆盖保存配置
  * @method Models\ModifyRiskScanCronConfigResponse ModifyRiskScanCronConfig(Models\ModifyRiskScanCronConfigRequest $req) 更新周期扫描计划
  * @method Models\ModifySandboxACLRuleResponse ModifySandboxACLRule(Models\ModifySandboxACLRuleRequest $req) 修改已有的 ACL 用户规则。未传字段保持原值，支持部分字段更新
  * @method Models\ModifySandboxACLRuleStatusResponse ModifySandboxACLRuleStatus(Models\ModifySandboxACLRuleStatusRequest $req) 批量切换 ACL 用户规则的启禁用状态。任一规则不存在、属于其他租户或已删除时整体返回错误

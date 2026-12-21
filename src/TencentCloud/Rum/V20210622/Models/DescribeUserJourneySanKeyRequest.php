@@ -40,6 +40,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setEndPage(string $EndPage) 设置<p>结束页面</p>
  * @method boolean getHasStruggle() 获取<p>是否有挣扎事件</p>
  * @method void setHasStruggle(boolean $HasStruggle) 设置<p>是否有挣扎事件</p>
+ * @method boolean getStatsOnly() 获取<p>是否仅返回全局统计数据</p><p>枚举值：</p><ul><li>true： 不返回节点、连线及步骤明细</li><li>false： 返回全量数据</li></ul><p>默认值：false</p>
+ * @method void setStatsOnly(boolean $StatsOnly) 设置<p>是否仅返回全局统计数据</p><p>枚举值：</p><ul><li>true： 不返回节点、连线及步骤明细</li><li>false： 返回全量数据</li></ul><p>默认值：false</p>
  */
 class DescribeUserJourneySanKeyRequest extends AbstractModel
 {
@@ -94,6 +96,11 @@ class DescribeUserJourneySanKeyRequest extends AbstractModel
     public $HasStruggle;
 
     /**
+     * @var boolean <p>是否仅返回全局统计数据</p><p>枚举值：</p><ul><li>true： 不返回节点、连线及步骤明细</li><li>false： 返回全量数据</li></ul><p>默认值：false</p>
+     */
+    public $StatsOnly;
+
+    /**
      * @param string $AppId <p>应用id</p>
      * @param integer $StartTime <p>开始时间</p>
      * @param integer $EndTime <p>结束时间</p>
@@ -104,6 +111,7 @@ class DescribeUserJourneySanKeyRequest extends AbstractModel
      * @param string $StartPage <p>开始页面</p>
      * @param string $EndPage <p>结束页面</p>
      * @param boolean $HasStruggle <p>是否有挣扎事件</p>
+     * @param boolean $StatsOnly <p>是否仅返回全局统计数据</p><p>枚举值：</p><ul><li>true： 不返回节点、连线及步骤明细</li><li>false： 返回全量数据</li></ul><p>默认值：false</p>
      */
     function __construct()
     {
@@ -156,6 +164,10 @@ class DescribeUserJourneySanKeyRequest extends AbstractModel
 
         if (array_key_exists("HasStruggle",$param) and $param["HasStruggle"] !== null) {
             $this->HasStruggle = $param["HasStruggle"];
+        }
+
+        if (array_key_exists("StatsOnly",$param) and $param["StatsOnly"] !== null) {
+            $this->StatsOnly = $param["StatsOnly"];
         }
     }
 }

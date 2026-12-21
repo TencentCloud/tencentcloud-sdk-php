@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * skills 上检测接口返回信息
  *
- * @method string getContentHash() 获取<p>文件的 SHA256 Hash，用于轮询查询接口</p>
- * @method void setContentHash(string $ContentHash) 设置<p>文件的 SHA256 Hash，用于轮询查询接口</p>
+ * @method string getContentHash() 获取<p>检测任务唯一标识，用于轮询查询接口 DescribeSkillSecScanResult</p>
+ * @method void setContentHash(string $ContentHash) 设置<p>检测任务唯一标识，用于轮询查询接口 DescribeSkillSecScanResult</p>
  * @method string getStatus() 获取<p>固定为 scanning，表示任务已接收</p>
  * @method void setStatus(string $Status) 设置<p>固定为 scanning，表示任务已接收</p>
  * @method string getMessage() 获取<p>可读的操作结果描述</p>
@@ -30,7 +30,7 @@ use TencentCloud\Common\AbstractModel;
 class SkillScanUploadData extends AbstractModel
 {
     /**
-     * @var string <p>文件的 SHA256 Hash，用于轮询查询接口</p>
+     * @var string <p>检测任务唯一标识，用于轮询查询接口 DescribeSkillSecScanResult</p>
      */
     public $ContentHash;
 
@@ -45,7 +45,7 @@ class SkillScanUploadData extends AbstractModel
     public $Message;
 
     /**
-     * @param string $ContentHash <p>文件的 SHA256 Hash，用于轮询查询接口</p>
+     * @param string $ContentHash <p>检测任务唯一标识，用于轮询查询接口 DescribeSkillSecScanResult</p>
      * @param string $Status <p>固定为 scanning，表示任务已接收</p>
      * @param string $Message <p>可读的操作结果描述</p>
      */

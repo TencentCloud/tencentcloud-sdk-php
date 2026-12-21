@@ -68,6 +68,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setTaskName(string $TaskName) 设置<p>定时任务名称</p>
  * @method string getPrompts() 获取<p>定时任务提示词</p>
  * @method void setPrompts(string $Prompts) 设置<p>定时任务提示词</p>
+ * @method string getScheduleType() 获取<p>任务类型</p><p>枚举值：</p><ul><li>HUNT： 狩猎分析定时任务</li><li>SELFDEF： 自定义定时任务</li></ul>
+ * @method void setScheduleType(string $ScheduleType) 设置<p>任务类型</p><p>枚举值：</p><ul><li>HUNT： 狩猎分析定时任务</li><li>SELFDEF： 自定义定时任务</li></ul>
  */
 class AiScheduleTaskInfo extends AbstractModel
 {
@@ -148,6 +150,11 @@ class AiScheduleTaskInfo extends AbstractModel
     public $Prompts;
 
     /**
+     * @var string <p>任务类型</p><p>枚举值：</p><ul><li>HUNT： 狩猎分析定时任务</li><li>SELFDEF： 自定义定时任务</li></ul>
+     */
+    public $ScheduleType;
+
+    /**
      * @param string $TaskId <p>任务 ID。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $ScheduleId <p>所属AI 定时任务 ID。</p>
@@ -172,6 +179,7 @@ class AiScheduleTaskInfo extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $TaskName <p>定时任务名称</p>
      * @param string $Prompts <p>定时任务提示词</p>
+     * @param string $ScheduleType <p>任务类型</p><p>枚举值：</p><ul><li>HUNT： 狩猎分析定时任务</li><li>SELFDEF： 自定义定时任务</li></ul>
      */
     function __construct()
     {
@@ -236,6 +244,10 @@ class AiScheduleTaskInfo extends AbstractModel
 
         if (array_key_exists("Prompts",$param) and $param["Prompts"] !== null) {
             $this->Prompts = $param["Prompts"];
+        }
+
+        if (array_key_exists("ScheduleType",$param) and $param["ScheduleType"] !== null) {
+            $this->ScheduleType = $param["ScheduleType"];
         }
     }
 }

@@ -18,36 +18,40 @@ namespace TencentCloud\Csip\V20221121\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 漏洞修复项，指定一个漏洞/KB补丁及其需要修复的目标主机
+ * 漏洞修复项，指定一个漏洞或KB补丁及其目标主机
  *
- * @method array getInstanceIds() 获取<p>需要修复的主机实例ID列表<br>入参限制：单项最多1000个实例ID</p>
- * @method void setInstanceIds(array $InstanceIds) 设置<p>需要修复的主机实例ID列表<br>入参限制：单项最多1000个实例ID</p>
- * @method integer getVulId() 获取<p>漏洞ID，VulId和KBId二选一</p>
- * @method void setVulId(integer $VulId) 设置<p>漏洞ID，VulId和KBId二选一</p>
- * @method integer getKBId() 获取<p>KB补丁ID，VulId和KBId二选一</p>
- * @method void setKBId(integer $KBId) 设置<p>KB补丁ID，VulId和KBId二选一</p>
+ * @method array getInstanceIds() 获取需要修复的主机实例ID列表
+入参限制：单项最多3000个实例ID
+ * @method void setInstanceIds(array $InstanceIds) 设置需要修复的主机实例ID列表
+入参限制：单项最多3000个实例ID
+ * @method integer getVulId() 获取漏洞ID，与KBId二选一
+ * @method void setVulId(integer $VulId) 设置漏洞ID，与KBId二选一
+ * @method integer getKBId() 获取KB补丁ID，与VulId二选一
+ * @method void setKBId(integer $KBId) 设置KB补丁ID，与VulId二选一
  */
 class VulFixItem extends AbstractModel
 {
     /**
-     * @var array <p>需要修复的主机实例ID列表<br>入参限制：单项最多1000个实例ID</p>
+     * @var array 需要修复的主机实例ID列表
+入参限制：单项最多3000个实例ID
      */
     public $InstanceIds;
 
     /**
-     * @var integer <p>漏洞ID，VulId和KBId二选一</p>
+     * @var integer 漏洞ID，与KBId二选一
      */
     public $VulId;
 
     /**
-     * @var integer <p>KB补丁ID，VulId和KBId二选一</p>
+     * @var integer KB补丁ID，与VulId二选一
      */
     public $KBId;
 
     /**
-     * @param array $InstanceIds <p>需要修复的主机实例ID列表<br>入参限制：单项最多1000个实例ID</p>
-     * @param integer $VulId <p>漏洞ID，VulId和KBId二选一</p>
-     * @param integer $KBId <p>KB补丁ID，VulId和KBId二选一</p>
+     * @param array $InstanceIds 需要修复的主机实例ID列表
+入参限制：单项最多3000个实例ID
+     * @param integer $VulId 漏洞ID，与KBId二选一
+     * @param integer $KBId KB补丁ID，与VulId二选一
      */
     function __construct()
     {

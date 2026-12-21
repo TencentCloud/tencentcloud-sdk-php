@@ -20,33 +20,33 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 描述腾讯云标签
  *
- * @method string getTagKey() 获取标签键
+ * @method string getTagKey() 获取<p>标签键</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTagKey(string $TagKey) 设置标签键
+ * @method void setTagKey(string $TagKey) 设置<p>标签键</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getTagValue() 获取标签值
+ * @method string getTagValue() 获取<p>标签值</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTagValue(string $TagValue) 设置标签值
+ * @method void setTagValue(string $TagValue) 设置<p>标签值</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class Tag extends AbstractModel
 {
     /**
-     * @var string 标签键
+     * @var string <p>标签键</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TagKey;
 
     /**
-     * @var string 标签值
+     * @var string <p>标签值</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TagValue;
 
     /**
-     * @param string $TagKey 标签键
+     * @param string $TagKey <p>标签键</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $TagValue 标签值
+     * @param string $TagValue <p>标签值</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()

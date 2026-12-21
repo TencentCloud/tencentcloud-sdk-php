@@ -67,6 +67,7 @@ Manifest v2.0结构见数据结构 AgentManifest，字段明细与校验规则�
  * @method Models\ModifyAgentA2AConfigResponse ModifyAgentA2AConfig(Models\ModifyAgentA2AConfigRequest $req) 修改 Agent 的 A2A 配置。A2AEnabled 是 Agent 级唯一开关，与具体版本和流量分发策略无关。
  * @method Models\ModifyAgentMemoryEvolutionChangeResponse ModifyAgentMemoryEvolutionChange(Models\ModifyAgentMemoryEvolutionChangeRequest $req) 修正一条待审变更：标题与正文、冲突选边、驳回或取消驳回本条，仅 Agent 创建人与管理员可调用。Title / Body / Rejected 未传即不改，至少要有一项改动；RejectReason 只在 Rejected=true 时使用。这一轮必须仍在待审。修正与审批按 Run 串行，另一个操作进行中时返回 ResourceInUse.MemoryEvolutionBusy。成功后返回修正后的该条变更与重新拉全计算的计数。不开放 Domain / Topic 编辑。
  * @method Models\ModifyAgentRoutingResponse ModifyAgentRouting(Models\ModifyAgentRoutingRequest $req) 覆盖式写入 Agent 路由配置（版本权重）。所有 VersionId 必须属于同一 Agent 且未弃用；允许空数组（下线 Agent 对外流量）；非空时权重总和须等于 1。
+ * @method Models\ModifyAgentSessionResponse ModifyAgentSession(Models\ModifyAgentSessionRequest $req) 修改会话名称、更新会话级配置，或两者同时进行。
  * @method Models\ModifyAgentVersionResponse ModifyAgentVersion(Models\ModifyAgentVersionRequest $req) 原地更新 default 或 test 版本的 Manifest / Model / Description / SandboxTemplateId / ConnectorSet，五个可选字段至少提供一个。ConnectorSet 为全量覆盖语义：缺省表示不改动连接器绑定；空数组表示解绑全部连接器。
 Manifest v2.0结构见数据结构 AgentManifest，字段明细与校验规则见[《Agent Manifest 字段说明》](https://cloud.tencent.com/document/product/1831/139534)。
  * @method Models\ModifyScheduledTaskResponse ModifyScheduledTask(Models\ModifyScheduledTaskRequest $req) 部分更新自动化任务配置（Patch 语义：仅传递需要更新的字段），支持启停状态切换。

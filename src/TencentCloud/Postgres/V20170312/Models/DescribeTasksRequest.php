@@ -36,6 +36,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setOrderBy(string $OrderBy) 设置<p>排序字段，支持StartTime,EndTime，默认为StartTime。</p>
  * @method string getOrderByType() 获取<p>排序方式，包括升序：asc，降序：desc，默认为desc。</p>
  * @method void setOrderByType(string $OrderByType) 设置<p>排序方式，包括升序：asc，降序：desc，默认为desc。</p>
+ * @method array getTaskType() 获取<p>按任务类型过滤</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/409/116177">DescribeTasks</a> 返回值 <code>TaskSet</code></p>
+ * @method void setTaskType(array $TaskType) 设置<p>按任务类型过滤</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/409/116177">DescribeTasks</a> 返回值 <code>TaskSet</code></p>
+ * @method array getStatus() 获取<p>按任务状态过滤</p><p>取值参考：Initial-初始状态<br>Running-运行中<br>Success-成功<br>WaitSwitch-等待切换<br>Fail-失败</p>
+ * @method void setStatus(array $Status) 设置<p>按任务状态过滤</p><p>取值参考：Initial-初始状态<br>Running-运行中<br>Success-成功<br>WaitSwitch-等待切换<br>Fail-失败</p>
  */
 class DescribeTasksRequest extends AbstractModel
 {
@@ -80,6 +84,16 @@ class DescribeTasksRequest extends AbstractModel
     public $OrderByType;
 
     /**
+     * @var array <p>按任务类型过滤</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/409/116177">DescribeTasks</a> 返回值 <code>TaskSet</code></p>
+     */
+    public $TaskType;
+
+    /**
+     * @var array <p>按任务状态过滤</p><p>取值参考：Initial-初始状态<br>Running-运行中<br>Success-成功<br>WaitSwitch-等待切换<br>Fail-失败</p>
+     */
+    public $Status;
+
+    /**
      * @param integer $TaskId <p>按照任务ID进行查询。其余云API中返回的FlowId和TaskId等价。</p>
      * @param string $DBInstanceId <p>按照数据库实例ID进行查询。</p>
      * @param string $MinStartTime <p>任务的最早开始时间，形如2024-08-23 00:00:00,默认只展示180天内的数据。</p>
@@ -88,6 +102,8 @@ class DescribeTasksRequest extends AbstractModel
      * @param integer $Offset <p>数据偏移量，从0开始。</p>
      * @param string $OrderBy <p>排序字段，支持StartTime,EndTime，默认为StartTime。</p>
      * @param string $OrderByType <p>排序方式，包括升序：asc，降序：desc，默认为desc。</p>
+     * @param array $TaskType <p>按任务类型过滤</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/409/116177">DescribeTasks</a> 返回值 <code>TaskSet</code></p>
+     * @param array $Status <p>按任务状态过滤</p><p>取值参考：Initial-初始状态<br>Running-运行中<br>Success-成功<br>WaitSwitch-等待切换<br>Fail-失败</p>
      */
     function __construct()
     {
@@ -132,6 +148,14 @@ class DescribeTasksRequest extends AbstractModel
 
         if (array_key_exists("OrderByType",$param) and $param["OrderByType"] !== null) {
             $this->OrderByType = $param["OrderByType"];
+        }
+
+        if (array_key_exists("TaskType",$param) and $param["TaskType"] !== null) {
+            $this->TaskType = $param["TaskType"];
+        }
+
+        if (array_key_exists("Status",$param) and $param["Status"] !== null) {
+            $this->Status = $param["Status"];
         }
     }
 }

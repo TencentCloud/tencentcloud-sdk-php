@@ -108,6 +108,10 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setWorkflowLabels(array $WorkflowLabels) 设置<p>工作流标签列表，仅工作流调度模式返回</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getTriggerMode() 获取<p>工作流调度触发方式</p><p>枚举值：</p><ul><li>TIME_TRIGGER： 定时触发</li><li>CONTINUE_RUN： 持续运行</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setTriggerMode(string $TriggerMode) 设置<p>工作流调度触发方式</p><p>枚举值：</p><ul><li>TIME_TRIGGER： 定时触发</li><li>CONTINUE_RUN： 持续运行</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class WorkflowDsDTO extends AbstractModel
 {
@@ -244,6 +248,12 @@ class WorkflowDsDTO extends AbstractModel
     public $WorkflowLabels;
 
     /**
+     * @var string <p>工作流调度触发方式</p><p>枚举值：</p><ul><li>TIME_TRIGGER： 定时触发</li><li>CONTINUE_RUN： 持续运行</li></ul>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $TriggerMode;
+
+    /**
      * @param string $WorkflowId <p>工作流ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $Owner <p>责任人</p>
@@ -287,6 +297,8 @@ class WorkflowDsDTO extends AbstractModel
      * @param string $Privilege <p>用户对该资源的最高权限</p><p>枚举值：</p><ul><li>NO_PERMISSIONS： 无权限</li><li>CAN_VIEW： 只读权限</li><li>CAN_MANAGE： 管理权限</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param array $WorkflowLabels <p>工作流标签列表，仅工作流调度模式返回</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $TriggerMode <p>工作流调度触发方式</p><p>枚举值：</p><ul><li>TIME_TRIGGER： 定时触发</li><li>CONTINUE_RUN： 持续运行</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -408,6 +420,10 @@ class WorkflowDsDTO extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->WorkflowLabels, $obj);
             }
+        }
+
+        if (array_key_exists("TriggerMode",$param) and $param["TriggerMode"] !== null) {
+            $this->TriggerMode = $param["TriggerMode"];
         }
     }
 }

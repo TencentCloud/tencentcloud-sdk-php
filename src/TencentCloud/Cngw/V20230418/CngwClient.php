@@ -36,6 +36,7 @@ use TencentCloud\Cngw\V20230418\Models as Models;
  * @method Models\CheckCloudNativeAPIGatewayMCPToolVersionExistResponse CheckCloudNativeAPIGatewayMCPToolVersionExist(Models\CheckCloudNativeAPIGatewayMCPToolVersionExistRequest $req) 修改云原生智能网关MCP Tool
  * @method Models\CompareCloudNativeAPIGatewayMCPToolVersionResponse CompareCloudNativeAPIGatewayMCPToolVersion(Models\CompareCloudNativeAPIGatewayMCPToolVersionRequest $req) 修改云原生智能网关MCP Tool
  * @method Models\CreateAIGWCustomGuardrailPolicyResponse CreateAIGWCustomGuardrailPolicy(Models\CreateAIGWCustomGuardrailPolicyRequest $req) 创建自定义安全服务策略。支持按方向审核、外部鉴权、送审窗口与优先级。3.9.9 起每个资源每项能力合计最多绑定 50 条策略，PII 按日志和转发分别计数。相同资源与策略重复绑定不重复占用。超过上限返回 LimitExceeded.LimitExceeded。
+ * @method Models\CreateAIGWLLMAutoRouteRecommendationResponse CreateAIGWLLMAutoRouteRecommendation(Models\CreateAIGWLLMAutoRouteRecommendationRequest $req) 创建指定网关实例的 AUTO 路由推荐。
  * @method Models\CreateAIGWMAGResponse CreateAIGWMAG(Models\CreateAIGWMAGRequest $req) 创建AI网关模型访问组。
  * @method Models\CreateCloudNativeAPIGatewayAIQuotaResponse CreateCloudNativeAPIGatewayAIQuota(Models\CreateCloudNativeAPIGatewayAIQuotaRequest $req) 创建AI网关配额
 
@@ -57,6 +58,7 @@ use TencentCloud\Cngw\V20230418\Models as Models;
  * @method Models\DeleteAIGWCustomGuardrailPolicyResponse DeleteAIGWCustomGuardrailPolicy(Models\DeleteAIGWCustomGuardrailPolicyRequest $req) 先清理该策略的 Route 插件投影，再删除策略和绑定。清理失败返回 Result.Success=false，保留策略供排障后重试；不删除绑定的模型、MCP、Agent 或审核引擎服务。网关需满足最低版本 3.9.6，且已安装、启用并加载 cngw-ai-custom-guardrail。创建、修改、删除要求网关处于稳定 Running 状态，升级/回滚/撤销升级期间不能修改策略。
 
 本产品为 cngw，版本为 2023-04-18。公共参数及签名按云 API 规范配置；在 API Explorer 选择目标环境，示例正文仅为业务参数，中文诊断示例以公共参数 Language=zh-CN 为前提。响应业务字段统一位于 Response.Result，Response.RequestId 为云 API 请求 ID；HTTP 成功不代表 Result.Success=true。示例 ID、域名和鉴权值均为占位内容，须替换为实际值。
+ * @method Models\DeleteAIGWLLMCustomModelResponse DeleteAIGWLLMCustomModel(Models\DeleteAIGWLLMCustomModelRequest $req) 删除指定网关实例下的自定义模型。
  * @method Models\DeleteAIGWMAGResponse DeleteAIGWMAG(Models\DeleteAIGWMAGRequest $req) 删除AI网关模型访问组。
  * @method Models\DeleteCloudNativeAPIGatewayAIQuotaResponse DeleteCloudNativeAPIGatewayAIQuota(Models\DeleteCloudNativeAPIGatewayAIQuotaRequest $req) 删除AI网关配额
 

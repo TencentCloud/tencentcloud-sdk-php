@@ -56,6 +56,16 @@ use TencentCloud\Common\AbstractModel;
  * @method void setUpdateUserUin(string $UpdateUserUin) 设置<p>最近修改人 UIN</p>
  * @method string getMCPIds() 获取<p>mcpId列表（逗号分隔）</p>
  * @method void setMCPIds(string $MCPIds) 设置<p>mcpId列表（逗号分隔）</p>
+ * @method string getTimezone() 获取<p>标准时区</p>
+ * @method void setTimezone(string $Timezone) 设置<p>标准时区</p>
+ * @method boolean getAlarmEnabled() 获取<p>失败告警开关</p>
+ * @method void setAlarmEnabled(boolean $AlarmEnabled) 设置<p>失败告警开关</p>
+ * @method string getAlarmChannels() 获取<p>告警渠道</p><p>参数格式：合法 JSON 数组（元素含 <code>notificationId</code>），≤512 字符</p>
+ * @method void setAlarmChannels(string $AlarmChannels) 设置<p>告警渠道</p><p>参数格式：合法 JSON 数组（元素含 <code>notificationId</code>），≤512 字符</p>
+ * @method array getPrompts() 获取结构化提示词块（块模式返回原始存储态：resource_link/image 块 Uri 为空、展示靠 Name/MimeType/MetaJson；外链块 Uri 为原值；string 模式不返回）
+ * @method void setPrompts(array $Prompts) 设置结构化提示词块（块模式返回原始存储态：resource_link/image 块 Uri 为空、展示靠 Name/MimeType/MetaJson；外链块 Uri 为原值；string 模式不返回）
+ * @method string getTags() 获取<p>任务标签，英文逗号分隔；无标签时为空。</p>
+ * @method void setTags(string $Tags) 设置<p>任务标签，英文逗号分隔；无标签时为空。</p>
  */
 class ScheduledTaskDetail extends AbstractModel
 {
@@ -150,6 +160,31 @@ class ScheduledTaskDetail extends AbstractModel
     public $MCPIds;
 
     /**
+     * @var string <p>标准时区</p>
+     */
+    public $Timezone;
+
+    /**
+     * @var boolean <p>失败告警开关</p>
+     */
+    public $AlarmEnabled;
+
+    /**
+     * @var string <p>告警渠道</p><p>参数格式：合法 JSON 数组（元素含 <code>notificationId</code>），≤512 字符</p>
+     */
+    public $AlarmChannels;
+
+    /**
+     * @var array 结构化提示词块（块模式返回原始存储态：resource_link/image 块 Uri 为空、展示靠 Name/MimeType/MetaJson；外链块 Uri 为原值；string 模式不返回）
+     */
+    public $Prompts;
+
+    /**
+     * @var string <p>任务标签，英文逗号分隔；无标签时为空。</p>
+     */
+    public $Tags;
+
+    /**
      * @param string $ScheduledTaskId <p>定时任务唯一标识</p>
      * @param string $Name <p>任务名称</p>
      * @param string $Prompt <p>任务提示词</p>
@@ -168,6 +203,11 @@ class ScheduledTaskDetail extends AbstractModel
      * @param integer $ScheduleType <p>调度类型：1=每天，2=间隔，3=单次</p>
      * @param string $UpdateUserUin <p>最近修改人 UIN</p>
      * @param string $MCPIds <p>mcpId列表（逗号分隔）</p>
+     * @param string $Timezone <p>标准时区</p>
+     * @param boolean $AlarmEnabled <p>失败告警开关</p>
+     * @param string $AlarmChannels <p>告警渠道</p><p>参数格式：合法 JSON 数组（元素含 <code>notificationId</code>），≤512 字符</p>
+     * @param array $Prompts 结构化提示词块（块模式返回原始存储态：resource_link/image 块 Uri 为空、展示靠 Name/MimeType/MetaJson；外链块 Uri 为原值；string 模式不返回）
+     * @param string $Tags <p>任务标签，英文逗号分隔；无标签时为空。</p>
      */
     function __construct()
     {
@@ -252,6 +292,31 @@ class ScheduledTaskDetail extends AbstractModel
 
         if (array_key_exists("MCPIds",$param) and $param["MCPIds"] !== null) {
             $this->MCPIds = $param["MCPIds"];
+        }
+
+        if (array_key_exists("Timezone",$param) and $param["Timezone"] !== null) {
+            $this->Timezone = $param["Timezone"];
+        }
+
+        if (array_key_exists("AlarmEnabled",$param) and $param["AlarmEnabled"] !== null) {
+            $this->AlarmEnabled = $param["AlarmEnabled"];
+        }
+
+        if (array_key_exists("AlarmChannels",$param) and $param["AlarmChannels"] !== null) {
+            $this->AlarmChannels = $param["AlarmChannels"];
+        }
+
+        if (array_key_exists("Prompts",$param) and $param["Prompts"] !== null) {
+            $this->Prompts = [];
+            foreach ($param["Prompts"] as $key => $value){
+                $obj = new ScheduledTaskPromptBlock();
+                $obj->deserialize($value);
+                array_push($this->Prompts, $obj);
+            }
+        }
+
+        if (array_key_exists("Tags",$param) and $param["Tags"] !== null) {
+            $this->Tags = $param["Tags"];
         }
     }
 }

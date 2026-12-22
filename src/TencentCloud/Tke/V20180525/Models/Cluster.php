@@ -80,6 +80,10 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method SecurityModeConfig getSecurityModeConfig() 获取<p>开启后会下发Gatekeeper和网络策略</p>
  * @method void setSecurityModeConfig(SecurityModeConfig $SecurityModeConfig) 设置<p>开启后会下发Gatekeeper和网络策略</p>
+ * @method string getMasterUSG() 获取<p>集群核心安全组</p>
+ * @method void setMasterUSG(string $MasterUSG) 设置<p>集群核心安全组</p>
+ * @method string getClbId() 获取<p>负载均衡Id</p>
+ * @method void setClbId(string $ClbId) 设置<p>负载均衡Id</p>
  */
 class Cluster extends AbstractModel
 {
@@ -226,6 +230,16 @@ class Cluster extends AbstractModel
     public $SecurityModeConfig;
 
     /**
+     * @var string <p>集群核心安全组</p>
+     */
+    public $MasterUSG;
+
+    /**
+     * @var string <p>负载均衡Id</p>
+     */
+    public $ClbId;
+
+    /**
      * @param string $ClusterId <p>集群ID</p>
      * @param string $ClusterName <p>集群名称</p>
      * @param string $ClusterDescription <p>集群描述</p>
@@ -256,6 +270,8 @@ class Cluster extends AbstractModel
      * @param string $ClusterCategory <p>集群分类：tke=标准TKE集群，agent=Agent集群</p><p>默认值：tke</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param SecurityModeConfig $SecurityModeConfig <p>开启后会下发Gatekeeper和网络策略</p>
+     * @param string $MasterUSG <p>集群核心安全组</p>
+     * @param string $ClbId <p>负载均衡Id</p>
      */
     function __construct()
     {
@@ -387,6 +403,14 @@ class Cluster extends AbstractModel
         if (array_key_exists("SecurityModeConfig",$param) and $param["SecurityModeConfig"] !== null) {
             $this->SecurityModeConfig = new SecurityModeConfig();
             $this->SecurityModeConfig->deserialize($param["SecurityModeConfig"]);
+        }
+
+        if (array_key_exists("MasterUSG",$param) and $param["MasterUSG"] !== null) {
+            $this->MasterUSG = $param["MasterUSG"];
+        }
+
+        if (array_key_exists("ClbId",$param) and $param["ClbId"] !== null) {
+            $this->ClbId = $param["ClbId"];
         }
     }
 }

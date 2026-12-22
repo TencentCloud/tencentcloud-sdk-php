@@ -44,6 +44,8 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setPodSSHInfo(PodSSHInfo $PodSSHInfo) 设置<p>POD访问信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method array getUserCredentialIdList() 获取<p>SSH凭证列表</p>
+ * @method void setUserCredentialIdList(array $UserCredentialIdList) 设置<p>SSH凭证列表</p>
  * @method boolean getDisableSharedPublicAccess() 获取<p>是否关闭 SSH 共享公网访问。仅在 SSHConfig.Enable=true 时生效。false 或未传表示使用共享公网入口；true 表示只开启任务 SSH，不申请共享公网入口。</p><p>默认值：false</p>
  * @method void setDisableSharedPublicAccess(boolean $DisableSharedPublicAccess) 设置<p>是否关闭 SSH 共享公网访问。仅在 SSHConfig.Enable=true 时生效。false 或未传表示使用共享公网入口；true 表示只开启任务 SSH，不申请共享公网入口。</p><p>默认值：false</p>
  */
@@ -86,6 +88,11 @@ class SSHConfig extends AbstractModel
     public $PodSSHInfo;
 
     /**
+     * @var array <p>SSH凭证列表</p>
+     */
+    public $UserCredentialIdList;
+
+    /**
      * @var boolean <p>是否关闭 SSH 共享公网访问。仅在 SSHConfig.Enable=true 时生效。false 或未传表示使用共享公网入口；true 表示只开启任务 SSH，不申请共享公网入口。</p><p>默认值：false</p>
      */
     public $DisableSharedPublicAccess;
@@ -103,6 +110,7 @@ class SSHConfig extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param PodSSHInfo $PodSSHInfo <p>POD访问信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $UserCredentialIdList <p>SSH凭证列表</p>
      * @param boolean $DisableSharedPublicAccess <p>是否关闭 SSH 共享公网访问。仅在 SSHConfig.Enable=true 时生效。false 或未传表示使用共享公网入口；true 表示只开启任务 SSH，不申请共享公网入口。</p><p>默认值：false</p>
      */
     function __construct()
@@ -141,6 +149,10 @@ class SSHConfig extends AbstractModel
         if (array_key_exists("PodSSHInfo",$param) and $param["PodSSHInfo"] !== null) {
             $this->PodSSHInfo = new PodSSHInfo();
             $this->PodSSHInfo->deserialize($param["PodSSHInfo"]);
+        }
+
+        if (array_key_exists("UserCredentialIdList",$param) and $param["UserCredentialIdList"] !== null) {
+            $this->UserCredentialIdList = $param["UserCredentialIdList"];
         }
 
         if (array_key_exists("DisableSharedPublicAccess",$param) and $param["DisableSharedPublicAccess"] !== null) {

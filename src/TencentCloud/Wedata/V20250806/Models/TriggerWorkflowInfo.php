@@ -56,6 +56,8 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setExecuteUserUin(string $ExecuteUserUin) 设置<p>运行账号ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method array getWorkflowLabels() 获取<p>工作流标签列表</p>
+ * @method void setWorkflowLabels(array $WorkflowLabels) 设置<p>工作流标签列表</p>
  */
 class TriggerWorkflowInfo extends AbstractModel
 {
@@ -114,6 +116,11 @@ class TriggerWorkflowInfo extends AbstractModel
     public $ExecuteUserUin;
 
     /**
+     * @var array <p>工作流标签列表</p>
+     */
+    public $WorkflowLabels;
+
+    /**
      * @param string $WorkflowId <p>工作流ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $WorkflowName <p>工作流名称</p>
@@ -132,6 +139,7 @@ class TriggerWorkflowInfo extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $ExecuteUserUin <p>运行账号ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $WorkflowLabels <p>工作流标签列表</p>
      */
     function __construct()
     {
@@ -180,6 +188,15 @@ class TriggerWorkflowInfo extends AbstractModel
 
         if (array_key_exists("ExecuteUserUin",$param) and $param["ExecuteUserUin"] !== null) {
             $this->ExecuteUserUin = $param["ExecuteUserUin"];
+        }
+
+        if (array_key_exists("WorkflowLabels",$param) and $param["WorkflowLabels"] !== null) {
+            $this->WorkflowLabels = [];
+            foreach ($param["WorkflowLabels"] as $key => $value){
+                $obj = new WorkflowLabel();
+                $obj->deserialize($value);
+                array_push($this->WorkflowLabels, $obj);
+            }
         }
     }
 }

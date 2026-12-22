@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Tag过滤参数
  *
- * @method string getTagKey() 获取标签键
- * @method void setTagKey(string $TagKey) 设置标签键
- * @method array getTagValues() 获取多个标签值
- * @method void setTagValues(array $TagValues) 设置多个标签值
+ * @method string getTagKey() 获取<p>标签键</p>
+ * @method void setTagKey(string $TagKey) 设置<p>标签键</p>
+ * @method array getTagValues() 获取<p>多个标签值</p>
+ * @method void setTagValues(array $TagValues) 设置<p>多个标签值</p>
  */
 class TagFilter extends AbstractModel
 {
     /**
-     * @var string 标签键
+     * @var string <p>标签键</p>
      */
     public $TagKey;
 
     /**
-     * @var array 多个标签值
+     * @var array <p>多个标签值</p>
      */
     public $TagValues;
 
     /**
-     * @param string $TagKey 标签键
-     * @param array $TagValues 多个标签值
+     * @param string $TagKey <p>标签键</p>
+     * @param array $TagValues <p>多个标签值</p>
      */
     function __construct()
     {

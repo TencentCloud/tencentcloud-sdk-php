@@ -70,8 +70,18 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSSHConfig(SSHConfig $SSHConfig) 设置<p>SSH配置信息</p>
  * @method GooseFS getVolumeSourceGooseFS() 获取<p>GooseFS存储配置</p>
  * @method void setVolumeSourceGooseFS(GooseFS $VolumeSourceGooseFS) 设置<p>GooseFS存储配置</p>
+ * @method array getEnvs() 获取<p>自定义环境变量</p>
+ * @method void setEnvs(array $Envs) 设置<p>自定义环境变量</p>
+ * @method ExposePortConfig getExposePortConfig() 获取<p>暴露开发机服务端口信息</p>
+ * @method void setExposePortConfig(ExposePortConfig $ExposePortConfig) 设置<p>暴露开发机服务端口信息</p>
+ * @method SystemDiskConfig getSystemDiskConfig() 获取<p>系统盘信息</p>
+ * @method void setSystemDiskConfig(SystemDiskConfig $SystemDiskConfig) 设置<p>系统盘信息</p>
  * @method string getDescription() 获取<p>描述</p>
  * @method void setDescription(string $Description) 设置<p>描述</p>
+ * @method IsaacSimConfig getIsaacSimConfig() 获取<p>Isaac Sim GUI 配置</p>
+ * @method void setIsaacSimConfig(IsaacSimConfig $IsaacSimConfig) 设置<p>Isaac Sim GUI 配置</p>
+ * @method WorkerConfig getWorkerConfig() 获取<p>开发机 worker 配置</p>
+ * @method void setWorkerConfig(WorkerConfig $WorkerConfig) 设置<p>开发机 worker 配置</p>
  * @method ResourceSupplyAttribute getResourceSupplyAttribute() 获取<p>资源供应属性</p>
  * @method void setResourceSupplyAttribute(ResourceSupplyAttribute $ResourceSupplyAttribute) 设置<p>资源供应属性</p>
  * @method array getQueues() 获取<p>队列ID</p>
@@ -205,9 +215,34 @@ class CreateNotebookRequest extends AbstractModel
     public $VolumeSourceGooseFS;
 
     /**
+     * @var array <p>自定义环境变量</p>
+     */
+    public $Envs;
+
+    /**
+     * @var ExposePortConfig <p>暴露开发机服务端口信息</p>
+     */
+    public $ExposePortConfig;
+
+    /**
+     * @var SystemDiskConfig <p>系统盘信息</p>
+     */
+    public $SystemDiskConfig;
+
+    /**
      * @var string <p>描述</p>
      */
     public $Description;
+
+    /**
+     * @var IsaacSimConfig <p>Isaac Sim GUI 配置</p>
+     */
+    public $IsaacSimConfig;
+
+    /**
+     * @var WorkerConfig <p>开发机 worker 配置</p>
+     */
+    public $WorkerConfig;
 
     /**
      * @var ResourceSupplyAttribute <p>资源供应属性</p>
@@ -245,7 +280,12 @@ class CreateNotebookRequest extends AbstractModel
      * @param string $ImageType <p>镜像类型，包括SYSTEM、TCR、CCR</p>
      * @param SSHConfig $SSHConfig <p>SSH配置信息</p>
      * @param GooseFS $VolumeSourceGooseFS <p>GooseFS存储配置</p>
+     * @param array $Envs <p>自定义环境变量</p>
+     * @param ExposePortConfig $ExposePortConfig <p>暴露开发机服务端口信息</p>
+     * @param SystemDiskConfig $SystemDiskConfig <p>系统盘信息</p>
      * @param string $Description <p>描述</p>
+     * @param IsaacSimConfig $IsaacSimConfig <p>Isaac Sim GUI 配置</p>
+     * @param WorkerConfig $WorkerConfig <p>开发机 worker 配置</p>
      * @param ResourceSupplyAttribute $ResourceSupplyAttribute <p>资源供应属性</p>
      * @param array $Queues <p>队列ID</p>
      */
@@ -378,8 +418,37 @@ class CreateNotebookRequest extends AbstractModel
             $this->VolumeSourceGooseFS->deserialize($param["VolumeSourceGooseFS"]);
         }
 
+        if (array_key_exists("Envs",$param) and $param["Envs"] !== null) {
+            $this->Envs = [];
+            foreach ($param["Envs"] as $key => $value){
+                $obj = new EnvVar();
+                $obj->deserialize($value);
+                array_push($this->Envs, $obj);
+            }
+        }
+
+        if (array_key_exists("ExposePortConfig",$param) and $param["ExposePortConfig"] !== null) {
+            $this->ExposePortConfig = new ExposePortConfig();
+            $this->ExposePortConfig->deserialize($param["ExposePortConfig"]);
+        }
+
+        if (array_key_exists("SystemDiskConfig",$param) and $param["SystemDiskConfig"] !== null) {
+            $this->SystemDiskConfig = new SystemDiskConfig();
+            $this->SystemDiskConfig->deserialize($param["SystemDiskConfig"]);
+        }
+
         if (array_key_exists("Description",$param) and $param["Description"] !== null) {
             $this->Description = $param["Description"];
+        }
+
+        if (array_key_exists("IsaacSimConfig",$param) and $param["IsaacSimConfig"] !== null) {
+            $this->IsaacSimConfig = new IsaacSimConfig();
+            $this->IsaacSimConfig->deserialize($param["IsaacSimConfig"]);
+        }
+
+        if (array_key_exists("WorkerConfig",$param) and $param["WorkerConfig"] !== null) {
+            $this->WorkerConfig = new WorkerConfig();
+            $this->WorkerConfig->deserialize($param["WorkerConfig"]);
         }
 
         if (array_key_exists("ResourceSupplyAttribute",$param) and $param["ResourceSupplyAttribute"] !== null) {

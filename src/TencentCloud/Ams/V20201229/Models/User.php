@@ -53,16 +53,19 @@ class User extends AbstractModel
 {
     /**
      * @var integer 用户等级，默认0 未知 1 低 2 中 3 高
+     * @deprecated
      */
     public $Level;
 
     /**
      * @var integer 性别 默认0 未知 1 男性 2 女性
+     * @deprecated
      */
     public $Gender;
 
     /**
      * @var integer 年龄 默认0 未知
+     * @deprecated
      */
     public $Age;
 
@@ -73,26 +76,31 @@ class User extends AbstractModel
 
     /**
      * @var string 手机号
+     * @deprecated
      */
     public $Phone;
 
     /**
      * @var string 业务用户ID类型 "1-微信uin 2-QQ号 3-微信群uin 4-qq群号 5-微信openid 6-QQopenid 7-其它string"
+     * @deprecated
      */
     public $AccountType;
 
     /**
      * @var string 用户昵称
+     * @deprecated
      */
     public $Nickname;
 
     /**
      * @var string 用户头像图片链接
+     * @deprecated
      */
     public $HeadUrl;
 
     /**
      * @var string 用户简介，长度不超过5000字
+     * @deprecated
      */
     public $Desc;
 
@@ -103,21 +111,25 @@ class User extends AbstractModel
 
     /**
      * @var string 群聊场景群ID
+     * @deprecated
      */
     public $GroupId;
 
     /**
      * @var integer 群聊场景群用户数
+     * @deprecated
      */
     public $GroupSize;
 
     /**
      * @var string 消息接收者ID
+     * @deprecated
      */
     public $ReceiverId;
 
     /**
      * @var string 消息生成时间，毫秒
+     * @deprecated
      */
     public $SendTime;
 

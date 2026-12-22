@@ -29,6 +29,13 @@ use TencentCloud\Tione\V20211111\Models as Models;
 https://cloud.tencent.com/document/product/1278/85305
  * @method Models\CreateAggregatedMetricConfigResponse CreateAggregatedMetricConfig(Models\CreateAggregatedMetricConfigRequest $req) 创建聚合指标配置
  * @method Models\CreateBaselineResponse CreateBaseline(Models\CreateBaselineRequest $req) 创建基线标准
+ * @method Models\CreateBillingInstanceSemiCheckTaskResponse CreateBillingInstanceSemiCheckTask(Models\CreateBillingInstanceSemiCheckTaskRequest $req) 创建纳管预检查任务
+ * @method Models\CreateBillingPostpaidSWInstancesResponse CreateBillingPostpaidSWInstances(Models\CreateBillingPostpaidSWInstancesRequest $req) 创建按量计费的资源组纳管节点
+ * @method Models\CreateBillingResourceGroupResponse CreateBillingResourceGroup(Models\CreateBillingResourceGroupRequest $req) 创建资源组
+ * @method Models\CreateBillingResourceInstanceResponse CreateBillingResourceInstance(Models\CreateBillingResourceInstanceRequest $req) 真实下单购买节点请至控制台！
+此接口仅用于校验子账号添加资源组节点资格(CAM鉴权)；
+支持场景(资源组添加节点);
+ * @method Models\CreateBillingResourceInstanceHealthCheckTaskResponse CreateBillingResourceInstanceHealthCheckTask(Models\CreateBillingResourceInstanceHealthCheckTaskRequest $req) 创建资源组节点健康检测任务
  * @method Models\CreateDataSourceResponse CreateDataSource(Models\CreateDataSourceRequest $req) 创建数据源
  * @method Models\CreateDatasetResponse CreateDataset(Models\CreateDatasetRequest $req) 创建数据集
  * @method Models\CreateEvaluationCustomSpecResponse CreateEvaluationCustomSpec(Models\CreateEvaluationCustomSpecRequest $req) 创建评测任务配置
@@ -82,16 +89,21 @@ https://cloud.tencent.com/document/product/1278/85305
  * @method Models\DescribeAggregatedMetricsFilesCredentialResponse DescribeAggregatedMetricsFilesCredential(Models\DescribeAggregatedMetricsFilesCredentialRequest $req) 获取聚合指标配置文件上传密钥
  * @method Models\DescribeAggregatedMetricsOutputFileResponse DescribeAggregatedMetricsOutputFile(Models\DescribeAggregatedMetricsOutputFileRequest $req) 获取聚合指标对比结果
  * @method Models\DescribeAnnotatedTaskListResponse DescribeAnnotatedTaskList(Models\DescribeAnnotatedTaskListRequest $req) 本接口（DescribeAnnotatedTaskList）用于查询用户标注任务详细信息列表；支持各种过滤条件；
+ * @method Models\DescribeAvailableSWInstancesResponse DescribeAvailableSWInstances(Models\DescribeAvailableSWInstancesRequest $req) 获取可纳管实例
  * @method Models\DescribeBaselineComparisonDataResponse DescribeBaselineComparisonData(Models\DescribeBaselineComparisonDataRequest $req) 按已选基线查询可对比的评测项、指标选项和基线指标值；任一基线不存在、无权限或类别为 CAPABILITY 时整体失败，不返回部分结果
  * @method Models\DescribeBaselineComparisonOverviewResponse DescribeBaselineComparisonOverview(Models\DescribeBaselineComparisonOverviewRequest $req) 查询基线标准模型能力对比的入口概览；不分页，统计和模型摘要覆盖调用方有读取权限的全部可对比基线，只统计类别为 QUALITY 或 EFFICIENCY 的基线
  * @method Models\DescribeBaselineListResponse DescribeBaselineList(Models\DescribeBaselineListRequest $req) 获取基线标准列表
+ * @method Models\DescribeBillingPermissionResourceGroupsResponse DescribeBillingPermissionResourceGroups(Models\DescribeBillingPermissionResourceGroupsRequest $req) 获取有权限的资源组
  * @method Models\DescribeBillingResourceGroupResponse DescribeBillingResourceGroup(Models\DescribeBillingResourceGroupRequest $req) 查询资源组节点列表
  * @method Models\DescribeBillingResourceGroupAttachedWorkspacesResponse DescribeBillingResourceGroupAttachedWorkspaces(Models\DescribeBillingResourceGroupAttachedWorkspacesRequest $req) 查询资源组关联的工作空间列表
+ * @method Models\DescribeBillingResourceGroupRunningJobsResponse DescribeBillingResourceGroupRunningJobs(Models\DescribeBillingResourceGroupRunningJobsRequest $req) 查询资源组运行中的任务
  * @method Models\DescribeBillingResourceGroupsResponse DescribeBillingResourceGroups(Models\DescribeBillingResourceGroupsRequest $req) 查询资源组列表
  * @method Models\DescribeBillingResourceInstanceRunningJobsResponse DescribeBillingResourceInstanceRunningJobs(Models\DescribeBillingResourceInstanceRunningJobsRequest $req) 查询资源组节点运行中的任务
+ * @method Models\DescribeBillingResourceInstanceStatusStatisticResponse DescribeBillingResourceInstanceStatusStatistic(Models\DescribeBillingResourceInstanceStatusStatisticRequest $req) 查询资源组节点状态统计
  * @method Models\DescribeBillingSpecsResponse DescribeBillingSpecs(Models\DescribeBillingSpecsRequest $req) 本接口(DescribeBillingSpecs) 提供查询计费项列表
  * @method Models\DescribeBillingSpecsPriceResponse DescribeBillingSpecsPrice(Models\DescribeBillingSpecsPriceRequest $req) 本接口(DescribeBillingSpecsPrice)用于查询按量计费计费项价格。
  * @method Models\DescribeBuildInImagesResponse DescribeBuildInImages(Models\DescribeBuildInImagesRequest $req) 获取内置镜像列表
+ * @method Models\DescribeCVMSemiPrecheckResponse DescribeCVMSemiPrecheck(Models\DescribeCVMSemiPrecheckRequest $req) 在纳管CVM节点前，检查CVM节点的配置是否符合纳管要求
  * @method Models\DescribeComparisonResultsResponse DescribeComparisonResults(Models\DescribeComparisonResultsRequest $req) 对比大模型评测
  * @method Models\DescribeComparisonsOutputsResponse DescribeComparisonsOutputs(Models\DescribeComparisonsOutputsRequest $req) 下载对比结果
  * @method Models\DescribeCrossAccountLogHistogramResponse DescribeCrossAccountLogHistogram(Models\DescribeCrossAccountLogHistogramRequest $req) 获取跨账号日志数量直方图
@@ -435,6 +447,15 @@ X-TC-ProjectId: 123456
  * @method Models\DescribeWorkspacesResponse DescribeWorkspaces(Models\DescribeWorkspacesRequest $req) 查询工作空间列表
  * @method Models\EnableTrainingTaskClsConfigResponse EnableTrainingTaskClsConfig(Models\EnableTrainingTaskClsConfigRequest $req) 开启CLS日志投递
  * @method Models\ModifyBaselineResponse ModifyBaseline(Models\ModifyBaselineRequest $req) 编辑基线标准
+ * @method Models\ModifyBillingResourceGroupResponse ModifyBillingResourceGroup(Models\ModifyBillingResourceGroupRequest $req) 更新资源组名称以及标签绑定
+ * @method Models\ModifyBillingResourceGroupAttachedWorkspacesResponse ModifyBillingResourceGroupAttachedWorkspaces(Models\ModifyBillingResourceGroupAttachedWorkspacesRequest $req) 修改资源组关联的工作空间列表
+ * @method Models\ModifyBillingResourceGroupContainerNetworkResponse ModifyBillingResourceGroupContainerNetwork(Models\ModifyBillingResourceGroupContainerNetworkRequest $req) 更新第三方资源组独立容器网络配置
+ * @method Models\ModifyBillingResourceGroupEnableModelsResponse ModifyBillingResourceGroupEnableModels(Models\ModifyBillingResourceGroupEnableModelsRequest $req) 更新资源组可用模块
+ * @method Models\ModifyBillingResourceGroupHotBackupResponse ModifyBillingResourceGroupHotBackup(Models\ModifyBillingResourceGroupHotBackupRequest $req) 更新是否热备资源组
+ * @method Models\ModifyBillingResourceGroupPresetResourceResponse ModifyBillingResourceGroupPresetResource(Models\ModifyBillingResourceGroupPresetResourceRequest $req) 更新资源组预设资源
+ * @method Models\ModifyBillingResourceGroupQuotaResponse ModifyBillingResourceGroupQuota(Models\ModifyBillingResourceGroupQuotaRequest $req) 修改资源组配额
+ * @method Models\ModifyBillingResourceGroupScheduleStrategyResponse ModifyBillingResourceGroupScheduleStrategy(Models\ModifyBillingResourceGroupScheduleStrategyRequest $req) 更新资源组资源出借范围、调度策略、回收策略
+ * @method Models\ModifyBillingResourceGroupSpaceEditEnabledResponse ModifyBillingResourceGroupSpaceEditEnabled(Models\ModifyBillingResourceGroupSpaceEditEnabledRequest $req) 修改资源组空间内编辑开关
  * @method Models\ModifyEvaluationModelInfoResponse ModifyEvaluationModelInfo(Models\ModifyEvaluationModelInfoRequest $req) 编辑待评测模型服务配置；按供应商编辑与单独编辑模型互斥，Supplier 与 ModelInfo 必须且只能填写一个
  * @method Models\ModifyEvaluationSetResponse ModifyEvaluationSet(Models\ModifyEvaluationSetRequest $req) 编辑评测项
  * @method Models\ModifyEvaluationTemplateResponse ModifyEvaluationTemplate(Models\ModifyEvaluationTemplateRequest $req) 编辑评测模板
@@ -460,6 +481,7 @@ X-TC-ProjectId: 123456
  * @method Models\ModifyUserGrantResponse ModifyUserGrant(Models\ModifyUserGrantRequest $req) 更新用户授权
  * @method Models\ModifyWorkspaceMembersResponse ModifyWorkspaceMembers(Models\ModifyWorkspaceMembersRequest $req) 更新空间用户列表
  * @method Models\PushTrainingMetricsResponse PushTrainingMetrics(Models\PushTrainingMetricsRequest $req) 上报训练自定义指标
+ * @method Models\ReleaseBillingPostpaidSWInstancesResponse ReleaseBillingPostpaidSWInstances(Models\ReleaseBillingPostpaidSWInstancesRequest $req) 释放按量计费的纳管节点
  * @method Models\StartNotebookResponse StartNotebook(Models\StartNotebookRequest $req) 启动Notebook
  * @method Models\StartTrainingTaskResponse StartTrainingTask(Models\StartTrainingTaskRequest $req) 启动模型训练任务
  * @method Models\StopModelAccelerateTaskResponse StopModelAccelerateTask(Models\StopModelAccelerateTaskRequest $req) 停止模型加速任务

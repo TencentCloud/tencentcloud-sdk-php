@@ -68,9 +68,9 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setTriggerWorkflowRunConfiguration(WorkflowRunConfig $TriggerWorkflowRunConfiguration) 设置<p>工作流运行参数配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getTriggerMode() 获取<p>触发方式：定时触发：TIME_TRIGGER 。这里配置之后，内部的触发方式可不填，否则需要保持一致</p><p>枚举值：</p><ul><li>TIME_TRIGGER： 定时触发</li></ul>
+ * @method string getTriggerMode() 获取<p>触发方式：定时触发：TIME_TRIGGER ，持续运行：CONTINUE_RUN 。这里配置之后，内部的触发方式可不填，否则需要保持一致</p><p>枚举值：</p><ul><li>TIME_TRIGGER： 定时触发</li><li>CONTINUE_RUN： 持续运行</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTriggerMode(string $TriggerMode) 设置<p>触发方式：定时触发：TIME_TRIGGER 。这里配置之后，内部的触发方式可不填，否则需要保持一致</p><p>枚举值：</p><ul><li>TIME_TRIGGER： 定时触发</li></ul>
+ * @method void setTriggerMode(string $TriggerMode) 设置<p>触发方式：定时触发：TIME_TRIGGER ，持续运行：CONTINUE_RUN 。这里配置之后，内部的触发方式可不填，否则需要保持一致</p><p>枚举值：</p><ul><li>TIME_TRIGGER： 定时触发</li><li>CONTINUE_RUN： 持续运行</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method string getExecuteUserUin() 获取<p>运行账号ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
@@ -79,6 +79,10 @@ use TencentCloud\Common\AbstractModel;
  * @method array getWorkflowLabels() 获取<p>工作流标签列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setWorkflowLabels(array $WorkflowLabels) 设置<p>工作流标签列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method WorkflowRetryConfig getRetryConfig() 获取<p>工作流级统一重试模式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setRetryConfig(WorkflowRetryConfig $RetryConfig) 设置<p>工作流级统一重试模式</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class TriggerWorkflowDetail extends AbstractModel
@@ -156,7 +160,7 @@ class TriggerWorkflowDetail extends AbstractModel
     public $TriggerWorkflowRunConfiguration;
 
     /**
-     * @var string <p>触发方式：定时触发：TIME_TRIGGER 。这里配置之后，内部的触发方式可不填，否则需要保持一致</p><p>枚举值：</p><ul><li>TIME_TRIGGER： 定时触发</li></ul>
+     * @var string <p>触发方式：定时触发：TIME_TRIGGER ，持续运行：CONTINUE_RUN 。这里配置之后，内部的触发方式可不填，否则需要保持一致</p><p>枚举值：</p><ul><li>TIME_TRIGGER： 定时触发</li><li>CONTINUE_RUN： 持续运行</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TriggerMode;
@@ -172,6 +176,12 @@ class TriggerWorkflowDetail extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $WorkflowLabels;
+
+    /**
+     * @var WorkflowRetryConfig <p>工作流级统一重试模式</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $RetryConfig;
 
     /**
      * @param string $WorkflowName <p>工作流名称</p>
@@ -198,11 +208,13 @@ class TriggerWorkflowDetail extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param WorkflowRunConfig $TriggerWorkflowRunConfiguration <p>工作流运行参数配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $TriggerMode <p>触发方式：定时触发：TIME_TRIGGER 。这里配置之后，内部的触发方式可不填，否则需要保持一致</p><p>枚举值：</p><ul><li>TIME_TRIGGER： 定时触发</li></ul>
+     * @param string $TriggerMode <p>触发方式：定时触发：TIME_TRIGGER ，持续运行：CONTINUE_RUN 。这里配置之后，内部的触发方式可不填，否则需要保持一致</p><p>枚举值：</p><ul><li>TIME_TRIGGER： 定时触发</li><li>CONTINUE_RUN： 持续运行</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $ExecuteUserUin <p>运行账号ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param array $WorkflowLabels <p>工作流标签列表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param WorkflowRetryConfig $RetryConfig <p>工作流级统一重试模式</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -297,6 +309,11 @@ class TriggerWorkflowDetail extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->WorkflowLabels, $obj);
             }
+        }
+
+        if (array_key_exists("RetryConfig",$param) and $param["RetryConfig"] !== null) {
+            $this->RetryConfig = new WorkflowRetryConfig();
+            $this->RetryConfig->deserialize($param["RetryConfig"]);
         }
     }
 }

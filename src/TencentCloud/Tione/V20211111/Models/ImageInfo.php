@@ -48,6 +48,10 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setImageSecret(ImageSecret $ImageSecret) 设置<p>镜像仓库用户名密码信息(仅当ImageType为CUSTOM第三方镜像的时候需要)</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getImageId() 获取<p>镜像ID</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setImageId(string $ImageId) 设置<p>镜像ID</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class ImageInfo extends AbstractModel
 {
@@ -98,6 +102,12 @@ class ImageInfo extends AbstractModel
     public $ImageSecret;
 
     /**
+     * @var string <p>镜像ID</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $ImageId;
+
+    /**
      * @param string $ImageType <p>镜像类型：TCR为腾讯云TCR镜像; CCR为腾讯云TCR个人版镜像，PreSet为平台预置镜像，CUSTOM为第三方自定义镜像</p>
      * @param string $ImageUrl <p>镜像地址</p>
      * @param string $RegistryRegion <p>TCR镜像对应的地域</p>
@@ -111,6 +121,8 @@ class ImageInfo extends AbstractModel
      * @param boolean $SupportDataPipeline <p>是否支持数据构建</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param ImageSecret $ImageSecret <p>镜像仓库用户名密码信息(仅当ImageType为CUSTOM第三方镜像的时候需要)</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $ImageId <p>镜像ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -157,6 +169,10 @@ class ImageInfo extends AbstractModel
         if (array_key_exists("ImageSecret",$param) and $param["ImageSecret"] !== null) {
             $this->ImageSecret = new ImageSecret();
             $this->ImageSecret->deserialize($param["ImageSecret"]);
+        }
+
+        if (array_key_exists("ImageId",$param) and $param["ImageId"] !== null) {
+            $this->ImageId = $param["ImageId"];
         }
     }
 }

@@ -42,6 +42,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAssignApprovalList(array $AssignApprovalList) 设置<p>指定审批人列表</p>
  * @method string getMissingInstanceStrategy() 获取<p>MAKEUP:补录缺失的实例;FORCE_SUCCESS:将缺失的实例置成功;SKIP:不处理，忽略缺失的实例</p>
  * @method void setMissingInstanceStrategy(string $MissingInstanceStrategy) 设置<p>MAKEUP:补录缺失的实例;FORCE_SUCCESS:将缺失的实例置成功;SKIP:不处理，忽略缺失的实例</p>
+ * @method array getSelectedSonTaskIds() 获取foreach 任务本次要提交的子任务ID。不传表示提交全部子任务（与历史行为一致）；空数组表示只提交父任务（start/end 恒定提交）
+ * @method void setSelectedSonTaskIds(array $SelectedSonTaskIds) 设置foreach 任务本次要提交的子任务ID。不传表示提交全部子任务（与历史行为一致）；空数组表示只提交父任务（start/end 恒定提交）
  */
 class CreateTaskVersionDsRequest extends AbstractModel
 {
@@ -101,6 +103,11 @@ class CreateTaskVersionDsRequest extends AbstractModel
     public $MissingInstanceStrategy;
 
     /**
+     * @var array foreach 任务本次要提交的子任务ID。不传表示提交全部子任务（与历史行为一致）；空数组表示只提交父任务（start/end 恒定提交）
+     */
+    public $SelectedSonTaskIds;
+
+    /**
      * @param BatchCreateTaskVersionDTO $Task <p>任务id</p>
      * @param boolean $NeedCheckParentSubmitted <p>是否需要校验父任务已经提交到调度</p>
      * @param boolean $AutoRun <p>是否自动运行</p>
@@ -112,6 +119,7 @@ class CreateTaskVersionDsRequest extends AbstractModel
      * @param boolean $EnableMakeUp <p>是否需要补录中间实例</p>
      * @param array $AssignApprovalList <p>指定审批人列表</p>
      * @param string $MissingInstanceStrategy <p>MAKEUP:补录缺失的实例;FORCE_SUCCESS:将缺失的实例置成功;SKIP:不处理，忽略缺失的实例</p>
+     * @param array $SelectedSonTaskIds foreach 任务本次要提交的子任务ID。不传表示提交全部子任务（与历史行为一致）；空数组表示只提交父任务（start/end 恒定提交）
      */
     function __construct()
     {
@@ -169,6 +177,10 @@ class CreateTaskVersionDsRequest extends AbstractModel
 
         if (array_key_exists("MissingInstanceStrategy",$param) and $param["MissingInstanceStrategy"] !== null) {
             $this->MissingInstanceStrategy = $param["MissingInstanceStrategy"];
+        }
+
+        if (array_key_exists("SelectedSonTaskIds",$param) and $param["SelectedSonTaskIds"] !== null) {
+            $this->SelectedSonTaskIds = $param["SelectedSonTaskIds"];
         }
     }
 }

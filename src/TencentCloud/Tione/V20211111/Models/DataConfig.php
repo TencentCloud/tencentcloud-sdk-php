@@ -68,6 +68,10 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setPublicDataSource(PublicDataSourceFS $PublicDataSource) 设置<p>公有云数据源</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method PreloadFileSource getPreloadFileSource() 获取<p>预加载文件</p>
+ * @method void setPreloadFileSource(PreloadFileSource $PreloadFileSource) 设置<p>预加载文件</p>
+ * @method string getGooseFSxClientClusterId() 获取<p>goosefsx client id</p>
+ * @method void setGooseFSxClientClusterId(string $GooseFSxClientClusterId) 设置<p>goosefsx client id</p>
  * @method boolean getReadOnly() 获取<p>是否是只读存储</p>
  * @method void setReadOnly(boolean $ReadOnly) 设置<p>是否是只读存储</p>
  */
@@ -150,6 +154,16 @@ class DataConfig extends AbstractModel
     public $PublicDataSource;
 
     /**
+     * @var PreloadFileSource <p>预加载文件</p>
+     */
+    public $PreloadFileSource;
+
+    /**
+     * @var string <p>goosefsx client id</p>
+     */
+    public $GooseFSxClientClusterId;
+
+    /**
      * @var boolean <p>是否是只读存储</p>
      */
     public $ReadOnly;
@@ -179,6 +193,8 @@ class DataConfig extends AbstractModel
      * @param HostPath $HostPathSource <p>主机路径信息</p>
      * @param PublicDataSourceFS $PublicDataSource <p>公有云数据源</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param PreloadFileSource $PreloadFileSource <p>预加载文件</p>
+     * @param string $GooseFSxClientClusterId <p>goosefsx client id</p>
      * @param boolean $ReadOnly <p>是否是只读存储</p>
      */
     function __construct()
@@ -254,6 +270,15 @@ class DataConfig extends AbstractModel
         if (array_key_exists("PublicDataSource",$param) and $param["PublicDataSource"] !== null) {
             $this->PublicDataSource = new PublicDataSourceFS();
             $this->PublicDataSource->deserialize($param["PublicDataSource"]);
+        }
+
+        if (array_key_exists("PreloadFileSource",$param) and $param["PreloadFileSource"] !== null) {
+            $this->PreloadFileSource = new PreloadFileSource();
+            $this->PreloadFileSource->deserialize($param["PreloadFileSource"]);
+        }
+
+        if (array_key_exists("GooseFSxClientClusterId",$param) and $param["GooseFSxClientClusterId"] !== null) {
+            $this->GooseFSxClientClusterId = $param["GooseFSxClientClusterId"];
         }
 
         if (array_key_exists("ReadOnly",$param) and $param["ReadOnly"] !== null) {

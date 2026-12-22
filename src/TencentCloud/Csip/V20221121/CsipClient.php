@@ -236,7 +236,9 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeAccessKeyWhiteListResponse DescribeAccessKeyWhiteList(Models\DescribeAccessKeyWhiteListRequest $req) 访问密钥告警记录列表
  * @method Models\DescribeAgentConfigSettingResponse DescribeAgentConfigSetting(Models\DescribeAgentConfigSettingRequest $req) 查询客户端配置设置（配置组），从DescribeAgentRunMode拆分出的独立接口
  * @method Models\DescribeAgentRunModeResponse DescribeAgentRunMode(Models\DescribeAgentRunModeRequest $req) 获取客户端运行模式和运行配置信息
+ * @method Models\DescribeAgentRunModePolicyResponse DescribeAgentRunModePolicy(Models\DescribeAgentRunModePolicyRequest $req) 返回客户端自定义运行参数和业务优先、安全优先、自定义三组主机的独立分页列表。
  * @method Models\DescribeAgentRunPolicyResponse DescribeAgentRunPolicy(Models\DescribeAgentRunPolicyRequest $req) 查询客户端运行策略（策略组），从DescribeAgentRunMode拆分出的独立接口
+ * @method Models\DescribeAgentSecurityConfigResponse DescribeAgentSecurityConfig(Models\DescribeAgentSecurityConfigRequest $req) 查询 CSC 独立客户端配置和日志采集资产范围，与 ModifyAgentSecurityConfig 配套使用。
  * @method Models\DescribeAlertListResponse DescribeAlertList(Models\DescribeAlertListRequest $req) 告警中心全量告警列表接口
  * @method Models\DescribeAssetBaselineRiskListResponse DescribeAssetBaselineRiskList(Models\DescribeAssetBaselineRiskListRequest $req) 获取资产风险列表
  * @method Models\DescribeAssetComponentListResponse DescribeAssetComponentList(Models\DescribeAssetComponentListRequest $req) 查询资产中组件列表
@@ -281,6 +283,7 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeBruteAttackConfigEDRResponse DescribeBruteAttackConfigEDR(Models\DescribeBruteAttackConfigEDRRequest $req) 查询密码破解配置，包含判定规则、三个阻断开关、阻断时长以及自定义规则与内置规则各自的生效资产范围；租户未保存过判定规则时返回默认规则（未落库，IsDefault=true）
  * @method Models\DescribeBruteAttackRulesResponse DescribeBruteAttackRules(Models\DescribeBruteAttackRulesRequest $req) 获取爆破破解规则
  * @method Models\DescribeBucketInvokeIpListResponse DescribeBucketInvokeIpList(Models\DescribeBucketInvokeIpListRequest $req) 查看存储桶调用源ip列表
+ * @method Models\DescribeCFGRiskClassifyTrendResponse DescribeCFGRiskClassifyTrend(Models\DescribeCFGRiskClassifyTrendRequest $req) 云资源配置风险按处置分类统计趋势
  * @method Models\DescribeCFGRiskReportStatisticsResponse DescribeCFGRiskReportStatistics(Models\DescribeCFGRiskReportStatisticsRequest $req) 云资源配置检查报告风险统计
  * @method Models\DescribeCFGRiskStatisticsResponse DescribeCFGRiskStatistics(Models\DescribeCFGRiskStatisticsRequest $req) 获取扫描结果统计信息
  * @method Models\DescribeCFWAssetStatisticsResponse DescribeCFWAssetStatistics(Models\DescribeCFWAssetStatisticsRequest $req) 云防资产中心统计数据
@@ -534,7 +537,10 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeLicenseStatusResponse DescribeLicenseStatus(Models\DescribeLicenseStatusRequest $req) 查询当前账号下所有有效授权的汇总状态，按计费项分组返回总数、已用、剩余及到期时间，同时返回自动加购开关状态和合并剩余解绑次数。输出顺序固定为：旗舰版 → 专业版 → RASP → 其他。
  * @method Models\DescribeLighthouseFirewallRulesResponse DescribeLighthouseFirewallRules(Models\DescribeLighthouseFirewallRulesRequest $req) 查询轻量应用服务器防火墙规则
  * @method Models\DescribeListenerListResponse DescribeListenerList(Models\DescribeListenerListRequest $req) 查询clb监听器列表
+ * @method Models\DescribeLogAnalysisAccessAutoSyncConfigResponse DescribeLogAnalysisAccessAutoSyncConfig(Models\DescribeLogAnalysisAccessAutoSyncConfigRequest $req) 查询当前集团的日志存储配置自动同步策略。开启后，源账号的日志接入与存储配置将自动同步给存量及新纳管的集团成员账号。
  * @method Models\DescribeLogAnalysisAccessConfigResponse DescribeLogAnalysisAccessConfig(Models\DescribeLogAnalysisAccessConfigRequest $req) 查询日志接入概览信息列表。返回当前版本配置、检索页的 V1 栏，以及存储页和投递页使用的可配置产品列表。
+ * @method Models\DescribeLogAnalysisStorageLanguageResponse DescribeLogAnalysisStorageLanguage(Models\DescribeLogAnalysisStorageLanguageRequest $req) 查询日志中心存储语言配置列表
+ * @method Models\DescribeLogAnalysisStoreRegionResponse DescribeLogAnalysisStoreRegion(Models\DescribeLogAnalysisStoreRegionRequest $req) 获取用户日志存储地域
  * @method Models\DescribeLoginTypeGlobalConfResponse DescribeLoginTypeGlobalConf(Models\DescribeLoginTypeGlobalConfRequest $req) 获取防卸载全局配置
  * @method Models\DescribeLoginTypeHostResponse DescribeLoginTypeHost(Models\DescribeLoginTypeHostRequest $req) 获取扫码登录主机列表
  * @method Models\DescribeLoginWhiteCombinedListResponse DescribeLoginWhiteCombinedList(Models\DescribeLoginWhiteCombinedListRequest $req) 获取异地登录白名单合并后列表
@@ -553,6 +559,8 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeNICAssetsResponse DescribeNICAssets(Models\DescribeNICAssetsRequest $req) 获取网卡列表
  * @method Models\DescribeNatRulesResponse DescribeNatRules(Models\DescribeNatRulesRequest $req) 查询腾讯云nat网关实例对应的NAT策略
  * @method Models\DescribeNetAttackSettingResponse DescribeNetAttackSetting(Models\DescribeNetAttackSettingRequest $req) 查询网络攻击检测开关及资产范围配置
+ * @method Models\DescribeNetScanQuotaInfoResponse DescribeNetScanQuotaInfo(Models\DescribeNetScanQuotaInfoRequest $req) 网络扫描用户配额信息
+ * @method Models\DescribeNetScanVulRiskDetailResponse DescribeNetScanVulRiskDetail(Models\DescribeNetScanVulRiskDetailRequest $req) 查询单条漏洞风险详情
  * @method Models\DescribeNotifyAgentOfflineDurationResponse DescribeNotifyAgentOfflineDuration(Models\DescribeNotifyAgentOfflineDurationRequest $req) 查询客户端离线时长
  * @method Models\DescribeNotifyAssetConfigResponse DescribeNotifyAssetConfig(Models\DescribeNotifyAssetConfigRequest $req) 获取通知资产范围配置
  * @method Models\DescribeNotifySettingResponse DescribeNotifySetting(Models\DescribeNotifySettingRequest $req) 获取通知设置
@@ -585,6 +593,7 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeRiskCenterCFGViewCFGRiskListResponse DescribeRiskCenterCFGViewCFGRiskList(Models\DescribeRiskCenterCFGViewCFGRiskListRequest $req) 获取配置视角的配置风险列表
  * @method Models\DescribeRiskCenterPortViewPortRiskListResponse DescribeRiskCenterPortViewPortRiskList(Models\DescribeRiskCenterPortViewPortRiskListRequest $req) 获取端口视角的端口风险列表
  * @method Models\DescribeRiskCenterRiskTrendAnalysisResponse DescribeRiskCenterRiskTrendAnalysis(Models\DescribeRiskCenterRiskTrendAnalysisRequest $req) 获取风险趋势分析示例
+ * @method Models\DescribeRiskCenterScanPlansResponse DescribeRiskCenterScanPlans(Models\DescribeRiskCenterScanPlansRequest $req) 风险中心周期扫描计划
  * @method Models\DescribeRiskCenterServerRiskListResponse DescribeRiskCenterServerRiskList(Models\DescribeRiskCenterServerRiskListRequest $req) 获取风险服务列表
  * @method Models\DescribeRiskCenterVULViewVULRiskListResponse DescribeRiskCenterVULViewVULRiskList(Models\DescribeRiskCenterVULViewVULRiskListRequest $req) 获取漏洞视角的漏洞风险列表
  * @method Models\DescribeRiskCenterWebsiteRiskListResponse DescribeRiskCenterWebsiteRiskList(Models\DescribeRiskCenterWebsiteRiskListRequest $req) 获取内容风险列表
@@ -592,6 +601,7 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeRiskItemListResponse DescribeRiskItemList(Models\DescribeRiskItemListRequest $req) 获取风险项视角列表
  * @method Models\DescribeRiskLoginDetectConfigEDRResponse DescribeRiskLoginDetectConfigEDR(Models\DescribeRiskLoginDetectConfigEDRRequest $req) 查询异常登录检测设置；租户无配置记录时返回按付费等级构造的默认配置（不落库）
  * @method Models\DescribeRiskRuleDetailResponse DescribeRiskRuleDetail(Models\DescribeRiskRuleDetailRequest $req) 查询风险规则详情示例
+ * @method Models\DescribeRiskRuleParamsResponse DescribeRiskRuleParams(Models\DescribeRiskRuleParamsRequest $req) 查询风险规则自定义阈值表单及所选账号的当前配置
  * @method Models\DescribeRiskRulesResponse DescribeRiskRules(Models\DescribeRiskRulesRequest $req) 高级配置风险规则列表示例
  * @method Models\DescribeRiskScanCronConfigResponse DescribeRiskScanCronConfig(Models\DescribeRiskScanCronConfigRequest $req) 获取风险扫描周期计划
  * @method Models\DescribeRiskTrendDataResponse DescribeRiskTrendData(Models\DescribeRiskTrendDataRequest $req) 查看风险趋势图
@@ -613,8 +623,10 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeScanStatisticResponse DescribeScanStatistic(Models\DescribeScanStatisticRequest $req) 查询云边界分析扫描结果统计信息
  * @method Models\DescribeScanTaskListResponse DescribeScanTaskList(Models\DescribeScanTaskListRequest $req) 获取扫描任务列表
  * @method Models\DescribeScanTaskRecordListResponse DescribeScanTaskRecordList(Models\DescribeScanTaskRecordListRequest $req) 查询扫描任务记录列表
+ * @method Models\DescribeScanTaskStatusResponse DescribeScanTaskStatus(Models\DescribeScanTaskStatusRequest $req) 获取指定扫描任务ID对应任务信息
  * @method Models\DescribeScfCustomDomainEndpointsResponse DescribeScfCustomDomainEndpoints(Models\DescribeScfCustomDomainEndpointsRequest $req) 查询腾讯云SCF自定义域名端点列表
  * @method Models\DescribeSearchBugInfoResponse DescribeSearchBugInfo(Models\DescribeSearchBugInfoRequest $req) 立体防护中心查询漏洞信息
+ * @method Models\DescribeSecurityGroupBindCVMsResponse DescribeSecurityGroupBindCVMs(Models\DescribeSecurityGroupBindCVMsRequest $req) 根据安全组ID查询绑定了该安全组的云服务器（CVM）实例ID列表，用于安全组详情展示“关联实例”场景。仅支持腾讯云，结果按当前账号（含集团账号成员）可见范围过滤，单次最多返回2000个实例ID。
  * @method Models\DescribeSecurityGroupPolicyResponse DescribeSecurityGroupPolicy(Models\DescribeSecurityGroupPolicyRequest $req) 查询指定安全组ID对应安全组规则
  * @method Models\DescribeSecurityRiskTrendResponse DescribeSecurityRiskTrend(Models\DescribeSecurityRiskTrendRequest $req) 获取安全风险趋势，返回按维度分组的每日风险数量
  * @method Models\DescribeSecurityScoreOverviewResponse DescribeSecurityScoreOverview(Models\DescribeSecurityScoreOverviewRequest $req) 获取安全评分概览，实时计算各维度和子项扣分情况
@@ -694,7 +706,9 @@ capi 层处理流程：
 支持部分更新，仅更新传入的可选字段。触发器列表通过 UpdateTriggers 标志控制是否全量替换。
  * @method Models\ModifyAgentConfigSettingResponse ModifyAgentConfigSetting(Models\ModifyAgentConfigSettingRequest $req) 修改客户端日志采集配置（CSIP专属），支持设置日志采集类型和生效资产范围
  * @method Models\ModifyAgentRunModeResponse ModifyAgentRunMode(Models\ModifyAgentRunModeRequest $req) 设置客户端运行模式以及配置
+ * @method Models\ModifyAgentRunModePolicyResponse ModifyAgentRunModePolicy(Models\ModifyAgentRunModePolicyRequest $req) 按需修改自定义参数和两类模式的机器归属；四组 实例 ID 合计去重后最多 3000 台。
  * @method Models\ModifyAgentRunPolicyResponse ModifyAgentRunPolicy(Models\ModifyAgentRunPolicyRequest $req) 修改客户端运行策略（策略组），支持设置自定义策略及关联机器列表
+ * @method Models\ModifyAgentSecurityConfigResponse ModifyAgentSecurityConfig(Models\ModifyAgentSecurityConfigRequest $req) 按需修改 CSC 独立客户端配置和日志采集资产范围，与 DescribeAgentSecurityConfig 配套使用。
  * @method Models\ModifyAlarmRiskStatusResponse ModifyAlarmRiskStatus(Models\ModifyAlarmRiskStatusRequest $req) 修改或者更改处置状态
  * @method Models\ModifyAssetCoreAttributeResponse ModifyAssetCoreAttribute(Models\ModifyAssetCoreAttributeRequest $req) 标记资产是否核心
  * @method Models\ModifyAssetFilterViewResponse ModifyAssetFilterView(Models\ModifyAssetFilterViewRequest $req) 更新资产搜索视图
@@ -770,8 +784,14 @@ capi 层处理流程：
  * @method Models\ModifyImageSensitiveWhitelistResponse ModifyImageSensitiveWhitelist(Models\ModifyImageSensitiveWhitelistRequest $req) 修改容器镜像敏感信息白名单
  * @method Models\ModifyImageVirusWhitelistResponse ModifyImageVirusWhitelist(Models\ModifyImageVirusWhitelistRequest $req) 查询资产数据库信息
  * @method Models\ModifyImageVulWhitelistResponse ModifyImageVulWhitelist(Models\ModifyImageVulWhitelistRequest $req) 修改容器镜像漏洞白名单
+ * @method Models\ModifyLogAnalysisAccessAutoSyncConfigResponse ModifyLogAnalysisAccessAutoSyncConfig(Models\ModifyLogAnalysisAccessAutoSyncConfigRequest $req) 开启、修改或关闭当前集团的日志存储配置自动同步策略。开启后，除对当前符合条件的成员账号执行同步外，后续新纳管进集团的账号也将由后台定时任务自动同步源账号配置。关闭时仅需传入 Enabled=false。
  * @method Models\ModifyLogAnalysisAccessConfigResponse ModifyLogAnalysisAccessConfig(Models\ModifyLogAnalysisAccessConfigRequest $req) 修改日志接入概览信息
+ * @method Models\ModifyLogAnalysisCLSDeliveryConfigResponse ModifyLogAnalysisCLSDeliveryConfig(Models\ModifyLogAnalysisCLSDeliveryConfigRequest $req) 保存CLS接入配置，只写接入账号；未接入时按当前用户建接入配置（即首次接入），已接入时更新member_appids
  * @method Models\ModifyLogAnalysisCLSDeliveryDetailResponse ModifyLogAnalysisCLSDeliveryDetail(Models\ModifyLogAnalysisCLSDeliveryDetailRequest $req) 保存CLS投递规则
+ * @method Models\ModifyLogAnalysisKafkaDeliveryConfigResponse ModifyLogAnalysisKafkaDeliveryConfig(Models\ModifyLogAnalysisKafkaDeliveryConfigRequest $req) 保存Kafka接入配置及投递规则
+ * @method Models\ModifyLogAnalysisKafkaDeliveryDetailResponse ModifyLogAnalysisKafkaDeliveryDetail(Models\ModifyLogAnalysisKafkaDeliveryDetailRequest $req) 保存Kafka投递规则
+ * @method Models\ModifyLogAnalysisSplunkDeliveryConfigResponse ModifyLogAnalysisSplunkDeliveryConfig(Models\ModifyLogAnalysisSplunkDeliveryConfigRequest $req) 保存 SPLUNK 投递配置
+ * @method Models\ModifyLogAnalysisStorageLanguageResponse ModifyLogAnalysisStorageLanguage(Models\ModifyLogAnalysisStorageLanguageRequest $req) 修改日志中心存储语言配置
  * @method Models\ModifyLogAnalysisStoreRegionResponse ModifyLogAnalysisStoreRegion(Models\ModifyLogAnalysisStoreRegionRequest $req) 保存用户存储地域
  * @method Models\ModifyLoginWhiteCustomEDRResponse ModifyLoginWhiteCustomEDR(Models\ModifyLoginWhiteCustomEDRRequest $req) 修改 CSC 异常登录自定义白名单，全量覆盖保存（未传字段视为清空）。本接口不触发历史告警回扫；查重时排除自身；规则不存在返回 ResourceNotFound。
  * @method Models\ModifyLoginWhiteLearnEDRResponse ModifyLoginWhiteLearnEDR(Models\ModifyLoginWhiteLearnEDRRequest $req) 修改 CSC 异常登录自学习白名单规则组，按 (AppId, 常用登录地) 定位整组。约束：不支持新建、不支持按标签生效（TagIDs 必须为空）；仅支持 Scope=0 直接选择 与 Scope=1 全部资产+剔除；规则组行数超过 5000 时拒绝；单事务先插后删；编辑后最长一个缓存周期（默认 120s）内生效。本接口不回扫历史告警。
@@ -807,6 +827,7 @@ capi 层处理流程：
  * @method Models\ModifyRiskCenterRiskStatusResponse ModifyRiskCenterRiskStatus(Models\ModifyRiskCenterRiskStatusRequest $req) 修改风险中心风险状态
  * @method Models\ModifyRiskCenterScanTaskResponse ModifyRiskCenterScanTask(Models\ModifyRiskCenterScanTaskRequest $req) 修改风险中心扫描任务
  * @method Models\ModifyRiskLoginDetectConfigEDRResponse ModifyRiskLoginDetectConfigEDR(Models\ModifyRiskLoginDetectConfigEDRRequest $req) 修改异常登录检测设置，按AppId全量覆盖保存配置
+ * @method Models\ModifyRiskRuleParamsResponse ModifyRiskRuleParams(Models\ModifyRiskRuleParamsRequest $req) 修改风险规则自定义阈值
  * @method Models\ModifyRiskScanCronConfigResponse ModifyRiskScanCronConfig(Models\ModifyRiskScanCronConfigRequest $req) 更新周期扫描计划
  * @method Models\ModifySandboxACLRuleResponse ModifySandboxACLRule(Models\ModifySandboxACLRuleRequest $req) 修改已有的 ACL 用户规则。未传字段保持原值，支持部分字段更新
  * @method Models\ModifySandboxACLRuleStatusResponse ModifySandboxACLRuleStatus(Models\ModifySandboxACLRuleStatusRequest $req) 批量切换 ACL 用户规则的启禁用状态。任一规则不存在、属于其他租户或已删除时整体返回错误

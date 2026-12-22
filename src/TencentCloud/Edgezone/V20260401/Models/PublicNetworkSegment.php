@@ -20,26 +20,38 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 公网网段信息，包含网段cidr和网关ip
  *
- * @method string getCidr() 获取网段Cidr
- * @method void setCidr(string $Cidr) 设置网段Cidr
- * @method string getGateway() 获取网关Ip
- * @method void setGateway(string $Gateway) 设置网关Ip
+ * @method string getCidr() 获取<p>网段Cidr</p>
+ * @method void setCidr(string $Cidr) 设置<p>网段Cidr</p>
+ * @method string getGateway() 获取<p>网关Ip</p>
+ * @method void setGateway(string $Gateway) 设置<p>网关Ip</p>
+ * @method integer getVlanId() 获取<p>VlanId</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setVlanId(integer $VlanId) 设置<p>VlanId</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class PublicNetworkSegment extends AbstractModel
 {
     /**
-     * @var string 网段Cidr
+     * @var string <p>网段Cidr</p>
      */
     public $Cidr;
 
     /**
-     * @var string 网关Ip
+     * @var string <p>网关Ip</p>
      */
     public $Gateway;
 
     /**
-     * @param string $Cidr 网段Cidr
-     * @param string $Gateway 网关Ip
+     * @var integer <p>VlanId</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $VlanId;
+
+    /**
+     * @param string $Cidr <p>网段Cidr</p>
+     * @param string $Gateway <p>网关Ip</p>
+     * @param integer $VlanId <p>VlanId</p>
+注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
     {
@@ -60,6 +72,10 @@ class PublicNetworkSegment extends AbstractModel
 
         if (array_key_exists("Gateway",$param) and $param["Gateway"] !== null) {
             $this->Gateway = $param["Gateway"];
+        }
+
+        if (array_key_exists("VlanId",$param) and $param["VlanId"] !== null) {
+            $this->VlanId = $param["VlanId"];
         }
     }
 }

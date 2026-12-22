@@ -26,6 +26,7 @@ use TencentCloud\Cetcd\V20220325\Models as Models;
  * @method Models\CreateEtcdInstanceResponse CreateEtcdInstance(Models\CreateEtcdInstanceRequest $req) 创建etcd实例
  * @method Models\CreateEtcdSnapshotResponse CreateEtcdSnapshot(Models\CreateEtcdSnapshotRequest $req) 创建etcd快照
  * @method Models\CreateEtcdSnapshotPolicyResponse CreateEtcdSnapshotPolicy(Models\CreateEtcdSnapshotPolicyRequest $req) 创建etcd快照策略
+ * @method Models\DeleteEtcdInstanceResponse DeleteEtcdInstance(Models\DeleteEtcdInstanceRequest $req) 删除etcd实例
  * @method Models\DescribeEtcdAvailableVersionsResponse DescribeEtcdAvailableVersions(Models\DescribeEtcdAvailableVersionsRequest $req) 查看etcd可用版本
  * @method Models\DescribeEtcdCreatingProgressResponse DescribeEtcdCreatingProgress(Models\DescribeEtcdCreatingProgressRequest $req) 查看etcd集群创建进度
  * @method Models\DescribeEtcdCredentialsResponse DescribeEtcdCredentials(Models\DescribeEtcdCredentialsRequest $req) 查询etcd访问凭证

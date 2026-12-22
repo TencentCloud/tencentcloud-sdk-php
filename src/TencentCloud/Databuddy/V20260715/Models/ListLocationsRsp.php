@@ -28,6 +28,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSnapshotId(string $SnapshotId) 设置快照ID
  * @method array getItems() 获取存储位置 + 订阅平铺列表（与 Locations 同序同长，前端优先使用本字段）；订阅状态判断：FileEventSubscription 非空即已开启
  * @method void setItems(array $Items) 设置存储位置 + 订阅平铺列表（与 Locations 同序同长，前端优先使用本字段）；订阅状态判断：FileEventSubscription 非空即已开启
+ * @method integer getPageNumber() 获取当前页码，与请求 PageNumber 一致，从1开始；请求未设置时回填默认值1
+ * @method void setPageNumber(integer $PageNumber) 设置当前页码，与请求 PageNumber 一致，从1开始；请求未设置时回填默认值1
+ * @method integer getPageSize() 获取当前页大小，与请求 PageSize 一致；请求未设置时回填默认值10
+ * @method void setPageSize(integer $PageSize) 设置当前页大小，与请求 PageSize 一致；请求未设置时回填默认值10
  */
 class ListLocationsRsp extends AbstractModel
 {
@@ -52,10 +56,22 @@ class ListLocationsRsp extends AbstractModel
     public $Items;
 
     /**
+     * @var integer 当前页码，与请求 PageNumber 一致，从1开始；请求未设置时回填默认值1
+     */
+    public $PageNumber;
+
+    /**
+     * @var integer 当前页大小，与请求 PageSize 一致；请求未设置时回填默认值10
+     */
+    public $PageSize;
+
+    /**
      * @param array $Locations 存储位置详情列表（Deprecated: 请使用 Items，平铺含订阅状态；前端切换完成后移除）
      * @param integer $TotalCount 结果总条数
      * @param string $SnapshotId 快照ID
      * @param array $Items 存储位置 + 订阅平铺列表（与 Locations 同序同长，前端优先使用本字段）；订阅状态判断：FileEventSubscription 非空即已开启
+     * @param integer $PageNumber 当前页码，与请求 PageNumber 一致，从1开始；请求未设置时回填默认值1
+     * @param integer $PageSize 当前页大小，与请求 PageSize 一致；请求未设置时回填默认值10
      */
     function __construct()
     {
@@ -94,6 +110,14 @@ class ListLocationsRsp extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->Items, $obj);
             }
+        }
+
+        if (array_key_exists("PageNumber",$param) and $param["PageNumber"] !== null) {
+            $this->PageNumber = $param["PageNumber"];
+        }
+
+        if (array_key_exists("PageSize",$param) and $param["PageSize"] !== null) {
+            $this->PageSize = $param["PageSize"];
         }
     }
 }

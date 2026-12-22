@@ -24,6 +24,10 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setStaffIDs(array $StaffIDs) 设置值班人员id组
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method integer getShiftDays() 获取班次持续天数，仅 RotationType 为 custom 时生效，取值 1-365
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setShiftDays(integer $ShiftDays) 设置班次持续天数，仅 RotationType 为 custom 时生效，取值 1-365
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class StaffInfo extends AbstractModel
 {
@@ -34,7 +38,15 @@ class StaffInfo extends AbstractModel
     public $StaffIDs;
 
     /**
+     * @var integer 班次持续天数，仅 RotationType 为 custom 时生效，取值 1-365
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $ShiftDays;
+
+    /**
      * @param array $StaffIDs 值班人员id组
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $ShiftDays 班次持续天数，仅 RotationType 为 custom 时生效，取值 1-365
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -52,6 +64,10 @@ class StaffInfo extends AbstractModel
         }
         if (array_key_exists("StaffIDs",$param) and $param["StaffIDs"] !== null) {
             $this->StaffIDs = $param["StaffIDs"];
+        }
+
+        if (array_key_exists("ShiftDays",$param) and $param["ShiftDays"] !== null) {
+            $this->ShiftDays = $param["ShiftDays"];
         }
     }
 }

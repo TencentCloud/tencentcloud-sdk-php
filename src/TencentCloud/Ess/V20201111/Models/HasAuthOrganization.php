@@ -34,6 +34,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setTemplateName(string $TemplateName) 设置<p>授权模板名称（仅当授权方式为模板授权时有值）</p>
  * @method integer getAuthorizeTime() 获取<p>授权时间，格式为时间戳，单位s</p>
  * @method void setAuthorizeTime(integer $AuthorizeTime) 设置<p>授权时间，格式为时间戳，单位s</p>
+ * @method array getSealIds() 获取<p>授权印章id（仅当授权方式为印章授权时有值）</p>
+ * @method void setSealIds(array $SealIds) 设置<p>授权印章id（仅当授权方式为印章授权时有值）</p>
+ * @method array getSealTypes() 获取<p>授权印章类型（仅当授权方式为印章类型授权时有值）</p>
+ * @method void setSealTypes(array $SealTypes) 设置<p>授权印章类型（仅当授权方式为印章类型授权时有值）</p>
  */
 class HasAuthOrganization extends AbstractModel
 {
@@ -73,6 +77,16 @@ class HasAuthOrganization extends AbstractModel
     public $AuthorizeTime;
 
     /**
+     * @var array <p>授权印章id（仅当授权方式为印章授权时有值）</p>
+     */
+    public $SealIds;
+
+    /**
+     * @var array <p>授权印章类型（仅当授权方式为印章类型授权时有值）</p>
+     */
+    public $SealTypes;
+
+    /**
      * @param string $OrganizationId <p>授权企业id</p>
      * @param string $OrganizationName <p>授权企业名称</p>
      * @param string $AuthorizedOrganizationId <p>被授权企业id</p>
@@ -80,6 +94,8 @@ class HasAuthOrganization extends AbstractModel
      * @param string $TemplateId <p>授权模板id（仅当授权方式为模板授权时有值）</p>
      * @param string $TemplateName <p>授权模板名称（仅当授权方式为模板授权时有值）</p>
      * @param integer $AuthorizeTime <p>授权时间，格式为时间戳，单位s</p>
+     * @param array $SealIds <p>授权印章id（仅当授权方式为印章授权时有值）</p>
+     * @param array $SealTypes <p>授权印章类型（仅当授权方式为印章类型授权时有值）</p>
      */
     function __construct()
     {
@@ -120,6 +136,14 @@ class HasAuthOrganization extends AbstractModel
 
         if (array_key_exists("AuthorizeTime",$param) and $param["AuthorizeTime"] !== null) {
             $this->AuthorizeTime = $param["AuthorizeTime"];
+        }
+
+        if (array_key_exists("SealIds",$param) and $param["SealIds"] !== null) {
+            $this->SealIds = $param["SealIds"];
+        }
+
+        if (array_key_exists("SealTypes",$param) and $param["SealTypes"] !== null) {
+            $this->SealTypes = $param["SealTypes"];
         }
     }
 }

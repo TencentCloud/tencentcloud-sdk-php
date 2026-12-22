@@ -66,8 +66,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setGroupId(string $GroupId) 设置<p>只读组/集群ID</p>
  * @method string getAvailable() 获取<p>PROXY_OFF: 未开启Casb代理;PROXY_ERROR:Casb代理接口返回异常;PROXY_BOUND:已绑定;PROXY_UNBOUND:未绑定;UNPAID:未购买;UNSUPPORTED:类型不支持;METADATA_NOT_FOUND:元数据不存在;QUOTA_EXCEEDED:Casb额度不足</p>
  * @method void setAvailable(string $Available) 设置<p>PROXY_OFF: 未开启Casb代理;PROXY_ERROR:Casb代理接口返回异常;PROXY_BOUND:已绑定;PROXY_UNBOUND:未绑定;UNPAID:未购买;UNSUPPORTED:类型不支持;METADATA_NOT_FOUND:元数据不存在;QUOTA_EXCEEDED:Casb额度不足</p>
- * @method integer getCdbOn() 获取<p>cdbOn</p>
- * @method void setCdbOn(integer $CdbOn) 设置<p>cdbOn</p>
+ * @method integer getCdbOn() 获取<p>是否开启 CDB 资产接入，1-开启，0-关闭</p>
+ * @method void setCdbOn(integer $CdbOn) 设置<p>是否开启 CDB 资产接入，1-开启，0-关闭</p>
  * @method string getDbPlatform() 获取<p>平台位数 32位 64位</p>
  * @method void setDbPlatform(string $DbPlatform) 设置<p>平台位数 32位 64位</p>
  * @method string getDbCharset() 获取<p>编码</p>
@@ -92,6 +92,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCdbErrorMsg(string $CdbErrorMsg) 设置<p>错误信息</p>
  * @method DsgcBindingInfo getDsgcBindingInfo() 获取<p>资产 DSGC 绑定信息</p>
  * @method void setDsgcBindingInfo(DsgcBindingInfo $DsgcBindingInfo) 设置<p>资产 DSGC 绑定信息</p>
+ * @method string getCdbOnMsg() 获取<p>云原生审计开通失败/超时原因（cdb_on=0 且本字段非空表示上次开通失败/超时）</p>
+ * @method void setCdbOnMsg(string $CdbOnMsg) 设置<p>云原生审计开通失败/超时原因（cdb_on=0 且本字段非空表示上次开通失败/超时）</p>
  * @method array getBindingRules() 获取<p>绑定的规则Ids</p>
  * @method void setBindingRules(array $BindingRules) 设置<p>绑定的规则Ids</p>
  * @method array getBindingModels() 获取<p>绑定的模型Ids</p>
@@ -229,7 +231,7 @@ class AssetsInfo extends AbstractModel
     public $Available;
 
     /**
-     * @var integer <p>cdbOn</p>
+     * @var integer <p>是否开启 CDB 资产接入，1-开启，0-关闭</p>
      */
     public $CdbOn;
 
@@ -292,6 +294,11 @@ class AssetsInfo extends AbstractModel
      * @var DsgcBindingInfo <p>资产 DSGC 绑定信息</p>
      */
     public $DsgcBindingInfo;
+
+    /**
+     * @var string <p>云原生审计开通失败/超时原因（cdb_on=0 且本字段非空表示上次开通失败/超时）</p>
+     */
+    public $CdbOnMsg;
 
     /**
      * @var array <p>绑定的规则Ids</p>
@@ -362,7 +369,7 @@ class AssetsInfo extends AbstractModel
      * @param integer $CasbOn <p>开启agent(0:关闭;1:开启)</p>
      * @param string $GroupId <p>只读组/集群ID</p>
      * @param string $Available <p>PROXY_OFF: 未开启Casb代理;PROXY_ERROR:Casb代理接口返回异常;PROXY_BOUND:已绑定;PROXY_UNBOUND:未绑定;UNPAID:未购买;UNSUPPORTED:类型不支持;METADATA_NOT_FOUND:元数据不存在;QUOTA_EXCEEDED:Casb额度不足</p>
-     * @param integer $CdbOn <p>cdbOn</p>
+     * @param integer $CdbOn <p>是否开启 CDB 资产接入，1-开启，0-关闭</p>
      * @param string $DbPlatform <p>平台位数 32位 64位</p>
      * @param string $DbCharset <p>编码</p>
      * @param string $OsPolicy <p>操作系统</p>
@@ -375,6 +382,7 @@ class AssetsInfo extends AbstractModel
      * @param boolean $AgentBound <p>当前资产是否开启了对当前Agent的采集策略</p>
      * @param string $CdbErrorMsg <p>错误信息</p>
      * @param DsgcBindingInfo $DsgcBindingInfo <p>资产 DSGC 绑定信息</p>
+     * @param string $CdbOnMsg <p>云原生审计开通失败/超时原因（cdb_on=0 且本字段非空表示上次开通失败/超时）</p>
      * @param array $BindingRules <p>绑定的规则Ids</p>
      * @param array $BindingModels <p>绑定的模型Ids</p>
      * @param string $GroupName <p>所属组名</p>
@@ -541,6 +549,10 @@ class AssetsInfo extends AbstractModel
         if (array_key_exists("DsgcBindingInfo",$param) and $param["DsgcBindingInfo"] !== null) {
             $this->DsgcBindingInfo = new DsgcBindingInfo();
             $this->DsgcBindingInfo->deserialize($param["DsgcBindingInfo"]);
+        }
+
+        if (array_key_exists("CdbOnMsg",$param) and $param["CdbOnMsg"] !== null) {
+            $this->CdbOnMsg = $param["CdbOnMsg"];
         }
 
         if (array_key_exists("BindingRules",$param) and $param["BindingRules"] !== null) {

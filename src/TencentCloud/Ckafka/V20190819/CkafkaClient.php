@@ -45,6 +45,7 @@ use TencentCloud\Ckafka\V20190819\Models as Models;
  * @method Models\CreatePostPaidInstanceResponse CreatePostPaidInstance(Models\CreatePostPaidInstanceRequest $req) 当前接口用来替代 CreateInstancePost 接口。创建按量计费实例。通常用于 SDK 或云 API 控制台调用接口，创建后付费 CKafka 实例。调用接口与在 CKafka 控制台购买按量付费实例效果相同。
  * @method Models\CreatePrometheusResponse CreatePrometheus(Models\CreatePrometheusRequest $req) 添加普罗米修斯监控
  * @method Models\CreateRouteResponse CreateRoute(Models\CreateRouteRequest $req) 添加实例路由
+ * @method Models\CreateSystemMaintenanceTimeResponse CreateSystemMaintenanceTime(Models\CreateSystemMaintenanceTimeRequest $req) 创建，变更系统维护时间
  * @method Models\CreateThrottleRuleResponse CreateThrottleRule(Models\CreateThrottleRuleRequest $req) 实例限流规则相关接口
  * @method Models\CreateTokenResponse CreateToken(Models\CreateTokenRequest $req) 创建最高权限的token
  * @method Models\CreateTopicResponse CreateTopic(Models\CreateTopicRequest $req) 创建ckafka主题

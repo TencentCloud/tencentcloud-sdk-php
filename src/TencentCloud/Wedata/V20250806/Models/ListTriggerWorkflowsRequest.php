@@ -42,6 +42,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setModifyTime(array $ModifyTime) 设置<p>修改时间区间 yyyy-MM-dd HH:mm:ss，需要在数组填入两个时间</p>
  * @method array getCreateTime() 获取<p>创建时间区间 yyyy-MM-dd HH:mm:ss，需要在数组填入两个时间</p>
  * @method void setCreateTime(array $CreateTime) 设置<p>创建时间区间 yyyy-MM-dd HH:mm:ss，需要在数组填入两个时间</p>
+ * @method array getLabelKeyIds() 获取<p>标签Key ID列表，与LabelValueIds之间、元素之间均为OR，最多20个</p>
+ * @method void setLabelKeyIds(array $LabelKeyIds) 设置<p>标签Key ID列表，与LabelValueIds之间、元素之间均为OR，最多20个</p>
+ * @method array getLabelValueIds() 获取<p>标签Value ID列表，语义同LabelKeyIds，最多50个</p>
+ * @method void setLabelValueIds(array $LabelValueIds) 设置<p>标签Value ID列表，语义同LabelKeyIds，最多50个</p>
  */
 class ListTriggerWorkflowsRequest extends AbstractModel
 {
@@ -101,6 +105,16 @@ class ListTriggerWorkflowsRequest extends AbstractModel
     public $CreateTime;
 
     /**
+     * @var array <p>标签Key ID列表，与LabelValueIds之间、元素之间均为OR，最多20个</p>
+     */
+    public $LabelKeyIds;
+
+    /**
+     * @var array <p>标签Value ID列表，语义同LabelKeyIds，最多50个</p>
+     */
+    public $LabelValueIds;
+
+    /**
      * @param string $ProjectId <p>项目ID</p>
      * @param integer $PageNumber <p>请求的数据页数。默认值为1，取值大于等于1</p>
      * @param integer $PageSize <p>每页显示的数据条数。默认值为10 ，最小值为10，最大值为200</p>
@@ -112,6 +126,8 @@ class ListTriggerWorkflowsRequest extends AbstractModel
      * @param string $ExecuteUserUin <p>运行账号ID</p>
      * @param array $ModifyTime <p>修改时间区间 yyyy-MM-dd HH:mm:ss，需要在数组填入两个时间</p>
      * @param array $CreateTime <p>创建时间区间 yyyy-MM-dd HH:mm:ss，需要在数组填入两个时间</p>
+     * @param array $LabelKeyIds <p>标签Key ID列表，与LabelValueIds之间、元素之间均为OR，最多20个</p>
+     * @param array $LabelValueIds <p>标签Value ID列表，语义同LabelKeyIds，最多50个</p>
      */
     function __construct()
     {
@@ -168,6 +184,14 @@ class ListTriggerWorkflowsRequest extends AbstractModel
 
         if (array_key_exists("CreateTime",$param) and $param["CreateTime"] !== null) {
             $this->CreateTime = $param["CreateTime"];
+        }
+
+        if (array_key_exists("LabelKeyIds",$param) and $param["LabelKeyIds"] !== null) {
+            $this->LabelKeyIds = $param["LabelKeyIds"];
+        }
+
+        if (array_key_exists("LabelValueIds",$param) and $param["LabelValueIds"] !== null) {
+            $this->LabelValueIds = $param["LabelValueIds"];
         }
     }
 }

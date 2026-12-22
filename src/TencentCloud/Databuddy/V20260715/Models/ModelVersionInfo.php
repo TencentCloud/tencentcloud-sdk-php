@@ -20,98 +20,98 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 模型版本信息
  *
- * @method string getVersion() 获取版本号
- * @method void setVersion(string $Version) 设置版本号
- * @method string getUri() 获取模型版本uri
- * @method void setUri(string $Uri) 设置模型版本uri
- * @method string getComment() 获取描述信息
- * @method void setComment(string $Comment) 设置描述信息
- * @method array getProperties() 获取扩展参数
- * @method void setProperties(array $Properties) 设置扩展参数
- * @method array getAliases() 获取别名
- * @method void setAliases(array $Aliases) 设置别名
- * @method Audit getAudit() 获取审计信息
- * @method void setAudit(Audit $Audit) 设置审计信息
- * @method string getCatalogName() 获取Catalog Name
- * @method void setCatalogName(string $CatalogName) 设置Catalog Name
- * @method string getSchemaName() 获取Schema Name
- * @method void setSchemaName(string $SchemaName) 设置Schema Name
- * @method string getModelName() 获取Model Name
- * @method void setModelName(string $ModelName) 设置Model Name
- * @method array getTags() 获取标签列表
- * @method void setTags(array $Tags) 设置标签列表
- * @method string getAssetGuid() 获取资产全局唯一ID
- * @method void setAssetGuid(string $AssetGuid) 设置资产全局唯一ID
+ * @method string getVersion() 获取<p>版本号</p>
+ * @method void setVersion(string $Version) 设置<p>版本号</p>
+ * @method string getUri() 获取<p>模型版本uri</p>
+ * @method void setUri(string $Uri) 设置<p>模型版本uri</p>
+ * @method string getComment() 获取<p>描述信息</p>
+ * @method void setComment(string $Comment) 设置<p>描述信息</p>
+ * @method array getProperties() 获取<p>扩展参数</p>
+ * @method void setProperties(array $Properties) 设置<p>扩展参数</p>
+ * @method array getAliases() 获取<p>别名</p>
+ * @method void setAliases(array $Aliases) 设置<p>别名</p>
+ * @method Audit getAudit() 获取<p>审计信息</p>
+ * @method void setAudit(Audit $Audit) 设置<p>审计信息</p>
+ * @method string getCatalogName() 获取<p>数据目录名</p>
+ * @method void setCatalogName(string $CatalogName) 设置<p>数据目录名</p>
+ * @method string getSchemaName() 获取<p>Schema名</p>
+ * @method void setSchemaName(string $SchemaName) 设置<p>Schema名</p>
+ * @method string getModelName() 获取<p>模型名字</p>
+ * @method void setModelName(string $ModelName) 设置<p>模型名字</p>
+ * @method array getTags() 获取<p>标签列表</p>
+ * @method void setTags(array $Tags) 设置<p>标签列表</p>
+ * @method string getAssetGuid() 获取<p>资产全局唯一ID</p>
+ * @method void setAssetGuid(string $AssetGuid) 设置<p>资产全局唯一ID</p>
  */
 class ModelVersionInfo extends AbstractModel
 {
     /**
-     * @var string 版本号
+     * @var string <p>版本号</p>
      */
     public $Version;
 
     /**
-     * @var string 模型版本uri
+     * @var string <p>模型版本uri</p>
      */
     public $Uri;
 
     /**
-     * @var string 描述信息
+     * @var string <p>描述信息</p>
      */
     public $Comment;
 
     /**
-     * @var array 扩展参数
+     * @var array <p>扩展参数</p>
      */
     public $Properties;
 
     /**
-     * @var array 别名
+     * @var array <p>别名</p>
      */
     public $Aliases;
 
     /**
-     * @var Audit 审计信息
+     * @var Audit <p>审计信息</p>
      */
     public $Audit;
 
     /**
-     * @var string Catalog Name
+     * @var string <p>数据目录名</p>
      */
     public $CatalogName;
 
     /**
-     * @var string Schema Name
+     * @var string <p>Schema名</p>
      */
     public $SchemaName;
 
     /**
-     * @var string Model Name
+     * @var string <p>模型名字</p>
      */
     public $ModelName;
 
     /**
-     * @var array 标签列表
+     * @var array <p>标签列表</p>
      */
     public $Tags;
 
     /**
-     * @var string 资产全局唯一ID
+     * @var string <p>资产全局唯一ID</p>
      */
     public $AssetGuid;
 
     /**
-     * @param string $Version 版本号
-     * @param string $Uri 模型版本uri
-     * @param string $Comment 描述信息
-     * @param array $Properties 扩展参数
-     * @param array $Aliases 别名
-     * @param Audit $Audit 审计信息
-     * @param string $CatalogName Catalog Name
-     * @param string $SchemaName Schema Name
-     * @param string $ModelName Model Name
-     * @param array $Tags 标签列表
-     * @param string $AssetGuid 资产全局唯一ID
+     * @param string $Version <p>版本号</p>
+     * @param string $Uri <p>模型版本uri</p>
+     * @param string $Comment <p>描述信息</p>
+     * @param array $Properties <p>扩展参数</p>
+     * @param array $Aliases <p>别名</p>
+     * @param Audit $Audit <p>审计信息</p>
+     * @param string $CatalogName <p>数据目录名</p>
+     * @param string $SchemaName <p>Schema名</p>
+     * @param string $ModelName <p>模型名字</p>
+     * @param array $Tags <p>标签列表</p>
+     * @param string $AssetGuid <p>资产全局唯一ID</p>
      */
     function __construct()
     {

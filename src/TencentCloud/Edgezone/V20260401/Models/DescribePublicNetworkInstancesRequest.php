@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribePublicNetworkInstances请求参数结构体
  *
- * @method string getNetworkInstanceId() 获取公网实例ID
- * @method void setNetworkInstanceId(string $NetworkInstanceId) 设置公网实例ID
- * @method string getNetworkInstanceName() 获取公网实例名称
- * @method void setNetworkInstanceName(string $NetworkInstanceName) 设置公网实例名称
- * @method string getZoneId() 获取可用区Id
- * @method void setZoneId(string $ZoneId) 设置可用区Id
- * @method integer getOffset() 获取分页偏移量，默认 0
- * @method void setOffset(integer $Offset) 设置分页偏移量，默认 0
- * @method integer getLimit() 获取每页数量，默认 20，最大 100
- * @method void setLimit(integer $Limit) 设置每页数量，默认 20，最大 100
+ * @method string getNetworkInstanceId() 获取<p>公网实例ID</p>
+ * @method void setNetworkInstanceId(string $NetworkInstanceId) 设置<p>公网实例ID</p>
+ * @method string getNetworkInstanceName() 获取<p>公网实例名称</p>
+ * @method void setNetworkInstanceName(string $NetworkInstanceName) 设置<p>公网实例名称</p>
+ * @method string getZoneId() 获取<p>可用区ID</p>
+ * @method void setZoneId(string $ZoneId) 设置<p>可用区ID</p>
+ * @method integer getOffset() 获取<p>分页偏移量，默认 0</p>
+ * @method void setOffset(integer $Offset) 设置<p>分页偏移量，默认 0</p>
+ * @method integer getLimit() 获取<p>每页数量，默认 20，最大 100</p>
+ * @method void setLimit(integer $Limit) 设置<p>每页数量，默认 20，最大 100</p>
  */
 class DescribePublicNetworkInstancesRequest extends AbstractModel
 {
     /**
-     * @var string 公网实例ID
+     * @var string <p>公网实例ID</p>
      */
     public $NetworkInstanceId;
 
     /**
-     * @var string 公网实例名称
+     * @var string <p>公网实例名称</p>
      */
     public $NetworkInstanceName;
 
     /**
-     * @var string 可用区Id
+     * @var string <p>可用区ID</p>
      */
     public $ZoneId;
 
     /**
-     * @var integer 分页偏移量，默认 0
+     * @var integer <p>分页偏移量，默认 0</p>
      */
     public $Offset;
 
     /**
-     * @var integer 每页数量，默认 20，最大 100
+     * @var integer <p>每页数量，默认 20，最大 100</p>
      */
     public $Limit;
 
     /**
-     * @param string $NetworkInstanceId 公网实例ID
-     * @param string $NetworkInstanceName 公网实例名称
-     * @param string $ZoneId 可用区Id
-     * @param integer $Offset 分页偏移量，默认 0
-     * @param integer $Limit 每页数量，默认 20，最大 100
+     * @param string $NetworkInstanceId <p>公网实例ID</p>
+     * @param string $NetworkInstanceName <p>公网实例名称</p>
+     * @param string $ZoneId <p>可用区ID</p>
+     * @param integer $Offset <p>分页偏移量，默认 0</p>
+     * @param integer $Limit <p>每页数量，默认 20，最大 100</p>
      */
     function __construct()
     {

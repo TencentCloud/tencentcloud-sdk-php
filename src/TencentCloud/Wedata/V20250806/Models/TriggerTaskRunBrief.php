@@ -56,9 +56,9 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setTriggerType(string $TriggerType) 设置<p>触发类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getWaitTime() 获取<p>等待时长，单位秒</p>
+ * @method string getWaitTime() 获取<p>等待时长，单位毫秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setWaitTime(string $WaitTime) 设置<p>等待时长，单位秒</p>
+ * @method void setWaitTime(string $WaitTime) 设置<p>等待时长，单位毫秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method string getResourceGroup() 获取<p>所属资源组</p>
 注意：此字段可能返回 null，表示取不到有效值。
@@ -256,13 +256,25 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setScheduleRunType(string $ScheduleRunType) 设置<p>调度执行类型</p><p>枚举值：</p><ul><li>0： 正常调度</li><li>1： 空跑调度</li><li>2： 用户驱动，手动触发</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getPrivilege() 获取<p>权限</p><p>枚举值：</p><ul><li>CAN_MANAGE： 可管理</li><li>CAN_VIEW： 可见</li><li>NO_PERMISSION： 无权限</li></ul>
+ * @method string getPrivilege() 获取<p>权限</p><p>枚举值：</p><ul><li>CAN_MANAGE： 可管理</li><li>CAN_VIEW： 可见</li><li>NO_PERMISSIONS： 无权限</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setPrivilege(string $Privilege) 设置<p>权限</p><p>枚举值：</p><ul><li>CAN_MANAGE： 可管理</li><li>CAN_VIEW： 可见</li><li>NO_PERMISSION： 无权限</li></ul>
+ * @method void setPrivilege(string $Privilege) 设置<p>权限</p><p>枚举值：</p><ul><li>CAN_MANAGE： 可管理</li><li>CAN_VIEW： 可见</li><li>NO_PERMISSIONS： 无权限</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method array getTriggerTableUpdateRecords() 获取<p>所属工作流运行中本次触发涉及的表</p>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setTriggerTableUpdateRecords(array $TriggerTableUpdateRecords) 设置<p>所属工作流运行中本次触发涉及的表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getServerlessResourceSpec() 获取<p>Serverless 资源规格（CU）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setServerlessResourceSpec(string $ServerlessResourceSpec) 设置<p>Serverless 资源规格（CU）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getServerlessImageId() 获取<p>Serverless 镜像 ID</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setServerlessImageId(string $ServerlessImageId) 设置<p>Serverless 镜像 ID</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getServerlessImageName() 获取<p>Serverless 镜像名称，按镜像 ID 查询执行平台最新值</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setServerlessImageName(string $ServerlessImageName) 设置<p>Serverless 镜像名称，按镜像 ID 查询执行平台最新值</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class TriggerTaskRunBrief extends AbstractModel
@@ -322,7 +334,7 @@ class TriggerTaskRunBrief extends AbstractModel
     public $TriggerType;
 
     /**
-     * @var string <p>等待时长，单位秒</p>
+     * @var string <p>等待时长，单位毫秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $WaitTime;
@@ -622,7 +634,7 @@ class TriggerTaskRunBrief extends AbstractModel
     public $ScheduleRunType;
 
     /**
-     * @var string <p>权限</p><p>枚举值：</p><ul><li>CAN_MANAGE： 可管理</li><li>CAN_VIEW： 可见</li><li>NO_PERMISSION： 无权限</li></ul>
+     * @var string <p>权限</p><p>枚举值：</p><ul><li>CAN_MANAGE： 可管理</li><li>CAN_VIEW： 可见</li><li>NO_PERMISSIONS： 无权限</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Privilege;
@@ -632,6 +644,24 @@ class TriggerTaskRunBrief extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TriggerTableUpdateRecords;
+
+    /**
+     * @var string <p>Serverless 资源规格（CU）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $ServerlessResourceSpec;
+
+    /**
+     * @var string <p>Serverless 镜像 ID</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $ServerlessImageId;
+
+    /**
+     * @var string <p>Serverless 镜像名称，按镜像 ID 查询执行平台最新值</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $ServerlessImageName;
 
     /**
      * @param string $ExecutionId <p>任务运行ID</p>
@@ -652,7 +682,7 @@ class TriggerTaskRunBrief extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $TriggerType <p>触发类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $WaitTime <p>等待时长，单位秒</p>
+     * @param string $WaitTime <p>等待时长，单位毫秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $ResourceGroup <p>所属资源组</p>
 注意：此字段可能返回 null，表示取不到有效值。
@@ -752,9 +782,15 @@ class TriggerTaskRunBrief extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $ScheduleRunType <p>调度执行类型</p><p>枚举值：</p><ul><li>0： 正常调度</li><li>1： 空跑调度</li><li>2： 用户驱动，手动触发</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $Privilege <p>权限</p><p>枚举值：</p><ul><li>CAN_MANAGE： 可管理</li><li>CAN_VIEW： 可见</li><li>NO_PERMISSION： 无权限</li></ul>
+     * @param string $Privilege <p>权限</p><p>枚举值：</p><ul><li>CAN_MANAGE： 可管理</li><li>CAN_VIEW： 可见</li><li>NO_PERMISSIONS： 无权限</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param array $TriggerTableUpdateRecords <p>所属工作流运行中本次触发涉及的表</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $ServerlessResourceSpec <p>Serverless 资源规格（CU）</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $ServerlessImageId <p>Serverless 镜像 ID</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $ServerlessImageName <p>Serverless 镜像名称，按镜像 ID 查询执行平台最新值</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -1017,6 +1053,18 @@ class TriggerTaskRunBrief extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->TriggerTableUpdateRecords, $obj);
             }
+        }
+
+        if (array_key_exists("ServerlessResourceSpec",$param) and $param["ServerlessResourceSpec"] !== null) {
+            $this->ServerlessResourceSpec = $param["ServerlessResourceSpec"];
+        }
+
+        if (array_key_exists("ServerlessImageId",$param) and $param["ServerlessImageId"] !== null) {
+            $this->ServerlessImageId = $param["ServerlessImageId"];
+        }
+
+        if (array_key_exists("ServerlessImageName",$param) and $param["ServerlessImageName"] !== null) {
+            $this->ServerlessImageName = $param["ServerlessImageName"];
         }
     }
 }

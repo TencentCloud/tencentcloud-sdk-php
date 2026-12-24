@@ -20,158 +20,158 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 按版本聚合后的软件列表
  *
- * @method integer getID() 获取ID
+ * @method integer getID() 获取<p>软件列表行序号（从 0 开始递增）</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setID(integer $ID) 设置ID
+ * @method void setID(integer $ID) 设置<p>软件列表行序号（从 0 开始递增）</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getName() 获取软件名称
+ * @method string getName() 获取<p>软件名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setName(string $Name) 设置软件名称
+ * @method void setName(string $Name) 设置<p>软件名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getPiracyRisk() 获取盗版风险
+ * @method integer getPiracyRisk() 获取<p>盗版风险</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setPiracyRisk(integer $PiracyRisk) 设置盗版风险
+ * @method void setPiracyRisk(integer $PiracyRisk) 设置<p>盗版风险</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getOsType() 获取系统平台
+ * @method integer getOsType() 获取<p>系统平台</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setOsType(integer $OsType) 设置系统平台
+ * @method void setOsType(integer $OsType) 设置<p>系统平台</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getCorpName() 获取企业名
+ * @method string getCorpName() 获取<p>企业名</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setCorpName(string $CorpName) 设置企业名
+ * @method void setCorpName(string $CorpName) 设置<p>企业名</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getInstalledDeviceNum() 获取安装设备数量(只支持32位)
+ * @method integer getInstalledDeviceNum() 获取<p>安装设备数量(只支持32位)</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setInstalledDeviceNum(integer $InstalledDeviceNum) 设置安装设备数量(只支持32位)
+ * @method void setInstalledDeviceNum(integer $InstalledDeviceNum) 设置<p>安装设备数量(只支持32位)</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getPiracyInstalledDeviceNum() 获取盗版安装设备数
+ * @method integer getPiracyInstalledDeviceNum() 获取<p>盗版安装设备数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setPiracyInstalledDeviceNum(integer $PiracyInstalledDeviceNum) 设置盗版安装设备数
+ * @method void setPiracyInstalledDeviceNum(integer $PiracyInstalledDeviceNum) 设置<p>盗版安装设备数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getInstalledUserNum() 获取已安装用户数
+ * @method integer getInstalledUserNum() 获取<p>已安装用户数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setInstalledUserNum(integer $InstalledUserNum) 设置已安装用户数
+ * @method void setInstalledUserNum(integer $InstalledUserNum) 设置<p>已安装用户数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getPiracyInstalledUserNum() 获取盗版软件用户数
+ * @method integer getPiracyInstalledUserNum() 获取<p>盗版软件用户数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setPiracyInstalledUserNum(integer $PiracyInstalledUserNum) 设置盗版软件用户数
+ * @method void setPiracyInstalledUserNum(integer $PiracyInstalledUserNum) 设置<p>盗版软件用户数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getAuthNum() 获取授权总数
+ * @method integer getAuthNum() 获取<p>授权总数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setAuthNum(integer $AuthNum) 设置授权总数
+ * @method void setAuthNum(integer $AuthNum) 设置<p>授权总数</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method float getGenuineRate() 获取正版率
+ * @method float getGenuineRate() 获取<p>正版率</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setGenuineRate(float $GenuineRate) 设置正版率
+ * @method void setGenuineRate(float $GenuineRate) 设置<p>正版率</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getUpgradableDeviceNum() 获取有新版本可升级的设备数量
- * @method void setUpgradableDeviceNum(integer $UpgradableDeviceNum) 设置有新版本可升级的设备数量
- * @method integer getUpgradeDeviceNum() 获取有新版本可升级的设备数量
- * @method void setUpgradeDeviceNum(integer $UpgradeDeviceNum) 设置有新版本可升级的设备数量
+ * @method integer getUpgradableDeviceNum() 获取<p>有新版本可升级的设备数量</p>
+ * @method void setUpgradableDeviceNum(integer $UpgradableDeviceNum) 设置<p>有新版本可升级的设备数量</p>
+ * @method integer getUpgradeDeviceNum() 获取<p>有新版本可升级的设备数量（下线废弃）</p>
+ * @method void setUpgradeDeviceNum(integer $UpgradeDeviceNum) 设置<p>有新版本可升级的设备数量（下线废弃）</p>
  */
 class AggrCategorySoftDetailRow extends AbstractModel
 {
     /**
-     * @var integer ID
+     * @var integer <p>软件列表行序号（从 0 开始递增）</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ID;
 
     /**
-     * @var string 软件名称
+     * @var string <p>软件名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Name;
 
     /**
-     * @var integer 盗版风险
+     * @var integer <p>盗版风险</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $PiracyRisk;
 
     /**
-     * @var integer 系统平台
+     * @var integer <p>系统平台</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $OsType;
 
     /**
-     * @var string 企业名
+     * @var string <p>企业名</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $CorpName;
 
     /**
-     * @var integer 安装设备数量(只支持32位)
+     * @var integer <p>安装设备数量(只支持32位)</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $InstalledDeviceNum;
 
     /**
-     * @var integer 盗版安装设备数
+     * @var integer <p>盗版安装设备数</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $PiracyInstalledDeviceNum;
 
     /**
-     * @var integer 已安装用户数
+     * @var integer <p>已安装用户数</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $InstalledUserNum;
 
     /**
-     * @var integer 盗版软件用户数
+     * @var integer <p>盗版软件用户数</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $PiracyInstalledUserNum;
 
     /**
-     * @var integer 授权总数
+     * @var integer <p>授权总数</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $AuthNum;
 
     /**
-     * @var float 正版率
+     * @var float <p>正版率</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $GenuineRate;
 
     /**
-     * @var integer 有新版本可升级的设备数量
+     * @var integer <p>有新版本可升级的设备数量</p>
      */
     public $UpgradableDeviceNum;
 
     /**
-     * @var integer 有新版本可升级的设备数量
+     * @var integer <p>有新版本可升级的设备数量（下线废弃）</p>
      */
     public $UpgradeDeviceNum;
 
     /**
-     * @param integer $ID ID
+     * @param integer $ID <p>软件列表行序号（从 0 开始递增）</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $Name 软件名称
+     * @param string $Name <p>软件名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $PiracyRisk 盗版风险
+     * @param integer $PiracyRisk <p>盗版风险</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $OsType 系统平台
+     * @param integer $OsType <p>系统平台</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $CorpName 企业名
+     * @param string $CorpName <p>企业名</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $InstalledDeviceNum 安装设备数量(只支持32位)
+     * @param integer $InstalledDeviceNum <p>安装设备数量(只支持32位)</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $PiracyInstalledDeviceNum 盗版安装设备数
+     * @param integer $PiracyInstalledDeviceNum <p>盗版安装设备数</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $InstalledUserNum 已安装用户数
+     * @param integer $InstalledUserNum <p>已安装用户数</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $PiracyInstalledUserNum 盗版软件用户数
+     * @param integer $PiracyInstalledUserNum <p>盗版软件用户数</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $AuthNum 授权总数
+     * @param integer $AuthNum <p>授权总数</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param float $GenuineRate 正版率
+     * @param float $GenuineRate <p>正版率</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $UpgradableDeviceNum 有新版本可升级的设备数量
-     * @param integer $UpgradeDeviceNum 有新版本可升级的设备数量
+     * @param integer $UpgradableDeviceNum <p>有新版本可升级的设备数量</p>
+     * @param integer $UpgradeDeviceNum <p>有新版本可升级的设备数量（下线废弃）</p>
      */
     function __construct()
     {

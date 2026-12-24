@@ -108,6 +108,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setEnvs(array $Envs) 设置<p>环境变量</p>
  * @method OperatorInfo getLatestOperatorInfo() 获取<p>操作者信息</p>
  * @method void setLatestOperatorInfo(OperatorInfo $LatestOperatorInfo) 设置<p>操作者信息</p>
+ * @method string getLatestInstanceId() 获取<p>训练任务最新实例ID</p>
+ * @method void setLatestInstanceId(string $LatestInstanceId) 设置<p>训练任务最新实例ID</p>
  */
 class TrainingTaskSetItem extends AbstractModel
 {
@@ -272,6 +274,11 @@ class TrainingTaskSetItem extends AbstractModel
     public $LatestOperatorInfo;
 
     /**
+     * @var string <p>训练任务最新实例ID</p>
+     */
+    public $LatestInstanceId;
+
+    /**
      * @param string $Id <p>训练任务ID</p>
      * @param string $Name <p>训练任务名称</p>
      * @param string $FrameworkName <p>框架名称</p>
@@ -316,6 +323,7 @@ class TrainingTaskSetItem extends AbstractModel
      * @param string $AppId <p>任务AppId</p>
      * @param array $Envs <p>环境变量</p>
      * @param OperatorInfo $LatestOperatorInfo <p>操作者信息</p>
+     * @param string $LatestInstanceId <p>训练任务最新实例ID</p>
      */
     function __construct()
     {
@@ -462,6 +470,10 @@ class TrainingTaskSetItem extends AbstractModel
         if (array_key_exists("LatestOperatorInfo",$param) and $param["LatestOperatorInfo"] !== null) {
             $this->LatestOperatorInfo = new OperatorInfo();
             $this->LatestOperatorInfo->deserialize($param["LatestOperatorInfo"]);
+        }
+
+        if (array_key_exists("LatestInstanceId",$param) and $param["LatestInstanceId"] !== null) {
+            $this->LatestInstanceId = $param["LatestInstanceId"];
         }
     }
 }

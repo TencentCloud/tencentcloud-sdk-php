@@ -118,6 +118,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAccountName(string $AccountName) 设置<p>最近登录账户的姓名(账号系统用户姓名)</p>
  * @method integer getAccountGroupId() 获取<p>账号组id</p>
  * @method void setAccountGroupId(integer $AccountGroupId) 设置<p>账号组id</p>
+ * @method integer getActiveStatus() 获取<p>活跃状态 ，1： 活跃、 0： 不活跃</p>
+ * @method void setActiveStatus(integer $ActiveStatus) 设置<p>活跃状态 ，1： 活跃、 0： 不活跃</p>
+ * @method string getLatestLoginTime() 获取<p>最新登录时间</p>
+ * @method void setLatestLoginTime(string $LatestLoginTime) 设置<p>最新登录时间</p>
  * @method integer getScreenRecordingPermission() 获取<p>是否开启录屏权限，仅macOS， 0： 未开启 、1： 开启</p>
  * @method void setScreenRecordingPermission(integer $ScreenRecordingPermission) 设置<p>是否开启录屏权限，仅macOS， 0： 未开启 、1： 开启</p>
  * @method integer getDiskAccessPermission() 获取<p>是否开启磁盘访问权限，仅macOS， 0： 未开启、 1： 开启</p>
@@ -377,6 +381,16 @@ class DeviceDetail extends AbstractModel
     public $AccountGroupId;
 
     /**
+     * @var integer <p>活跃状态 ，1： 活跃、 0： 不活跃</p>
+     */
+    public $ActiveStatus;
+
+    /**
+     * @var string <p>最新登录时间</p>
+     */
+    public $LatestLoginTime;
+
+    /**
      * @var integer <p>是否开启录屏权限，仅macOS， 0： 未开启 、1： 开启</p>
      */
     public $ScreenRecordingPermission;
@@ -451,6 +465,8 @@ class DeviceDetail extends AbstractModel
      * @param string $AccountGroupName <p>最近登录账号部门</p>
      * @param string $AccountName <p>最近登录账户的姓名(账号系统用户姓名)</p>
      * @param integer $AccountGroupId <p>账号组id</p>
+     * @param integer $ActiveStatus <p>活跃状态 ，1： 活跃、 0： 不活跃</p>
+     * @param string $LatestLoginTime <p>最新登录时间</p>
      * @param integer $ScreenRecordingPermission <p>是否开启录屏权限，仅macOS， 0： 未开启 、1： 开启</p>
      * @param integer $DiskAccessPermission <p>是否开启磁盘访问权限，仅macOS， 0： 未开启、 1： 开启</p>
      * @param integer $InstallationStatus <p>安装状态（私有化：0: 已安装 1: 已卸载 ）（SaaS及一体化：0: 未知 1: 已安装 2: 已卸载）</p>
@@ -669,6 +685,14 @@ class DeviceDetail extends AbstractModel
 
         if (array_key_exists("AccountGroupId",$param) and $param["AccountGroupId"] !== null) {
             $this->AccountGroupId = $param["AccountGroupId"];
+        }
+
+        if (array_key_exists("ActiveStatus",$param) and $param["ActiveStatus"] !== null) {
+            $this->ActiveStatus = $param["ActiveStatus"];
+        }
+
+        if (array_key_exists("LatestLoginTime",$param) and $param["LatestLoginTime"] !== null) {
+            $this->LatestLoginTime = $param["LatestLoginTime"];
         }
 
         if (array_key_exists("ScreenRecordingPermission",$param) and $param["ScreenRecordingPermission"] !== null) {

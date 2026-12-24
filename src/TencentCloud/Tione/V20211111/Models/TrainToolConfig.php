@@ -26,6 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setHangMonitorNodes(array $HangMonitorNodes) 设置<p>Hang 检测的节点列表</p>
  * @method integer getLogHangTimeoutInMinute() 获取<p>Hang 超时时间</p><p>取值范围：[1, 14400]</p><p>单位：分</p>
  * @method void setLogHangTimeoutInMinute(integer $LogHangTimeoutInMinute) 设置<p>Hang 超时时间</p><p>取值范围：[1, 14400]</p><p>单位：分</p>
+ * @method boolean getEnableProfiling() 获取<p>是否开启训练诊断</p><p>默认值：false</p><p>只能在创建任务时指定，运行中不可修改；任务重启沿用创建时的值。</p>
+ * @method void setEnableProfiling(boolean $EnableProfiling) 设置<p>是否开启训练诊断</p><p>默认值：false</p><p>只能在创建任务时指定，运行中不可修改；任务重启沿用创建时的值。</p>
  */
 class TrainToolConfig extends AbstractModel
 {
@@ -45,9 +47,15 @@ class TrainToolConfig extends AbstractModel
     public $LogHangTimeoutInMinute;
 
     /**
+     * @var boolean <p>是否开启训练诊断</p><p>默认值：false</p><p>只能在创建任务时指定，运行中不可修改；任务重启沿用创建时的值。</p>
+     */
+    public $EnableProfiling;
+
+    /**
      * @param boolean $EnableHangMonitor <p>是否开启 Hang 检测</p><p>默认值：false</p>
      * @param array $HangMonitorNodes <p>Hang 检测的节点列表</p>
      * @param integer $LogHangTimeoutInMinute <p>Hang 超时时间</p><p>取值范围：[1, 14400]</p><p>单位：分</p>
+     * @param boolean $EnableProfiling <p>是否开启训练诊断</p><p>默认值：false</p><p>只能在创建任务时指定，运行中不可修改；任务重启沿用创建时的值。</p>
      */
     function __construct()
     {
@@ -72,6 +80,10 @@ class TrainToolConfig extends AbstractModel
 
         if (array_key_exists("LogHangTimeoutInMinute",$param) and $param["LogHangTimeoutInMinute"] !== null) {
             $this->LogHangTimeoutInMinute = $param["LogHangTimeoutInMinute"];
+        }
+
+        if (array_key_exists("EnableProfiling",$param) and $param["EnableProfiling"] !== null) {
+            $this->EnableProfiling = $param["EnableProfiling"];
         }
     }
 }

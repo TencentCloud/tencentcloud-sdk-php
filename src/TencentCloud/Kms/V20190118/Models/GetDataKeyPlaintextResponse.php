@@ -22,6 +22,12 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getPlaintext() 获取<p>若调用时未提供 EncryptionPublicKey，该字段值为 Base64 编码的明文，需进行 Base64 解码以获取明文。 若调用时提供了 EncryptionPublicKey，则该字段值为使用 EncryptionPublicKey 公钥进行非对称加密后的 Base64 编码的密文。需在 Base64 解码后，使用用户上传的公钥对应的私钥进行进一步解密，以获取明文。</p>
  * @method void setPlaintext(string $Plaintext) 设置<p>若调用时未提供 EncryptionPublicKey，该字段值为 Base64 编码的明文，需进行 Base64 解码以获取明文。 若调用时提供了 EncryptionPublicKey，则该字段值为使用 EncryptionPublicKey 公钥进行非对称加密后的 Base64 编码的密文。需在 Base64 解码后，使用用户上传的公钥对应的私钥进行进一步解密，以获取明文。</p>
+ * @method string getKemCiphertext() 获取<p>ML-KEM 封装密文的 Base64 编码，用于接收方解封装共享密钥。</p>
+ * @method void setKemCiphertext(string $KemCiphertext) 设置<p>ML-KEM 封装密文的 Base64 编码，用于接收方解封装共享密钥。</p>
+ * @method string getKemAlgorithm() 获取<p>实际使用的 ML-KEM 算法（ML_KEM_768 或 ML_KEM_1024）。</p>
+ * @method void setKemAlgorithm(string $KemAlgorithm) 设置<p>实际使用的 ML-KEM 算法（ML_KEM_768 或 ML_KEM_1024）。</p>
+ * @method string getDekWrapAlgorithm() 获取<p>实际使用的 ML-KEM 算法（ML_KEM_768 或 ML_KEM_1024）。</p>
+ * @method void setDekWrapAlgorithm(string $DekWrapAlgorithm) 设置<p>实际使用的 ML-KEM 算法（ML_KEM_768 或 ML_KEM_1024）。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
@@ -33,12 +39,30 @@ class GetDataKeyPlaintextResponse extends AbstractModel
     public $Plaintext;
 
     /**
+     * @var string <p>ML-KEM 封装密文的 Base64 编码，用于接收方解封装共享密钥。</p>
+     */
+    public $KemCiphertext;
+
+    /**
+     * @var string <p>实际使用的 ML-KEM 算法（ML_KEM_768 或 ML_KEM_1024）。</p>
+     */
+    public $KemAlgorithm;
+
+    /**
+     * @var string <p>实际使用的 ML-KEM 算法（ML_KEM_768 或 ML_KEM_1024）。</p>
+     */
+    public $DekWrapAlgorithm;
+
+    /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     public $RequestId;
 
     /**
      * @param string $Plaintext <p>若调用时未提供 EncryptionPublicKey，该字段值为 Base64 编码的明文，需进行 Base64 解码以获取明文。 若调用时提供了 EncryptionPublicKey，则该字段值为使用 EncryptionPublicKey 公钥进行非对称加密后的 Base64 编码的密文。需在 Base64 解码后，使用用户上传的公钥对应的私钥进行进一步解密，以获取明文。</p>
+     * @param string $KemCiphertext <p>ML-KEM 封装密文的 Base64 编码，用于接收方解封装共享密钥。</p>
+     * @param string $KemAlgorithm <p>实际使用的 ML-KEM 算法（ML_KEM_768 或 ML_KEM_1024）。</p>
+     * @param string $DekWrapAlgorithm <p>实际使用的 ML-KEM 算法（ML_KEM_768 或 ML_KEM_1024）。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -56,6 +80,18 @@ class GetDataKeyPlaintextResponse extends AbstractModel
         }
         if (array_key_exists("Plaintext",$param) and $param["Plaintext"] !== null) {
             $this->Plaintext = $param["Plaintext"];
+        }
+
+        if (array_key_exists("KemCiphertext",$param) and $param["KemCiphertext"] !== null) {
+            $this->KemCiphertext = $param["KemCiphertext"];
+        }
+
+        if (array_key_exists("KemAlgorithm",$param) and $param["KemAlgorithm"] !== null) {
+            $this->KemAlgorithm = $param["KemAlgorithm"];
+        }
+
+        if (array_key_exists("DekWrapAlgorithm",$param) and $param["DekWrapAlgorithm"] !== null) {
+            $this->DekWrapAlgorithm = $param["DekWrapAlgorithm"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

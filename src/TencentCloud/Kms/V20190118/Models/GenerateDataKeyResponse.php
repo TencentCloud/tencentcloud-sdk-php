@@ -32,6 +32,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setTagCode(integer $TagCode) 设置<p>标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误</p>
  * @method string getTagMsg() 获取<p>标签操作的返回信息</p>
  * @method void setTagMsg(string $TagMsg) 设置<p>标签操作的返回信息</p>
+ * @method string getKemCiphertext() 获取<p>ML-KEM 封装密文的 Base64 编码，用于接收方解封装共享密钥。</p>
+ * @method void setKemCiphertext(string $KemCiphertext) 设置<p>ML-KEM 封装密文的 Base64 编码，用于接收方解封装共享密钥。</p>
+ * @method string getKemAlgorithm() 获取<p>实际使用的 ML-KEM 算法（ML_KEM_768 或 ML_KEM_1024）。</p>
+ * @method void setKemAlgorithm(string $KemAlgorithm) 设置<p>实际使用的 ML-KEM 算法（ML_KEM_768 或 ML_KEM_1024）。</p>
+ * @method string getDekWrapAlgorithm() 获取<p>实际用于加密数据密钥的算法（AES_256_GCM 或 SM4_GCM）。</p>
+ * @method void setDekWrapAlgorithm(string $DekWrapAlgorithm) 设置<p>实际用于加密数据密钥的算法（AES_256_GCM 或 SM4_GCM）。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
@@ -68,6 +74,21 @@ class GenerateDataKeyResponse extends AbstractModel
     public $TagMsg;
 
     /**
+     * @var string <p>ML-KEM 封装密文的 Base64 编码，用于接收方解封装共享密钥。</p>
+     */
+    public $KemCiphertext;
+
+    /**
+     * @var string <p>实际使用的 ML-KEM 算法（ML_KEM_768 或 ML_KEM_1024）。</p>
+     */
+    public $KemAlgorithm;
+
+    /**
+     * @var string <p>实际用于加密数据密钥的算法（AES_256_GCM 或 SM4_GCM）。</p>
+     */
+    public $DekWrapAlgorithm;
+
+    /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     public $RequestId;
@@ -79,6 +100,9 @@ class GenerateDataKeyResponse extends AbstractModel
      * @param string $DataKeyId <p>DataKey的全局唯一标识,当KMS托管数据密钥时返回。</p>
      * @param integer $TagCode <p>标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误</p>
      * @param string $TagMsg <p>标签操作的返回信息</p>
+     * @param string $KemCiphertext <p>ML-KEM 封装密文的 Base64 编码，用于接收方解封装共享密钥。</p>
+     * @param string $KemAlgorithm <p>实际使用的 ML-KEM 算法（ML_KEM_768 或 ML_KEM_1024）。</p>
+     * @param string $DekWrapAlgorithm <p>实际用于加密数据密钥的算法（AES_256_GCM 或 SM4_GCM）。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -116,6 +140,18 @@ class GenerateDataKeyResponse extends AbstractModel
 
         if (array_key_exists("TagMsg",$param) and $param["TagMsg"] !== null) {
             $this->TagMsg = $param["TagMsg"];
+        }
+
+        if (array_key_exists("KemCiphertext",$param) and $param["KemCiphertext"] !== null) {
+            $this->KemCiphertext = $param["KemCiphertext"];
+        }
+
+        if (array_key_exists("KemAlgorithm",$param) and $param["KemAlgorithm"] !== null) {
+            $this->KemAlgorithm = $param["KemAlgorithm"];
+        }
+
+        if (array_key_exists("DekWrapAlgorithm",$param) and $param["DekWrapAlgorithm"] !== null) {
+            $this->DekWrapAlgorithm = $param["DekWrapAlgorithm"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

@@ -358,6 +358,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setLvmStatus(integer $LvmStatus) 设置<p>0 未开启 / 1 已开启 / 2 切换中</p>
  * @method integer getLvmSwitchFlowId() 获取<p>仅 LvmStatus=2 时返回，值为流程id</p>
  * @method void setLvmSwitchFlowId(integer $LvmSwitchFlowId) 设置<p>仅 LvmStatus=2 时返回，值为流程id</p>
+ * @method string getTlsVersion() 获取<p>TLS版本</p>
+ * @method void setTlsVersion(string $TlsVersion) 设置<p>TLS版本</p>
  */
 class InstanceInfo extends AbstractModel
 {
@@ -971,6 +973,11 @@ class InstanceInfo extends AbstractModel
     public $LvmSwitchFlowId;
 
     /**
+     * @var string <p>TLS版本</p>
+     */
+    public $TlsVersion;
+
+    /**
      * @param string $InstanceId <p>实例ID</p>
      * @param string $InstanceName <p>实例名称</p>
      * @param string $Region <p>地域</p>
@@ -1140,6 +1147,7 @@ class InstanceInfo extends AbstractModel
      * @param boolean $NeedOfflineOldNodesNotify <p>是否需要从VIP下线旧节点</p>
      * @param integer $LvmStatus <p>0 未开启 / 1 已开启 / 2 切换中</p>
      * @param integer $LvmSwitchFlowId <p>仅 LvmStatus=2 时返回，值为流程id</p>
+     * @param string $TlsVersion <p>TLS版本</p>
      */
     function __construct()
     {
@@ -1631,6 +1639,10 @@ class InstanceInfo extends AbstractModel
 
         if (array_key_exists("LvmSwitchFlowId",$param) and $param["LvmSwitchFlowId"] !== null) {
             $this->LvmSwitchFlowId = $param["LvmSwitchFlowId"];
+        }
+
+        if (array_key_exists("TlsVersion",$param) and $param["TlsVersion"] !== null) {
+            $this->TlsVersion = $param["TlsVersion"];
         }
     }
 }

@@ -22,6 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method array getFilters() 获取<p>过滤条件。此参数不支持与 RemoteDiskIds 同时指定。</p>
  * @method void setFilters(array $Filters) 设置<p>过滤条件。此参数不支持与 RemoteDiskIds 同时指定。</p>
+ * @method array getRemoteDiskIds() 获取<p>一个或多个单副本SSD硬盘ID。此参数不支持与 Filters 同时指定。一次最多传入100个。</p>
+ * @method void setRemoteDiskIds(array $RemoteDiskIds) 设置<p>一个或多个单副本SSD硬盘ID。此参数不支持与 Filters 同时指定。一次最多传入100个。</p>
  */
 class DescribeRemoteDisksRequest extends AbstractModel
 {
@@ -31,7 +33,13 @@ class DescribeRemoteDisksRequest extends AbstractModel
     public $Filters;
 
     /**
+     * @var array <p>一个或多个单副本SSD硬盘ID。此参数不支持与 Filters 同时指定。一次最多传入100个。</p>
+     */
+    public $RemoteDiskIds;
+
+    /**
      * @param array $Filters <p>过滤条件。此参数不支持与 RemoteDiskIds 同时指定。</p>
+     * @param array $RemoteDiskIds <p>一个或多个单副本SSD硬盘ID。此参数不支持与 Filters 同时指定。一次最多传入100个。</p>
      */
     function __construct()
     {
@@ -53,6 +61,10 @@ class DescribeRemoteDisksRequest extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->Filters, $obj);
             }
+        }
+
+        if (array_key_exists("RemoteDiskIds",$param) and $param["RemoteDiskIds"] !== null) {
+            $this->RemoteDiskIds = $param["RemoteDiskIds"];
         }
     }
 }

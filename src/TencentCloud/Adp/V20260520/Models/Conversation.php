@@ -34,6 +34,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setTitle(string $Title) 设置<p>会话标题</p>
  * @method string getAgentId() 获取<p>会话使用的用户端 AgentId</p>
  * @method void setAgentId(string $AgentId) 设置<p>会话使用的用户端 AgentId</p>
+ * @method string getLastMessageTime() 获取<p>最后一次消息时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
+ * @method void setLastMessageTime(string $LastMessageTime) 设置<p>最后一次消息时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
  */
 class Conversation extends AbstractModel
 {
@@ -73,6 +75,11 @@ class Conversation extends AbstractModel
     public $AgentId;
 
     /**
+     * @var string <p>最后一次消息时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
+     */
+    public $LastMessageTime;
+
+    /**
      * @param string $AppId <p>应用 ID</p>
      * @param string $ConversationId <p>会话 ID</p>
      * @param string $CreateTime <p>创建时间</p>
@@ -80,6 +87,7 @@ class Conversation extends AbstractModel
      * @param string $UpdateTime <p>更新时间</p>
      * @param string $Title <p>会话标题</p>
      * @param string $AgentId <p>会话使用的用户端 AgentId</p>
+     * @param string $LastMessageTime <p>最后一次消息时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
      */
     function __construct()
     {
@@ -120,6 +128,10 @@ class Conversation extends AbstractModel
 
         if (array_key_exists("AgentId",$param) and $param["AgentId"] !== null) {
             $this->AgentId = $param["AgentId"];
+        }
+
+        if (array_key_exists("LastMessageTime",$param) and $param["LastMessageTime"] !== null) {
+            $this->LastMessageTime = $param["LastMessageTime"];
         }
     }
 }

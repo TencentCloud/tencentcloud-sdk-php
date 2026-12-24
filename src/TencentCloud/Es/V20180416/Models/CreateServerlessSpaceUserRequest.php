@@ -28,6 +28,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPassword(string $Password) 设置<p>创建索引的密码</p>
  * @method integer getPrivilegeType() 获取<p>索引权限</p>
  * @method void setPrivilegeType(integer $PrivilegeType) 设置<p>索引权限</p>
+ * @method integer getRoleType() 获取<p>子用户角色类型</p><p>枚举值：</p><ul><li>0： 指定索引 / 部分索引（用户设置）</li><li>1： 所有索引（当前及未来创建的，用户设置）</li></ul>
+ * @method void setRoleType(integer $RoleType) 设置<p>子用户角色类型</p><p>枚举值：</p><ul><li>0： 指定索引 / 部分索引（用户设置）</li><li>1： 所有索引（当前及未来创建的，用户设置）</li></ul>
  * @method array getIndicesScope() 获取<p>索引名称数组</p>
  * @method void setIndicesScope(array $IndicesScope) 设置<p>索引名称数组</p>
  */
@@ -54,6 +56,11 @@ class CreateServerlessSpaceUserRequest extends AbstractModel
     public $PrivilegeType;
 
     /**
+     * @var integer <p>子用户角色类型</p><p>枚举值：</p><ul><li>0： 指定索引 / 部分索引（用户设置）</li><li>1： 所有索引（当前及未来创建的，用户设置）</li></ul>
+     */
+    public $RoleType;
+
+    /**
      * @var array <p>索引名称数组</p>
      */
     public $IndicesScope;
@@ -63,6 +70,7 @@ class CreateServerlessSpaceUserRequest extends AbstractModel
      * @param string $Username <p>创建索引的用户名</p>
      * @param string $Password <p>创建索引的密码</p>
      * @param integer $PrivilegeType <p>索引权限</p>
+     * @param integer $RoleType <p>子用户角色类型</p><p>枚举值：</p><ul><li>0： 指定索引 / 部分索引（用户设置）</li><li>1： 所有索引（当前及未来创建的，用户设置）</li></ul>
      * @param array $IndicesScope <p>索引名称数组</p>
      */
     function __construct()
@@ -92,6 +100,10 @@ class CreateServerlessSpaceUserRequest extends AbstractModel
 
         if (array_key_exists("PrivilegeType",$param) and $param["PrivilegeType"] !== null) {
             $this->PrivilegeType = $param["PrivilegeType"];
+        }
+
+        if (array_key_exists("RoleType",$param) and $param["RoleType"] !== null) {
+            $this->RoleType = $param["RoleType"];
         }
 
         if (array_key_exists("IndicesScope",$param) and $param["IndicesScope"] !== null) {

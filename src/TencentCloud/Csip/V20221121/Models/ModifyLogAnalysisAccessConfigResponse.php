@@ -20,6 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyLogAnalysisAccessConfig返回参数结构体
  *
+ * @method integer getReturnCode() 获取<p>修改结果码</p>
+ * @method void setReturnCode(integer $ReturnCode) 设置<p>修改结果码</p>
  * @method string getReturnMessage() 获取<p>修改结果信息</p>
  * @method void setReturnMessage(string $ReturnMessage) 设置<p>修改结果信息</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -27,6 +29,11 @@ use TencentCloud\Common\AbstractModel;
  */
 class ModifyLogAnalysisAccessConfigResponse extends AbstractModel
 {
+    /**
+     * @var integer <p>修改结果码</p>
+     */
+    public $ReturnCode;
+
     /**
      * @var string <p>修改结果信息</p>
      */
@@ -38,6 +45,7 @@ class ModifyLogAnalysisAccessConfigResponse extends AbstractModel
     public $RequestId;
 
     /**
+     * @param integer $ReturnCode <p>修改结果码</p>
      * @param string $ReturnMessage <p>修改结果信息</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
@@ -54,6 +62,10 @@ class ModifyLogAnalysisAccessConfigResponse extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("ReturnCode",$param) and $param["ReturnCode"] !== null) {
+            $this->ReturnCode = $param["ReturnCode"];
+        }
+
         if (array_key_exists("ReturnMessage",$param) and $param["ReturnMessage"] !== null) {
             $this->ReturnMessage = $param["ReturnMessage"];
         }

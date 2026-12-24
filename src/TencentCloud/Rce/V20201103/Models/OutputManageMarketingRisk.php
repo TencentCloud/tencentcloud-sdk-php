@@ -18,7 +18,7 @@ namespace TencentCloud\Rce\V20201103\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * 全栈式风控引擎出参
+ * 风险识别RCE出参
  *
  * @method integer getCode() 获取<p>错误码，0 表示成功，非0表示失败错误码。<br>0：成功<br>1002：参数错误<br>4300：未开通服务<br>4301：后端未创建对应产品<br>6000：系统内部错误</p>
  * @method void setCode(integer $Code) 设置<p>错误码，0 表示成功，非0表示失败错误码。<br>0：成功<br>1002：参数错误<br>4300：未开通服务<br>4301：后端未创建对应产品<br>6000：系统内部错误</p>

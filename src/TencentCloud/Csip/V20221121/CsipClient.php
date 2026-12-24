@@ -289,6 +289,7 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeCFWAssetStatisticsResponse DescribeCFWAssetStatistics(Models\DescribeCFWAssetStatisticsRequest $req) 云防资产中心统计数据
  * @method Models\DescribeCLSLogIndexV3Response DescribeCLSLogIndexV3(Models\DescribeCLSLogIndexV3Request $req) 获取日志索引信息
  * @method Models\DescribeCLSLogListV3Response DescribeCLSLogListV3(Models\DescribeCLSLogListV3Request $req) 日志分析检索接口v3
+ * @method Models\DescribeCLSRegionsResponse DescribeCLSRegions(Models\DescribeCLSRegionsRequest $req) 获取cls地域信息
  * @method Models\DescribeCSCPayInfoResponse DescribeCSCPayInfo(Models\DescribeCSCPayInfoRequest $req) 查询当前账号的合并版计费信息，包括订单状态、付费模式以及配额等详细信息。
 
 补充说明：
@@ -539,6 +540,17 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeListenerListResponse DescribeListenerList(Models\DescribeListenerListRequest $req) 查询clb监听器列表
  * @method Models\DescribeLogAnalysisAccessAutoSyncConfigResponse DescribeLogAnalysisAccessAutoSyncConfig(Models\DescribeLogAnalysisAccessAutoSyncConfigRequest $req) 查询当前集团的日志存储配置自动同步策略。开启后，源账号的日志接入与存储配置将自动同步给存量及新纳管的集团成员账号。
  * @method Models\DescribeLogAnalysisAccessConfigResponse DescribeLogAnalysisAccessConfig(Models\DescribeLogAnalysisAccessConfigRequest $req) 查询日志接入概览信息列表。返回当前版本配置、检索页的 V1 栏，以及存储页和投递页使用的可配置产品列表。
+ * @method Models\DescribeLogAnalysisAccessOrganizationResponse DescribeLogAnalysisAccessOrganization(Models\DescribeLogAnalysisAccessOrganizationRequest $req) 查询管理员管辖的集团成员日志接入配置。集团管理员查看整个集团，委派管理员只查看其管辖账号。仅管理员或委派管理员可调用，否则返回 UnauthorizedOperation。
+ * @method Models\DescribeLogAnalysisAccessSyncListResponse DescribeLogAnalysisAccessSyncList(Models\DescribeLogAnalysisAccessSyncListRequest $req) 查询可同步日志接入配置的管辖账号，不包含公共参数 MemberAppIDs 的第一个账号。集团管理员查看整个集团，委派管理员只查看其管辖账号。仅管理员或委派管理员可调用，否则返回 UnauthorizedOperation。
+ * @method Models\DescribeLogAnalysisAccessSyncTaskResponse DescribeLogAnalysisAccessSyncTask(Models\DescribeLogAnalysisAccessSyncTaskRequest $req) 查询当前运行中的日志接入配置同步任务。仅管理员或委派管理员可调用，否则返回 UnauthorizedOperation。没有运行中任务时返回空结果。
+ * @method Models\DescribeLogAnalysisCLSDeliveryResponse DescribeLogAnalysisCLSDelivery(Models\DescribeLogAnalysisCLSDeliveryRequest $req) 查询 CLS 日志投递配置，按日志分类聚合，规则组嵌在分类下。
+ * @method Models\DescribeLogAnalysisCategoryTreeResponse DescribeLogAnalysisCategoryTree(Models\DescribeLogAnalysisCategoryTreeRequest $req) 查询日志类型
+ * @method Models\DescribeLogAnalysisKafkaDeliveryResponse DescribeLogAnalysisKafkaDelivery(Models\DescribeLogAnalysisKafkaDeliveryRequest $req) 查询 Kafka 日志投递配置
+ * @method Models\DescribeLogAnalysisKafkaInstancesResponse DescribeLogAnalysisKafkaInstances(Models\DescribeLogAnalysisKafkaInstancesRequest $req) 查询当前账号下运行中的 CKafka 实例列表，结果覆盖 CKafka 支持的多个地域。
+ * @method Models\DescribeLogAnalysisKafkaRoutersResponse DescribeLogAnalysisKafkaRouters(Models\DescribeLogAnalysisKafkaRoutersRequest $req) 查询指定地域 CKafka 实例的路由配置，并按接入方式返回接入地址及认证信息。
+ * @method Models\DescribeLogAnalysisKafkaTopicsResponse DescribeLogAnalysisKafkaTopics(Models\DescribeLogAnalysisKafkaTopicsRequest $req) 查询指定地域 CKafka 实例中的 Topic 列表。
+ * @method Models\DescribeLogAnalysisPayInfoResponse DescribeLogAnalysisPayInfo(Models\DescribeLogAnalysisPayInfoRequest $req) 查询日志分析的整体权益信息
+ * @method Models\DescribeLogAnalysisSplunkDeliveryResponse DescribeLogAnalysisSplunkDelivery(Models\DescribeLogAnalysisSplunkDeliveryRequest $req) 获取当前账号的 SPLUNK 投递配置（仅目标地址类配置）及投递的日志类型开关
  * @method Models\DescribeLogAnalysisStorageLanguageResponse DescribeLogAnalysisStorageLanguage(Models\DescribeLogAnalysisStorageLanguageRequest $req) 查询日志中心存储语言配置列表
  * @method Models\DescribeLogAnalysisStoreRegionResponse DescribeLogAnalysisStoreRegion(Models\DescribeLogAnalysisStoreRegionRequest $req) 获取用户日志存储地域
  * @method Models\DescribeLoginTypeGlobalConfResponse DescribeLoginTypeGlobalConf(Models\DescribeLoginTypeGlobalConfRequest $req) 获取防卸载全局配置
@@ -566,6 +578,15 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeNotifySettingResponse DescribeNotifySetting(Models\DescribeNotifySettingRequest $req) 获取通知设置
  * @method Models\DescribeNotifySettingAkResponse DescribeNotifySettingAk(Models\DescribeNotifySettingAkRequest $req) 获取通知设置（云API风险治理）
  * @method Models\DescribeNotifySettingAlertResponse DescribeNotifySettingAlert(Models\DescribeNotifySettingAlertRequest $req) 获取告警中心通知高级配置
+ * @method Models\DescribeOrganizationAutoShareConfigResponse DescribeOrganizationAutoShareConfig(Models\DescribeOrganizationAutoShareConfigRequest $req) 查询当前账号所属集团的自动共享配置，用于「集团自动共享」配置弹窗回显。
+
+返回自动共享开关、作为共享来源的订单账号、共享账号范围，以及统一共享模块的开启状态与可选的订单账号列表。共享配额的配额数值与共享关系请调用 DescribeShareQuotaInfo 查询。
+
+补充说明：
+1. 仅管理员或委派管理员可调用，普通成员调用返回操作无权限；当前账号未加入任何集团时返回参数错误；
+2. 配置归属集团由当前登录账号定位，无需传入成员；
+3. 未保存过配置时不报错，返回关闭状态及以当前账号为订单账号的默认配置，查询不会创建配置记录；
+4. 已保存的订单账号退出集团或不再是管理员时，OwnerInvalidReason 返回失效原因，自动共享暂停执行，原配置照常回显，需重新选择订单账号后保存。
  * @method Models\DescribeOrganizationInfoResponse DescribeOrganizationInfo(Models\DescribeOrganizationInfoRequest $req) 查询集团账号详情
  * @method Models\DescribeOrganizationUserInfoResponse DescribeOrganizationUserInfo(Models\DescribeOrganizationUserInfoRequest $req) 查询集团账号用户列表
  * @method Models\DescribeOtherCloudAssetsResponse DescribeOtherCloudAssets(Models\DescribeOtherCloudAssetsRequest $req) 资产列表
@@ -654,6 +675,7 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeUserCallRecordResponse DescribeUserCallRecord(Models\DescribeUserCallRecordRequest $req) 获取账号调用记录列表
  * @method Models\DescribeUserDspmInfoListResponse DescribeUserDspmInfoList(Models\DescribeUserDspmInfoListRequest $req) 获取账号dspm信息列表
  * @method Models\DescribeUserInfoResponse DescribeUserInfo(Models\DescribeUserInfoRequest $req) 用户CSPM配额信息
+ * @method Models\DescribeUserSecurityLakeInfoListResponse DescribeUserSecurityLakeInfoList(Models\DescribeUserSecurityLakeInfoListRequest $req) 获取账号安全湖信息
  * @method Models\DescribeVULListResponse DescribeVULList(Models\DescribeVULListRequest $req) 新安全中心风险中心-漏洞列表
  * @method Models\DescribeVULRiskAdvanceCFGListResponse DescribeVULRiskAdvanceCFGList(Models\DescribeVULRiskAdvanceCFGListRequest $req) 查询漏洞风险高级配置
  * @method Models\DescribeVULRiskDetailResponse DescribeVULRiskDetail(Models\DescribeVULRiskDetailRequest $req) 获取漏洞展开详情
@@ -662,6 +684,7 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeVpcAssetsResponse DescribeVpcAssets(Models\DescribeVpcAssetsRequest $req) 获取vpc列表
  * @method Models\DescribeVulComponentRelateHostResponse DescribeVulComponentRelateHost(Models\DescribeVulComponentRelateHostRequest $req) 获取漏洞组件关联主机
  * @method Models\DescribeVulFixRecommendListResponse DescribeVulFixRecommendList(Models\DescribeVulFixRecommendListRequest $req) 查询与当前待修复漏洞处于「相同资产 + 相同组件」范围内、且支持一键修复的其他漏洞，用于在用户提交修复任务前引导其合并下发，减少同一资产重复创建快照与修复任务排队。
+ * @method Models\DescribeVulFixSnapshotPreCheckResponse DescribeVulFixSnapshotPreCheck(Models\DescribeVulFixSnapshotPreCheckRequest $req) 在提交漏洞修复任务前，检查所选LH主机的快照套餐能力、主账号共享快照配额及近期可复用快照。CVM不做快照数量配额检查。
  * @method Models\DescribeVulFixTaskDetailResponse DescribeVulFixTaskDetail(Models\DescribeVulFixTaskDetailRequest $req) 查询指定漏洞修复任务的详情信息，包含每台主机的修复状态、快照状态等明细数据，支持分页和筛选。
  * @method Models\DescribeVulFixTaskListResponse DescribeVulFixTaskList(Models\DescribeVulFixTaskListRequest $req) 分页查询漏洞修复任务记录列表，支持按修复状态、时间范围等条件筛选，展示每个修复任务的概要信息。
  * @method Models\DescribeVulFixableMachineListResponse DescribeVulFixableMachineList(Models\DescribeVulFixableMachineListRequest $req) 查询指定漏洞可以被修复的主机列表。在用户提交修复任务前，需要先查询哪些主机支持自动修复，为用户选择修复目标提供数据支持。
@@ -737,6 +760,7 @@ capi 层处理流程：
  * @method Models\ModifyCosAuditObjectSampleRateResponse ModifyCosAuditObjectSampleRate(Models\ModifyCosAuditObjectSampleRateRequest $req) 设置对象存储扫描采样率
  * @method Models\ModifyCosMarkInfoResponse ModifyCosMarkInfo(Models\ModifyCosMarkInfoRequest $req) 修改对象存储备注
  * @method Models\ModifyCspmShardConfigResponse ModifyCspmShardConfig(Models\ModifyCspmShardConfigRequest $req) 更新CSPM自动配额管理者共享开关
+ * @method Models\ModifyDisableShareSecurityLakeResponse ModifyDisableShareSecurityLake(Models\ModifyDisableShareSecurityLakeRequest $req) 编辑sdl共享账号
  * @method Models\ModifyDspmAccessRecordResponse ModifyDspmAccessRecord(Models\ModifyDspmAccessRecordRequest $req) 修改Dspm访问管理信息
  * @method Models\ModifyDspmApplyingIdentifyComplianceGroupResponse ModifyDspmApplyingIdentifyComplianceGroup(Models\ModifyDspmApplyingIdentifyComplianceGroupRequest $req) 修改dspm当前应用的数据识别模板
  * @method Models\ModifyDspmApproveStatusResponse ModifyDspmApproveStatus(Models\ModifyDspmApproveStatusRequest $req) 修改Dspm审批单状态
@@ -775,6 +799,7 @@ capi 层处理流程：
  * @method Models\ModifyEdrAlertStatusResponse ModifyEdrAlertStatus(Models\ModifyEdrAlertStatusRequest $req) EDR告警状态处置
  * @method Models\ModifyEdrExcludeNetworkSegmentsResponse ModifyEdrExcludeNetworkSegments(Models\ModifyEdrExcludeNetworkSegmentsRequest $req) 修改日志采集例外网段配置，支持IP/IP段/CIDR格式，最多可添加100条
  * @method Models\ModifyEdrLogCollectPathResponse ModifyEdrLogCollectPath(Models\ModifyEdrLogCollectPathRequest $req) 修改应用日志采集路径配置
+ * @method Models\ModifyEnableShareSecurityLakeResponse ModifyEnableShareSecurityLake(Models\ModifyEnableShareSecurityLakeRequest $req) 编辑sdl共享账号
  * @method Models\ModifyExposureAutoTagRuleResponse ModifyExposureAutoTagRule(Models\ModifyExposureAutoTagRuleRequest $req) 云边界自动打标-更新规则
  * @method Models\ModifyExposureAutoTagRuleStatusResponse ModifyExposureAutoTagRuleStatus(Models\ModifyExposureAutoTagRuleStatusRequest $req) 云边界自动打标-启停规则
  * @method Models\ModifyExposureTagResponse ModifyExposureTag(Models\ModifyExposureTagRequest $req) 更新云边界自定义标签
@@ -788,6 +813,7 @@ capi 层处理流程：
  * @method Models\ModifyLogAnalysisAccessConfigResponse ModifyLogAnalysisAccessConfig(Models\ModifyLogAnalysisAccessConfigRequest $req) 修改日志接入概览信息
  * @method Models\ModifyLogAnalysisCLSDeliveryConfigResponse ModifyLogAnalysisCLSDeliveryConfig(Models\ModifyLogAnalysisCLSDeliveryConfigRequest $req) 保存CLS接入配置，只写接入账号；未接入时按当前用户建接入配置（即首次接入），已接入时更新member_appids
  * @method Models\ModifyLogAnalysisCLSDeliveryDetailResponse ModifyLogAnalysisCLSDeliveryDetail(Models\ModifyLogAnalysisCLSDeliveryDetailRequest $req) 保存CLS投递规则
+ * @method Models\ModifyLogAnalysisDeliverySwitchResponse ModifyLogAnalysisDeliverySwitch(Models\ModifyLogAnalysisDeliverySwitchRequest $req) 修改日志分类的投递开关（kafka / cls / splunk），每个分类下全部投递规则组一起生效。
  * @method Models\ModifyLogAnalysisKafkaDeliveryConfigResponse ModifyLogAnalysisKafkaDeliveryConfig(Models\ModifyLogAnalysisKafkaDeliveryConfigRequest $req) 保存Kafka接入配置及投递规则
  * @method Models\ModifyLogAnalysisKafkaDeliveryDetailResponse ModifyLogAnalysisKafkaDeliveryDetail(Models\ModifyLogAnalysisKafkaDeliveryDetailRequest $req) 保存Kafka投递规则
  * @method Models\ModifyLogAnalysisSplunkDeliveryConfigResponse ModifyLogAnalysisSplunkDeliveryConfig(Models\ModifyLogAnalysisSplunkDeliveryConfigRequest $req) 保存 SPLUNK 投递配置
@@ -810,6 +836,19 @@ capi 层处理流程：
  * @method Models\ModifyNotifySettingAkResponse ModifyNotifySettingAk(Models\ModifyNotifySettingAkRequest $req) 修改通知设置（云API风险治理）
  * @method Models\ModifyNotifySettingAlertResponse ModifyNotifySettingAlert(Models\ModifyNotifySettingAlertRequest $req) 修改告警中心通知高级配置
  * @method Models\ModifyOrganizationAccountStatusResponse ModifyOrganizationAccountStatus(Models\ModifyOrganizationAccountStatusRequest $req) 修改集团账号状态
+ * @method Models\ModifyOrganizationAutoShareConfigResponse ModifyOrganizationAutoShareConfig(Models\ModifyOrganizationAutoShareConfigRequest $req) 保存当前账号所属集团的自动共享配置，用于「集团自动共享」配置弹窗提交。
+
+开启或修改后，由后台按配置将指定订单账号的模块配额自动共享给范围内的集团成员账号；关闭仅停止后续自动共享，不撤销已产生的共享。
+
+补充说明：
+1. 仅管理员或委派管理员可调用，普通成员调用返回操作无权限；当前账号未加入任何集团时返回参数错误；
+2. 配置归属集团由当前登录账号定位，无需传入成员；
+3. 关闭时仅传入 Enabled=false，已保存的共享范围与模块配置会保留，重复关闭返回成功；
+4. 开启或修改时，OwnerAppID 需为当前集团的管理员或委派管理员账号，且可管理全部集团成员，仅管理部分成员的委派管理员返回操作无权限；AccountScope 为 ALL 时共享给全部集团账号，为 ADMIN 时仅共享给管理员和委派管理员；
+5. 提交的配置与已保存配置完全一致时不重复保存，直接返回成功；修改配置按提交内容整体生效，不追溯处理已产生的共享；
+6. 同一集团的配置同时被多个管理员修改时，后提交的请求可能因配置已被其他管理员修改而失败，请重新查询后再提交；
+7. 保存成功仅表示配置已保存，自动共享按配置逐步执行；再次调用 DescribeOrganizationAutoShareConfig 可确认最新配置；
+8. 仅支持上述统一共享模块，不支持 COS_AUDIT；请求包含不支持的模块时整体返回参数错误，不保存任何配置。COS 审计共享请通过 ModifyCosAuditMonitorAccount 接口维护。
  * @method Models\ModifyPayConfigResponse ModifyPayConfig(Models\ModifyPayConfigRequest $req) 修改自动扩容配置（多模块可扩展，本期仅主机安全模块）。
 
 「自动扩容」为面向用户的对外概念，等价于底层自动加购(auto_repurchase)：当账号有新增资产时，自动加购所需授权。
@@ -832,6 +871,7 @@ capi 层处理流程：
  * @method Models\ModifySandboxACLRuleResponse ModifySandboxACLRule(Models\ModifySandboxACLRuleRequest $req) 修改已有的 ACL 用户规则。未传字段保持原值，支持部分字段更新
  * @method Models\ModifySandboxACLRuleStatusResponse ModifySandboxACLRuleStatus(Models\ModifySandboxACLRuleStatusRequest $req) 批量切换 ACL 用户规则的启禁用状态。任一规则不存在、属于其他租户或已删除时整体返回错误
  * @method Models\ModifySandboxAlertStatusResponse ModifySandboxAlertStatus(Models\ModifySandboxAlertStatusRequest $req) 批量更新流量沙箱告警（覆盖 ACL / DLP / LLM 审计三类）。通过 AlertType + BelongAssetType 定位告警来源。Status 支持 HANDLED / IGNORE 修改状态，以及 DELETE 删除。任一告警 ID 不存在或属于其他租户时整体返回错误。注：加白（PASS）不经本接口，由 Create/Modify***Rule 通过 AlertID 回写触发
+ * @method Models\ModifySandboxAutoHookSwitchResponse ModifySandboxAutoHookSwitch(Models\ModifySandboxAutoHookSwitchRequest $req) 批量设置主机 AI Agent 的沙箱 hook 自动注入开关，控制策略是否下发启用 hook 的配置。
  * @method Models\ModifySandboxDLPRuleResponse ModifySandboxDLPRule(Models\ModifySandboxDLPRuleRequest $req) 修改已存在的 DLP 用户规则。未传字段保持原值，支持部分字段更新；不支持修改 BelongAssetType
  * @method Models\ModifySandboxDLPRuleStatusResponse ModifySandboxDLPRuleStatus(Models\ModifySandboxDLPRuleStatusRequest $req) 批量切换 DLP 用户规则的启禁用状态。任一规则不存在、属于其他租户或已删除时整体返回错误
  * @method Models\ModifySandboxFileRuleResponse ModifySandboxFileRule(Models\ModifySandboxFileRuleRequest $req) 修改命令沙箱文件访问规则
@@ -876,6 +916,7 @@ capi 层处理流程：
  * @method Models\SyncDspmAssetsResponse SyncDspmAssets(Models\SyncDspmAssetsRequest $req) 同步dspm支持的资产
  * @method Models\SyncDspmUsersResponse SyncDspmUsers(Models\SyncDspmUsersRequest $req) 同步dspm用户列表
  * @method Models\SyncImageRegistryResponse SyncImageRegistry(Models\SyncImageRegistryRequest $req) 镜像仓库同步
+ * @method Models\SyncLogAnalysisAccessConfigResponse SyncLogAnalysisAccessConfig(Models\SyncLogAnalysisAccessConfigRequest $req) 同步日志接入配置
  * @method Models\TestWebhookReceiverResponse TestWebhookReceiver(Models\TestWebhookReceiverRequest $req) 向指定的接收机器人发送一条测试消息，验证可达性与配置正确性。对应表格行内的「测试」按钮。
  * @method Models\UninstallClusterAgentResponse UninstallClusterAgent(Models\UninstallClusterAgentRequest $req) 卸载集群容器安全Agent。
  * @method Models\UninstallKeySandboxSkillResponse UninstallKeySandboxSkill(Models\UninstallKeySandboxSkillRequest $req) 从指定的机器实例上卸载密钥沙箱SKILL。支持批量操作，一次可传入多个实例ID。卸载后，目标机器上的AI Agent将无法再通过密钥沙箱代理访问凭据。未安装的实例重复调用不会报错（幂等），直接视为成功。

@@ -206,6 +206,7 @@ use TencentCloud\Tcb\V20180608\Models as Models;
 
 调用该接口前需要先查询Mysql是否开通，可通过 [DescribeCreateMySQLResult ](https://cloud.tencent.com/document/api/876/128185) 查询，只有已开通的才能查到集群信息，Mysql开通成功后，可通过接口设置数据库账号相关功能包括但不限于【创建账号、删除账号、查询可授权权限列表、查询账号已有权限、修改主机、修改配置、修改账号库表权限】、集群操作相关【查询集群参数、修改集群参数】，连接设置相关【关闭外网、开通外网、查询集群信息】，备份回档相关【创建手动回档、删除手动回档、修改自动备份配置信息、查询备份文件列表、集群回档、查询任务列表、获取table列表、获取集群数据库列表、查询备份下载地址】，相关功能接口文档：[TDSQL-C MySQL API文档](https://cloud.tencent.com/document/product/1003/48106)，可以通过 [RunSql](https://cloud.tencent.com/document/api/876/127880) 接口来执行 MySql 命令，比如创建表格、插入数据、删除表格等 MySql 命令。
  * @method Models\DescribeMySQLTaskStatusResponse DescribeMySQLTaskStatus(Models\DescribeMySQLTaskStatusRequest $req) 本接口（DescribeMySQLTaskStatus）用于查询Mysql任务状态。
+ * @method Models\DescribePGRealtimeSettingsResponse DescribePGRealtimeSettings(Models\DescribePGRealtimeSettingsRequest $req) 查询 Realtime 配置信息，包括冻结状态，连接数量、消息频率、消息大小等设置
  * @method Models\DescribePGUserMigrationResponse DescribePGUserMigration(Models\DescribePGUserMigrationRequest $req) 本接口（DescribePGUserMigration）用于查询目标环境指定 migration 详情。
  * @method Models\DescribePlatformAccountCircleResponse DescribePlatformAccountCircle(Models\DescribePlatformAccountCircleRequest $req) 查询平台版资源计费周期。
 云开发平台版资源点都是按月结算的，每个月都有一定的抵扣额度。
@@ -310,6 +311,11 @@ Id、Secret、CreatedAt、Meta 等字段在该接口中不可修改，当客户�
  * @method Models\ModifyLoginConfigResponse ModifyLoginConfig(Models\ModifyLoginConfigRequest $req) 修改指定云开发环境的登录策略配置。支持开启或关闭手机号短信登录、邮箱登录、用户名密码登录和匿名登录，同时可配置短信验证码发送通道、MFA 多因子认证和密码更新策略。
 修改后立即生效，影响该环境下所有终端用户的登录行为。
  * @method Models\ModifyPGInstanceSpecResponse ModifyPGInstanceSpec(Models\ModifyPGInstanceSpecRequest $req) 对 PG 独享实例变配
+ * @method Models\ModifyPGRealtimeSettingsResponse ModifyPGRealtimeSettings(Models\ModifyPGRealtimeSettingsRequest $req) 修改 Realtime 配置信息，可开启/关闭 Realtime 能力，关闭后断开所有已有连接。可更改 连接数、消息频率、消息体积等限制。
+
+使用时可配合 DescribePGRealtimeSettings 获取目前配置，基于当前配置可按需增量调整。
+
+资源描述六段式为 `qcs::tcb:${Region}:uin/:env/${EnvId}`
  * @method Models\ModifyPlatformEnvResponse ModifyPlatformEnv(Models\ModifyPlatformEnvRequest $req) 修改平台版环境信息
  * @method Models\ModifyPlatformHTTPServiceRouteResponse ModifyPlatformHTTPServiceRoute(Models\ModifyPlatformHTTPServiceRouteRequest $req) 本接口ModifyHTTPServiceRoute用于修改平台版HTTP访问服务路由。支持增量修改，对应字段不传参数则不修改
  * @method Models\ModifyProviderResponse ModifyProvider(Models\ModifyProviderRequest $req) 修改身份认证源。更新指定云开发环境下已有身份认证源的配置信息，支持修改基本信息（名称、图标、描述）、协议连接配置（ClientId、ClientSecret、端点地址等）、登录行为控制（透传模式、自动注册、邮箱/手机号自动关联）以及启用状态。

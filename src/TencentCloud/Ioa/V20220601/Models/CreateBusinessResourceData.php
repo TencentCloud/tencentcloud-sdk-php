@@ -21,21 +21,17 @@ use TencentCloud\Common\AbstractModel;
  * 创建业务资源响应的数据
  *
  * @method integer getServiceId() 获取创建成功的业务资源数据id
-注意：此字段可能返回 null，表示取不到有效值。
  * @method void setServiceId(integer $ServiceId) 设置创建成功的业务资源数据id
-注意：此字段可能返回 null，表示取不到有效值。
  */
 class CreateBusinessResourceData extends AbstractModel
 {
     /**
      * @var integer 创建成功的业务资源数据id
-注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ServiceId;
 
     /**
      * @param integer $ServiceId 创建成功的业务资源数据id
-注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
     {

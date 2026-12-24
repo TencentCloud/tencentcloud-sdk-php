@@ -56,6 +56,8 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method array getPrivateIpAddresses() 获取<p>实例的内网IP</p>
  * @method void setPrivateIpAddresses(array $PrivateIpAddresses) 设置<p>实例的内网IP</p>
+ * @method string getSpotTerminationTime() 获取<p>竞价工作空间实例回收的时间</p><p>参数格式：2026-12-02 17:46:11</p>
+ * @method void setSpotTerminationTime(string $SpotTerminationTime) 设置<p>竞价工作空间实例回收的时间</p><p>参数格式：2026-12-02 17:46:11</p>
  */
 class SpaceInfo extends AbstractModel
 {
@@ -142,6 +144,11 @@ class SpaceInfo extends AbstractModel
     public $PrivateIpAddresses;
 
     /**
+     * @var string <p>竞价工作空间实例回收的时间</p><p>参数格式：2026-12-02 17:46:11</p>
+     */
+    public $SpotTerminationTime;
+
+    /**
      * @param string $SpaceId <p>工作空间ID</p>
      * @param string $SpaceClass <p>工作空间类别</p>
      * @param string $SpaceFamily <p>工作空间类型</p>
@@ -160,6 +167,7 @@ class SpaceInfo extends AbstractModel
      * @param string $LatestOperationState <p>工作空间的最新操作状态</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param array $PrivateIpAddresses <p>实例的内网IP</p>
+     * @param string $SpotTerminationTime <p>竞价工作空间实例回收的时间</p><p>参数格式：2026-12-02 17:46:11</p>
      */
     function __construct()
     {
@@ -242,6 +250,10 @@ class SpaceInfo extends AbstractModel
 
         if (array_key_exists("PrivateIpAddresses",$param) and $param["PrivateIpAddresses"] !== null) {
             $this->PrivateIpAddresses = $param["PrivateIpAddresses"];
+        }
+
+        if (array_key_exists("SpotTerminationTime",$param) and $param["SpotTerminationTime"] !== null) {
+            $this->SpotTerminationTime = $param["SpotTerminationTime"];
         }
     }
 }

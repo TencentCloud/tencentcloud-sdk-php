@@ -24,6 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setVpcId(string $VpcId) 设置<p>私有网络 的 id</p>
  * @method string getSubnetId() 获取<p>子网的 id</p>
  * @method void setSubnetId(string $SubnetId) 设置<p>子网的 id</p>
+ * @method string getSecurityGroupId() 获取<p>安全组的 id</p>
+ * @method void setSecurityGroupId(string $SecurityGroupId) 设置<p>安全组的 id</p>
  */
 class FunctionVpcConfig extends AbstractModel
 {
@@ -38,8 +40,14 @@ class FunctionVpcConfig extends AbstractModel
     public $SubnetId;
 
     /**
+     * @var string <p>安全组的 id</p>
+     */
+    public $SecurityGroupId;
+
+    /**
      * @param string $VpcId <p>私有网络 的 id</p>
      * @param string $SubnetId <p>子网的 id</p>
+     * @param string $SecurityGroupId <p>安全组的 id</p>
      */
     function __construct()
     {
@@ -60,6 +68,10 @@ class FunctionVpcConfig extends AbstractModel
 
         if (array_key_exists("SubnetId",$param) and $param["SubnetId"] !== null) {
             $this->SubnetId = $param["SubnetId"];
+        }
+
+        if (array_key_exists("SecurityGroupId",$param) and $param["SecurityGroupId"] !== null) {
+            $this->SecurityGroupId = $param["SecurityGroupId"];
         }
     }
 }

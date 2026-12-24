@@ -180,6 +180,10 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setFileArrivalConfig(FileArrivalConfig $FileArrivalConfig) 设置<p>工作流调度文件到达方式配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getOutputParams() 获取<p>任务输出参数（JSON 字符串）。物理任务来自执行平台 BatchDescribeJobMetaData 的 ParamJson，质量任务取 RunResult。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setOutputParams(string $OutputParams) 设置<p>任务输出参数（JSON 字符串）。物理任务来自执行平台 BatchDescribeJobMetaData 的 ParamJson，质量任务取 RunResult。</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class GetWorkflowTaskRunRsp extends AbstractModel
 {
@@ -424,6 +428,12 @@ class GetWorkflowTaskRunRsp extends AbstractModel
     public $FileArrivalConfig;
 
     /**
+     * @var string <p>任务输出参数（JSON 字符串）。物理任务来自执行平台 BatchDescribeJobMetaData 的 ParamJson，质量任务取 RunResult。</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $OutputParams;
+
+    /**
      * @param string $TaskName <p>任务名称</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $WorkflowTaskRunId <p>任务运行ID</p>
@@ -503,6 +513,8 @@ class GetWorkflowTaskRunRsp extends AbstractModel
      * @param string $ScheduledTime <p>计划调度时间</p><p>参数格式：毫秒时间戳（UTC）</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param FileArrivalConfig $FileArrivalConfig <p>工作流调度文件到达方式配置</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $OutputParams <p>任务输出参数（JSON 字符串）。物理任务来自执行平台 BatchDescribeJobMetaData 的 ParamJson，质量任务取 RunResult。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -683,6 +695,10 @@ class GetWorkflowTaskRunRsp extends AbstractModel
         if (array_key_exists("FileArrivalConfig",$param) and $param["FileArrivalConfig"] !== null) {
             $this->FileArrivalConfig = new FileArrivalConfig();
             $this->FileArrivalConfig->deserialize($param["FileArrivalConfig"]);
+        }
+
+        if (array_key_exists("OutputParams",$param) and $param["OutputParams"] !== null) {
+            $this->OutputParams = $param["OutputParams"];
         }
     }
 }

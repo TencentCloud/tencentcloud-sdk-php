@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * PutEvents请求参数结构体
  *
- * @method array getEventList() 获取事件列表
- * @method void setEventList(array $EventList) 设置事件列表
- * @method string getEventBusId() 获取事件集ID
- * @method void setEventBusId(string $EventBusId) 设置事件集ID
+ * @method array getEventList() 获取<p>事件列表</p>
+ * @method void setEventList(array $EventList) 设置<p>事件列表</p>
+ * @method string getEventBusId() 获取<p>事件集ID</p>
+ * @method void setEventBusId(string $EventBusId) 设置<p>事件集ID</p>
  */
 class PutEventsRequest extends AbstractModel
 {
     /**
-     * @var array 事件列表
+     * @var array <p>事件列表</p>
      */
     public $EventList;
 
     /**
-     * @var string 事件集ID
+     * @var string <p>事件集ID</p>
      */
     public $EventBusId;
 
     /**
-     * @param array $EventList 事件列表
-     * @param string $EventBusId 事件集ID
+     * @param array $EventList <p>事件列表</p>
+     * @param string $EventBusId <p>事件集ID</p>
      */
     function __construct()
     {

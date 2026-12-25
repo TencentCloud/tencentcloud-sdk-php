@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 登录安全设置
  *
- * @method integer getTimeOut() 获取<p>登录会话超时，10分钟，20分钟，30分钟，默认20分钟</p>
- * @method void setTimeOut(integer $TimeOut) 设置<p>登录会话超时，10分钟，20分钟，30分钟，默认20分钟</p>
+ * @method integer getTimeOut() 获取<p>登录会话超时时间</p><p>取值范围：[10, 1440]</p><p>单位：分</p><p>该字段准备废弃，推荐使用Timeout</p>
+ * @method void setTimeOut(integer $TimeOut) 设置<p>登录会话超时时间</p><p>取值范围：[10, 1440]</p><p>单位：分</p><p>该字段准备废弃，推荐使用Timeout</p>
  * @method integer getLockThreshold() 获取<p>连续密码错误次数，超过锁定账号，3-5</p>
  * @method void setLockThreshold(integer $LockThreshold) 设置<p>连续密码错误次数，超过锁定账号，3-5</p>
  * @method integer getLockTime() 获取<p>账号锁定时长，10分钟，20分钟，30分钟</p>
@@ -32,11 +32,13 @@ use TencentCloud\Common\AbstractModel;
  * @method void setEnableSingleLogin(integer $EnableSingleLogin) 设置<p>运维账号单点登录开关：0-关闭，1-开启</p>
  * @method integer getEnableDeviceFingerprintVerify() 获取<p>主机指纹校验开关</p><p>枚举值：</p><ul><li>0： 关闭</li><li>1： 开启</li></ul>
  * @method void setEnableDeviceFingerprintVerify(integer $EnableDeviceFingerprintVerify) 设置<p>主机指纹校验开关</p><p>枚举值：</p><ul><li>0： 关闭</li><li>1： 开启</li></ul>
+ * @method integer getTimeout() 获取<p>登录会话超时时间</p><p>取值范围：[10, 1440]</p><p>单位：分</p>
+ * @method void setTimeout(integer $Timeout) 设置<p>登录会话超时时间</p><p>取值范围：[10, 1440]</p><p>单位：分</p>
  */
 class LoginSetting extends AbstractModel
 {
     /**
-     * @var integer <p>登录会话超时，10分钟，20分钟，30分钟，默认20分钟</p>
+     * @var integer <p>登录会话超时时间</p><p>取值范围：[10, 1440]</p><p>单位：分</p><p>该字段准备废弃，推荐使用Timeout</p>
      */
     public $TimeOut;
 
@@ -66,12 +68,18 @@ class LoginSetting extends AbstractModel
     public $EnableDeviceFingerprintVerify;
 
     /**
-     * @param integer $TimeOut <p>登录会话超时，10分钟，20分钟，30分钟，默认20分钟</p>
+     * @var integer <p>登录会话超时时间</p><p>取值范围：[10, 1440]</p><p>单位：分</p>
+     */
+    public $Timeout;
+
+    /**
+     * @param integer $TimeOut <p>登录会话超时时间</p><p>取值范围：[10, 1440]</p><p>单位：分</p><p>该字段准备废弃，推荐使用Timeout</p>
      * @param integer $LockThreshold <p>连续密码错误次数，超过锁定账号，3-5</p>
      * @param integer $LockTime <p>账号锁定时长，10分钟，20分钟，30分钟</p>
      * @param integer $InactiveUserLock <p>用户多少天不活跃，账号自动锁定</p>
      * @param integer $EnableSingleLogin <p>运维账号单点登录开关：0-关闭，1-开启</p>
      * @param integer $EnableDeviceFingerprintVerify <p>主机指纹校验开关</p><p>枚举值：</p><ul><li>0： 关闭</li><li>1： 开启</li></ul>
+     * @param integer $Timeout <p>登录会话超时时间</p><p>取值范围：[10, 1440]</p><p>单位：分</p>
      */
     function __construct()
     {
@@ -108,6 +116,10 @@ class LoginSetting extends AbstractModel
 
         if (array_key_exists("EnableDeviceFingerprintVerify",$param) and $param["EnableDeviceFingerprintVerify"] !== null) {
             $this->EnableDeviceFingerprintVerify = $param["EnableDeviceFingerprintVerify"];
+        }
+
+        if (array_key_exists("Timeout",$param) and $param["Timeout"] !== null) {
+            $this->Timeout = $param["Timeout"];
         }
     }
 }

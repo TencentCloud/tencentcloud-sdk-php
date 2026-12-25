@@ -36,6 +36,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAuthRole(array $AuthRole) 设置<p>新的权限列表（可选，为空则不修改权限）</p>
  * @method string getDescription() 获取<p>用户描述（可选，为空则不修改描述）</p>
  * @method void setDescription(string $Description) 设置<p>用户描述（可选，为空则不修改描述）</p>
+ * @method string getAccountStatus() 获取<p>账号状态：LOCKED、UNLOCKED</p>
+ * @method void setAccountStatus(string $AccountStatus) 设置<p>账号状态：LOCKED、UNLOCKED</p>
  */
 class UpdateInstanceUserRequest extends AbstractModel
 {
@@ -80,6 +82,11 @@ class UpdateInstanceUserRequest extends AbstractModel
     public $Description;
 
     /**
+     * @var string <p>账号状态：LOCKED、UNLOCKED</p>
+     */
+    public $AccountStatus;
+
+    /**
      * @param string $InstanceId <p>实例ID</p>
      * @param string $UserName <p>用户名</p>
      * @param string $Database <p>认证数据库</p>
@@ -88,6 +95,7 @@ class UpdateInstanceUserRequest extends AbstractModel
      * @param array $Roles <p>新的角色列表（可选，为空则不修改角色）</p>
      * @param array $AuthRole <p>新的权限列表（可选，为空则不修改权限）</p>
      * @param string $Description <p>用户描述（可选，为空则不修改描述）</p>
+     * @param string $AccountStatus <p>账号状态：LOCKED、UNLOCKED</p>
      */
     function __construct()
     {
@@ -142,6 +150,10 @@ class UpdateInstanceUserRequest extends AbstractModel
 
         if (array_key_exists("Description",$param) and $param["Description"] !== null) {
             $this->Description = $param["Description"];
+        }
+
+        if (array_key_exists("AccountStatus",$param) and $param["AccountStatus"] !== null) {
+            $this->AccountStatus = $param["AccountStatus"];
         }
     }
 }

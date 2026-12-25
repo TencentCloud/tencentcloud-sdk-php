@@ -20,66 +20,74 @@ use TencentCloud\Common\AbstractModel;
 /**
  * Token 限额信息
  *
- * @method string getPkgId() 获取限额包 ID。
- * @method void setPkgId(string $PkgId) 设置限额包 ID。
- * @method integer getStatus() 获取限额包状态。取值：1（正常）、3（已耗尽）、4（已销毁）。
- * @method void setStatus(integer $Status) 设置限额包状态。取值：1（正常）、3（已耗尽）、4（已销毁）。
- * @method string getCycleUnit() 获取限额周期。取值：d（按日）、m（按月）、lifetime（总额度，不重置）。
- * @method void setCycleUnit(string $CycleUnit) 设置限额周期。取值：d（按日）、m（按月）、lifetime（总额度，不重置）。
- * @method string getCycleCredits() 获取维度当期限额总量（Token 数）。使用字符串避免大数精度丢失。
- * @method void setCycleCredits(string $CycleCredits) 设置维度当期限额总量（Token 数）。使用字符串避免大数精度丢失。
- * @method string getCycleUsed() 获取维度当期已使用量（Token 数）。使用字符串避免大数精度丢失。
- * @method void setCycleUsed(string $CycleUsed) 设置维度当期已使用量（Token 数）。使用字符串避免大数精度丢失。
- * @method string getStartTime() 获取限额生效起始时间。
- * @method void setStartTime(string $StartTime) 设置限额生效起始时间。
- * @method string getExpireTime() 获取限额过期时间。
- * @method void setExpireTime(string $ExpireTime) 设置限额过期时间。
+ * @method string getPkgId() 获取<p>限额包 ID。</p>
+ * @method void setPkgId(string $PkgId) 设置<p>限额包 ID。</p>
+ * @method integer getStatus() 获取<p>限额包状态。取值：1（正常）、3（已耗尽）、4（已销毁）。</p>
+ * @method void setStatus(integer $Status) 设置<p>限额包状态。取值：1（正常）、3（已耗尽）、4（已销毁）。</p>
+ * @method string getCycleUnit() 获取<p>限额周期。取值：d（按日）、m（按月）、lifetime（总额度，不重置）。</p>
+ * @method void setCycleUnit(string $CycleUnit) 设置<p>限额周期。取值：d（按日）、m（按月）、lifetime（总额度，不重置）。</p>
+ * @method string getCycleCredits() 获取<p>维度当期限额总量（Token 数）。使用字符串避免大数精度丢失。</p>
+ * @method void setCycleCredits(string $CycleCredits) 设置<p>维度当期限额总量（Token 数）。使用字符串避免大数精度丢失。</p>
+ * @method string getCycleUsed() 获取<p>维度当期已使用量（Token 数）。使用字符串避免大数精度丢失。</p>
+ * @method void setCycleUsed(string $CycleUsed) 设置<p>维度当期已使用量（Token 数）。使用字符串避免大数精度丢失。</p>
+ * @method string getStartTime() 获取<p>限额生效起始时间。</p>
+ * @method void setStartTime(string $StartTime) 设置<p>限额生效起始时间。</p>
+ * @method string getExpireTime() 获取<p>限额过期时间。</p>
+ * @method void setExpireTime(string $ExpireTime) 设置<p>限额过期时间。</p>
+ * @method integer getMonthStartDay() 获取<p>月度重置日，1–31；仅月度周期返回。</p>
+ * @method void setMonthStartDay(integer $MonthStartDay) 设置<p>月度重置日，1–31；仅月度周期返回。</p>
  */
 class QuotaInfo extends AbstractModel
 {
     /**
-     * @var string 限额包 ID。
+     * @var string <p>限额包 ID。</p>
      */
     public $PkgId;
 
     /**
-     * @var integer 限额包状态。取值：1（正常）、3（已耗尽）、4（已销毁）。
+     * @var integer <p>限额包状态。取值：1（正常）、3（已耗尽）、4（已销毁）。</p>
      */
     public $Status;
 
     /**
-     * @var string 限额周期。取值：d（按日）、m（按月）、lifetime（总额度，不重置）。
+     * @var string <p>限额周期。取值：d（按日）、m（按月）、lifetime（总额度，不重置）。</p>
      */
     public $CycleUnit;
 
     /**
-     * @var string 维度当期限额总量（Token 数）。使用字符串避免大数精度丢失。
+     * @var string <p>维度当期限额总量（Token 数）。使用字符串避免大数精度丢失。</p>
      */
     public $CycleCredits;
 
     /**
-     * @var string 维度当期已使用量（Token 数）。使用字符串避免大数精度丢失。
+     * @var string <p>维度当期已使用量（Token 数）。使用字符串避免大数精度丢失。</p>
      */
     public $CycleUsed;
 
     /**
-     * @var string 限额生效起始时间。
+     * @var string <p>限额生效起始时间。</p>
      */
     public $StartTime;
 
     /**
-     * @var string 限额过期时间。
+     * @var string <p>限额过期时间。</p>
      */
     public $ExpireTime;
 
     /**
-     * @param string $PkgId 限额包 ID。
-     * @param integer $Status 限额包状态。取值：1（正常）、3（已耗尽）、4（已销毁）。
-     * @param string $CycleUnit 限额周期。取值：d（按日）、m（按月）、lifetime（总额度，不重置）。
-     * @param string $CycleCredits 维度当期限额总量（Token 数）。使用字符串避免大数精度丢失。
-     * @param string $CycleUsed 维度当期已使用量（Token 数）。使用字符串避免大数精度丢失。
-     * @param string $StartTime 限额生效起始时间。
-     * @param string $ExpireTime 限额过期时间。
+     * @var integer <p>月度重置日，1–31；仅月度周期返回。</p>
+     */
+    public $MonthStartDay;
+
+    /**
+     * @param string $PkgId <p>限额包 ID。</p>
+     * @param integer $Status <p>限额包状态。取值：1（正常）、3（已耗尽）、4（已销毁）。</p>
+     * @param string $CycleUnit <p>限额周期。取值：d（按日）、m（按月）、lifetime（总额度，不重置）。</p>
+     * @param string $CycleCredits <p>维度当期限额总量（Token 数）。使用字符串避免大数精度丢失。</p>
+     * @param string $CycleUsed <p>维度当期已使用量（Token 数）。使用字符串避免大数精度丢失。</p>
+     * @param string $StartTime <p>限额生效起始时间。</p>
+     * @param string $ExpireTime <p>限额过期时间。</p>
+     * @param integer $MonthStartDay <p>月度重置日，1–31；仅月度周期返回。</p>
      */
     function __construct()
     {
@@ -120,6 +128,10 @@ class QuotaInfo extends AbstractModel
 
         if (array_key_exists("ExpireTime",$param) and $param["ExpireTime"] !== null) {
             $this->ExpireTime = $param["ExpireTime"];
+        }
+
+        if (array_key_exists("MonthStartDay",$param) and $param["MonthStartDay"] !== null) {
+            $this->MonthStartDay = $param["MonthStartDay"];
         }
     }
 }

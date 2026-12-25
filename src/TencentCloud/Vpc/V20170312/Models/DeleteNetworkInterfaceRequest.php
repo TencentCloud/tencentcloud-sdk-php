@@ -23,6 +23,9 @@ use TencentCloud\Common\AbstractModel;
  * @method string getNetworkInterfaceId() 获取弹性网卡实例ID，例如：eni-m6dyj72l。可通过[DescribeNetworkInterfaces](https://cloud.tencent.com/document/product/215/15817)接口获取。
 
  * @method void setNetworkInterfaceId(string $NetworkInterfaceId) 设置弹性网卡实例ID，例如：eni-m6dyj72l。可通过[DescribeNetworkInterfaces](https://cloud.tencent.com/document/product/215/15817)接口获取。
+
+ * @method boolean getSkipTerminationProtection() 获取忽略删除保护。
+ * @method void setSkipTerminationProtection(boolean $SkipTerminationProtection) 设置忽略删除保护。
  */
 class DeleteNetworkInterfaceRequest extends AbstractModel
 {
@@ -33,7 +36,14 @@ class DeleteNetworkInterfaceRequest extends AbstractModel
     public $NetworkInterfaceId;
 
     /**
+     * @var boolean 忽略删除保护。
+     */
+    public $SkipTerminationProtection;
+
+    /**
      * @param string $NetworkInterfaceId 弹性网卡实例ID，例如：eni-m6dyj72l。可通过[DescribeNetworkInterfaces](https://cloud.tencent.com/document/product/215/15817)接口获取。
+
+     * @param boolean $SkipTerminationProtection 忽略删除保护。
      */
     function __construct()
     {
@@ -50,6 +60,10 @@ class DeleteNetworkInterfaceRequest extends AbstractModel
         }
         if (array_key_exists("NetworkInterfaceId",$param) and $param["NetworkInterfaceId"] !== null) {
             $this->NetworkInterfaceId = $param["NetworkInterfaceId"];
+        }
+
+        if (array_key_exists("SkipTerminationProtection",$param) and $param["SkipTerminationProtection"] !== null) {
+            $this->SkipTerminationProtection = $param["SkipTerminationProtection"];
         }
     }
 }

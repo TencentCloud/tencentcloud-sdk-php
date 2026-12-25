@@ -40,6 +40,7 @@ use TencentCloud\Makers\V20261113\Models as Models;
  * @method Models\DeleteEventSubscriptionsResponse DeleteEventSubscriptions(Models\DeleteEventSubscriptionsRequest $req) 批量删除站点下的事件订阅，单次最多 100 个，重复 ID 自动去重。任一订阅不存在或不属于该站点时整批不删除并返回错误。
  * @method Models\DeleteKVNamespaceResponse DeleteKVNamespace(Models\DeleteKVNamespaceRequest $req) 删除指定站点内已无项目绑定的新 KV 命名空间。仍被任何项目绑定时返回 ResourceInUse.KVNamespaceBound，须先解除全部绑定；不支持 Force 参数，不级联解绑。命名空间不存在时返回错误，不按删除成功处理。成功时无业务返回字段。
  * @method Models\DeleteKVRecordResponse DeleteKVRecord(Models\DeleteKVRecordRequest $req) 按完整键名删除单条记录，成功时无业务返回字段。已确认键不存在也视为成功；命名空间不存在、无权限或服务出错不视为成功。
+ * @method Models\DeletePlatformMiddlewareResponse DeletePlatformMiddleware(Models\DeletePlatformMiddlewareRequest $req) 删除平台请求中间件
  * @method Models\DeleteProjectResponse DeleteProject(Models\DeleteProjectRequest $req) 删除项目。进行中的构建会阻止删除。
  * @method Models\DeleteProjectCustomDomainsResponse DeleteProjectCustomDomains(Models\DeleteProjectCustomDomainsRequest $req) 按域名解绑项目的自定义域名。
  * @method Models\DeleteProjectEnvsResponse DeleteProjectEnvs(Models\DeleteProjectEnvsRequest $req) 按 EnvVars 删除环境变量。按 Id 或 Key 匹配。Value 必填但不参与匹配，可传任意值。
@@ -62,6 +63,8 @@ use TencentCloud\Makers\V20261113\Models as Models;
  * @method Models\DescribeKVKeysResponse DescribeKVKeys(Models\DescribeKVKeysRequest $req) 在指定命名空间内分页列出键名，可按前缀过滤；不返回值。NextCursor 为空字符串时停止翻页。
  * @method Models\DescribeKVNamespacesResponse DescribeKVNamespaces(Models\DescribeKVNamespacesRequest $req) 查询当前账号在指定站点的新 KV 命名空间。省略所有过滤条件时列出本站新 KV；同时传入 NamespaceId 和 Name 时取交集，Name 精确相等，不支持 LIKE 模糊匹配。
  * @method Models\DescribeKVRecordResponse DescribeKVRecord(Models\DescribeKVRecordRequest $req) 按完整键名读取单条记录。仅确认键不存在时返回 Found=false、Value=null；无权限、命名空间不存在或服务出错均不算缺键。
+ * @method Models\DescribePlatformMiddlewareResponse DescribePlatformMiddleware(Models\DescribePlatformMiddlewareRequest $req) 查询平台请求中间件。
+ * @method Models\DescribePlatformMiddlewareTokenResponse DescribePlatformMiddlewareToken(Models\DescribePlatformMiddlewareTokenRequest $req) 查询平台中间件上传Token。
  * @method Models\DescribeProjectDatabasesResponse DescribeProjectDatabases(Models\DescribeProjectDatabasesRequest $req) 列出某项目已绑定的库，按绑定时间降序。已删除的库不出现。
  * @method Models\DescribeProjectEnvsResponse DescribeProjectEnvs(Models\DescribeProjectEnvsRequest $req) 查询项目环境变量。不传 Env 时返回全部作用域。
  * @method Models\DescribeProjectsResponse DescribeProjects(Models\DescribeProjectsRequest $req) 分页查询站点下的项目。Offset 是页码偏移，后端按 Offset * Limit 跳过。
@@ -74,6 +77,14 @@ use TencentCloud\Makers\V20261113\Models as Models;
  * @method Models\ModifyDatabaseBindingResponse ModifyDatabaseBinding(Models\ModifyDatabaseBindingRequest $req) 修改已有绑定的别名。别名不变时直接成功。没有这条绑定返回 ResourceNotFound。
  * @method Models\ModifyEnvironmentResponse ModifyEnvironment(Models\ModifyEnvironmentRequest $req) 修改项目环境的名称、关联分支、自动部署开关或环境专属环境变量，通过 ProjectId + Slug 定位环境，Slug 不可修改。内置环境（Production、Preview）不允许修改名称；Production 始终自动部署，AutoDeploy 对其不生效。传入 EnvVars 时全量替换该环境下可见的环境变量。
  * @method Models\ModifyEventSubscriptionsResponse ModifyEventSubscriptions(Models\ModifyEventSubscriptionsRequest $req) 修改站点下已有事件订阅的项目范围、事件类型、推送地址、鉴权 Token 或启用状态，通过 SubscriptionId 定位订阅，通知方式不可修改。未传入的字段保持不变，ProjectIds、EventTypes 传入即整体替换；至少需要传入一个可修改字段。
+ * @method Models\ModifyPlatformMiddlewareResponse ModifyPlatformMiddleware(Models\ModifyPlatformMiddlewareRequest $req) 修改平台请求中间件。
+此接口无法直接上传文件或上传代码内容，正确步骤如下：
+
+1. 先使用DescribePlatformMiddlewareToken查询腾讯云COS临时秘钥
+2. 使用第一步的临时秘钥将中间件内容传至平台COS桶。
+3. 调用此接口传入DescribePlatformMiddlewareToken返回的SourceKey和FileName。
+
+否则此接口会报错。
  * @method Models\ModifyProjectResponse ModifyProject(Models\ModifyProjectRequest $req) 修改项目名称和构建配置。未传的字段保持原值。
  * @method Models\ModifyProjectEnvsResponse ModifyProjectEnvs(Models\ModifyProjectEnvsRequest $req) 按传入的 EnvVars 写入环境变量。
  * @method Models\ModifyZoneCustomDomainEnvResponse ModifyZoneCustomDomainEnv(Models\ModifyZoneCustomDomainEnvRequest $req) 把已绑定的自定义域名切到另一个环境。

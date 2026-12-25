@@ -38,6 +38,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setEnablePasswordRotation(integer $EnablePasswordRotation) 设置<p>是否开启密码轮转</p>
  * @method string getDescription() 获取<p>自定义描述</p>
  * @method void setDescription(string $Description) 设置<p>自定义描述</p>
+ * @method string getAccountStatus() 获取<p>账号状态：LOCKED、UNLOCKED</p>
+ * @method void setAccountStatus(string $AccountStatus) 设置<p>账号状态：LOCKED、UNLOCKED</p>
  */
 class InstanceUserInfo extends AbstractModel
 {
@@ -87,6 +89,11 @@ class InstanceUserInfo extends AbstractModel
     public $Description;
 
     /**
+     * @var string <p>账号状态：LOCKED、UNLOCKED</p>
+     */
+    public $AccountStatus;
+
+    /**
      * @param string $UserName <p>用户名</p>
      * @param string $Database <p>认证数据库</p>
      * @param array $Roles <p>角色列表（新方式）</p>
@@ -96,6 +103,7 @@ class InstanceUserInfo extends AbstractModel
      * @param string $ConsolePassUpdateTime <p>控制台密码更新时间</p>
      * @param integer $EnablePasswordRotation <p>是否开启密码轮转</p>
      * @param string $Description <p>自定义描述</p>
+     * @param string $AccountStatus <p>账号状态：LOCKED、UNLOCKED</p>
      */
     function __construct()
     {
@@ -154,6 +162,10 @@ class InstanceUserInfo extends AbstractModel
 
         if (array_key_exists("Description",$param) and $param["Description"] !== null) {
             $this->Description = $param["Description"];
+        }
+
+        if (array_key_exists("AccountStatus",$param) and $param["AccountStatus"] !== null) {
+            $this->AccountStatus = $param["AccountStatus"];
         }
     }
 }

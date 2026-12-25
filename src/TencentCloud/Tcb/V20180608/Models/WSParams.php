@@ -1,0 +1,53 @@
+<?php
+/*
+ * Copyright (c) 2017-2025 Tencent. All Rights Reserved.
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *    http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+namespace TencentCloud\Tcb\V20180608\Models;
+use TencentCloud\Common\AbstractModel;
+
+/**
+ * 同[WSParams](https://document.capi.woa.com/document/product/583/17244#WSParams)
+ *
+ * @method integer getIdleTimeOut() 获取<p>空闲超时时间, 单位秒，默认15s。可配置范围1~1800s。</p>
+ * @method void setIdleTimeOut(integer $IdleTimeOut) 设置<p>空闲超时时间, 单位秒，默认15s。可配置范围1~1800s。</p>
+ */
+class WSParams extends AbstractModel
+{
+    /**
+     * @var integer <p>空闲超时时间, 单位秒，默认15s。可配置范围1~1800s。</p>
+     */
+    public $IdleTimeOut;
+
+    /**
+     * @param integer $IdleTimeOut <p>空闲超时时间, 单位秒，默认15s。可配置范围1~1800s。</p>
+     */
+    function __construct()
+    {
+
+    }
+
+    /**
+     * For internal only. DO NOT USE IT.
+     */
+    public function deserialize($param)
+    {
+        if ($param === null) {
+            return;
+        }
+        if (array_key_exists("IdleTimeOut",$param) and $param["IdleTimeOut"] !== null) {
+            $this->IdleTimeOut = $param["IdleTimeOut"];
+        }
+    }
+}

@@ -20,6 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyCosAuditObjectSampleRate请求参数结构体
  *
+ * @method array getMemberId() 获取<p>集团账号的成员id</p>
+ * @method void setMemberId(array $MemberId) 设置<p>集团账号的成员id</p>
  * @method array getBucketIdSet() 获取<p>存储桶资产id集合</p>
  * @method void setBucketIdSet(array $BucketIdSet) 设置<p>存储桶资产id集合</p>
  * @method array getSampleRateSet() 获取<p>采样率集合</p>
@@ -31,6 +33,11 @@ use TencentCloud\Common\AbstractModel;
  */
 class ModifyCosAuditObjectSampleRateRequest extends AbstractModel
 {
+    /**
+     * @var array <p>集团账号的成员id</p>
+     */
+    public $MemberId;
+
     /**
      * @var array <p>存储桶资产id集合</p>
      */
@@ -52,6 +59,7 @@ class ModifyCosAuditObjectSampleRateRequest extends AbstractModel
     public $DefaultSampleRate;
 
     /**
+     * @param array $MemberId <p>集团账号的成员id</p>
      * @param array $BucketIdSet <p>存储桶资产id集合</p>
      * @param array $SampleRateSet <p>采样率集合</p>
      * @param integer $TargetAppId <p>appid；传 DefaultSampleRate 时必填；只修改已有桶时可选</p>
@@ -70,6 +78,10 @@ class ModifyCosAuditObjectSampleRateRequest extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("MemberId",$param) and $param["MemberId"] !== null) {
+            $this->MemberId = $param["MemberId"];
+        }
+
         if (array_key_exists("BucketIdSet",$param) and $param["BucketIdSet"] !== null) {
             $this->BucketIdSet = $param["BucketIdSet"];
         }

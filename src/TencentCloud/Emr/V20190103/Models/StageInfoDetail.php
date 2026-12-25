@@ -56,10 +56,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setTimeConsuming(string $TimeConsuming) 设置<p>步骤耗时</p>
  * @method integer getId() 获取<p>id，前端用</p>
  * @method void setId(integer $Id) 设置<p>id，前端用</p>
- * @method string getEndTime() 获取<p>开始时间</p>
- * @method void setEndTime(string $EndTime) 设置<p>开始时间</p>
- * @method string getStartTime() 获取<p>结束时间</p>
- * @method void setStartTime(string $StartTime) 设置<p>结束时间</p>
+ * @method string getEndTime() 获取<p>结束时间</p>
+ * @method void setEndTime(string $EndTime) 设置<p>结束时间</p>
+ * @method string getStartTime() 获取<p>开始时间</p>
+ * @method void setStartTime(string $StartTime) 设置<p>开始时间</p>
  */
 class StageInfoDetail extends AbstractModel
 {
@@ -146,12 +146,12 @@ class StageInfoDetail extends AbstractModel
     public $Id;
 
     /**
-     * @var string <p>开始时间</p>
+     * @var string <p>结束时间</p>
      */
     public $EndTime;
 
     /**
-     * @var string <p>结束时间</p>
+     * @var string <p>开始时间</p>
      */
     public $StartTime;
 
@@ -174,8 +174,8 @@ class StageInfoDetail extends AbstractModel
      * @param string $FailedReason <p>如果stage失败，失败原因</p>
      * @param string $TimeConsuming <p>步骤耗时</p>
      * @param integer $Id <p>id，前端用</p>
-     * @param string $EndTime <p>开始时间</p>
-     * @param string $StartTime <p>结束时间</p>
+     * @param string $EndTime <p>结束时间</p>
+     * @param string $StartTime <p>开始时间</p>
      */
     function __construct()
     {

@@ -50,6 +50,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCdcId(string $CdcId) 设置CDC 集群唯一 ID
  * @method array getTagSet() 获取标签键值对。	
  * @method void setTagSet(array $TagSet) 设置标签键值对。	
+ * @method boolean getTerminationProtection() 获取删除保护。
+ * @method void setTerminationProtection(boolean $TerminationProtection) 设置删除保护。
+ * @method boolean getTrafficProtection() 获取流量保护。
+ * @method void setTrafficProtection(boolean $TrafficProtection) 设置流量保护。
  */
 class EndPoint extends AbstractModel
 {
@@ -129,6 +133,16 @@ class EndPoint extends AbstractModel
     public $TagSet;
 
     /**
+     * @var boolean 删除保护。
+     */
+    public $TerminationProtection;
+
+    /**
+     * @var boolean 流量保护。
+     */
+    public $TrafficProtection;
+
+    /**
      * @param string $EndPointId 终端节点ID。
      * @param string $VpcId VPC唯一ID。可通过[DescribeVpcs](https://cloud.tencent.com/document/product/215/15778)接口获取。
      * @param string $SubnetId 子网ID。
@@ -144,6 +158,8 @@ class EndPoint extends AbstractModel
      * @param string $ServiceName 终端节点服务名称。
      * @param string $CdcId CDC 集群唯一 ID
      * @param array $TagSet 标签键值对。	
+     * @param boolean $TerminationProtection 删除保护。
+     * @param boolean $TrafficProtection 流量保护。
      */
     function __construct()
     {
@@ -221,6 +237,14 @@ class EndPoint extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->TagSet, $obj);
             }
+        }
+
+        if (array_key_exists("TerminationProtection",$param) and $param["TerminationProtection"] !== null) {
+            $this->TerminationProtection = $param["TerminationProtection"];
+        }
+
+        if (array_key_exists("TrafficProtection",$param) and $param["TrafficProtection"] !== null) {
+            $this->TrafficProtection = $param["TrafficProtection"];
         }
     }
 }

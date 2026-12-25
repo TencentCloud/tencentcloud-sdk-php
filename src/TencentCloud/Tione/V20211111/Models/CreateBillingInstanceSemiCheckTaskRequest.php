@@ -20,18 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateBillingInstanceSemiCheckTask请求参数结构体
  *
+ * @method string getResourceGroupId() 获取资源组id
+ * @method void setResourceGroupId(string $ResourceGroupId) 设置资源组id
  * @method string getTiProjectId() 获取<p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
  * @method void setTiProjectId(string $TiProjectId) 设置<p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
+ * @method string getChargeType() 获取计费类型
+ * @method void setChargeType(string $ChargeType) 设置计费类型
+ * @method array getCVMInstanceIds() 获取cvm实例id
+ * @method void setCVMInstanceIds(array $CVMInstanceIds) 设置cvm实例id
  */
 class CreateBillingInstanceSemiCheckTaskRequest extends AbstractModel
 {
+    /**
+     * @var string 资源组id
+     */
+    public $ResourceGroupId;
+
     /**
      * @var string <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
      */
     public $TiProjectId;
 
     /**
+     * @var string 计费类型
+     */
+    public $ChargeType;
+
+    /**
+     * @var array cvm实例id
+     */
+    public $CVMInstanceIds;
+
+    /**
+     * @param string $ResourceGroupId 资源组id
      * @param string $TiProjectId <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
+     * @param string $ChargeType 计费类型
+     * @param array $CVMInstanceIds cvm实例id
      */
     function __construct()
     {
@@ -46,8 +70,20 @@ class CreateBillingInstanceSemiCheckTaskRequest extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("ResourceGroupId",$param) and $param["ResourceGroupId"] !== null) {
+            $this->ResourceGroupId = $param["ResourceGroupId"];
+        }
+
         if (array_key_exists("TiProjectId",$param) and $param["TiProjectId"] !== null) {
             $this->TiProjectId = $param["TiProjectId"];
+        }
+
+        if (array_key_exists("ChargeType",$param) and $param["ChargeType"] !== null) {
+            $this->ChargeType = $param["ChargeType"];
+        }
+
+        if (array_key_exists("CVMInstanceIds",$param) and $param["CVMInstanceIds"] !== null) {
+            $this->CVMInstanceIds = $param["CVMInstanceIds"];
         }
     }
 }

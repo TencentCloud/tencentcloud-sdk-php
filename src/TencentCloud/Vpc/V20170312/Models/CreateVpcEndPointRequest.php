@@ -36,6 +36,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setTags(array $Tags) 设置指定绑定的标签列表，例如：[{"Key": "city", "Value": "shanghai"}]。
  * @method string getIpAddressType() 获取协议类型，支持 Ipv4，Ipv6，默认 Ipv4
  * @method void setIpAddressType(string $IpAddressType) 设置协议类型，支持 Ipv4，Ipv6，默认 Ipv4
+ * @method boolean getTerminationProtection() 获取删除保护。
+ * @method void setTerminationProtection(boolean $TerminationProtection) 设置删除保护。
+ * @method boolean getTrafficProtection() 获取流量保护。
+ * @method void setTrafficProtection(boolean $TrafficProtection) 设置流量保护。
  */
 class CreateVpcEndPointRequest extends AbstractModel
 {
@@ -80,6 +84,16 @@ class CreateVpcEndPointRequest extends AbstractModel
     public $IpAddressType;
 
     /**
+     * @var boolean 删除保护。
+     */
+    public $TerminationProtection;
+
+    /**
+     * @var boolean 流量保护。
+     */
+    public $TrafficProtection;
+
+    /**
      * @param string $VpcId VPC实例ID。可通过[DescribeVpcs](https://cloud.tencent.com/document/product/1108/43663)接口获取。
      * @param string $SubnetId 子网实例ID。可通过[DescribeSubnets](https://cloud.tencent.com/document/product/215/15784)接口获取。
      * @param string $EndPointName 终端节点名称。限制为60个字符。
@@ -88,6 +102,8 @@ class CreateVpcEndPointRequest extends AbstractModel
      * @param string $SecurityGroupId 安全组ID。可通过[DescribeSecurityGroups](https://cloud.tencent.com/document/product/215/15808)接口获取。
      * @param array $Tags 指定绑定的标签列表，例如：[{"Key": "city", "Value": "shanghai"}]。
      * @param string $IpAddressType 协议类型，支持 Ipv4，Ipv6，默认 Ipv4
+     * @param boolean $TerminationProtection 删除保护。
+     * @param boolean $TrafficProtection 流量保护。
      */
     function __construct()
     {
@@ -137,6 +153,14 @@ class CreateVpcEndPointRequest extends AbstractModel
 
         if (array_key_exists("IpAddressType",$param) and $param["IpAddressType"] !== null) {
             $this->IpAddressType = $param["IpAddressType"];
+        }
+
+        if (array_key_exists("TerminationProtection",$param) and $param["TerminationProtection"] !== null) {
+            $this->TerminationProtection = $param["TerminationProtection"];
+        }
+
+        if (array_key_exists("TrafficProtection",$param) and $param["TrafficProtection"] !== null) {
+            $this->TrafficProtection = $param["TrafficProtection"];
         }
     }
 }

@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 只读vip信息
  *
- * @method integer getRoVipStatus() 获取只读vip状态
- * @method void setRoVipStatus(integer $RoVipStatus) 设置只读vip状态
- * @method integer getRoSubnetId() 获取只读vip的子网
- * @method void setRoSubnetId(integer $RoSubnetId) 设置只读vip的子网
- * @method integer getRoVpcId() 获取只读vip的私有网络
- * @method void setRoVpcId(integer $RoVpcId) 设置只读vip的私有网络
- * @method integer getRoVport() 获取只读vip的端口号
- * @method void setRoVport(integer $RoVport) 设置只读vip的端口号
- * @method string getRoVip() 获取只读vip
- * @method void setRoVip(string $RoVip) 设置只读vip
+ * @method integer getRoVipStatus() 获取<p>只读vip状态</p>
+ * @method void setRoVipStatus(integer $RoVipStatus) 设置<p>只读vip状态</p>
+ * @method integer getRoSubnetId() 获取<p>只读vip的子网</p>
+ * @method void setRoSubnetId(integer $RoSubnetId) 设置<p>只读vip的子网</p>
+ * @method integer getRoVpcId() 获取<p>只读vip的私有网络</p>
+ * @method void setRoVpcId(integer $RoVpcId) 设置<p>只读vip的私有网络</p>
+ * @method integer getRoVport() 获取<p>只读vip的端口号</p>
+ * @method void setRoVport(integer $RoVport) 设置<p>只读vip的端口号</p>
+ * @method string getRoVip() 获取<p>只读vip</p>
+ * @method void setRoVip(string $RoVip) 设置<p>只读vip</p>
  */
 class RoVipInfo extends AbstractModel
 {
     /**
-     * @var integer 只读vip状态
+     * @var integer <p>只读vip状态</p>
      */
     public $RoVipStatus;
 
     /**
-     * @var integer 只读vip的子网
+     * @var integer <p>只读vip的子网</p>
      */
     public $RoSubnetId;
 
     /**
-     * @var integer 只读vip的私有网络
+     * @var integer <p>只读vip的私有网络</p>
      */
     public $RoVpcId;
 
     /**
-     * @var integer 只读vip的端口号
+     * @var integer <p>只读vip的端口号</p>
      */
     public $RoVport;
 
     /**
-     * @var string 只读vip
+     * @var string <p>只读vip</p>
      */
     public $RoVip;
 
     /**
-     * @param integer $RoVipStatus 只读vip状态
-     * @param integer $RoSubnetId 只读vip的子网
-     * @param integer $RoVpcId 只读vip的私有网络
-     * @param integer $RoVport 只读vip的端口号
-     * @param string $RoVip 只读vip
+     * @param integer $RoVipStatus <p>只读vip状态</p>
+     * @param integer $RoSubnetId <p>只读vip的子网</p>
+     * @param integer $RoVpcId <p>只读vip的私有网络</p>
+     * @param integer $RoVport <p>只读vip的端口号</p>
+     * @param string $RoVip <p>只读vip</p>
      */
     function __construct()
     {

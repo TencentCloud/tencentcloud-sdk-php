@@ -36,6 +36,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setVpcConfig(FunctionVpcConfig $VpcConfig) 设置<p>函数的私有网络配置</p>
  * @method FunctionPublicNetConfig getPublicNetConfig() 获取<p>公网访问配置</p>
  * @method void setPublicNetConfig(FunctionPublicNetConfig $PublicNetConfig) 设置<p>公网访问配置</p>
+ * @method InstanceConcurrencyConfig getInstanceConcurrencyConfig() 获取<p>单实例多并发配置。只支持Web函数。</p>
+ * @method void setInstanceConcurrencyConfig(InstanceConcurrencyConfig $InstanceConcurrencyConfig) 设置<p>单实例多并发配置。只支持Web函数。</p>
  * @method string getRuntime() 获取<p>函数运行环境，创建时指定，目前不支持修改。</p>
  * @method void setRuntime(string $Runtime) 设置<p>函数运行环境，创建时指定，目前不支持修改。</p>
  * @method string getRole() 获取<p>函数绑定的角色</p>
@@ -52,12 +54,24 @@ use TencentCloud\Common\AbstractModel;
  * @method void setL5Enable(string $L5Enable) 设置<p>是否开启L5访问能力，TRUE 为开启，FALSE为关闭</p>
  * @method array getLayers() 获取<p>函数要关联的层版本列表，层的版本会按照在列表中顺序依次覆盖。</p>
  * @method void setLayers(array $Layers) 设置<p>函数要关联的层版本列表，层的版本会按照在列表中顺序依次覆盖。</p>
+ * @method DeadLetterConfig getDeadLetterConfig() 获取<p>函数关联的死信队列信息</p>
+ * @method void setDeadLetterConfig(DeadLetterConfig $DeadLetterConfig) 设置<p>函数关联的死信队列信息</p>
+ * @method CfsConfig getCfsConfig() 获取<p>文件系统配置入参，用于云函数绑定CFS文件系统</p>
+ * @method void setCfsConfig(CfsConfig $CfsConfig) 设置<p>文件系统配置入参，用于云函数绑定CFS文件系统</p>
  * @method integer getInitTimeout() 获取<p>函数初始化执行超时时间</p>
  * @method void setInitTimeout(integer $InitTimeout) 设置<p>函数初始化执行超时时间</p>
+ * @method ProtocolParams getProtocolParams() 获取<p>HTTP函数配置ProtocolType访问协议，当前协议可配置的参数</p>
+ * @method void setProtocolParams(ProtocolParams $ProtocolParams) 设置<p>HTTP函数配置ProtocolType访问协议，当前协议可配置的参数</p>
  * @method string getDnsCache() 获取<p>是否开启Dns缓存能力。只支持EVENT函数。</p><p>默认值：FALSE</p>
  * @method void setDnsCache(string $DnsCache) 设置<p>是否开启Dns缓存能力。只支持EVENT函数。</p><p>默认值：FALSE</p>
+ * @method IntranetConfigIn getIntranetConfig() 获取<p>内网访问配置</p>
+ * @method void setIntranetConfig(IntranetConfigIn $IntranetConfig) 设置<p>内网访问配置</p>
  * @method string getIgnoreSysLog() 获取<p>忽略系统日志上报</p>
  * @method void setIgnoreSysLog(string $IgnoreSysLog) 设置<p>忽略系统日志上报</p>
+ * @method array getSessionSourceConfig() 获取<p>session源配置</p>
+ * @method void setSessionSourceConfig(array $SessionSourceConfig) 设置<p>session源配置</p>
+ * @method string getRequestType() 获取<p>请求类型</p><p>枚举值：</p><ul><li>Session-Based： 基于会话</li><li>Request-Based： 基于请求</li></ul>
+ * @method void setRequestType(string $RequestType) 设置<p>请求类型</p><p>枚举值：</p><ul><li>Session-Based： 基于会话</li><li>Request-Based： 基于请求</li></ul>
  */
 class UpdateFunctionConfigurationRequest extends AbstractModel
 {
@@ -102,6 +116,11 @@ class UpdateFunctionConfigurationRequest extends AbstractModel
     public $PublicNetConfig;
 
     /**
+     * @var InstanceConcurrencyConfig <p>单实例多并发配置。只支持Web函数。</p>
+     */
+    public $InstanceConcurrencyConfig;
+
+    /**
      * @var string <p>函数运行环境，创建时指定，目前不支持修改。</p>
      */
     public $Runtime;
@@ -142,9 +161,24 @@ class UpdateFunctionConfigurationRequest extends AbstractModel
     public $Layers;
 
     /**
+     * @var DeadLetterConfig <p>函数关联的死信队列信息</p>
+     */
+    public $DeadLetterConfig;
+
+    /**
+     * @var CfsConfig <p>文件系统配置入参，用于云函数绑定CFS文件系统</p>
+     */
+    public $CfsConfig;
+
+    /**
      * @var integer <p>函数初始化执行超时时间</p>
      */
     public $InitTimeout;
+
+    /**
+     * @var ProtocolParams <p>HTTP函数配置ProtocolType访问协议，当前协议可配置的参数</p>
+     */
+    public $ProtocolParams;
 
     /**
      * @var string <p>是否开启Dns缓存能力。只支持EVENT函数。</p><p>默认值：FALSE</p>
@@ -152,9 +186,24 @@ class UpdateFunctionConfigurationRequest extends AbstractModel
     public $DnsCache;
 
     /**
+     * @var IntranetConfigIn <p>内网访问配置</p>
+     */
+    public $IntranetConfig;
+
+    /**
      * @var string <p>忽略系统日志上报</p>
      */
     public $IgnoreSysLog;
+
+    /**
+     * @var array <p>session源配置</p>
+     */
+    public $SessionSourceConfig;
+
+    /**
+     * @var string <p>请求类型</p><p>枚举值：</p><ul><li>Session-Based： 基于会话</li><li>Request-Based： 基于请求</li></ul>
+     */
+    public $RequestType;
 
     /**
      * @param string $EnvId <p>环境ID</p>
@@ -165,6 +214,7 @@ class UpdateFunctionConfigurationRequest extends AbstractModel
      * @param FunctionEnvironment $Environment <p>函数的环境变量</p>
      * @param FunctionVpcConfig $VpcConfig <p>函数的私有网络配置</p>
      * @param FunctionPublicNetConfig $PublicNetConfig <p>公网访问配置</p>
+     * @param InstanceConcurrencyConfig $InstanceConcurrencyConfig <p>单实例多并发配置。只支持Web函数。</p>
      * @param string $Runtime <p>函数运行环境，创建时指定，目前不支持修改。</p>
      * @param string $Role <p>函数绑定的角色</p>
      * @param string $InstallDependency <p>在线依赖安装，TRUE 表示安装，仅支持 Node.js 函数。 </p><p>默认值：FALSE</p>
@@ -173,9 +223,15 @@ class UpdateFunctionConfigurationRequest extends AbstractModel
      * @param string $Publish <p>在更新时是否同步发布新版本</p><p>默认值：FALSE</p>
      * @param string $L5Enable <p>是否开启L5访问能力，TRUE 为开启，FALSE为关闭</p>
      * @param array $Layers <p>函数要关联的层版本列表，层的版本会按照在列表中顺序依次覆盖。</p>
+     * @param DeadLetterConfig $DeadLetterConfig <p>函数关联的死信队列信息</p>
+     * @param CfsConfig $CfsConfig <p>文件系统配置入参，用于云函数绑定CFS文件系统</p>
      * @param integer $InitTimeout <p>函数初始化执行超时时间</p>
+     * @param ProtocolParams $ProtocolParams <p>HTTP函数配置ProtocolType访问协议，当前协议可配置的参数</p>
      * @param string $DnsCache <p>是否开启Dns缓存能力。只支持EVENT函数。</p><p>默认值：FALSE</p>
+     * @param IntranetConfigIn $IntranetConfig <p>内网访问配置</p>
      * @param string $IgnoreSysLog <p>忽略系统日志上报</p>
+     * @param array $SessionSourceConfig <p>session源配置</p>
+     * @param string $RequestType <p>请求类型</p><p>枚举值：</p><ul><li>Session-Based： 基于会话</li><li>Request-Based： 基于请求</li></ul>
      */
     function __construct()
     {
@@ -225,6 +281,11 @@ class UpdateFunctionConfigurationRequest extends AbstractModel
             $this->PublicNetConfig->deserialize($param["PublicNetConfig"]);
         }
 
+        if (array_key_exists("InstanceConcurrencyConfig",$param) and $param["InstanceConcurrencyConfig"] !== null) {
+            $this->InstanceConcurrencyConfig = new InstanceConcurrencyConfig();
+            $this->InstanceConcurrencyConfig->deserialize($param["InstanceConcurrencyConfig"]);
+        }
+
         if (array_key_exists("Runtime",$param) and $param["Runtime"] !== null) {
             $this->Runtime = $param["Runtime"];
         }
@@ -262,16 +323,49 @@ class UpdateFunctionConfigurationRequest extends AbstractModel
             }
         }
 
+        if (array_key_exists("DeadLetterConfig",$param) and $param["DeadLetterConfig"] !== null) {
+            $this->DeadLetterConfig = new DeadLetterConfig();
+            $this->DeadLetterConfig->deserialize($param["DeadLetterConfig"]);
+        }
+
+        if (array_key_exists("CfsConfig",$param) and $param["CfsConfig"] !== null) {
+            $this->CfsConfig = new CfsConfig();
+            $this->CfsConfig->deserialize($param["CfsConfig"]);
+        }
+
         if (array_key_exists("InitTimeout",$param) and $param["InitTimeout"] !== null) {
             $this->InitTimeout = $param["InitTimeout"];
+        }
+
+        if (array_key_exists("ProtocolParams",$param) and $param["ProtocolParams"] !== null) {
+            $this->ProtocolParams = new ProtocolParams();
+            $this->ProtocolParams->deserialize($param["ProtocolParams"]);
         }
 
         if (array_key_exists("DnsCache",$param) and $param["DnsCache"] !== null) {
             $this->DnsCache = $param["DnsCache"];
         }
 
+        if (array_key_exists("IntranetConfig",$param) and $param["IntranetConfig"] !== null) {
+            $this->IntranetConfig = new IntranetConfigIn();
+            $this->IntranetConfig->deserialize($param["IntranetConfig"]);
+        }
+
         if (array_key_exists("IgnoreSysLog",$param) and $param["IgnoreSysLog"] !== null) {
             $this->IgnoreSysLog = $param["IgnoreSysLog"];
+        }
+
+        if (array_key_exists("SessionSourceConfig",$param) and $param["SessionSourceConfig"] !== null) {
+            $this->SessionSourceConfig = [];
+            foreach ($param["SessionSourceConfig"] as $key => $value){
+                $obj = new SessionSourceInfo();
+                $obj->deserialize($value);
+                array_push($this->SessionSourceConfig, $obj);
+            }
+        }
+
+        if (array_key_exists("RequestType",$param) and $param["RequestType"] !== null) {
+            $this->RequestType = $param["RequestType"];
         }
     }
 }

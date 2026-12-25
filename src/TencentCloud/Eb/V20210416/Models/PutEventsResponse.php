@@ -20,17 +20,25 @@ use TencentCloud\Common\AbstractModel;
 /**
  * PutEvents返回参数结构体
  *
+ * @method array getEventList() 获取<p>eventList</p>
+ * @method void setEventList(array $EventList) 设置<p>eventList</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class PutEventsResponse extends AbstractModel
 {
     /**
+     * @var array <p>eventList</p>
+     */
+    public $EventList;
+
+    /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     public $RequestId;
 
     /**
+     * @param array $EventList <p>eventList</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -46,6 +54,15 @@ class PutEventsResponse extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("EventList",$param) and $param["EventList"] !== null) {
+            $this->EventList = [];
+            foreach ($param["EventList"] as $key => $value){
+                $obj = new PutEventsRespEventList();
+                $obj->deserialize($value);
+                array_push($this->EventList, $obj);
+            }
+        }
+
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {
             $this->RequestId = $param["RequestId"];
         }

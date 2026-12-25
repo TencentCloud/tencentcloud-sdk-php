@@ -33,9 +33,11 @@ use TencentCloud\Tbaas\V20180416\Models as Models;
  * @method Models\GetBlockListResponse GetBlockList(Models\GetBlockListRequest $req) 查看当前网络下的所有区块列表，分页展示
  * @method Models\GetBlockTransactionListForUserResponse GetBlockTransactionListForUser(Models\GetBlockTransactionListForUserRequest $req) 获取区块内交易列表
  * @method Models\GetClusterSummaryResponse GetClusterSummary(Models\GetClusterSummaryRequest $req) 获取区块链网络概要
+ * @method Models\GetConsortiumMemberAuthDataResponse GetConsortiumMemberAuthData(Models\GetConsortiumMemberAuthDataRequest $req) 获取成员认证信息
  * @method Models\GetInvokeTxResponse GetInvokeTx(Models\GetInvokeTxRequest $req) Invoke异步调用结果查询
  * @method Models\GetLatestTransactionListResponse GetLatestTransactionList(Models\GetLatestTransactionListRequest $req) 获取fabric最新交易列表
  * @method Models\GetTransactionDetailForUserResponse GetTransactionDetailForUser(Models\GetTransactionDetailForUserRequest $req) 获取交易的详情
+ * @method Models\InviteConsortiumMemberResponse InviteConsortiumMember(Models\InviteConsortiumMemberRequest $req) 邀请成员加入联盟
  * @method Models\InviteConsortiumMemberJoinFabricChannelResponse InviteConsortiumMemberJoinFabricChannel(Models\InviteConsortiumMemberJoinFabricChannelRequest $req) 邀请联盟成员加入Fabric通道
  * @method Models\InviteExternalMemberJoinFabricChannelResponse InviteExternalMemberJoinFabricChannel(Models\InviteExternalMemberJoinFabricChannelRequest $req) 邀请外部成员加入Fabric通道
  * @method Models\InvokeResponse Invoke(Models\InvokeRequest $req) 新增交易

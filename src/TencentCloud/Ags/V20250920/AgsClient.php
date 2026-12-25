@@ -63,6 +63,7 @@ use TencentCloud\Ags\V20250920\Models as Models;
  * @method Models\DeleteVolumeResponse DeleteVolume(Models\DeleteVolumeRequest $req) 删除 Volume
  * @method Models\DeleteVolumeTemplateResponse DeleteVolumeTemplate(Models\DeleteVolumeTemplateRequest $req) 删除 VolumeTemplate
  * @method Models\DescribeAPIKeyListResponse DescribeAPIKeyList(Models\DescribeAPIKeyListRequest $req) 获取API密钥列表，包含API密钥简略信息，包含名称、创建时间等。
+ * @method Models\DescribeAsyncTaskResponse DescribeAsyncTask(Models\DescribeAsyncTaskRequest $req) 通用异步任务查询接口，用于查询指定异步任务的相关信息
  * @method Models\DescribeDeploymentResponse DescribeDeployment(Models\DescribeDeploymentRequest $req) 查询 Deployment 信息
  * @method Models\DescribeDeploymentListResponse DescribeDeploymentList(Models\DescribeDeploymentListRequest $req) 查询 Deployment 列表
  * @method Models\DescribeEventCenterEventsResponse DescribeEventCenterEvents(Models\DescribeEventCenterEventsRequest $req) 本接口用于查询当前账号在指定地域的事件列表，支持按事件来源、资源对象、事件类型、事件级别及时间范围等条件筛选，并支持分页和时间排序。默认查询最近 1 小时的事件，支持查询最近 7 天内的事件。
@@ -106,6 +107,7 @@ use TencentCloud\Ags\V20250920\Models as Models;
  * @method Models\PauseSandboxInstanceResponse PauseSandboxInstance(Models\PauseSandboxInstanceRequest $req) 暂停沙箱实例
  * @method Models\PreviewRegistryRecordResponse PreviewRegistryRecord(Models\PreviewRegistryRecordRequest $req) 对 Record 的指定 Version 或 Label 目标发起一次预览调用。VersionId 与 Label 互斥；均省略时使用 Stable。不创建 Version、不修改 Label。
  * @method Models\RejectRegistryRecordResponse RejectRegistryRecord(Models\RejectRegistryRecordRequest $req) 驳回 Version 审批：PENDING_APPROVAL → REJECTED。Comment 必填。
+ * @method Models\ResizeSandboxInstanceResponse ResizeSandboxInstance(Models\ResizeSandboxInstanceRequest $req) 沙箱实例资源升降配
  * @method Models\ResumeSandboxInstanceResponse ResumeSandboxInstance(Models\ResumeSandboxInstanceRequest $req) 恢复沙箱实例
  * @method Models\StartSandboxInstanceResponse StartSandboxInstance(Models\StartSandboxInstanceRequest $req) 启动沙箱实例
  * @method Models\StopSandboxInstanceResponse StopSandboxInstance(Models\StopSandboxInstanceRequest $req) 停止沙箱实例

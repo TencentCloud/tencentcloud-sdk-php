@@ -46,8 +46,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setEnableAclRule(integer $EnableAclRule) 设置<p>预设ACL规则, 1:打开  0:关闭，默认不打开</p>
  * @method string getAclRuleName() 获取<p>ACL规则名</p>
  * @method void setAclRuleName(string $AclRuleName) 设置<p>ACL规则名</p>
- * @method integer getRetentionBytes() 获取<p>可选, 保留文件大小</p><p>取值范围：[1073741824, 1099511627776]</p><p>单位：Bytes</p><p>特殊值：-1表示无限制</p>
- * @method void setRetentionBytes(integer $RetentionBytes) 设置<p>可选, 保留文件大小</p><p>取值范围：[1073741824, 1099511627776]</p><p>单位：Bytes</p><p>特殊值：-1表示无限制</p>
+ * @method integer getRetentionBytes() 获取<p>可选, 保留文件大小</p><p>取值范围：[1073741824, 1099511627776]</p><p>单位：Bytes</p>
+ * @method void setRetentionBytes(integer $RetentionBytes) 设置<p>可选, 保留文件大小</p><p>取值范围：[1073741824, 1099511627776]</p><p>单位：Bytes</p>
  * @method array getTags() 获取<p>标签列表</p>
  * @method void setTags(array $Tags) 设置<p>标签列表</p>
  * @method integer getQuotaProducerByteRate() 获取<p>生产限流，单位 MB/s；设置为-1，则生产不限流</p>
@@ -127,7 +127,7 @@ class ModifyTopicAttributesRequest extends AbstractModel
     public $AclRuleName;
 
     /**
-     * @var integer <p>可选, 保留文件大小</p><p>取值范围：[1073741824, 1099511627776]</p><p>单位：Bytes</p><p>特殊值：-1表示无限制</p>
+     * @var integer <p>可选, 保留文件大小</p><p>取值范围：[1073741824, 1099511627776]</p><p>单位：Bytes</p>
      */
     public $RetentionBytes;
 
@@ -170,7 +170,7 @@ class ModifyTopicAttributesRequest extends AbstractModel
      * @param array $IpWhiteList <p>Ip白名单列表，配额限制，enableWhileList=1时必选</p>
      * @param integer $EnableAclRule <p>预设ACL规则, 1:打开  0:关闭，默认不打开</p>
      * @param string $AclRuleName <p>ACL规则名</p>
-     * @param integer $RetentionBytes <p>可选, 保留文件大小</p><p>取值范围：[1073741824, 1099511627776]</p><p>单位：Bytes</p><p>特殊值：-1表示无限制</p>
+     * @param integer $RetentionBytes <p>可选, 保留文件大小</p><p>取值范围：[1073741824, 1099511627776]</p><p>单位：Bytes</p>
      * @param array $Tags <p>标签列表</p>
      * @param integer $QuotaProducerByteRate <p>生产限流，单位 MB/s；设置为-1，则生产不限流</p>
      * @param integer $QuotaConsumerByteRate <p>消费限流，单位 MB/s；设置为-1，则消费不限流</p>

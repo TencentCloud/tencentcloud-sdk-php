@@ -20,18 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeIpInvokeRecord请求参数结构体
  *
- * @method Filter getFilter() 获取过滤条件
- * @method void setFilter(Filter $Filter) 设置过滤条件
+ * @method array getMemberId() 获取<p>集团账号的成员id</p>
+ * @method void setMemberId(array $MemberId) 设置<p>集团账号的成员id</p>
+ * @method Filter getFilter() 获取<p>过滤条件</p>
+ * @method void setFilter(Filter $Filter) 设置<p>过滤条件</p>
  */
 class DescribeIpInvokeRecordRequest extends AbstractModel
 {
     /**
-     * @var Filter 过滤条件
+     * @var array <p>集团账号的成员id</p>
+     */
+    public $MemberId;
+
+    /**
+     * @var Filter <p>过滤条件</p>
      */
     public $Filter;
 
     /**
-     * @param Filter $Filter 过滤条件
+     * @param array $MemberId <p>集团账号的成员id</p>
+     * @param Filter $Filter <p>过滤条件</p>
      */
     function __construct()
     {
@@ -46,6 +54,10 @@ class DescribeIpInvokeRecordRequest extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("MemberId",$param) and $param["MemberId"] !== null) {
+            $this->MemberId = $param["MemberId"];
+        }
+
         if (array_key_exists("Filter",$param) and $param["Filter"] !== null) {
             $this->Filter = new Filter();
             $this->Filter->deserialize($param["Filter"]);

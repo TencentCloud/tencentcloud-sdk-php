@@ -20,6 +20,10 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeBillingResourceGroupRunningJobs返回参数结构体
  *
+ * @method array getResourceGroupRunningJobInfos() 获取<p>资源组运行中的任务信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setResourceGroupRunningJobInfos(array $ResourceGroupRunningJobInfos) 设置<p>资源组运行中的任务信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
  * @method array getResourceGroupJobInfos() 获取<p>资源组中调度的任务信息</p>
  * @method void setResourceGroupJobInfos(array $ResourceGroupJobInfos) 设置<p>资源组中调度的任务信息</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -27,6 +31,12 @@ use TencentCloud\Common\AbstractModel;
  */
 class DescribeBillingResourceGroupRunningJobsResponse extends AbstractModel
 {
+    /**
+     * @var array <p>资源组运行中的任务信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $ResourceGroupRunningJobInfos;
+
     /**
      * @var array <p>资源组中调度的任务信息</p>
      */
@@ -38,6 +48,8 @@ class DescribeBillingResourceGroupRunningJobsResponse extends AbstractModel
     public $RequestId;
 
     /**
+     * @param array $ResourceGroupRunningJobInfos <p>资源组运行中的任务信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
      * @param array $ResourceGroupJobInfos <p>资源组中调度的任务信息</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
@@ -54,6 +66,15 @@ class DescribeBillingResourceGroupRunningJobsResponse extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("ResourceGroupRunningJobInfos",$param) and $param["ResourceGroupRunningJobInfos"] !== null) {
+            $this->ResourceGroupRunningJobInfos = [];
+            foreach ($param["ResourceGroupRunningJobInfos"] as $key => $value){
+                $obj = new ResourceGroupRunningJobInfo();
+                $obj->deserialize($value);
+                array_push($this->ResourceGroupRunningJobInfos, $obj);
+            }
+        }
+
         if (array_key_exists("ResourceGroupJobInfos",$param) and $param["ResourceGroupJobInfos"] !== null) {
             $this->ResourceGroupJobInfos = [];
             foreach ($param["ResourceGroupJobInfos"] as $key => $value){

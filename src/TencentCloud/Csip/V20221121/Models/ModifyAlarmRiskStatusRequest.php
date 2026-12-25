@@ -20,34 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyAlarmRiskStatus请求参数结构体
  *
- * @method array getAlarmRiskIdSet() 获取告警或者风险id
- * @method void setAlarmRiskIdSet(array $AlarmRiskIdSet) 设置告警或者风险id
- * @method integer getAlarmRiskType() 获取风险或告警状态  1 告警 2风险
- * @method void setAlarmRiskType(integer $AlarmRiskType) 设置风险或告警状态  1 告警 2风险
- * @method integer getHandleStatus() 获取处置状态
- * @method void setHandleStatus(integer $HandleStatus) 设置处置状态
+ * @method array getAlarmRiskIdSet() 获取<p>告警或者风险id</p>
+ * @method void setAlarmRiskIdSet(array $AlarmRiskIdSet) 设置<p>告警或者风险id</p>
+ * @method integer getAlarmRiskType() 获取<p>风险或告警状态  1 告警 2风险</p>
+ * @method void setAlarmRiskType(integer $AlarmRiskType) 设置<p>风险或告警状态  1 告警 2风险</p>
+ * @method integer getHandleStatus() 获取<p>处置状态</p>
+ * @method void setHandleStatus(integer $HandleStatus) 设置<p>处置状态</p>
+ * @method array getMemberId() 获取<p>集团账号的成员id</p>
+ * @method void setMemberId(array $MemberId) 设置<p>集团账号的成员id</p>
  */
 class ModifyAlarmRiskStatusRequest extends AbstractModel
 {
     /**
-     * @var array 告警或者风险id
+     * @var array <p>告警或者风险id</p>
      */
     public $AlarmRiskIdSet;
 
     /**
-     * @var integer 风险或告警状态  1 告警 2风险
+     * @var integer <p>风险或告警状态  1 告警 2风险</p>
      */
     public $AlarmRiskType;
 
     /**
-     * @var integer 处置状态
+     * @var integer <p>处置状态</p>
      */
     public $HandleStatus;
 
     /**
-     * @param array $AlarmRiskIdSet 告警或者风险id
-     * @param integer $AlarmRiskType 风险或告警状态  1 告警 2风险
-     * @param integer $HandleStatus 处置状态
+     * @var array <p>集团账号的成员id</p>
+     */
+    public $MemberId;
+
+    /**
+     * @param array $AlarmRiskIdSet <p>告警或者风险id</p>
+     * @param integer $AlarmRiskType <p>风险或告警状态  1 告警 2风险</p>
+     * @param integer $HandleStatus <p>处置状态</p>
+     * @param array $MemberId <p>集团账号的成员id</p>
      */
     function __construct()
     {
@@ -77,6 +85,10 @@ class ModifyAlarmRiskStatusRequest extends AbstractModel
 
         if (array_key_exists("HandleStatus",$param) and $param["HandleStatus"] !== null) {
             $this->HandleStatus = $param["HandleStatus"];
+        }
+
+        if (array_key_exists("MemberId",$param) and $param["MemberId"] !== null) {
+            $this->MemberId = $param["MemberId"];
         }
     }
 }

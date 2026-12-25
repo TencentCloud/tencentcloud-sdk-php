@@ -44,6 +44,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSubUin(string $SubUin) 设置<p>子账号UIN</p>
  * @method string getSubUinName() 获取<p>子账号名称</p>
  * @method void setSubUinName(string $SubUinName) 设置<p>子账号名称</p>
+ * @method array getInstanceSet() 获取<p>资源组节点信息</p>
+ * @method void setInstanceSet(array $InstanceSet) 设置<p>资源组节点信息</p>
  * @method array getTags() 获取<p>标签信息</p>
  * @method void setTags(array $Tags) 设置<p>标签信息</p>
  * @method WorkspaceBriefInfo getWorkspaceBriefInfo() 获取<p>工作空间信息</p>
@@ -116,6 +118,11 @@ class ResourceGroupJobInfo extends AbstractModel
     public $SubUinName;
 
     /**
+     * @var array <p>资源组节点信息</p>
+     */
+    public $InstanceSet;
+
+    /**
      * @var array <p>标签信息</p>
      */
     public $Tags;
@@ -148,6 +155,7 @@ class ResourceGroupJobInfo extends AbstractModel
      * @param string $Uin <p>用户UIN</p>
      * @param string $SubUin <p>子账号UIN</p>
      * @param string $SubUinName <p>子账号名称</p>
+     * @param array $InstanceSet <p>资源组节点信息</p>
      * @param array $Tags <p>标签信息</p>
      * @param WorkspaceBriefInfo $WorkspaceBriefInfo <p>工作空间信息</p>
      * @param string $OriginalTaskId <p>源头任务ID</p>
@@ -217,6 +225,15 @@ class ResourceGroupJobInfo extends AbstractModel
 
         if (array_key_exists("SubUinName",$param) and $param["SubUinName"] !== null) {
             $this->SubUinName = $param["SubUinName"];
+        }
+
+        if (array_key_exists("InstanceSet",$param) and $param["InstanceSet"] !== null) {
+            $this->InstanceSet = [];
+            foreach ($param["InstanceSet"] as $key => $value){
+                $obj = new ResourceInstanceInfo();
+                $obj->deserialize($value);
+                array_push($this->InstanceSet, $obj);
+            }
         }
 
         if (array_key_exists("Tags",$param) and $param["Tags"] !== null) {

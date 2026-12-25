@@ -42,6 +42,18 @@ use TencentCloud\Common\AbstractModel;
  * @method void setUpdateTime(integer $UpdateTime) 设置<p>更新时间（毫秒时间戳）</p>
  * @method string getSubAccountUin() 获取<p>子账号UIN（实际操作者）</p>
  * @method void setSubAccountUin(string $SubAccountUin) 设置<p>子账号UIN（实际操作者）</p>
+ * @method string getWorkloadId() 获取<p>负载类型编号</p>
+ * @method void setWorkloadId(string $WorkloadId) 设置<p>负载类型编号</p>
+ * @method integer getExpiresAt() 获取<p>apikey 过期时间</p>
+ * @method void setExpiresAt(integer $ExpiresAt) 设置<p>apikey 过期时间</p>
+ * @method string getTunnelUrl() 获取<p>通道类型</p>
+ * @method void setTunnelUrl(string $TunnelUrl) 设置<p>通道类型</p>
+ * @method string getHostKey() 获取<p>Lab 上 SSH 服务的主机公钥</p>
+ * @method void setHostKey(string $HostKey) 设置<p>Lab 上 SSH 服务的主机公钥</p>
+ * @method string getUser() 获取<p>用户名称</p>
+ * @method void setUser(string $User) 设置<p>用户名称</p>
+ * @method string getDashboardUrl() 获取<p>访问地址</p>
+ * @method void setDashboardUrl(string $DashboardUrl) 设置<p>访问地址</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
@@ -103,6 +115,36 @@ class CreateApiKeyResponse extends AbstractModel
     public $SubAccountUin;
 
     /**
+     * @var string <p>负载类型编号</p>
+     */
+    public $WorkloadId;
+
+    /**
+     * @var integer <p>apikey 过期时间</p>
+     */
+    public $ExpiresAt;
+
+    /**
+     * @var string <p>通道类型</p>
+     */
+    public $TunnelUrl;
+
+    /**
+     * @var string <p>Lab 上 SSH 服务的主机公钥</p>
+     */
+    public $HostKey;
+
+    /**
+     * @var string <p>用户名称</p>
+     */
+    public $User;
+
+    /**
+     * @var string <p>访问地址</p>
+     */
+    public $DashboardUrl;
+
+    /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     public $RequestId;
@@ -119,6 +161,12 @@ class CreateApiKeyResponse extends AbstractModel
      * @param integer $CreateTime <p>创建时间（毫秒时间戳）</p>
      * @param integer $UpdateTime <p>更新时间（毫秒时间戳）</p>
      * @param string $SubAccountUin <p>子账号UIN（实际操作者）</p>
+     * @param string $WorkloadId <p>负载类型编号</p>
+     * @param integer $ExpiresAt <p>apikey 过期时间</p>
+     * @param string $TunnelUrl <p>通道类型</p>
+     * @param string $HostKey <p>Lab 上 SSH 服务的主机公钥</p>
+     * @param string $User <p>用户名称</p>
+     * @param string $DashboardUrl <p>访问地址</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -176,6 +224,30 @@ class CreateApiKeyResponse extends AbstractModel
 
         if (array_key_exists("SubAccountUin",$param) and $param["SubAccountUin"] !== null) {
             $this->SubAccountUin = $param["SubAccountUin"];
+        }
+
+        if (array_key_exists("WorkloadId",$param) and $param["WorkloadId"] !== null) {
+            $this->WorkloadId = $param["WorkloadId"];
+        }
+
+        if (array_key_exists("ExpiresAt",$param) and $param["ExpiresAt"] !== null) {
+            $this->ExpiresAt = $param["ExpiresAt"];
+        }
+
+        if (array_key_exists("TunnelUrl",$param) and $param["TunnelUrl"] !== null) {
+            $this->TunnelUrl = $param["TunnelUrl"];
+        }
+
+        if (array_key_exists("HostKey",$param) and $param["HostKey"] !== null) {
+            $this->HostKey = $param["HostKey"];
+        }
+
+        if (array_key_exists("User",$param) and $param["User"] !== null) {
+            $this->User = $param["User"];
+        }
+
+        if (array_key_exists("DashboardUrl",$param) and $param["DashboardUrl"] !== null) {
+            $this->DashboardUrl = $param["DashboardUrl"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

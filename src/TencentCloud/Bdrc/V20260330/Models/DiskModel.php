@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 云盘信息
  *
- * @method string getDiskType() 获取云盘类型
- * @method void setDiskType(string $DiskType) 设置云盘类型
- * @method integer getDiskSize() 获取云盘大小（单位GB，范围 (0, 32000]）
- * @method void setDiskSize(integer $DiskSize) 设置云盘大小（单位GB，范围 (0, 32000]）
- * @method boolean getDeleteWithInstance() 获取是否随实例删除（仅 DataDisks 元素能传）
- * @method void setDeleteWithInstance(boolean $DeleteWithInstance) 设置是否随实例删除（仅 DataDisks 元素能传）
+ * @method string getDiskType() 获取<p>云盘类型</p>
+ * @method void setDiskType(string $DiskType) 设置<p>云盘类型</p>
+ * @method integer getDiskSize() 获取<p>云盘大小（单位GB，范围 (0, 32000]）</p>
+ * @method void setDiskSize(integer $DiskSize) 设置<p>云盘大小（单位GB，范围 (0, 32000]）</p>
+ * @method boolean getDeleteWithInstance() 获取<p>是否随实例删除（仅 DataDisks 元素能传）</p>
+ * @method void setDeleteWithInstance(boolean $DeleteWithInstance) 设置<p>是否随实例删除（仅 DataDisks 元素能传）</p>
  */
 class DiskModel extends AbstractModel
 {
     /**
-     * @var string 云盘类型
+     * @var string <p>云盘类型</p>
      */
     public $DiskType;
 
     /**
-     * @var integer 云盘大小（单位GB，范围 (0, 32000]）
+     * @var integer <p>云盘大小（单位GB，范围 (0, 32000]）</p>
      */
     public $DiskSize;
 
     /**
-     * @var boolean 是否随实例删除（仅 DataDisks 元素能传）
+     * @var boolean <p>是否随实例删除（仅 DataDisks 元素能传）</p>
      */
     public $DeleteWithInstance;
 
     /**
-     * @param string $DiskType 云盘类型
-     * @param integer $DiskSize 云盘大小（单位GB，范围 (0, 32000]）
-     * @param boolean $DeleteWithInstance 是否随实例删除（仅 DataDisks 元素能传）
+     * @param string $DiskType <p>云盘类型</p>
+     * @param integer $DiskSize <p>云盘大小（单位GB，范围 (0, 32000]）</p>
+     * @param boolean $DeleteWithInstance <p>是否随实例删除（仅 DataDisks 元素能传）</p>
      */
     function __construct()
     {

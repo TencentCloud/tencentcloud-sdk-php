@@ -20,66 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 实例地址信息
  *
- * @method string getResourceId() 获取地址的资源id标识。
- * @method void setResourceId(string $ResourceId) 设置地址的资源id标识。
- * @method string getUniqVpcId() 获取地址所在的vpc。
- * @method void setUniqVpcId(string $UniqVpcId) 设置地址所在的vpc。
- * @method string getUniqSubnetId() 获取地址所在的子网。
- * @method void setUniqSubnetId(string $UniqSubnetId) 设置地址所在的子网。
- * @method string getVip() 获取地址的vip。
- * @method void setVip(string $Vip) 设置地址的vip。
- * @method integer getVPort() 获取地址的端口。
- * @method void setVPort(integer $VPort) 设置地址的端口。
- * @method string getWanDomain() 获取外网地址域名。
- * @method void setWanDomain(string $WanDomain) 设置外网地址域名。
- * @method integer getWanPort() 获取外网地址端口。
- * @method void setWanPort(integer $WanPort) 设置外网地址端口。
+ * @method string getResourceId() 获取<p>地址的资源id标识。</p>
+ * @method void setResourceId(string $ResourceId) 设置<p>地址的资源id标识。</p>
+ * @method string getUniqVpcId() 获取<p>地址所在的vpc。</p>
+ * @method void setUniqVpcId(string $UniqVpcId) 设置<p>地址所在的vpc。</p>
+ * @method string getUniqSubnetId() 获取<p>地址所在的子网。</p>
+ * @method void setUniqSubnetId(string $UniqSubnetId) 设置<p>地址所在的子网。</p>
+ * @method string getVip() 获取<p>地址的vip。</p>
+ * @method void setVip(string $Vip) 设置<p>地址的vip。</p>
+ * @method integer getVPort() 获取<p>地址的端口。</p>
+ * @method void setVPort(integer $VPort) 设置<p>地址的端口。</p>
+ * @method string getWanDomain() 获取<p>外网地址域名。</p>
+ * @method void setWanDomain(string $WanDomain) 设置<p>外网地址域名。</p>
+ * @method integer getWanPort() 获取<p>外网地址端口。</p>
+ * @method void setWanPort(integer $WanPort) 设置<p>外网地址端口。</p>
  */
 class AddressInfo extends AbstractModel
 {
     /**
-     * @var string 地址的资源id标识。
+     * @var string <p>地址的资源id标识。</p>
      */
     public $ResourceId;
 
     /**
-     * @var string 地址所在的vpc。
+     * @var string <p>地址所在的vpc。</p>
      */
     public $UniqVpcId;
 
     /**
-     * @var string 地址所在的子网。
+     * @var string <p>地址所在的子网。</p>
      */
     public $UniqSubnetId;
 
     /**
-     * @var string 地址的vip。
+     * @var string <p>地址的vip。</p>
      */
     public $Vip;
 
     /**
-     * @var integer 地址的端口。
+     * @var integer <p>地址的端口。</p>
      */
     public $VPort;
 
     /**
-     * @var string 外网地址域名。
+     * @var string <p>外网地址域名。</p>
      */
     public $WanDomain;
 
     /**
-     * @var integer 外网地址端口。
+     * @var integer <p>外网地址端口。</p>
      */
     public $WanPort;
 
     /**
-     * @param string $ResourceId 地址的资源id标识。
-     * @param string $UniqVpcId 地址所在的vpc。
-     * @param string $UniqSubnetId 地址所在的子网。
-     * @param string $Vip 地址的vip。
-     * @param integer $VPort 地址的端口。
-     * @param string $WanDomain 外网地址域名。
-     * @param integer $WanPort 外网地址端口。
+     * @param string $ResourceId <p>地址的资源id标识。</p>
+     * @param string $UniqVpcId <p>地址所在的vpc。</p>
+     * @param string $UniqSubnetId <p>地址所在的子网。</p>
+     * @param string $Vip <p>地址的vip。</p>
+     * @param integer $VPort <p>地址的端口。</p>
+     * @param string $WanDomain <p>外网地址域名。</p>
+     * @param integer $WanPort <p>外网地址端口。</p>
      */
     function __construct()
     {

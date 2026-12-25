@@ -28,6 +28,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSecurityGroupIds(array $SecurityGroupIds) 设置安全组ID列表。可通过[DescribeSecurityGroups](https://cloud.tencent.com/document/product/215/15808)接口获取。
  * @method string getIpAddressType() 获取协议类型，支持 Ipv4，Ipv6，默认 Ipv4。
  * @method void setIpAddressType(string $IpAddressType) 设置协议类型，支持 Ipv4，Ipv6，默认 Ipv4。
+ * @method boolean getTerminationProtection() 获取删除保护。
+ * @method void setTerminationProtection(boolean $TerminationProtection) 设置删除保护。
+ * @method boolean getTrafficProtection() 获取流量保护。
+ * @method void setTrafficProtection(boolean $TrafficProtection) 设置流量保护。
  */
 class ModifyVpcEndPointAttributeRequest extends AbstractModel
 {
@@ -52,10 +56,22 @@ class ModifyVpcEndPointAttributeRequest extends AbstractModel
     public $IpAddressType;
 
     /**
+     * @var boolean 删除保护。
+     */
+    public $TerminationProtection;
+
+    /**
+     * @var boolean 流量保护。
+     */
+    public $TrafficProtection;
+
+    /**
      * @param string $EndPointId 终端节点ID。可通过[DescribeVpcEndPoint](https://cloud.tencent.com/document/product/215/54679) 获取。
      * @param string $EndPointName 终端节点名称。长度限制为60个字符。
      * @param array $SecurityGroupIds 安全组ID列表。可通过[DescribeSecurityGroups](https://cloud.tencent.com/document/product/215/15808)接口获取。
      * @param string $IpAddressType 协议类型，支持 Ipv4，Ipv6，默认 Ipv4。
+     * @param boolean $TerminationProtection 删除保护。
+     * @param boolean $TrafficProtection 流量保护。
      */
     function __construct()
     {
@@ -84,6 +100,14 @@ class ModifyVpcEndPointAttributeRequest extends AbstractModel
 
         if (array_key_exists("IpAddressType",$param) and $param["IpAddressType"] !== null) {
             $this->IpAddressType = $param["IpAddressType"];
+        }
+
+        if (array_key_exists("TerminationProtection",$param) and $param["TerminationProtection"] !== null) {
+            $this->TerminationProtection = $param["TerminationProtection"];
+        }
+
+        if (array_key_exists("TrafficProtection",$param) and $param["TrafficProtection"] !== null) {
+            $this->TrafficProtection = $param["TrafficProtection"];
         }
     }
 }

@@ -20,18 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteCosAkAsset请求参数结构体
  *
- * @method array getCosAkSet() 获取要删除的cos ak集合
- * @method void setCosAkSet(array $CosAkSet) 设置要删除的cos ak集合
+ * @method array getCosAkSet() 获取<p>要删除的cos ak集合</p>
+ * @method void setCosAkSet(array $CosAkSet) 设置<p>要删除的cos ak集合</p>
+ * @method array getMemberId() 获取<p>集团账号的成员id</p>
+ * @method void setMemberId(array $MemberId) 设置<p>集团账号的成员id</p>
  */
 class DeleteCosAkAssetRequest extends AbstractModel
 {
     /**
-     * @var array 要删除的cos ak集合
+     * @var array <p>要删除的cos ak集合</p>
      */
     public $CosAkSet;
 
     /**
-     * @param array $CosAkSet 要删除的cos ak集合
+     * @var array <p>集团账号的成员id</p>
+     */
+    public $MemberId;
+
+    /**
+     * @param array $CosAkSet <p>要删除的cos ak集合</p>
+     * @param array $MemberId <p>集团账号的成员id</p>
      */
     function __construct()
     {
@@ -53,6 +61,10 @@ class DeleteCosAkAssetRequest extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->CosAkSet, $obj);
             }
+        }
+
+        if (array_key_exists("MemberId",$param) and $param["MemberId"] !== null) {
+            $this->MemberId = $param["MemberId"];
         }
     }
 }

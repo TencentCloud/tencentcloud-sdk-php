@@ -24,6 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setEndPointId(string $EndPointId) 设置终端节点ID。可通过[DescribeVpcEndPoint](https://cloud.tencent.com/document/product/215/54679) 获取。
  * @method string getIpAddressType() 获取协议类型，支持 Ipv4，Ipv6，默认 Ipv4。
  * @method void setIpAddressType(string $IpAddressType) 设置协议类型，支持 Ipv4，Ipv6，默认 Ipv4。
+ * @method boolean getSkipTerminationProtection() 获取忽略删除保护。
+ * @method void setSkipTerminationProtection(boolean $SkipTerminationProtection) 设置忽略删除保护。
  */
 class DeleteVpcEndPointRequest extends AbstractModel
 {
@@ -38,8 +40,14 @@ class DeleteVpcEndPointRequest extends AbstractModel
     public $IpAddressType;
 
     /**
+     * @var boolean 忽略删除保护。
+     */
+    public $SkipTerminationProtection;
+
+    /**
      * @param string $EndPointId 终端节点ID。可通过[DescribeVpcEndPoint](https://cloud.tencent.com/document/product/215/54679) 获取。
      * @param string $IpAddressType 协议类型，支持 Ipv4，Ipv6，默认 Ipv4。
+     * @param boolean $SkipTerminationProtection 忽略删除保护。
      */
     function __construct()
     {
@@ -60,6 +68,10 @@ class DeleteVpcEndPointRequest extends AbstractModel
 
         if (array_key_exists("IpAddressType",$param) and $param["IpAddressType"] !== null) {
             $this->IpAddressType = $param["IpAddressType"];
+        }
+
+        if (array_key_exists("SkipTerminationProtection",$param) and $param["SkipTerminationProtection"] !== null) {
+            $this->SkipTerminationProtection = $param["SkipTerminationProtection"];
         }
     }
 }

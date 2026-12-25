@@ -20,170 +20,186 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 创建cvm参数
  *
- * @method string getSourceInstanceId() 获取源CVM ID
- * @method void setSourceInstanceId(string $SourceInstanceId) 设置源CVM ID
- * @method string getInstanceChargeType() 获取实例计费模式
- * @method void setInstanceChargeType(string $InstanceChargeType) 设置实例计费模式
- * @method Placement getPlacement() 获取实例所在的位置。通过该参数可以指定实例所属可用区，所属项目等属性。
- * @method void setPlacement(Placement $Placement) 设置实例所在的位置。通过该参数可以指定实例所属可用区，所属项目等属性。
- * @method string getImageId() 获取镜像ID
- * @method void setImageId(string $ImageId) 设置镜像ID
- * @method DiskModel getSystemDisk() 获取指定系统盘规格
- * @method void setSystemDisk(DiskModel $SystemDisk) 设置指定系统盘规格
- * @method InstanceChargePrepaid getInstanceChargePrepaid() 获取预付费模式，即包年包月相关参数设置。通过该参数可以指定包年包月实例的购买时长、是否设置自动续费等属性。若指定实例的付费模式为预付费则该参数必传。
- * @method void setInstanceChargePrepaid(InstanceChargePrepaid $InstanceChargePrepaid) 设置预付费模式，即包年包月相关参数设置。通过该参数可以指定包年包月实例的购买时长、是否设置自动续费等属性。若指定实例的付费模式为预付费则该参数必传。
- * @method string getInstanceType() 获取实例类型
- * @method void setInstanceType(string $InstanceType) 设置实例类型
- * @method array getDataDisks() 获取指定数据盘规格列表
- * @method void setDataDisks(array $DataDisks) 设置指定数据盘规格列表
- * @method VirtualPrivateCloud getVirtualPrivateCloud() 获取私有网络相关信息配置
- * @method void setVirtualPrivateCloud(VirtualPrivateCloud $VirtualPrivateCloud) 设置私有网络相关信息配置
- * @method InternetAccessible getInternetAccessible() 获取公网带宽相关信息设置
- * @method void setInternetAccessible(InternetAccessible $InternetAccessible) 设置公网带宽相关信息设置
- * @method string getInstanceName() 获取实例显示名称。不传则新实例名为"未命名"。最大长度不能超60个字节。
- * @method void setInstanceName(string $InstanceName) 设置实例显示名称。不传则新实例名为"未命名"。最大长度不能超60个字节。
- * @method LoginSettings getLoginSettings() 获取实例登录设置
- * @method void setLoginSettings(LoginSettings $LoginSettings) 设置实例登录设置
- * @method EnhancedService getEnhancedService() 获取增强服务配置
- * @method void setEnhancedService(EnhancedService $EnhancedService) 设置增强服务配置
- * @method string getSpotPrice() 获取竞价实例最高出价
- * @method void setSpotPrice(string $SpotPrice) 设置竞价实例最高出价
- * @method string getHostName() 获取实例主机名
- * @method void setHostName(string $HostName) 设置实例主机名
- * @method string getUserData() 获取提供给实例使用的用户数据
- * @method void setUserData(string $UserData) 设置提供给实例使用的用户数据
- * @method array getDisasterRecoverGroupIds() 获取放置群组ID
- * @method void setDisasterRecoverGroupIds(array $DisasterRecoverGroupIds) 设置放置群组ID
- * @method string getStoppedMode() 获取关机计费模式，默认关机收费（KEEP_CHARGING / STOP_CHARGING），仅 CreateInstanceCopyPair 场景生效
- * @method void setStoppedMode(string $StoppedMode) 设置关机计费模式，默认关机收费（KEEP_CHARGING / STOP_CHARGING），仅 CreateInstanceCopyPair 场景生效
- * @method string getCopyPairId() 获取容灾演练使用的复制对ID，仅 CreateInstanceDrillPairs 场景生效
- * @method void setCopyPairId(string $CopyPairId) 设置容灾演练使用的复制对ID，仅 CreateInstanceDrillPairs 场景生效
- * @method string getRecoveryTime() 获取容灾演练的恢复时间点，仅 CreateInstanceDrillPairs 场景生效
- * @method void setRecoveryTime(string $RecoveryTime) 设置容灾演练的恢复时间点，仅 CreateInstanceDrillPairs 场景生效
+ * @method string getSourceInstanceId() 获取<p>源CVM ID</p>
+ * @method void setSourceInstanceId(string $SourceInstanceId) 设置<p>源CVM ID</p>
+ * @method string getInstanceChargeType() 获取<p>实例计费模式</p>
+ * @method void setInstanceChargeType(string $InstanceChargeType) 设置<p>实例计费模式</p>
+ * @method Placement getPlacement() 获取<p>实例所在的位置。通过该参数可以指定实例所属可用区，所属项目等属性。</p>
+ * @method void setPlacement(Placement $Placement) 设置<p>实例所在的位置。通过该参数可以指定实例所属可用区，所属项目等属性。</p>
+ * @method string getImageId() 获取<p>镜像ID</p>
+ * @method void setImageId(string $ImageId) 设置<p>镜像ID</p>
+ * @method DiskModel getSystemDisk() 获取<p>指定系统盘规格</p>
+ * @method void setSystemDisk(DiskModel $SystemDisk) 设置<p>指定系统盘规格</p>
+ * @method InstanceChargePrepaid getInstanceChargePrepaid() 获取<p>预付费模式，即包年包月相关参数设置。通过该参数可以指定包年包月实例的购买时长、是否设置自动续费等属性。若指定实例的付费模式为预付费则该参数必传。</p>
+ * @method void setInstanceChargePrepaid(InstanceChargePrepaid $InstanceChargePrepaid) 设置<p>预付费模式，即包年包月相关参数设置。通过该参数可以指定包年包月实例的购买时长、是否设置自动续费等属性。若指定实例的付费模式为预付费则该参数必传。</p>
+ * @method string getInstanceType() 获取<p>实例类型</p>
+ * @method void setInstanceType(string $InstanceType) 设置<p>实例类型</p>
+ * @method array getDataDisks() 获取<p>指定数据盘规格列表</p>
+ * @method void setDataDisks(array $DataDisks) 设置<p>指定数据盘规格列表</p>
+ * @method VirtualPrivateCloud getVirtualPrivateCloud() 获取<p>私有网络相关信息配置</p>
+ * @method void setVirtualPrivateCloud(VirtualPrivateCloud $VirtualPrivateCloud) 设置<p>私有网络相关信息配置</p>
+ * @method InternetAccessible getInternetAccessible() 获取<p>公网带宽相关信息设置</p>
+ * @method void setInternetAccessible(InternetAccessible $InternetAccessible) 设置<p>公网带宽相关信息设置</p>
+ * @method string getInstanceName() 获取<p>实例显示名称。不传则新实例名为&quot;未命名&quot;。最大长度不能超60个字节。</p>
+ * @method void setInstanceName(string $InstanceName) 设置<p>实例显示名称。不传则新实例名为&quot;未命名&quot;。最大长度不能超60个字节。</p>
+ * @method LoginSettings getLoginSettings() 获取<p>实例登录设置</p>
+ * @method void setLoginSettings(LoginSettings $LoginSettings) 设置<p>实例登录设置</p>
+ * @method EnhancedService getEnhancedService() 获取<p>增强服务配置</p>
+ * @method void setEnhancedService(EnhancedService $EnhancedService) 设置<p>增强服务配置</p>
+ * @method string getSpotPrice() 获取<p>竞价实例最高出价</p>
+ * @method void setSpotPrice(string $SpotPrice) 设置<p>竞价实例最高出价</p>
+ * @method string getHostName() 获取<p>实例主机名</p>
+ * @method void setHostName(string $HostName) 设置<p>实例主机名</p>
+ * @method string getUserData() 获取<p>提供给实例使用的用户数据</p>
+ * @method void setUserData(string $UserData) 设置<p>提供给实例使用的用户数据</p>
+ * @method array getDisasterRecoverGroupIds() 获取<p>放置群组ID</p>
+ * @method void setDisasterRecoverGroupIds(array $DisasterRecoverGroupIds) 设置<p>放置群组ID</p>
+ * @method string getStoppedMode() 获取<p>关机计费模式，默认关机收费（KEEP_CHARGING / STOP_CHARGING），仅 CreateInstanceCopyPair 场景生效</p>
+ * @method void setStoppedMode(string $StoppedMode) 设置<p>关机计费模式，默认关机收费（KEEP_CHARGING / STOP_CHARGING），仅 CreateInstanceCopyPair 场景生效</p>
+ * @method string getCopyPairId() 获取<p>容灾演练使用的复制对ID，仅 CreateInstanceDrillPairs 场景生效</p>
+ * @method void setCopyPairId(string $CopyPairId) 设置<p>容灾演练使用的复制对ID，仅 CreateInstanceDrillPairs 场景生效</p>
+ * @method string getRecoveryTime() 获取<p>容灾演练的恢复时间点，仅 CreateInstanceDrillPairs 场景生效</p>
+ * @method void setRecoveryTime(string $RecoveryTime) 设置<p>容灾演练的恢复时间点，仅 CreateInstanceDrillPairs 场景生效</p>
+ * @method array getDiskKmsInfos() 获取<p>创建复制对场景使用，目标端加密盘使用的 KMS ID 信息，只有生产端 CVM 包含加密盘时需要传。</p>
+ * @method void setDiskKmsInfos(array $DiskKmsInfos) 设置<p>创建复制对场景使用，目标端加密盘使用的 KMS ID 信息，只有生产端 CVM 包含加密盘时需要传。</p>
+ * @method array getSecurityGroupIds() 获取<p>实例所属安全组。若不指定该参数，则绑定指定项目下的默认安全组，如默认安全组不存在则将自动创建。</p>
+ * @method void setSecurityGroupIds(array $SecurityGroupIds) 设置<p>实例所属安全组。若不指定该参数，则绑定指定项目下的默认安全组，如默认安全组不存在则将自动创建。</p>
  */
 class CreateInstanceModel extends AbstractModel
 {
     /**
-     * @var string 源CVM ID
+     * @var string <p>源CVM ID</p>
      */
     public $SourceInstanceId;
 
     /**
-     * @var string 实例计费模式
+     * @var string <p>实例计费模式</p>
      */
     public $InstanceChargeType;
 
     /**
-     * @var Placement 实例所在的位置。通过该参数可以指定实例所属可用区，所属项目等属性。
+     * @var Placement <p>实例所在的位置。通过该参数可以指定实例所属可用区，所属项目等属性。</p>
      */
     public $Placement;
 
     /**
-     * @var string 镜像ID
+     * @var string <p>镜像ID</p>
      */
     public $ImageId;
 
     /**
-     * @var DiskModel 指定系统盘规格
+     * @var DiskModel <p>指定系统盘规格</p>
      */
     public $SystemDisk;
 
     /**
-     * @var InstanceChargePrepaid 预付费模式，即包年包月相关参数设置。通过该参数可以指定包年包月实例的购买时长、是否设置自动续费等属性。若指定实例的付费模式为预付费则该参数必传。
+     * @var InstanceChargePrepaid <p>预付费模式，即包年包月相关参数设置。通过该参数可以指定包年包月实例的购买时长、是否设置自动续费等属性。若指定实例的付费模式为预付费则该参数必传。</p>
      */
     public $InstanceChargePrepaid;
 
     /**
-     * @var string 实例类型
+     * @var string <p>实例类型</p>
      */
     public $InstanceType;
 
     /**
-     * @var array 指定数据盘规格列表
+     * @var array <p>指定数据盘规格列表</p>
      */
     public $DataDisks;
 
     /**
-     * @var VirtualPrivateCloud 私有网络相关信息配置
+     * @var VirtualPrivateCloud <p>私有网络相关信息配置</p>
      */
     public $VirtualPrivateCloud;
 
     /**
-     * @var InternetAccessible 公网带宽相关信息设置
+     * @var InternetAccessible <p>公网带宽相关信息设置</p>
      */
     public $InternetAccessible;
 
     /**
-     * @var string 实例显示名称。不传则新实例名为"未命名"。最大长度不能超60个字节。
+     * @var string <p>实例显示名称。不传则新实例名为&quot;未命名&quot;。最大长度不能超60个字节。</p>
      */
     public $InstanceName;
 
     /**
-     * @var LoginSettings 实例登录设置
+     * @var LoginSettings <p>实例登录设置</p>
      */
     public $LoginSettings;
 
     /**
-     * @var EnhancedService 增强服务配置
+     * @var EnhancedService <p>增强服务配置</p>
      */
     public $EnhancedService;
 
     /**
-     * @var string 竞价实例最高出价
+     * @var string <p>竞价实例最高出价</p>
      */
     public $SpotPrice;
 
     /**
-     * @var string 实例主机名
+     * @var string <p>实例主机名</p>
      */
     public $HostName;
 
     /**
-     * @var string 提供给实例使用的用户数据
+     * @var string <p>提供给实例使用的用户数据</p>
      */
     public $UserData;
 
     /**
-     * @var array 放置群组ID
+     * @var array <p>放置群组ID</p>
      */
     public $DisasterRecoverGroupIds;
 
     /**
-     * @var string 关机计费模式，默认关机收费（KEEP_CHARGING / STOP_CHARGING），仅 CreateInstanceCopyPair 场景生效
+     * @var string <p>关机计费模式，默认关机收费（KEEP_CHARGING / STOP_CHARGING），仅 CreateInstanceCopyPair 场景生效</p>
      */
     public $StoppedMode;
 
     /**
-     * @var string 容灾演练使用的复制对ID，仅 CreateInstanceDrillPairs 场景生效
+     * @var string <p>容灾演练使用的复制对ID，仅 CreateInstanceDrillPairs 场景生效</p>
      */
     public $CopyPairId;
 
     /**
-     * @var string 容灾演练的恢复时间点，仅 CreateInstanceDrillPairs 场景生效
+     * @var string <p>容灾演练的恢复时间点，仅 CreateInstanceDrillPairs 场景生效</p>
      */
     public $RecoveryTime;
 
     /**
-     * @param string $SourceInstanceId 源CVM ID
-     * @param string $InstanceChargeType 实例计费模式
-     * @param Placement $Placement 实例所在的位置。通过该参数可以指定实例所属可用区，所属项目等属性。
-     * @param string $ImageId 镜像ID
-     * @param DiskModel $SystemDisk 指定系统盘规格
-     * @param InstanceChargePrepaid $InstanceChargePrepaid 预付费模式，即包年包月相关参数设置。通过该参数可以指定包年包月实例的购买时长、是否设置自动续费等属性。若指定实例的付费模式为预付费则该参数必传。
-     * @param string $InstanceType 实例类型
-     * @param array $DataDisks 指定数据盘规格列表
-     * @param VirtualPrivateCloud $VirtualPrivateCloud 私有网络相关信息配置
-     * @param InternetAccessible $InternetAccessible 公网带宽相关信息设置
-     * @param string $InstanceName 实例显示名称。不传则新实例名为"未命名"。最大长度不能超60个字节。
-     * @param LoginSettings $LoginSettings 实例登录设置
-     * @param EnhancedService $EnhancedService 增强服务配置
-     * @param string $SpotPrice 竞价实例最高出价
-     * @param string $HostName 实例主机名
-     * @param string $UserData 提供给实例使用的用户数据
-     * @param array $DisasterRecoverGroupIds 放置群组ID
-     * @param string $StoppedMode 关机计费模式，默认关机收费（KEEP_CHARGING / STOP_CHARGING），仅 CreateInstanceCopyPair 场景生效
-     * @param string $CopyPairId 容灾演练使用的复制对ID，仅 CreateInstanceDrillPairs 场景生效
-     * @param string $RecoveryTime 容灾演练的恢复时间点，仅 CreateInstanceDrillPairs 场景生效
+     * @var array <p>创建复制对场景使用，目标端加密盘使用的 KMS ID 信息，只有生产端 CVM 包含加密盘时需要传。</p>
+     */
+    public $DiskKmsInfos;
+
+    /**
+     * @var array <p>实例所属安全组。若不指定该参数，则绑定指定项目下的默认安全组，如默认安全组不存在则将自动创建。</p>
+     */
+    public $SecurityGroupIds;
+
+    /**
+     * @param string $SourceInstanceId <p>源CVM ID</p>
+     * @param string $InstanceChargeType <p>实例计费模式</p>
+     * @param Placement $Placement <p>实例所在的位置。通过该参数可以指定实例所属可用区，所属项目等属性。</p>
+     * @param string $ImageId <p>镜像ID</p>
+     * @param DiskModel $SystemDisk <p>指定系统盘规格</p>
+     * @param InstanceChargePrepaid $InstanceChargePrepaid <p>预付费模式，即包年包月相关参数设置。通过该参数可以指定包年包月实例的购买时长、是否设置自动续费等属性。若指定实例的付费模式为预付费则该参数必传。</p>
+     * @param string $InstanceType <p>实例类型</p>
+     * @param array $DataDisks <p>指定数据盘规格列表</p>
+     * @param VirtualPrivateCloud $VirtualPrivateCloud <p>私有网络相关信息配置</p>
+     * @param InternetAccessible $InternetAccessible <p>公网带宽相关信息设置</p>
+     * @param string $InstanceName <p>实例显示名称。不传则新实例名为&quot;未命名&quot;。最大长度不能超60个字节。</p>
+     * @param LoginSettings $LoginSettings <p>实例登录设置</p>
+     * @param EnhancedService $EnhancedService <p>增强服务配置</p>
+     * @param string $SpotPrice <p>竞价实例最高出价</p>
+     * @param string $HostName <p>实例主机名</p>
+     * @param string $UserData <p>提供给实例使用的用户数据</p>
+     * @param array $DisasterRecoverGroupIds <p>放置群组ID</p>
+     * @param string $StoppedMode <p>关机计费模式，默认关机收费（KEEP_CHARGING / STOP_CHARGING），仅 CreateInstanceCopyPair 场景生效</p>
+     * @param string $CopyPairId <p>容灾演练使用的复制对ID，仅 CreateInstanceDrillPairs 场景生效</p>
+     * @param string $RecoveryTime <p>容灾演练的恢复时间点，仅 CreateInstanceDrillPairs 场景生效</p>
+     * @param array $DiskKmsInfos <p>创建复制对场景使用，目标端加密盘使用的 KMS ID 信息，只有生产端 CVM 包含加密盘时需要传。</p>
+     * @param array $SecurityGroupIds <p>实例所属安全组。若不指定该参数，则绑定指定项目下的默认安全组，如默认安全组不存在则将自动创建。</p>
      */
     function __construct()
     {
@@ -288,6 +304,19 @@ class CreateInstanceModel extends AbstractModel
 
         if (array_key_exists("RecoveryTime",$param) and $param["RecoveryTime"] !== null) {
             $this->RecoveryTime = $param["RecoveryTime"];
+        }
+
+        if (array_key_exists("DiskKmsInfos",$param) and $param["DiskKmsInfos"] !== null) {
+            $this->DiskKmsInfos = [];
+            foreach ($param["DiskKmsInfos"] as $key => $value){
+                $obj = new DiskKmsInfo();
+                $obj->deserialize($value);
+                array_push($this->DiskKmsInfos, $obj);
+            }
+        }
+
+        if (array_key_exists("SecurityGroupIds",$param) and $param["SecurityGroupIds"] !== null) {
+            $this->SecurityGroupIds = $param["SecurityGroupIds"];
         }
     }
 }

@@ -20,34 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyCosAuditMonitorAccount请求参数结构体
  *
- * @method string getResourceId() 获取资源id
- * @method void setResourceId(string $ResourceId) 设置资源id
- * @method array getMonitorAppIdSet() 获取需要监测的appid信息
- * @method void setMonitorAppIdSet(array $MonitorAppIdSet) 设置需要监测的appid信息
- * @method array getBindBucket() 获取选择存储桶映射关系
- * @method void setBindBucket(array $BindBucket) 设置选择存储桶映射关系
+ * @method string getResourceId() 获取<p>资源id</p>
+ * @method void setResourceId(string $ResourceId) 设置<p>资源id</p>
+ * @method array getMemberId() 获取<p>集团账号的成员id</p>
+ * @method void setMemberId(array $MemberId) 设置<p>集团账号的成员id</p>
+ * @method array getMonitorAppIdSet() 获取<p>需要监测的appid信息</p>
+ * @method void setMonitorAppIdSet(array $MonitorAppIdSet) 设置<p>需要监测的appid信息</p>
+ * @method array getBindBucket() 获取<p>选择存储桶映射关系</p>
+ * @method void setBindBucket(array $BindBucket) 设置<p>选择存储桶映射关系</p>
  */
 class ModifyCosAuditMonitorAccountRequest extends AbstractModel
 {
     /**
-     * @var string 资源id
+     * @var string <p>资源id</p>
      */
     public $ResourceId;
 
     /**
-     * @var array 需要监测的appid信息
+     * @var array <p>集团账号的成员id</p>
+     */
+    public $MemberId;
+
+    /**
+     * @var array <p>需要监测的appid信息</p>
      */
     public $MonitorAppIdSet;
 
     /**
-     * @var array 选择存储桶映射关系
+     * @var array <p>选择存储桶映射关系</p>
      */
     public $BindBucket;
 
     /**
-     * @param string $ResourceId 资源id
-     * @param array $MonitorAppIdSet 需要监测的appid信息
-     * @param array $BindBucket 选择存储桶映射关系
+     * @param string $ResourceId <p>资源id</p>
+     * @param array $MemberId <p>集团账号的成员id</p>
+     * @param array $MonitorAppIdSet <p>需要监测的appid信息</p>
+     * @param array $BindBucket <p>选择存储桶映射关系</p>
      */
     function __construct()
     {
@@ -64,6 +72,10 @@ class ModifyCosAuditMonitorAccountRequest extends AbstractModel
         }
         if (array_key_exists("ResourceId",$param) and $param["ResourceId"] !== null) {
             $this->ResourceId = $param["ResourceId"];
+        }
+
+        if (array_key_exists("MemberId",$param) and $param["MemberId"] !== null) {
+            $this->MemberId = $param["MemberId"];
         }
 
         if (array_key_exists("MonitorAppIdSet",$param) and $param["MonitorAppIdSet"] !== null) {

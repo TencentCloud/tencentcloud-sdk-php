@@ -20,26 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyPolicyStatus请求参数结构体
  *
- * @method array getPolicyIdSet() 获取策略id集合
- * @method void setPolicyIdSet(array $PolicyIdSet) 设置策略id集合
- * @method integer getStatus() 获取状态值
- * @method void setStatus(integer $Status) 设置状态值
+ * @method array getPolicyIdSet() 获取<p>策略id集合</p>
+ * @method void setPolicyIdSet(array $PolicyIdSet) 设置<p>策略id集合</p>
+ * @method integer getStatus() 获取<p>状态值</p>
+ * @method void setStatus(integer $Status) 设置<p>状态值</p>
+ * @method array getMemberId() 获取<p>集团账号的成员id</p>
+ * @method void setMemberId(array $MemberId) 设置<p>集团账号的成员id</p>
  */
 class ModifyPolicyStatusRequest extends AbstractModel
 {
     /**
-     * @var array 策略id集合
+     * @var array <p>策略id集合</p>
      */
     public $PolicyIdSet;
 
     /**
-     * @var integer 状态值
+     * @var integer <p>状态值</p>
      */
     public $Status;
 
     /**
-     * @param array $PolicyIdSet 策略id集合
-     * @param integer $Status 状态值
+     * @var array <p>集团账号的成员id</p>
+     */
+    public $MemberId;
+
+    /**
+     * @param array $PolicyIdSet <p>策略id集合</p>
+     * @param integer $Status <p>状态值</p>
+     * @param array $MemberId <p>集团账号的成员id</p>
      */
     function __construct()
     {
@@ -60,6 +68,10 @@ class ModifyPolicyStatusRequest extends AbstractModel
 
         if (array_key_exists("Status",$param) and $param["Status"] !== null) {
             $this->Status = $param["Status"];
+        }
+
+        if (array_key_exists("MemberId",$param) and $param["MemberId"] !== null) {
+            $this->MemberId = $param["MemberId"];
         }
     }
 }

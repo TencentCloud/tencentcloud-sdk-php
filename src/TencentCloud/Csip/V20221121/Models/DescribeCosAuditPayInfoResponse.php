@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeCosAuditPayInfo返回参数结构体
  *
- * @method CosAuditPayInfo getCosAuditPayInfo() 获取cos审计支付信息
- * @method void setCosAuditPayInfo(CosAuditPayInfo $CosAuditPayInfo) 设置cos审计支付信息
+ * @method CosAuditPayInfo getCosAuditPayInfo() 获取<p>cos审计支付信息</p>
+ * @method void setCosAuditPayInfo(CosAuditPayInfo $CosAuditPayInfo) 设置<p>cos审计支付信息</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeCosAuditPayInfoResponse extends AbstractModel
 {
     /**
-     * @var CosAuditPayInfo cos审计支付信息
+     * @var CosAuditPayInfo <p>cos审计支付信息</p>
      */
     public $CosAuditPayInfo;
 
@@ -38,7 +38,7 @@ class DescribeCosAuditPayInfoResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param CosAuditPayInfo $CosAuditPayInfo cos审计支付信息
+     * @param CosAuditPayInfo $CosAuditPayInfo <p>cos审计支付信息</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

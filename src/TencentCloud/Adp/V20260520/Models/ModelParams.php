@@ -52,12 +52,12 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setTemperature(float $Temperature) 设置<p>温度</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method integer getTopK() 获取<p>top_k</p>
+ * @method void setTopK(integer $TopK) 设置<p>top_k</p>
  * @method float getTopP() 获取<p>top_p</p>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setTopP(float $TopP) 设置<p>top_p</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getTopK() 获取<p>top_k</p>
- * @method void setTopK(integer $TopK) 设置<p>top_k</p>
  */
 class ModelParams extends AbstractModel
 {
@@ -118,15 +118,15 @@ class ModelParams extends AbstractModel
     public $Temperature;
 
     /**
+     * @var integer <p>top_k</p>
+     */
+    public $TopK;
+
+    /**
      * @var float <p>top_p</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TopP;
-
-    /**
-     * @var integer <p>top_k</p>
-     */
-    public $TopK;
 
     /**
      * @param string $DeepThinking <p>是否开启深度思考</p>
@@ -145,9 +145,9 @@ class ModelParams extends AbstractModel
      * @param array $StopSequenceList <p>停止序列</p>
      * @param float $Temperature <p>温度</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $TopK <p>top_k</p>
      * @param float $TopP <p>top_p</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $TopK <p>top_k</p>
      */
     function __construct()
     {
@@ -202,12 +202,12 @@ class ModelParams extends AbstractModel
             $this->Temperature = $param["Temperature"];
         }
 
-        if (array_key_exists("TopP",$param) and $param["TopP"] !== null) {
-            $this->TopP = $param["TopP"];
-        }
-
         if (array_key_exists("TopK",$param) and $param["TopK"] !== null) {
             $this->TopK = $param["TopK"];
+        }
+
+        if (array_key_exists("TopP",$param) and $param["TopP"] !== null) {
+            $this->TopP = $param["TopP"];
         }
     }
 }

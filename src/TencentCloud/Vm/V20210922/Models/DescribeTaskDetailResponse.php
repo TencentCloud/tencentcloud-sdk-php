@@ -66,6 +66,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setVideoSegments(array $VideoSegments) 设置<p>该字段用于返回视频中视频切片审核的结果</p>
  * @method array getHitSnippetInfos() 获取<p>命中信息</p>
  * @method void setHitSnippetInfos(array $HitSnippetInfos) 设置<p>命中信息</p>
+ * @method string getBizTag() 获取<p>业务自定义Tag</p>
+ * @method void setBizTag(string $BizTag) 设置<p>业务自定义Tag</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
@@ -187,6 +189,11 @@ class DescribeTaskDetailResponse extends AbstractModel
     public $HitSnippetInfos;
 
     /**
+     * @var string <p>业务自定义Tag</p>
+     */
+    public $BizTag;
+
+    /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     public $RequestId;
@@ -215,6 +222,7 @@ class DescribeTaskDetailResponse extends AbstractModel
      * @param SegmentCosUrlList $SegmentCosUrlList <p>该字段用于返回检测结果明细数据相关的cos url</p>
      * @param array $VideoSegments <p>该字段用于返回视频中视频切片审核的结果</p>
      * @param array $HitSnippetInfos <p>命中信息</p>
+     * @param string $BizTag <p>业务自定义Tag</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -353,6 +361,10 @@ class DescribeTaskDetailResponse extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->HitSnippetInfos, $obj);
             }
+        }
+
+        if (array_key_exists("BizTag",$param) and $param["BizTag"] !== null) {
+            $this->BizTag = $param["BizTag"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

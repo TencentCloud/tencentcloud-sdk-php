@@ -20,26 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteCosPolicy请求参数结构体
  *
- * @method array getPolicyIdSet() 获取要删除的策略集合
- * @method void setPolicyIdSet(array $PolicyIdSet) 设置要删除的策略集合
- * @method integer getIsDeleteAll() 获取是否删除所有
- * @method void setIsDeleteAll(integer $IsDeleteAll) 设置是否删除所有
+ * @method array getMemberId() 获取<p>集团账号的成员id</p>
+ * @method void setMemberId(array $MemberId) 设置<p>集团账号的成员id</p>
+ * @method array getPolicyIdSet() 获取<p>要删除的策略集合</p>
+ * @method void setPolicyIdSet(array $PolicyIdSet) 设置<p>要删除的策略集合</p>
+ * @method integer getIsDeleteAll() 获取<p>是否删除所有</p>
+ * @method void setIsDeleteAll(integer $IsDeleteAll) 设置<p>是否删除所有</p>
  */
 class DeleteCosPolicyRequest extends AbstractModel
 {
     /**
-     * @var array 要删除的策略集合
+     * @var array <p>集团账号的成员id</p>
+     */
+    public $MemberId;
+
+    /**
+     * @var array <p>要删除的策略集合</p>
      */
     public $PolicyIdSet;
 
     /**
-     * @var integer 是否删除所有
+     * @var integer <p>是否删除所有</p>
      */
     public $IsDeleteAll;
 
     /**
-     * @param array $PolicyIdSet 要删除的策略集合
-     * @param integer $IsDeleteAll 是否删除所有
+     * @param array $MemberId <p>集团账号的成员id</p>
+     * @param array $PolicyIdSet <p>要删除的策略集合</p>
+     * @param integer $IsDeleteAll <p>是否删除所有</p>
      */
     function __construct()
     {
@@ -54,6 +62,10 @@ class DeleteCosPolicyRequest extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("MemberId",$param) and $param["MemberId"] !== null) {
+            $this->MemberId = $param["MemberId"];
+        }
+
         if (array_key_exists("PolicyIdSet",$param) and $param["PolicyIdSet"] !== null) {
             $this->PolicyIdSet = $param["PolicyIdSet"];
         }

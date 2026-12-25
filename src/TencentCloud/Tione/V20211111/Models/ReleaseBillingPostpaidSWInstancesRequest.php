@@ -20,17 +20,33 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ReleaseBillingPostpaidSWInstances请求参数结构体
  *
+ * @method string getResourceGroupId() 获取资源组ID
+ * @method void setResourceGroupId(string $ResourceGroupId) 设置资源组ID
+ * @method array getInstanceIds() 获取纳管节点列表
+ * @method void setInstanceIds(array $InstanceIds) 设置纳管节点列表
  * @method string getTiProjectId() 获取<p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
  * @method void setTiProjectId(string $TiProjectId) 设置<p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
  */
 class ReleaseBillingPostpaidSWInstancesRequest extends AbstractModel
 {
     /**
+     * @var string 资源组ID
+     */
+    public $ResourceGroupId;
+
+    /**
+     * @var array 纳管节点列表
+     */
+    public $InstanceIds;
+
+    /**
      * @var string <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
      */
     public $TiProjectId;
 
     /**
+     * @param string $ResourceGroupId 资源组ID
+     * @param array $InstanceIds 纳管节点列表
      * @param string $TiProjectId <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
      */
     function __construct()
@@ -46,6 +62,14 @@ class ReleaseBillingPostpaidSWInstancesRequest extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("ResourceGroupId",$param) and $param["ResourceGroupId"] !== null) {
+            $this->ResourceGroupId = $param["ResourceGroupId"];
+        }
+
+        if (array_key_exists("InstanceIds",$param) and $param["InstanceIds"] !== null) {
+            $this->InstanceIds = $param["InstanceIds"];
+        }
+
         if (array_key_exists("TiProjectId",$param) and $param["TiProjectId"] !== null) {
             $this->TiProjectId = $param["TiProjectId"];
         }

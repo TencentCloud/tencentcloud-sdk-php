@@ -26,6 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setTextIdentifyStatus(integer $TextIdentifyStatus) 设置<p>文本识别状态</p>
  * @method integer getImageIdentifyStatus() 获取<p>图片识别状态</p>
  * @method void setImageIdentifyStatus(integer $ImageIdentifyStatus) 设置<p>图片识别状态</p>
+ * @method array getMemberId() 获取<p>集团账号的成员id</p>
+ * @method void setMemberId(array $MemberId) 设置<p>集团账号的成员id</p>
  */
 class ModifyCosAuditObjectIdentifyStatusRequest extends AbstractModel
 {
@@ -45,9 +47,15 @@ class ModifyCosAuditObjectIdentifyStatusRequest extends AbstractModel
     public $ImageIdentifyStatus;
 
     /**
+     * @var array <p>集团账号的成员id</p>
+     */
+    public $MemberId;
+
+    /**
      * @param string $ResourceId <p>资源id</p>
      * @param integer $TextIdentifyStatus <p>文本识别状态</p>
      * @param integer $ImageIdentifyStatus <p>图片识别状态</p>
+     * @param array $MemberId <p>集团账号的成员id</p>
      */
     function __construct()
     {
@@ -72,6 +80,10 @@ class ModifyCosAuditObjectIdentifyStatusRequest extends AbstractModel
 
         if (array_key_exists("ImageIdentifyStatus",$param) and $param["ImageIdentifyStatus"] !== null) {
             $this->ImageIdentifyStatus = $param["ImageIdentifyStatus"];
+        }
+
+        if (array_key_exists("MemberId",$param) and $param["MemberId"] !== null) {
+            $this->MemberId = $param["MemberId"];
         }
     }
 }

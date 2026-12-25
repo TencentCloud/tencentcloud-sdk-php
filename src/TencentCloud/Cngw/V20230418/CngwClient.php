@@ -23,8 +23,12 @@ use TencentCloud\Common\Credential;
 use TencentCloud\Cngw\V20230418\Models as Models;
 
 /**
+ * @method Models\AddAIGWAuthResourceToConsumerResponse AddAIGWAuthResourceToConsumer(Models\AddAIGWAuthResourceToConsumerRequest $req) 批量授权指定消费者可访问的资源列表
+ * @method Models\AddAIGWConsumerAuthToResourceResponse AddAIGWConsumerAuthToResource(Models\AddAIGWConsumerAuthToResourceRequest $req) 将消费者（Consumer）授权到指定资源，实现消费者维度认证。
+ * @method Models\AddCloudNativeAPIGatewayAuthResourceToConsumerGroupResponse AddCloudNativeAPIGatewayAuthResourceToConsumerGroup(Models\AddCloudNativeAPIGatewayAuthResourceToConsumerGroupRequest $req) 消费者组添加授权资源
  * @method Models\AddCloudNativeAPIGatewayConsumerGroupAuthResponse AddCloudNativeAPIGatewayConsumerGroupAuth(Models\AddCloudNativeAPIGatewayConsumerGroupAuthRequest $req) 为资源（模型 API / MCP Server）添加消费者组授权。
  * @method Models\AddCloudNativeAPIGatewayConsumerInGroupResponse AddCloudNativeAPIGatewayConsumerInGroup(Models\AddCloudNativeAPIGatewayConsumerInGroupRequest $req) 将消费者添加到消费者组。
+ * @method Models\AddCloudNativeAPIGatewayToolsToMCPToolGroupResponse AddCloudNativeAPIGatewayToolsToMCPToolGroup(Models\AddCloudNativeAPIGatewayToolsToMCPToolGroupRequest $req) 添加Tools到MCP Tool分组
  * @method Models\ApplyCloudNativeAPIGatewayLLMCacheResponse ApplyCloudNativeAPIGatewayLLMCache(Models\ApplyCloudNativeAPIGatewayLLMCacheRequest $req) 创建 模型API 缓存策略
  * @method Models\BindCloudNativeAPIGatewaySecretKeyResponse BindCloudNativeAPIGatewaySecretKey(Models\BindCloudNativeAPIGatewaySecretKeyRequest $req) 添加密钥与资源的引用关系接口
 【消费者批量自动分配 API Key｜修改：内部并发/配额逻辑，字段不变】ResourceType=Consumer 时与批量预留共用实例写锁，单消费者绑定配额使用当前锁定读。仍按原 SecretKeyId、ResourceIds 绑定；消费者目标最多一个，单密钥不能同时绑定多个消费者，成功仍返回 Result=true。此入口不新增 OperationDenied.BatchKeyPending；该错误属于下述四个变更入口的保护逻辑。
@@ -38,19 +42,23 @@ use TencentCloud\Cngw\V20230418\Models as Models;
  * @method Models\CreateAIGWCustomGuardrailPolicyResponse CreateAIGWCustomGuardrailPolicy(Models\CreateAIGWCustomGuardrailPolicyRequest $req) 创建自定义安全服务策略。支持按方向审核、外部鉴权、送审窗口与优先级。3.9.9 起每个资源每项能力合计最多绑定 50 条策略，PII 按日志和转发分别计数。相同资源与策略重复绑定不重复占用。超过上限返回 LimitExceeded.LimitExceeded。
  * @method Models\CreateAIGWLLMAutoRouteRecommendationResponse CreateAIGWLLMAutoRouteRecommendation(Models\CreateAIGWLLMAutoRouteRecommendationRequest $req) 创建指定网关实例的 AUTO 路由推荐。
  * @method Models\CreateAIGWMAGResponse CreateAIGWMAG(Models\CreateAIGWMAGRequest $req) 创建AI网关模型访问组。
+ * @method Models\CreateCloudNativeAPIGatewayResponse CreateCloudNativeAPIGateway(Models\CreateCloudNativeAPIGatewayRequest $req) 创建云原生API网关实例
  * @method Models\CreateCloudNativeAPIGatewayAIQuotaResponse CreateCloudNativeAPIGatewayAIQuota(Models\CreateCloudNativeAPIGatewayAIQuotaRequest $req) 创建AI网关配额
 
 支持消费者和消费者组配额。组配额要求网关版本不低于 3.9.8、组处于 active 且不是系统未分组节点；允许超过上下级预算建议保存。
  * @method Models\CreateCloudNativeAPIGatewayAIServiceSourceResponse CreateCloudNativeAPIGatewayAIServiceSource(Models\CreateCloudNativeAPIGatewayAIServiceSourceRequest $req) 创建云原生网关AI服务来源
+ * @method Models\CreateCloudNativeAPIGatewayCertificateResponse CreateCloudNativeAPIGatewayCertificate(Models\CreateCloudNativeAPIGatewayCertificateRequest $req) 创建云原生网关证书
  * @method Models\CreateCloudNativeAPIGatewayConsumerResponse CreateCloudNativeAPIGatewayConsumer(Models\CreateCloudNativeAPIGatewayConsumerRequest $req) 创建AI网关消费者。
 【消费者 API Key 有效期 v1.0.7】SecretBindType=AutoGenerate 时 AutoSecretKey 支持可选 Validity，期限规则与单条创建一致。Explicit Existing/None 禁止传 AutoSecretKey；省略 SecretBindType 沿用旧绑定推断，不处理 AutoSecretKey。返回 ID 为消费者 ID，不是密钥 ID。
  * @method Models\CreateCloudNativeAPIGatewayConsumerGroupResponse CreateCloudNativeAPIGatewayConsumerGroup(Models\CreateCloudNativeAPIGatewayConsumerGroupRequest $req) 创建AI 网关消费者组
  * @method Models\CreateCloudNativeAPIGatewayLLMModelAPIResponse CreateCloudNativeAPIGatewayLLMModelAPI(Models\CreateCloudNativeAPIGatewayLLMModelAPIRequest $req) 创建 LLM 模型 API。AUTO 智能路由可通过 ModelServiceRoute.AutoRouteConfig.CompressionEnabled 开启智能压缩，要求 Chat 场景、网关不低于 3.9.9 且具备上下文压缩能力。CompressionStatus、CompressionError 为只读查询字段，提交时忽略。敏感信息路由可通过 SensitiveWordRoute.PolicyIds 引用已启用且覆盖该模型 API 的内容安全策略。
+ * @method Models\CreateCloudNativeAPIGatewayLLMModelAPIBindModelServiceResponse CreateCloudNativeAPIGatewayLLMModelAPIBindModelService(Models\CreateCloudNativeAPIGatewayLLMModelAPIBindModelServiceRequest $req) 创建模型 API 和模型服务的关联关系
  * @method Models\CreateCloudNativeAPIGatewayLLMModelPriceResponse CreateCloudNativeAPIGatewayLLMModelPrice(Models\CreateCloudNativeAPIGatewayLLMModelPriceRequest $req) 创建AI网关模型单价配置
  * @method Models\CreateCloudNativeAPIGatewayLLMModelServiceResponse CreateCloudNativeAPIGatewayLLMModelService(Models\CreateCloudNativeAPIGatewayLLMModelServiceRequest $req) 创建指定网关实例内的 LLM 模型服务。同一网关下 Name 唯一。可为明确请求 gzip 的供应商选择是否关闭上游压缩协商。
  * @method Models\CreateCloudNativeAPIGatewayMCPRouteResponse CreateCloudNativeAPIGatewayMCPRoute(Models\CreateCloudNativeAPIGatewayMCPRouteRequest $req) 上传插件前置操作，获取COS相关信息
  * @method Models\CreateCloudNativeAPIGatewayMCPServerResponse CreateCloudNativeAPIGatewayMCPServer(Models\CreateCloudNativeAPIGatewayMCPServerRequest $req) 创建AI网关MCP Server
  * @method Models\CreateCloudNativeAPIGatewayMCPToolResponse CreateCloudNativeAPIGatewayMCPTool(Models\CreateCloudNativeAPIGatewayMCPToolRequest $req) 创建AI网关MCP Tool
+ * @method Models\CreateCloudNativeAPIGatewayMCPToolGroupResponse CreateCloudNativeAPIGatewayMCPToolGroup(Models\CreateCloudNativeAPIGatewayMCPToolGroupRequest $req) 创建MCP Tool分组
  * @method Models\CreateCloudNativeAPIGatewaySecretKeyResponse CreateCloudNativeAPIGatewaySecretKey(Models\CreateCloudNativeAPIGatewaySecretKeyRequest $req) 创建消费者密钥。
 【消费者批量自动分配 API Key｜修改：内部并发/配额逻辑，字段不变】消费者密钥单条创建在事务中使用与批量预留相同的实例写锁，配额检查使用当前锁定读，避免单条与批量并发绕过配额。仍是单条创建；原 GenerateType、请求字段、既有配额错误语义及 Result.Success/ID 不变，不增加 ConsumerIds/ClientToken。
 【消费者 API Key 有效期 v1.0.7】私有消费者 ApiKey 新增可选 Validity。网关版本 >=3.9.9 省略时默认 90 个自然日、Asia/Shanghai；显式 Permanent 表示永久，旧版本省略保持永久、显式传入拒绝。System 新 Key 初始化一次性明文展示机会；Custom/KMS 不授予展示机会。有限期 KMS 依赖服务端同步能力。
@@ -60,10 +68,12 @@ use TencentCloud\Cngw\V20230418\Models as Models;
 本产品为 cngw，版本为 2023-04-18。公共参数及签名按云 API 规范配置；在 API Explorer 选择目标环境，示例正文仅为业务参数，中文诊断示例以公共参数 Language=zh-CN 为前提。响应业务字段统一位于 Response.Result，Response.RequestId 为云 API 请求 ID；HTTP 成功不代表 Result.Success=true。示例 ID、域名和鉴权值均为占位内容，须替换为实际值。
  * @method Models\DeleteAIGWLLMCustomModelResponse DeleteAIGWLLMCustomModel(Models\DeleteAIGWLLMCustomModelRequest $req) 删除指定网关实例下的自定义模型。
  * @method Models\DeleteAIGWMAGResponse DeleteAIGWMAG(Models\DeleteAIGWMAGRequest $req) 删除AI网关模型访问组。
+ * @method Models\DeleteCloudNativeAPIGatewayResponse DeleteCloudNativeAPIGateway(Models\DeleteCloudNativeAPIGatewayRequest $req) 删除云原生API网关实例
  * @method Models\DeleteCloudNativeAPIGatewayAIQuotaResponse DeleteCloudNativeAPIGatewayAIQuota(Models\DeleteCloudNativeAPIGatewayAIQuotaRequest $req) 删除AI网关配额
 
 按规则 Id 删除 Consumer 或 ConsumerGroup 配额；组织失效后仍可删除其规则。成功无业务 Result 字段。
  * @method Models\DeleteCloudNativeAPIGatewayAIServiceSourceResponse DeleteCloudNativeAPIGatewayAIServiceSource(Models\DeleteCloudNativeAPIGatewayAIServiceSourceRequest $req) 删除云原生网关AI服务来源
+ * @method Models\DeleteCloudNativeAPIGatewayCertificateResponse DeleteCloudNativeAPIGatewayCertificate(Models\DeleteCloudNativeAPIGatewayCertificateRequest $req) 删除云原生网关证书
  * @method Models\DeleteCloudNativeAPIGatewayConsumerResponse DeleteCloudNativeAPIGatewayConsumer(Models\DeleteCloudNativeAPIGatewayConsumerRequest $req) 删除AI 网关消费者（被绑定到消费者组/密钥时需先解绑）。
  * @method Models\DeleteCloudNativeAPIGatewayConsumerGroupResponse DeleteCloudNativeAPIGatewayConsumerGroup(Models\DeleteCloudNativeAPIGatewayConsumerGroupRequest $req) 删除AI网关消费者组
 
@@ -71,11 +81,13 @@ use TencentCloud\Cngw\V20230418\Models as Models;
  * @method Models\DeleteCloudNativeAPIGatewayIPRestrictionResponse DeleteCloudNativeAPIGatewayIPRestriction(Models\DeleteCloudNativeAPIGatewayIPRestrictionRequest $req) 删除云原生网关访问控制
  * @method Models\DeleteCloudNativeAPIGatewayLLMCacheResponse DeleteCloudNativeAPIGatewayLLMCache(Models\DeleteCloudNativeAPIGatewayLLMCacheRequest $req) 删除模型API 缓存策略
  * @method Models\DeleteCloudNativeAPIGatewayLLMModelAPIResponse DeleteCloudNativeAPIGatewayLLMModelAPI(Models\DeleteCloudNativeAPIGatewayLLMModelAPIRequest $req) 删除 LLM 模型 API。
+ * @method Models\DeleteCloudNativeAPIGatewayLLMModelAPIBindModelServiceResponse DeleteCloudNativeAPIGatewayLLMModelAPIBindModelService(Models\DeleteCloudNativeAPIGatewayLLMModelAPIBindModelServiceRequest $req) 删除模型 API 和模型服务的关联关系
  * @method Models\DeleteCloudNativeAPIGatewayLLMModelPriceResponse DeleteCloudNativeAPIGatewayLLMModelPrice(Models\DeleteCloudNativeAPIGatewayLLMModelPriceRequest $req) 删除AI网关LLM模型单价配置
  * @method Models\DeleteCloudNativeAPIGatewayLLMModelServiceResponse DeleteCloudNativeAPIGatewayLLMModelService(Models\DeleteCloudNativeAPIGatewayLLMModelServiceRequest $req) 删除 LLM 模型服务（被模型 API 绑定时需先解绑）。
  * @method Models\DeleteCloudNativeAPIGatewayMCPRouteResponse DeleteCloudNativeAPIGatewayMCPRoute(Models\DeleteCloudNativeAPIGatewayMCPRouteRequest $req) 上传插件前置操作，获取COS相关信息
  * @method Models\DeleteCloudNativeAPIGatewayMCPServerResponse DeleteCloudNativeAPIGatewayMCPServer(Models\DeleteCloudNativeAPIGatewayMCPServerRequest $req) 删除AI网关MCP服务
  * @method Models\DeleteCloudNativeAPIGatewayMCPToolResponse DeleteCloudNativeAPIGatewayMCPTool(Models\DeleteCloudNativeAPIGatewayMCPToolRequest $req) 删除AI网关MCP Tool
+ * @method Models\DeleteCloudNativeAPIGatewayMCPToolGroupResponse DeleteCloudNativeAPIGatewayMCPToolGroup(Models\DeleteCloudNativeAPIGatewayMCPToolGroupRequest $req) 删除MCP Tool 分组
  * @method Models\DeleteCloudNativeAPIGatewayMCPToolVersionResponse DeleteCloudNativeAPIGatewayMCPToolVersion(Models\DeleteCloudNativeAPIGatewayMCPToolVersionRequest $req) 修改云原生智能网关MCP Tool
  * @method Models\DeleteCloudNativeAPIGatewaySecretKeyResponse DeleteCloudNativeAPIGatewaySecretKey(Models\DeleteCloudNativeAPIGatewaySecretKeyRequest $req) 删除消费者密钥（被绑定时需先解绑）。
 【消费者批量自动分配 API Key｜修改：新增未完成批次保护，字段不变】目标密钥属于批次且对应项处于 Pending/Running/Reconciling 时，删除返回 OperationDenied.BatchKeyPending。完成后仍执行原绑定/依赖删除检查；原 GatewayId/SecretKeyId 不变，成功不新增业务 Result。删除已生成密钥不改写批次历史成功，
@@ -104,6 +116,7 @@ use TencentCloud\Cngw\V20230418\Models as Models;
  * @method Models\DescribeAIGWMAGResponse DescribeAIGWMAG(Models\DescribeAIGWMAGRequest $req) 查询模型访问组详情。
  * @method Models\DescribeAIGWMAGListResponse DescribeAIGWMAGList(Models\DescribeAIGWMAGListRequest $req) 查询模型访问组列表。
  * @method Models\DescribeCNGWServicesWithRoutesResponse DescribeCNGWServicesWithRoutes(Models\DescribeCNGWServicesWithRoutesRequest $req) 查询云原生网关服务和路由列表
+ * @method Models\DescribeCloudNativeAPIGatewayResponse DescribeCloudNativeAPIGateway(Models\DescribeCloudNativeAPIGatewayRequest $req) 获取云原生API网关实例信息
  * @method Models\DescribeCloudNativeAPIGatewayAIQuotaResponse DescribeCloudNativeAPIGatewayAIQuota(Models\DescribeCloudNativeAPIGatewayAIQuotaRequest $req) 查询AI网关配额
 
 支持 ConsumerGroup 配额，返回 ConsumerGroupPath、ConsumerGroupActive 及实际用量；失效组的规则仍可查询。
@@ -111,12 +124,18 @@ use TencentCloud\Cngw\V20230418\Models as Models;
 
 支持按 ConsumerGroup 查询组自身配额，默认仍只查询 Consumer；返回组路径、有效状态及实际用量。上下级关联配额请使用 DescribeAIGWConsumerGroupAIQuotaList。
  * @method Models\DescribeCloudNativeAPIGatewayAIServiceSourceListResponse DescribeCloudNativeAPIGatewayAIServiceSourceList(Models\DescribeCloudNativeAPIGatewayAIServiceSourceListRequest $req) 查询云原生网关AI服务来源
+ * @method Models\DescribeCloudNativeAPIGatewayCertificateDetailsResponse DescribeCloudNativeAPIGatewayCertificateDetails(Models\DescribeCloudNativeAPIGatewayCertificateDetailsRequest $req) 查询云原生网关单个证书详情
+ * @method Models\DescribeCloudNativeAPIGatewayCertificatesResponse DescribeCloudNativeAPIGatewayCertificates(Models\DescribeCloudNativeAPIGatewayCertificatesRequest $req) 查询云原生网关证书列表
  * @method Models\DescribeCloudNativeAPIGatewayConsumerResponse DescribeCloudNativeAPIGatewayConsumer(Models\DescribeCloudNativeAPIGatewayConsumerRequest $req) 查询云原生消费者详情
 
 组织架构扩展：保留原消费者详情与完整字段，ConsumerGroups 补齐对应组织成员关系；同步成员保持目录归属隔离。
  * @method Models\DescribeCloudNativeAPIGatewayConsumerGroupResponse DescribeCloudNativeAPIGatewayConsumerGroup(Models\DescribeCloudNativeAPIGatewayConsumerGroupRequest $req) 查询消费者组详情。
 
 组织架构扩展：ConsumerGroupId 同时支持原 cg-* 和组织部门 UUID；保留状态、数量、时间和描述逻辑。原普通组状态为 Enable/Disable，目录部门状态为 active/disabled/soft_deleted。
+ * @method Models\DescribeCloudNativeAPIGatewayConsumerGroupListResponse DescribeCloudNativeAPIGatewayConsumerGroupList(Models\DescribeCloudNativeAPIGatewayConsumerGroupListRequest $req) 查询消费者组平铺列表。普通查询在 GatewayVersion≥3.9.8 的 AI 网关中合并存量组、自定义部门和已配置同步源的部门（含暂停源）；其他网关保留原查询。默认排除系统根、未归属、软删除及旧组的重复投影，Status=soft_deleted 可显式查询暂留部门。UseToBind=true 或指定 ResourceId 时仍只查询原授权消费者组。统一分页顺序：存量组原 id 倒序、自定义部门、按 SourceId 字典序的同步部门；各来源内按 Name、ExternalId、ID 升序。组织变化导致本次查询无法一致读取时返回 OperationDenied（OrganizationSnapshotChanged），应重试本次请求。不新增 Revision 或跨请求快照保证。新行为需配套发布管控及 Kong common 插件。
+ * @method Models\DescribeCloudNativeAPIGatewayConsumerListResponse DescribeCloudNativeAPIGatewayConsumerList(Models\DescribeCloudNativeAPIGatewayConsumerListRequest $req) 查询消费者列表。
+
+组织架构扩展：支持 SyncSourceId、WithoutSyncSource、Origin、Status；Origin 使用 manual/sync，Status 使用 active/disabled/soft_deleted。保留原筛选、分页、返回模型及字段。
  * @method Models\DescribeCloudNativeAPIGatewayIPRestrictionResponse DescribeCloudNativeAPIGatewayIPRestriction(Models\DescribeCloudNativeAPIGatewayIPRestrictionRequest $req) 查询云原生网关访问控制
  * @method Models\DescribeCloudNativeAPIGatewayLLMCacheResponse DescribeCloudNativeAPIGatewayLLMCache(Models\DescribeCloudNativeAPIGatewayLLMCacheRequest $req) 查询 模型API 缓存策略
  * @method Models\DescribeCloudNativeAPIGatewayLLMCacheListResponse DescribeCloudNativeAPIGatewayLLMCacheList(Models\DescribeCloudNativeAPIGatewayLLMCacheListRequest $req) 分页查询模型API缓存策略列表
@@ -126,6 +145,9 @@ use TencentCloud\Cngw\V20230418\Models as Models;
  * @method Models\DescribeCloudNativeAPIGatewayLLMModelPriceListResponse DescribeCloudNativeAPIGatewayLLMModelPriceList(Models\DescribeCloudNativeAPIGatewayLLMModelPriceListRequest $req) 查询 AI 网关LLM模型单价列表
  * @method Models\DescribeCloudNativeAPIGatewayLLMModelServiceResponse DescribeCloudNativeAPIGatewayLLMModelService(Models\DescribeCloudNativeAPIGatewayLLMModelServiceRequest $req) 查询单个 LLM 模型服务详情。
  * @method Models\DescribeCloudNativeAPIGatewayLLMModelServicesResponse DescribeCloudNativeAPIGatewayLLMModelServices(Models\DescribeCloudNativeAPIGatewayLLMModelServicesRequest $req) 查询 LLM 模型服务列表。
+ * @method Models\DescribeCloudNativeAPIGatewayLLMParamRewritesV2Response DescribeCloudNativeAPIGatewayLLMParamRewritesV2(Models\DescribeCloudNativeAPIGatewayLLMParamRewritesV2Request $req) 查询指定模型 API 或模型服务的有序参数改写规则。
+
+资源上仍是旧结构时，本次响应转换成有序规则返回，不会改写已保存的配置。未配置或配置不可读时不返回 Result。Schema 为 v2。Legacy 为 true 表示该配置或动作来自旧结构。
  * @method Models\DescribeCloudNativeAPIGatewayLLMTokenUsageListResponse DescribeCloudNativeAPIGatewayLLMTokenUsageList(Models\DescribeCloudNativeAPIGatewayLLMTokenUsageListRequest $req) 查询 AI 网关 Token 用量列表。网关版本不低于 3.9.8 且 Dimension=ConsumerGroup 时，未指定节点筛选则列出 Kong CP 当前目录的全部真实节点，包含同步、自定义、禁用及保留中的软删节点，排除合成展示节点。按当前名称、节点 UUID 升序，先分页节点再查询历史指标；无调用节点仍返回，Token 与请求数补零。节点指标包含历史下属，同一请求可计入多个组行，不能逐行相加作为网关总量。 网关版本不低于 3.9.8 时，所有支持维度的消费者组筛选统一为 ConsumerGroupId / ConsumerGroupName，均按历史归属查询；旧 OrganizationNodeId / OrganizationNodeName 筛选不再接受。
  * @method Models\DescribeCloudNativeAPIGatewayLLMTokenUsageStatisticsResponse DescribeCloudNativeAPIGatewayLLMTokenUsageStatistics(Models\DescribeCloudNativeAPIGatewayLLMTokenUsageStatisticsRequest $req) 查询 AI 网关 Token 用量汇总。网关版本不低于 3.9.8 且 Dimension=ConsumerGroup 时，按历史归属对日志并集去重统计；无节点筛选则查询全部成功归属且祖先集合非空的日志，不依赖当前组织目录候选。返回一份汇总，TopConsumers 为空数组。 网关版本不低于 3.9.8 时，所有支持维度的消费者组筛选统一为 ConsumerGroupId / ConsumerGroupName，均按历史归属查询；旧 OrganizationNodeId / OrganizationNodeName 筛选不再接受。
  * @method Models\DescribeCloudNativeAPIGatewayMCPRouteListResponse DescribeCloudNativeAPIGatewayMCPRouteList(Models\DescribeCloudNativeAPIGatewayMCPRouteListRequest $req) 上传插件前置操作，获取COS相关信息
@@ -135,6 +157,8 @@ use TencentCloud\Cngw\V20230418\Models as Models;
  * @method Models\DescribeCloudNativeAPIGatewayMCPServerListResponse DescribeCloudNativeAPIGatewayMCPServerList(Models\DescribeCloudNativeAPIGatewayMCPServerListRequest $req) AI网关查询MCP服务列表
  * @method Models\DescribeCloudNativeAPIGatewayMCPToolResponse DescribeCloudNativeAPIGatewayMCPTool(Models\DescribeCloudNativeAPIGatewayMCPToolRequest $req) 查看AI网关MCP Tool
  * @method Models\DescribeCloudNativeAPIGatewayMCPToolACLListResponse DescribeCloudNativeAPIGatewayMCPToolACLList(Models\DescribeCloudNativeAPIGatewayMCPToolACLListRequest $req) 查询云原生网关 MCP Server 下所有 Tool 的 ACL 状态一览（含 Server ACLType 回显）。
+ * @method Models\DescribeCloudNativeAPIGatewayMCPToolGroupResponse DescribeCloudNativeAPIGatewayMCPToolGroup(Models\DescribeCloudNativeAPIGatewayMCPToolGroupRequest $req) 查询MCP Tool分组的详情
+ * @method Models\DescribeCloudNativeAPIGatewayMCPToolGroupToolListResponse DescribeCloudNativeAPIGatewayMCPToolGroupToolList(Models\DescribeCloudNativeAPIGatewayMCPToolGroupToolListRequest $req) 查询MCP Tool分组内 Tool 列表（分页）
  * @method Models\DescribeCloudNativeAPIGatewayMCPToolImportTaskResponse DescribeCloudNativeAPIGatewayMCPToolImportTask(Models\DescribeCloudNativeAPIGatewayMCPToolImportTaskRequest $req) 查询批量导入MCP Tools的任务进度
  * @method Models\DescribeCloudNativeAPIGatewayMCPToolListResponse DescribeCloudNativeAPIGatewayMCPToolList(Models\DescribeCloudNativeAPIGatewayMCPToolListRequest $req) 查询 AI 网关MCP Tool 列表
  * @method Models\DescribeCloudNativeAPIGatewayMCPToolVersionResponse DescribeCloudNativeAPIGatewayMCPToolVersion(Models\DescribeCloudNativeAPIGatewayMCPToolVersionRequest $req) 修改云原生智能网关MCP Tool
@@ -156,15 +180,22 @@ use TencentCloud\Cngw\V20230418\Models as Models;
  * @method Models\ModifyAIGWCustomGuardrailPolicyResponse ModifyAIGWCustomGuardrailPolicy(Models\ModifyAIGWCustomGuardrailPolicyRequest $req) 修改自定义安全服务策略。支持按方向审核、外部鉴权、送审窗口与优先级。3.9.9 起每个资源每项能力合计最多绑定 50 条策略，PII 按日志和转发分别计数。相同资源与策略重复绑定不重复占用。超过上限返回 LimitExceeded.LimitExceeded。
  * @method Models\ModifyAIGWLLMModelAPIIPRestrictionResponse ModifyAIGWLLMModelAPIIPRestriction(Models\ModifyAIGWLLMModelAPIIPRestrictionRequest $req) 为指定模型 API 启用、更新或关闭 IP 黑白名单。启用时须提供名单类型和 IP 地址列表。每次请求整体覆盖原配置。
  * @method Models\ModifyAIGWMAGResponse ModifyAIGWMAG(Models\ModifyAIGWMAGRequest $req) 修改AI网关模型访问组。
+ * @method Models\ModifyCloudNativeAPIGatewayResponse ModifyCloudNativeAPIGateway(Models\ModifyCloudNativeAPIGatewayRequest $req) 修改云原生API网关实例基础信息
  * @method Models\ModifyCloudNativeAPIGatewayAIQuotaResponse ModifyCloudNativeAPIGatewayAIQuota(Models\ModifyCloudNativeAPIGatewayAIQuotaRequest $req) 修改AI网关配额
 
 根据规则 Id 修改，不能更换资源绑定。除 GatewayId、Id 外均可选；仅停用时可清理失效组规则。ConsumerGroup 只支持 Reject，修改规则不强校验上下级分配预算。
  * @method Models\ModifyCloudNativeAPIGatewayAIServiceSourceResponse ModifyCloudNativeAPIGatewayAIServiceSource(Models\ModifyCloudNativeAPIGatewayAIServiceSourceRequest $req) 修改云原生网关AI服务来源
+ * @method Models\ModifyCloudNativeAPIGatewayCertificateResponse ModifyCloudNativeAPIGatewayCertificate(Models\ModifyCloudNativeAPIGatewayCertificateRequest $req) 本接口用于更新云原生API网关中的SSL/TLS证书。支持两种证书来源：
+- SSL平台证书（ssl）：通过指定CertId更新，证书由SSL证书平台统一管理
+- 自定义证书（native）：通过直接上传证书私钥（Key）和证书PEM内容（Crt）进行更新
+
+更新证书后，网关会自动加载新证书配置，已有路由的HTTPS配置不受影响。如需修改证书的绑定域名或名称，请使用UpdateCloudNativeAPIGatewayCertificateInfo接口。
  * @method Models\ModifyCloudNativeAPIGatewayConsumerResponse ModifyCloudNativeAPIGatewayConsumer(Models\ModifyCloudNativeAPIGatewayConsumerRequest $req) 修改AI网关消费者
  * @method Models\ModifyCloudNativeAPIGatewayConsumerGroupResponse ModifyCloudNativeAPIGatewayConsumerGroup(Models\ModifyCloudNativeAPIGatewayConsumerGroupRequest $req) 修改消费者组。
  * @method Models\ModifyCloudNativeAPIGatewayLLMModelAPIResponse ModifyCloudNativeAPIGatewayLLMModelAPI(Models\ModifyCloudNativeAPIGatewayLLMModelAPIRequest $req) 修改 LLM 模型 API。AUTO 智能路由可通过 ModelServiceRoute.AutoRouteConfig.CompressionEnabled 开启智能压缩，要求 Chat 场景、网关不低于 3.9.9 且具备上下文压缩能力。CompressionStatus、CompressionError 为只读查询字段，提交时忽略。敏感信息路由可通过 SensitiveWordRoute.PolicyIds 引用已启用且覆盖该模型 API 的内容安全策略。
  * @method Models\ModifyCloudNativeAPIGatewayLLMModelPriceResponse ModifyCloudNativeAPIGatewayLLMModelPrice(Models\ModifyCloudNativeAPIGatewayLLMModelPriceRequest $req) 修改 LLM 模型单价配置
  * @method Models\ModifyCloudNativeAPIGatewayLLMModelServiceResponse ModifyCloudNativeAPIGatewayLLMModelService(Models\ModifyCloudNativeAPIGatewayLLMModelServiceRequest $req) 更新指定网关实例内的 LLM 模型服务，可调整该服务向上游请求压缩响应的协商方式。
+ * @method Models\ModifyCloudNativeAPIGatewayLLMParamRewritesV2Response ModifyCloudNativeAPIGatewayLLMParamRewritesV2(Models\ModifyCloudNativeAPIGatewayLLMParamRewritesV2Request $req) 编辑配置参数改写规则
  * @method Models\ModifyCloudNativeAPIGatewayMCPRouteResponse ModifyCloudNativeAPIGatewayMCPRoute(Models\ModifyCloudNativeAPIGatewayMCPRouteRequest $req) 上传插件前置操作，获取COS相关信息
  * @method Models\ModifyCloudNativeAPIGatewayMCPRouteStatusResponse ModifyCloudNativeAPIGatewayMCPRouteStatus(Models\ModifyCloudNativeAPIGatewayMCPRouteStatusRequest $req) 上传插件前置操作，获取COS相关信息
  * @method Models\ModifyCloudNativeAPIGatewayMCPServerResponse ModifyCloudNativeAPIGatewayMCPServer(Models\ModifyCloudNativeAPIGatewayMCPServerRequest $req) 修改MCP服务配置
@@ -173,12 +204,17 @@ use TencentCloud\Cngw\V20230418\Models as Models;
  * @method Models\ModifyCloudNativeAPIGatewayMCPServerStatusResponse ModifyCloudNativeAPIGatewayMCPServerStatus(Models\ModifyCloudNativeAPIGatewayMCPServerStatusRequest $req) 创建AI 网关MCP Server
  * @method Models\ModifyCloudNativeAPIGatewayMCPToolResponse ModifyCloudNativeAPIGatewayMCPTool(Models\ModifyCloudNativeAPIGatewayMCPToolRequest $req) 修改AI网关MCP Tool
  * @method Models\ModifyCloudNativeAPIGatewayMCPToolACLResponse ModifyCloudNativeAPIGatewayMCPToolACL(Models\ModifyCloudNativeAPIGatewayMCPToolACLRequest $req) 修改 MCP Server Tool ACL
+ * @method Models\ModifyCloudNativeAPIGatewayMCPToolGroupResponse ModifyCloudNativeAPIGatewayMCPToolGroup(Models\ModifyCloudNativeAPIGatewayMCPToolGroupRequest $req) 修改MCP Tool分组的信息
  * @method Models\ModifyCloudNativeAPIGatewayMCPToolStatusResponse ModifyCloudNativeAPIGatewayMCPToolStatus(Models\ModifyCloudNativeAPIGatewayMCPToolStatusRequest $req) AI网关修改MCP Tool上下线状态
  * @method Models\ModifyCloudNativeAPIGatewaySecretKeyResponse ModifyCloudNativeAPIGatewaySecretKey(Models\ModifyCloudNativeAPIGatewaySecretKeyRequest $req) 修改AI网关密钥
 【消费者批量自动分配 API Key｜修改：新增未完成批次保护，字段不变】目标密钥属于批次且对应项处于 Pending/Running/Reconciling 时，编辑返回 OperationDenied.BatchKeyPending，提示等待批次完成。其他情况继续原编辑校验和行为；原 GatewayId/SecretKeyId/Name/Description 不变，成功不新增业务 Result。
 【消费者 API Key 有效期 v1.0.7】本接口仅修改名称/描述，Name 仍必填；不接受任意 Validity 字段（含 null），修改有效期请调用 ModifyAIGWConsumerSecretKeyValidity。
+ * @method Models\RemoveAIGWAuthResourceFromConsumerResponse RemoveAIGWAuthResourceFromConsumer(Models\RemoveAIGWAuthResourceFromConsumerRequest $req) 批量解除消费者与资源的授权关系
+ * @method Models\RemoveAIGWConsumerAuthFromResourceResponse RemoveAIGWConsumerAuthFromResource(Models\RemoveAIGWConsumerAuthFromResourceRequest $req) 解除消费者与指定资源的认证授权关系。
+ * @method Models\RemoveCloudNativeAPIGatewayAuthResourceFromConsumerGroupResponse RemoveCloudNativeAPIGatewayAuthResourceFromConsumerGroup(Models\RemoveCloudNativeAPIGatewayAuthResourceFromConsumerGroupRequest $req) 消费者组移除授权资源
  * @method Models\RemoveCloudNativeAPIGatewayConsumerGroupAuthResponse RemoveCloudNativeAPIGatewayConsumerGroupAuth(Models\RemoveCloudNativeAPIGatewayConsumerGroupAuthRequest $req) 从资源（模型 API / MCP Server）移除消费者组授权。
  * @method Models\RemoveCloudNativeAPIGatewayConsumerInGroupResponse RemoveCloudNativeAPIGatewayConsumerInGroup(Models\RemoveCloudNativeAPIGatewayConsumerInGroupRequest $req) 将消费者从消费者组移除。
+ * @method Models\RemoveCloudNativeAPIGatewayToolsFromMCPToolGroupResponse RemoveCloudNativeAPIGatewayToolsFromMCPToolGroup(Models\RemoveCloudNativeAPIGatewayToolsFromMCPToolGroupRequest $req) 移除MCP Tool分组的Tools
  * @method Models\RollbackCloudNativeAPIGatewayMCPToolVersionResponse RollbackCloudNativeAPIGatewayMCPToolVersion(Models\RollbackCloudNativeAPIGatewayMCPToolVersionRequest $req) 修改云原生智能网关MCP Tool
  * @method Models\UnbindCloudNativeAPIGatewaySecretKeyResponse UnbindCloudNativeAPIGatewaySecretKey(Models\UnbindCloudNativeAPIGatewaySecretKeyRequest $req) 解绑密钥
 【消费者批量自动分配 API Key｜修改：新增未完成批次保护，字段不变】目标密钥属于批次且对应项处于 Pending/Running/Reconciling 时，解绑返回 OperationDenied.BatchKeyPending。完成后继续原解绑；原 GatewayId/SecretKeyId/ResourceType/ResourceIds 不变，成功不新增业务 Result。解绑不改写批次历史成功，

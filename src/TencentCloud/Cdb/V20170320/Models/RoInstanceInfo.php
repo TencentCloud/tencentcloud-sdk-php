@@ -20,202 +20,202 @@ use TencentCloud\Common\AbstractModel;
 /**
  * RO实例的详细信息
  *
- * @method string getMasterInstanceId() 获取RO组对应的主实例的ID
- * @method void setMasterInstanceId(string $MasterInstanceId) 设置RO组对应的主实例的ID
- * @method string getRoStatus() 获取RO实例在RO组内的状态，可能的值：online-在线，offline-下线
- * @method void setRoStatus(string $RoStatus) 设置RO实例在RO组内的状态，可能的值：online-在线，offline-下线
- * @method string getOfflineTime() 获取RO实例在RO组内上一次下线的时间
- * @method void setOfflineTime(string $OfflineTime) 设置RO实例在RO组内上一次下线的时间
- * @method integer getWeight() 获取RO实例在RO组内的权重
- * @method void setWeight(integer $Weight) 设置RO实例在RO组内的权重
- * @method string getRegion() 获取RO实例所在区域名称，如ap-shanghai
- * @method void setRegion(string $Region) 设置RO实例所在区域名称，如ap-shanghai
- * @method string getZone() 获取RO可用区的正式名称，如 ap-shanghai-2
- * @method void setZone(string $Zone) 设置RO可用区的正式名称，如 ap-shanghai-2
- * @method string getInstanceId() 获取RO实例ID，格式如：cdbro-c1nl9rpv
- * @method void setInstanceId(string $InstanceId) 设置RO实例ID，格式如：cdbro-c1nl9rpv
- * @method integer getStatus() 获取RO实例状态，可能返回值：0-创建中，1-运行中，3-异地RO（仅在使用DescribeDBInstances查询主实例信息时，返回值中异地RO的状态恒等于3，其他场景下无此值），4-删除中
- * @method void setStatus(integer $Status) 设置RO实例状态，可能返回值：0-创建中，1-运行中，3-异地RO（仅在使用DescribeDBInstances查询主实例信息时，返回值中异地RO的状态恒等于3，其他场景下无此值），4-删除中
- * @method integer getInstanceType() 获取实例类型，可能返回值：1-主实例，2-灾备实例，3-只读实例
- * @method void setInstanceType(integer $InstanceType) 设置实例类型，可能返回值：1-主实例，2-灾备实例，3-只读实例
- * @method string getInstanceName() 获取RO实例名称
- * @method void setInstanceName(string $InstanceName) 设置RO实例名称
- * @method integer getHourFeeStatus() 获取按量计费状态，可能的取值：1-正常，2-欠费
- * @method void setHourFeeStatus(integer $HourFeeStatus) 设置按量计费状态，可能的取值：1-正常，2-欠费
- * @method integer getTaskStatus() 获取RO实例任务状态，可能返回值：<br>0-没有任务<br>1-升级中<br>2-数据导入中<br>3-开放Slave中<br>4-外网访问开通中<br>5-批量操作执行中<br>6-回档中<br>7-外网访问关闭中<br>8-密码修改中<br>9-实例名修改中<br>10-重启中<br>12-自建迁移中<br>13-删除库表中<br>14-灾备实例创建同步中
- * @method void setTaskStatus(integer $TaskStatus) 设置RO实例任务状态，可能返回值：<br>0-没有任务<br>1-升级中<br>2-数据导入中<br>3-开放Slave中<br>4-外网访问开通中<br>5-批量操作执行中<br>6-回档中<br>7-外网访问关闭中<br>8-密码修改中<br>9-实例名修改中<br>10-重启中<br>12-自建迁移中<br>13-删除库表中<br>14-灾备实例创建同步中
- * @method integer getMemory() 获取RO实例内存大小，单位：MB
- * @method void setMemory(integer $Memory) 设置RO实例内存大小，单位：MB
- * @method integer getVolume() 获取RO实例硬盘大小，单位：GB
- * @method void setVolume(integer $Volume) 设置RO实例硬盘大小，单位：GB
- * @method integer getQps() 获取每次查询数量
- * @method void setQps(integer $Qps) 设置每次查询数量
- * @method string getVip() 获取RO实例的内网IP地址
- * @method void setVip(string $Vip) 设置RO实例的内网IP地址
- * @method integer getVport() 获取RO实例访问端口
- * @method void setVport(integer $Vport) 设置RO实例访问端口
- * @method integer getVpcId() 获取RO实例所在私有网络ID
- * @method void setVpcId(integer $VpcId) 设置RO实例所在私有网络ID
- * @method integer getSubnetId() 获取RO实例所在私有网络子网ID
- * @method void setSubnetId(integer $SubnetId) 设置RO实例所在私有网络子网ID
- * @method string getDeviceType() 获取RO实例规格描述，目前可取值 CUSTOM
- * @method void setDeviceType(string $DeviceType) 设置RO实例规格描述，目前可取值 CUSTOM
- * @method string getEngineVersion() 获取RO实例数据库引擎版本，可能返回值：5.1、5.5、5.6、5.7、8.0
- * @method void setEngineVersion(string $EngineVersion) 设置RO实例数据库引擎版本，可能返回值：5.1、5.5、5.6、5.7、8.0
- * @method string getDeadlineTime() 获取RO实例到期时间，时间格式：yyyy-mm-dd hh:mm:ss，如实例为按量计费模式，则此字段值为0000-00-00 00:00:00
- * @method void setDeadlineTime(string $DeadlineTime) 设置RO实例到期时间，时间格式：yyyy-mm-dd hh:mm:ss，如实例为按量计费模式，则此字段值为0000-00-00 00:00:00
- * @method integer getPayType() 获取RO实例计费类型，可能返回值：0-包年包月，1-按量计费，2-后付费月结
- * @method void setPayType(integer $PayType) 设置RO实例计费类型，可能返回值：0-包年包月，1-按量计费，2-后付费月结
- * @method string getReplicationStatus() 获取RO延迟复制状态。
- * @method void setReplicationStatus(string $ReplicationStatus) 设置RO延迟复制状态。
+ * @method string getMasterInstanceId() 获取<p>RO组对应的主实例的ID</p>
+ * @method void setMasterInstanceId(string $MasterInstanceId) 设置<p>RO组对应的主实例的ID</p>
+ * @method string getRoStatus() 获取<p>RO实例在RO组内的状态，可能的值：online-在线，offline-下线</p>
+ * @method void setRoStatus(string $RoStatus) 设置<p>RO实例在RO组内的状态，可能的值：online-在线，offline-下线</p>
+ * @method string getOfflineTime() 获取<p>RO实例在RO组内上一次下线的时间</p>
+ * @method void setOfflineTime(string $OfflineTime) 设置<p>RO实例在RO组内上一次下线的时间</p>
+ * @method integer getWeight() 获取<p>RO实例在RO组内的权重</p>
+ * @method void setWeight(integer $Weight) 设置<p>RO实例在RO组内的权重</p>
+ * @method string getRegion() 获取<p>RO实例所在区域名称，如ap-shanghai</p>
+ * @method void setRegion(string $Region) 设置<p>RO实例所在区域名称，如ap-shanghai</p>
+ * @method string getZone() 获取<p>RO可用区的正式名称，如 ap-shanghai-2</p>
+ * @method void setZone(string $Zone) 设置<p>RO可用区的正式名称，如 ap-shanghai-2</p>
+ * @method string getInstanceId() 获取<p>RO实例ID，格式如：cdbro-c1nl9rpv</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>RO实例ID，格式如：cdbro-c1nl9rpv</p>
+ * @method integer getStatus() 获取<p>RO实例状态，可能返回值：0-创建中，1-运行中，3-异地RO（仅在使用DescribeDBInstances查询主实例信息时，返回值中异地RO的状态恒等于3，其他场景下无此值），4-删除中</p>
+ * @method void setStatus(integer $Status) 设置<p>RO实例状态，可能返回值：0-创建中，1-运行中，3-异地RO（仅在使用DescribeDBInstances查询主实例信息时，返回值中异地RO的状态恒等于3，其他场景下无此值），4-删除中</p>
+ * @method integer getInstanceType() 获取<p>实例类型，可能返回值：1-主实例，2-灾备实例，3-只读实例</p>
+ * @method void setInstanceType(integer $InstanceType) 设置<p>实例类型，可能返回值：1-主实例，2-灾备实例，3-只读实例</p>
+ * @method string getInstanceName() 获取<p>RO实例名称</p>
+ * @method void setInstanceName(string $InstanceName) 设置<p>RO实例名称</p>
+ * @method integer getHourFeeStatus() 获取<p>按量计费状态，可能的取值：1-正常，2-欠费</p>
+ * @method void setHourFeeStatus(integer $HourFeeStatus) 设置<p>按量计费状态，可能的取值：1-正常，2-欠费</p>
+ * @method integer getTaskStatus() 获取<p>RO实例任务状态，可能返回值：<br>0-没有任务<br>1-升级中<br>2-数据导入中<br>3-开放Slave中<br>4-外网访问开通中<br>5-批量操作执行中<br>6-回档中<br>7-外网访问关闭中<br>8-密码修改中<br>9-实例名修改中<br>10-重启中<br>12-自建迁移中<br>13-删除库表中<br>14-灾备实例创建同步中</p>
+ * @method void setTaskStatus(integer $TaskStatus) 设置<p>RO实例任务状态，可能返回值：<br>0-没有任务<br>1-升级中<br>2-数据导入中<br>3-开放Slave中<br>4-外网访问开通中<br>5-批量操作执行中<br>6-回档中<br>7-外网访问关闭中<br>8-密码修改中<br>9-实例名修改中<br>10-重启中<br>12-自建迁移中<br>13-删除库表中<br>14-灾备实例创建同步中</p>
+ * @method integer getMemory() 获取<p>RO实例内存大小，单位：MB</p>
+ * @method void setMemory(integer $Memory) 设置<p>RO实例内存大小，单位：MB</p>
+ * @method integer getVolume() 获取<p>RO实例硬盘大小，单位：GB</p>
+ * @method void setVolume(integer $Volume) 设置<p>RO实例硬盘大小，单位：GB</p>
+ * @method integer getQps() 获取<p>每次查询数量</p>
+ * @method void setQps(integer $Qps) 设置<p>每次查询数量</p>
+ * @method string getVip() 获取<p>RO实例的内网IP地址</p>
+ * @method void setVip(string $Vip) 设置<p>RO实例的内网IP地址</p>
+ * @method integer getVport() 获取<p>RO实例访问端口</p>
+ * @method void setVport(integer $Vport) 设置<p>RO实例访问端口</p>
+ * @method integer getVpcId() 获取<p>RO实例所在私有网络ID</p>
+ * @method void setVpcId(integer $VpcId) 设置<p>RO实例所在私有网络ID</p>
+ * @method integer getSubnetId() 获取<p>RO实例所在私有网络子网ID</p>
+ * @method void setSubnetId(integer $SubnetId) 设置<p>RO实例所在私有网络子网ID</p>
+ * @method string getDeviceType() 获取<p>RO实例规格描述，目前可取值 CUSTOM</p>
+ * @method void setDeviceType(string $DeviceType) 设置<p>RO实例规格描述，目前可取值 CUSTOM</p>
+ * @method string getEngineVersion() 获取<p>RO实例数据库引擎版本，可能返回值：5.1、5.5、5.6、5.7、8.0</p>
+ * @method void setEngineVersion(string $EngineVersion) 设置<p>RO实例数据库引擎版本，可能返回值：5.1、5.5、5.6、5.7、8.0</p>
+ * @method string getDeadlineTime() 获取<p>RO实例到期时间，时间格式：yyyy-mm-dd hh:mm:ss，如实例为按量计费模式，则此字段值为0000-00-00 00:00:00</p>
+ * @method void setDeadlineTime(string $DeadlineTime) 设置<p>RO实例到期时间，时间格式：yyyy-mm-dd hh:mm:ss，如实例为按量计费模式，则此字段值为0000-00-00 00:00:00</p>
+ * @method integer getPayType() 获取<p>RO实例计费类型，可能返回值：0-包年包月，1-按量计费，2-后付费月结</p>
+ * @method void setPayType(integer $PayType) 设置<p>RO实例计费类型，可能返回值：0-包年包月，1-按量计费，2-后付费月结</p>
+ * @method string getReplicationStatus() 获取<p>RO延迟复制状态。</p>
+ * @method void setReplicationStatus(string $ReplicationStatus) 设置<p>RO延迟复制状态。</p>
  */
 class RoInstanceInfo extends AbstractModel
 {
     /**
-     * @var string RO组对应的主实例的ID
+     * @var string <p>RO组对应的主实例的ID</p>
      */
     public $MasterInstanceId;
 
     /**
-     * @var string RO实例在RO组内的状态，可能的值：online-在线，offline-下线
+     * @var string <p>RO实例在RO组内的状态，可能的值：online-在线，offline-下线</p>
      */
     public $RoStatus;
 
     /**
-     * @var string RO实例在RO组内上一次下线的时间
+     * @var string <p>RO实例在RO组内上一次下线的时间</p>
      */
     public $OfflineTime;
 
     /**
-     * @var integer RO实例在RO组内的权重
+     * @var integer <p>RO实例在RO组内的权重</p>
      */
     public $Weight;
 
     /**
-     * @var string RO实例所在区域名称，如ap-shanghai
+     * @var string <p>RO实例所在区域名称，如ap-shanghai</p>
      */
     public $Region;
 
     /**
-     * @var string RO可用区的正式名称，如 ap-shanghai-2
+     * @var string <p>RO可用区的正式名称，如 ap-shanghai-2</p>
      */
     public $Zone;
 
     /**
-     * @var string RO实例ID，格式如：cdbro-c1nl9rpv
+     * @var string <p>RO实例ID，格式如：cdbro-c1nl9rpv</p>
      */
     public $InstanceId;
 
     /**
-     * @var integer RO实例状态，可能返回值：0-创建中，1-运行中，3-异地RO（仅在使用DescribeDBInstances查询主实例信息时，返回值中异地RO的状态恒等于3，其他场景下无此值），4-删除中
+     * @var integer <p>RO实例状态，可能返回值：0-创建中，1-运行中，3-异地RO（仅在使用DescribeDBInstances查询主实例信息时，返回值中异地RO的状态恒等于3，其他场景下无此值），4-删除中</p>
      */
     public $Status;
 
     /**
-     * @var integer 实例类型，可能返回值：1-主实例，2-灾备实例，3-只读实例
+     * @var integer <p>实例类型，可能返回值：1-主实例，2-灾备实例，3-只读实例</p>
      */
     public $InstanceType;
 
     /**
-     * @var string RO实例名称
+     * @var string <p>RO实例名称</p>
      */
     public $InstanceName;
 
     /**
-     * @var integer 按量计费状态，可能的取值：1-正常，2-欠费
+     * @var integer <p>按量计费状态，可能的取值：1-正常，2-欠费</p>
      */
     public $HourFeeStatus;
 
     /**
-     * @var integer RO实例任务状态，可能返回值：<br>0-没有任务<br>1-升级中<br>2-数据导入中<br>3-开放Slave中<br>4-外网访问开通中<br>5-批量操作执行中<br>6-回档中<br>7-外网访问关闭中<br>8-密码修改中<br>9-实例名修改中<br>10-重启中<br>12-自建迁移中<br>13-删除库表中<br>14-灾备实例创建同步中
+     * @var integer <p>RO实例任务状态，可能返回值：<br>0-没有任务<br>1-升级中<br>2-数据导入中<br>3-开放Slave中<br>4-外网访问开通中<br>5-批量操作执行中<br>6-回档中<br>7-外网访问关闭中<br>8-密码修改中<br>9-实例名修改中<br>10-重启中<br>12-自建迁移中<br>13-删除库表中<br>14-灾备实例创建同步中</p>
      */
     public $TaskStatus;
 
     /**
-     * @var integer RO实例内存大小，单位：MB
+     * @var integer <p>RO实例内存大小，单位：MB</p>
      */
     public $Memory;
 
     /**
-     * @var integer RO实例硬盘大小，单位：GB
+     * @var integer <p>RO实例硬盘大小，单位：GB</p>
      */
     public $Volume;
 
     /**
-     * @var integer 每次查询数量
+     * @var integer <p>每次查询数量</p>
      */
     public $Qps;
 
     /**
-     * @var string RO实例的内网IP地址
+     * @var string <p>RO实例的内网IP地址</p>
      */
     public $Vip;
 
     /**
-     * @var integer RO实例访问端口
+     * @var integer <p>RO实例访问端口</p>
      */
     public $Vport;
 
     /**
-     * @var integer RO实例所在私有网络ID
+     * @var integer <p>RO实例所在私有网络ID</p>
      */
     public $VpcId;
 
     /**
-     * @var integer RO实例所在私有网络子网ID
+     * @var integer <p>RO实例所在私有网络子网ID</p>
      */
     public $SubnetId;
 
     /**
-     * @var string RO实例规格描述，目前可取值 CUSTOM
+     * @var string <p>RO实例规格描述，目前可取值 CUSTOM</p>
      */
     public $DeviceType;
 
     /**
-     * @var string RO实例数据库引擎版本，可能返回值：5.1、5.5、5.6、5.7、8.0
+     * @var string <p>RO实例数据库引擎版本，可能返回值：5.1、5.5、5.6、5.7、8.0</p>
      */
     public $EngineVersion;
 
     /**
-     * @var string RO实例到期时间，时间格式：yyyy-mm-dd hh:mm:ss，如实例为按量计费模式，则此字段值为0000-00-00 00:00:00
+     * @var string <p>RO实例到期时间，时间格式：yyyy-mm-dd hh:mm:ss，如实例为按量计费模式，则此字段值为0000-00-00 00:00:00</p>
      */
     public $DeadlineTime;
 
     /**
-     * @var integer RO实例计费类型，可能返回值：0-包年包月，1-按量计费，2-后付费月结
+     * @var integer <p>RO实例计费类型，可能返回值：0-包年包月，1-按量计费，2-后付费月结</p>
      */
     public $PayType;
 
     /**
-     * @var string RO延迟复制状态。
+     * @var string <p>RO延迟复制状态。</p>
      */
     public $ReplicationStatus;
 
     /**
-     * @param string $MasterInstanceId RO组对应的主实例的ID
-     * @param string $RoStatus RO实例在RO组内的状态，可能的值：online-在线，offline-下线
-     * @param string $OfflineTime RO实例在RO组内上一次下线的时间
-     * @param integer $Weight RO实例在RO组内的权重
-     * @param string $Region RO实例所在区域名称，如ap-shanghai
-     * @param string $Zone RO可用区的正式名称，如 ap-shanghai-2
-     * @param string $InstanceId RO实例ID，格式如：cdbro-c1nl9rpv
-     * @param integer $Status RO实例状态，可能返回值：0-创建中，1-运行中，3-异地RO（仅在使用DescribeDBInstances查询主实例信息时，返回值中异地RO的状态恒等于3，其他场景下无此值），4-删除中
-     * @param integer $InstanceType 实例类型，可能返回值：1-主实例，2-灾备实例，3-只读实例
-     * @param string $InstanceName RO实例名称
-     * @param integer $HourFeeStatus 按量计费状态，可能的取值：1-正常，2-欠费
-     * @param integer $TaskStatus RO实例任务状态，可能返回值：<br>0-没有任务<br>1-升级中<br>2-数据导入中<br>3-开放Slave中<br>4-外网访问开通中<br>5-批量操作执行中<br>6-回档中<br>7-外网访问关闭中<br>8-密码修改中<br>9-实例名修改中<br>10-重启中<br>12-自建迁移中<br>13-删除库表中<br>14-灾备实例创建同步中
-     * @param integer $Memory RO实例内存大小，单位：MB
-     * @param integer $Volume RO实例硬盘大小，单位：GB
-     * @param integer $Qps 每次查询数量
-     * @param string $Vip RO实例的内网IP地址
-     * @param integer $Vport RO实例访问端口
-     * @param integer $VpcId RO实例所在私有网络ID
-     * @param integer $SubnetId RO实例所在私有网络子网ID
-     * @param string $DeviceType RO实例规格描述，目前可取值 CUSTOM
-     * @param string $EngineVersion RO实例数据库引擎版本，可能返回值：5.1、5.5、5.6、5.7、8.0
-     * @param string $DeadlineTime RO实例到期时间，时间格式：yyyy-mm-dd hh:mm:ss，如实例为按量计费模式，则此字段值为0000-00-00 00:00:00
-     * @param integer $PayType RO实例计费类型，可能返回值：0-包年包月，1-按量计费，2-后付费月结
-     * @param string $ReplicationStatus RO延迟复制状态。
+     * @param string $MasterInstanceId <p>RO组对应的主实例的ID</p>
+     * @param string $RoStatus <p>RO实例在RO组内的状态，可能的值：online-在线，offline-下线</p>
+     * @param string $OfflineTime <p>RO实例在RO组内上一次下线的时间</p>
+     * @param integer $Weight <p>RO实例在RO组内的权重</p>
+     * @param string $Region <p>RO实例所在区域名称，如ap-shanghai</p>
+     * @param string $Zone <p>RO可用区的正式名称，如 ap-shanghai-2</p>
+     * @param string $InstanceId <p>RO实例ID，格式如：cdbro-c1nl9rpv</p>
+     * @param integer $Status <p>RO实例状态，可能返回值：0-创建中，1-运行中，3-异地RO（仅在使用DescribeDBInstances查询主实例信息时，返回值中异地RO的状态恒等于3，其他场景下无此值），4-删除中</p>
+     * @param integer $InstanceType <p>实例类型，可能返回值：1-主实例，2-灾备实例，3-只读实例</p>
+     * @param string $InstanceName <p>RO实例名称</p>
+     * @param integer $HourFeeStatus <p>按量计费状态，可能的取值：1-正常，2-欠费</p>
+     * @param integer $TaskStatus <p>RO实例任务状态，可能返回值：<br>0-没有任务<br>1-升级中<br>2-数据导入中<br>3-开放Slave中<br>4-外网访问开通中<br>5-批量操作执行中<br>6-回档中<br>7-外网访问关闭中<br>8-密码修改中<br>9-实例名修改中<br>10-重启中<br>12-自建迁移中<br>13-删除库表中<br>14-灾备实例创建同步中</p>
+     * @param integer $Memory <p>RO实例内存大小，单位：MB</p>
+     * @param integer $Volume <p>RO实例硬盘大小，单位：GB</p>
+     * @param integer $Qps <p>每次查询数量</p>
+     * @param string $Vip <p>RO实例的内网IP地址</p>
+     * @param integer $Vport <p>RO实例访问端口</p>
+     * @param integer $VpcId <p>RO实例所在私有网络ID</p>
+     * @param integer $SubnetId <p>RO实例所在私有网络子网ID</p>
+     * @param string $DeviceType <p>RO实例规格描述，目前可取值 CUSTOM</p>
+     * @param string $EngineVersion <p>RO实例数据库引擎版本，可能返回值：5.1、5.5、5.6、5.7、8.0</p>
+     * @param string $DeadlineTime <p>RO实例到期时间，时间格式：yyyy-mm-dd hh:mm:ss，如实例为按量计费模式，则此字段值为0000-00-00 00:00:00</p>
+     * @param integer $PayType <p>RO实例计费类型，可能返回值：0-包年包月，1-按量计费，2-后付费月结</p>
+     * @param string $ReplicationStatus <p>RO延迟复制状态。</p>
      */
     function __construct()
     {

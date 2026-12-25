@@ -56,16 +56,24 @@ use TencentCloud\Common\AbstractModel;
  * @method void setProtocolType(string $ProtocolType) 设置<p>HTTP函数支持的访问协议。当前支持WebSockets协议，值为WS</p>
  * @method FunctionEnvironment getEnvironment() 获取<p>环境变量</p>
  * @method void setEnvironment(FunctionEnvironment $Environment) 设置<p>环境变量</p>
+ * @method InstanceConcurrencyConfig getInstanceConcurrencyConfig() 获取<p>单实例多并发配置。只支持Web函数。</p>
+ * @method void setInstanceConcurrencyConfig(InstanceConcurrencyConfig $InstanceConcurrencyConfig) 设置<p>单实例多并发配置。只支持Web函数。</p>
  * @method integer getInitTimeout() 获取<p>函数初始化超时时间，默认 65s，镜像部署函数默认 90s。</p>
  * @method void setInitTimeout(integer $InitTimeout) 设置<p>函数初始化超时时间，默认 65s，镜像部署函数默认 90s。</p>
+ * @method ProtocolParams getProtocolParams() 获取<p>HTTP函数配置ProtocolType访问协议，当前协议可配置的参数</p>
+ * @method void setProtocolParams(ProtocolParams $ProtocolParams) 设置<p>HTTP函数配置ProtocolType访问协议，当前协议可配置的参数</p>
  * @method string getCodeSource() 获取<p>代码来源，支持ZipFile, Cos, Demo 其中之一</p>
  * @method void setCodeSource(string $CodeSource) 设置<p>代码来源，支持ZipFile, Cos, Demo 其中之一</p>
  * @method FunctionVpcConfig getVpcConfig() 获取<p>函数的私有网络配置</p>
  * @method void setVpcConfig(FunctionVpcConfig $VpcConfig) 设置<p>函数的私有网络配置</p>
  * @method array getLayers() 获取<p>函数要关联的Layer版本列表，Layer会按照在列表中顺序依次覆盖。</p>
  * @method void setLayers(array $Layers) 设置<p>函数要关联的Layer版本列表，Layer会按照在列表中顺序依次覆盖。</p>
+ * @method DeadLetterConfig getDeadLetterConfig() 获取<p>死信队列参数</p>
+ * @method void setDeadLetterConfig(DeadLetterConfig $DeadLetterConfig) 设置<p>死信队列参数</p>
  * @method FunctionPublicNetConfig getPublicNetConfig() 获取<p>公网访问配置</p>
  * @method void setPublicNetConfig(FunctionPublicNetConfig $PublicNetConfig) 设置<p>公网访问配置</p>
+ * @method CfsConfig getCfsConfig() 获取<p>文件系统配置参数，用于云函数挂载文件系统</p>
+ * @method void setCfsConfig(CfsConfig $CfsConfig) 设置<p>文件系统配置参数，用于云函数挂载文件系统</p>
  * @method string getAsyncRunEnable() 获取<p>是否开启异步属性，TRUE 为开启，FALSE为关闭</p>
  * @method void setAsyncRunEnable(string $AsyncRunEnable) 设置<p>是否开启异步属性，TRUE 为开启，FALSE为关闭</p>
  * @method string getTraceEnable() 获取<p>是否开启事件追踪，TRUE 为开启，FALSE为关闭</p>
@@ -76,6 +84,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAutoDeployClsTopicIndex(string $AutoDeployClsTopicIndex) 设置<p>是否自动创建cls索引，TRUE 为开启，FALSE为关闭</p>
  * @method string getDnsCache() 获取<p>是否开启Dns缓存能力。只支持EVENT函数。默认为FALSE，TRUE 为开启，FALSE为关闭</p>
  * @method void setDnsCache(string $DnsCache) 设置<p>是否开启Dns缓存能力。只支持EVENT函数。默认为FALSE，TRUE 为开启，FALSE为关闭</p>
+ * @method IntranetConfigIn getIntranetConfig() 获取<p>内网访问配置</p>
+ * @method void setIntranetConfig(IntranetConfigIn $IntranetConfig) 设置<p>内网访问配置</p>
  * @method FunctionEipConfigFixed getEipConfig() 获取<p>EipConfig固定ip配置</p>
  * @method void setEipConfig(FunctionEipConfigFixed $EipConfig) 设置<p>EipConfig固定ip配置</p>
  */
@@ -172,9 +182,19 @@ class CreateFunctionRequest extends AbstractModel
     public $Environment;
 
     /**
+     * @var InstanceConcurrencyConfig <p>单实例多并发配置。只支持Web函数。</p>
+     */
+    public $InstanceConcurrencyConfig;
+
+    /**
      * @var integer <p>函数初始化超时时间，默认 65s，镜像部署函数默认 90s。</p>
      */
     public $InitTimeout;
+
+    /**
+     * @var ProtocolParams <p>HTTP函数配置ProtocolType访问协议，当前协议可配置的参数</p>
+     */
+    public $ProtocolParams;
 
     /**
      * @var string <p>代码来源，支持ZipFile, Cos, Demo 其中之一</p>
@@ -192,9 +212,19 @@ class CreateFunctionRequest extends AbstractModel
     public $Layers;
 
     /**
+     * @var DeadLetterConfig <p>死信队列参数</p>
+     */
+    public $DeadLetterConfig;
+
+    /**
      * @var FunctionPublicNetConfig <p>公网访问配置</p>
      */
     public $PublicNetConfig;
+
+    /**
+     * @var CfsConfig <p>文件系统配置参数，用于云函数挂载文件系统</p>
+     */
+    public $CfsConfig;
 
     /**
      * @var string <p>是否开启异步属性，TRUE 为开启，FALSE为关闭</p>
@@ -222,6 +252,11 @@ class CreateFunctionRequest extends AbstractModel
     public $DnsCache;
 
     /**
+     * @var IntranetConfigIn <p>内网访问配置</p>
+     */
+    public $IntranetConfig;
+
+    /**
      * @var FunctionEipConfigFixed <p>EipConfig固定ip配置</p>
      */
     public $EipConfig;
@@ -245,16 +280,21 @@ class CreateFunctionRequest extends AbstractModel
      * @param string $Type <p>函数类型，默认值为Event，创建触发器函数请填写Event，创建HTTP函数级服务请填写HTTP</p>
      * @param string $ProtocolType <p>HTTP函数支持的访问协议。当前支持WebSockets协议，值为WS</p>
      * @param FunctionEnvironment $Environment <p>环境变量</p>
+     * @param InstanceConcurrencyConfig $InstanceConcurrencyConfig <p>单实例多并发配置。只支持Web函数。</p>
      * @param integer $InitTimeout <p>函数初始化超时时间，默认 65s，镜像部署函数默认 90s。</p>
+     * @param ProtocolParams $ProtocolParams <p>HTTP函数配置ProtocolType访问协议，当前协议可配置的参数</p>
      * @param string $CodeSource <p>代码来源，支持ZipFile, Cos, Demo 其中之一</p>
      * @param FunctionVpcConfig $VpcConfig <p>函数的私有网络配置</p>
      * @param array $Layers <p>函数要关联的Layer版本列表，Layer会按照在列表中顺序依次覆盖。</p>
+     * @param DeadLetterConfig $DeadLetterConfig <p>死信队列参数</p>
      * @param FunctionPublicNetConfig $PublicNetConfig <p>公网访问配置</p>
+     * @param CfsConfig $CfsConfig <p>文件系统配置参数，用于云函数挂载文件系统</p>
      * @param string $AsyncRunEnable <p>是否开启异步属性，TRUE 为开启，FALSE为关闭</p>
      * @param string $TraceEnable <p>是否开启事件追踪，TRUE 为开启，FALSE为关闭</p>
      * @param string $AutoCreateClsTopic <p>是否自动创建cls主题，TRUE 为开启，FALSE为关闭</p>
      * @param string $AutoDeployClsTopicIndex <p>是否自动创建cls索引，TRUE 为开启，FALSE为关闭</p>
      * @param string $DnsCache <p>是否开启Dns缓存能力。只支持EVENT函数。默认为FALSE，TRUE 为开启，FALSE为关闭</p>
+     * @param IntranetConfigIn $IntranetConfig <p>内网访问配置</p>
      * @param FunctionEipConfigFixed $EipConfig <p>EipConfig固定ip配置</p>
      */
     function __construct()
@@ -345,8 +385,18 @@ class CreateFunctionRequest extends AbstractModel
             $this->Environment->deserialize($param["Environment"]);
         }
 
+        if (array_key_exists("InstanceConcurrencyConfig",$param) and $param["InstanceConcurrencyConfig"] !== null) {
+            $this->InstanceConcurrencyConfig = new InstanceConcurrencyConfig();
+            $this->InstanceConcurrencyConfig->deserialize($param["InstanceConcurrencyConfig"]);
+        }
+
         if (array_key_exists("InitTimeout",$param) and $param["InitTimeout"] !== null) {
             $this->InitTimeout = $param["InitTimeout"];
+        }
+
+        if (array_key_exists("ProtocolParams",$param) and $param["ProtocolParams"] !== null) {
+            $this->ProtocolParams = new ProtocolParams();
+            $this->ProtocolParams->deserialize($param["ProtocolParams"]);
         }
 
         if (array_key_exists("CodeSource",$param) and $param["CodeSource"] !== null) {
@@ -367,9 +417,19 @@ class CreateFunctionRequest extends AbstractModel
             }
         }
 
+        if (array_key_exists("DeadLetterConfig",$param) and $param["DeadLetterConfig"] !== null) {
+            $this->DeadLetterConfig = new DeadLetterConfig();
+            $this->DeadLetterConfig->deserialize($param["DeadLetterConfig"]);
+        }
+
         if (array_key_exists("PublicNetConfig",$param) and $param["PublicNetConfig"] !== null) {
             $this->PublicNetConfig = new FunctionPublicNetConfig();
             $this->PublicNetConfig->deserialize($param["PublicNetConfig"]);
+        }
+
+        if (array_key_exists("CfsConfig",$param) and $param["CfsConfig"] !== null) {
+            $this->CfsConfig = new CfsConfig();
+            $this->CfsConfig->deserialize($param["CfsConfig"]);
         }
 
         if (array_key_exists("AsyncRunEnable",$param) and $param["AsyncRunEnable"] !== null) {
@@ -390,6 +450,11 @@ class CreateFunctionRequest extends AbstractModel
 
         if (array_key_exists("DnsCache",$param) and $param["DnsCache"] !== null) {
             $this->DnsCache = $param["DnsCache"];
+        }
+
+        if (array_key_exists("IntranetConfig",$param) and $param["IntranetConfig"] !== null) {
+            $this->IntranetConfig = new IntranetConfigIn();
+            $this->IntranetConfig->deserialize($param["IntranetConfig"]);
         }
 
         if (array_key_exists("EipConfig",$param) and $param["EipConfig"] !== null) {

@@ -22,6 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getTiProjectId() 获取<p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
  * @method void setTiProjectId(string $TiProjectId) 设置<p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
+ * @method array getResourceGroupIds() 获取<p>资源组id列表</p>
+ * @method void setResourceGroupIds(array $ResourceGroupIds) 设置<p>资源组id列表</p>
  */
 class DescribeBillingPermissionResourceGroupsRequest extends AbstractModel
 {
@@ -31,7 +33,13 @@ class DescribeBillingPermissionResourceGroupsRequest extends AbstractModel
     public $TiProjectId;
 
     /**
+     * @var array <p>资源组id列表</p>
+     */
+    public $ResourceGroupIds;
+
+    /**
      * @param string $TiProjectId <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
+     * @param array $ResourceGroupIds <p>资源组id列表</p>
      */
     function __construct()
     {
@@ -48,6 +56,10 @@ class DescribeBillingPermissionResourceGroupsRequest extends AbstractModel
         }
         if (array_key_exists("TiProjectId",$param) and $param["TiProjectId"] !== null) {
             $this->TiProjectId = $param["TiProjectId"];
+        }
+
+        if (array_key_exists("ResourceGroupIds",$param) and $param["ResourceGroupIds"] !== null) {
+            $this->ResourceGroupIds = $param["ResourceGroupIds"];
         }
     }
 }

@@ -20,26 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyCosMarkInfo请求参数结构体
  *
- * @method array getBucketNameSet() 获取需要修改的存储桶列表
- * @method void setBucketNameSet(array $BucketNameSet) 设置需要修改的存储桶列表
- * @method string getMarkInfo() 获取备注信息
- * @method void setMarkInfo(string $MarkInfo) 设置备注信息
+ * @method array getBucketNameSet() 获取<p>需要修改的存储桶列表</p>
+ * @method void setBucketNameSet(array $BucketNameSet) 设置<p>需要修改的存储桶列表</p>
+ * @method string getMarkInfo() 获取<p>备注信息</p>
+ * @method void setMarkInfo(string $MarkInfo) 设置<p>备注信息</p>
+ * @method array getMemberId() 获取<p>集团账号的成员id</p>
+ * @method void setMemberId(array $MemberId) 设置<p>集团账号的成员id</p>
  */
 class ModifyCosMarkInfoRequest extends AbstractModel
 {
     /**
-     * @var array 需要修改的存储桶列表
+     * @var array <p>需要修改的存储桶列表</p>
      */
     public $BucketNameSet;
 
     /**
-     * @var string 备注信息
+     * @var string <p>备注信息</p>
      */
     public $MarkInfo;
 
     /**
-     * @param array $BucketNameSet 需要修改的存储桶列表
-     * @param string $MarkInfo 备注信息
+     * @var array <p>集团账号的成员id</p>
+     */
+    public $MemberId;
+
+    /**
+     * @param array $BucketNameSet <p>需要修改的存储桶列表</p>
+     * @param string $MarkInfo <p>备注信息</p>
+     * @param array $MemberId <p>集团账号的成员id</p>
      */
     function __construct()
     {
@@ -65,6 +73,10 @@ class ModifyCosMarkInfoRequest extends AbstractModel
 
         if (array_key_exists("MarkInfo",$param) and $param["MarkInfo"] !== null) {
             $this->MarkInfo = $param["MarkInfo"];
+        }
+
+        if (array_key_exists("MemberId",$param) and $param["MemberId"] !== null) {
+            $this->MemberId = $param["MemberId"];
         }
     }
 }

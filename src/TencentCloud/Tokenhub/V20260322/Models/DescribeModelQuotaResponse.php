@@ -38,6 +38,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setTPMInputReservePostPaidLimit(integer $TPMInputReservePostPaidLimit) 设置<p>TPM 预留后付费 input 配额</p>
  * @method integer getTPMOutputReservePostPaidLimit() 获取<p>TPM 预留后付费 output 配额</p>
  * @method void setTPMOutputReservePostPaidLimit(integer $TPMOutputReservePostPaidLimit) 设置<p>TPM 预留后付费 output 配额</p>
+ * @method boolean getFlexEnabled() 获取<p>是否开通 Flex 低优模式</p>
+ * @method void setFlexEnabled(boolean $FlexEnabled) 设置<p>是否开通 Flex 低优模式</p>
+ * @method integer getFlexTpmLimit() 获取<p>当前用户该模型生效的 Flex TPM 额度</p>
+ * @method void setFlexTpmLimit(integer $FlexTpmLimit) 设置<p>当前用户该模型生效的 Flex TPM 额度</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
@@ -89,6 +93,16 @@ class DescribeModelQuotaResponse extends AbstractModel
     public $TPMOutputReservePostPaidLimit;
 
     /**
+     * @var boolean <p>是否开通 Flex 低优模式</p>
+     */
+    public $FlexEnabled;
+
+    /**
+     * @var integer <p>当前用户该模型生效的 Flex TPM 额度</p>
+     */
+    public $FlexTpmLimit;
+
+    /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     public $RequestId;
@@ -103,6 +117,8 @@ class DescribeModelQuotaResponse extends AbstractModel
      * @param integer $TPMOutputReserveLimit <p>TPM 预留 output 配额</p>
      * @param integer $TPMInputReservePostPaidLimit <p>TPM 预留后付费 input 配额</p>
      * @param integer $TPMOutputReservePostPaidLimit <p>TPM 预留后付费 output 配额</p>
+     * @param boolean $FlexEnabled <p>是否开通 Flex 低优模式</p>
+     * @param integer $FlexTpmLimit <p>当前用户该模型生效的 Flex TPM 额度</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -152,6 +168,14 @@ class DescribeModelQuotaResponse extends AbstractModel
 
         if (array_key_exists("TPMOutputReservePostPaidLimit",$param) and $param["TPMOutputReservePostPaidLimit"] !== null) {
             $this->TPMOutputReservePostPaidLimit = $param["TPMOutputReservePostPaidLimit"];
+        }
+
+        if (array_key_exists("FlexEnabled",$param) and $param["FlexEnabled"] !== null) {
+            $this->FlexEnabled = $param["FlexEnabled"];
+        }
+
+        if (array_key_exists("FlexTpmLimit",$param) and $param["FlexTpmLimit"] !== null) {
+            $this->FlexTpmLimit = $param["FlexTpmLimit"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

@@ -24,6 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setResourceGroupId(string $ResourceGroupId) 设置资源组id
  * @method string getTiProjectId() 获取<p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
  * @method void setTiProjectId(string $TiProjectId) 设置<p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
+ * @method boolean getHistoryInstances() 获取是否用在现实历史节点
+ * @method void setHistoryInstances(boolean $HistoryInstances) 设置是否用在现实历史节点
  */
 class DescribeBillingResourceInstanceStatusStatisticRequest extends AbstractModel
 {
@@ -38,8 +40,14 @@ class DescribeBillingResourceInstanceStatusStatisticRequest extends AbstractMode
     public $TiProjectId;
 
     /**
+     * @var boolean 是否用在现实历史节点
+     */
+    public $HistoryInstances;
+
+    /**
      * @param string $ResourceGroupId 资源组id
      * @param string $TiProjectId <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
+     * @param boolean $HistoryInstances 是否用在现实历史节点
      */
     function __construct()
     {
@@ -60,6 +68,10 @@ class DescribeBillingResourceInstanceStatusStatisticRequest extends AbstractMode
 
         if (array_key_exists("TiProjectId",$param) and $param["TiProjectId"] !== null) {
             $this->TiProjectId = $param["TiProjectId"];
+        }
+
+        if (array_key_exists("HistoryInstances",$param) and $param["HistoryInstances"] !== null) {
+            $this->HistoryInstances = $param["HistoryInstances"];
         }
     }
 }

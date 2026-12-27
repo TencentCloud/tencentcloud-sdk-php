@@ -26,7 +26,7 @@ use TencentCloud\Tokenhub\V20260322\Models as Models;
  * @method Models\CreateApiKeyResponse CreateApiKey(Models\CreateApiKeyRequest $req) 创建 API 密钥。
 
 创建一个新的 API 密钥，创建成功后返回 API 密钥 ID。需指定平台类型、绑定方式和初始状态。
- * @method Models\CreateEndpointResponse CreateEndpoint(Models\CreateEndpointRequest $req) 创建推理服务，并可指定所属企业空间。不传 WorkspaceId 时，推理服务会创建在账号默认空间。
+ * @method Models\CreateEndpointResponse CreateEndpoint(Models\CreateEndpointRequest $req) <p>创建推理服务，并可指定所属企业空间。不传 WorkspaceId 时，推理服务会创建在账号默认空间。</p>
  * @method Models\CreateGlossaryResponse CreateGlossary(Models\CreateGlossaryRequest $req) 创建术语库。(单个用户默认最多可以创建50个术语库)
 
 在当前应用下创建一个新的翻译术语库，用于自定义源语言到目标语言的术语映射。创建成功后返回术语库 ID，可通过该 ID 进一步管理术语条目。
@@ -52,9 +52,7 @@ use TencentCloud\Tokenhub\V20260322\Models as Models;
 
 发起 TokenPlan 套餐下单并完成支付，成功后返回大订单 ID 及关联的子订单、资源信息。
  * @method Models\DeleteApiKeyResponse DeleteApiKey(Models\DeleteApiKeyRequest $req) 删除指定的 API 密钥，同时清理关联的模型绑定关系。
- * @method Models\DeleteEndpointResponse DeleteEndpoint(Models\DeleteEndpointRequest $req) 删除推理服务。
-
-删除指定的推理服务端点，操作不可逆。调用接口后，若通过 DescribeEndpoint 接口查询不到对应的端点，则表示删除成功。
+ * @method Models\DeleteEndpointResponse DeleteEndpoint(Models\DeleteEndpointRequest $req) <p>删除推理服务。 删除指定的推理服务端点，操作不可逆。调用接口后，若通过 DescribeEndpoint 接口查询不到对应的端点，则表示删除成功。</p>
  * @method Models\DeleteGlossaryResponse DeleteGlossary(Models\DeleteGlossaryRequest $req) 删除术语库。
 
 删除指定的术语库及其下所有术语条目。删除操作幂等，对不存在的术语库返回成功。调用接口后，若通过 DescribeGlossaries 接口查询不到对应术语库，则表示删除成功。
@@ -65,9 +63,9 @@ use TencentCloud\Tokenhub\V20260322\Models as Models;
 
 同时删除额度中心子额度包并通知网关清除缓存。
  * @method Models\DescribeApiKeyResponse DescribeApiKey(Models\DescribeApiKeyRequest $req) 根据 API 密钥 ID 或密钥值查询 API 密钥详情，返回明文密钥。ApiKeyId 和 ApiKey 至少需传入其一，优先使用 ApiKeyId。
- * @method Models\DescribeApiKeyListResponse DescribeApiKeyList(Models\DescribeApiKeyListRequest $req) 查询 API 密钥列表。
+ * @method Models\DescribeApiKeyListResponse DescribeApiKeyList(Models\DescribeApiKeyListRequest $req) <p>查询 API 密钥列表。
 
-查询当前用户的 API 密钥列表，密钥值脱敏展示。支持分页、过滤和排序。
+查询当前用户的 API 密钥列表，密钥值脱敏展示。支持分页、过滤和排序。</p>
  * @method Models\DescribeEndpointResponse DescribeEndpoint(Models\DescribeEndpointRequest $req) 查询推理服务详情。
 
 根据推理服务 ID 查询推理服务的详细信息，包括计费信息、免费额度、API 调用地址等。
@@ -82,10 +80,10 @@ use TencentCloud\Tokenhub\V20260322\Models as Models;
 支持查询所有能力或指定模型的能力列表，支持分页。
  * @method Models\DescribeModelEndpointListResponse DescribeModelEndpointList(Models\DescribeModelEndpointListRequest $req) 查询模型接入点列表。
 
-以模型为基准展示所有在线文本类型模型的接入点概览，支持按状态、计费方式、创建来源等条件筛选，使用 Offset/Limit 分页。
- * @method Models\DescribeModelListResponse DescribeModelList(Models\DescribeModelListRequest $req) 查询模型列表。
+以模型为基准展示所有在线文本类型模型的接入点概览，支持按状态、计费方式、创建来源等条件筛选，使用 Offset/Limit 分页。支持按 Scope、WorkspaceId 控制查询范围。
+ * @method Models\DescribeModelListResponse DescribeModelList(Models\DescribeModelListRequest $req) <p>查询模型列表。
 
-支持按模型 ID、模型名称等条件筛选，支持分页和排序。
+支持按模型 ID、模型名称等条件筛选，支持分页和排序。</p>
  * @method Models\DescribeModelQuotaResponse DescribeModelQuota(Models\DescribeModelQuotaRequest $req) 查询指定模型的 TPM 和 QPM 配额上限。
  * @method Models\DescribeTokenPlanResponse DescribeTokenPlan(Models\DescribeTokenPlanRequest $req) 查询 TokenPlan 套餐详情。
 
@@ -108,7 +106,7 @@ use TencentCloud\Tokenhub\V20260322\Models as Models;
  * @method Models\DescribeTokenPlanPersonalPackageResponse DescribeTokenPlanPersonalPackage(Models\DescribeTokenPlanPersonalPackageRequest $req) 查询个人版套餐详情。
 
 查询指定产品类型的个人版 Token Plan 套餐状态、额度及续费信息。
- * @method Models\DescribeUsageRankListResponse DescribeUsageRankList(Models\DescribeUsageRankListRequest $req) 查询用量排行列表。
+ * @method Models\DescribeUsageRankListResponse DescribeUsageRankList(Models\DescribeUsageRankListRequest $req) <p>查询用量排行列表。
 
 指标族（MetricType）
 - `tokens`（默认）：Token 用量统计。支持 Dimension = apikey / endpoint / model。
@@ -122,7 +120,7 @@ use TencentCloud\Tokenhub\V20260322\Models as Models;
 - MetricType 字段用于切换指标族，响应回显 MetricType 与 MetricKeys。
 - TotalStats：时间窗内全部对象的整段聚合值。
 - PageStats：当前翻页内对象的整段聚合值。
-- TopList：按MetricKeys[0]降序的对象列表，含整段聚合值与逐时间点曲线。
+- TopList：按MetricKeys[0]降序的对象列表，含整段聚合值与逐时间点曲线。</p>
  * @method Models\ModifyApiKeyBindingsResponse ModifyApiKeyBindings(Models\ModifyApiKeyBindingsRequest $req) 更新 API 密钥绑定。
 
 更新 API 密钥的绑定关系和绑定类型。BindType 为 all 时 Bindings 必须为空，BindType含 custom 时 Bindings 为绑定列表。
@@ -130,14 +128,14 @@ use TencentCloud\Tokenhub\V20260322\Models as Models;
 
 更新 API 密钥的备注信息、 IP 白名单和 Token 限额（修改限额推荐使用QuotaDesired参数）。所有可选参数不传表示不修改。
  * @method Models\ModifyApiKeyStatusResponse ModifyApiKeyStatus(Models\ModifyApiKeyStatusRequest $req) 更新 API 密钥的启用或禁用状态。
- * @method Models\ModifyEndpointResponse ModifyEndpoint(Models\ModifyEndpointRequest $req) 修改推理服务。
+ * @method Models\ModifyEndpointResponse ModifyEndpoint(Models\ModifyEndpointRequest $req) <p>修改推理服务。
 
 修改推理服务的属性，支持修改服务名称、QPM/TPM 限流上限、TPM 包续费设置、智能路由开关和手动重试 TPM 购买。
 
 注意事项：
 - 不支持通过本接口切换计费类型（ChargeType），计费类型仅可在创建推理服务（CreateEndpoint）时指定。
 - 不支持通过本接口修改 TPM 预付费保障包的 quota（TpmInputLimit/TpmOutputLimit/TimeSpan），这些值仅可在创建推理服务时指定。
-- 当 RetryTPMPurchase 为 true 时，系统会异步重试 TPM 包购买，调用后需轮询推理服务状态确认结果。
+- 当 RetryTPMPurchase 为 true 时，系统会异步重试 TPM 包购买，调用后需轮询推理服务状态确认结果。</p>
  * @method Models\ModifyGlossaryEntriesResponse ModifyGlossaryEntries(Models\ModifyGlossaryEntriesRequest $req) 批量修改术语条目。
 
 在指定术语库下批量修改术语条目。单次最多修改 200 条。

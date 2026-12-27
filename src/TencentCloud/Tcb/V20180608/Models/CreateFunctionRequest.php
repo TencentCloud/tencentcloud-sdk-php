@@ -64,8 +64,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setProtocolParams(ProtocolParams $ProtocolParams) 设置<p>HTTP函数配置ProtocolType访问协议，当前协议可配置的参数</p>
  * @method string getCodeSource() 获取<p>代码来源，支持ZipFile, Cos, Demo 其中之一</p>
  * @method void setCodeSource(string $CodeSource) 设置<p>代码来源，支持ZipFile, Cos, Demo 其中之一</p>
- * @method FunctionVpcConfig getVpcConfig() 获取<p>函数的私有网络配置</p>
- * @method void setVpcConfig(FunctionVpcConfig $VpcConfig) 设置<p>函数的私有网络配置</p>
+ * @method FunctionVpcConfig getVpcConfig() 获取<p>函数的私有网络配置</p><p>云函数绑定 VPC 会消耗 HAVIP，每个私有网络、子网与安全组组合消耗 1 个 HAVIP，每个账号默认允许创建 10 个 HAVIP，即可绑定 10 个 VPC。详见 <a href="https://cloud.tencent.com/document/product/215/36691">HAVIP 概述</a> 与 <a href="https://cloud.tencent.com/document/product/215/36692">HAVIP 限制说明</a>。</p>
+ * @method void setVpcConfig(FunctionVpcConfig $VpcConfig) 设置<p>函数的私有网络配置</p><p>云函数绑定 VPC 会消耗 HAVIP，每个私有网络、子网与安全组组合消耗 1 个 HAVIP，每个账号默认允许创建 10 个 HAVIP，即可绑定 10 个 VPC。详见 <a href="https://cloud.tencent.com/document/product/215/36691">HAVIP 概述</a> 与 <a href="https://cloud.tencent.com/document/product/215/36692">HAVIP 限制说明</a>。</p>
  * @method array getLayers() 获取<p>函数要关联的Layer版本列表，Layer会按照在列表中顺序依次覆盖。</p>
  * @method void setLayers(array $Layers) 设置<p>函数要关联的Layer版本列表，Layer会按照在列表中顺序依次覆盖。</p>
  * @method DeadLetterConfig getDeadLetterConfig() 获取<p>死信队列参数</p>
@@ -202,7 +202,7 @@ class CreateFunctionRequest extends AbstractModel
     public $CodeSource;
 
     /**
-     * @var FunctionVpcConfig <p>函数的私有网络配置</p>
+     * @var FunctionVpcConfig <p>函数的私有网络配置</p><p>云函数绑定 VPC 会消耗 HAVIP，每个私有网络、子网与安全组组合消耗 1 个 HAVIP，每个账号默认允许创建 10 个 HAVIP，即可绑定 10 个 VPC。详见 <a href="https://cloud.tencent.com/document/product/215/36691">HAVIP 概述</a> 与 <a href="https://cloud.tencent.com/document/product/215/36692">HAVIP 限制说明</a>。</p>
      */
     public $VpcConfig;
 
@@ -284,7 +284,7 @@ class CreateFunctionRequest extends AbstractModel
      * @param integer $InitTimeout <p>函数初始化超时时间，默认 65s，镜像部署函数默认 90s。</p>
      * @param ProtocolParams $ProtocolParams <p>HTTP函数配置ProtocolType访问协议，当前协议可配置的参数</p>
      * @param string $CodeSource <p>代码来源，支持ZipFile, Cos, Demo 其中之一</p>
-     * @param FunctionVpcConfig $VpcConfig <p>函数的私有网络配置</p>
+     * @param FunctionVpcConfig $VpcConfig <p>函数的私有网络配置</p><p>云函数绑定 VPC 会消耗 HAVIP，每个私有网络、子网与安全组组合消耗 1 个 HAVIP，每个账号默认允许创建 10 个 HAVIP，即可绑定 10 个 VPC。详见 <a href="https://cloud.tencent.com/document/product/215/36691">HAVIP 概述</a> 与 <a href="https://cloud.tencent.com/document/product/215/36692">HAVIP 限制说明</a>。</p>
      * @param array $Layers <p>函数要关联的Layer版本列表，Layer会按照在列表中顺序依次覆盖。</p>
      * @param DeadLetterConfig $DeadLetterConfig <p>死信队列参数</p>
      * @param FunctionPublicNetConfig $PublicNetConfig <p>公网访问配置</p>

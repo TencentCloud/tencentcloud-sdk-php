@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 高级过滤规则
  *
- * @method string getKey() 获取过滤字段
- * @method void setKey(string $Key) 设置过滤字段
- * @method integer getRule() 获取过滤规则，0:等于，1:字段存在，2:字段不存在
- * @method void setRule(integer $Rule) 设置过滤规则，0:等于，1:字段存在，2:字段不存在
- * @method string getValue() 获取过滤值
- * @method void setValue(string $Value) 设置过滤值
+ * @method string getKey() 获取用于过滤日志的字段名。自建 Kubernetes 采集配置中不能为空，且仅允许字母、数字及 _、.、/、@、-。
+ * @method void setKey(string $Key) 设置用于过滤日志的字段名。自建 Kubernetes 采集配置中不能为空，且仅允许字母、数字及 _、.、/、@、-。
+ * @method integer getRule() 获取过滤规则：0 表示等于，1 表示字段存在，2 表示字段不存在。自建 Kubernetes 采集配置还支持 3，表示不等于。
+ * @method void setRule(integer $Rule) 设置过滤规则：0 表示等于，1 表示字段存在，2 表示字段不存在。自建 Kubernetes 采集配置还支持 3，表示不等于。
+ * @method string getValue() 获取过滤匹配值。自建 Kubernetes 采集配置中，Rule 为 0（等于）或 3（不等于）时按此值匹配，允许空字符串；Rule 为 1 或 2 时按字段是否存在过滤，无需传入 Value。
+ * @method void setValue(string $Value) 设置过滤匹配值。自建 Kubernetes 采集配置中，Rule 为 0（等于）或 3（不等于）时按此值匹配，允许空字符串；Rule 为 1 或 2 时按字段是否存在过滤，无需传入 Value。
  */
 class AdvanceFilterRuleInfo extends AbstractModel
 {
     /**
-     * @var string 过滤字段
+     * @var string 用于过滤日志的字段名。自建 Kubernetes 采集配置中不能为空，且仅允许字母、数字及 _、.、/、@、-。
      */
     public $Key;
 
     /**
-     * @var integer 过滤规则，0:等于，1:字段存在，2:字段不存在
+     * @var integer 过滤规则：0 表示等于，1 表示字段存在，2 表示字段不存在。自建 Kubernetes 采集配置还支持 3，表示不等于。
      */
     public $Rule;
 
     /**
-     * @var string 过滤值
+     * @var string 过滤匹配值。自建 Kubernetes 采集配置中，Rule 为 0（等于）或 3（不等于）时按此值匹配，允许空字符串；Rule 为 1 或 2 时按字段是否存在过滤，无需传入 Value。
      */
     public $Value;
 
     /**
-     * @param string $Key 过滤字段
-     * @param integer $Rule 过滤规则，0:等于，1:字段存在，2:字段不存在
-     * @param string $Value 过滤值
+     * @param string $Key 用于过滤日志的字段名。自建 Kubernetes 采集配置中不能为空，且仅允许字母、数字及 _、.、/、@、-。
+     * @param integer $Rule 过滤规则：0 表示等于，1 表示字段存在，2 表示字段不存在。自建 Kubernetes 采集配置还支持 3，表示不等于。
+     * @param string $Value 过滤匹配值。自建 Kubernetes 采集配置中，Rule 为 0（等于）或 3（不等于）时按此值匹配，允许空字符串；Rule 为 1 或 2 时按字段是否存在过滤，无需传入 Value。
      */
     function __construct()
     {

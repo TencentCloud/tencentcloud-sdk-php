@@ -20,139 +20,146 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeDBInstancesAttribute返回参数结构体
  *
- * @method string getInstanceId() 获取实例ID
- * @method void setInstanceId(string $InstanceId) 设置实例ID
- * @method string getRegularBackupEnable() 获取定期备份状态 enable-开启，disable-关闭
- * @method void setRegularBackupEnable(string $RegularBackupEnable) 设置定期备份状态 enable-开启，disable-关闭
- * @method integer getRegularBackupSaveDays() 获取定期备份保留天数 [90 - 3650]天
- * @method void setRegularBackupSaveDays(integer $RegularBackupSaveDays) 设置定期备份保留天数 [90 - 3650]天
- * @method string getRegularBackupStrategy() 获取定期备份策略 years-每年，quarters-每季度，months-每月
- * @method void setRegularBackupStrategy(string $RegularBackupStrategy) 设置定期备份策略 years-每年，quarters-每季度，months-每月
- * @method integer getRegularBackupCounts() 获取定期备份保留个数
- * @method void setRegularBackupCounts(integer $RegularBackupCounts) 设置定期备份保留个数
- * @method string getRegularBackupStartTime() 获取定期备份开始日期，格式-YYYY-MM-DD 默认当前日期
- * @method void setRegularBackupStartTime(string $RegularBackupStartTime) 设置定期备份开始日期，格式-YYYY-MM-DD 默认当前日期
- * @method integer getBlockedThreshold() 获取阻塞进程阈值，单位毫秒
- * @method void setBlockedThreshold(integer $BlockedThreshold) 设置阻塞进程阈值，单位毫秒
- * @method integer getEventSaveDays() 获取慢SQL、阻塞、死锁扩展事件文件保留时长
- * @method void setEventSaveDays(integer $EventSaveDays) 设置慢SQL、阻塞、死锁扩展事件文件保留时长
- * @method TDEConfigAttribute getTDEConfig() 获取TDE透明数据加密配置
- * @method void setTDEConfig(TDEConfigAttribute $TDEConfig) 设置TDE透明数据加密配置
- * @method SSLConfig getSSLConfig() 获取SSL加密
- * @method void setSSLConfig(SSLConfig $SSLConfig) 设置SSL加密
- * @method DrReadableInfo getDrReadableInfo() 获取双节点备机只读信息
- * @method void setDrReadableInfo(DrReadableInfo $DrReadableInfo) 设置双节点备机只读信息
- * @method array getOldVipList() 获取等待回收的IP列表
- * @method void setOldVipList(array $OldVipList) 设置等待回收的IP列表
- * @method string getXEventStatus() 获取操作日志采集状态，enable-采集中，disable-不可用，renew_doing-配置开启或关闭中
- * @method void setXEventStatus(string $XEventStatus) 设置操作日志采集状态，enable-采集中，disable-不可用，renew_doing-配置开启或关闭中
- * @method array getMultiDrReadableInfo() 获取多节点备机只读信息
- * @method void setMultiDrReadableInfo(array $MultiDrReadableInfo) 设置多节点备机只读信息
- * @method integer getIsDiskEncryptFlag() 获取是否开启磁盘加密，1-开启，0-未开启
- * @method void setIsDiskEncryptFlag(integer $IsDiskEncryptFlag) 设置是否开启磁盘加密，1-开启，0-未开启
- * @method integer getIsSafetyLimited() 获取是否安全限制部分功能，0-没有限制，1-有限制。限制的功能有：修改可用区、迁移变配、DTS数据迁移等
- * @method void setIsSafetyLimited(integer $IsSafetyLimited) 设置是否安全限制部分功能，0-没有限制，1-有限制。限制的功能有：修改可用区、迁移变配、DTS数据迁移等
- * @method integer getIsSupportSA() 获取是否支持创建SA权限账号，0-不支持，1-支持
- * @method void setIsSupportSA(integer $IsSupportSA) 设置是否支持创建SA权限账号，0-不支持，1-支持
- * @method integer getSlowLogThreshold() 获取慢SQL阈值，单位毫秒
+ * @method string getInstanceId() 获取<p>实例ID</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>实例ID</p>
+ * @method string getRegularBackupEnable() 获取<p>定期备份状态 enable-开启，disable-关闭</p>
+ * @method void setRegularBackupEnable(string $RegularBackupEnable) 设置<p>定期备份状态 enable-开启，disable-关闭</p>
+ * @method integer getRegularBackupSaveDays() 获取<p>定期备份保留天数 [90 - 3650]天</p>
+ * @method void setRegularBackupSaveDays(integer $RegularBackupSaveDays) 设置<p>定期备份保留天数 [90 - 3650]天</p>
+ * @method string getRegularBackupStrategy() 获取<p>定期备份策略 years-每年，quarters-每季度，months-每月</p>
+ * @method void setRegularBackupStrategy(string $RegularBackupStrategy) 设置<p>定期备份策略 years-每年，quarters-每季度，months-每月</p>
+ * @method integer getRegularBackupCounts() 获取<p>定期备份保留个数</p>
+ * @method void setRegularBackupCounts(integer $RegularBackupCounts) 设置<p>定期备份保留个数</p>
+ * @method string getRegularBackupStartTime() 获取<p>定期备份开始日期，格式-YYYY-MM-DD 默认当前日期</p>
+ * @method void setRegularBackupStartTime(string $RegularBackupStartTime) 设置<p>定期备份开始日期，格式-YYYY-MM-DD 默认当前日期</p>
+ * @method integer getBlockedThreshold() 获取<p>阻塞进程阈值，单位毫秒</p>
+ * @method void setBlockedThreshold(integer $BlockedThreshold) 设置<p>阻塞进程阈值，单位毫秒</p>
+ * @method integer getEventSaveDays() 获取<p>慢SQL、阻塞、死锁扩展事件文件保留时长</p>
+ * @method void setEventSaveDays(integer $EventSaveDays) 设置<p>慢SQL、阻塞、死锁扩展事件文件保留时长</p>
+ * @method TDEConfigAttribute getTDEConfig() 获取<p>TDE透明数据加密配置</p>
+ * @method void setTDEConfig(TDEConfigAttribute $TDEConfig) 设置<p>TDE透明数据加密配置</p>
+ * @method SSLConfig getSSLConfig() 获取<p>SSL加密</p>
+ * @method void setSSLConfig(SSLConfig $SSLConfig) 设置<p>SSL加密</p>
+ * @method DrReadableInfo getDrReadableInfo() 获取<p>双节点备机只读信息</p>
+ * @method void setDrReadableInfo(DrReadableInfo $DrReadableInfo) 设置<p>双节点备机只读信息</p>
+ * @method array getOldVipList() 获取<p>等待回收的IP列表</p>
+ * @method void setOldVipList(array $OldVipList) 设置<p>等待回收的IP列表</p>
+ * @method string getXEventStatus() 获取<p>操作日志采集状态，enable-采集中，disable-不可用，renew_doing-配置开启或关闭中</p>
+ * @method void setXEventStatus(string $XEventStatus) 设置<p>操作日志采集状态，enable-采集中，disable-不可用，renew_doing-配置开启或关闭中</p>
+ * @method array getMultiDrReadableInfo() 获取<p>多节点备机只读信息</p>
+ * @method void setMultiDrReadableInfo(array $MultiDrReadableInfo) 设置<p>多节点备机只读信息</p>
+ * @method integer getIsDiskEncryptFlag() 获取<p>是否开启磁盘加密，1-开启，0-未开启</p>
+ * @method void setIsDiskEncryptFlag(integer $IsDiskEncryptFlag) 设置<p>是否开启磁盘加密，1-开启，0-未开启</p>
+ * @method integer getIsSafetyLimited() 获取<p>是否安全限制部分功能，0-没有限制，1-有限制。限制的功能有：修改可用区、迁移变配、DTS数据迁移等</p>
+ * @method void setIsSafetyLimited(integer $IsSafetyLimited) 设置<p>是否安全限制部分功能，0-没有限制，1-有限制。限制的功能有：修改可用区、迁移变配、DTS数据迁移等</p>
+ * @method integer getIsSupportSA() 获取<p>是否支持创建SA权限账号，0-不支持，1-支持</p>
+ * @method void setIsSupportSA(integer $IsSupportSA) 设置<p>是否支持创建SA权限账号，0-不支持，1-支持</p>
+ * @method integer getSlowLogThreshold() 获取<p>慢SQL阈值，单位毫秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setSlowLogThreshold(integer $SlowLogThreshold) 设置慢SQL阈值，单位毫秒
+ * @method void setSlowLogThreshold(integer $SlowLogThreshold) 设置<p>慢SQL阈值，单位毫秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method integer getPasswordPolicyStatus() 获取<p>密码复杂度增强状态</p><p>枚举值：</p><ul><li>0： 未开启</li><li>1： 开启中</li><li>2： 已开启</li><li>3： 开启失败</li></ul>
+ * @method void setPasswordPolicyStatus(integer $PasswordPolicyStatus) 设置<p>密码复杂度增强状态</p><p>枚举值：</p><ul><li>0： 未开启</li><li>1： 开启中</li><li>2： 已开启</li><li>3： 开启失败</li></ul>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeDBInstancesAttributeResponse extends AbstractModel
 {
     /**
-     * @var string 实例ID
+     * @var string <p>实例ID</p>
      */
     public $InstanceId;
 
     /**
-     * @var string 定期备份状态 enable-开启，disable-关闭
+     * @var string <p>定期备份状态 enable-开启，disable-关闭</p>
      */
     public $RegularBackupEnable;
 
     /**
-     * @var integer 定期备份保留天数 [90 - 3650]天
+     * @var integer <p>定期备份保留天数 [90 - 3650]天</p>
      */
     public $RegularBackupSaveDays;
 
     /**
-     * @var string 定期备份策略 years-每年，quarters-每季度，months-每月
+     * @var string <p>定期备份策略 years-每年，quarters-每季度，months-每月</p>
      */
     public $RegularBackupStrategy;
 
     /**
-     * @var integer 定期备份保留个数
+     * @var integer <p>定期备份保留个数</p>
      */
     public $RegularBackupCounts;
 
     /**
-     * @var string 定期备份开始日期，格式-YYYY-MM-DD 默认当前日期
+     * @var string <p>定期备份开始日期，格式-YYYY-MM-DD 默认当前日期</p>
      */
     public $RegularBackupStartTime;
 
     /**
-     * @var integer 阻塞进程阈值，单位毫秒
+     * @var integer <p>阻塞进程阈值，单位毫秒</p>
      */
     public $BlockedThreshold;
 
     /**
-     * @var integer 慢SQL、阻塞、死锁扩展事件文件保留时长
+     * @var integer <p>慢SQL、阻塞、死锁扩展事件文件保留时长</p>
      */
     public $EventSaveDays;
 
     /**
-     * @var TDEConfigAttribute TDE透明数据加密配置
+     * @var TDEConfigAttribute <p>TDE透明数据加密配置</p>
      */
     public $TDEConfig;
 
     /**
-     * @var SSLConfig SSL加密
+     * @var SSLConfig <p>SSL加密</p>
      */
     public $SSLConfig;
 
     /**
-     * @var DrReadableInfo 双节点备机只读信息
+     * @var DrReadableInfo <p>双节点备机只读信息</p>
      */
     public $DrReadableInfo;
 
     /**
-     * @var array 等待回收的IP列表
+     * @var array <p>等待回收的IP列表</p>
      */
     public $OldVipList;
 
     /**
-     * @var string 操作日志采集状态，enable-采集中，disable-不可用，renew_doing-配置开启或关闭中
+     * @var string <p>操作日志采集状态，enable-采集中，disable-不可用，renew_doing-配置开启或关闭中</p>
      */
     public $XEventStatus;
 
     /**
-     * @var array 多节点备机只读信息
+     * @var array <p>多节点备机只读信息</p>
      */
     public $MultiDrReadableInfo;
 
     /**
-     * @var integer 是否开启磁盘加密，1-开启，0-未开启
+     * @var integer <p>是否开启磁盘加密，1-开启，0-未开启</p>
      */
     public $IsDiskEncryptFlag;
 
     /**
-     * @var integer 是否安全限制部分功能，0-没有限制，1-有限制。限制的功能有：修改可用区、迁移变配、DTS数据迁移等
+     * @var integer <p>是否安全限制部分功能，0-没有限制，1-有限制。限制的功能有：修改可用区、迁移变配、DTS数据迁移等</p>
      */
     public $IsSafetyLimited;
 
     /**
-     * @var integer 是否支持创建SA权限账号，0-不支持，1-支持
+     * @var integer <p>是否支持创建SA权限账号，0-不支持，1-支持</p>
      */
     public $IsSupportSA;
 
     /**
-     * @var integer 慢SQL阈值，单位毫秒
+     * @var integer <p>慢SQL阈值，单位毫秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $SlowLogThreshold;
+
+    /**
+     * @var integer <p>密码复杂度增强状态</p><p>枚举值：</p><ul><li>0： 未开启</li><li>1： 开启中</li><li>2： 已开启</li><li>3： 开启失败</li></ul>
+     */
+    public $PasswordPolicyStatus;
 
     /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -160,25 +167,26 @@ class DescribeDBInstancesAttributeResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $InstanceId 实例ID
-     * @param string $RegularBackupEnable 定期备份状态 enable-开启，disable-关闭
-     * @param integer $RegularBackupSaveDays 定期备份保留天数 [90 - 3650]天
-     * @param string $RegularBackupStrategy 定期备份策略 years-每年，quarters-每季度，months-每月
-     * @param integer $RegularBackupCounts 定期备份保留个数
-     * @param string $RegularBackupStartTime 定期备份开始日期，格式-YYYY-MM-DD 默认当前日期
-     * @param integer $BlockedThreshold 阻塞进程阈值，单位毫秒
-     * @param integer $EventSaveDays 慢SQL、阻塞、死锁扩展事件文件保留时长
-     * @param TDEConfigAttribute $TDEConfig TDE透明数据加密配置
-     * @param SSLConfig $SSLConfig SSL加密
-     * @param DrReadableInfo $DrReadableInfo 双节点备机只读信息
-     * @param array $OldVipList 等待回收的IP列表
-     * @param string $XEventStatus 操作日志采集状态，enable-采集中，disable-不可用，renew_doing-配置开启或关闭中
-     * @param array $MultiDrReadableInfo 多节点备机只读信息
-     * @param integer $IsDiskEncryptFlag 是否开启磁盘加密，1-开启，0-未开启
-     * @param integer $IsSafetyLimited 是否安全限制部分功能，0-没有限制，1-有限制。限制的功能有：修改可用区、迁移变配、DTS数据迁移等
-     * @param integer $IsSupportSA 是否支持创建SA权限账号，0-不支持，1-支持
-     * @param integer $SlowLogThreshold 慢SQL阈值，单位毫秒
+     * @param string $InstanceId <p>实例ID</p>
+     * @param string $RegularBackupEnable <p>定期备份状态 enable-开启，disable-关闭</p>
+     * @param integer $RegularBackupSaveDays <p>定期备份保留天数 [90 - 3650]天</p>
+     * @param string $RegularBackupStrategy <p>定期备份策略 years-每年，quarters-每季度，months-每月</p>
+     * @param integer $RegularBackupCounts <p>定期备份保留个数</p>
+     * @param string $RegularBackupStartTime <p>定期备份开始日期，格式-YYYY-MM-DD 默认当前日期</p>
+     * @param integer $BlockedThreshold <p>阻塞进程阈值，单位毫秒</p>
+     * @param integer $EventSaveDays <p>慢SQL、阻塞、死锁扩展事件文件保留时长</p>
+     * @param TDEConfigAttribute $TDEConfig <p>TDE透明数据加密配置</p>
+     * @param SSLConfig $SSLConfig <p>SSL加密</p>
+     * @param DrReadableInfo $DrReadableInfo <p>双节点备机只读信息</p>
+     * @param array $OldVipList <p>等待回收的IP列表</p>
+     * @param string $XEventStatus <p>操作日志采集状态，enable-采集中，disable-不可用，renew_doing-配置开启或关闭中</p>
+     * @param array $MultiDrReadableInfo <p>多节点备机只读信息</p>
+     * @param integer $IsDiskEncryptFlag <p>是否开启磁盘加密，1-开启，0-未开启</p>
+     * @param integer $IsSafetyLimited <p>是否安全限制部分功能，0-没有限制，1-有限制。限制的功能有：修改可用区、迁移变配、DTS数据迁移等</p>
+     * @param integer $IsSupportSA <p>是否支持创建SA权限账号，0-不支持，1-支持</p>
+     * @param integer $SlowLogThreshold <p>慢SQL阈值，单位毫秒</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $PasswordPolicyStatus <p>密码复杂度增强状态</p><p>枚举值：</p><ul><li>0： 未开启</li><li>1： 开启中</li><li>2： 已开启</li><li>3： 开启失败</li></ul>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -277,6 +285,10 @@ class DescribeDBInstancesAttributeResponse extends AbstractModel
 
         if (array_key_exists("SlowLogThreshold",$param) and $param["SlowLogThreshold"] !== null) {
             $this->SlowLogThreshold = $param["SlowLogThreshold"];
+        }
+
+        if (array_key_exists("PasswordPolicyStatus",$param) and $param["PasswordPolicyStatus"] !== null) {
+            $this->PasswordPolicyStatus = $param["PasswordPolicyStatus"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

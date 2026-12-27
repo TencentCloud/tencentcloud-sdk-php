@@ -20,24 +20,24 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 慢日志详细信息
  *
- * @method string getTimestamp() 获取慢日志开始时间，格式: "yyyy-MM-dd HH:mm:ss"
- * @method void setTimestamp(string $Timestamp) 设置慢日志开始时间，格式: "yyyy-MM-dd HH:mm:ss"
- * @method string getSqlText() 获取sql语句
- * @method void setSqlText(string $SqlText) 设置sql语句
- * @method string getDatabase() 获取数据库
- * @method void setDatabase(string $Database) 设置数据库
- * @method string getUserName() 获取User来源
- * @method void setUserName(string $UserName) 设置User来源
- * @method string getUserHost() 获取IP来源
- * @method void setUserHost(string $UserHost) 设置IP来源
- * @method float getQueryTime() 获取执行时间,单位秒
- * @method void setQueryTime(float $QueryTime) 设置执行时间,单位秒
- * @method float getLockTime() 获取锁时间,单位秒
- * @method void setLockTime(float $LockTime) 设置锁时间,单位秒
- * @method integer getRowsExamined() 获取扫描行数
- * @method void setRowsExamined(integer $RowsExamined) 设置扫描行数
- * @method integer getRowsSent() 获取返回行数
- * @method void setRowsSent(integer $RowsSent) 设置返回行数
+ * @method string getTimestamp() 获取<p>慢日志记录时间，当product=mysql时，如果数据库版本&lt;=8.0.14 记录的是慢sql完成时间，否则记录的是开始执行时间，格式: &quot;yyyy-MM-dd HH:mm:ss&quot;</p>
+ * @method void setTimestamp(string $Timestamp) 设置<p>慢日志记录时间，当product=mysql时，如果数据库版本&lt;=8.0.14 记录的是慢sql完成时间，否则记录的是开始执行时间，格式: &quot;yyyy-MM-dd HH:mm:ss&quot;</p>
+ * @method string getSqlText() 获取<p>sql语句</p>
+ * @method void setSqlText(string $SqlText) 设置<p>sql语句</p>
+ * @method string getDatabase() 获取<p>数据库</p>
+ * @method void setDatabase(string $Database) 设置<p>数据库</p>
+ * @method string getUserName() 获取<p>User来源</p>
+ * @method void setUserName(string $UserName) 设置<p>User来源</p>
+ * @method string getUserHost() 获取<p>IP来源</p>
+ * @method void setUserHost(string $UserHost) 设置<p>IP来源</p>
+ * @method float getQueryTime() 获取<p>执行时间,单位秒</p>
+ * @method void setQueryTime(float $QueryTime) 设置<p>执行时间,单位秒</p>
+ * @method float getLockTime() 获取<p>锁时间,单位秒</p>
+ * @method void setLockTime(float $LockTime) 设置<p>锁时间,单位秒</p>
+ * @method integer getRowsExamined() 获取<p>扫描行数</p>
+ * @method void setRowsExamined(integer $RowsExamined) 设置<p>扫描行数</p>
+ * @method integer getRowsSent() 获取<p>返回行数</p>
+ * @method void setRowsSent(integer $RowsSent) 设置<p>返回行数</p>
  * @method string getInstanceId() 获取
  * @method void setInstanceId(string $InstanceId) 设置
  * @method string getClientAppName() 获取
@@ -48,47 +48,47 @@ use TencentCloud\Common\AbstractModel;
 class SlowLogInfoItem extends AbstractModel
 {
     /**
-     * @var string 慢日志开始时间，格式: "yyyy-MM-dd HH:mm:ss"
+     * @var string <p>慢日志记录时间，当product=mysql时，如果数据库版本&lt;=8.0.14 记录的是慢sql完成时间，否则记录的是开始执行时间，格式: &quot;yyyy-MM-dd HH:mm:ss&quot;</p>
      */
     public $Timestamp;
 
     /**
-     * @var string sql语句
+     * @var string <p>sql语句</p>
      */
     public $SqlText;
 
     /**
-     * @var string 数据库
+     * @var string <p>数据库</p>
      */
     public $Database;
 
     /**
-     * @var string User来源
+     * @var string <p>User来源</p>
      */
     public $UserName;
 
     /**
-     * @var string IP来源
+     * @var string <p>IP来源</p>
      */
     public $UserHost;
 
     /**
-     * @var float 执行时间,单位秒
+     * @var float <p>执行时间,单位秒</p>
      */
     public $QueryTime;
 
     /**
-     * @var float 锁时间,单位秒
+     * @var float <p>锁时间,单位秒</p>
      */
     public $LockTime;
 
     /**
-     * @var integer 扫描行数
+     * @var integer <p>扫描行数</p>
      */
     public $RowsExamined;
 
     /**
-     * @var integer 返回行数
+     * @var integer <p>返回行数</p>
      */
     public $RowsSent;
 
@@ -108,15 +108,15 @@ class SlowLogInfoItem extends AbstractModel
     public $ClientHostName;
 
     /**
-     * @param string $Timestamp 慢日志开始时间，格式: "yyyy-MM-dd HH:mm:ss"
-     * @param string $SqlText sql语句
-     * @param string $Database 数据库
-     * @param string $UserName User来源
-     * @param string $UserHost IP来源
-     * @param float $QueryTime 执行时间,单位秒
-     * @param float $LockTime 锁时间,单位秒
-     * @param integer $RowsExamined 扫描行数
-     * @param integer $RowsSent 返回行数
+     * @param string $Timestamp <p>慢日志记录时间，当product=mysql时，如果数据库版本&lt;=8.0.14 记录的是慢sql完成时间，否则记录的是开始执行时间，格式: &quot;yyyy-MM-dd HH:mm:ss&quot;</p>
+     * @param string $SqlText <p>sql语句</p>
+     * @param string $Database <p>数据库</p>
+     * @param string $UserName <p>User来源</p>
+     * @param string $UserHost <p>IP来源</p>
+     * @param float $QueryTime <p>执行时间,单位秒</p>
+     * @param float $LockTime <p>锁时间,单位秒</p>
+     * @param integer $RowsExamined <p>扫描行数</p>
+     * @param integer $RowsSent <p>返回行数</p>
      * @param string $InstanceId 
      * @param string $ClientAppName 
      * @param string $ClientHostName 

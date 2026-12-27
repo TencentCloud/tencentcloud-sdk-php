@@ -84,6 +84,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setKeysDelimiter(array $KeysDelimiter) 设置<p>字段间分隔符数组（长度 = keys.length），每个元素是前一字段结尾到当前字段开头的分隔串</p>
  * @method array getKeysFlag() 获取<p>字段标志位数组（长度 = keys.length），<code>0</code> = 普通字段，<code>1</code> = 包含子字段需二次拆分</p>
  * @method void setKeysFlag(array $KeysFlag) 设置<p>字段标志位数组（长度 = keys.length），<code>0</code> = 普通字段，<code>1</code> = 包含子字段需二次拆分</p>
+ * @method float getSampleRate() 获取<p>默认抽样比例</p><p>取值范围：[0.01, 100]</p><p>最多两位小数</p>
+ * @method void setSampleRate(float $SampleRate) 设置<p>默认抽样比例</p><p>取值范围：[0.01, 100]</p><p>最多两位小数</p>
+ * @method array getSampleRules() 获取<p>抽样规则</p>
+ * @method void setSampleRules(array $SampleRules) 设置<p>抽样规则</p>
  */
 class ExtractRuleInfo extends AbstractModel
 {
@@ -224,6 +228,16 @@ class ExtractRuleInfo extends AbstractModel
     public $KeysFlag;
 
     /**
+     * @var float <p>默认抽样比例</p><p>取值范围：[0.01, 100]</p><p>最多两位小数</p>
+     */
+    public $SampleRate;
+
+    /**
+     * @var array <p>抽样规则</p>
+     */
+    public $SampleRules;
+
+    /**
      * @param string $TimeKey <p>时间字段的key名字，TimeKey和TimeFormat必须成对出现</p>
      * @param string $TimeFormat <p>时间字段的格式，参考c语言的strftime函数对于时间的格式说明输出参数</p><ul><li>参考 <a href="https://cloud.tencent.com/document/product/614/38614">配置时间格式</a> 文档</li></ul>
      * @param string $Delimiter <p>分隔符类型日志的分隔符，只有LogType为delimiter_log时有效</p>
@@ -256,6 +270,8 @@ class ExtractRuleInfo extends AbstractModel
      * @param boolean $UseJournalTime <p>是否使用journal原始时间。true ：用 journal 原始时间；false： 用采集时间 </p><p>默认值：false</p>
      * @param array $KeysDelimiter <p>字段间分隔符数组（长度 = keys.length），每个元素是前一字段结尾到当前字段开头的分隔串</p>
      * @param array $KeysFlag <p>字段标志位数组（长度 = keys.length），<code>0</code> = 普通字段，<code>1</code> = 包含子字段需二次拆分</p>
+     * @param float $SampleRate <p>默认抽样比例</p><p>取值范围：[0.01, 100]</p><p>最多两位小数</p>
+     * @param array $SampleRules <p>抽样规则</p>
      */
     function __construct()
     {
@@ -392,6 +408,19 @@ class ExtractRuleInfo extends AbstractModel
 
         if (array_key_exists("KeysFlag",$param) and $param["KeysFlag"] !== null) {
             $this->KeysFlag = $param["KeysFlag"];
+        }
+
+        if (array_key_exists("SampleRate",$param) and $param["SampleRate"] !== null) {
+            $this->SampleRate = $param["SampleRate"];
+        }
+
+        if (array_key_exists("SampleRules",$param) and $param["SampleRules"] !== null) {
+            $this->SampleRules = [];
+            foreach ($param["SampleRules"] as $key => $value){
+                $obj = new SampleRuleInfo();
+                $obj->deserialize($value);
+                array_push($this->SampleRules, $obj);
+            }
         }
     }
 }

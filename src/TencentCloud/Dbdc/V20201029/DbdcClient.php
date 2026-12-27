@@ -23,6 +23,7 @@ use TencentCloud\Common\Credential;
 use TencentCloud\Dbdc\V20201029\Models as Models;
 
 /**
+ * @method Models\AddDBCustomClusterContainerSubnetsResponse AddDBCustomClusterContainerSubnets(Models\AddDBCustomClusterContainerSubnetsRequest $req) 该接口（AddDBCustomClusterContainerSubnets）用于增加 DB Custom 集群的容器子网。
  * @method Models\AddNodesToDBCustomClusterResponse AddNodesToDBCustomCluster(Models\AddNodesToDBCustomClusterRequest $req) 该接口（AddNodesToDBCustomCluster）用于为 DB Custom 集群添加已存在的节点。
  * @method Models\CheckRoleAuthorizedResponse CheckRoleAuthorized(Models\CheckRoleAuthorizedRequest $req) 检查服务相关角色是否已创建
  * @method Models\CreateDBCustomClusterResponse CreateDBCustomCluster(Models\CreateDBCustomClusterRequest $req) 该接口（CreateDBCustomCluster）用于创建 DB Custom 集群。
@@ -30,6 +31,9 @@ use TencentCloud\Dbdc\V20201029\Models as Models;
  * @method Models\CreateDBCustomNodesResponse CreateDBCustomNodes(Models\CreateDBCustomNodesRequest $req) 该接口（CreateDBCustomNodes）用于创建 DB Custom 节点(需支付)。
  * @method Models\DeleteDBCustomDisasterRecoverGroupsResponse DeleteDBCustomDisasterRecoverGroups(Models\DeleteDBCustomDisasterRecoverGroupsRequest $req) 该接口（DeleteDBCustomDisasterRecoverGroups）用于删除 DB Custom 置放群组。
  * @method Models\DeleteDBCustomNodesDisasterRecoverGroupResponse DeleteDBCustomNodesDisasterRecoverGroup(Models\DeleteDBCustomNodesDisasterRecoverGroupRequest $req) 该接口（DeleteDBCustomNodesDisasterRecoverGroup）用于移除 DB Custom 节点的置放群组。
+ * @method Models\DescribeDBCustomAddonsResponse DescribeDBCustomAddons(Models\DescribeDBCustomAddonsRequest $req) 该接口（DescribeDBCustomAddons）用于查询 DB Custom 支持的组件列表。
+ * @method Models\DescribeDBCustomClusterAddonConfigResponse DescribeDBCustomClusterAddonConfig(Models\DescribeDBCustomClusterAddonConfigRequest $req) 该接口（DescribeDBCustomClusterAddonConfig）用于查询 DB Custom 集群中组件的配置。
+ * @method Models\DescribeDBCustomClusterAddonsResponse DescribeDBCustomClusterAddons(Models\DescribeDBCustomClusterAddonsRequest $req) 该接口（DescribeDBCustomClusterAddons）用于查询 DB Custom 集群的组件列表
  * @method Models\DescribeDBCustomClusterDetailResponse DescribeDBCustomClusterDetail(Models\DescribeDBCustomClusterDetailRequest $req) 该接口(DescribeDBCustomClusterDetail) 用于查询 DB Custom 集群的详情信息。
  * @method Models\DescribeDBCustomClusterKubeconfigResponse DescribeDBCustomClusterKubeconfig(Models\DescribeDBCustomClusterKubeconfigRequest $req) 该接口（DescribeDBCustomClusterKubeconfig）用于查询 DB Custom 集群 Kubeconfig。
  * @method Models\DescribeDBCustomClusterNodeConfigResponse DescribeDBCustomClusterNodeConfig(Models\DescribeDBCustomClusterNodeConfigRequest $req) 该接口（DescribeDBCustomClusterNodeConfig）用于查询 DB Custom 集群内节点的配置信息。
@@ -54,6 +58,7 @@ use TencentCloud\Dbdc\V20201029\Models as Models;
  * @method Models\DestroyDBCustomClusterResponse DestroyDBCustomCluster(Models\DestroyDBCustomClusterRequest $req) 该接口（DestroyDBCustomCluster）用于销毁 DB Custom 集群。
  * @method Models\DestroyDBCustomNodeResponse DestroyDBCustomNode(Models\DestroyDBCustomNodeRequest $req) 该接口（DestroyDBCustomNode）用于销毁 DB Custom 节点。
  * @method Models\IsolateDBCustomNodeResponse IsolateDBCustomNode(Models\IsolateDBCustomNodeRequest $req) 该接口 (IsolateDBCustomNode) 用于隔离 DB Custom 节点。
+ * @method Models\ModifyDBCustomClusterAddonResponse ModifyDBCustomClusterAddon(Models\ModifyDBCustomClusterAddonRequest $req) 该接口（ModifyDBCustomClusterAddon）用于修改 DB Custom 集群中组件的配置。包括：开启/关闭集群中的某个组件，或者修改组件的运行配置。
  * @method Models\ModifyDBCustomClusterAttributesResponse ModifyDBCustomClusterAttributes(Models\ModifyDBCustomClusterAttributesRequest $req) 该接口（ModifyDBCustomClusterAttributes）用于修改 DB Custom 集群的属性。
  * @method Models\ModifyDBCustomClusterNodeConfigResponse ModifyDBCustomClusterNodeConfig(Models\ModifyDBCustomClusterNodeConfigRequest $req) 该接口（ModifyDBCustomClusterNodeConfig）用于修改 DB Custom 集群中节点的配置。
  * @method Models\ModifyDBCustomClusterTagsResponse ModifyDBCustomClusterTags(Models\ModifyDBCustomClusterTagsRequest $req) 该接口（ModifyDBCustomClusterTags）用于修改 DB Custom 集群绑定的标签。

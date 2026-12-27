@@ -32,8 +32,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setTimeout(integer $Timeout) 设置<p>函数最长执行时间，单位为秒，可选值范围 1-900 秒，默认为 3 秒</p>
  * @method FunctionEnvironment getEnvironment() 获取<p>函数的环境变量</p>
  * @method void setEnvironment(FunctionEnvironment $Environment) 设置<p>函数的环境变量</p>
- * @method FunctionVpcConfig getVpcConfig() 获取<p>函数的私有网络配置</p>
- * @method void setVpcConfig(FunctionVpcConfig $VpcConfig) 设置<p>函数的私有网络配置</p>
+ * @method FunctionVpcConfig getVpcConfig() 获取<p>函数的私有网络配置</p><p>云函数绑定 VPC 会消耗 HAVIP，每个私有网络、子网与安全组组合消耗 1 个 HAVIP，每个账号默认允许创建 10 个 HAVIP，即可绑定 10 个 VPC。详见 <a href="https://cloud.tencent.com/document/product/215/36691">HAVIP 概述</a> 与 <a href="https://cloud.tencent.com/document/product/215/36692">HAVIP 限制说明</a>。</p>
+ * @method void setVpcConfig(FunctionVpcConfig $VpcConfig) 设置<p>函数的私有网络配置</p><p>云函数绑定 VPC 会消耗 HAVIP，每个私有网络、子网与安全组组合消耗 1 个 HAVIP，每个账号默认允许创建 10 个 HAVIP，即可绑定 10 个 VPC。详见 <a href="https://cloud.tencent.com/document/product/215/36691">HAVIP 概述</a> 与 <a href="https://cloud.tencent.com/document/product/215/36692">HAVIP 限制说明</a>。</p>
  * @method FunctionPublicNetConfig getPublicNetConfig() 获取<p>公网访问配置</p>
  * @method void setPublicNetConfig(FunctionPublicNetConfig $PublicNetConfig) 设置<p>公网访问配置</p>
  * @method InstanceConcurrencyConfig getInstanceConcurrencyConfig() 获取<p>单实例多并发配置。只支持Web函数。</p>
@@ -106,7 +106,7 @@ class UpdateFunctionConfigurationRequest extends AbstractModel
     public $Environment;
 
     /**
-     * @var FunctionVpcConfig <p>函数的私有网络配置</p>
+     * @var FunctionVpcConfig <p>函数的私有网络配置</p><p>云函数绑定 VPC 会消耗 HAVIP，每个私有网络、子网与安全组组合消耗 1 个 HAVIP，每个账号默认允许创建 10 个 HAVIP，即可绑定 10 个 VPC。详见 <a href="https://cloud.tencent.com/document/product/215/36691">HAVIP 概述</a> 与 <a href="https://cloud.tencent.com/document/product/215/36692">HAVIP 限制说明</a>。</p>
      */
     public $VpcConfig;
 
@@ -212,7 +212,7 @@ class UpdateFunctionConfigurationRequest extends AbstractModel
      * @param integer $MemorySize <p>函数运行时内存大小，默认为 128 M，可选范围64M、128 M-3072 M，以 128MB 为阶梯。</p>
      * @param integer $Timeout <p>函数最长执行时间，单位为秒，可选值范围 1-900 秒，默认为 3 秒</p>
      * @param FunctionEnvironment $Environment <p>函数的环境变量</p>
-     * @param FunctionVpcConfig $VpcConfig <p>函数的私有网络配置</p>
+     * @param FunctionVpcConfig $VpcConfig <p>函数的私有网络配置</p><p>云函数绑定 VPC 会消耗 HAVIP，每个私有网络、子网与安全组组合消耗 1 个 HAVIP，每个账号默认允许创建 10 个 HAVIP，即可绑定 10 个 VPC。详见 <a href="https://cloud.tencent.com/document/product/215/36691">HAVIP 概述</a> 与 <a href="https://cloud.tencent.com/document/product/215/36692">HAVIP 限制说明</a>。</p>
      * @param FunctionPublicNetConfig $PublicNetConfig <p>公网访问配置</p>
      * @param InstanceConcurrencyConfig $InstanceConcurrencyConfig <p>单实例多并发配置。只支持Web函数。</p>
      * @param string $Runtime <p>函数运行环境，创建时指定，目前不支持修改。</p>

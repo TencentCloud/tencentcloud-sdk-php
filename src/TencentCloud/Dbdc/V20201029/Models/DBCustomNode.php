@@ -50,6 +50,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setOsName(string $OsName) 设置<p>节点的操作系统名称</p>
  * @method string getImageId() 获取<p>节点的操作系统镜像ID</p>
  * @method void setImageId(string $ImageId) 设置<p>节点的操作系统镜像ID</p>
+ * @method string getImageType() 获取<p>镜像类型</p><p>枚举值：</p><ul><li>PUBLIC_IMAGE： 公共镜像</li><li>PRIVATE_IMAGE： 私有镜像</li></ul>
+ * @method void setImageType(string $ImageType) 设置<p>镜像类型</p><p>枚举值：</p><ul><li>PUBLIC_IMAGE： 公共镜像</li><li>PRIVATE_IMAGE： 私有镜像</li></ul>
  * @method string getVpcId() 获取<p>节点SSH Endpoint 所属的VPC ID</p>
  * @method void setVpcId(string $VpcId) 设置<p>节点SSH Endpoint 所属的VPC ID</p>
  * @method string getSubnetId() 获取<p>节点SSH Endpoint 所属的VPC 子网ID</p>
@@ -161,6 +163,11 @@ class DBCustomNode extends AbstractModel
     public $ImageId;
 
     /**
+     * @var string <p>镜像类型</p><p>枚举值：</p><ul><li>PUBLIC_IMAGE： 公共镜像</li><li>PRIVATE_IMAGE： 私有镜像</li></ul>
+     */
+    public $ImageType;
+
+    /**
      * @var string <p>节点SSH Endpoint 所属的VPC ID</p>
      */
     public $VpcId;
@@ -268,6 +275,7 @@ class DBCustomNode extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $OsName <p>节点的操作系统名称</p>
      * @param string $ImageId <p>节点的操作系统镜像ID</p>
+     * @param string $ImageType <p>镜像类型</p><p>枚举值：</p><ul><li>PUBLIC_IMAGE： 公共镜像</li><li>PRIVATE_IMAGE： 私有镜像</li></ul>
      * @param string $VpcId <p>节点SSH Endpoint 所属的VPC ID</p>
      * @param string $SubnetId <p>节点SSH Endpoint 所属的VPC 子网ID</p>
      * @param string $Status <p>节点状态</p><p>枚举值：</p><ul><li>Creating： 创建中</li><li>Running： 运行中</li><li>Isolating： 隔离中</li><li>Isolated： 已隔离</li><li>Activating： 解除隔离中</li><li>Destroying： 销毁中</li></ul>
@@ -358,6 +366,10 @@ class DBCustomNode extends AbstractModel
 
         if (array_key_exists("ImageId",$param) and $param["ImageId"] !== null) {
             $this->ImageId = $param["ImageId"];
+        }
+
+        if (array_key_exists("ImageType",$param) and $param["ImageType"] !== null) {
+            $this->ImageType = $param["ImageType"];
         }
 
         if (array_key_exists("VpcId",$param) and $param["VpcId"] !== null) {

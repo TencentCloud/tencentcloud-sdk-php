@@ -20,26 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeClusterKubeconfig请求参数结构体
  *
- * @method string getClusterId() 获取集群ID
- * @method void setClusterId(string $ClusterId) 设置集群ID
- * @method boolean getIsExtranet() 获取默认false 获取内网，是否获取外网访问的kubeconfig
- * @method void setIsExtranet(boolean $IsExtranet) 设置默认false 获取内网，是否获取外网访问的kubeconfig
+ * @method string getClusterId() 获取<p>集群ID</p>
+ * @method void setClusterId(string $ClusterId) 设置<p>集群ID</p>
+ * @method boolean getIsExtranet() 获取<p>默认false 获取内网，是否获取外网访问的kubeconfig</p>
+ * @method void setIsExtranet(boolean $IsExtranet) 设置<p>默认false 获取内网，是否获取外网访问的kubeconfig</p>
  */
 class DescribeClusterKubeconfigRequest extends AbstractModel
 {
     /**
-     * @var string 集群ID
+     * @var string <p>集群ID</p>
      */
     public $ClusterId;
 
     /**
-     * @var boolean 默认false 获取内网，是否获取外网访问的kubeconfig
+     * @var boolean <p>默认false 获取内网，是否获取外网访问的kubeconfig</p>
      */
     public $IsExtranet;
 
     /**
-     * @param string $ClusterId 集群ID
-     * @param boolean $IsExtranet 默认false 获取内网，是否获取外网访问的kubeconfig
+     * @param string $ClusterId <p>集群ID</p>
+     * @param boolean $IsExtranet <p>默认false 获取内网，是否获取外网访问的kubeconfig</p>
      */
     function __construct()
     {

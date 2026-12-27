@@ -20,24 +20,31 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ScaleUpFileSystem返回参数结构体
  *
- * @method string getFileSystemId() 获取文件系统Id
- * @method void setFileSystemId(string $FileSystemId) 设置文件系统Id
- * @method integer getTargetCapacity() 获取扩容的目标容量（单位GiB）
- * @method void setTargetCapacity(integer $TargetCapacity) 设置扩容的目标容量（单位GiB）
+ * @method string getFileSystemId() 获取<p>文件系统Id</p>
+ * @method void setFileSystemId(string $FileSystemId) 设置<p>文件系统Id</p>
+ * @method integer getTargetCapacity() 获取<p>扩容的目标容量（单位GiB）</p>
+ * @method void setTargetCapacity(integer $TargetCapacity) 设置<p>扩容的目标容量（单位GiB）</p>
+ * @method integer getTargetCacheSize() 获取<p>缓存空间扩容的目标容量，单位 GiB。仅 StorageType=TVOL 时生效，其余类型传入将被忽略。步长 40960 GiB（40TiB）。不传表示仅扩容容量空间、缓存空间保持不变</p><p>单位：GIB</p>
+ * @method void setTargetCacheSize(integer $TargetCacheSize) 设置<p>缓存空间扩容的目标容量，单位 GiB。仅 StorageType=TVOL 时生效，其余类型传入将被忽略。步长 40960 GiB（40TiB）。不传表示仅扩容容量空间、缓存空间保持不变</p><p>单位：GIB</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class ScaleUpFileSystemResponse extends AbstractModel
 {
     /**
-     * @var string 文件系统Id
+     * @var string <p>文件系统Id</p>
      */
     public $FileSystemId;
 
     /**
-     * @var integer 扩容的目标容量（单位GiB）
+     * @var integer <p>扩容的目标容量（单位GiB）</p>
      */
     public $TargetCapacity;
+
+    /**
+     * @var integer <p>缓存空间扩容的目标容量，单位 GiB。仅 StorageType=TVOL 时生效，其余类型传入将被忽略。步长 40960 GiB（40TiB）。不传表示仅扩容容量空间、缓存空间保持不变</p><p>单位：GIB</p>
+     */
+    public $TargetCacheSize;
 
     /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -45,8 +52,9 @@ class ScaleUpFileSystemResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $FileSystemId 文件系统Id
-     * @param integer $TargetCapacity 扩容的目标容量（单位GiB）
+     * @param string $FileSystemId <p>文件系统Id</p>
+     * @param integer $TargetCapacity <p>扩容的目标容量（单位GiB）</p>
+     * @param integer $TargetCacheSize <p>缓存空间扩容的目标容量，单位 GiB。仅 StorageType=TVOL 时生效，其余类型传入将被忽略。步长 40960 GiB（40TiB）。不传表示仅扩容容量空间、缓存空间保持不变</p><p>单位：GIB</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -68,6 +76,10 @@ class ScaleUpFileSystemResponse extends AbstractModel
 
         if (array_key_exists("TargetCapacity",$param) and $param["TargetCapacity"] !== null) {
             $this->TargetCapacity = $param["TargetCapacity"];
+        }
+
+        if (array_key_exists("TargetCacheSize",$param) and $param["TargetCacheSize"] !== null) {
+            $this->TargetCacheSize = $param["TargetCacheSize"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

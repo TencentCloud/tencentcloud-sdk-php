@@ -18,44 +18,36 @@ namespace TencentCloud\Mps\V20190612\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * Aigc结果文件上传COS时，需传入的信息。 需创建并授权MPS_QcsRole角色。
+ * Aigc结果文件上传COS时，需传入的信息。需创建并授权MPS_QcsRole角色。
  *
- * @method string getCosBucketName() 获取存储至 cos 的 bucket 桶名称。需要cos存储时，该值必填。 示例值：bucket。
- * @method void setCosBucketName(string $CosBucketName) 设置存储至 cos 的 bucket 桶名称。需要cos存储时，该值必填。 示例值：bucket。
- * @method string getCosBucketRegion() 获取存储至 cos 的 bucket 区域。与bucket所属区域相同，上传cos时必填。 示例值：ap-guangzhou
- * @method void setCosBucketRegion(string $CosBucketRegion) 设置存储至 cos 的 bucket 区域。与bucket所属区域相同，上传cos时必填。 示例值：ap-guangzhou
- * @method string getCosBucketPath() 获取存储至 cos 的 bucket 路径。
-可选。
-示例值：my_file
- * @method void setCosBucketPath(string $CosBucketPath) 设置存储至 cos 的 bucket 路径。
-可选。
-示例值：my_file
+ * @method string getCosBucketName() 获取存储至 COS 的 bucket 桶名称（含 appid 后缀）。需要转存至客户 COS 时必填。示例值：bucket-1250000000。
+ * @method void setCosBucketName(string $CosBucketName) 设置存储至 COS 的 bucket 桶名称（含 appid 后缀）。需要转存至客户 COS 时必填。示例值：bucket-1250000000。
+ * @method string getCosBucketRegion() 获取存储至 COS 的 bucket 区域，需与 bucket 所属区域一致。需要转存至客户 COS 时必填。示例值：ap-guangzhou。
+ * @method void setCosBucketRegion(string $CosBucketRegion) 设置存储至 COS 的 bucket 区域，需与 bucket 所属区域一致。需要转存至客户 COS 时必填。示例值：ap-guangzhou。
+ * @method string getCosBucketPath() 获取存储至 COS 的 bucket 路径前缀，可选。为空时按任务 ID 命名；以 / 结尾时作为目录前缀；否则作为文件名前缀。示例值：my_file。
+ * @method void setCosBucketPath(string $CosBucketPath) 设置存储至 COS 的 bucket 路径前缀，可选。为空时按任务 ID 命名；以 / 结尾时作为目录前缀；否则作为文件名前缀。示例值：my_file。
  */
 class AigcStoreCosParam extends AbstractModel
 {
     /**
-     * @var string 存储至 cos 的 bucket 桶名称。需要cos存储时，该值必填。 示例值：bucket。
+     * @var string 存储至 COS 的 bucket 桶名称（含 appid 后缀）。需要转存至客户 COS 时必填。示例值：bucket-1250000000。
      */
     public $CosBucketName;
 
     /**
-     * @var string 存储至 cos 的 bucket 区域。与bucket所属区域相同，上传cos时必填。 示例值：ap-guangzhou
+     * @var string 存储至 COS 的 bucket 区域，需与 bucket 所属区域一致。需要转存至客户 COS 时必填。示例值：ap-guangzhou。
      */
     public $CosBucketRegion;
 
     /**
-     * @var string 存储至 cos 的 bucket 路径。
-可选。
-示例值：my_file
+     * @var string 存储至 COS 的 bucket 路径前缀，可选。为空时按任务 ID 命名；以 / 结尾时作为目录前缀；否则作为文件名前缀。示例值：my_file。
      */
     public $CosBucketPath;
 
     /**
-     * @param string $CosBucketName 存储至 cos 的 bucket 桶名称。需要cos存储时，该值必填。 示例值：bucket。
-     * @param string $CosBucketRegion 存储至 cos 的 bucket 区域。与bucket所属区域相同，上传cos时必填。 示例值：ap-guangzhou
-     * @param string $CosBucketPath 存储至 cos 的 bucket 路径。
-可选。
-示例值：my_file
+     * @param string $CosBucketName 存储至 COS 的 bucket 桶名称（含 appid 后缀）。需要转存至客户 COS 时必填。示例值：bucket-1250000000。
+     * @param string $CosBucketRegion 存储至 COS 的 bucket 区域，需与 bucket 所属区域一致。需要转存至客户 COS 时必填。示例值：ap-guangzhou。
+     * @param string $CosBucketPath 存储至 COS 的 bucket 路径前缀，可选。为空时按任务 ID 命名；以 / 结尾时作为目录前缀；否则作为文件名前缀。示例值：my_file。
      */
     function __construct()
     {

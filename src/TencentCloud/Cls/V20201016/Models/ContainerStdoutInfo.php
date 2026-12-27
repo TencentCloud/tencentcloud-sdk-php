@@ -22,6 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method boolean getAllContainers() 获取是否所有容器
  * @method void setAllContainers(boolean $AllContainers) 设置是否所有容器
+ * @method string getContainerSource() 获取选择采集的容器标准流，仅在采集配置 Type 为 container_stdout 时可设置。all：同时采集标准输出和标准错误；stdout：仅采集标准输出；stderr：仅采集标准错误。未配置时按 all 采集，查询时不返回此字段。
+ * @method void setContainerSource(string $ContainerSource) 设置选择采集的容器标准流，仅在采集配置 Type 为 container_stdout 时可设置。all：同时采集标准输出和标准错误；stdout：仅采集标准输出；stderr：仅采集标准错误。未配置时按 all 采集，查询时不返回此字段。
  * @method string getContainer() 获取container为空表所有的，不为空采集指定的容器
  * @method void setContainer(string $Container) 设置container为空表所有的，不为空采集指定的容器
  * @method string getNamespace() 获取namespace可以多个，用分隔号分割,例如A,B；为空或者没有这个字段，表示所有namespace
@@ -51,6 +53,11 @@ class ContainerStdoutInfo extends AbstractModel
      * @var boolean 是否所有容器
      */
     public $AllContainers;
+
+    /**
+     * @var string 选择采集的容器标准流，仅在采集配置 Type 为 container_stdout 时可设置。all：同时采集标准输出和标准错误；stdout：仅采集标准输出；stderr：仅采集标准错误。未配置时按 all 采集，查询时不返回此字段。
+     */
+    public $ContainerSource;
 
     /**
      * @var string container为空表所有的，不为空采集指定的容器
@@ -93,6 +100,7 @@ class ContainerStdoutInfo extends AbstractModel
 
     /**
      * @param boolean $AllContainers 是否所有容器
+     * @param string $ContainerSource 选择采集的容器标准流，仅在采集配置 Type 为 container_stdout 时可设置。all：同时采集标准输出和标准错误；stdout：仅采集标准输出；stderr：仅采集标准错误。未配置时按 all 采集，查询时不返回此字段。
      * @param string $Container container为空表所有的，不为空采集指定的容器
      * @param string $Namespace namespace可以多个，用分隔号分割,例如A,B；为空或者没有这个字段，表示所有namespace
      * @param array $IncludeLabels pod标签信息
@@ -120,6 +128,10 @@ class ContainerStdoutInfo extends AbstractModel
         }
         if (array_key_exists("AllContainers",$param) and $param["AllContainers"] !== null) {
             $this->AllContainers = $param["AllContainers"];
+        }
+
+        if (array_key_exists("ContainerSource",$param) and $param["ContainerSource"] !== null) {
+            $this->ContainerSource = $param["ContainerSource"];
         }
 
         if (array_key_exists("Container",$param) and $param["Container"] !== null) {

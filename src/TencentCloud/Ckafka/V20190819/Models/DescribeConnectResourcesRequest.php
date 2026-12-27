@@ -30,6 +30,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setLimit(integer $Limit) 设置<p>返回数量，默认为20，最大值为1000 (超过1000,则限制为1000)</p>
  * @method string getResourceRegion() 获取<p>连接源的关键字查询, 根据地域查询本地域内连接管理列表中的连接(仅支持包含region输入的连接源)</p>
  * @method void setResourceRegion(string $ResourceRegion) 设置<p>连接源的关键字查询, 根据地域查询本地域内连接管理列表中的连接(仅支持包含region输入的连接源)</p>
+ * @method boolean getSelfBuilt() 获取<p>自建连接过滤标识 true:过滤自建连接 false:不过滤自建连接</p>
+ * @method void setSelfBuilt(boolean $SelfBuilt) 设置<p>自建连接过滤标识 true:过滤自建连接 false:不过滤自建连接</p>
  */
 class DescribeConnectResourcesRequest extends AbstractModel
 {
@@ -59,11 +61,17 @@ class DescribeConnectResourcesRequest extends AbstractModel
     public $ResourceRegion;
 
     /**
+     * @var boolean <p>自建连接过滤标识 true:过滤自建连接 false:不过滤自建连接</p>
+     */
+    public $SelfBuilt;
+
+    /**
      * @param string $Type <p>连接源类型</p>
      * @param string $SearchWord <p>连接源名称的关键字查询,支持模糊匹配</p>
      * @param integer $Offset <p>分页偏移量，默认为0</p>
      * @param integer $Limit <p>返回数量，默认为20，最大值为1000 (超过1000,则限制为1000)</p>
      * @param string $ResourceRegion <p>连接源的关键字查询, 根据地域查询本地域内连接管理列表中的连接(仅支持包含region输入的连接源)</p>
+     * @param boolean $SelfBuilt <p>自建连接过滤标识 true:过滤自建连接 false:不过滤自建连接</p>
      */
     function __construct()
     {
@@ -96,6 +104,10 @@ class DescribeConnectResourcesRequest extends AbstractModel
 
         if (array_key_exists("ResourceRegion",$param) and $param["ResourceRegion"] !== null) {
             $this->ResourceRegion = $param["ResourceRegion"];
+        }
+
+        if (array_key_exists("SelfBuilt",$param) and $param["SelfBuilt"] !== null) {
+            $this->SelfBuilt = $param["SelfBuilt"];
         }
     }
 }

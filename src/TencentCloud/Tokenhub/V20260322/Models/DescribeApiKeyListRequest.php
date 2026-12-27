@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeApiKeyList请求参数结构体
  *
- * @method string getPlatform() 获取平台类型。当前支持填值：maas
- * @method void setPlatform(string $Platform) 设置平台类型。当前支持填值：maas
- * @method integer getLimit() 获取返回数量，默认为 20，最大值为 100。
- * @method void setLimit(integer $Limit) 设置返回数量，默认为 20，最大值为 100。
- * @method integer getOffset() 获取偏移量，默认为 0。
- * @method void setOffset(integer $Offset) 设置偏移量，默认为 0。
- * @method array getFilters() 获取过滤条件列表。支持的过滤字段：apikeyId（API 密钥 ID）、apiKeyName（名称）、platform（平台类型）、status（状态）、bindType（绑定类型）。
- * @method void setFilters(array $Filters) 设置过滤条件列表。支持的过滤字段：apikeyId（API 密钥 ID）、apiKeyName（名称）、platform（平台类型）、status（状态）、bindType（绑定类型）。
- * @method array getSorts() 获取排序条件列表。支持的排序字段：apiKeyName
- * @method void setSorts(array $Sorts) 设置排序条件列表。支持的排序字段：apiKeyName
+ * @method string getPlatform() 获取<p>平台类型。当前支持填值：maas</p>
+ * @method void setPlatform(string $Platform) 设置<p>平台类型。当前支持填值：maas</p>
+ * @method integer getLimit() 获取<p>返回数量，默认为 20，最大值为 100。</p>
+ * @method void setLimit(integer $Limit) 设置<p>返回数量，默认为 20，最大值为 100。</p>
+ * @method integer getOffset() 获取<p>偏移量，默认为 0。</p>
+ * @method void setOffset(integer $Offset) 设置<p>偏移量，默认为 0。</p>
+ * @method array getFilters() 获取<p>过滤条件列表。支持的过滤字段：apikeyId（API 密钥 ID）、apiKeyName（名称）、platform（平台类型）、status（状态）、bindType（绑定类型）。</p>
+ * @method void setFilters(array $Filters) 设置<p>过滤条件列表。支持的过滤字段：apikeyId（API 密钥 ID）、apiKeyName（名称）、platform（平台类型）、status（状态）、bindType（绑定类型）。</p>
+ * @method array getSorts() 获取<p>排序条件列表。支持的排序字段：apiKeyName</p>
+ * @method void setSorts(array $Sorts) 设置<p>排序条件列表。支持的排序字段：apiKeyName</p>
  */
 class DescribeApiKeyListRequest extends AbstractModel
 {
     /**
-     * @var string 平台类型。当前支持填值：maas
+     * @var string <p>平台类型。当前支持填值：maas</p>
      */
     public $Platform;
 
     /**
-     * @var integer 返回数量，默认为 20，最大值为 100。
+     * @var integer <p>返回数量，默认为 20，最大值为 100。</p>
      */
     public $Limit;
 
     /**
-     * @var integer 偏移量，默认为 0。
+     * @var integer <p>偏移量，默认为 0。</p>
      */
     public $Offset;
 
     /**
-     * @var array 过滤条件列表。支持的过滤字段：apikeyId（API 密钥 ID）、apiKeyName（名称）、platform（平台类型）、status（状态）、bindType（绑定类型）。
+     * @var array <p>过滤条件列表。支持的过滤字段：apikeyId（API 密钥 ID）、apiKeyName（名称）、platform（平台类型）、status（状态）、bindType（绑定类型）。</p>
      */
     public $Filters;
 
     /**
-     * @var array 排序条件列表。支持的排序字段：apiKeyName
+     * @var array <p>排序条件列表。支持的排序字段：apiKeyName</p>
      */
     public $Sorts;
 
     /**
-     * @param string $Platform 平台类型。当前支持填值：maas
-     * @param integer $Limit 返回数量，默认为 20，最大值为 100。
-     * @param integer $Offset 偏移量，默认为 0。
-     * @param array $Filters 过滤条件列表。支持的过滤字段：apikeyId（API 密钥 ID）、apiKeyName（名称）、platform（平台类型）、status（状态）、bindType（绑定类型）。
-     * @param array $Sorts 排序条件列表。支持的排序字段：apiKeyName
+     * @param string $Platform <p>平台类型。当前支持填值：maas</p>
+     * @param integer $Limit <p>返回数量，默认为 20，最大值为 100。</p>
+     * @param integer $Offset <p>偏移量，默认为 0。</p>
+     * @param array $Filters <p>过滤条件列表。支持的过滤字段：apikeyId（API 密钥 ID）、apiKeyName（名称）、platform（平台类型）、status（状态）、bindType（绑定类型）。</p>
+     * @param array $Sorts <p>排序条件列表。支持的排序字段：apiKeyName</p>
      */
     function __construct()
     {

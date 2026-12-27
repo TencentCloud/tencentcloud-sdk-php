@@ -20,78 +20,78 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 插件详情
  *
- * @method PluginConfig getConfig() 获取插件配置
+ * @method PluginConfig getConfig() 获取<p>插件配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setConfig(PluginConfig $Config) 设置插件配置
+ * @method void setConfig(PluginConfig $Config) 设置<p>插件配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getCreateTime() 获取创建时间，unix时间戳
- * @method void setCreateTime(string $CreateTime) 设置创建时间，unix时间戳
- * @method PluginOperation getOperation() 获取插件运营管理信息
+ * @method string getCreateTime() 获取<p>创建时间，unix时间戳</p>
+ * @method void setCreateTime(string $CreateTime) 设置<p>创建时间，unix时间戳</p>
+ * @method PluginOperation getOperation() 获取<p>插件运营管理信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setOperation(PluginOperation $Operation) 设置插件运营管理信息
+ * @method void setOperation(PluginOperation $Operation) 设置<p>插件运营管理信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getPluginId() 获取插件id
- * @method void setPluginId(string $PluginId) 设置插件id
- * @method integer getPluginVersion() 获取插件版本号
- * @method void setPluginVersion(integer $PluginVersion) 设置插件版本号
- * @method PluginProfile getProfile() 获取插件基础信息
+ * @method string getPluginId() 获取<p>插件id</p>
+ * @method void setPluginId(string $PluginId) 设置<p>插件id</p>
+ * @method integer getPluginVersion() 获取<p>插件版本号</p>
+ * @method void setPluginVersion(integer $PluginVersion) 设置<p>插件版本号</p>
+ * @method PluginProfile getProfile() 获取<p>插件基础信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setProfile(PluginProfile $Profile) 设置插件基础信息
+ * @method void setProfile(PluginProfile $Profile) 设置<p>插件基础信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method PluginStatistics getStatistics() 获取插件统计信息
+ * @method PluginStatistics getStatistics() 获取<p>插件统计信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setStatistics(PluginStatistics $Statistics) 设置插件统计信息
+ * @method void setStatistics(PluginStatistics $Statistics) 设置<p>插件统计信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method integer getStatus() 获取<p>插件状态，1:可用，2:不可用 </p><p>枚举值：</p><ul><li>1： 可用</li><li>2： 不可用</li></ul>
  * @method void setStatus(integer $Status) 设置<p>插件状态，1:可用，2:不可用 </p><p>枚举值：</p><ul><li>1： 可用</li><li>2： 不可用</li></ul>
- * @method array getToolList() 获取工具列表
+ * @method array getToolList() 获取<p>工具列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setToolList(array $ToolList) 设置工具列表
+ * @method void setToolList(array $ToolList) 设置<p>工具列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getUpdateTime() 获取更新时间，Unix时间戳
- * @method void setUpdateTime(string $UpdateTime) 设置更新时间，Unix时间戳
- * @method PluginUserState getUserState() 获取用户维度的插件状态信息
+ * @method string getUpdateTime() 获取<p>更新时间，Unix时间戳</p>
+ * @method void setUpdateTime(string $UpdateTime) 设置<p>更新时间，Unix时间戳</p>
+ * @method PluginUserState getUserState() 获取<p>用户维度的插件状态信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setUserState(PluginUserState $UserState) 设置用户维度的插件状态信息
+ * @method void setUserState(PluginUserState $UserState) 设置<p>用户维度的插件状态信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class Plugin extends AbstractModel
 {
     /**
-     * @var PluginConfig 插件配置
+     * @var PluginConfig <p>插件配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Config;
 
     /**
-     * @var string 创建时间，unix时间戳
+     * @var string <p>创建时间，unix时间戳</p>
      */
     public $CreateTime;
 
     /**
-     * @var PluginOperation 插件运营管理信息
+     * @var PluginOperation <p>插件运营管理信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Operation;
 
     /**
-     * @var string 插件id
+     * @var string <p>插件id</p>
      */
     public $PluginId;
 
     /**
-     * @var integer 插件版本号
+     * @var integer <p>插件版本号</p>
      */
     public $PluginVersion;
 
     /**
-     * @var PluginProfile 插件基础信息
+     * @var PluginProfile <p>插件基础信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Profile;
 
     /**
-     * @var PluginStatistics 插件统计信息
+     * @var PluginStatistics <p>插件统计信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Statistics;
@@ -102,39 +102,39 @@ class Plugin extends AbstractModel
     public $Status;
 
     /**
-     * @var array 工具列表
+     * @var array <p>工具列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ToolList;
 
     /**
-     * @var string 更新时间，Unix时间戳
+     * @var string <p>更新时间，Unix时间戳</p>
      */
     public $UpdateTime;
 
     /**
-     * @var PluginUserState 用户维度的插件状态信息
+     * @var PluginUserState <p>用户维度的插件状态信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $UserState;
 
     /**
-     * @param PluginConfig $Config 插件配置
+     * @param PluginConfig $Config <p>插件配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $CreateTime 创建时间，unix时间戳
-     * @param PluginOperation $Operation 插件运营管理信息
+     * @param string $CreateTime <p>创建时间，unix时间戳</p>
+     * @param PluginOperation $Operation <p>插件运营管理信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $PluginId 插件id
-     * @param integer $PluginVersion 插件版本号
-     * @param PluginProfile $Profile 插件基础信息
+     * @param string $PluginId <p>插件id</p>
+     * @param integer $PluginVersion <p>插件版本号</p>
+     * @param PluginProfile $Profile <p>插件基础信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param PluginStatistics $Statistics 插件统计信息
+     * @param PluginStatistics $Statistics <p>插件统计信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param integer $Status <p>插件状态，1:可用，2:不可用 </p><p>枚举值：</p><ul><li>1： 可用</li><li>2： 不可用</li></ul>
-     * @param array $ToolList 工具列表
+     * @param array $ToolList <p>工具列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $UpdateTime 更新时间，Unix时间戳
-     * @param PluginUserState $UserState 用户维度的插件状态信息
+     * @param string $UpdateTime <p>更新时间，Unix时间戳</p>
+     * @param PluginUserState $UserState <p>用户维度的插件状态信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()

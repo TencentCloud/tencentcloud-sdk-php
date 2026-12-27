@@ -20,90 +20,90 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 流量包信息描述类型
  *
- * @method string getTrafficPackageId() 获取流量包唯一ID
- * @method void setTrafficPackageId(string $TrafficPackageId) 设置流量包唯一ID
- * @method string getTrafficPackageName() 获取流量包名称
- * @method void setTrafficPackageName(string $TrafficPackageName) 设置流量包名称
- * @method float getTotalAmount() 获取流量包总量，单位GB
- * @method void setTotalAmount(float $TotalAmount) 设置流量包总量，单位GB
- * @method float getRemainingAmount() 获取流量包剩余量，单位GB
- * @method void setRemainingAmount(float $RemainingAmount) 设置流量包剩余量，单位GB
- * @method string getStatus() 获取流量包状态，可能的值有: AVAILABLE-可用状态， EXPIRED-已过期， EXHAUSTED-已用完， REFUNDED-已退还， DELETED-已删除
- * @method void setStatus(string $Status) 设置流量包状态，可能的值有: AVAILABLE-可用状态， EXPIRED-已过期， EXHAUSTED-已用完， REFUNDED-已退还， DELETED-已删除
- * @method string getCreatedTime() 获取流量包创建时间
- * @method void setCreatedTime(string $CreatedTime) 设置流量包创建时间
- * @method string getDeadline() 获取流量包截止时间
- * @method void setDeadline(string $Deadline) 设置流量包截止时间
- * @method float getUsedAmount() 获取已使用的流量，单位GB
- * @method void setUsedAmount(float $UsedAmount) 设置已使用的流量，单位GB
- * @method array getTagSet() 获取流量包标签
- * @method void setTagSet(array $TagSet) 设置流量包标签
- * @method string getDeductType() 获取区分闲时流量包与全时流量包
- * @method void setDeductType(string $DeductType) 设置区分闲时流量包与全时流量包
+ * @method string getTrafficPackageId() 获取<p>流量包唯一ID</p>
+ * @method void setTrafficPackageId(string $TrafficPackageId) 设置<p>流量包唯一ID</p>
+ * @method string getTrafficPackageName() 获取<p>流量包名称</p>
+ * @method void setTrafficPackageName(string $TrafficPackageName) 设置<p>流量包名称</p>
+ * @method float getTotalAmount() 获取<p>流量包总量，单位GB</p>
+ * @method void setTotalAmount(float $TotalAmount) 设置<p>流量包总量，单位GB</p>
+ * @method float getRemainingAmount() 获取<p>流量包剩余量，单位GB</p>
+ * @method void setRemainingAmount(float $RemainingAmount) 设置<p>流量包剩余量，单位GB</p>
+ * @method string getStatus() 获取<p>流量包状态，可能的值有: AVAILABLE-可用状态， EXPIRED-已过期， EXHAUSTED-已用完， REFUNDED-已退还， DELETED-已删除</p>
+ * @method void setStatus(string $Status) 设置<p>流量包状态，可能的值有: AVAILABLE-可用状态， EXPIRED-已过期， EXHAUSTED-已用完， REFUNDED-已退还， DELETED-已删除</p>
+ * @method string getCreatedTime() 获取<p>流量包创建时间</p>
+ * @method void setCreatedTime(string $CreatedTime) 设置<p>流量包创建时间</p>
+ * @method string getDeadline() 获取<p>流量包截止时间</p>
+ * @method void setDeadline(string $Deadline) 设置<p>流量包截止时间</p>
+ * @method float getUsedAmount() 获取<p>已使用的流量，单位GB</p>
+ * @method void setUsedAmount(float $UsedAmount) 设置<p>已使用的流量，单位GB</p>
+ * @method array getTagSet() 获取<p>流量包标签</p>
+ * @method void setTagSet(array $TagSet) 设置<p>流量包标签</p>
+ * @method string getDeductType() 获取<p>区分闲时流量包与全时流量包</p>
+ * @method void setDeductType(string $DeductType) 设置<p>区分闲时流量包与全时流量包</p>
  */
 class TrafficPackage extends AbstractModel
 {
     /**
-     * @var string 流量包唯一ID
+     * @var string <p>流量包唯一ID</p>
      */
     public $TrafficPackageId;
 
     /**
-     * @var string 流量包名称
+     * @var string <p>流量包名称</p>
      */
     public $TrafficPackageName;
 
     /**
-     * @var float 流量包总量，单位GB
+     * @var float <p>流量包总量，单位GB</p>
      */
     public $TotalAmount;
 
     /**
-     * @var float 流量包剩余量，单位GB
+     * @var float <p>流量包剩余量，单位GB</p>
      */
     public $RemainingAmount;
 
     /**
-     * @var string 流量包状态，可能的值有: AVAILABLE-可用状态， EXPIRED-已过期， EXHAUSTED-已用完， REFUNDED-已退还， DELETED-已删除
+     * @var string <p>流量包状态，可能的值有: AVAILABLE-可用状态， EXPIRED-已过期， EXHAUSTED-已用完， REFUNDED-已退还， DELETED-已删除</p>
      */
     public $Status;
 
     /**
-     * @var string 流量包创建时间
+     * @var string <p>流量包创建时间</p>
      */
     public $CreatedTime;
 
     /**
-     * @var string 流量包截止时间
+     * @var string <p>流量包截止时间</p>
      */
     public $Deadline;
 
     /**
-     * @var float 已使用的流量，单位GB
+     * @var float <p>已使用的流量，单位GB</p>
      */
     public $UsedAmount;
 
     /**
-     * @var array 流量包标签
+     * @var array <p>流量包标签</p>
      */
     public $TagSet;
 
     /**
-     * @var string 区分闲时流量包与全时流量包
+     * @var string <p>区分闲时流量包与全时流量包</p>
      */
     public $DeductType;
 
     /**
-     * @param string $TrafficPackageId 流量包唯一ID
-     * @param string $TrafficPackageName 流量包名称
-     * @param float $TotalAmount 流量包总量，单位GB
-     * @param float $RemainingAmount 流量包剩余量，单位GB
-     * @param string $Status 流量包状态，可能的值有: AVAILABLE-可用状态， EXPIRED-已过期， EXHAUSTED-已用完， REFUNDED-已退还， DELETED-已删除
-     * @param string $CreatedTime 流量包创建时间
-     * @param string $Deadline 流量包截止时间
-     * @param float $UsedAmount 已使用的流量，单位GB
-     * @param array $TagSet 流量包标签
-     * @param string $DeductType 区分闲时流量包与全时流量包
+     * @param string $TrafficPackageId <p>流量包唯一ID</p>
+     * @param string $TrafficPackageName <p>流量包名称</p>
+     * @param float $TotalAmount <p>流量包总量，单位GB</p>
+     * @param float $RemainingAmount <p>流量包剩余量，单位GB</p>
+     * @param string $Status <p>流量包状态，可能的值有: AVAILABLE-可用状态， EXPIRED-已过期， EXHAUSTED-已用完， REFUNDED-已退还， DELETED-已删除</p>
+     * @param string $CreatedTime <p>流量包创建时间</p>
+     * @param string $Deadline <p>流量包截止时间</p>
+     * @param float $UsedAmount <p>已使用的流量，单位GB</p>
+     * @param array $TagSet <p>流量包标签</p>
+     * @param string $DeductType <p>区分闲时流量包与全时流量包</p>
      */
     function __construct()
     {

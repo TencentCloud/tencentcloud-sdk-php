@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeApiKey请求参数结构体
  *
- * @method string getPlatform() 获取平台类型。当前支持填值：maas
- * @method void setPlatform(string $Platform) 设置平台类型。当前支持填值：maas
- * @method string getApiKeyId() 获取API 密钥 ID，与 ApiKey 至少需传入其一，优先使用 ApiKeyId。
- * @method void setApiKeyId(string $ApiKeyId) 设置API 密钥 ID，与 ApiKey 至少需传入其一，优先使用 ApiKeyId。
- * @method string getApiKey() 获取API 密钥明文，与 ApiKeyId 至少需传入其一。
- * @method void setApiKey(string $ApiKey) 设置API 密钥明文，与 ApiKeyId 至少需传入其一。
+ * @method string getPlatform() 获取<p>平台类型。当前支持填值：maas</p>
+ * @method void setPlatform(string $Platform) 设置<p>平台类型。当前支持填值：maas</p>
+ * @method string getApiKeyId() 获取<p>API 密钥 ID，与 ApiKey 至少需传入其一，优先使用 ApiKeyId。</p>
+ * @method void setApiKeyId(string $ApiKeyId) 设置<p>API 密钥 ID，与 ApiKey 至少需传入其一，优先使用 ApiKeyId。</p>
+ * @method string getApiKey() 获取<p>API 密钥明文，与 ApiKeyId 至少需传入其一。</p>
+ * @method void setApiKey(string $ApiKey) 设置<p>API 密钥明文，与 ApiKeyId 至少需传入其一。</p>
  */
 class DescribeApiKeyRequest extends AbstractModel
 {
     /**
-     * @var string 平台类型。当前支持填值：maas
+     * @var string <p>平台类型。当前支持填值：maas</p>
      */
     public $Platform;
 
     /**
-     * @var string API 密钥 ID，与 ApiKey 至少需传入其一，优先使用 ApiKeyId。
+     * @var string <p>API 密钥 ID，与 ApiKey 至少需传入其一，优先使用 ApiKeyId。</p>
      */
     public $ApiKeyId;
 
     /**
-     * @var string API 密钥明文，与 ApiKeyId 至少需传入其一。
+     * @var string <p>API 密钥明文，与 ApiKeyId 至少需传入其一。</p>
      */
     public $ApiKey;
 
     /**
-     * @param string $Platform 平台类型。当前支持填值：maas
-     * @param string $ApiKeyId API 密钥 ID，与 ApiKey 至少需传入其一，优先使用 ApiKeyId。
-     * @param string $ApiKey API 密钥明文，与 ApiKeyId 至少需传入其一。
+     * @param string $Platform <p>平台类型。当前支持填值：maas</p>
+     * @param string $ApiKeyId <p>API 密钥 ID，与 ApiKey 至少需传入其一，优先使用 ApiKeyId。</p>
+     * @param string $ApiKey <p>API 密钥明文，与 ApiKeyId 至少需传入其一。</p>
      */
     function __construct()
     {

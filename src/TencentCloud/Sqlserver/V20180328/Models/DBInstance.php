@@ -136,6 +136,8 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setThroughputPerformance(integer $ThroughputPerformance) 设置<p>额外IO吞吐量</p><p>单位：MB/s</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method integer getPasswordPolicyStatus() 获取<p>是否开启强密码策略</p><p>枚举值：</p><ul><li>0： 未开启</li><li>1： 开启中</li><li>2： 已开启</li><li>3： 开启失败</li></ul>
+ * @method void setPasswordPolicyStatus(integer $PasswordPolicyStatus) 设置<p>是否开启强密码策略</p><p>枚举值：</p><ul><li>0： 未开启</li><li>1： 开启中</li><li>2： 已开启</li><li>3： 开启失败</li></ul>
  */
 class DBInstance extends AbstractModel
 {
@@ -422,6 +424,11 @@ class DBInstance extends AbstractModel
     public $ThroughputPerformance;
 
     /**
+     * @var integer <p>是否开启强密码策略</p><p>枚举值：</p><ul><li>0： 未开启</li><li>1： 开启中</li><li>2： 已开启</li><li>3： 开启失败</li></ul>
+     */
+    public $PasswordPolicyStatus;
+
+    /**
      * @param string $InstanceId <p>实例ID</p>
      * @param string $Name <p>实例名称</p>
      * @param integer $ProjectId <p>实例所在项目ID</p>
@@ -480,6 +487,7 @@ class DBInstance extends AbstractModel
      * @param array $MultiSlaveZones <p>多节点实例备可用区信息</p>
      * @param integer $ThroughputPerformance <p>额外IO吞吐量</p><p>单位：MB/s</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param integer $PasswordPolicyStatus <p>是否开启强密码策略</p><p>枚举值：</p><ul><li>0： 未开启</li><li>1： 开启中</li><li>2： 已开启</li><li>3： 开启失败</li></ul>
      */
     function __construct()
     {
@@ -727,6 +735,10 @@ class DBInstance extends AbstractModel
 
         if (array_key_exists("ThroughputPerformance",$param) and $param["ThroughputPerformance"] !== null) {
             $this->ThroughputPerformance = $param["ThroughputPerformance"];
+        }
+
+        if (array_key_exists("PasswordPolicyStatus",$param) and $param["PasswordPolicyStatus"] !== null) {
+            $this->PasswordPolicyStatus = $param["PasswordPolicyStatus"];
         }
     }
 }

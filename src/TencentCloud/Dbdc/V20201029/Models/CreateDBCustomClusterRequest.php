@@ -30,6 +30,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setClusterDescription(string $ClusterDescription) 设置<p>集群描述</p>
  * @method array getTags() 获取<p>集群标签</p>
  * @method void setTags(array $Tags) 设置<p>集群标签</p>
+ * @method array getAddons() 获取<p>组件配置</p>
+ * @method void setAddons(array $Addons) 设置<p>组件配置</p>
  * @method string getClientToken() 获取<p>客户端Token</p>
  * @method void setClientToken(string $ClientToken) 设置<p>客户端Token</p>
  * @method boolean getDryRun() 获取<p>试运行开关，true 时只执行参数校验，不发起创建流程，默认 false</p>
@@ -65,6 +67,11 @@ class CreateDBCustomClusterRequest extends AbstractModel
     public $Tags;
 
     /**
+     * @var array <p>组件配置</p>
+     */
+    public $Addons;
+
+    /**
      * @var string <p>客户端Token</p>
      */
     public $ClientToken;
@@ -85,6 +92,7 @@ class CreateDBCustomClusterRequest extends AbstractModel
      * @param ApiServerNetwork $ApiServerNetwork <p>集群的API Server的网络信息</p><p>入参限制：必须为此账号下拥有的网络地址，可以与容器网络保持一致。</p>
      * @param string $ClusterDescription <p>集群描述</p>
      * @param array $Tags <p>集群标签</p>
+     * @param array $Addons <p>组件配置</p>
      * @param string $ClientToken <p>客户端Token</p>
      * @param boolean $DryRun <p>试运行开关，true 时只执行参数校验，不发起创建流程，默认 false</p>
      * @param boolean $DeletionProtection <p>是否启用集群删除保护</p><p>枚举值：</p><ul><li>true： 启用</li><li>false： 不启用</li></ul><p>默认值：true</p>
@@ -126,6 +134,15 @@ class CreateDBCustomClusterRequest extends AbstractModel
                 $obj = new Tag();
                 $obj->deserialize($value);
                 array_push($this->Tags, $obj);
+            }
+        }
+
+        if (array_key_exists("Addons",$param) and $param["Addons"] !== null) {
+            $this->Addons = [];
+            foreach ($param["Addons"] as $key => $value){
+                $obj = new DBCustomAddonSpec();
+                $obj->deserialize($value);
+                array_push($this->Addons, $obj);
             }
         }
 

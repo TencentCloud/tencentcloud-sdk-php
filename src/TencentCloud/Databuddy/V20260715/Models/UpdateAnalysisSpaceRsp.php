@@ -22,6 +22,10 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getAnalysisSpaceId() 获取已更新的分析空间唯一标识，与请求中的 AnalysisSpaceId 一致。
  * @method void setAnalysisSpaceId(string $AnalysisSpaceId) 设置已更新的分析空间唯一标识，与请求中的 AnalysisSpaceId 一致。
+ * @method string getPolicyRevision() 获取仅提交模型策略时返回更新后的版本。
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setPolicyRevision(string $PolicyRevision) 设置仅提交模型策略时返回更新后的版本。
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class UpdateAnalysisSpaceRsp extends AbstractModel
 {
@@ -31,7 +35,15 @@ class UpdateAnalysisSpaceRsp extends AbstractModel
     public $AnalysisSpaceId;
 
     /**
+     * @var string 仅提交模型策略时返回更新后的版本。
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $PolicyRevision;
+
+    /**
      * @param string $AnalysisSpaceId 已更新的分析空间唯一标识，与请求中的 AnalysisSpaceId 一致。
+     * @param string $PolicyRevision 仅提交模型策略时返回更新后的版本。
+注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
     {
@@ -48,6 +60,10 @@ class UpdateAnalysisSpaceRsp extends AbstractModel
         }
         if (array_key_exists("AnalysisSpaceId",$param) and $param["AnalysisSpaceId"] !== null) {
             $this->AnalysisSpaceId = $param["AnalysisSpaceId"];
+        }
+
+        if (array_key_exists("PolicyRevision",$param) and $param["PolicyRevision"] !== null) {
+            $this->PolicyRevision = $param["PolicyRevision"];
         }
     }
 }

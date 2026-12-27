@@ -42,12 +42,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setContainerFile(ContainerFileInfo $ContainerFile) 设置采集配置标记。
 - 目前只支持label_k8s，用于标记自建k8s集群使用的采集配置
 - 详情参考 [ ContainerFileInfo](https://cloud.tencent.com/document/api/614/56471#ContainerFileInfo) 文档
- * @method ContainerStdoutInfo getContainerStdout() 获取自建k8s-容器标准输出信息，包括容器、命名空间等，
-
-- 详情参考 [ContainerStdoutInfo]( https://cloud.tencent.com/document/api/614/56471#ContainerStdoutInfo) 文档
- * @method void setContainerStdout(ContainerStdoutInfo $ContainerStdout) 设置自建k8s-容器标准输出信息，包括容器、命名空间等，
-
-- 详情参考 [ContainerStdoutInfo]( https://cloud.tencent.com/document/api/614/56471#ContainerStdoutInfo) 文档
+ * @method ContainerStdoutInfo getContainerStdout() 获取自建 Kubernetes 容器标准输出配置。不传此对象则保留原配置；传入时整体替换，须同时提供需要保留的容器选择条件。详见 [ContainerStdoutInfo](https://cloud.tencent.com/document/api/614/56471#ContainerStdoutInfo)。
+ * @method void setContainerStdout(ContainerStdoutInfo $ContainerStdout) 设置自建 Kubernetes 容器标准输出配置。不传此对象则保留原配置；传入时整体替换，须同时提供需要保留的容器选择条件。详见 [ContainerStdoutInfo](https://cloud.tencent.com/document/api/614/56471#ContainerStdoutInfo)。
  * @method string getLogType() 获取采集的日志类型，默认为minimalist_log。支持以下类型：
 - json_log代表：JSON-文件日志（详见[使用 JSON 提取模式采集日志](https://cloud.tencent.com/document/product/614/17419)）；
 - delimiter_log代表：分隔符-文件日志（详见[使用分隔符提取模式采集日志](https://cloud.tencent.com/document/product/614/17420)）；
@@ -70,8 +66,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setLogFormat(string $LogFormat) 设置日志格式化方式，用于容器采集场景。
 - stdout-docker-json：用于docker容器采集场景
 - stdout-containerd：用于containerd容器采集场景
- * @method ExtractRuleInfo getExtractRule() 获取提取规则，如果设置了ExtractRule，则必须设置LogType。
- * @method void setExtractRule(ExtractRuleInfo $ExtractRule) 设置提取规则，如果设置了ExtractRule，则必须设置LogType。
+ * @method ExtractRuleInfo getExtractRule() 获取日志提取规则。不传则保留原规则；传入时整体替换，包括其中的 AdvanceFilterRules。要清除高级过滤，可在新的提取规则中省略 AdvanceFilterRules 或传入空数组；请保留当前日志类型要求的其他提取字段。未同时传入 LogType 时，按配置已有的日志类型校验。
+ * @method void setExtractRule(ExtractRuleInfo $ExtractRule) 设置日志提取规则。不传则保留原规则；传入时整体替换，包括其中的 AdvanceFilterRules。要清除高级过滤，可在新的提取规则中省略 AdvanceFilterRules 或传入空数组；请保留当前日志类型要求的其他提取字段。未同时传入 LogType 时，按配置已有的日志类型校验。
  * @method array getExcludePaths() 获取采集黑名单路径列表
  * @method void setExcludePaths(array $ExcludePaths) 设置采集黑名单路径列表
  * @method string getUserDefineRule() 获取组合解析采集规则，用于复杂场景下的日志采集。
@@ -152,9 +148,7 @@ class ModifyConfigExtraRequest extends AbstractModel
     public $ContainerFile;
 
     /**
-     * @var ContainerStdoutInfo 自建k8s-容器标准输出信息，包括容器、命名空间等，
-
-- 详情参考 [ContainerStdoutInfo]( https://cloud.tencent.com/document/api/614/56471#ContainerStdoutInfo) 文档
+     * @var ContainerStdoutInfo 自建 Kubernetes 容器标准输出配置。不传此对象则保留原配置；传入时整体替换，须同时提供需要保留的容器选择条件。详见 [ContainerStdoutInfo](https://cloud.tencent.com/document/api/614/56471#ContainerStdoutInfo)。
      */
     public $ContainerStdout;
 
@@ -179,7 +173,7 @@ class ModifyConfigExtraRequest extends AbstractModel
     public $LogFormat;
 
     /**
-     * @var ExtractRuleInfo 提取规则，如果设置了ExtractRule，则必须设置LogType。
+     * @var ExtractRuleInfo 日志提取规则。不传则保留原规则；传入时整体替换，包括其中的 AdvanceFilterRules。要清除高级过滤，可在新的提取规则中省略 AdvanceFilterRules 或传入空数组；请保留当前日志类型要求的其他提取字段。未同时传入 LogType 时，按配置已有的日志类型校验。
      */
     public $ExtractRule;
 
@@ -254,9 +248,7 @@ class ModifyConfigExtraRequest extends AbstractModel
      * @param ContainerFileInfo $ContainerFile 采集配置标记。
 - 目前只支持label_k8s，用于标记自建k8s集群使用的采集配置
 - 详情参考 [ ContainerFileInfo](https://cloud.tencent.com/document/api/614/56471#ContainerFileInfo) 文档
-     * @param ContainerStdoutInfo $ContainerStdout 自建k8s-容器标准输出信息，包括容器、命名空间等，
-
-- 详情参考 [ContainerStdoutInfo]( https://cloud.tencent.com/document/api/614/56471#ContainerStdoutInfo) 文档
+     * @param ContainerStdoutInfo $ContainerStdout 自建 Kubernetes 容器标准输出配置。不传此对象则保留原配置；传入时整体替换，须同时提供需要保留的容器选择条件。详见 [ContainerStdoutInfo](https://cloud.tencent.com/document/api/614/56471#ContainerStdoutInfo)。
      * @param string $LogType 采集的日志类型，默认为minimalist_log。支持以下类型：
 - json_log代表：JSON-文件日志（详见[使用 JSON 提取模式采集日志](https://cloud.tencent.com/document/product/614/17419)）；
 - delimiter_log代表：分隔符-文件日志（详见[使用分隔符提取模式采集日志](https://cloud.tencent.com/document/product/614/17420)）；
@@ -268,7 +260,7 @@ class ModifyConfigExtraRequest extends AbstractModel
      * @param string $LogFormat 日志格式化方式，用于容器采集场景。
 - stdout-docker-json：用于docker容器采集场景
 - stdout-containerd：用于containerd容器采集场景
-     * @param ExtractRuleInfo $ExtractRule 提取规则，如果设置了ExtractRule，则必须设置LogType。
+     * @param ExtractRuleInfo $ExtractRule 日志提取规则。不传则保留原规则；传入时整体替换，包括其中的 AdvanceFilterRules。要清除高级过滤，可在新的提取规则中省略 AdvanceFilterRules 或传入空数组；请保留当前日志类型要求的其他提取字段。未同时传入 LogType 时，按配置已有的日志类型校验。
      * @param array $ExcludePaths 采集黑名单路径列表
      * @param string $UserDefineRule 组合解析采集规则，用于复杂场景下的日志采集。
 - 取值参考：[使用组合解析提取模式采集日志

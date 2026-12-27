@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 采集配置信息
  *
- * @method string getName() 获取指定采集类型的采集配置名称信息。
-<li>当CollectInfo中Type为0：表示元数据配置，name为元数据名称。
-目前支持"container_id"，"container_name"，"image_name"，"namespace"，"pod_uid"，"pod_name"，"pod_ip"。
-</li>
-<li>当CollectInfo中Type为1：指定pod label，name为指定pod label名称。</li>
- * @method void setName(string $Name) 设置指定采集类型的采集配置名称信息。
-<li>当CollectInfo中Type为0：表示元数据配置，name为元数据名称。
-目前支持"container_id"，"container_name"，"image_name"，"namespace"，"pod_uid"，"pod_name"，"pod_ip"。
-</li>
-<li>当CollectInfo中Type为1：指定pod label，name为指定pod label名称。</li>
+ * @method string getName() 获取采集项名称，不能为空。
+- Type=0：Pod 元数据名称，如 container_id、container_name、image_name、namespace、pod_uid、pod_name、pod_ip、cluster_id。
+- Type=1：Pod Label Key。
+- Type=2：节点元数据名称，仅支持 node_zone（可用区）、node_region（地域）、node_instance_type（实例机型）。
+- Type=3：Node Label Key，例如 topology.kubernetes.io/zone。格式为 name 或 prefix/name；可选的 DNS 子域名前缀最长 253 个字符，名称为 1～63 个字符。
+ * @method void setName(string $Name) 设置采集项名称，不能为空。
+- Type=0：Pod 元数据名称，如 container_id、container_name、image_name、namespace、pod_uid、pod_name、pod_ip、cluster_id。
+- Type=1：Pod Label Key。
+- Type=2：节点元数据名称，仅支持 node_zone（可用区）、node_region（地域）、node_instance_type（实例机型）。
+- Type=3：Node Label Key，例如 topology.kubernetes.io/zone。格式为 name 或 prefix/name；可选的 DNS 子域名前缀最长 253 个字符，名称为 1～63 个字符。
  */
 class CollectConfig extends AbstractModel
 {
     /**
-     * @var string 指定采集类型的采集配置名称信息。
-<li>当CollectInfo中Type为0：表示元数据配置，name为元数据名称。
-目前支持"container_id"，"container_name"，"image_name"，"namespace"，"pod_uid"，"pod_name"，"pod_ip"。
-</li>
-<li>当CollectInfo中Type为1：指定pod label，name为指定pod label名称。</li>
+     * @var string 采集项名称，不能为空。
+- Type=0：Pod 元数据名称，如 container_id、container_name、image_name、namespace、pod_uid、pod_name、pod_ip、cluster_id。
+- Type=1：Pod Label Key。
+- Type=2：节点元数据名称，仅支持 node_zone（可用区）、node_region（地域）、node_instance_type（实例机型）。
+- Type=3：Node Label Key，例如 topology.kubernetes.io/zone。格式为 name 或 prefix/name；可选的 DNS 子域名前缀最长 253 个字符，名称为 1～63 个字符。
      */
     public $Name;
 
     /**
-     * @param string $Name 指定采集类型的采集配置名称信息。
-<li>当CollectInfo中Type为0：表示元数据配置，name为元数据名称。
-目前支持"container_id"，"container_name"，"image_name"，"namespace"，"pod_uid"，"pod_name"，"pod_ip"。
-</li>
-<li>当CollectInfo中Type为1：指定pod label，name为指定pod label名称。</li>
+     * @param string $Name 采集项名称，不能为空。
+- Type=0：Pod 元数据名称，如 container_id、container_name、image_name、namespace、pod_uid、pod_name、pod_ip、cluster_id。
+- Type=1：Pod Label Key。
+- Type=2：节点元数据名称，仅支持 node_zone（可用区）、node_region（地域）、node_instance_type（实例机型）。
+- Type=3：Node Label Key，例如 topology.kubernetes.io/zone。格式为 name 或 prefix/name；可选的 DNS 子域名前缀最长 253 个字符，名称为 1～63 个字符。
      */
     function __construct()
     {

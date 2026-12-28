@@ -20,57 +20,57 @@ use TencentCloud\Common\AbstractModel;
 /**
  * HSTS 配置
  *
- * @method string getSwitch() 获取<p>on 或 off</p>
+ * @method string getSwitch() 获取on 或 off
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setSwitch(string $Switch) 设置<p>on 或 off</p>
+ * @method void setSwitch(string $Switch) 设置on 或 off
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getMaxAge() 获取<p>有效期，秒</p>
+ * @method integer getMaxAge() 获取有效期，秒
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setMaxAge(integer $MaxAge) 设置<p>有效期，秒</p>
+ * @method void setMaxAge(integer $MaxAge) 设置有效期，秒
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getIncludeSubDomains() 获取<p>on 或 off</p>
+ * @method string getIncludeSubDomains() 获取on 或 off
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setIncludeSubDomains(string $IncludeSubDomains) 设置<p>on 或 off</p>
+ * @method void setIncludeSubDomains(string $IncludeSubDomains) 设置on 或 off
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getPreload() 获取<p>on 或 off</p>
+ * @method string getPreload() 获取on 或 off
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setPreload(string $Preload) 设置<p>on 或 off</p>
+ * @method void setPreload(string $Preload) 设置on 或 off
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class HstsConfig extends AbstractModel
 {
     /**
-     * @var string <p>on 或 off</p>
+     * @var string on 或 off
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Switch;
 
     /**
-     * @var integer <p>有效期，秒</p>
+     * @var integer 有效期，秒
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $MaxAge;
 
     /**
-     * @var string <p>on 或 off</p>
+     * @var string on 或 off
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $IncludeSubDomains;
 
     /**
-     * @var string <p>on 或 off</p>
+     * @var string on 或 off
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Preload;
 
     /**
-     * @param string $Switch <p>on 或 off</p>
+     * @param string $Switch on 或 off
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $MaxAge <p>有效期，秒</p>
+     * @param integer $MaxAge 有效期，秒
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $IncludeSubDomains <p>on 或 off</p>
+     * @param string $IncludeSubDomains on 或 off
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $Preload <p>on 或 off</p>
+     * @param string $Preload on 或 off
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()

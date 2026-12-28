@@ -30,8 +30,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setInstanceId(string $InstanceId) 设置<p>订阅的云数据库实例ID，只有订阅云数据库该值才有意义</p>
  * @method string getInstanceStatus() 获取<p>订阅的云数据库实例状态，只有订阅云数据库该值才有意义。可能值为：running, isolated, offline</p>
  * @method void setInstanceStatus(string $InstanceStatus) 设置<p>订阅的云数据库实例状态，只有订阅云数据库该值才有意义。可能值为：running, isolated, offline</p>
- * @method string getStatus() 获取<p>订阅任务计费状态，可能值为：正常normal, 隔离中isolating, 已隔离isolated, 下线中offlining, 按量转包年包月中 post2PrePayIng, 待支付 pendingPayment</p>
- * @method void setStatus(string $Status) 设置<p>订阅任务计费状态，可能值为：正常normal, 隔离中isolating, 已隔离isolated, 下线中offlining, 按量转包年包月中 post2PrePayIng, 待支付 pendingPayment</p>
+ * @method string getStatus() 获取<p>订阅任务计费状态，可能值为：正常normal, 隔离中isolating, 已隔离isolated, 下线中offlining, 按量转包年包月中 post2PrePayIng</p>
+ * @method void setStatus(string $Status) 设置<p>订阅任务计费状态，可能值为：正常normal, 隔离中isolating, 已隔离isolated, 下线中offlining, 按量转包年包月中 post2PrePayIng</p>
  * @method string getSubsStatus() 获取<p>订阅任务状态，可能值为：未启动notStarted, 校验中checking, 校验不通过checkNotPass, 校验通过checkPass, 启动中starting, 运行中running, 异常出错error</p>
  * @method void setSubsStatus(string $SubsStatus) 设置<p>订阅任务状态，可能值为：未启动notStarted, 校验中checking, 校验不通过checkNotPass, 校验通过checkPass, 启动中starting, 运行中running, 异常出错error</p>
  * @method string getModifyTime() 获取<p>修改时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>Y-m-d h:m:s</code>（北京时间）。</p>
@@ -114,6 +114,8 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setHasUnpaidOrder(boolean $HasUnpaidOrder) 设置<p>是否存在有效期内的未支付订单</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method array getConsumerSecurityGroupIds() 获取<p>消费接入点安全组 ids</p>
+ * @method void setConsumerSecurityGroupIds(array $ConsumerSecurityGroupIds) 设置<p>消费接入点安全组 ids</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
@@ -145,7 +147,7 @@ class DescribeSubscribeDetailResponse extends AbstractModel
     public $InstanceStatus;
 
     /**
-     * @var string <p>订阅任务计费状态，可能值为：正常normal, 隔离中isolating, 已隔离isolated, 下线中offlining, 按量转包年包月中 post2PrePayIng, 待支付 pendingPayment</p>
+     * @var string <p>订阅任务计费状态，可能值为：正常normal, 隔离中isolating, 已隔离isolated, 下线中offlining, 按量转包年包月中 post2PrePayIng</p>
      */
     public $Status;
 
@@ -323,6 +325,11 @@ class DescribeSubscribeDetailResponse extends AbstractModel
     public $HasUnpaidOrder;
 
     /**
+     * @var array <p>消费接入点安全组 ids</p>
+     */
+    public $ConsumerSecurityGroupIds;
+
+    /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     public $RequestId;
@@ -333,7 +340,7 @@ class DescribeSubscribeDetailResponse extends AbstractModel
      * @param string $Product <p>订阅的数据库类型，目前支持 cynosdbmysql(tdsql-c mysql版),mariadb,mongodb,mysql,percona,tdpg(tdsql postgresql版),tdsqlpercona(tdsql mysql版)</p>
      * @param string $InstanceId <p>订阅的云数据库实例ID，只有订阅云数据库该值才有意义</p>
      * @param string $InstanceStatus <p>订阅的云数据库实例状态，只有订阅云数据库该值才有意义。可能值为：running, isolated, offline</p>
-     * @param string $Status <p>订阅任务计费状态，可能值为：正常normal, 隔离中isolating, 已隔离isolated, 下线中offlining, 按量转包年包月中 post2PrePayIng, 待支付 pendingPayment</p>
+     * @param string $Status <p>订阅任务计费状态，可能值为：正常normal, 隔离中isolating, 已隔离isolated, 下线中offlining, 按量转包年包月中 post2PrePayIng</p>
      * @param string $SubsStatus <p>订阅任务状态，可能值为：未启动notStarted, 校验中checking, 校验不通过checkNotPass, 校验通过checkPass, 启动中starting, 运行中running, 异常出错error</p>
      * @param string $ModifyTime <p>修改时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>Y-m-d h:m:s</code>（北京时间）。</p>
      * @param string $CreateTime <p>创建时间。当 <code>DateTimeISOFormat=true</code> 时返回 RFC 3339 格式（如 <code>2026-04-23T20:21:35+08:00</code>），否则返回 <code>Y-m-d h:m:s</code>（北京时间）。</p>
@@ -375,6 +382,7 @@ class DescribeSubscribeDetailResponse extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param boolean $HasUnpaidOrder <p>是否存在有效期内的未支付订单</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $ConsumerSecurityGroupIds <p>消费接入点安全组 ids</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -575,6 +583,10 @@ class DescribeSubscribeDetailResponse extends AbstractModel
 
         if (array_key_exists("HasUnpaidOrder",$param) and $param["HasUnpaidOrder"] !== null) {
             $this->HasUnpaidOrder = $param["HasUnpaidOrder"];
+        }
+
+        if (array_key_exists("ConsumerSecurityGroupIds",$param) and $param["ConsumerSecurityGroupIds"] !== null) {
+            $this->ConsumerSecurityGroupIds = $param["ConsumerSecurityGroupIds"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

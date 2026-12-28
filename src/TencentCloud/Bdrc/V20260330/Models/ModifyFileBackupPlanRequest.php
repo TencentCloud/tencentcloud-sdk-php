@@ -24,12 +24,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPlanId(string $PlanId) 设置<p>备份计划ID，此参数必填。</p>
  * @method string getPolicyId() 获取<p>备份策略ID</p>
  * @method void setPolicyId(string $PolicyId) 设置<p>备份策略ID</p>
- * @method string getPlanName() 获取<p>计划名称</p>
- * @method void setPlanName(string $PlanName) 设置<p>计划名称</p>
- * @method array getBackupPaths() 获取<p>备份路径列表，1~20 个</p>
- * @method void setBackupPaths(array $BackupPaths) 设置<p>备份路径列表，1~20 个</p>
- * @method array getIncludeFileTypes() 获取<p>包含文件类型，0~20 个</p>
- * @method void setIncludeFileTypes(array $IncludeFileTypes) 设置<p>包含文件类型，0~20 个</p>
+ * @method string getPlanName() 获取<p>计划名称，最长128个字符</p>
+ * @method void setPlanName(string $PlanName) 设置<p>计划名称，最长128个字符</p>
+ * @method array getBackupPaths() 获取<p>备份路径列表，0~20 个。不传表示不修改；传空数组时 CVM/CFS 计划按 ["/"]（根目录）处理，COS 计划按整桶处理；COS 计划最多 1 个对象前缀。</p>
+ * @method void setBackupPaths(array $BackupPaths) 设置<p>备份路径列表，0~20 个。不传表示不修改；传空数组时 CVM/CFS 计划按 ["/"]（根目录）处理，COS 计划按整桶处理；COS 计划最多 1 个对象前缀。</p>
+ * @method array getIncludeFileTypes() 获取<p>包含文件类型，0~20 个。每项为点开头的扩展名（如 .log、.tar.gz），最长 64 字符，仅允许字母、数字与点，不支持通配符（如 *.log 非法）。</p><p>示例值：[&quot;.log&quot;]</p>
+ * @method void setIncludeFileTypes(array $IncludeFileTypes) 设置<p>包含文件类型，0~20 个。每项为点开头的扩展名（如 .log、.tar.gz），最长 64 字符，仅允许字母、数字与点，不支持通配符（如 *.log 非法）。</p><p>示例值：[&quot;.log&quot;]</p>
  * @method array getExcludePatterns() 获取<p>排除文件路径列表，0~20 个</p>
  * @method void setExcludePatterns(array $ExcludePatterns) 设置<p>排除文件路径列表，0~20 个</p>
  * @method boolean getExcludeSystemDirectories() 获取<p>是否排除系统目录</p>
@@ -57,17 +57,17 @@ class ModifyFileBackupPlanRequest extends AbstractModel
     public $PolicyId;
 
     /**
-     * @var string <p>计划名称</p>
+     * @var string <p>计划名称，最长128个字符</p>
      */
     public $PlanName;
 
     /**
-     * @var array <p>备份路径列表，1~20 个</p>
+     * @var array <p>备份路径列表，0~20 个。不传表示不修改；传空数组时 CVM/CFS 计划按 ["/"]（根目录）处理，COS 计划按整桶处理；COS 计划最多 1 个对象前缀。</p>
      */
     public $BackupPaths;
 
     /**
-     * @var array <p>包含文件类型，0~20 个</p>
+     * @var array <p>包含文件类型，0~20 个。每项为点开头的扩展名（如 .log、.tar.gz），最长 64 字符，仅允许字母、数字与点，不支持通配符（如 *.log 非法）。</p><p>示例值：[&quot;.log&quot;]</p>
      */
     public $IncludeFileTypes;
 
@@ -105,9 +105,9 @@ class ModifyFileBackupPlanRequest extends AbstractModel
     /**
      * @param string $PlanId <p>备份计划ID，此参数必填。</p>
      * @param string $PolicyId <p>备份策略ID</p>
-     * @param string $PlanName <p>计划名称</p>
-     * @param array $BackupPaths <p>备份路径列表，1~20 个</p>
-     * @param array $IncludeFileTypes <p>包含文件类型，0~20 个</p>
+     * @param string $PlanName <p>计划名称，最长128个字符</p>
+     * @param array $BackupPaths <p>备份路径列表，0~20 个。不传表示不修改；传空数组时 CVM/CFS 计划按 ["/"]（根目录）处理，COS 计划按整桶处理；COS 计划最多 1 个对象前缀。</p>
+     * @param array $IncludeFileTypes <p>包含文件类型，0~20 个。每项为点开头的扩展名（如 .log、.tar.gz），最长 64 字符，仅允许字母、数字与点，不支持通配符（如 *.log 非法）。</p><p>示例值：[&quot;.log&quot;]</p>
      * @param array $ExcludePatterns <p>排除文件路径列表，0~20 个</p>
      * @param boolean $ExcludeSystemDirectories <p>是否排除系统目录</p>
      * @param string $BackupStorageId <p>备份库ID</p>

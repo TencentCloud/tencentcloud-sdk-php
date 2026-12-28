@@ -32,6 +32,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSubtitleEmbedPath(string $SubtitleEmbedPath) 设置<p>翻译字幕压制视频路径。</p>
  * @method string getSubtitleFileId() 获取<p>字幕文件FileId。</p>
  * @method void setSubtitleFileId(string $SubtitleFileId) 设置<p>字幕文件FileId。</p>
+ * @method string getSubtitleEmbedFileId() 获取<p>翻译字幕压制视频FileId</p>
+ * @method void setSubtitleEmbedFileId(string $SubtitleEmbedFileId) 设置<p>翻译字幕压制视频FileId</p>
  */
 class SubtitleTransResultItem extends AbstractModel
 {
@@ -66,12 +68,18 @@ class SubtitleTransResultItem extends AbstractModel
     public $SubtitleFileId;
 
     /**
+     * @var string <p>翻译字幕压制视频FileId</p>
+     */
+    public $SubtitleEmbedFileId;
+
+    /**
      * @param string $Status <p>翻译标识：</p><ul><li>Success</li><li>Error</li></ul>
      * @param string $TransSrc <p>源语言（如&quot;en&quot;）</p>
      * @param string $TransDst <p>目标语言（如&quot;zh&quot;）</p>
      * @param string $Path <p>字幕文件地址</p>
      * @param string $SubtitleEmbedPath <p>翻译字幕压制视频路径。</p>
      * @param string $SubtitleFileId <p>字幕文件FileId。</p>
+     * @param string $SubtitleEmbedFileId <p>翻译字幕压制视频FileId</p>
      */
     function __construct()
     {
@@ -108,6 +116,10 @@ class SubtitleTransResultItem extends AbstractModel
 
         if (array_key_exists("SubtitleFileId",$param) and $param["SubtitleFileId"] !== null) {
             $this->SubtitleFileId = $param["SubtitleFileId"];
+        }
+
+        if (array_key_exists("SubtitleEmbedFileId",$param) and $param["SubtitleEmbedFileId"] !== null) {
+            $this->SubtitleEmbedFileId = $param["SubtitleEmbedFileId"];
         }
     }
 }

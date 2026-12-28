@@ -20,154 +20,146 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 实例资源池
  *
- * @method string getDedicatedResourcePackId() 获取实例资源池ID。形如：rpp-rn99mzt2。
- * @method void setDedicatedResourcePackId(string $DedicatedResourcePackId) 设置实例资源池ID。形如：rpp-rn99mzt2。
- * @method string getDedicatedResourcePackName() 获取实例资源池的名称。
- * @method void setDedicatedResourcePackName(string $DedicatedResourcePackName) 设置实例资源池的名称。
- * @method string getZone() 获取实例资源池预扣包所在可用区。形如：ap-guangzhou-6。
-返回项：<a href="https://cloud.tencent.com/document/product/213/6091">可用区列表</a>
- * @method void setZone(string $Zone) 设置实例资源池预扣包所在可用区。形如：ap-guangzhou-6。
-返回项：<a href="https://cloud.tencent.com/document/product/213/6091">可用区列表</a>
- * @method string getInstanceType() 获取实例资源池预扣包的规格，仅支持半整机/整机规格。形如：SA9.96XLARGE1152（SA9半整机）。
- * @method void setInstanceType(string $InstanceType) 设置实例资源池预扣包的规格，仅支持半整机/整机规格。形如：SA9.96XLARGE1152（SA9半整机）。
- * @method string getInstanceFamily() 获取实例资源池预扣包的实例类型。形如：SA9。
- * @method void setInstanceFamily(string $InstanceFamily) 设置实例资源池预扣包的实例类型。形如：SA9。
- * @method string getResourcePoolPackType() 获取实例资源池类型。
-返回项：EXCLUSIVE (独享) | SHARED (共享)。
- * @method void setResourcePoolPackType(string $ResourcePoolPackType) 设置实例资源池类型。
-返回项：EXCLUSIVE (独享) | SHARED (共享)。
- * @method string getStatus() 获取实例资源池状态。
-返回项：CREATING (创建中) | ACTIVE (运行中) | FAILED (创建失败) | RETIRED (已过期)。
- * @method void setStatus(string $Status) 设置实例资源池状态。
-返回项：CREATING (创建中) | ACTIVE (运行中) | FAILED (创建失败) | RETIRED (已过期)。
- * @method ResourceCount getTotalCapacity() 获取实例资源池总容量。
- * @method void setTotalCapacity(ResourceCount $TotalCapacity) 设置实例资源池总容量。
- * @method ResourceCount getAvailableCapacity() 获取实例资源池剩余容量。
- * @method void setAvailableCapacity(ResourceCount $AvailableCapacity) 设置实例资源池剩余容量。
- * @method string getHostIp() 获取底层物理机IP（已加密）。
- * @method void setHostIp(string $HostIp) 设置底层物理机IP（已加密）。
- * @method string getRackId() 获取机架ID（已加密）。
- * @method void setRackId(string $RackId) 设置机架ID（已加密）。
- * @method string getSwitchId() 获取交换机ID（已加密）。
- * @method void setSwitchId(string $SwitchId) 设置交换机ID（已加密）。
- * @method boolean getAutoPlacement() 获取自动放置开关状态。开启则在不指定实例资源池创建实例时，系统会在开启了该能力的实例资源池里寻找合适的池子创建实例。关闭则在不指定实例资源池创建实例时，系统不会在该池子里创建实例，只有在指定实例资源池创建实例时，指定了该池子的ID，才允许在池子内创建实例。
- * @method void setAutoPlacement(boolean $AutoPlacement) 设置自动放置开关状态。开启则在不指定实例资源池创建实例时，系统会在开启了该能力的实例资源池里寻找合适的池子创建实例。关闭则在不指定实例资源池创建实例时，系统不会在该池子里创建实例，只有在指定实例资源池创建实例时，指定了该池子的ID，才允许在池子内创建实例。
- * @method string getRenewFlag() 获取自动续费标识。
-返回项：NOTIFY_AND_AUTO_RENEW (通知且自动续费) | NOTIFY_AND_MANUAL_RENEW (通知不自动续费) | DISABLE_NOTIFY_AND_MANUAL_RENEW (不通知不自动续费)。
- * @method void setRenewFlag(string $RenewFlag) 设置自动续费标识。
-返回项：NOTIFY_AND_AUTO_RENEW (通知且自动续费) | NOTIFY_AND_MANUAL_RENEW (通知不自动续费) | DISABLE_NOTIFY_AND_MANUAL_RENEW (不通知不自动续费)。
- * @method string getStartTime() 获取实例资源池预扣包创建时间。按照`ISO8601`标准表示，并且使用`UTC`时间。格式为：`YYYY-MM-DDThh:mm:ssZ`。
- * @method void setStartTime(string $StartTime) 设置实例资源池预扣包创建时间。按照`ISO8601`标准表示，并且使用`UTC`时间。格式为：`YYYY-MM-DDThh:mm:ssZ`。
- * @method string getEndTime() 获取实例资源池到期时间。按照`ISO8601`标准表示，并且使用`UTC`时间。格式为：`YYYY-MM-DDThh:mm:ssZ`。
- * @method void setEndTime(string $EndTime) 设置实例资源池到期时间。按照`ISO8601`标准表示，并且使用`UTC`时间。格式为：`YYYY-MM-DDThh:mm:ssZ`。
+ * @method string getDedicatedResourcePackId() 获取<p>实例资源池ID。形如：rpp-rn99mzt2。</p>
+ * @method void setDedicatedResourcePackId(string $DedicatedResourcePackId) 设置<p>实例资源池ID。形如：rpp-rn99mzt2。</p>
+ * @method string getDedicatedResourcePackName() 获取<p>实例资源池的名称。</p>
+ * @method void setDedicatedResourcePackName(string $DedicatedResourcePackName) 设置<p>实例资源池的名称。</p>
+ * @method string getZone() 获取<p>实例资源池预扣包所在可用区。形如：ap-guangzhou-6。<br>返回项：<a href="https://cloud.tencent.com/document/product/213/6091">可用区列表</a></p>
+ * @method void setZone(string $Zone) 设置<p>实例资源池预扣包所在可用区。形如：ap-guangzhou-6。<br>返回项：<a href="https://cloud.tencent.com/document/product/213/6091">可用区列表</a></p>
+ * @method string getInstanceType() 获取<p>实例资源池预扣包的规格，仅支持半整机/整机规格。形如：SA9.96XLARGE1152（SA9半整机）。</p>
+ * @method void setInstanceType(string $InstanceType) 设置<p>实例资源池预扣包的规格，仅支持半整机/整机规格。形如：SA9.96XLARGE1152（SA9半整机）。</p>
+ * @method string getInstanceFamily() 获取<p>实例资源池预扣包的实例类型。形如：SA9。</p>
+ * @method void setInstanceFamily(string $InstanceFamily) 设置<p>实例资源池预扣包的实例类型。形如：SA9。</p>
+ * @method string getResourcePoolPackType() 获取<p>实例资源池类型。<br>返回项：EXCLUSIVE (独享) | SHARED (共享)。</p>
+ * @method void setResourcePoolPackType(string $ResourcePoolPackType) 设置<p>实例资源池类型。<br>返回项：EXCLUSIVE (独享) | SHARED (共享)。</p>
+ * @method string getStatus() 获取<p>实例资源池状态。<br>返回项：CREATING (创建中) | ACTIVE (运行中) | FAILED (创建失败) | RETIRED (已过期)。</p>
+ * @method void setStatus(string $Status) 设置<p>实例资源池状态。<br>返回项：CREATING (创建中) | ACTIVE (运行中) | FAILED (创建失败) | RETIRED (已过期)。</p>
+ * @method ResourceCount getTotalCapacity() 获取<p>实例资源池总容量。</p>
+ * @method void setTotalCapacity(ResourceCount $TotalCapacity) 设置<p>实例资源池总容量。</p>
+ * @method ResourceCount getAvailableCapacity() 获取<p>实例资源池剩余容量。</p>
+ * @method void setAvailableCapacity(ResourceCount $AvailableCapacity) 设置<p>实例资源池剩余容量。</p>
+ * @method string getHostIp() 获取<p>底层物理机IP（已加密）。</p>
+ * @method void setHostIp(string $HostIp) 设置<p>底层物理机IP（已加密）。</p>
+ * @method string getRackId() 获取<p>机架ID（已加密）。</p>
+ * @method void setRackId(string $RackId) 设置<p>机架ID（已加密）。</p>
+ * @method string getSwitchId() 获取<p>交换机ID（已加密）。</p>
+ * @method void setSwitchId(string $SwitchId) 设置<p>交换机ID（已加密）。</p>
+ * @method boolean getAutoPlacement() 获取<p>自动放置开关状态。开启则在不指定实例资源池创建实例时，系统会在开启了该能力的实例资源池里寻找合适的池子创建实例。关闭则在不指定实例资源池创建实例时，系统不会在该池子里创建实例，只有在指定实例资源池创建实例时，指定了该池子的ID，才允许在池子内创建实例。</p>
+ * @method void setAutoPlacement(boolean $AutoPlacement) 设置<p>自动放置开关状态。开启则在不指定实例资源池创建实例时，系统会在开启了该能力的实例资源池里寻找合适的池子创建实例。关闭则在不指定实例资源池创建实例时，系统不会在该池子里创建实例，只有在指定实例资源池创建实例时，指定了该池子的ID，才允许在池子内创建实例。</p>
+ * @method string getRenewFlag() 获取<p>自动续费标识。<br>返回项：NOTIFY_AND_AUTO_RENEW (通知且自动续费) | NOTIFY_AND_MANUAL_RENEW (通知不自动续费) | DISABLE_NOTIFY_AND_MANUAL_RENEW (不通知不自动续费)。</p>
+ * @method void setRenewFlag(string $RenewFlag) 设置<p>自动续费标识。<br>返回项：NOTIFY_AND_AUTO_RENEW (通知且自动续费) | NOTIFY_AND_MANUAL_RENEW (通知不自动续费) | DISABLE_NOTIFY_AND_MANUAL_RENEW (不通知不自动续费)。</p>
+ * @method string getStartTime() 获取<p>实例资源池预扣包创建时间。按照<code>ISO8601</code>标准表示，并且使用<code>UTC</code>时间。格式为：<code>YYYY-MM-DDThh:mm:ssZ</code>。</p>
+ * @method void setStartTime(string $StartTime) 设置<p>实例资源池预扣包创建时间。按照<code>ISO8601</code>标准表示，并且使用<code>UTC</code>时间。格式为：<code>YYYY-MM-DDThh:mm:ssZ</code>。</p>
+ * @method string getEndTime() 获取<p>实例资源池到期时间。按照<code>ISO8601</code>标准表示，并且使用<code>UTC</code>时间。格式为：<code>YYYY-MM-DDThh:mm:ssZ</code>。</p>
+ * @method void setEndTime(string $EndTime) 设置<p>实例资源池到期时间。按照<code>ISO8601</code>标准表示，并且使用<code>UTC</code>时间。格式为：<code>YYYY-MM-DDThh:mm:ssZ</code>。</p>
+ * @method string getPhysicalMachineId() 获取<p>专有预扣资源实例的物理机ID。</p><p>参数格式：pm-6prezzv7。</p>
+ * @method void setPhysicalMachineId(string $PhysicalMachineId) 设置<p>专有预扣资源实例的物理机ID。</p><p>参数格式：pm-6prezzv7。</p>
  */
 class ResourcePoolPack extends AbstractModel
 {
     /**
-     * @var string 实例资源池ID。形如：rpp-rn99mzt2。
+     * @var string <p>实例资源池ID。形如：rpp-rn99mzt2。</p>
      */
     public $DedicatedResourcePackId;
 
     /**
-     * @var string 实例资源池的名称。
+     * @var string <p>实例资源池的名称。</p>
      */
     public $DedicatedResourcePackName;
 
     /**
-     * @var string 实例资源池预扣包所在可用区。形如：ap-guangzhou-6。
-返回项：<a href="https://cloud.tencent.com/document/product/213/6091">可用区列表</a>
+     * @var string <p>实例资源池预扣包所在可用区。形如：ap-guangzhou-6。<br>返回项：<a href="https://cloud.tencent.com/document/product/213/6091">可用区列表</a></p>
      */
     public $Zone;
 
     /**
-     * @var string 实例资源池预扣包的规格，仅支持半整机/整机规格。形如：SA9.96XLARGE1152（SA9半整机）。
+     * @var string <p>实例资源池预扣包的规格，仅支持半整机/整机规格。形如：SA9.96XLARGE1152（SA9半整机）。</p>
      */
     public $InstanceType;
 
     /**
-     * @var string 实例资源池预扣包的实例类型。形如：SA9。
+     * @var string <p>实例资源池预扣包的实例类型。形如：SA9。</p>
      */
     public $InstanceFamily;
 
     /**
-     * @var string 实例资源池类型。
-返回项：EXCLUSIVE (独享) | SHARED (共享)。
+     * @var string <p>实例资源池类型。<br>返回项：EXCLUSIVE (独享) | SHARED (共享)。</p>
      */
     public $ResourcePoolPackType;
 
     /**
-     * @var string 实例资源池状态。
-返回项：CREATING (创建中) | ACTIVE (运行中) | FAILED (创建失败) | RETIRED (已过期)。
+     * @var string <p>实例资源池状态。<br>返回项：CREATING (创建中) | ACTIVE (运行中) | FAILED (创建失败) | RETIRED (已过期)。</p>
      */
     public $Status;
 
     /**
-     * @var ResourceCount 实例资源池总容量。
+     * @var ResourceCount <p>实例资源池总容量。</p>
      */
     public $TotalCapacity;
 
     /**
-     * @var ResourceCount 实例资源池剩余容量。
+     * @var ResourceCount <p>实例资源池剩余容量。</p>
      */
     public $AvailableCapacity;
 
     /**
-     * @var string 底层物理机IP（已加密）。
+     * @var string <p>底层物理机IP（已加密）。</p>
      */
     public $HostIp;
 
     /**
-     * @var string 机架ID（已加密）。
+     * @var string <p>机架ID（已加密）。</p>
      */
     public $RackId;
 
     /**
-     * @var string 交换机ID（已加密）。
+     * @var string <p>交换机ID（已加密）。</p>
      */
     public $SwitchId;
 
     /**
-     * @var boolean 自动放置开关状态。开启则在不指定实例资源池创建实例时，系统会在开启了该能力的实例资源池里寻找合适的池子创建实例。关闭则在不指定实例资源池创建实例时，系统不会在该池子里创建实例，只有在指定实例资源池创建实例时，指定了该池子的ID，才允许在池子内创建实例。
+     * @var boolean <p>自动放置开关状态。开启则在不指定实例资源池创建实例时，系统会在开启了该能力的实例资源池里寻找合适的池子创建实例。关闭则在不指定实例资源池创建实例时，系统不会在该池子里创建实例，只有在指定实例资源池创建实例时，指定了该池子的ID，才允许在池子内创建实例。</p>
      */
     public $AutoPlacement;
 
     /**
-     * @var string 自动续费标识。
-返回项：NOTIFY_AND_AUTO_RENEW (通知且自动续费) | NOTIFY_AND_MANUAL_RENEW (通知不自动续费) | DISABLE_NOTIFY_AND_MANUAL_RENEW (不通知不自动续费)。
+     * @var string <p>自动续费标识。<br>返回项：NOTIFY_AND_AUTO_RENEW (通知且自动续费) | NOTIFY_AND_MANUAL_RENEW (通知不自动续费) | DISABLE_NOTIFY_AND_MANUAL_RENEW (不通知不自动续费)。</p>
      */
     public $RenewFlag;
 
     /**
-     * @var string 实例资源池预扣包创建时间。按照`ISO8601`标准表示，并且使用`UTC`时间。格式为：`YYYY-MM-DDThh:mm:ssZ`。
+     * @var string <p>实例资源池预扣包创建时间。按照<code>ISO8601</code>标准表示，并且使用<code>UTC</code>时间。格式为：<code>YYYY-MM-DDThh:mm:ssZ</code>。</p>
      */
     public $StartTime;
 
     /**
-     * @var string 实例资源池到期时间。按照`ISO8601`标准表示，并且使用`UTC`时间。格式为：`YYYY-MM-DDThh:mm:ssZ`。
+     * @var string <p>实例资源池到期时间。按照<code>ISO8601</code>标准表示，并且使用<code>UTC</code>时间。格式为：<code>YYYY-MM-DDThh:mm:ssZ</code>。</p>
      */
     public $EndTime;
 
     /**
-     * @param string $DedicatedResourcePackId 实例资源池ID。形如：rpp-rn99mzt2。
-     * @param string $DedicatedResourcePackName 实例资源池的名称。
-     * @param string $Zone 实例资源池预扣包所在可用区。形如：ap-guangzhou-6。
-返回项：<a href="https://cloud.tencent.com/document/product/213/6091">可用区列表</a>
-     * @param string $InstanceType 实例资源池预扣包的规格，仅支持半整机/整机规格。形如：SA9.96XLARGE1152（SA9半整机）。
-     * @param string $InstanceFamily 实例资源池预扣包的实例类型。形如：SA9。
-     * @param string $ResourcePoolPackType 实例资源池类型。
-返回项：EXCLUSIVE (独享) | SHARED (共享)。
-     * @param string $Status 实例资源池状态。
-返回项：CREATING (创建中) | ACTIVE (运行中) | FAILED (创建失败) | RETIRED (已过期)。
-     * @param ResourceCount $TotalCapacity 实例资源池总容量。
-     * @param ResourceCount $AvailableCapacity 实例资源池剩余容量。
-     * @param string $HostIp 底层物理机IP（已加密）。
-     * @param string $RackId 机架ID（已加密）。
-     * @param string $SwitchId 交换机ID（已加密）。
-     * @param boolean $AutoPlacement 自动放置开关状态。开启则在不指定实例资源池创建实例时，系统会在开启了该能力的实例资源池里寻找合适的池子创建实例。关闭则在不指定实例资源池创建实例时，系统不会在该池子里创建实例，只有在指定实例资源池创建实例时，指定了该池子的ID，才允许在池子内创建实例。
-     * @param string $RenewFlag 自动续费标识。
-返回项：NOTIFY_AND_AUTO_RENEW (通知且自动续费) | NOTIFY_AND_MANUAL_RENEW (通知不自动续费) | DISABLE_NOTIFY_AND_MANUAL_RENEW (不通知不自动续费)。
-     * @param string $StartTime 实例资源池预扣包创建时间。按照`ISO8601`标准表示，并且使用`UTC`时间。格式为：`YYYY-MM-DDThh:mm:ssZ`。
-     * @param string $EndTime 实例资源池到期时间。按照`ISO8601`标准表示，并且使用`UTC`时间。格式为：`YYYY-MM-DDThh:mm:ssZ`。
+     * @var string <p>专有预扣资源实例的物理机ID。</p><p>参数格式：pm-6prezzv7。</p>
+     */
+    public $PhysicalMachineId;
+
+    /**
+     * @param string $DedicatedResourcePackId <p>实例资源池ID。形如：rpp-rn99mzt2。</p>
+     * @param string $DedicatedResourcePackName <p>实例资源池的名称。</p>
+     * @param string $Zone <p>实例资源池预扣包所在可用区。形如：ap-guangzhou-6。<br>返回项：<a href="https://cloud.tencent.com/document/product/213/6091">可用区列表</a></p>
+     * @param string $InstanceType <p>实例资源池预扣包的规格，仅支持半整机/整机规格。形如：SA9.96XLARGE1152（SA9半整机）。</p>
+     * @param string $InstanceFamily <p>实例资源池预扣包的实例类型。形如：SA9。</p>
+     * @param string $ResourcePoolPackType <p>实例资源池类型。<br>返回项：EXCLUSIVE (独享) | SHARED (共享)。</p>
+     * @param string $Status <p>实例资源池状态。<br>返回项：CREATING (创建中) | ACTIVE (运行中) | FAILED (创建失败) | RETIRED (已过期)。</p>
+     * @param ResourceCount $TotalCapacity <p>实例资源池总容量。</p>
+     * @param ResourceCount $AvailableCapacity <p>实例资源池剩余容量。</p>
+     * @param string $HostIp <p>底层物理机IP（已加密）。</p>
+     * @param string $RackId <p>机架ID（已加密）。</p>
+     * @param string $SwitchId <p>交换机ID（已加密）。</p>
+     * @param boolean $AutoPlacement <p>自动放置开关状态。开启则在不指定实例资源池创建实例时，系统会在开启了该能力的实例资源池里寻找合适的池子创建实例。关闭则在不指定实例资源池创建实例时，系统不会在该池子里创建实例，只有在指定实例资源池创建实例时，指定了该池子的ID，才允许在池子内创建实例。</p>
+     * @param string $RenewFlag <p>自动续费标识。<br>返回项：NOTIFY_AND_AUTO_RENEW (通知且自动续费) | NOTIFY_AND_MANUAL_RENEW (通知不自动续费) | DISABLE_NOTIFY_AND_MANUAL_RENEW (不通知不自动续费)。</p>
+     * @param string $StartTime <p>实例资源池预扣包创建时间。按照<code>ISO8601</code>标准表示，并且使用<code>UTC</code>时间。格式为：<code>YYYY-MM-DDThh:mm:ssZ</code>。</p>
+     * @param string $EndTime <p>实例资源池到期时间。按照<code>ISO8601</code>标准表示，并且使用<code>UTC</code>时间。格式为：<code>YYYY-MM-DDThh:mm:ssZ</code>。</p>
+     * @param string $PhysicalMachineId <p>专有预扣资源实例的物理机ID。</p><p>参数格式：pm-6prezzv7。</p>
      */
     function __construct()
     {
@@ -246,6 +238,10 @@ class ResourcePoolPack extends AbstractModel
 
         if (array_key_exists("EndTime",$param) and $param["EndTime"] !== null) {
             $this->EndTime = $param["EndTime"];
+        }
+
+        if (array_key_exists("PhysicalMachineId",$param) and $param["PhysicalMachineId"] !== null) {
+            $this->PhysicalMachineId = $param["PhysicalMachineId"];
         }
     }
 }

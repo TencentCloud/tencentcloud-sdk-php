@@ -32,6 +32,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPrompt(string $Prompt) 设置<p>生成音频的描述</p>
  * @method array getVideoInfos() 获取<p>参考视频信息</p>
  * @method void setVideoInfos(array $VideoInfos) 设置<p>参考视频信息</p>
+ * @method array getImageInfos() 获取<p>参考图片信息</p>
+ * @method void setImageInfos(array $ImageInfos) 设置<p>参考图片信息</p>
  * @method array getAudioInfos() 获取<p>传入参考音频信息。</p><p>比如传入音频生成音乐时需要传入。</p>
  * @method void setAudioInfos(array $AudioInfos) 设置<p>传入参考音频信息。</p><p>比如传入音频生成音乐时需要传入。</p>
  * @method AigcAudioOutputConfig getOutputConfig() 获取<p>输出参数</p>
@@ -72,6 +74,11 @@ class CreateAigcAudioTaskRequest extends AbstractModel
     public $VideoInfos;
 
     /**
+     * @var array <p>参考图片信息</p>
+     */
+    public $ImageInfos;
+
+    /**
      * @var array <p>传入参考音频信息。</p><p>比如传入音频生成音乐时需要传入。</p>
      */
     public $AudioInfos;
@@ -93,6 +100,7 @@ class CreateAigcAudioTaskRequest extends AbstractModel
      * @param string $SceneType <p>指定场景，目前支持sfx（音效）、music（音乐）。</p>
      * @param string $Prompt <p>生成音频的描述</p>
      * @param array $VideoInfos <p>参考视频信息</p>
+     * @param array $ImageInfos <p>参考图片信息</p>
      * @param array $AudioInfos <p>传入参考音频信息。</p><p>比如传入音频生成音乐时需要传入。</p>
      * @param AigcAudioOutputConfig $OutputConfig <p>输出参数</p>
      * @param string $AdditionalParameters <p>用于传入一些模型需要的特殊场景参数，Json格式序列化成字符串。<br>示例：<br>{"camera_control":{"type":"simple"}}</p>
@@ -136,6 +144,15 @@ class CreateAigcAudioTaskRequest extends AbstractModel
                 $obj = new AigcAudioReferenceVideoInfo();
                 $obj->deserialize($value);
                 array_push($this->VideoInfos, $obj);
+            }
+        }
+
+        if (array_key_exists("ImageInfos",$param) and $param["ImageInfos"] !== null) {
+            $this->ImageInfos = [];
+            foreach ($param["ImageInfos"] as $key => $value){
+                $obj = new AigcAudioReferenceImageInfo();
+                $obj->deserialize($value);
+                array_push($this->ImageInfos, $obj);
             }
         }
 

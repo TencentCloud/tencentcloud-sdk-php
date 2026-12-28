@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * CreateAllocationTag请求参数结构体
  *
- * @method array getTagKey() 获取用户分账标签键
- * @method void setTagKey(array $TagKey) 设置用户分账标签键
+ * @method array getTagKey() 获取<p>用户分账标签键</p>
+ * @method void setTagKey(array $TagKey) 设置<p>用户分账标签键</p>
  */
 class CreateAllocationTagRequest extends AbstractModel
 {
     /**
-     * @var array 用户分账标签键
+     * @var array <p>用户分账标签键</p>
      */
     public $TagKey;
 
     /**
-     * @param array $TagKey 用户分账标签键
+     * @param array $TagKey <p>用户分账标签键</p>
      */
     function __construct()
     {

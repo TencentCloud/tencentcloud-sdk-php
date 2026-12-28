@@ -28,6 +28,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSubAppId(integer $SubAppId) 设置<p>点播应用Id</p>
  * @method integer getVodBasic() 获取<p>任务输出是否使用VOD标准版。<br>注意：不填表示使用VOD专业版。</p><p>枚举值：</p><ul><li>0： 不使用VOD标准版</li><li>1： 使用VOD标准版</li></ul>
  * @method void setVodBasic(integer $VodBasic) 设置<p>任务输出是否使用VOD标准版。<br>注意：不填表示使用VOD专业版。</p><p>枚举值：</p><ul><li>0： 不使用VOD标准版</li><li>1： 使用VOD标准版</li></ul>
+ * @method string getAccessRegion() 获取<p>vod区域。<br>注意：对vod区域没有特殊要求的可以不填</p>
+ * @method void setAccessRegion(string $AccessRegion) 设置<p>vod区域。<br>注意：对vod区域没有特殊要求的可以不填</p>
  */
 class VODOutputStorage extends AbstractModel
 {
@@ -52,10 +54,16 @@ class VODOutputStorage extends AbstractModel
     public $VodBasic;
 
     /**
+     * @var string <p>vod区域。<br>注意：对vod区域没有特殊要求的可以不填</p>
+     */
+    public $AccessRegion;
+
+    /**
      * @param string $Bucket <p>媒体处理生成的文件输出的目标 <em>Bucket ID</em></p>
      * @param string $Region <p>媒体处理生成的文件输出的目标 Bucket 的园区</p>
      * @param integer $SubAppId <p>点播应用Id</p>
      * @param integer $VodBasic <p>任务输出是否使用VOD标准版。<br>注意：不填表示使用VOD专业版。</p><p>枚举值：</p><ul><li>0： 不使用VOD标准版</li><li>1： 使用VOD标准版</li></ul>
+     * @param string $AccessRegion <p>vod区域。<br>注意：对vod区域没有特殊要求的可以不填</p>
      */
     function __construct()
     {
@@ -84,6 +92,10 @@ class VODOutputStorage extends AbstractModel
 
         if (array_key_exists("VodBasic",$param) and $param["VodBasic"] !== null) {
             $this->VodBasic = $param["VodBasic"];
+        }
+
+        if (array_key_exists("AccessRegion",$param) and $param["AccessRegion"] !== null) {
+            $this->AccessRegion = $param["AccessRegion"];
         }
     }
 }

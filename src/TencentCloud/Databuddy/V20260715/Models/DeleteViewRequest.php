@@ -28,6 +28,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setViewName(string $ViewName) 设置View名称
  * @method string getWorkspaceId() 获取调用时所在workspace唯一id
  * @method void setWorkspaceId(string $WorkspaceId) 设置调用时所在workspace唯一id
+ * @method string getConnectionId() 获取数据源连接ID，可选（融合版新增字段）；分析版 catalog 不支持删除视图，传入非空（或 CatalogSource=CONNECTION）时返回 CATALOG_SOURCE_NOT_SUPPORTED。
+ * @method void setConnectionId(string $ConnectionId) 设置数据源连接ID，可选（融合版新增字段）；分析版 catalog 不支持删除视图，传入非空（或 CatalogSource=CONNECTION）时返回 CATALOG_SOURCE_NOT_SUPPORTED。
+ * @method string getCatalogSource() 获取数据目录来源，可选（Setats 融合新增字段）；取值参考 CatalogSourceEnum；仅 METALAKE 支持删除视图，其它取值一律返回不支持错误。
+ * @method void setCatalogSource(string $CatalogSource) 设置数据目录来源，可选（Setats 融合新增字段）；取值参考 CatalogSourceEnum；仅 METALAKE 支持删除视图，其它取值一律返回不支持错误。
  */
 class DeleteViewRequest extends AbstractModel
 {
@@ -52,10 +56,22 @@ class DeleteViewRequest extends AbstractModel
     public $WorkspaceId;
 
     /**
+     * @var string 数据源连接ID，可选（融合版新增字段）；分析版 catalog 不支持删除视图，传入非空（或 CatalogSource=CONNECTION）时返回 CATALOG_SOURCE_NOT_SUPPORTED。
+     */
+    public $ConnectionId;
+
+    /**
+     * @var string 数据目录来源，可选（Setats 融合新增字段）；取值参考 CatalogSourceEnum；仅 METALAKE 支持删除视图，其它取值一律返回不支持错误。
+     */
+    public $CatalogSource;
+
+    /**
      * @param string $CatalogName 数据目录名
      * @param string $SchemaName 数据库名
      * @param string $ViewName View名称
      * @param string $WorkspaceId 调用时所在workspace唯一id
+     * @param string $ConnectionId 数据源连接ID，可选（融合版新增字段）；分析版 catalog 不支持删除视图，传入非空（或 CatalogSource=CONNECTION）时返回 CATALOG_SOURCE_NOT_SUPPORTED。
+     * @param string $CatalogSource 数据目录来源，可选（Setats 融合新增字段）；取值参考 CatalogSourceEnum；仅 METALAKE 支持删除视图，其它取值一律返回不支持错误。
      */
     function __construct()
     {
@@ -84,6 +100,14 @@ class DeleteViewRequest extends AbstractModel
 
         if (array_key_exists("WorkspaceId",$param) and $param["WorkspaceId"] !== null) {
             $this->WorkspaceId = $param["WorkspaceId"];
+        }
+
+        if (array_key_exists("ConnectionId",$param) and $param["ConnectionId"] !== null) {
+            $this->ConnectionId = $param["ConnectionId"];
+        }
+
+        if (array_key_exists("CatalogSource",$param) and $param["CatalogSource"] !== null) {
+            $this->CatalogSource = $param["CatalogSource"];
         }
     }
 }

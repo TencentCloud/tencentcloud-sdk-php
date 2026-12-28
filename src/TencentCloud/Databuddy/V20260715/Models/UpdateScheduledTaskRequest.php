@@ -36,6 +36,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPrompts(array $Prompts) 设置<p>结构化提示词块（PATCH：非空数组=块模式全量替换并按块引用重算附件；空/未传=不更新；与 Prompt 互斥）</p>
  * @method string getAnalysisSpaceId() 获取<p>分析空间 ID（不传=保持原值；传空串=解除绑定，数据分析任务解除后执行时默认使用隐藏智能体；非空=改为该分析空间，须为当前工作空间下存在的分析空间）</p>
  * @method void setAnalysisSpaceId(string $AnalysisSpaceId) 设置<p>分析空间 ID（不传=保持原值；传空串=解除绑定，数据分析任务解除后执行时默认使用隐藏智能体；非空=改为该分析空间，须为当前工作空间下存在的分析空间）</p>
+ * @method string getTimeZone() 获取<p>调度时区（IANA，如 Asia/Shanghai）。不传保持原值，空串恢复部署地域默认时区；与 Timezone 同传时必须同值。</p>
+ * @method void setTimeZone(string $TimeZone) 设置<p>调度时区（IANA，如 Asia/Shanghai）。不传保持原值，空串恢复部署地域默认时区；与 Timezone 同传时必须同值。</p>
+ * @method string getTags() 获取<p>任务标签（英文逗号分隔，最多 256 字符，不含控制字符；不传保留，空串清空，非空覆盖）。</p>
+ * @method void setTags(string $Tags) 设置<p>任务标签（英文逗号分隔，最多 256 字符，不含控制字符；不传保留，空串清空，非空覆盖）。</p>
  */
 class UpdateScheduledTaskRequest extends AbstractModel
 {
@@ -56,6 +60,7 @@ class UpdateScheduledTaskRequest extends AbstractModel
 
     /**
      * @var string <p>标准时区</p>
+     * @deprecated
      */
     public $Timezone;
 
@@ -80,6 +85,16 @@ class UpdateScheduledTaskRequest extends AbstractModel
     public $AnalysisSpaceId;
 
     /**
+     * @var string <p>调度时区（IANA，如 Asia/Shanghai）。不传保持原值，空串恢复部署地域默认时区；与 Timezone 同传时必须同值。</p>
+     */
+    public $TimeZone;
+
+    /**
+     * @var string <p>任务标签（英文逗号分隔，最多 256 字符，不含控制字符；不传保留，空串清空，非空覆盖）。</p>
+     */
+    public $Tags;
+
+    /**
      * @param string $WorkspaceId <p>工作空间 ID</p>
      * @param string $ScheduledTaskId <p>定时任务唯一标识</p>
      * @param array $Files <p>本次编辑新上传的文件列表，在 Prompt 中通过占位符 [file:FileId/Name] 引用；只需传本次新增的文件，历史文件已在沙箱中无需重传。</p>
@@ -88,6 +103,8 @@ class UpdateScheduledTaskRequest extends AbstractModel
      * @param string $AlarmChannels <p>告警渠道</p>
      * @param array $Prompts <p>结构化提示词块（PATCH：非空数组=块模式全量替换并按块引用重算附件；空/未传=不更新；与 Prompt 互斥）</p>
      * @param string $AnalysisSpaceId <p>分析空间 ID（不传=保持原值；传空串=解除绑定，数据分析任务解除后执行时默认使用隐藏智能体；非空=改为该分析空间，须为当前工作空间下存在的分析空间）</p>
+     * @param string $TimeZone <p>调度时区（IANA，如 Asia/Shanghai）。不传保持原值，空串恢复部署地域默认时区；与 Timezone 同传时必须同值。</p>
+     * @param string $Tags <p>任务标签（英文逗号分隔，最多 256 字符，不含控制字符；不传保留，空串清空，非空覆盖）。</p>
      */
     function __construct()
     {
@@ -142,6 +159,14 @@ class UpdateScheduledTaskRequest extends AbstractModel
 
         if (array_key_exists("AnalysisSpaceId",$param) and $param["AnalysisSpaceId"] !== null) {
             $this->AnalysisSpaceId = $param["AnalysisSpaceId"];
+        }
+
+        if (array_key_exists("TimeZone",$param) and $param["TimeZone"] !== null) {
+            $this->TimeZone = $param["TimeZone"];
+        }
+
+        if (array_key_exists("Tags",$param) and $param["Tags"] !== null) {
+            $this->Tags = $param["Tags"];
         }
     }
 }

@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getSitePairId() 获取安全组映射所属的站点对ID。
  * @method void setSitePairId(string $SitePairId) 设置安全组映射所属的站点对ID。
- * @method array getFilters() 获取过滤条件。支持的Name：src-security-group-id、target-security-group-id
- * @method void setFilters(array $Filters) 设置过滤条件。支持的Name：src-security-group-id、target-security-group-id
+ * @method array getFilters() 获取<p>过滤条件。</p><ul><li>src-security-group-id - Array of String - 是否必填：否 - 按源端安全组ID过滤，精确匹配，多个取值之间为“或”关系。</li><li>target-security-group-id - Array of String - 是否必填：否 - 按目标端安全组ID过滤，精确匹配，多个取值之间为“或”关系。</li></ul><p>说明：单个过滤条件的 Values 数量上限为 100，超出将返回 InvalidParameterValue.LimitExceeded。</p>
+ * @method void setFilters(array $Filters) 设置<p>过滤条件。</p><ul><li>src-security-group-id - Array of String - 是否必填：否 - 按源端安全组ID过滤，精确匹配，多个取值之间为“或”关系。</li><li>target-security-group-id - Array of String - 是否必填：否 - 按目标端安全组ID过滤，精确匹配，多个取值之间为“或”关系。</li></ul><p>说明：单个过滤条件的 Values 数量上限为 100，超出将返回 InvalidParameterValue.LimitExceeded。</p>
  * @method integer getOffset() 获取偏移量，默认为0。关于Offset的更进一步介绍请参考 API 简介中的相关小节
  * @method void setOffset(integer $Offset) 设置偏移量，默认为0。关于Offset的更进一步介绍请参考 API 简介中的相关小节
  * @method integer getLimit() 获取返回数量，默认为20，最大值为500。关于Limit的更进一步介绍请参考 API 简介中的相关小节
@@ -41,7 +41,7 @@ class DescribeSecurityGroupMappingsRequest extends AbstractModel
     public $SitePairId;
 
     /**
-     * @var array 过滤条件。支持的Name：src-security-group-id、target-security-group-id
+     * @var array <p>过滤条件。</p><ul><li>src-security-group-id - Array of String - 是否必填：否 - 按源端安全组ID过滤，精确匹配，多个取值之间为“或”关系。</li><li>target-security-group-id - Array of String - 是否必填：否 - 按目标端安全组ID过滤，精确匹配，多个取值之间为“或”关系。</li></ul><p>说明：单个过滤条件的 Values 数量上限为 100，超出将返回 InvalidParameterValue.LimitExceeded。</p>
      */
     public $Filters;
 
@@ -67,7 +67,7 @@ class DescribeSecurityGroupMappingsRequest extends AbstractModel
 
     /**
      * @param string $SitePairId 安全组映射所属的站点对ID。
-     * @param array $Filters 过滤条件。支持的Name：src-security-group-id、target-security-group-id
+     * @param array $Filters <p>过滤条件。</p><ul><li>src-security-group-id - Array of String - 是否必填：否 - 按源端安全组ID过滤，精确匹配，多个取值之间为“或”关系。</li><li>target-security-group-id - Array of String - 是否必填：否 - 按目标端安全组ID过滤，精确匹配，多个取值之间为“或”关系。</li></ul><p>说明：单个过滤条件的 Values 数量上限为 100，超出将返回 InvalidParameterValue.LimitExceeded。</p>
      * @param integer $Offset 偏移量，默认为0。关于Offset的更进一步介绍请参考 API 简介中的相关小节
      * @param integer $Limit 返回数量，默认为20，最大值为500。关于Limit的更进一步介绍请参考 API 简介中的相关小节
      * @param string $Order 输出结果按升序还是降序，可选值：ASC、DESC

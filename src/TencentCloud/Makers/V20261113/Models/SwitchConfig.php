@@ -20,21 +20,21 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 开关配置
  *
- * @method string getSwitch() 获取<p>on 或 off</p>
+ * @method string getSwitch() 获取on 或 off
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setSwitch(string $Switch) 设置<p>on 或 off</p>
+ * @method void setSwitch(string $Switch) 设置on 或 off
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class SwitchConfig extends AbstractModel
 {
     /**
-     * @var string <p>on 或 off</p>
+     * @var string on 或 off
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Switch;
 
     /**
-     * @param string $Switch <p>on 或 off</p>
+     * @param string $Switch on 或 off
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()

@@ -86,6 +86,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDeletionProtection(boolean $DeletionProtection) 设置<p>实例是否开启删除保护: true-开启删除保护；false-关闭删除保护。</p>
  * @method string getStorageType() 获取<p>实例存储类型，可选值：PHYSICAL_LOCAL_SSD：物理机本地ssd硬盘 CLOUD_PREMIUM：高性能云硬盘 CLOUD_SSD：ssd云硬盘 CLOUD_HSSD：增强型ssd云硬盘</p>
  * @method void setStorageType(string $StorageType) 设置<p>实例存储类型，可选值：PHYSICAL_LOCAL_SSD：物理机本地ssd硬盘 CLOUD_PREMIUM：高性能云硬盘 CLOUD_SSD：ssd云硬盘 CLOUD_HSSD：增强型ssd云硬盘</p>
+ * @method string getTemplateId() 获取<p>自定义参数模板 ID（长度 0~64）</p>
+ * @method void setTemplateId(string $TemplateId) 设置<p>自定义参数模板 ID（长度 0~64）</p>
+ * @method boolean getDryRun() 获取<p>此次请求是否只执行预检</p>
+ * @method void setDryRun(boolean $DryRun) 设置<p>此次请求是否只执行预检</p>
  */
 class CreateInstancesRequest extends AbstractModel
 {
@@ -255,6 +259,16 @@ class CreateInstancesRequest extends AbstractModel
     public $StorageType;
 
     /**
+     * @var string <p>自定义参数模板 ID（长度 0~64）</p>
+     */
+    public $TemplateId;
+
+    /**
+     * @var boolean <p>此次请求是否只执行预检</p>
+     */
+    public $DryRun;
+
+    /**
      * @param string $SpecCode <p>售卖规格码。该参数可以通过调用<a href="https://cloud.tencent.com/document/api/409/89019">DescribeClasses</a>的返回值中的SpecCode字段来获取。</p>
      * @param integer $Storage <p>实例磁盘容量大小，单位：GB。该参数的设置步长为10。</p>
      * @param integer $InstanceCount <p>购买实例数量，取值范围：[1-10]。一次性购买支持最大数量10个，若超过该数量，可进行多次调用进行购买。</p>
@@ -288,6 +302,8 @@ class CreateInstancesRequest extends AbstractModel
      * @param integer $NeedSupportIpv6 <p>是否需要支持Ipv6：</p><li>0：否</li><li>1：是</li>默认值：0
      * @param boolean $DeletionProtection <p>实例是否开启删除保护: true-开启删除保护；false-关闭删除保护。</p>
      * @param string $StorageType <p>实例存储类型，可选值：PHYSICAL_LOCAL_SSD：物理机本地ssd硬盘 CLOUD_PREMIUM：高性能云硬盘 CLOUD_SSD：ssd云硬盘 CLOUD_HSSD：增强型ssd云硬盘</p>
+     * @param string $TemplateId <p>自定义参数模板 ID（长度 0~64）</p>
+     * @param boolean $DryRun <p>此次请求是否只执行预检</p>
      */
     function __construct()
     {
@@ -442,6 +458,14 @@ class CreateInstancesRequest extends AbstractModel
 
         if (array_key_exists("StorageType",$param) and $param["StorageType"] !== null) {
             $this->StorageType = $param["StorageType"];
+        }
+
+        if (array_key_exists("TemplateId",$param) and $param["TemplateId"] !== null) {
+            $this->TemplateId = $param["TemplateId"];
+        }
+
+        if (array_key_exists("DryRun",$param) and $param["DryRun"] !== null) {
+            $this->DryRun = $param["DryRun"];
         }
     }
 }

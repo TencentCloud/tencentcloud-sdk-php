@@ -102,6 +102,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setFileAccessTime(string $FileAccessTime) 设置<p>文件访问时间</p>
  * @method string getBashType() 获取<p>高危命令事件类型</p><p>枚举值：</p><ul><li>filemon： 文件监控事件</li><li>connect： 外联行为事件</li><li>process： 进程启动事件</li></ul>
  * @method void setBashType(string $BashType) 设置<p>高危命令事件类型</p><p>枚举值：</p><ul><li>filemon： 文件监控事件</li><li>connect： 外联行为事件</li><li>process： 进程启动事件</li></ul>
+ * @method string getLargeCmd() 获取<p>完整版执行命令</p>
+ * @method void setLargeCmd(string $LargeCmd) 设置<p>完整版执行命令</p>
+ * @method string getLargeCmdDecoded() 获取<p>完整版执行命令(解码后)</p>
+ * @method void setLargeCmdDecoded(string $LargeCmdDecoded) 设置<p>完整版执行命令(解码后)</p>
  */
 class BashEventsInfoNew extends AbstractModel
 {
@@ -311,6 +315,16 @@ class BashEventsInfoNew extends AbstractModel
     public $BashType;
 
     /**
+     * @var string <p>完整版执行命令</p>
+     */
+    public $LargeCmd;
+
+    /**
+     * @var string <p>完整版执行命令(解码后)</p>
+     */
+    public $LargeCmdDecoded;
+
+    /**
      * @param integer $Id <p>数据ID</p>
      * @param string $Uuid <p>主机安全ID</p>
      * @param string $Quuid <p>主机ID</p>
@@ -352,6 +366,8 @@ class BashEventsInfoNew extends AbstractModel
      * @param string $FilePermission <p>文件权限（文件监控行为独有）</p>
      * @param string $FileAccessTime <p>文件访问时间</p>
      * @param string $BashType <p>高危命令事件类型</p><p>枚举值：</p><ul><li>filemon： 文件监控事件</li><li>connect： 外联行为事件</li><li>process： 进程启动事件</li></ul>
+     * @param string $LargeCmd <p>完整版执行命令</p>
+     * @param string $LargeCmdDecoded <p>完整版执行命令(解码后)</p>
      */
     function __construct()
     {
@@ -528,6 +544,14 @@ class BashEventsInfoNew extends AbstractModel
 
         if (array_key_exists("BashType",$param) and $param["BashType"] !== null) {
             $this->BashType = $param["BashType"];
+        }
+
+        if (array_key_exists("LargeCmd",$param) and $param["LargeCmd"] !== null) {
+            $this->LargeCmd = $param["LargeCmd"];
+        }
+
+        if (array_key_exists("LargeCmdDecoded",$param) and $param["LargeCmdDecoded"] !== null) {
+            $this->LargeCmdDecoded = $param["LargeCmdDecoded"];
         }
     }
 }

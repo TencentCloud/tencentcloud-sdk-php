@@ -26,8 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPlanId(string $PlanId) 设置<p>计划ID</p>
  * @method array getBackupPaths() 获取<p>备份路径列表，0~20 个。不传或传空数组时，CVM/CFS 默认 ["/"]（根目录），COS 默认整桶；COS 最多 1 个对象前缀。</p>
  * @method void setBackupPaths(array $BackupPaths) 设置<p>备份路径列表，0~20 个。不传或传空数组时，CVM/CFS 默认 ["/"]（根目录），COS 默认整桶；COS 最多 1 个对象前缀。</p>
- * @method array getIncludeFileTypes() 获取<p>包含文件类型，0~20 个</p>
- * @method void setIncludeFileTypes(array $IncludeFileTypes) 设置<p>包含文件类型，0~20 个</p>
+ * @method array getIncludeFileTypes() 获取<p>包含文件类型（CVM/CFS/COS 通用）。每项为点开头的扩展名（如 .log、.tar.gz），最长 64 字符，仅允许字母、数字与点，不支持通配符（如 *.log 非法）。传空列表表示不过滤文件类型。</p><p>示例值：[&quot;.log&quot;,&quot;.conf&quot;]</p>
+ * @method void setIncludeFileTypes(array $IncludeFileTypes) 设置<p>包含文件类型（CVM/CFS/COS 通用）。每项为点开头的扩展名（如 .log、.tar.gz），最长 64 字符，仅允许字母、数字与点，不支持通配符（如 *.log 非法）。传空列表表示不过滤文件类型。</p><p>示例值：[&quot;.log&quot;,&quot;.conf&quot;]</p>
  * @method array getExcludePatterns() 获取<p>排除文件路径列表，0~20 个</p>
  * @method void setExcludePatterns(array $ExcludePatterns) 设置<p>排除文件路径列表，0~20 个</p>
  * @method boolean getExcludeSystemDirectories() 获取<p>是否排除系统目录</p>
@@ -63,7 +63,7 @@ class CreateFileBackupRequest extends AbstractModel
     public $BackupPaths;
 
     /**
-     * @var array <p>包含文件类型，0~20 个</p>
+     * @var array <p>包含文件类型（CVM/CFS/COS 通用）。每项为点开头的扩展名（如 .log、.tar.gz），最长 64 字符，仅允许字母、数字与点，不支持通配符（如 *.log 非法）。传空列表表示不过滤文件类型。</p><p>示例值：[&quot;.log&quot;,&quot;.conf&quot;]</p>
      */
     public $IncludeFileTypes;
 
@@ -111,7 +111,7 @@ class CreateFileBackupRequest extends AbstractModel
      * @param string $ResourceId <p>资源ID（单个）：CVM 场景传实例ID（ins-xxx），CFS 场景传文件系统ID（cfs-xxx），COS 场景传源桶名称。</p>
      * @param string $PlanId <p>计划ID</p>
      * @param array $BackupPaths <p>备份路径列表，0~20 个。不传或传空数组时，CVM/CFS 默认 ["/"]（根目录），COS 默认整桶；COS 最多 1 个对象前缀。</p>
-     * @param array $IncludeFileTypes <p>包含文件类型，0~20 个</p>
+     * @param array $IncludeFileTypes <p>包含文件类型（CVM/CFS/COS 通用）。每项为点开头的扩展名（如 .log、.tar.gz），最长 64 字符，仅允许字母、数字与点，不支持通配符（如 *.log 非法）。传空列表表示不过滤文件类型。</p><p>示例值：[&quot;.log&quot;,&quot;.conf&quot;]</p>
      * @param array $ExcludePatterns <p>排除文件路径列表，0~20 个</p>
      * @param boolean $ExcludeSystemDirectories <p>是否排除系统目录</p>
      * @param string $BackupStorageId <p>备份库ID，此参数必填。</p>

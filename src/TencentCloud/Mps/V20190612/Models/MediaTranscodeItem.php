@@ -22,6 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method TaskOutputStorage getOutputStorage() 获取<p>转码后文件的目标存储。</p>
  * @method void setOutputStorage(TaskOutputStorage $OutputStorage) 设置<p>转码后文件的目标存储。</p>
+ * @method string getFileId() 获取<p>vod结果Fileld</p>
+ * @method void setFileId(string $FileId) 设置<p>vod结果Fileld</p>
  * @method string getPath() 获取<p>转码后的视频文件路径。</p>
  * @method void setPath(string $Path) 设置<p>转码后的视频文件路径。</p>
  * @method integer getDefinition() 获取<p>转码规格 ID，参见<a href="https://cloud.tencent.com/document/product/862/37042">转码参数模板</a>。</p>
@@ -57,6 +59,11 @@ class MediaTranscodeItem extends AbstractModel
      * @var TaskOutputStorage <p>转码后文件的目标存储。</p>
      */
     public $OutputStorage;
+
+    /**
+     * @var string <p>vod结果Fileld</p>
+     */
+    public $FileId;
 
     /**
      * @var string <p>转码后的视频文件路径。</p>
@@ -126,6 +133,7 @@ class MediaTranscodeItem extends AbstractModel
 
     /**
      * @param TaskOutputStorage $OutputStorage <p>转码后文件的目标存储。</p>
+     * @param string $FileId <p>vod结果Fileld</p>
      * @param string $Path <p>转码后的视频文件路径。</p>
      * @param integer $Definition <p>转码规格 ID，参见<a href="https://cloud.tencent.com/document/product/862/37042">转码参数模板</a>。</p>
      * @param integer $Bitrate <p>视频流码率平均值与音频流码率平均值之和， 单位：bps。</p>
@@ -157,6 +165,10 @@ class MediaTranscodeItem extends AbstractModel
         if (array_key_exists("OutputStorage",$param) and $param["OutputStorage"] !== null) {
             $this->OutputStorage = new TaskOutputStorage();
             $this->OutputStorage->deserialize($param["OutputStorage"]);
+        }
+
+        if (array_key_exists("FileId",$param) and $param["FileId"] !== null) {
+            $this->FileId = $param["FileId"];
         }
 
         if (array_key_exists("Path",$param) and $param["Path"] !== null) {

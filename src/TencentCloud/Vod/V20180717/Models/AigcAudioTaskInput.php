@@ -32,6 +32,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setNegativePrompt(string $NegativePrompt) 设置<p>要阻止模型生成视频的提示词。最大支持1000字符。</p>
  * @method array getAudioInfos() 获取<p>参考音频信息</p>
  * @method void setAudioInfos(array $AudioInfos) 设置<p>参考音频信息</p>
+ * @method array getImageInfos() 获取<p>参考图片信息。</p>
+ * @method void setImageInfos(array $ImageInfos) 设置<p>参考图片信息。</p>
  * @method array getVideoInfos() 获取<p>参考视频信息</p>
  * @method void setVideoInfos(array $VideoInfos) 设置<p>参考视频信息</p>
  * @method boolean getEnhancePrompt() 获取<p>是否自动优化提示词。开启时将自动优化传入的Prompt，以提升生成质量。取值有： <li>Enabled：开启；</li> <li>Disabled：关闭；</li></p>
@@ -74,6 +76,11 @@ class AigcAudioTaskInput extends AbstractModel
     public $AudioInfos;
 
     /**
+     * @var array <p>参考图片信息。</p>
+     */
+    public $ImageInfos;
+
+    /**
      * @var array <p>参考视频信息</p>
      */
     public $VideoInfos;
@@ -100,6 +107,7 @@ class AigcAudioTaskInput extends AbstractModel
      * @param string $Prompt <p>生成视频的提示词。最大支持1000字符，当 FileInfos 为空时，此参数必填。</p>
      * @param string $NegativePrompt <p>要阻止模型生成视频的提示词。最大支持1000字符。</p>
      * @param array $AudioInfos <p>参考音频信息</p>
+     * @param array $ImageInfos <p>参考图片信息。</p>
      * @param array $VideoInfos <p>参考视频信息</p>
      * @param boolean $EnhancePrompt <p>是否自动优化提示词。开启时将自动优化传入的Prompt，以提升生成质量。取值有： <li>Enabled：开启；</li> <li>Disabled：关闭；</li></p>
      * @param AigcAudioOutputConfig $OutputConfig <p>AIGC 生图输出结果文件输出。</p>
@@ -144,6 +152,15 @@ class AigcAudioTaskInput extends AbstractModel
                 $obj = new AigcAudioReferenceAudioInfo();
                 $obj->deserialize($value);
                 array_push($this->AudioInfos, $obj);
+            }
+        }
+
+        if (array_key_exists("ImageInfos",$param) and $param["ImageInfos"] !== null) {
+            $this->ImageInfos = [];
+            foreach ($param["ImageInfos"] as $key => $value){
+                $obj = new AigcAudioReferenceImageInfo();
+                $obj->deserialize($value);
+                array_push($this->ImageInfos, $obj);
             }
         }
 

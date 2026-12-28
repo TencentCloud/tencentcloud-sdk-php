@@ -66,6 +66,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPrompts(array $Prompts) 设置结构化提示词块（块模式返回原始存储态：resource_link/image 块 Uri 为空、展示靠 Name/MimeType/MetaJson；外链块 Uri 为原值；string 模式不返回）
  * @method string getTags() 获取<p>任务标签，英文逗号分隔；无标签时为空。</p>
  * @method void setTags(string $Tags) 设置<p>任务标签，英文逗号分隔；无标签时为空。</p>
+ * @method string getTimeZone() 获取<p>实际生效的调度时区（IANA，如 Asia/Shanghai）。兼容期内与 Timezone 返回同值。</p>
+ * @method void setTimeZone(string $TimeZone) 设置<p>实际生效的调度时区（IANA，如 Asia/Shanghai）。兼容期内与 Timezone 返回同值。</p>
  */
 class ScheduledTaskDetail extends AbstractModel
 {
@@ -161,6 +163,7 @@ class ScheduledTaskDetail extends AbstractModel
 
     /**
      * @var string <p>标准时区</p>
+     * @deprecated
      */
     public $Timezone;
 
@@ -183,6 +186,11 @@ class ScheduledTaskDetail extends AbstractModel
      * @var string <p>任务标签，英文逗号分隔；无标签时为空。</p>
      */
     public $Tags;
+
+    /**
+     * @var string <p>实际生效的调度时区（IANA，如 Asia/Shanghai）。兼容期内与 Timezone 返回同值。</p>
+     */
+    public $TimeZone;
 
     /**
      * @param string $ScheduledTaskId <p>定时任务唯一标识</p>
@@ -208,6 +216,7 @@ class ScheduledTaskDetail extends AbstractModel
      * @param string $AlarmChannels <p>告警渠道</p><p>参数格式：合法 JSON 数组（元素含 <code>notificationId</code>），≤512 字符</p>
      * @param array $Prompts 结构化提示词块（块模式返回原始存储态：resource_link/image 块 Uri 为空、展示靠 Name/MimeType/MetaJson；外链块 Uri 为原值；string 模式不返回）
      * @param string $Tags <p>任务标签，英文逗号分隔；无标签时为空。</p>
+     * @param string $TimeZone <p>实际生效的调度时区（IANA，如 Asia/Shanghai）。兼容期内与 Timezone 返回同值。</p>
      */
     function __construct()
     {
@@ -317,6 +326,10 @@ class ScheduledTaskDetail extends AbstractModel
 
         if (array_key_exists("Tags",$param) and $param["Tags"] !== null) {
             $this->Tags = $param["Tags"];
+        }
+
+        if (array_key_exists("TimeZone",$param) and $param["TimeZone"] !== null) {
+            $this->TimeZone = $param["TimeZone"];
         }
     }
 }

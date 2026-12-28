@@ -20,33 +20,33 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 强制 HTTPS 跳转
  *
- * @method string getSwitch() 获取<p>on 或 off</p>
+ * @method string getSwitch() 获取on 或 off
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setSwitch(string $Switch) 设置<p>on 或 off</p>
+ * @method void setSwitch(string $Switch) 设置on 或 off
 注意：此字段可能返回 null，表示取不到有效值。
- * @method integer getRedirectStatusCode() 获取<p>301、302、307、308</p>
+ * @method integer getRedirectStatusCode() 获取301、302、307、308
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setRedirectStatusCode(integer $RedirectStatusCode) 设置<p>301、302、307、308</p>
+ * @method void setRedirectStatusCode(integer $RedirectStatusCode) 设置301、302、307、308
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class ForceRedirectConfig extends AbstractModel
 {
     /**
-     * @var string <p>on 或 off</p>
+     * @var string on 或 off
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Switch;
 
     /**
-     * @var integer <p>301、302、307、308</p>
+     * @var integer 301、302、307、308
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $RedirectStatusCode;
 
     /**
-     * @param string $Switch <p>on 或 off</p>
+     * @param string $Switch on 或 off
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param integer $RedirectStatusCode <p>301、302、307、308</p>
+     * @param integer $RedirectStatusCode 301、302、307、308
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()

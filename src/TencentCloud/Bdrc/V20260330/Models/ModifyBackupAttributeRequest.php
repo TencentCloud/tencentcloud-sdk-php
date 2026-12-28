@@ -26,8 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setBackupName(string $BackupName) 设置备份的名称。
  * @method boolean getIsPermanent() 获取是否为永久保留的备份。
  * @method void setIsPermanent(boolean $IsPermanent) 设置是否为永久保留的备份。
- * @method string getDeadline() 获取备份到期时间。
- * @method void setDeadline(string $Deadline) 设置备份到期时间。
+ * @method string getDeadline() 获取<p>备份到期时间，ISO 8601 格式字符串，如 2026-01-01T00:00:00+08:00。</p><p><b>注意</b>：COS / CSP 类型备份不支持修改到期时间——传入该值后不会生效，备份仍按永久保留处理。</p>
+ * @method void setDeadline(string $Deadline) 设置<p>备份到期时间，ISO 8601 格式字符串，如 2026-01-01T00:00:00+08:00。</p><p><b>注意</b>：COS / CSP 类型备份不支持修改到期时间——传入该值后不会生效，备份仍按永久保留处理。</p>
  */
 class ModifyBackupAttributeRequest extends AbstractModel
 {
@@ -47,7 +47,7 @@ class ModifyBackupAttributeRequest extends AbstractModel
     public $IsPermanent;
 
     /**
-     * @var string 备份到期时间。
+     * @var string <p>备份到期时间，ISO 8601 格式字符串，如 2026-01-01T00:00:00+08:00。</p><p><b>注意</b>：COS / CSP 类型备份不支持修改到期时间——传入该值后不会生效，备份仍按永久保留处理。</p>
      */
     public $Deadline;
 
@@ -55,7 +55,7 @@ class ModifyBackupAttributeRequest extends AbstractModel
      * @param string $BackupId 备份ID。该字段的取值取决于ResourceType：当ResourceType=CVM（默认）时，需传入备份组ID（BackupGroupId），可通过DescribeBackupGroups（查询备份组列表）查询
      * @param string $BackupName 备份的名称。
      * @param boolean $IsPermanent 是否为永久保留的备份。
-     * @param string $Deadline 备份到期时间。
+     * @param string $Deadline <p>备份到期时间，ISO 8601 格式字符串，如 2026-01-01T00:00:00+08:00。</p><p><b>注意</b>：COS / CSP 类型备份不支持修改到期时间——传入该值后不会生效，备份仍按永久保留处理。</p>
      */
     function __construct()
     {

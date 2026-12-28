@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setResourceId(string $ResourceId) 设置<p>云服务器实例 ID</p>
  * @method array getBackupPaths() 获取<p>备份路径，[0,20]</p>
  * @method void setBackupPaths(array $BackupPaths) 设置<p>备份路径，[0,20]</p>
- * @method array getIncludeFileTypes() 获取<p>包含文件类型，[0,20]</p>
- * @method void setIncludeFileTypes(array $IncludeFileTypes) 设置<p>包含文件类型，[0,20]</p>
+ * @method array getIncludeFileTypes() 获取<p>包含文件类型，0~20 个。每项为点开头的扩展名（如 .log、.tar.gz），最长 64 字符，仅允许字母、数字与点，不支持通配符（如 *.log 非法）。</p><p>示例值：[&quot;.log&quot;]</p>
+ * @method void setIncludeFileTypes(array $IncludeFileTypes) 设置<p>包含文件类型，0~20 个。每项为点开头的扩展名（如 .log、.tar.gz），最长 64 字符，仅允许字母、数字与点，不支持通配符（如 *.log 非法）。</p><p>示例值：[&quot;.log&quot;]</p>
  * @method array getExcludePatterns() 获取<p>排除路径，[0,20]</p>
  * @method void setExcludePatterns(array $ExcludePatterns) 设置<p>排除路径，[0,20]</p>
  * @method boolean getExcludeSystemDirectories() 获取<p>是否排除系统目录</p>
@@ -50,7 +50,7 @@ class ResourcePlan extends AbstractModel
     public $BackupPaths;
 
     /**
-     * @var array <p>包含文件类型，[0,20]</p>
+     * @var array <p>包含文件类型，0~20 个。每项为点开头的扩展名（如 .log、.tar.gz），最长 64 字符，仅允许字母、数字与点，不支持通配符（如 *.log 非法）。</p><p>示例值：[&quot;.log&quot;]</p>
      */
     public $IncludeFileTypes;
 
@@ -82,7 +82,7 @@ class ResourcePlan extends AbstractModel
     /**
      * @param string $ResourceId <p>云服务器实例 ID</p>
      * @param array $BackupPaths <p>备份路径，[0,20]</p>
-     * @param array $IncludeFileTypes <p>包含文件类型，[0,20]</p>
+     * @param array $IncludeFileTypes <p>包含文件类型，0~20 个。每项为点开头的扩展名（如 .log、.tar.gz），最长 64 字符，仅允许字母、数字与点，不支持通配符（如 *.log 非法）。</p><p>示例值：[&quot;.log&quot;]</p>
      * @param array $ExcludePatterns <p>排除路径，[0,20]</p>
      * @param boolean $ExcludeSystemDirectories <p>是否排除系统目录</p>
      * @param boolean $ExecuteImmediately <p>是否立即触发全量备份</p>

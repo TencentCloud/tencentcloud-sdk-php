@@ -95,6 +95,8 @@ use TencentCloud\Sqlserver\V20180328\Models as Models;
  * @method Models\DescribeInstanceTasksResponse DescribeInstanceTasks(Models\DescribeInstanceTasksRequest $req) 本接口（DescribeInstanceTasks）用于查询实例相关的异步任务列表。
  * @method Models\DescribeInstanceTradeParameterResponse DescribeInstanceTradeParameter(Models\DescribeInstanceTradeParameterRequest $req) 本接口（DescribeInstanceTradeParameter）用于查询实例的计费参数
  * @method Models\DescribeLogInstanceListResponse DescribeLogInstanceList(Models\DescribeLogInstanceListRequest $req) 日志实例列表查询
+ * @method Models\DescribeLoginEventHistoryResponse DescribeLoginEventHistory(Models\DescribeLoginEventHistoryRequest $req) 本接口（DescribeLoginEventHistory）用于查询实例在指定时间窗口内的账号登录事件历史明细，支持按账号、事件类型过滤、分页与排序。时间窗口跨度需 < 14 天。
+ * @method Models\DescribeLoginEventStatisticsResponse DescribeLoginEventStatistics(Models\DescribeLoginEventStatisticsRequest $req) 本接口（DescribeLoginEventStatistics）用于查询实例在指定时间窗口内的账号登录事件统计信息，返回两类结果集：OverallSet（整体概览，通常 1 行，不受分页影响）与 PerLoginSet（按账号聚合，分页后 ≤ PageSize 行），并返回 PerLoginEventSet 符合条件的总行数 TotalCount 便于前端分页。
  * @method Models\DescribeLogsResponse DescribeLogs(Models\DescribeLogsRequest $req) 查询日志
  * @method Models\DescribeMaintenanceSpanResponse DescribeMaintenanceSpan(Models\DescribeMaintenanceSpanRequest $req) 本接口（DescribeMaintenanceSpan）根据实例ID查询该实例的可维护时间窗。
  * @method Models\DescribeMigrationDatabasesResponse DescribeMigrationDatabases(Models\DescribeMigrationDatabasesRequest $req) 本接口（DescribeMigrationDatabases）的作用是查询待迁移数据库列表
@@ -136,6 +138,7 @@ use TencentCloud\Sqlserver\V20180328\Models as Models;
  * @method Models\ModifyDBInstanceNameResponse ModifyDBInstanceName(Models\ModifyDBInstanceNameRequest $req) 本接口（ModifyDBInstanceName）用于修改实例名字。
  * @method Models\ModifyDBInstanceNetworkResponse ModifyDBInstanceNetwork(Models\ModifyDBInstanceNetworkRequest $req) 本接口（ModifyDBInstanceNetwork）用于修改运行中实例的网络，仅支持从VPC网络到VPC网络的转换
  * @method Models\ModifyDBInstanceNoteResponse ModifyDBInstanceNote(Models\ModifyDBInstanceNoteRequest $req) 本接口（ModifyDBInstanceNote）用于修改实例备注信息。
+ * @method Models\ModifyDBInstancePasswordPolicyResponse ModifyDBInstancePasswordPolicy(Models\ModifyDBInstancePasswordPolicyRequest $req) 为实例开启密码增强：下发 Windows 密码策略并将 SQL Server 登录的 CHECK_POLICY 置为 ON，主实例与其全部只读副本一并开启。
  * @method Models\ModifyDBInstanceProjectResponse ModifyDBInstanceProject(Models\ModifyDBInstanceProjectRequest $req) 本接口（ModifyDBInstanceProject）用于修改数据库实例所属项目。
  * @method Models\ModifyDBInstanceRenewFlagResponse ModifyDBInstanceRenewFlag(Models\ModifyDBInstanceRenewFlagRequest $req) 本接口（ModifyDBInstanceRenewFlag）用于修改实例续费标记
  * @method Models\ModifyDBInstanceSSLResponse ModifyDBInstanceSSL(Models\ModifyDBInstanceSSLRequest $req) 本接口（ModifyDBInstanceSSL）用于开启\关闭\更新SSL加密
@@ -154,6 +157,7 @@ use TencentCloud\Sqlserver\V20180328\Models as Models;
 <b>注意</b>：如果修改的参数是需要<b>重启实例</b>的，那么实例将会按照WaitSwitch参数的设置(可能是立即执行也可能在可维护时间窗内自动执行)在执行参数修改时<b>重启实例</b>。
 您可以通过DescribeInstanceParams接口查询修改参数时是否会重启实例，以免导致您的实例不符合预期重启。
  * @method Models\ModifyLogResponse ModifyLog(Models\ModifyLogRequest $req) 修改日志
+ * @method Models\ModifyLoginStatusResponse ModifyLoginStatus(Models\ModifyLoginStatusRequest $req) 修改账号锁定状态
  * @method Models\ModifyMaintenanceSpanResponse ModifyMaintenanceSpan(Models\ModifyMaintenanceSpanRequest $req) 本接口（ModifyMaintenanceSpan）用于修改实例的可维护时间窗
  * @method Models\ModifyMigrationResponse ModifyMigration(Models\ModifyMigrationRequest $req) 本接口（ModifyMigration）可以修改已有的迁移任务信息
  * @method Models\ModifyOpenWanIpResponse ModifyOpenWanIp(Models\ModifyOpenWanIpRequest $req) 本接口(ModifyOpenWanIp)用于开通实例外网。

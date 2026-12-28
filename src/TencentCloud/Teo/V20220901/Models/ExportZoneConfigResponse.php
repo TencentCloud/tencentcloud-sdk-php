@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ExportZoneConfig返回参数结构体
  *
- * @method string getContent() 获取导出的配置的具体内容。以 JSON 格式返回，按照 UTF-8 方式进行编码。配置内容可参考下方示例。
- * @method void setContent(string $Content) 设置导出的配置的具体内容。以 JSON 格式返回，按照 UTF-8 方式进行编码。配置内容可参考下方示例。
+ * @method string getContent() 获取<p>导出的配置内容，仅当导出配置文件大小不超过 10 MB 时返回；超过 10 MB 时本参数为空，请通过出参 ContentDownloadUrl 返回的下载链接获取。以 JSON 格式返回，按照 UTF-8 方式进行编码，配置内容可参考下方示例。</p>
+ * @method void setContent(string $Content) 设置<p>导出的配置内容，仅当导出配置文件大小不超过 10 MB 时返回；超过 10 MB 时本参数为空，请通过出参 ContentDownloadUrl 返回的下载链接获取。以 JSON 格式返回，按照 UTF-8 方式进行编码，配置内容可参考下方示例。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class ExportZoneConfigResponse extends AbstractModel
 {
     /**
-     * @var string 导出的配置的具体内容。以 JSON 格式返回，按照 UTF-8 方式进行编码。配置内容可参考下方示例。
+     * @var string <p>导出的配置内容，仅当导出配置文件大小不超过 10 MB 时返回；超过 10 MB 时本参数为空，请通过出参 ContentDownloadUrl 返回的下载链接获取。以 JSON 格式返回，按照 UTF-8 方式进行编码，配置内容可参考下方示例。</p>
      */
     public $Content;
 
@@ -38,7 +38,7 @@ class ExportZoneConfigResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $Content 导出的配置的具体内容。以 JSON 格式返回，按照 UTF-8 方式进行编码。配置内容可参考下方示例。
+     * @param string $Content <p>导出的配置内容，仅当导出配置文件大小不超过 10 MB 时返回；超过 10 MB 时本参数为空，请通过出参 ContentDownloadUrl 返回的下载链接获取。以 JSON 格式返回，按照 UTF-8 方式进行编码，配置内容可参考下方示例。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

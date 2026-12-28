@@ -26,6 +26,16 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSolution(string $Solution) 设置<p>解决方案</p>
  * @method string getHelpDoc() 获取<p>文档提示</p>
  * @method void setHelpDoc(string $HelpDoc) 设置<p>文档提示</p>
+ * @method integer getCheckItemId() 获取<p>检查项 ID</p>
+ * @method void setCheckItemId(integer $CheckItemId) 设置<p>检查项 ID</p>
+ * @method string getCheckItemName() 获取<p>检查项名称</p>
+ * @method void setCheckItemName(string $CheckItemName) 设置<p>检查项名称</p>
+ * @method string getCheckItemType() 获取<p>conductor 检查类型</p>
+ * @method void setCheckItemType(string $CheckItemType) 设置<p>conductor 检查类型</p>
+ * @method string getStatus() 获取<p>检查项状态</p>
+ * @method void setStatus(string $Status) 设置<p>检查项状态</p>
+ * @method boolean getSkippable() 获取<p>是否允许跳过</p>
+ * @method void setSkippable(boolean $Skippable) 设置<p>是否允许跳过</p>
  */
 class ProcessStepTip extends AbstractModel
 {
@@ -45,9 +55,39 @@ class ProcessStepTip extends AbstractModel
     public $HelpDoc;
 
     /**
+     * @var integer <p>检查项 ID</p>
+     */
+    public $CheckItemId;
+
+    /**
+     * @var string <p>检查项名称</p>
+     */
+    public $CheckItemName;
+
+    /**
+     * @var string <p>conductor 检查类型</p>
+     */
+    public $CheckItemType;
+
+    /**
+     * @var string <p>检查项状态</p>
+     */
+    public $Status;
+
+    /**
+     * @var boolean <p>是否允许跳过</p>
+     */
+    public $Skippable;
+
+    /**
      * @param string $Message <p>提示信息</p>
      * @param string $Solution <p>解决方案</p>
      * @param string $HelpDoc <p>文档提示</p>
+     * @param integer $CheckItemId <p>检查项 ID</p>
+     * @param string $CheckItemName <p>检查项名称</p>
+     * @param string $CheckItemType <p>conductor 检查类型</p>
+     * @param string $Status <p>检查项状态</p>
+     * @param boolean $Skippable <p>是否允许跳过</p>
      */
     function __construct()
     {
@@ -72,6 +112,26 @@ class ProcessStepTip extends AbstractModel
 
         if (array_key_exists("HelpDoc",$param) and $param["HelpDoc"] !== null) {
             $this->HelpDoc = $param["HelpDoc"];
+        }
+
+        if (array_key_exists("CheckItemId",$param) and $param["CheckItemId"] !== null) {
+            $this->CheckItemId = $param["CheckItemId"];
+        }
+
+        if (array_key_exists("CheckItemName",$param) and $param["CheckItemName"] !== null) {
+            $this->CheckItemName = $param["CheckItemName"];
+        }
+
+        if (array_key_exists("CheckItemType",$param) and $param["CheckItemType"] !== null) {
+            $this->CheckItemType = $param["CheckItemType"];
+        }
+
+        if (array_key_exists("Status",$param) and $param["Status"] !== null) {
+            $this->Status = $param["Status"];
+        }
+
+        if (array_key_exists("Skippable",$param) and $param["Skippable"] !== null) {
+            $this->Skippable = $param["Skippable"];
         }
     }
 }

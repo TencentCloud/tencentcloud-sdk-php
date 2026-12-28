@@ -44,18 +44,18 @@ use TencentCloud\Common\AbstractModel;
  * @method void setHasUserSetRateLimit(string $HasUserSetRateLimit) 设置<p>enum:&quot;no&quot;/&quot;yes&quot;、no表示用户未设置过限速、yes表示设置过限速，该字段仅在出参有意义</p>
  * @method integer getDefaultDumpBps() 获取<p>默认的全量导出BPS，目前仅支持mongodb链路，单位MB/s</p>
  * @method void setDefaultDumpBps(integer $DefaultDumpBps) 设置<p>默认的全量导出BPS，目前仅支持mongodb链路，单位MB/s</p>
- * @method integer getCurrentSinkerRps() 获取<p>增量导入RPS，目前仅支持mongodb链路</p>
- * @method void setCurrentSinkerRps(integer $CurrentSinkerRps) 设置<p>增量导入RPS，目前仅支持mongodb链路</p>
+ * @method integer getCurrentSinkerRps() 获取<p>增量导入RPS，目前仅支持mongodb链路，注意：如果不设置或设置为0则表示保持当前值</p>
+ * @method void setCurrentSinkerRps(integer $CurrentSinkerRps) 设置<p>增量导入RPS，目前仅支持mongodb链路，注意：如果不设置或设置为0则表示保持当前值</p>
  * @method integer getDefaultSinkerRps() 获取<p>默认的增量导入RPS，目前仅支持mongodb链路</p>
  * @method void setDefaultSinkerRps(integer $DefaultSinkerRps) 设置<p>默认的增量导入RPS，目前仅支持mongodb链路</p>
- * @method integer getCurrentLoadBps() 获取<p>当前导入BPS，暂时只有redis在用，单位MB/s</p>
- * @method void setCurrentLoadBps(integer $CurrentLoadBps) 设置<p>当前导入BPS，暂时只有redis在用，单位MB/s</p>
- * @method integer getCurrentDstShardCount() 获取<p>目标库分片数，暂时只有redis在用</p>
- * @method void setCurrentDstShardCount(integer $CurrentDstShardCount) 设置<p>目标库分片数，暂时只有redis在用</p>
- * @method integer getCurrentDumpBps() 获取<p>全量导出BPS，目前仅支持mongodb链路，单位MB/s</p>
- * @method void setCurrentDumpBps(integer $CurrentDumpBps) 设置<p>全量导出BPS，目前仅支持mongodb链路，单位MB/s</p>
- * @method integer getCurrentSinkerBps() 获取<p>增量导入BPS，目前仅支持mongodb链路，单位MB/s</p>
- * @method void setCurrentSinkerBps(integer $CurrentSinkerBps) 设置<p>增量导入BPS，目前仅支持mongodb链路，单位MB/s</p>
+ * @method integer getCurrentLoadBps() 获取<p>当前导入BPS，暂时只有redis在用，单位MB/s，注意：如果不设置或设置为0则表示保持当前值</p>
+ * @method void setCurrentLoadBps(integer $CurrentLoadBps) 设置<p>当前导入BPS，暂时只有redis在用，单位MB/s，注意：如果不设置或设置为0则表示保持当前值</p>
+ * @method integer getCurrentDstShardCount() 获取<p>目标库分片数，暂时只有redis在用，注意：如果不设置或设置为0则表示保持当前值</p>
+ * @method void setCurrentDstShardCount(integer $CurrentDstShardCount) 设置<p>目标库分片数，暂时只有redis在用，注意：如果不设置或设置为0则表示保持当前值</p>
+ * @method integer getCurrentDumpBps() 获取<p>全量导出BPS，目前仅支持mongodb链路，单位MB/s，注意：如果不设置或设置为0则表示保持当前值</p>
+ * @method void setCurrentDumpBps(integer $CurrentDumpBps) 设置<p>全量导出BPS，目前仅支持mongodb链路，单位MB/s，注意：如果不设置或设置为0则表示保持当前值</p>
+ * @method integer getCurrentSinkerBps() 获取<p>增量导入BPS，目前仅支持mongodb链路，单位MB/s，注意：如果不设置或设置为0则表示保持当前值</p>
+ * @method void setCurrentSinkerBps(integer $CurrentSinkerBps) 设置<p>增量导入BPS，目前仅支持mongodb链路，单位MB/s，注意：如果不设置或设置为0则表示保持当前值</p>
  * @method integer getDefaultSinkerBps() 获取<p>默认的增量导入BPS，目前仅支持mongodb链路，单位MB/s</p>
  * @method void setDefaultSinkerBps(integer $DefaultSinkerBps) 设置<p>默认的增量导入BPS，目前仅支持mongodb链路，单位MB/s</p>
  */
@@ -122,7 +122,7 @@ class RateLimitOption extends AbstractModel
     public $DefaultDumpBps;
 
     /**
-     * @var integer <p>增量导入RPS，目前仅支持mongodb链路</p>
+     * @var integer <p>增量导入RPS，目前仅支持mongodb链路，注意：如果不设置或设置为0则表示保持当前值</p>
      */
     public $CurrentSinkerRps;
 
@@ -132,22 +132,22 @@ class RateLimitOption extends AbstractModel
     public $DefaultSinkerRps;
 
     /**
-     * @var integer <p>当前导入BPS，暂时只有redis在用，单位MB/s</p>
+     * @var integer <p>当前导入BPS，暂时只有redis在用，单位MB/s，注意：如果不设置或设置为0则表示保持当前值</p>
      */
     public $CurrentLoadBps;
 
     /**
-     * @var integer <p>目标库分片数，暂时只有redis在用</p>
+     * @var integer <p>目标库分片数，暂时只有redis在用，注意：如果不设置或设置为0则表示保持当前值</p>
      */
     public $CurrentDstShardCount;
 
     /**
-     * @var integer <p>全量导出BPS，目前仅支持mongodb链路，单位MB/s</p>
+     * @var integer <p>全量导出BPS，目前仅支持mongodb链路，单位MB/s，注意：如果不设置或设置为0则表示保持当前值</p>
      */
     public $CurrentDumpBps;
 
     /**
-     * @var integer <p>增量导入BPS，目前仅支持mongodb链路，单位MB/s</p>
+     * @var integer <p>增量导入BPS，目前仅支持mongodb链路，单位MB/s，注意：如果不设置或设置为0则表示保持当前值</p>
      */
     public $CurrentSinkerBps;
 
@@ -169,12 +169,12 @@ class RateLimitOption extends AbstractModel
      * @param integer $DefaultSinkerThread <p>默认的增量导入线程数，该字段仅在出参有意义</p>
      * @param string $HasUserSetRateLimit <p>enum:&quot;no&quot;/&quot;yes&quot;、no表示用户未设置过限速、yes表示设置过限速，该字段仅在出参有意义</p>
      * @param integer $DefaultDumpBps <p>默认的全量导出BPS，目前仅支持mongodb链路，单位MB/s</p>
-     * @param integer $CurrentSinkerRps <p>增量导入RPS，目前仅支持mongodb链路</p>
+     * @param integer $CurrentSinkerRps <p>增量导入RPS，目前仅支持mongodb链路，注意：如果不设置或设置为0则表示保持当前值</p>
      * @param integer $DefaultSinkerRps <p>默认的增量导入RPS，目前仅支持mongodb链路</p>
-     * @param integer $CurrentLoadBps <p>当前导入BPS，暂时只有redis在用，单位MB/s</p>
-     * @param integer $CurrentDstShardCount <p>目标库分片数，暂时只有redis在用</p>
-     * @param integer $CurrentDumpBps <p>全量导出BPS，目前仅支持mongodb链路，单位MB/s</p>
-     * @param integer $CurrentSinkerBps <p>增量导入BPS，目前仅支持mongodb链路，单位MB/s</p>
+     * @param integer $CurrentLoadBps <p>当前导入BPS，暂时只有redis在用，单位MB/s，注意：如果不设置或设置为0则表示保持当前值</p>
+     * @param integer $CurrentDstShardCount <p>目标库分片数，暂时只有redis在用，注意：如果不设置或设置为0则表示保持当前值</p>
+     * @param integer $CurrentDumpBps <p>全量导出BPS，目前仅支持mongodb链路，单位MB/s，注意：如果不设置或设置为0则表示保持当前值</p>
+     * @param integer $CurrentSinkerBps <p>增量导入BPS，目前仅支持mongodb链路，单位MB/s，注意：如果不设置或设置为0则表示保持当前值</p>
      * @param integer $DefaultSinkerBps <p>默认的增量导入BPS，目前仅支持mongodb链路，单位MB/s</p>
      */
     function __construct()

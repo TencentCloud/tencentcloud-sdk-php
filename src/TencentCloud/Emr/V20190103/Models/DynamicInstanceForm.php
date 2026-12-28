@@ -56,6 +56,8 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setCOSVolumes(array $COSVolumes) 设置<p>cos存储卷列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method array getExistingPVCVolumes() 获取<p>已存在的存储卷</p>
+ * @method void setExistingPVCVolumes(array $ExistingPVCVolumes) 设置<p>已存在的存储卷</p>
  * @method array getVolumeMounts() 获取<p>挂载卷列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setVolumeMounts(array $VolumeMounts) 设置<p>挂载卷列表</p>
@@ -150,6 +152,11 @@ class DynamicInstanceForm extends AbstractModel
     public $COSVolumes;
 
     /**
+     * @var array <p>已存在的存储卷</p>
+     */
+    public $ExistingPVCVolumes;
+
+    /**
      * @var array <p>挂载卷列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
@@ -226,6 +233,7 @@ class DynamicInstanceForm extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param array $COSVolumes <p>cos存储卷列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $ExistingPVCVolumes <p>已存在的存储卷</p>
      * @param array $VolumeMounts <p>挂载卷列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param array $Labels <p>pod标签</p>
@@ -312,6 +320,15 @@ class DynamicInstanceForm extends AbstractModel
                 $obj = new COSVolume();
                 $obj->deserialize($value);
                 array_push($this->COSVolumes, $obj);
+            }
+        }
+
+        if (array_key_exists("ExistingPVCVolumes",$param) and $param["ExistingPVCVolumes"] !== null) {
+            $this->ExistingPVCVolumes = [];
+            foreach ($param["ExistingPVCVolumes"] as $key => $value){
+                $obj = new ExistingPVCVolume();
+                $obj->deserialize($value);
+                array_push($this->ExistingPVCVolumes, $obj);
             }
         }
 

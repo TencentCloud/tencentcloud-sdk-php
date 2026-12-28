@@ -22,10 +22,16 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getVideoPath() 获取<p>解说视频路径。</p>
  * @method void setVideoPath(string $VideoPath) 设置<p>解说视频路径。</p>
+ * @method string getVideoFileId() 获取<p>解说视频FileId。</p>
+ * @method void setVideoFileId(string $VideoFileId) 设置<p>解说视频FileId。</p>
  * @method array getVideoPaths() 获取<p>解说视频路径列表。</p><p><strong>注意</strong>：</p><ol><li>当返回一个文件时，<code>VideoPath</code>返回一个文件路径，<code>VideoPaths</code>也会填充同样路径的一个元素。</li><li>当返回多个文件时，<code>VideoPath</code>返回为空字符串，<code>VideoPaths</code>返回多文件路径列表。</li></ol>
  * @method void setVideoPaths(array $VideoPaths) 设置<p>解说视频路径列表。</p><p><strong>注意</strong>：</p><ol><li>当返回一个文件时，<code>VideoPath</code>返回一个文件路径，<code>VideoPaths</code>也会填充同样路径的一个元素。</li><li>当返回多个文件时，<code>VideoPath</code>返回为空字符串，<code>VideoPaths</code>返回多文件路径列表。</li></ol>
+ * @method array getVideoFileIds() 获取<p>解说视频FileId列表。</p><p><strong>注意</strong>：</p><ol><li>当返回一个文件时，<code>VideoFileId</code>返回一个文件FileId，<code>VideoFileIds</code>也会填充同样FileId的一个元素。</li><li>当返回多个文件时，<code>VideoFileId</code>返回为空字符串，<code>VideoFileIds</code>返回多文件FileId列表。</li></ol>
+ * @method void setVideoFileIds(array $VideoFileIds) 设置<p>解说视频FileId列表。</p><p><strong>注意</strong>：</p><ol><li>当返回一个文件时，<code>VideoFileId</code>返回一个文件FileId，<code>VideoFileIds</code>也会填充同样FileId的一个元素。</li><li>当返回多个文件时，<code>VideoFileId</code>返回为空字符串，<code>VideoFileIds</code>返回多文件FileId列表。</li></ol>
  * @method string getScriptPath() 获取<p>脚本文件路径</p>
  * @method void setScriptPath(string $ScriptPath) 设置<p>脚本文件路径</p>
+ * @method string getScriptFileId() 获取<p>脚本文件FileId。</p>
+ * @method void setScriptFileId(string $ScriptFileId) 设置<p>脚本文件FileId。</p>
  * @method array getScriptPaths() 获取<p>多个脚本文件路径</p>
  * @method void setScriptPaths(array $ScriptPaths) 设置<p>多个脚本文件路径</p>
  * @method TaskOutputStorage getOutputStorage() 获取<p>解说视频存储位置。</p>
@@ -43,14 +49,29 @@ class AiAnalysisTaskReelOutput extends AbstractModel
     public $VideoPath;
 
     /**
+     * @var string <p>解说视频FileId。</p>
+     */
+    public $VideoFileId;
+
+    /**
      * @var array <p>解说视频路径列表。</p><p><strong>注意</strong>：</p><ol><li>当返回一个文件时，<code>VideoPath</code>返回一个文件路径，<code>VideoPaths</code>也会填充同样路径的一个元素。</li><li>当返回多个文件时，<code>VideoPath</code>返回为空字符串，<code>VideoPaths</code>返回多文件路径列表。</li></ol>
      */
     public $VideoPaths;
 
     /**
+     * @var array <p>解说视频FileId列表。</p><p><strong>注意</strong>：</p><ol><li>当返回一个文件时，<code>VideoFileId</code>返回一个文件FileId，<code>VideoFileIds</code>也会填充同样FileId的一个元素。</li><li>当返回多个文件时，<code>VideoFileId</code>返回为空字符串，<code>VideoFileIds</code>返回多文件FileId列表。</li></ol>
+     */
+    public $VideoFileIds;
+
+    /**
      * @var string <p>脚本文件路径</p>
      */
     public $ScriptPath;
+
+    /**
+     * @var string <p>脚本文件FileId。</p>
+     */
+    public $ScriptFileId;
 
     /**
      * @var array <p>多个脚本文件路径</p>
@@ -74,8 +95,11 @@ class AiAnalysisTaskReelOutput extends AbstractModel
 
     /**
      * @param string $VideoPath <p>解说视频路径。</p>
+     * @param string $VideoFileId <p>解说视频FileId。</p>
      * @param array $VideoPaths <p>解说视频路径列表。</p><p><strong>注意</strong>：</p><ol><li>当返回一个文件时，<code>VideoPath</code>返回一个文件路径，<code>VideoPaths</code>也会填充同样路径的一个元素。</li><li>当返回多个文件时，<code>VideoPath</code>返回为空字符串，<code>VideoPaths</code>返回多文件路径列表。</li></ol>
+     * @param array $VideoFileIds <p>解说视频FileId列表。</p><p><strong>注意</strong>：</p><ol><li>当返回一个文件时，<code>VideoFileId</code>返回一个文件FileId，<code>VideoFileIds</code>也会填充同样FileId的一个元素。</li><li>当返回多个文件时，<code>VideoFileId</code>返回为空字符串，<code>VideoFileIds</code>返回多文件FileId列表。</li></ol>
      * @param string $ScriptPath <p>脚本文件路径</p>
+     * @param string $ScriptFileId <p>脚本文件FileId。</p>
      * @param array $ScriptPaths <p>多个脚本文件路径</p>
      * @param TaskOutputStorage $OutputStorage <p>解说视频存储位置。</p>
      * @param string $OutputSubtitlePath <p>输出视频字幕文件</p>
@@ -98,12 +122,24 @@ class AiAnalysisTaskReelOutput extends AbstractModel
             $this->VideoPath = $param["VideoPath"];
         }
 
+        if (array_key_exists("VideoFileId",$param) and $param["VideoFileId"] !== null) {
+            $this->VideoFileId = $param["VideoFileId"];
+        }
+
         if (array_key_exists("VideoPaths",$param) and $param["VideoPaths"] !== null) {
             $this->VideoPaths = $param["VideoPaths"];
         }
 
+        if (array_key_exists("VideoFileIds",$param) and $param["VideoFileIds"] !== null) {
+            $this->VideoFileIds = $param["VideoFileIds"];
+        }
+
         if (array_key_exists("ScriptPath",$param) and $param["ScriptPath"] !== null) {
             $this->ScriptPath = $param["ScriptPath"];
+        }
+
+        if (array_key_exists("ScriptFileId",$param) and $param["ScriptFileId"] !== null) {
+            $this->ScriptFileId = $param["ScriptFileId"];
         }
 
         if (array_key_exists("ScriptPaths",$param) and $param["ScriptPaths"] !== null) {

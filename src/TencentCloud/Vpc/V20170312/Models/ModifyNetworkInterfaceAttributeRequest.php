@@ -20,58 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyNetworkInterfaceAttribute请求参数结构体
  *
- * @method string getNetworkInterfaceId() 获取弹性网卡实例ID，例如：eni-pxir56ns。可通过[DescribeNetworkInterfaces](https://cloud.tencent.com/document/product/215/15817)接口获取。
-
- * @method void setNetworkInterfaceId(string $NetworkInterfaceId) 设置弹性网卡实例ID，例如：eni-pxir56ns。可通过[DescribeNetworkInterfaces](https://cloud.tencent.com/document/product/215/15817)接口获取。
-
- * @method string getNetworkInterfaceName() 获取弹性网卡名称，最大长度不能超过60个字节。
- * @method void setNetworkInterfaceName(string $NetworkInterfaceName) 设置弹性网卡名称，最大长度不能超过60个字节。
- * @method string getNetworkInterfaceDescription() 获取弹性网卡描述，可任意命名，但不得超过60个字符。
- * @method void setNetworkInterfaceDescription(string $NetworkInterfaceDescription) 设置弹性网卡描述，可任意命名，但不得超过60个字符。
- * @method array getSecurityGroupIds() 获取指定绑定的安全组，例如:['sg-1dd51d']。可通过[DescribeSecurityGroups](https://cloud.tencent.com/document/product/215/15808)接口获取。
-
- * @method void setSecurityGroupIds(array $SecurityGroupIds) 设置指定绑定的安全组，例如:['sg-1dd51d']。可通过[DescribeSecurityGroups](https://cloud.tencent.com/document/product/215/15808)接口获取。
-
- * @method string getTrunkingFlag() 获取网卡trunking模式设置，Enable-开启，Disable--关闭，默认关闭。
- * @method void setTrunkingFlag(string $TrunkingFlag) 设置网卡trunking模式设置，Enable-开启，Disable--关闭，默认关闭。
+ * @method string getNetworkInterfaceId() 获取<p>弹性网卡实例ID，例如：eni-pxir56ns。可通过<a href="https://cloud.tencent.com/document/product/215/15817">DescribeNetworkInterfaces</a>接口获取。</p>
+ * @method void setNetworkInterfaceId(string $NetworkInterfaceId) 设置<p>弹性网卡实例ID，例如：eni-pxir56ns。可通过<a href="https://cloud.tencent.com/document/product/215/15817">DescribeNetworkInterfaces</a>接口获取。</p>
+ * @method string getNetworkInterfaceName() 获取<p>弹性网卡名称，最大长度不能超过60个字节。</p>
+ * @method void setNetworkInterfaceName(string $NetworkInterfaceName) 设置<p>弹性网卡名称，最大长度不能超过60个字节。</p>
+ * @method string getNetworkInterfaceDescription() 获取<p>弹性网卡描述，可任意命名，但不得超过60个字符。</p>
+ * @method void setNetworkInterfaceDescription(string $NetworkInterfaceDescription) 设置<p>弹性网卡描述，可任意命名，但不得超过60个字符。</p>
+ * @method array getSecurityGroupIds() 获取<p>指定绑定的安全组，例如:[&#39;sg-1dd51d&#39;]。可通过<a href="https://cloud.tencent.com/document/product/215/15808">DescribeSecurityGroups</a>接口获取。</p>
+ * @method void setSecurityGroupIds(array $SecurityGroupIds) 设置<p>指定绑定的安全组，例如:[&#39;sg-1dd51d&#39;]。可通过<a href="https://cloud.tencent.com/document/product/215/15808">DescribeSecurityGroups</a>接口获取。</p>
+ * @method string getTrunkingFlag() 获取<p>网卡trunking模式设置，Enable-开启，Disable--关闭，默认关闭。</p>
+ * @method void setTrunkingFlag(string $TrunkingFlag) 设置<p>网卡trunking模式设置，Enable-开启，Disable--关闭，默认关闭。</p>
+ * @method ConnectionTrackingSpecification getConnectionTrackingSpecification() 获取<p>连接跟踪超时时间配置，单位：秒。</p><p>只修改结构体内填写的字段，未填写的字段保持原值不变。</p>
+ * @method void setConnectionTrackingSpecification(ConnectionTrackingSpecification $ConnectionTrackingSpecification) 设置<p>连接跟踪超时时间配置，单位：秒。</p><p>只修改结构体内填写的字段，未填写的字段保持原值不变。</p>
  */
 class ModifyNetworkInterfaceAttributeRequest extends AbstractModel
 {
     /**
-     * @var string 弹性网卡实例ID，例如：eni-pxir56ns。可通过[DescribeNetworkInterfaces](https://cloud.tencent.com/document/product/215/15817)接口获取。
-
+     * @var string <p>弹性网卡实例ID，例如：eni-pxir56ns。可通过<a href="https://cloud.tencent.com/document/product/215/15817">DescribeNetworkInterfaces</a>接口获取。</p>
      */
     public $NetworkInterfaceId;
 
     /**
-     * @var string 弹性网卡名称，最大长度不能超过60个字节。
+     * @var string <p>弹性网卡名称，最大长度不能超过60个字节。</p>
      */
     public $NetworkInterfaceName;
 
     /**
-     * @var string 弹性网卡描述，可任意命名，但不得超过60个字符。
+     * @var string <p>弹性网卡描述，可任意命名，但不得超过60个字符。</p>
      */
     public $NetworkInterfaceDescription;
 
     /**
-     * @var array 指定绑定的安全组，例如:['sg-1dd51d']。可通过[DescribeSecurityGroups](https://cloud.tencent.com/document/product/215/15808)接口获取。
-
+     * @var array <p>指定绑定的安全组，例如:[&#39;sg-1dd51d&#39;]。可通过<a href="https://cloud.tencent.com/document/product/215/15808">DescribeSecurityGroups</a>接口获取。</p>
      */
     public $SecurityGroupIds;
 
     /**
-     * @var string 网卡trunking模式设置，Enable-开启，Disable--关闭，默认关闭。
+     * @var string <p>网卡trunking模式设置，Enable-开启，Disable--关闭，默认关闭。</p>
      */
     public $TrunkingFlag;
 
     /**
-     * @param string $NetworkInterfaceId 弹性网卡实例ID，例如：eni-pxir56ns。可通过[DescribeNetworkInterfaces](https://cloud.tencent.com/document/product/215/15817)接口获取。
+     * @var ConnectionTrackingSpecification <p>连接跟踪超时时间配置，单位：秒。</p><p>只修改结构体内填写的字段，未填写的字段保持原值不变。</p>
+     */
+    public $ConnectionTrackingSpecification;
 
-     * @param string $NetworkInterfaceName 弹性网卡名称，最大长度不能超过60个字节。
-     * @param string $NetworkInterfaceDescription 弹性网卡描述，可任意命名，但不得超过60个字符。
-     * @param array $SecurityGroupIds 指定绑定的安全组，例如:['sg-1dd51d']。可通过[DescribeSecurityGroups](https://cloud.tencent.com/document/product/215/15808)接口获取。
-
-     * @param string $TrunkingFlag 网卡trunking模式设置，Enable-开启，Disable--关闭，默认关闭。
+    /**
+     * @param string $NetworkInterfaceId <p>弹性网卡实例ID，例如：eni-pxir56ns。可通过<a href="https://cloud.tencent.com/document/product/215/15817">DescribeNetworkInterfaces</a>接口获取。</p>
+     * @param string $NetworkInterfaceName <p>弹性网卡名称，最大长度不能超过60个字节。</p>
+     * @param string $NetworkInterfaceDescription <p>弹性网卡描述，可任意命名，但不得超过60个字符。</p>
+     * @param array $SecurityGroupIds <p>指定绑定的安全组，例如:[&#39;sg-1dd51d&#39;]。可通过<a href="https://cloud.tencent.com/document/product/215/15808">DescribeSecurityGroups</a>接口获取。</p>
+     * @param string $TrunkingFlag <p>网卡trunking模式设置，Enable-开启，Disable--关闭，默认关闭。</p>
+     * @param ConnectionTrackingSpecification $ConnectionTrackingSpecification <p>连接跟踪超时时间配置，单位：秒。</p><p>只修改结构体内填写的字段，未填写的字段保持原值不变。</p>
      */
     function __construct()
     {
@@ -104,6 +104,11 @@ class ModifyNetworkInterfaceAttributeRequest extends AbstractModel
 
         if (array_key_exists("TrunkingFlag",$param) and $param["TrunkingFlag"] !== null) {
             $this->TrunkingFlag = $param["TrunkingFlag"];
+        }
+
+        if (array_key_exists("ConnectionTrackingSpecification",$param) and $param["ConnectionTrackingSpecification"] !== null) {
+            $this->ConnectionTrackingSpecification = new ConnectionTrackingSpecification();
+            $this->ConnectionTrackingSpecification->deserialize($param["ConnectionTrackingSpecification"]);
         }
     }
 }

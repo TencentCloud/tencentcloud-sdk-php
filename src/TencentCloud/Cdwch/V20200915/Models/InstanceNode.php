@@ -20,138 +20,146 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 实例节点描述信息
  *
- * @method string getIp() 获取IP地址
- * @method void setIp(string $Ip) 设置IP地址
- * @method string getSpec() 获取机型，如 S1
- * @method void setSpec(string $Spec) 设置机型，如 S1
- * @method integer getCore() 获取cpu核数
- * @method void setCore(integer $Core) 设置cpu核数
- * @method integer getMemory() 获取内存大小
- * @method void setMemory(integer $Memory) 设置内存大小
- * @method string getDiskType() 获取磁盘类型
- * @method void setDiskType(string $DiskType) 设置磁盘类型
- * @method integer getDiskSize() 获取磁盘大小
- * @method void setDiskSize(integer $DiskSize) 设置磁盘大小
- * @method string getCluster() 获取所属clickhouse cluster名称
- * @method void setCluster(string $Cluster) 设置所属clickhouse cluster名称
- * @method array getNodeGroups() 获取节点所属的分组信息
- * @method void setNodeGroups(array $NodeGroups) 设置节点所属的分组信息
- * @method string getRip() 获取VPC IP
- * @method void setRip(string $Rip) 设置VPC IP
- * @method boolean getIsCHProxy() 获取ture的时候表示该节点上部署了chPROXY进程
- * @method void setIsCHProxy(boolean $IsCHProxy) 设置ture的时候表示该节点上部署了chPROXY进程
- * @method string getStatus() 获取节点状态
- * @method void setStatus(string $Status) 设置节点状态
- * @method string getUUID() 获取节点uuid
- * @method void setUUID(string $UUID) 设置节点uuid
- * @method string getZone() 获取区
- * @method void setZone(string $Zone) 设置区
- * @method string getZoneDesc() 获取去描述
- * @method void setZoneDesc(string $ZoneDesc) 设置去描述
- * @method string getRealResourceId() 获取真实资源id
- * @method void setRealResourceId(string $RealResourceId) 设置真实资源id
- * @method string getSubnetId() 获取子网信息
- * @method void setSubnetId(string $SubnetId) 设置子网信息
+ * @method string getIp() 获取<p>IP地址</p>
+ * @method void setIp(string $Ip) 设置<p>IP地址</p>
+ * @method string getSpec() 获取<p>机型，如 S1</p>
+ * @method void setSpec(string $Spec) 设置<p>机型，如 S1</p>
+ * @method integer getCore() 获取<p>cpu核数</p>
+ * @method void setCore(integer $Core) 设置<p>cpu核数</p>
+ * @method integer getMemory() 获取<p>内存大小</p>
+ * @method void setMemory(integer $Memory) 设置<p>内存大小</p>
+ * @method string getDiskType() 获取<p>磁盘类型</p>
+ * @method void setDiskType(string $DiskType) 设置<p>磁盘类型</p>
+ * @method integer getDiskSize() 获取<p>磁盘大小</p>
+ * @method void setDiskSize(integer $DiskSize) 设置<p>磁盘大小</p>
+ * @method string getCluster() 获取<p>所属clickhouse cluster名称</p>
+ * @method void setCluster(string $Cluster) 设置<p>所属clickhouse cluster名称</p>
+ * @method array getNodeGroups() 获取<p>节点所属的分组信息</p>
+ * @method void setNodeGroups(array $NodeGroups) 设置<p>节点所属的分组信息</p>
+ * @method string getRip() 获取<p>VPC IP</p>
+ * @method void setRip(string $Rip) 设置<p>VPC IP</p>
+ * @method boolean getIsCHProxy() 获取<p>ture的时候表示该节点上部署了chPROXY进程</p>
+ * @method void setIsCHProxy(boolean $IsCHProxy) 设置<p>ture的时候表示该节点上部署了chPROXY进程</p>
+ * @method string getStatus() 获取<p>节点状态</p>
+ * @method void setStatus(string $Status) 设置<p>节点状态</p>
+ * @method string getUUID() 获取<p>节点uuid</p>
+ * @method void setUUID(string $UUID) 设置<p>节点uuid</p>
+ * @method string getZone() 获取<p>区</p>
+ * @method void setZone(string $Zone) 设置<p>区</p>
+ * @method string getZoneDesc() 获取<p>去描述</p>
+ * @method void setZoneDesc(string $ZoneDesc) 设置<p>去描述</p>
+ * @method string getRealResourceId() 获取<p>真实资源id</p>
+ * @method void setRealResourceId(string $RealResourceId) 设置<p>真实资源id</p>
+ * @method string getSubnetId() 获取<p>子网信息</p>
+ * @method void setSubnetId(string $SubnetId) 设置<p>子网信息</p>
+ * @method string getDirectIP() 获取<p>私有链接的直连ip</p>
+ * @method void setDirectIP(string $DirectIP) 设置<p>私有链接的直连ip</p>
  */
 class InstanceNode extends AbstractModel
 {
     /**
-     * @var string IP地址
+     * @var string <p>IP地址</p>
      */
     public $Ip;
 
     /**
-     * @var string 机型，如 S1
+     * @var string <p>机型，如 S1</p>
      */
     public $Spec;
 
     /**
-     * @var integer cpu核数
+     * @var integer <p>cpu核数</p>
      */
     public $Core;
 
     /**
-     * @var integer 内存大小
+     * @var integer <p>内存大小</p>
      */
     public $Memory;
 
     /**
-     * @var string 磁盘类型
+     * @var string <p>磁盘类型</p>
      */
     public $DiskType;
 
     /**
-     * @var integer 磁盘大小
+     * @var integer <p>磁盘大小</p>
      */
     public $DiskSize;
 
     /**
-     * @var string 所属clickhouse cluster名称
+     * @var string <p>所属clickhouse cluster名称</p>
      */
     public $Cluster;
 
     /**
-     * @var array 节点所属的分组信息
+     * @var array <p>节点所属的分组信息</p>
      */
     public $NodeGroups;
 
     /**
-     * @var string VPC IP
+     * @var string <p>VPC IP</p>
      */
     public $Rip;
 
     /**
-     * @var boolean ture的时候表示该节点上部署了chPROXY进程
+     * @var boolean <p>ture的时候表示该节点上部署了chPROXY进程</p>
      */
     public $IsCHProxy;
 
     /**
-     * @var string 节点状态
+     * @var string <p>节点状态</p>
      */
     public $Status;
 
     /**
-     * @var string 节点uuid
+     * @var string <p>节点uuid</p>
      */
     public $UUID;
 
     /**
-     * @var string 区
+     * @var string <p>区</p>
      */
     public $Zone;
 
     /**
-     * @var string 去描述
+     * @var string <p>去描述</p>
      */
     public $ZoneDesc;
 
     /**
-     * @var string 真实资源id
+     * @var string <p>真实资源id</p>
      */
     public $RealResourceId;
 
     /**
-     * @var string 子网信息
+     * @var string <p>子网信息</p>
      */
     public $SubnetId;
 
     /**
-     * @param string $Ip IP地址
-     * @param string $Spec 机型，如 S1
-     * @param integer $Core cpu核数
-     * @param integer $Memory 内存大小
-     * @param string $DiskType 磁盘类型
-     * @param integer $DiskSize 磁盘大小
-     * @param string $Cluster 所属clickhouse cluster名称
-     * @param array $NodeGroups 节点所属的分组信息
-     * @param string $Rip VPC IP
-     * @param boolean $IsCHProxy ture的时候表示该节点上部署了chPROXY进程
-     * @param string $Status 节点状态
-     * @param string $UUID 节点uuid
-     * @param string $Zone 区
-     * @param string $ZoneDesc 去描述
-     * @param string $RealResourceId 真实资源id
-     * @param string $SubnetId 子网信息
+     * @var string <p>私有链接的直连ip</p>
+     */
+    public $DirectIP;
+
+    /**
+     * @param string $Ip <p>IP地址</p>
+     * @param string $Spec <p>机型，如 S1</p>
+     * @param integer $Core <p>cpu核数</p>
+     * @param integer $Memory <p>内存大小</p>
+     * @param string $DiskType <p>磁盘类型</p>
+     * @param integer $DiskSize <p>磁盘大小</p>
+     * @param string $Cluster <p>所属clickhouse cluster名称</p>
+     * @param array $NodeGroups <p>节点所属的分组信息</p>
+     * @param string $Rip <p>VPC IP</p>
+     * @param boolean $IsCHProxy <p>ture的时候表示该节点上部署了chPROXY进程</p>
+     * @param string $Status <p>节点状态</p>
+     * @param string $UUID <p>节点uuid</p>
+     * @param string $Zone <p>区</p>
+     * @param string $ZoneDesc <p>去描述</p>
+     * @param string $RealResourceId <p>真实资源id</p>
+     * @param string $SubnetId <p>子网信息</p>
+     * @param string $DirectIP <p>私有链接的直连ip</p>
      */
     function __construct()
     {
@@ -233,6 +241,10 @@ class InstanceNode extends AbstractModel
 
         if (array_key_exists("SubnetId",$param) and $param["SubnetId"] !== null) {
             $this->SubnetId = $param["SubnetId"];
+        }
+
+        if (array_key_exists("DirectIP",$param) and $param["DirectIP"] !== null) {
+            $this->DirectIP = $param["DirectIP"];
         }
     }
 }

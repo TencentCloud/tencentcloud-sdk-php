@@ -32,6 +32,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setNewName(string $NewName) 设置新名称，可选，为空表示不修改名称
  * @method string getNewComment() 获取新描述，可选，为空表示不修改注释
  * @method void setNewComment(string $NewComment) 设置新描述，可选，为空表示不修改注释
+ * @method string getConnectionId() 获取数据源连接ID，可选（融合版新增字段）
+ * @method void setConnectionId(string $ConnectionId) 设置数据源连接ID，可选（融合版新增字段）
+ * @method string getCatalogSource() 获取数据目录来源，可选（Setats 融合新增字段）；取值参考 CatalogSourceEnum：METALAKE / CONNECTION / SETATS；路由优先级：显式非空 CatalogSource > 非空 ConnectionId（视为 CONNECTION）> 默认 METALAKE；行为说明：METALAKE 下发 tcLake 引擎（支持改视图名+描述）；CONNECTION 外接直连数据源不支持修改视图，一律返回 CATALOG_SOURCE_NOT_SUPPORTED；SETATS 待支持。
+ * @method void setCatalogSource(string $CatalogSource) 设置数据目录来源，可选（Setats 融合新增字段）；取值参考 CatalogSourceEnum：METALAKE / CONNECTION / SETATS；路由优先级：显式非空 CatalogSource > 非空 ConnectionId（视为 CONNECTION）> 默认 METALAKE；行为说明：METALAKE 下发 tcLake 引擎（支持改视图名+描述）；CONNECTION 外接直连数据源不支持修改视图，一律返回 CATALOG_SOURCE_NOT_SUPPORTED；SETATS 待支持。
  */
 class UpdateViewRequest extends AbstractModel
 {
@@ -66,12 +70,24 @@ class UpdateViewRequest extends AbstractModel
     public $NewComment;
 
     /**
+     * @var string 数据源连接ID，可选（融合版新增字段）
+     */
+    public $ConnectionId;
+
+    /**
+     * @var string 数据目录来源，可选（Setats 融合新增字段）；取值参考 CatalogSourceEnum：METALAKE / CONNECTION / SETATS；路由优先级：显式非空 CatalogSource > 非空 ConnectionId（视为 CONNECTION）> 默认 METALAKE；行为说明：METALAKE 下发 tcLake 引擎（支持改视图名+描述）；CONNECTION 外接直连数据源不支持修改视图，一律返回 CATALOG_SOURCE_NOT_SUPPORTED；SETATS 待支持。
+     */
+    public $CatalogSource;
+
+    /**
      * @param string $CatalogName 数据目录名称，必填
      * @param string $SchemaName 数据库名称，必填
      * @param string $ViewName View名，必填
      * @param string $WorkspaceId 调用时所在workspace唯一id，必填
      * @param string $NewName 新名称，可选，为空表示不修改名称
      * @param string $NewComment 新描述，可选，为空表示不修改注释
+     * @param string $ConnectionId 数据源连接ID，可选（融合版新增字段）
+     * @param string $CatalogSource 数据目录来源，可选（Setats 融合新增字段）；取值参考 CatalogSourceEnum：METALAKE / CONNECTION / SETATS；路由优先级：显式非空 CatalogSource > 非空 ConnectionId（视为 CONNECTION）> 默认 METALAKE；行为说明：METALAKE 下发 tcLake 引擎（支持改视图名+描述）；CONNECTION 外接直连数据源不支持修改视图，一律返回 CATALOG_SOURCE_NOT_SUPPORTED；SETATS 待支持。
      */
     function __construct()
     {
@@ -108,6 +124,14 @@ class UpdateViewRequest extends AbstractModel
 
         if (array_key_exists("NewComment",$param) and $param["NewComment"] !== null) {
             $this->NewComment = $param["NewComment"];
+        }
+
+        if (array_key_exists("ConnectionId",$param) and $param["ConnectionId"] !== null) {
+            $this->ConnectionId = $param["ConnectionId"];
+        }
+
+        if (array_key_exists("CatalogSource",$param) and $param["CatalogSource"] !== null) {
+            $this->CatalogSource = $param["CatalogSource"];
         }
     }
 }

@@ -36,6 +36,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setLoginSettings(LoginSettings $LoginSettings) 设置<p>实例登录设置，需要修改的时候才传（仅容灾端CVM未创建时可修改）</p>
  * @method boolean getUseDefaultPassword() 获取<p>是否自动生成密码，与LoginSettings互斥，不能同时使用（仅容灾端CVM未创建时可修改）</p>
  * @method void setUseDefaultPassword(boolean $UseDefaultPassword) 设置<p>是否自动生成密码，与LoginSettings互斥，不能同时使用（仅容灾端CVM未创建时可修改）</p>
+ * @method string getHostName() 获取<p>容灾端 CVM Host Name，传空字符串代表改为默认生成（仅容灾端CVM未创建时可修改）</p>
+ * @method void setHostName(string $HostName) 设置<p>容灾端 CVM Host Name，传空字符串代表改为默认生成（仅容灾端CVM未创建时可修改）</p>
  */
 class ModifyCopyPairAttributeRequest extends AbstractModel
 {
@@ -80,6 +82,11 @@ class ModifyCopyPairAttributeRequest extends AbstractModel
     public $UseDefaultPassword;
 
     /**
+     * @var string <p>容灾端 CVM Host Name，传空字符串代表改为默认生成（仅容灾端CVM未创建时可修改）</p>
+     */
+    public $HostName;
+
+    /**
      * @param string $CopyPairId <p>要修改属性的复制对ID</p>
      * @param string $CopyPairType <p>要修改的复制对类型，可选值：INSTANCE。</p><p>枚举值：</p><ul><li>INSTANCE： CVM复制对</li></ul>
      * @param string $CopyPairName <p>修改复制对名称（长度最大支持 64 个字符）</p>
@@ -88,6 +95,7 @@ class ModifyCopyPairAttributeRequest extends AbstractModel
      * @param boolean $UseDefaultPrivateIp <p>是否使用默认IP，与PrivateIpAddress互斥，不能同时使用（仅容灾端CVM未创建时可修改）</p>
      * @param LoginSettings $LoginSettings <p>实例登录设置，需要修改的时候才传（仅容灾端CVM未创建时可修改）</p>
      * @param boolean $UseDefaultPassword <p>是否自动生成密码，与LoginSettings互斥，不能同时使用（仅容灾端CVM未创建时可修改）</p>
+     * @param string $HostName <p>容灾端 CVM Host Name，传空字符串代表改为默认生成（仅容灾端CVM未创建时可修改）</p>
      */
     function __construct()
     {
@@ -133,6 +141,10 @@ class ModifyCopyPairAttributeRequest extends AbstractModel
 
         if (array_key_exists("UseDefaultPassword",$param) and $param["UseDefaultPassword"] !== null) {
             $this->UseDefaultPassword = $param["UseDefaultPassword"];
+        }
+
+        if (array_key_exists("HostName",$param) and $param["HostName"] !== null) {
+            $this->HostName = $param["HostName"];
         }
     }
 }

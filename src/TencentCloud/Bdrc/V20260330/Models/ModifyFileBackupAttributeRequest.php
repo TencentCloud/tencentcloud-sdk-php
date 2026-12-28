@@ -22,12 +22,12 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getBackupId() 获取备份ID
  * @method void setBackupId(string $BackupId) 设置备份ID
- * @method string getBackupName() 获取备份的名称。
- * @method void setBackupName(string $BackupName) 设置备份的名称。
+ * @method string getBackupName() 获取<p>备份的名称，最长128个字符</p>
+ * @method void setBackupName(string $BackupName) 设置<p>备份的名称，最长128个字符</p>
  * @method boolean getIsPermanent() 获取是否为永久保留的备份。
  * @method void setIsPermanent(boolean $IsPermanent) 设置是否为永久保留的备份。
- * @method string getDeadline() 获取备份到期时间。
- * @method void setDeadline(string $Deadline) 设置备份到期时间。
+ * @method string getDeadline() 获取备份到期时间，ISO 8601 格式字符串，如 2026-01-01T00:00:00+08:00。
+ * @method void setDeadline(string $Deadline) 设置备份到期时间，ISO 8601 格式字符串，如 2026-01-01T00:00:00+08:00。
  */
 class ModifyFileBackupAttributeRequest extends AbstractModel
 {
@@ -37,7 +37,7 @@ class ModifyFileBackupAttributeRequest extends AbstractModel
     public $BackupId;
 
     /**
-     * @var string 备份的名称。
+     * @var string <p>备份的名称，最长128个字符</p>
      */
     public $BackupName;
 
@@ -47,15 +47,15 @@ class ModifyFileBackupAttributeRequest extends AbstractModel
     public $IsPermanent;
 
     /**
-     * @var string 备份到期时间。
+     * @var string 备份到期时间，ISO 8601 格式字符串，如 2026-01-01T00:00:00+08:00。
      */
     public $Deadline;
 
     /**
      * @param string $BackupId 备份ID
-     * @param string $BackupName 备份的名称。
+     * @param string $BackupName <p>备份的名称，最长128个字符</p>
      * @param boolean $IsPermanent 是否为永久保留的备份。
-     * @param string $Deadline 备份到期时间。
+     * @param string $Deadline 备份到期时间，ISO 8601 格式字符串，如 2026-01-01T00:00:00+08:00。
      */
     function __construct()
     {

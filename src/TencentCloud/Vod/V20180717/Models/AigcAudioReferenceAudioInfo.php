@@ -26,6 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setFileId(string $FileId) 设置<p>音频文件的媒体文件 ID，即该文件在云点播上的全局唯一标识符，在上传成功后由云点播后台分配。可以在 <a href="/document/product/266/7830">视频上传完成事件通知</a> 或 <a href="https://console.cloud.tencent.com/vod/media">云点播控制台</a> 获取该字段。当 Type 取值为 File 时，本参数有效。</p>
  * @method string getUrl() 获取<p>音频文件 URL，需要外网可访问。当 Type 取值为 Url 时，本参数有效。</p>
  * @method void setUrl(string $Url) 设置<p>音频文件 URL，需要外网可访问。当 Type 取值为 Url 时，本参数有效。</p>
+ * @method string getReferenceType() 获取<p>参考类型。</p><p>枚举值：</p><ul><li>reference： 参考音乐控制音乐生成。</li><li>vocal： 参考音色控制音乐生成。</li><li>melody： 参考旋律控制音乐生成。</li></ul>
+ * @method void setReferenceType(string $ReferenceType) 设置<p>参考类型。</p><p>枚举值：</p><ul><li>reference： 参考音乐控制音乐生成。</li><li>vocal： 参考音色控制音乐生成。</li><li>melody： 参考旋律控制音乐生成。</li></ul>
  */
 class AigcAudioReferenceAudioInfo extends AbstractModel
 {
@@ -45,9 +47,15 @@ class AigcAudioReferenceAudioInfo extends AbstractModel
     public $Url;
 
     /**
+     * @var string <p>参考类型。</p><p>枚举值：</p><ul><li>reference： 参考音乐控制音乐生成。</li><li>vocal： 参考音色控制音乐生成。</li><li>melody： 参考旋律控制音乐生成。</li></ul>
+     */
+    public $ReferenceType;
+
+    /**
      * @param string $Type <p>可访问的文件 URL。当 Type 取值为 Url 时，本参数有效。说明：1. 推荐使用小于7M的图片；2. 图片格式的取值为：jpeg，jpg, png, webp。</p>
      * @param string $FileId <p>音频文件的媒体文件 ID，即该文件在云点播上的全局唯一标识符，在上传成功后由云点播后台分配。可以在 <a href="/document/product/266/7830">视频上传完成事件通知</a> 或 <a href="https://console.cloud.tencent.com/vod/media">云点播控制台</a> 获取该字段。当 Type 取值为 File 时，本参数有效。</p>
      * @param string $Url <p>音频文件 URL，需要外网可访问。当 Type 取值为 Url 时，本参数有效。</p>
+     * @param string $ReferenceType <p>参考类型。</p><p>枚举值：</p><ul><li>reference： 参考音乐控制音乐生成。</li><li>vocal： 参考音色控制音乐生成。</li><li>melody： 参考旋律控制音乐生成。</li></ul>
      */
     function __construct()
     {
@@ -72,6 +80,10 @@ class AigcAudioReferenceAudioInfo extends AbstractModel
 
         if (array_key_exists("Url",$param) and $param["Url"] !== null) {
             $this->Url = $param["Url"];
+        }
+
+        if (array_key_exists("ReferenceType",$param) and $param["ReferenceType"] !== null) {
+            $this->ReferenceType = $param["ReferenceType"];
         }
     }
 }

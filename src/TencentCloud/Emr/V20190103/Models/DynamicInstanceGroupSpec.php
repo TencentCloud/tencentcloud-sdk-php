@@ -56,6 +56,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPreStartCommand(string $PreStartCommand) 设置<p>前置启动命令</p>
  * @method string getRayStartParams() 获取<p>RayStart启动参数</p>
  * @method void setRayStartParams(string $RayStartParams) 设置<p>RayStart启动参数</p>
+ * @method integer getGpuCore() 获取<p>gpu算力</p>
+ * @method void setGpuCore(integer $GpuCore) 设置<p>gpu算力</p>
+ * @method integer getGpuMemory() 获取<p>显存</p>
+ * @method void setGpuMemory(integer $GpuMemory) 设置<p>显存</p>
+ * @method string getGpuShareScheme() 获取<p>类型</p>
+ * @method void setGpuShareScheme(string $GpuShareScheme) 设置<p>类型</p>
  */
 class DynamicInstanceGroupSpec extends AbstractModel
 {
@@ -150,6 +156,21 @@ class DynamicInstanceGroupSpec extends AbstractModel
     public $RayStartParams;
 
     /**
+     * @var integer <p>gpu算力</p>
+     */
+    public $GpuCore;
+
+    /**
+     * @var integer <p>显存</p>
+     */
+    public $GpuMemory;
+
+    /**
+     * @var string <p>类型</p>
+     */
+    public $GpuShareScheme;
+
+    /**
      * @param string $Name <p>group 名称</p>
      * @param integer $PodCount <p>pod 数量</p>
      * @param integer $MinNodes <p>最小节点数</p>
@@ -168,6 +189,9 @@ class DynamicInstanceGroupSpec extends AbstractModel
      * @param PersistentVolume $PersistentVolume <p>卷目录</p>
      * @param string $PreStartCommand <p>前置启动命令</p>
      * @param string $RayStartParams <p>RayStart启动参数</p>
+     * @param integer $GpuCore <p>gpu算力</p>
+     * @param integer $GpuMemory <p>显存</p>
+     * @param string $GpuShareScheme <p>类型</p>
      */
     function __construct()
     {
@@ -268,6 +292,18 @@ class DynamicInstanceGroupSpec extends AbstractModel
 
         if (array_key_exists("RayStartParams",$param) and $param["RayStartParams"] !== null) {
             $this->RayStartParams = $param["RayStartParams"];
+        }
+
+        if (array_key_exists("GpuCore",$param) and $param["GpuCore"] !== null) {
+            $this->GpuCore = $param["GpuCore"];
+        }
+
+        if (array_key_exists("GpuMemory",$param) and $param["GpuMemory"] !== null) {
+            $this->GpuMemory = $param["GpuMemory"];
+        }
+
+        if (array_key_exists("GpuShareScheme",$param) and $param["GpuShareScheme"] !== null) {
+            $this->GpuShareScheme = $param["GpuShareScheme"];
         }
     }
 }

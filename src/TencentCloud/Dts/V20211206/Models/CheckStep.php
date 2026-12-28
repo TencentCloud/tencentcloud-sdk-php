@@ -26,8 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setStepId(string $StepId) 设置步骤Id， 如：ConnectDBCheck、VersionCheck、SrcPrivilegeCheck等，具体校验项和源目标实例相关
  * @method string getStepName() 获取步骤名称
  * @method void setStepName(string $StepName) 设置步骤名称
- * @method string getStepStatus() 获取此检查步骤的结果，pass(校验通过)、failed(校验失败)、notStarted(校验还未开始进行)、blocked(检验阻塞)、warning(校验有告警，但仍通过)
- * @method void setStepStatus(string $StepStatus) 设置此检查步骤的结果，pass(校验通过)、failed(校验失败)、notStarted(校验还未开始进行)、blocked(检验阻塞)、warning(校验有告警，但仍通过)
+ * @method string getStepStatus() 获取<p>检查步骤结果</p><p>枚举值：</p><ul><li>pass： 校验通过</li><li>failed： 校验失败</li><li>warning： 校验有告警，但仍通过</li><li>notStarted： 校验还未开始进行</li><li>blocked： 检验阻塞</li><li>error： 执行出错</li><li>skipped： 已跳过</li><li>running： 执行中</li></ul>
+ * @method void setStepStatus(string $StepStatus) 设置<p>检查步骤结果</p><p>枚举值：</p><ul><li>pass： 校验通过</li><li>failed： 校验失败</li><li>warning： 校验有告警，但仍通过</li><li>notStarted： 校验还未开始进行</li><li>blocked： 检验阻塞</li><li>error： 执行出错</li><li>skipped： 已跳过</li><li>running： 执行中</li></ul>
  * @method string getStepMessage() 获取此检查步骤的错误消息
  * @method void setStepMessage(string $StepMessage) 设置此检查步骤的错误消息
  * @method array getDetailCheckItems() 获取每个检查步骤里的具体检查项
@@ -53,7 +53,7 @@ class CheckStep extends AbstractModel
     public $StepName;
 
     /**
-     * @var string 此检查步骤的结果，pass(校验通过)、failed(校验失败)、notStarted(校验还未开始进行)、blocked(检验阻塞)、warning(校验有告警，但仍通过)
+     * @var string <p>检查步骤结果</p><p>枚举值：</p><ul><li>pass： 校验通过</li><li>failed： 校验失败</li><li>warning： 校验有告警，但仍通过</li><li>notStarted： 校验还未开始进行</li><li>blocked： 检验阻塞</li><li>error： 执行出错</li><li>skipped： 已跳过</li><li>running： 执行中</li></ul>
      */
     public $StepStatus;
 
@@ -76,7 +76,7 @@ class CheckStep extends AbstractModel
      * @param integer $StepNo 步骤编号
      * @param string $StepId 步骤Id， 如：ConnectDBCheck、VersionCheck、SrcPrivilegeCheck等，具体校验项和源目标实例相关
      * @param string $StepName 步骤名称
-     * @param string $StepStatus 此检查步骤的结果，pass(校验通过)、failed(校验失败)、notStarted(校验还未开始进行)、blocked(检验阻塞)、warning(校验有告警，但仍通过)
+     * @param string $StepStatus <p>检查步骤结果</p><p>枚举值：</p><ul><li>pass： 校验通过</li><li>failed： 校验失败</li><li>warning： 校验有告警，但仍通过</li><li>notStarted： 校验还未开始进行</li><li>blocked： 检验阻塞</li><li>error： 执行出错</li><li>skipped： 已跳过</li><li>running： 执行中</li></ul>
      * @param string $StepMessage 此检查步骤的错误消息
      * @param array $DetailCheckItems 每个检查步骤里的具体检查项
      * @param boolean $HasSkipped 是否已跳过

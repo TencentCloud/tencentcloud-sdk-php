@@ -50,6 +50,14 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCheckServiceDeployInfo(boolean $CheckServiceDeployInfo) 设置<p>是否强制检查自定义组件的合理性，目前仅提供给tf侧使用</p>
  * @method array getMetaDBGroupInfo() 获取<p>自定义metadb信息</p>
  * @method void setMetaDBGroupInfo(array $MetaDBGroupInfo) 设置<p>自定义metadb信息</p>
+ * @method array getLogCollectionServices() 获取<p>应开启日志采集的组件全集</p>
+ * @method void setLogCollectionServices(array $LogCollectionServices) 设置<p>应开启日志采集的组件全集</p>
+ * @method array getMetricsCollectionServices() 获取<p>应开启指标采集的组件全集</p>
+ * @method void setMetricsCollectionServices(array $MetricsCollectionServices) 设置<p>应开启指标采集的组件全集</p>
+ * @method string getPrometheusInstanceId() 获取<p>prometheus实例ID</p>
+ * @method void setPrometheusInstanceId(string $PrometheusInstanceId) 设置<p>prometheus实例ID</p>
+ * @method string getLogStoreID() 获取<p>日志存储store ID</p>
+ * @method void setLogStoreID(string $LogStoreID) 设置<p>日志存储store ID</p>
  */
 class InstallSoftwareRequest extends AbstractModel
 {
@@ -129,6 +137,26 @@ class InstallSoftwareRequest extends AbstractModel
     public $MetaDBGroupInfo;
 
     /**
+     * @var array <p>应开启日志采集的组件全集</p>
+     */
+    public $LogCollectionServices;
+
+    /**
+     * @var array <p>应开启指标采集的组件全集</p>
+     */
+    public $MetricsCollectionServices;
+
+    /**
+     * @var string <p>prometheus实例ID</p>
+     */
+    public $PrometheusInstanceId;
+
+    /**
+     * @var string <p>日志存储store ID</p>
+     */
+    public $LogStoreID;
+
+    /**
      * @param string $InstanceId <p>集群实例号</p>
      * @param array $SoftInfo <p>组件版本号，例如presto-0.161，可根据InstallSoftWareInfo查看当前集群可安装的组件</p>
      * @param string $CdbAutoRenew <p>如果需要购买CDB，如果是包年包月集群，是否为这个cdb自动续费，默认AUTO_RENEW,如不自动续费新增的CDB，则填入NOT_AUTO_RENEW</p>
@@ -144,6 +172,10 @@ class InstallSoftwareRequest extends AbstractModel
      * @param ContainerExtraConf $ContainerExtraConf <p>额外容器相关配置</p>
      * @param boolean $CheckServiceDeployInfo <p>是否强制检查自定义组件的合理性，目前仅提供给tf侧使用</p>
      * @param array $MetaDBGroupInfo <p>自定义metadb信息</p>
+     * @param array $LogCollectionServices <p>应开启日志采集的组件全集</p>
+     * @param array $MetricsCollectionServices <p>应开启指标采集的组件全集</p>
+     * @param string $PrometheusInstanceId <p>prometheus实例ID</p>
+     * @param string $LogStoreID <p>日志存储store ID</p>
      */
     function __construct()
     {
@@ -243,6 +275,22 @@ class InstallSoftwareRequest extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->MetaDBGroupInfo, $obj);
             }
+        }
+
+        if (array_key_exists("LogCollectionServices",$param) and $param["LogCollectionServices"] !== null) {
+            $this->LogCollectionServices = $param["LogCollectionServices"];
+        }
+
+        if (array_key_exists("MetricsCollectionServices",$param) and $param["MetricsCollectionServices"] !== null) {
+            $this->MetricsCollectionServices = $param["MetricsCollectionServices"];
+        }
+
+        if (array_key_exists("PrometheusInstanceId",$param) and $param["PrometheusInstanceId"] !== null) {
+            $this->PrometheusInstanceId = $param["PrometheusInstanceId"];
+        }
+
+        if (array_key_exists("LogStoreID",$param) and $param["LogStoreID"] !== null) {
+            $this->LogStoreID = $param["LogStoreID"];
         }
     }
 }

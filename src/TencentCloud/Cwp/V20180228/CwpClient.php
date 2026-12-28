@@ -294,6 +294,7 @@ use TencentCloud\Cwp\V20180228\Models as Models;
  * @method Models\DescribeRansomDefenseStrategyListResponse DescribeRansomDefenseStrategyList(Models\DescribeRansomDefenseStrategyListRequest $req) 查询防勒索策略列表
  * @method Models\DescribeRansomDefenseStrategyMachinesResponse DescribeRansomDefenseStrategyMachines(Models\DescribeRansomDefenseStrategyMachinesRequest $req) 查询防勒索策略绑定机器列表
  * @method Models\DescribeRansomDefenseTrendResponse DescribeRansomDefenseTrend(Models\DescribeRansomDefenseTrendRequest $req) 获取全网勒索态势
+ * @method Models\DescribeRaspAutoOpenConfigResponse DescribeRaspAutoOpenConfig(Models\DescribeRaspAutoOpenConfigRequest $req) 查询新增资产自动开启应用防护配置
  * @method Models\DescribeRaspEventCWPResponse DescribeRaspEventCWP(Models\DescribeRaspEventCWPRequest $req) 应用防护事件列表接口
  * @method Models\DescribeRaspEventDetailCWPResponse DescribeRaspEventDetailCWP(Models\DescribeRaspEventDetailCWPRequest $req) 应用防御事件详情
  * @method Models\DescribeRaspEventDetailTCSSResponse DescribeRaspEventDetailTCSS(Models\DescribeRaspEventDetailTCSSRequest $req) 应用防御事件详情
@@ -509,6 +510,7 @@ use TencentCloud\Cwp\V20180228\Models as Models;
  * @method Models\ModifyOrderAttributeResponse ModifyOrderAttribute(Models\ModifyOrderAttributeRequest $req) 对订单属性编辑
  * @method Models\ModifyRansomDefenseEventsStatusResponse ModifyRansomDefenseEventsStatus(Models\ModifyRansomDefenseEventsStatusRequest $req) 修改防勒索事件状态
  * @method Models\ModifyRansomDefenseStrategyStatusResponse ModifyRansomDefenseStrategyStatus(Models\ModifyRansomDefenseStrategyStatusRequest $req) 批量修改防勒索策略状态
+ * @method Models\ModifyRaspAutoOpenConfigResponse ModifyRaspAutoOpenConfig(Models\ModifyRaspAutoOpenConfigRequest $req) 新增或修改新增资产自动开启应用防护的开关与防护配置
  * @method Models\ModifyRaspMaxCpuResponse ModifyRaspMaxCpu(Models\ModifyRaspMaxCpuRequest $req) 编辑漏洞防御最大cpu配置
  * @method Models\ModifyRaspRulesResponse ModifyRaspRules(Models\ModifyRaspRulesRequest $req) 添加漏洞防御白名单
  * @method Models\ModifyReverseShellRulesAggregationResponse ModifyReverseShellRulesAggregation(Models\ModifyReverseShellRulesAggregationRequest $req) 编辑反弹Shell规则（支持多服务器选择）

@@ -32,8 +32,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSnapshotName(string $SnapshotName) 设置<p>快照名称，CreateSnapshot为true时有效入参限制：最长60个字符超长自动截断</p>
  * @method integer getSaveDays() 获取<p>快照保存天数，CreateSnapshot为true时有效</p>
  * @method void setSaveDays(integer $SaveDays) 设置<p>快照保存天数，CreateSnapshot为true时有效</p>
- * @method array getSkipSnapshotInstanceIds() 获取<p>不打快照的实例ID</p>
- * @method void setSkipSnapshotInstanceIds(array $SkipSnapshotInstanceIds) 设置<p>不打快照的实例ID</p>
+ * @method array getSkipSnapshotInstanceIds() 获取<p>不保留快照的实例ID</p>
+ * @method void setSkipSnapshotInstanceIds(array $SkipSnapshotInstanceIds) 设置<p>不保留快照的实例ID</p>
  */
 class CreateVulFixTaskRequest extends AbstractModel
 {
@@ -68,7 +68,7 @@ class CreateVulFixTaskRequest extends AbstractModel
     public $SaveDays;
 
     /**
-     * @var array <p>不打快照的实例ID</p>
+     * @var array <p>不保留快照的实例ID</p>
      */
     public $SkipSnapshotInstanceIds;
 
@@ -79,7 +79,7 @@ class CreateVulFixTaskRequest extends AbstractModel
      * @param boolean $CreateSnapshot <p>是否在修复前创建磁盘快照<br>默认值：false</p>
      * @param string $SnapshotName <p>快照名称，CreateSnapshot为true时有效入参限制：最长60个字符超长自动截断</p>
      * @param integer $SaveDays <p>快照保存天数，CreateSnapshot为true时有效</p>
-     * @param array $SkipSnapshotInstanceIds <p>不打快照的实例ID</p>
+     * @param array $SkipSnapshotInstanceIds <p>不保留快照的实例ID</p>
      */
     function __construct()
     {

@@ -50,9 +50,9 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setInstanceId(string $InstanceId) 设置<p>创建备份组的实例ID。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getInstanceDetails() 获取<p>创建备份组时刻实例的详情。</p>
+ * @method string getInstanceDetails() 获取<p>创建备份组时刻实例的详情，只包括创建备份成功的盘信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setInstanceDetails(string $InstanceDetails) 设置<p>创建备份组时刻实例的详情。</p>
+ * @method void setInstanceDetails(string $InstanceDetails) 设置<p>创建备份组时刻实例的详情，只包括创建备份成功的盘信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method string getAccountName() 获取<p>创建人名称。</p>
 注意：此字段可能返回 null，表示取不到有效值。
@@ -141,7 +141,7 @@ class BackupGroup extends AbstractModel
     public $InstanceId;
 
     /**
-     * @var string <p>创建备份组时刻实例的详情。</p>
+     * @var string <p>创建备份组时刻实例的详情，只包括创建备份成功的盘信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $InstanceDetails;
@@ -198,7 +198,7 @@ class BackupGroup extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $InstanceId <p>创建备份组的实例ID。</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $InstanceDetails <p>创建备份组时刻实例的详情。</p>
+     * @param string $InstanceDetails <p>创建备份组时刻实例的详情，只包括创建备份成功的盘信息。</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $AccountName <p>创建人名称。</p>
 注意：此字段可能返回 null，表示取不到有效值。

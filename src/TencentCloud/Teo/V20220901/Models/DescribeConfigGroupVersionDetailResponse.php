@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeConfigGroupVersionDetail返回参数结构体
  *
- * @method ConfigGroupVersionInfo getConfigGroupVersionInfo() 获取版本信息。
- * @method void setConfigGroupVersionInfo(ConfigGroupVersionInfo $ConfigGroupVersionInfo) 设置版本信息。
- * @method string getContent() 获取版本文件的内容。以 JSON 格式返回。
- * @method void setContent(string $Content) 设置版本文件的内容。以 JSON 格式返回。
+ * @method ConfigGroupVersionInfo getConfigGroupVersionInfo() 获取<p>版本信息。</p>
+ * @method void setConfigGroupVersionInfo(ConfigGroupVersionInfo $ConfigGroupVersionInfo) 设置<p>版本信息。</p>
+ * @method string getContent() 获取<p>版本文件的内容，仅当版本文件大小不超过 10 MB 时返回；超过 10 MB 时本参数为空，请通过出参 ContentDownloadUrl 返回的下载链接获取。以 JSON 格式返回，详情可参考 <a href="https://cloud.tencent.com/document/product/1552/125342">配置组语法说明</a>。</p>
+ * @method void setContent(string $Content) 设置<p>版本文件的内容，仅当版本文件大小不超过 10 MB 时返回；超过 10 MB 时本参数为空，请通过出参 ContentDownloadUrl 返回的下载链接获取。以 JSON 格式返回，详情可参考 <a href="https://cloud.tencent.com/document/product/1552/125342">配置组语法说明</a>。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeConfigGroupVersionDetailResponse extends AbstractModel
 {
     /**
-     * @var ConfigGroupVersionInfo 版本信息。
+     * @var ConfigGroupVersionInfo <p>版本信息。</p>
      */
     public $ConfigGroupVersionInfo;
 
     /**
-     * @var string 版本文件的内容。以 JSON 格式返回。
+     * @var string <p>版本文件的内容，仅当版本文件大小不超过 10 MB 时返回；超过 10 MB 时本参数为空，请通过出参 ContentDownloadUrl 返回的下载链接获取。以 JSON 格式返回，详情可参考 <a href="https://cloud.tencent.com/document/product/1552/125342">配置组语法说明</a>。</p>
      */
     public $Content;
 
@@ -45,8 +45,8 @@ class DescribeConfigGroupVersionDetailResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param ConfigGroupVersionInfo $ConfigGroupVersionInfo 版本信息。
-     * @param string $Content 版本文件的内容。以 JSON 格式返回。
+     * @param ConfigGroupVersionInfo $ConfigGroupVersionInfo <p>版本信息。</p>
+     * @param string $Content <p>版本文件的内容，仅当版本文件大小不超过 10 MB 时返回；超过 10 MB 时本参数为空，请通过出参 ContentDownloadUrl 返回的下载链接获取。以 JSON 格式返回，详情可参考 <a href="https://cloud.tencent.com/document/product/1552/125342">配置组语法说明</a>。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

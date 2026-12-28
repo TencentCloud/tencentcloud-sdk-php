@@ -20,29 +20,29 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 弹性容器集群内网访问LB信息
  *
- * @method boolean getEnabled() 获取是否开启内网访问LB
- * @method void setEnabled(boolean $Enabled) 设置是否开启内网访问LB
- * @method string getSubnetId() 获取内网访问LB关联的子网Id
+ * @method boolean getEnabled() 获取<p>是否开启内网访问LB</p>
+ * @method void setEnabled(boolean $Enabled) 设置<p>是否开启内网访问LB</p>
+ * @method string getSubnetId() 获取<p>内网访问LB关联的子网Id</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setSubnetId(string $SubnetId) 设置内网访问LB关联的子网Id
+ * @method void setSubnetId(string $SubnetId) 设置<p>内网访问LB关联的子网Id</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class ClusterInternalLB extends AbstractModel
 {
     /**
-     * @var boolean 是否开启内网访问LB
+     * @var boolean <p>是否开启内网访问LB</p>
      */
     public $Enabled;
 
     /**
-     * @var string 内网访问LB关联的子网Id
+     * @var string <p>内网访问LB关联的子网Id</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $SubnetId;
 
     /**
-     * @param boolean $Enabled 是否开启内网访问LB
-     * @param string $SubnetId 内网访问LB关联的子网Id
+     * @param boolean $Enabled <p>是否开启内网访问LB</p>
+     * @param string $SubnetId <p>内网访问LB关联的子网Id</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()

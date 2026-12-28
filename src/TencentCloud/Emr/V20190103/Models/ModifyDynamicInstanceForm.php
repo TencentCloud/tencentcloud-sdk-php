@@ -32,6 +32,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCFSVolumes(array $CFSVolumes) 设置<p>cfs存储卷列表，不包含cfs turbo列表</p>
  * @method array getCOSVolumes() 获取<p>cos存储卷列表</p>
  * @method void setCOSVolumes(array $COSVolumes) 设置<p>cos存储卷列表</p>
+ * @method array getExistingPVCVolumes() 获取<p>已存在的存储卷</p>
+ * @method void setExistingPVCVolumes(array $ExistingPVCVolumes) 设置<p>已存在的存储卷</p>
  * @method array getVolumeMounts() 获取<p>挂载卷列表</p>
  * @method void setVolumeMounts(array $VolumeMounts) 设置<p>挂载卷列表</p>
  * @method array getLabels() 获取<p>pod标签</p>
@@ -88,6 +90,11 @@ class ModifyDynamicInstanceForm extends AbstractModel
      * @var array <p>cos存储卷列表</p>
      */
     public $COSVolumes;
+
+    /**
+     * @var array <p>已存在的存储卷</p>
+     */
+    public $ExistingPVCVolumes;
 
     /**
      * @var array <p>挂载卷列表</p>
@@ -156,6 +163,7 @@ class ModifyDynamicInstanceForm extends AbstractModel
      * @param array $CBSVolumes <p>cbs存储卷列表</p>
      * @param array $CFSVolumes <p>cfs存储卷列表，不包含cfs turbo列表</p>
      * @param array $COSVolumes <p>cos存储卷列表</p>
+     * @param array $ExistingPVCVolumes <p>已存在的存储卷</p>
      * @param array $VolumeMounts <p>挂载卷列表</p>
      * @param array $Labels <p>pod标签</p>
      * @param array $Tolerations <p>Tolerations定义</p>
@@ -219,6 +227,15 @@ class ModifyDynamicInstanceForm extends AbstractModel
                 $obj = new COSVolume();
                 $obj->deserialize($value);
                 array_push($this->COSVolumes, $obj);
+            }
+        }
+
+        if (array_key_exists("ExistingPVCVolumes",$param) and $param["ExistingPVCVolumes"] !== null) {
+            $this->ExistingPVCVolumes = [];
+            foreach ($param["ExistingPVCVolumes"] as $key => $value){
+                $obj = new ExistingPVCVolume();
+                $obj->deserialize($value);
+                array_push($this->ExistingPVCVolumes, $obj);
             }
         }
 

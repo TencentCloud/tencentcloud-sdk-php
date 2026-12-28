@@ -110,6 +110,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPreStartCommand(string $PreStartCommand) 设置<p>启动前指令</p>
  * @method string getRayStartParams() 获取<p>Ray启动前指令</p>
  * @method void setRayStartParams(string $RayStartParams) 设置<p>Ray启动前指令</p>
+ * @method integer getPodGpuCore() 获取<p>gpu算力</p>
+ * @method void setPodGpuCore(integer $PodGpuCore) 设置<p>gpu算力</p>
+ * @method integer getPodGpuMemory() 获取<p>显存</p>
+ * @method void setPodGpuMemory(integer $PodGpuMemory) 设置<p>显存</p>
  */
 class DynamicInstanceGroup extends AbstractModel
 {
@@ -255,6 +259,16 @@ class DynamicInstanceGroup extends AbstractModel
     public $RayStartParams;
 
     /**
+     * @var integer <p>gpu算力</p>
+     */
+    public $PodGpuCore;
+
+    /**
+     * @var integer <p>显存</p>
+     */
+    public $PodGpuMemory;
+
+    /**
      * @param string $GroupType <p>资源组类型</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $GroupName <p>资源组名称</p>
@@ -300,6 +314,8 @@ class DynamicInstanceGroup extends AbstractModel
      * @param array $GooseFSVolumes <p>GooseFS盘</p>
      * @param string $PreStartCommand <p>启动前指令</p>
      * @param string $RayStartParams <p>Ray启动前指令</p>
+     * @param integer $PodGpuCore <p>gpu算力</p>
+     * @param integer $PodGpuMemory <p>显存</p>
      */
     function __construct()
     {
@@ -453,6 +469,14 @@ class DynamicInstanceGroup extends AbstractModel
 
         if (array_key_exists("RayStartParams",$param) and $param["RayStartParams"] !== null) {
             $this->RayStartParams = $param["RayStartParams"];
+        }
+
+        if (array_key_exists("PodGpuCore",$param) and $param["PodGpuCore"] !== null) {
+            $this->PodGpuCore = $param["PodGpuCore"];
+        }
+
+        if (array_key_exists("PodGpuMemory",$param) and $param["PodGpuMemory"] !== null) {
+            $this->PodGpuMemory = $param["PodGpuMemory"];
         }
     }
 }

@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * PurchaseResourcePoolPacks返回参数结构体
  *
- * @method array getDedicatedResourcePackIdSet() 获取创建的实例资源池ID列表。形如：rpp-39kj2fsb。
- * @method void setDedicatedResourcePackIdSet(array $DedicatedResourcePackIdSet) 设置创建的实例资源池ID列表。形如：rpp-39kj2fsb。
+ * @method array getDedicatedResourcePackIdSet() 获取<p>创建的实例资源池ID列表。形如：rpp-39kj2fsb。</p>
+ * @method void setDedicatedResourcePackIdSet(array $DedicatedResourcePackIdSet) 设置<p>创建的实例资源池ID列表。形如：rpp-39kj2fsb。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class PurchaseResourcePoolPacksResponse extends AbstractModel
 {
     /**
-     * @var array 创建的实例资源池ID列表。形如：rpp-39kj2fsb。
+     * @var array <p>创建的实例资源池ID列表。形如：rpp-39kj2fsb。</p>
      */
     public $DedicatedResourcePackIdSet;
 
@@ -38,7 +38,7 @@ class PurchaseResourcePoolPacksResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param array $DedicatedResourcePackIdSet 创建的实例资源池ID列表。形如：rpp-39kj2fsb。
+     * @param array $DedicatedResourcePackIdSet <p>创建的实例资源池ID列表。形如：rpp-39kj2fsb。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

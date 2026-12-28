@@ -75,6 +75,7 @@ use TencentCloud\Makers\V20261113\Models as Models;
  * @method Models\DescribeZoneL7AnalysisDataResponse DescribeZoneL7AnalysisData(Models\DescribeZoneL7AnalysisDataRequest $req) 查询 Makers 站点级 L7 访问时序数据（流量、请求数、带宽），后台自动合并泛域名与非泛域名用量。
  * @method Models\ExecuteDatabaseStatementResponse ExecuteDatabaseStatement(Models\ExecuteDatabaseStatementRequest $req) 通过客户本身的 admin 账号来执行 PostgreSQL 数据库的管理操作。
  * @method Models\ModifyDatabaseBindingResponse ModifyDatabaseBinding(Models\ModifyDatabaseBindingRequest $req) 修改已有绑定的别名。别名不变时直接成功。没有这条绑定返回 ResourceNotFound。
+ * @method Models\ModifyDomainHttpConfigResponse ModifyDomainHttpConfig(Models\ModifyDomainHttpConfigRequest $req) 修改域名的 HTTP 配置，包括 IPv6、HTTP/2、OCSP 装订、强制 HTTPS 跳转与 HSTS。未传的配置项保持原值。
  * @method Models\ModifyEnvironmentResponse ModifyEnvironment(Models\ModifyEnvironmentRequest $req) 修改项目环境的名称、关联分支、自动部署开关或环境专属环境变量，通过 ProjectId + Slug 定位环境，Slug 不可修改。内置环境（Production、Preview）不允许修改名称；Production 始终自动部署，AutoDeploy 对其不生效。传入 EnvVars 时全量替换该环境下可见的环境变量。
  * @method Models\ModifyEventSubscriptionsResponse ModifyEventSubscriptions(Models\ModifyEventSubscriptionsRequest $req) 修改站点下已有事件订阅的项目范围、事件类型、推送地址、鉴权 Token 或启用状态，通过 SubscriptionId 定位订阅，通知方式不可修改。未传入的字段保持不变，ProjectIds、EventTypes 传入即整体替换；至少需要传入一个可修改字段。
  * @method Models\ModifyPlatformMiddlewareResponse ModifyPlatformMiddleware(Models\ModifyPlatformMiddlewareRequest $req) 修改平台请求中间件。

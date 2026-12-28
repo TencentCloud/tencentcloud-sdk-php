@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * RunInstancesWithBackupGroup返回参数结构体
  *
- * @method array getInstanceIdSet() 获取创建的实例ID
- * @method void setInstanceIdSet(array $InstanceIdSet) 设置创建的实例ID
+ * @method array getInstanceIdSet() 获取<p>创建的实例ID</p>
+ * @method void setInstanceIdSet(array $InstanceIdSet) 设置<p>创建的实例ID</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class RunInstancesWithBackupGroupResponse extends AbstractModel
 {
     /**
-     * @var array 创建的实例ID
+     * @var array <p>创建的实例ID</p>
      */
     public $InstanceIdSet;
 
@@ -38,7 +38,7 @@ class RunInstancesWithBackupGroupResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param array $InstanceIdSet 创建的实例ID
+     * @param array $InstanceIdSet <p>创建的实例ID</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

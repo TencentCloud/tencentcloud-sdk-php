@@ -42,6 +42,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setIsAdmin(boolean $IsAdmin) 设置<p>是否具有 admin 权限的子账号</p>
  * @method array getTags() 获取<p>合并后标签（用户直绑 + 用户组继承）</p>
  * @method void setTags(array $Tags) 设置<p>合并后标签（用户直绑 + 用户组继承）</p>
+ * @method string getPhoneNum() 获取<p>CAM用户绑定的手机号</p>
+ * @method void setPhoneNum(string $PhoneNum) 设置<p>CAM用户绑定的手机号</p>
+ * @method string getEmail() 获取<p>CAM用户绑定的邮箱地址</p>
+ * @method void setEmail(string $Email) 设置<p>CAM用户绑定的邮箱地址</p>
  */
 class WorkspaceUserInfo extends AbstractModel
 {
@@ -101,6 +105,16 @@ class WorkspaceUserInfo extends AbstractModel
     public $Tags;
 
     /**
+     * @var string <p>CAM用户绑定的手机号</p>
+     */
+    public $PhoneNum;
+
+    /**
+     * @var string <p>CAM用户绑定的邮箱地址</p>
+     */
+    public $Email;
+
+    /**
      * @param string $UserUin <p>用户UIN</p>
      * @param string $UserName <p>用户名</p>
      * @param string $Nickname <p>昵称</p>
@@ -112,6 +126,8 @@ class WorkspaceUserInfo extends AbstractModel
      * @param integer $UserTag <p>0: 普通用户 1: entraId用户</p>
      * @param boolean $IsAdmin <p>是否具有 admin 权限的子账号</p>
      * @param array $Tags <p>合并后标签（用户直绑 + 用户组继承）</p>
+     * @param string $PhoneNum <p>CAM用户绑定的手机号</p>
+     * @param string $Email <p>CAM用户绑定的邮箱地址</p>
      */
     function __construct()
     {
@@ -178,6 +194,14 @@ class WorkspaceUserInfo extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->Tags, $obj);
             }
+        }
+
+        if (array_key_exists("PhoneNum",$param) and $param["PhoneNum"] !== null) {
+            $this->PhoneNum = $param["PhoneNum"];
+        }
+
+        if (array_key_exists("Email",$param) and $param["Email"] !== null) {
+            $this->Email = $param["Email"];
         }
     }
 }

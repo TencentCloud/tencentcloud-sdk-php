@@ -26,6 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCFSVolumes(array $CFSVolumes) 设置<p>cfs存储卷</p>
  * @method array getCOSVolumes() 获取<p>cos 存储卷</p>
  * @method void setCOSVolumes(array $COSVolumes) 设置<p>cos 存储卷</p>
+ * @method array getExistingPVCVolumes() 获取<p>已存在的存储卷</p>
+ * @method void setExistingPVCVolumes(array $ExistingPVCVolumes) 设置<p>已存在的存储卷</p>
  * @method array getStorageVolumeName() 获取<p>存储卷名称（yaml 提交的没有存储卷的类型）</p>
  * @method void setStorageVolumeName(array $StorageVolumeName) 设置<p>存储卷名称（yaml 提交的没有存储卷的类型）</p>
  * @method array getVolumeMounts() 获取<p>存储卷列表</p>
@@ -53,6 +55,11 @@ class PersistentVolume extends AbstractModel
      * @var array <p>cos 存储卷</p>
      */
     public $COSVolumes;
+
+    /**
+     * @var array <p>已存在的存储卷</p>
+     */
+    public $ExistingPVCVolumes;
 
     /**
      * @var array <p>存储卷名称（yaml 提交的没有存储卷的类型）</p>
@@ -83,6 +90,7 @@ class PersistentVolume extends AbstractModel
      * @param array $CBSVolumes <p>cbs 存储卷</p>
      * @param array $CFSVolumes <p>cfs存储卷</p>
      * @param array $COSVolumes <p>cos 存储卷</p>
+     * @param array $ExistingPVCVolumes <p>已存在的存储卷</p>
      * @param array $StorageVolumeName <p>存储卷名称（yaml 提交的没有存储卷的类型）</p>
      * @param array $VolumeMounts <p>存储卷列表</p>
      * @param array $StorageVolumeDetail <p>存储卷详情</p>
@@ -126,6 +134,15 @@ class PersistentVolume extends AbstractModel
                 $obj = new COSVolume();
                 $obj->deserialize($value);
                 array_push($this->COSVolumes, $obj);
+            }
+        }
+
+        if (array_key_exists("ExistingPVCVolumes",$param) and $param["ExistingPVCVolumes"] !== null) {
+            $this->ExistingPVCVolumes = [];
+            foreach ($param["ExistingPVCVolumes"] as $key => $value){
+                $obj = new ExistingPVCVolume();
+                $obj->deserialize($value);
+                array_push($this->ExistingPVCVolumes, $obj);
             }
         }
 

@@ -30,6 +30,8 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setEnvironment(Environment $Environment) 设置<p>IP环境基础信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method array getExtraInfo() 获取<p>额外信息</p>
+ * @method void setExtraInfo(array $ExtraInfo) 设置<p>额外信息</p>
  */
 class AssessDeviceRiskPremiumRsp extends AbstractModel
 {
@@ -55,11 +57,17 @@ class AssessDeviceRiskPremiumRsp extends AbstractModel
     public $Environment;
 
     /**
+     * @var array <p>额外信息</p>
+     */
+    public $ExtraInfo;
+
+    /**
      * @param Decision $Decision <p>决策信息</p>
      * @param DataScore $Score <p>设备风险分信息</p>
      * @param Device $Device <p>设备基础信息</p>
      * @param Environment $Environment <p>IP环境基础信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $ExtraInfo <p>额外信息</p>
      */
     function __construct()
     {
@@ -92,6 +100,15 @@ class AssessDeviceRiskPremiumRsp extends AbstractModel
         if (array_key_exists("Environment",$param) and $param["Environment"] !== null) {
             $this->Environment = new Environment();
             $this->Environment->deserialize($param["Environment"]);
+        }
+
+        if (array_key_exists("ExtraInfo",$param) and $param["ExtraInfo"] !== null) {
+            $this->ExtraInfo = [];
+            foreach ($param["ExtraInfo"] as $key => $value){
+                $obj = new Cust();
+                $obj->deserialize($value);
+                array_push($this->ExtraInfo, $obj);
+            }
         }
     }
 }

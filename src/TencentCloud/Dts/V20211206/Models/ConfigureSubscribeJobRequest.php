@@ -42,6 +42,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setConsumerVpcId(string $ConsumerVpcId) 设置<p>vpc id</p>
  * @method string getConsumerSubnetId() 获取<p>subnet id</p>
  * @method void setConsumerSubnetId(string $ConsumerSubnetId) 设置<p>subnet id</p>
+ * @method array getConsumerSecurityGroupIds() 获取<p>消费接入点安全组 ids</p>
+ * @method void setConsumerSecurityGroupIds(array $ConsumerSecurityGroupIds) 设置<p>消费接入点安全组 ids</p>
  */
 class ConfigureSubscribeJobRequest extends AbstractModel
 {
@@ -101,6 +103,11 @@ class ConfigureSubscribeJobRequest extends AbstractModel
     public $ConsumerSubnetId;
 
     /**
+     * @var array <p>消费接入点安全组 ids</p>
+     */
+    public $ConsumerSecurityGroupIds;
+
+    /**
      * @param string $SubscribeId <p>数据订阅实例的 ID，可通过<a href="https://cloud.tencent.com/document/product/571/82103">DescribeSyncJobs</a>接口获取。</p>
      * @param string $SubscribeMode <p>数据订阅的类型，当 DatabaseType 不为 mongodb 时，枚举值为：all-全实例更新；dml-数据更新；ddl-结构更新；dmlAndDdl-数据更新+结构更新。当 DatabaseType 为 mongodb 时，枚举值为 all-全实例更新；database-订阅单库；collection-订阅单集合</p>
      * @param string $AccessType <p>源数据库接入类型，如：extranet(公网)、vpncloud(vpn接入)、dcg(专线接入)、ccn(云联网)、cdb(云数据库)、cvm(云服务器自建)、intranet(自研上云)、vpc(私有网络vpc)。注意具体可选值依赖当前链路支持能力</p>
@@ -112,6 +119,7 @@ class ConfigureSubscribeJobRequest extends AbstractModel
      * @param array $ExtraAttr <p>为业务添加的额外信息。参数名作key，参数值作value。<br>mysql选填参数：ProcessXA-是否处理XA事务，填true处理，不填或填其他值不处理。<br>mongo选填参数：SubscribeType-订阅类型，目前只支持changeStream，不填也是默认changeStream。<br>其他业务暂没有可选参数。</p>
      * @param string $ConsumerVpcId <p>vpc id</p>
      * @param string $ConsumerSubnetId <p>subnet id</p>
+     * @param array $ConsumerSecurityGroupIds <p>消费接入点安全组 ids</p>
      */
     function __construct()
     {
@@ -189,6 +197,10 @@ class ConfigureSubscribeJobRequest extends AbstractModel
 
         if (array_key_exists("ConsumerSubnetId",$param) and $param["ConsumerSubnetId"] !== null) {
             $this->ConsumerSubnetId = $param["ConsumerSubnetId"];
+        }
+
+        if (array_key_exists("ConsumerSecurityGroupIds",$param) and $param["ConsumerSecurityGroupIds"] !== null) {
+            $this->ConsumerSecurityGroupIds = $param["ConsumerSecurityGroupIds"];
         }
     }
 }

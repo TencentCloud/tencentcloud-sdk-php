@@ -20,10 +20,10 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyRiskLoginDetectConfigEDR请求参数结构体
  *
- * @method integer getOverseasIPEnable() 获取<p>海外IP登录开关：0-关 1-开</p>
- * @method void setOverseasIPEnable(integer $OverseasIPEnable) 设置<p>海外IP登录开关：0-关 1-开</p>
- * @method integer getOverseasIPLevel() 获取<p>海外IP登录告警等级：0高危，1提示，2中危，3低危 </p><p>枚举值：</p><ul><li>0： 高危</li><li>1： 提示</li><li>2： 中危</li><li>3： 低危</li></ul>
- * @method void setOverseasIPLevel(integer $OverseasIPLevel) 设置<p>海外IP登录告警等级：0高危，1提示，2中危，3低危 </p><p>枚举值：</p><ul><li>0： 高危</li><li>1： 提示</li><li>2： 中危</li><li>3： 低危</li></ul>
+ * @method integer getOverseasIPEnable() 获取<p>境外IP登录开关：0-关 1-开</p>
+ * @method void setOverseasIPEnable(integer $OverseasIPEnable) 设置<p>境外IP登录开关：0-关 1-开</p>
+ * @method integer getOverseasIPLevel() 获取<p>境外IP登录告警等级：0高危，1提示，2中危，3低危 </p><p>枚举值：</p><ul><li>0： 高危</li><li>1： 提示</li><li>2： 中危</li><li>3： 低危</li></ul>
+ * @method void setOverseasIPLevel(integer $OverseasIPLevel) 设置<p>境外IP登录告警等级：0高危，1提示，2中危，3低危 </p><p>枚举值：</p><ul><li>0： 高危</li><li>1： 提示</li><li>2： 中危</li><li>3： 低危</li></ul>
  * @method integer getUnusualAreaEnable() 获取<p>IP非常用登录地开关：0-关 1-开</p>
  * @method void setUnusualAreaEnable(integer $UnusualAreaEnable) 设置<p>IP非常用登录地开关：0-关 1-开</p>
  * @method integer getUnusualAreaLevel() 获取<p>IP非常用登录地告警等级：0高危，1提示，2中危，3低危 </p><p>枚举值：</p><ul><li>0： 高危</li><li>1： 提示</li><li>2： 中危</li><li>3： 低危</li></ul>
@@ -54,12 +54,12 @@ use TencentCloud\Common\AbstractModel;
 class ModifyRiskLoginDetectConfigEDRRequest extends AbstractModel
 {
     /**
-     * @var integer <p>海外IP登录开关：0-关 1-开</p>
+     * @var integer <p>境外IP登录开关：0-关 1-开</p>
      */
     public $OverseasIPEnable;
 
     /**
-     * @var integer <p>海外IP登录告警等级：0高危，1提示，2中危，3低危 </p><p>枚举值：</p><ul><li>0： 高危</li><li>1： 提示</li><li>2： 中危</li><li>3： 低危</li></ul>
+     * @var integer <p>境外IP登录告警等级：0高危，1提示，2中危，3低危 </p><p>枚举值：</p><ul><li>0： 高危</li><li>1： 提示</li><li>2： 中危</li><li>3： 低危</li></ul>
      */
     public $OverseasIPLevel;
 
@@ -129,8 +129,8 @@ class ModifyRiskLoginDetectConfigEDRRequest extends AbstractModel
     public $TagIds;
 
     /**
-     * @param integer $OverseasIPEnable <p>海外IP登录开关：0-关 1-开</p>
-     * @param integer $OverseasIPLevel <p>海外IP登录告警等级：0高危，1提示，2中危，3低危 </p><p>枚举值：</p><ul><li>0： 高危</li><li>1： 提示</li><li>2： 中危</li><li>3： 低危</li></ul>
+     * @param integer $OverseasIPEnable <p>境外IP登录开关：0-关 1-开</p>
+     * @param integer $OverseasIPLevel <p>境外IP登录告警等级：0高危，1提示，2中危，3低危 </p><p>枚举值：</p><ul><li>0： 高危</li><li>1： 提示</li><li>2： 中危</li><li>3： 低危</li></ul>
      * @param integer $UnusualAreaEnable <p>IP非常用登录地开关：0-关 1-开</p>
      * @param integer $UnusualAreaLevel <p>IP非常用登录地告警等级：0高危，1提示，2中危，3低危 </p><p>枚举值：</p><ul><li>0： 高危</li><li>1： 提示</li><li>2： 中危</li><li>3： 低危</li></ul>
      * @param integer $OffWorkTimeEnable <p>非工作时间登录开关：0-关 1-开</p>

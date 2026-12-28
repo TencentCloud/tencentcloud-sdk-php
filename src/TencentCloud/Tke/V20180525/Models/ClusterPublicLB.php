@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 弹性容器集群公网访问负载均衡信息
  *
- * @method boolean getEnabled() 获取是否开启公网访问LB
- * @method void setEnabled(boolean $Enabled) 设置是否开启公网访问LB
- * @method array getAllowFromCidrs() 获取允许访问的来源CIDR列表
- * @method void setAllowFromCidrs(array $AllowFromCidrs) 设置允许访问的来源CIDR列表
- * @method array getSecurityPolicies() 获取安全策略放通单个IP或CIDR(例如: "192.168.1.0/24",默认为拒绝所有)
- * @method void setSecurityPolicies(array $SecurityPolicies) 设置安全策略放通单个IP或CIDR(例如: "192.168.1.0/24",默认为拒绝所有)
- * @method string getExtraParam() 获取外网访问相关的扩展参数，格式为json
- * @method void setExtraParam(string $ExtraParam) 设置外网访问相关的扩展参数，格式为json
- * @method string getSecurityGroup() 获取新内外网功能，需要传递安全组
- * @method void setSecurityGroup(string $SecurityGroup) 设置新内外网功能，需要传递安全组
+ * @method boolean getEnabled() 获取<p>是否开启公网访问LB</p>
+ * @method void setEnabled(boolean $Enabled) 设置<p>是否开启公网访问LB</p>
+ * @method array getAllowFromCidrs() 获取<p>允许访问的来源CIDR列表</p>
+ * @method void setAllowFromCidrs(array $AllowFromCidrs) 设置<p>允许访问的来源CIDR列表</p>
+ * @method string getExtraParam() 获取<p>外网访问相关的扩展参数，格式为json</p>
+ * @method void setExtraParam(string $ExtraParam) 设置<p>外网访问相关的扩展参数，格式为json</p>
+ * @method string getSecurityGroup() 获取<p>新内外网功能，需要传递安全组</p>
+ * @method void setSecurityGroup(string $SecurityGroup) 设置<p>新内外网功能，需要传递安全组</p>
+ * @method array getSecurityPolicies() 获取<p>安全策略放通单个IP或CIDR(例如: &quot;192.168.1.0/24&quot;,默认为拒绝所有)</p>
+ * @method void setSecurityPolicies(array $SecurityPolicies) 设置<p>安全策略放通单个IP或CIDR(例如: &quot;192.168.1.0/24&quot;,默认为拒绝所有)</p>
  */
 class ClusterPublicLB extends AbstractModel
 {
     /**
-     * @var boolean 是否开启公网访问LB
+     * @var boolean <p>是否开启公网访问LB</p>
      */
     public $Enabled;
 
     /**
-     * @var array 允许访问的来源CIDR列表
+     * @var array <p>允许访问的来源CIDR列表</p>
      */
     public $AllowFromCidrs;
 
     /**
-     * @var array 安全策略放通单个IP或CIDR(例如: "192.168.1.0/24",默认为拒绝所有)
-     */
-    public $SecurityPolicies;
-
-    /**
-     * @var string 外网访问相关的扩展参数，格式为json
+     * @var string <p>外网访问相关的扩展参数，格式为json</p>
      */
     public $ExtraParam;
 
     /**
-     * @var string 新内外网功能，需要传递安全组
+     * @var string <p>新内外网功能，需要传递安全组</p>
      */
     public $SecurityGroup;
 
     /**
-     * @param boolean $Enabled 是否开启公网访问LB
-     * @param array $AllowFromCidrs 允许访问的来源CIDR列表
-     * @param array $SecurityPolicies 安全策略放通单个IP或CIDR(例如: "192.168.1.0/24",默认为拒绝所有)
-     * @param string $ExtraParam 外网访问相关的扩展参数，格式为json
-     * @param string $SecurityGroup 新内外网功能，需要传递安全组
+     * @var array <p>安全策略放通单个IP或CIDR(例如: &quot;192.168.1.0/24&quot;,默认为拒绝所有)</p>
+     */
+    public $SecurityPolicies;
+
+    /**
+     * @param boolean $Enabled <p>是否开启公网访问LB</p>
+     * @param array $AllowFromCidrs <p>允许访问的来源CIDR列表</p>
+     * @param string $ExtraParam <p>外网访问相关的扩展参数，格式为json</p>
+     * @param string $SecurityGroup <p>新内外网功能，需要传递安全组</p>
+     * @param array $SecurityPolicies <p>安全策略放通单个IP或CIDR(例如: &quot;192.168.1.0/24&quot;,默认为拒绝所有)</p>
      */
     function __construct()
     {
@@ -86,16 +86,16 @@ class ClusterPublicLB extends AbstractModel
             $this->AllowFromCidrs = $param["AllowFromCidrs"];
         }
 
-        if (array_key_exists("SecurityPolicies",$param) and $param["SecurityPolicies"] !== null) {
-            $this->SecurityPolicies = $param["SecurityPolicies"];
-        }
-
         if (array_key_exists("ExtraParam",$param) and $param["ExtraParam"] !== null) {
             $this->ExtraParam = $param["ExtraParam"];
         }
 
         if (array_key_exists("SecurityGroup",$param) and $param["SecurityGroup"] !== null) {
             $this->SecurityGroup = $param["SecurityGroup"];
+        }
+
+        if (array_key_exists("SecurityPolicies",$param) and $param["SecurityPolicies"] !== null) {
+            $this->SecurityPolicies = $param["SecurityPolicies"];
         }
     }
 }

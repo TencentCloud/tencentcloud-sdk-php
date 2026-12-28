@@ -290,6 +290,7 @@ use TencentCloud\Tke\V20180525\Models as Models;
  * @method Models\ScaleOutClusterMasterResponse ScaleOutClusterMaster(Models\ScaleOutClusterMasterRequest $req) 扩容独立集群master节点
  * @method Models\SetNodePoolNodeProtectionResponse SetNodePoolNodeProtection(Models\SetNodePoolNodeProtectionRequest $req) 仅能设置节点池中处于伸缩组的节点
  * @method Models\SwitchClusterEndpointResponse SwitchClusterEndpoint(Models\SwitchClusterEndpointRequest $req) 切换集群网络访问链路为直连
+ * @method Models\SyncClusterSecurityGroupVpcCIDRsResponse SyncClusterSecurityGroupVpcCIDRs(Models\SyncClusterSecurityGroupVpcCIDRsRequest $req) 修改独占CLB绑定的自定义安全组
  * @method Models\SyncPrometheusTempResponse SyncPrometheusTemp(Models\SyncPrometheusTempRequest $req) 同步模板到实例或者集群，针对V2版本实例
  * @method Models\SyncPrometheusTemplateResponse SyncPrometheusTemplate(Models\SyncPrometheusTemplateRequest $req) 同步模板到实例或者集群
  * @method Models\UninstallClusterReleaseResponse UninstallClusterRelease(Models\UninstallClusterReleaseRequest $req) 在应用市场中集群删除某个应用

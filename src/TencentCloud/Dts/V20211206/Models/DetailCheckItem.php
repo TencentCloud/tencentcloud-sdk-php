@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCheckItemName(string $CheckItemName) 设置检查项的名称，如：源实例权限检查
  * @method string getDescription() 获取检查项详细内容
  * @method void setDescription(string $Description) 设置检查项详细内容
- * @method string getCheckResult() 获取pass(通过)，failed(失败), warning(校验有警告，但仍通过)
- * @method void setCheckResult(string $CheckResult) 设置pass(通过)，failed(失败), warning(校验有警告，但仍通过)
+ * @method string getCheckResult() 获取<p>检查项结果</p><p>枚举值：</p><ul><li>pass： 通过</li><li>failed： 失败</li><li>warning： 校验有警告，但仍通过</li><li>error： 执行出错</li><li>skipped： 已跳过</li><li>notStarted： 未执行</li></ul>
+ * @method void setCheckResult(string $CheckResult) 设置<p>检查项结果</p><p>枚举值：</p><ul><li>pass： 通过</li><li>failed： 失败</li><li>warning： 校验有警告，但仍通过</li><li>error： 执行出错</li><li>skipped： 已跳过</li><li>notStarted： 未执行</li></ul>
  * @method string getFailureReason() 获取检查项失败原因
  * @method void setFailureReason(string $FailureReason) 设置检查项失败原因
  * @method string getSolution() 获取解决方案
@@ -36,6 +36,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setHelpDoc(array $HelpDoc) 设置详细帮助的文档链接
  * @method string getSkipInfo() 获取跳过风险文案
  * @method void setSkipInfo(string $SkipInfo) 设置跳过风险文案
+ * @method integer getCheckItemId() 获取<p>检查项 ID</p>
+ * @method void setCheckItemId(integer $CheckItemId) 设置<p>检查项 ID</p>
+ * @method string getCheckItemType() 获取<p>conductor 检查类型</p>
+ * @method void setCheckItemType(string $CheckItemType) 设置<p>conductor 检查类型</p>
+ * @method boolean getSkippable() 获取<p>是否允许跳过</p><p>仅 true 时输出</p>
+ * @method void setSkippable(boolean $Skippable) 设置<p>是否允许跳过</p><p>仅 true 时输出</p>
  */
 class DetailCheckItem extends AbstractModel
 {
@@ -50,7 +56,7 @@ class DetailCheckItem extends AbstractModel
     public $Description;
 
     /**
-     * @var string pass(通过)，failed(失败), warning(校验有警告，但仍通过)
+     * @var string <p>检查项结果</p><p>枚举值：</p><ul><li>pass： 通过</li><li>failed： 失败</li><li>warning： 校验有警告，但仍通过</li><li>error： 执行出错</li><li>skipped： 已跳过</li><li>notStarted： 未执行</li></ul>
      */
     public $CheckResult;
 
@@ -80,14 +86,32 @@ class DetailCheckItem extends AbstractModel
     public $SkipInfo;
 
     /**
+     * @var integer <p>检查项 ID</p>
+     */
+    public $CheckItemId;
+
+    /**
+     * @var string <p>conductor 检查类型</p>
+     */
+    public $CheckItemType;
+
+    /**
+     * @var boolean <p>是否允许跳过</p><p>仅 true 时输出</p>
+     */
+    public $Skippable;
+
+    /**
      * @param string $CheckItemName 检查项的名称，如：源实例权限检查
      * @param string $Description 检查项详细内容
-     * @param string $CheckResult pass(通过)，failed(失败), warning(校验有警告，但仍通过)
+     * @param string $CheckResult <p>检查项结果</p><p>枚举值：</p><ul><li>pass： 通过</li><li>failed： 失败</li><li>warning： 校验有警告，但仍通过</li><li>error： 执行出错</li><li>skipped： 已跳过</li><li>notStarted： 未执行</li></ul>
      * @param string $FailureReason 检查项失败原因
      * @param string $Solution 解决方案
      * @param array $ErrorLog 运行报错日志
      * @param array $HelpDoc 详细帮助的文档链接
      * @param string $SkipInfo 跳过风险文案
+     * @param integer $CheckItemId <p>检查项 ID</p>
+     * @param string $CheckItemType <p>conductor 检查类型</p>
+     * @param boolean $Skippable <p>是否允许跳过</p><p>仅 true 时输出</p>
      */
     function __construct()
     {
@@ -132,6 +156,18 @@ class DetailCheckItem extends AbstractModel
 
         if (array_key_exists("SkipInfo",$param) and $param["SkipInfo"] !== null) {
             $this->SkipInfo = $param["SkipInfo"];
+        }
+
+        if (array_key_exists("CheckItemId",$param) and $param["CheckItemId"] !== null) {
+            $this->CheckItemId = $param["CheckItemId"];
+        }
+
+        if (array_key_exists("CheckItemType",$param) and $param["CheckItemType"] !== null) {
+            $this->CheckItemType = $param["CheckItemType"];
+        }
+
+        if (array_key_exists("Skippable",$param) and $param["Skippable"] !== null) {
+            $this->Skippable = $param["Skippable"];
         }
     }
 }

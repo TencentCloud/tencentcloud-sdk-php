@@ -56,6 +56,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPrompts(array $Prompts) 设置<p>结构化提示词块（与 ChatDataClaw prompt[] 对齐；与 Prompt 互斥，同传报错；文件类块的临时 URL 不可持久化，按 Name 与 Files 匹配转稳定引用）</p>
  * @method string getTags() 获取<p>模板 Tags，英文逗号分隔，整体最多 256 字符；不传表示无标签。</p>
  * @method void setTags(string $Tags) 设置<p>模板 Tags，英文逗号分隔，整体最多 256 字符；不传表示无标签。</p>
+ * @method string getTimeZone() 获取<p>调度时区（IANA，如 Asia/Shanghai）。不传时使用部署地域默认时区；与 Timezone 同传时必须同值。</p>
+ * @method void setTimeZone(string $TimeZone) 设置<p>调度时区（IANA，如 Asia/Shanghai）。不传时使用部署地域默认时区；与 Timezone 同传时必须同值。</p>
  */
 class CreateScheduledTaskRequest extends AbstractModel
 {
@@ -126,6 +128,7 @@ class CreateScheduledTaskRequest extends AbstractModel
 
     /**
      * @var string <p>标准时区，如 <code>Asia/Shanghai</code></p>
+     * @deprecated
      */
     public $Timezone;
 
@@ -150,6 +153,11 @@ class CreateScheduledTaskRequest extends AbstractModel
     public $Tags;
 
     /**
+     * @var string <p>调度时区（IANA，如 Asia/Shanghai）。不传时使用部署地域默认时区；与 Timezone 同传时必须同值。</p>
+     */
+    public $TimeZone;
+
+    /**
      * @param string $WorkspaceId <p>工作空间 ID（通过listWorkSpaces接口获取）</p>
      * @param string $Name <p>任务名称，最大 256 字符</p>
      * @param string $Schedule <p>六段 cron 表达式</p>
@@ -168,6 +176,7 @@ class CreateScheduledTaskRequest extends AbstractModel
      * @param string $AlarmChannels <p>告警渠道</p><p>参数格式：<code>AlarmEnabled=true</code> 时必填且必须是合法 JSON 数组（元素含 <code>notificationId</code>），≤512 字符</p>
      * @param array $Prompts <p>结构化提示词块（与 ChatDataClaw prompt[] 对齐；与 Prompt 互斥，同传报错；文件类块的临时 URL 不可持久化，按 Name 与 Files 匹配转稳定引用）</p>
      * @param string $Tags <p>模板 Tags，英文逗号分隔，整体最多 256 字符；不传表示无标签。</p>
+     * @param string $TimeZone <p>调度时区（IANA，如 Asia/Shanghai）。不传时使用部署地域默认时区；与 Timezone 同传时必须同值。</p>
      */
     function __construct()
     {
@@ -262,6 +271,10 @@ class CreateScheduledTaskRequest extends AbstractModel
 
         if (array_key_exists("Tags",$param) and $param["Tags"] !== null) {
             $this->Tags = $param["Tags"];
+        }
+
+        if (array_key_exists("TimeZone",$param) and $param["TimeZone"] !== null) {
+            $this->TimeZone = $param["TimeZone"];
         }
     }
 }

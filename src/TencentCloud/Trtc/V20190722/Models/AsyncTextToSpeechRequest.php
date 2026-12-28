@@ -38,6 +38,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAlignmentMode(integer $AlignmentMode) 设置<p>默认为0，0表示不生成字幕，1表示生成字幕</p>
  * @method string getLanguageCode() 获取<p>需要合成的语言，默认为空，表示自动识别</p><p>枚举值：</p><ul><li>zh： 中文</li><li>en： 英文</li><li>ja： 日语</li><li>ko： 韩语</li><li>yue： 粤语</li><li>ms： 马来语</li><li>ar： 阿拉伯语</li><li>id： 印尼语</li><li>th： 泰语</li><li>vi： 越南语</li></ul>
  * @method void setLanguageCode(string $LanguageCode) 设置<p>需要合成的语言，默认为空，表示自动识别</p><p>枚举值：</p><ul><li>zh： 中文</li><li>en： 英文</li><li>ja： 日语</li><li>ko： 韩语</li><li>yue： 粤语</li><li>ms： 马来语</li><li>ar： 阿拉伯语</li><li>id： 印尼语</li><li>th： 泰语</li><li>vi： 越南语</li></ul>
+ * @method integer getTextNormMode() 获取<p>文本归一化模式，0表示快速的规则归一化，1表示LLM+规则的归一化，更准确，但会增加一定的延迟</p><p>默认值：0</p>
+ * @method void setTextNormMode(integer $TextNormMode) 设置<p>文本归一化模式，0表示快速的规则归一化，1表示LLM+规则的归一化，更准确，但会增加一定的延迟</p><p>默认值：0</p>
  */
 class AsyncTextToSpeechRequest extends AbstractModel
 {
@@ -87,6 +89,11 @@ class AsyncTextToSpeechRequest extends AbstractModel
     public $LanguageCode;
 
     /**
+     * @var integer <p>文本归一化模式，0表示快速的规则归一化，1表示LLM+规则的归一化，更准确，但会增加一定的延迟</p><p>默认值：0</p>
+     */
+    public $TextNormMode;
+
+    /**
      * @param string $Text <p>需要转语音的文字内容，最大允许50000字符，注意 1汉字=2字符</p>
      * @param Voice $Voice <p>文本转语音的声音配置</p>
      * @param integer $SdkAppId <p>TRTC的SdkAppId</p>
@@ -96,6 +103,7 @@ class AsyncTextToSpeechRequest extends AbstractModel
      * @param array $PronunciationDict <p>多音字/生僻字发音纠正词典条目。指定特定词语在本次请求中使用的发音。</p>
      * @param integer $AlignmentMode <p>默认为0，0表示不生成字幕，1表示生成字幕</p>
      * @param string $LanguageCode <p>需要合成的语言，默认为空，表示自动识别</p><p>枚举值：</p><ul><li>zh： 中文</li><li>en： 英文</li><li>ja： 日语</li><li>ko： 韩语</li><li>yue： 粤语</li><li>ms： 马来语</li><li>ar： 阿拉伯语</li><li>id： 印尼语</li><li>th： 泰语</li><li>vi： 越南语</li></ul>
+     * @param integer $TextNormMode <p>文本归一化模式，0表示快速的规则归一化，1表示LLM+规则的归一化，更准确，但会增加一定的延迟</p><p>默认值：0</p>
      */
     function __construct()
     {
@@ -156,6 +164,10 @@ class AsyncTextToSpeechRequest extends AbstractModel
 
         if (array_key_exists("LanguageCode",$param) and $param["LanguageCode"] !== null) {
             $this->LanguageCode = $param["LanguageCode"];
+        }
+
+        if (array_key_exists("TextNormMode",$param) and $param["TextNormMode"] !== null) {
+            $this->TextNormMode = $param["TextNormMode"];
         }
     }
 }

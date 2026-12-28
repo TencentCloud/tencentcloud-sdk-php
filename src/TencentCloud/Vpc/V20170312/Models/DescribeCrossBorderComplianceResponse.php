@@ -20,22 +20,22 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeCrossBorderCompliance返回参数结构体
  *
- * @method array getCrossBorderComplianceSet() 获取合规化审批单列表。
- * @method void setCrossBorderComplianceSet(array $CrossBorderComplianceSet) 设置合规化审批单列表。
- * @method integer getTotalCount() 获取合规化审批单总数。
- * @method void setTotalCount(integer $TotalCount) 设置合规化审批单总数。
+ * @method array getCrossBorderComplianceSet() 获取<p>合规化审批单列表。</p>
+ * @method void setCrossBorderComplianceSet(array $CrossBorderComplianceSet) 设置<p>合规化审批单列表。</p>
+ * @method integer getTotalCount() 获取<p>合规化审批单总数。</p>
+ * @method void setTotalCount(integer $TotalCount) 设置<p>合规化审批单总数。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeCrossBorderComplianceResponse extends AbstractModel
 {
     /**
-     * @var array 合规化审批单列表。
+     * @var array <p>合规化审批单列表。</p>
      */
     public $CrossBorderComplianceSet;
 
     /**
-     * @var integer 合规化审批单总数。
+     * @var integer <p>合规化审批单总数。</p>
      */
     public $TotalCount;
 
@@ -45,8 +45,8 @@ class DescribeCrossBorderComplianceResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param array $CrossBorderComplianceSet 合规化审批单列表。
-     * @param integer $TotalCount 合规化审批单总数。
+     * @param array $CrossBorderComplianceSet <p>合规化审批单列表。</p>
+     * @param integer $TotalCount <p>合规化审批单总数。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

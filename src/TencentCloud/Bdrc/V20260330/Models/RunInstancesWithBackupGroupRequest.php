@@ -20,18 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * RunInstancesWithBackupGroup请求参数结构体
  *
- * @method string getBackupGroupId() 获取备份组ID
- * @method void setBackupGroupId(string $BackupGroupId) 设置备份组ID
+ * @method string getBackupGroupId() 获取<p>备份组ID</p>
+ * @method void setBackupGroupId(string $BackupGroupId) 设置<p>备份组ID</p>
+ * @method InternetAccessible getInternetAccessible() 获取<p>公网带宽相关信息设置</p>
+ * @method void setInternetAccessible(InternetAccessible $InternetAccessible) 设置<p>公网带宽相关信息设置</p>
  */
 class RunInstancesWithBackupGroupRequest extends AbstractModel
 {
     /**
-     * @var string 备份组ID
+     * @var string <p>备份组ID</p>
      */
     public $BackupGroupId;
 
     /**
-     * @param string $BackupGroupId 备份组ID
+     * @var InternetAccessible <p>公网带宽相关信息设置</p>
+     */
+    public $InternetAccessible;
+
+    /**
+     * @param string $BackupGroupId <p>备份组ID</p>
+     * @param InternetAccessible $InternetAccessible <p>公网带宽相关信息设置</p>
      */
     function __construct()
     {
@@ -48,6 +56,11 @@ class RunInstancesWithBackupGroupRequest extends AbstractModel
         }
         if (array_key_exists("BackupGroupId",$param) and $param["BackupGroupId"] !== null) {
             $this->BackupGroupId = $param["BackupGroupId"];
+        }
+
+        if (array_key_exists("InternetAccessible",$param) and $param["InternetAccessible"] !== null) {
+            $this->InternetAccessible = new InternetAccessible();
+            $this->InternetAccessible->deserialize($param["InternetAccessible"]);
         }
     }
 }

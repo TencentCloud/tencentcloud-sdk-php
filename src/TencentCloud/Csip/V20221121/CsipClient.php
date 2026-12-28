@@ -30,10 +30,17 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\AddNewBindRoleUserResponse AddNewBindRoleUser(Models\AddNewBindRoleUserRequest $req) csip角色授权绑定接口
  * @method Models\AddVulWhitelistResponse AddVulWhitelist(Models\AddVulWhitelistRequest $req) 添加漏洞白名单
  * @method Models\BatchModifyBaselinePolicyResponse BatchModifyBaselinePolicy(Models\BatchModifyBaselinePolicyRequest $req) 批量修改基线策略的“周期扫描配置 / 自动同步新增检测项 / 检测项命中配置 / 自定义检测项”等设置。仅修改请求中传入的字段。
+ * @method Models\BatchModifyImageBuildRiskWhitelistResponse BatchModifyImageBuildRiskWhitelist(Models\BatchModifyImageBuildRiskWhitelistRequest $req) 批量修改容器镜像构建指令风险白名单
  * @method Models\BatchModifyImageRegistryTimedScanTaskConfigResponse BatchModifyImageRegistryTimedScanTaskConfig(Models\BatchModifyImageRegistryTimedScanTaskConfigRequest $req) 批量修改镜像仓库定时扫描任务配置
+ * @method Models\BatchModifyImageSensitiveFileWhitelistResponse BatchModifyImageSensitiveFileWhitelist(Models\BatchModifyImageSensitiveFileWhitelistRequest $req) 批量修改容器镜像敏感文件白名单
  * @method Models\BatchModifyImageSensitiveWhitelistResponse BatchModifyImageSensitiveWhitelist(Models\BatchModifyImageSensitiveWhitelistRequest $req) 批量修改容器镜像敏感信息白名单
  * @method Models\BatchModifyImageVirusWhitelistResponse BatchModifyImageVirusWhitelist(Models\BatchModifyImageVirusWhitelistRequest $req) 批量修改镜像木马白名单
  * @method Models\BatchModifyImageVulWhitelistResponse BatchModifyImageVulWhitelist(Models\BatchModifyImageVulWhitelistRequest $req) 批量修改容器镜像漏洞白名单
+ * @method Models\BatchModifyLocalImageBuildRiskWhitelistResponse BatchModifyLocalImageBuildRiskWhitelist(Models\BatchModifyLocalImageBuildRiskWhitelistRequest $req) 批量修改本地镜像构建指令风险白名单
+ * @method Models\BatchModifyLocalImageSensitiveFileWhitelistResponse BatchModifyLocalImageSensitiveFileWhitelist(Models\BatchModifyLocalImageSensitiveFileWhitelistRequest $req) 批量修改本地镜像敏感文件白名单
+ * @method Models\BatchModifyLocalImageTimedScanTaskConfigResponse BatchModifyLocalImageTimedScanTaskConfig(Models\BatchModifyLocalImageTimedScanTaskConfigRequest $req) 批量修改本地镜像定时扫描任务配置
+ * @method Models\BatchModifyLocalImageVirusWhitelistResponse BatchModifyLocalImageVirusWhitelist(Models\BatchModifyLocalImageVirusWhitelistRequest $req) 批量修改本地镜像木马白名单
+ * @method Models\BatchModifyLocalImageVulWhitelistResponse BatchModifyLocalImageVulWhitelist(Models\BatchModifyLocalImageVulWhitelistRequest $req) 批量修改本地镜像漏洞白名单
  * @method Models\CancelEdrAlertIgnoreResponse CancelEdrAlertIgnore(Models\CancelEdrAlertIgnoreRequest $req) 取消已永久忽略的EDR多行为告警，从AI-Link永久忽略白名单移除对应主机+规则记录，并将告警状态恢复为待处理（PENDING）
  * @method Models\CheckCWPExposePathPermissionResponse CheckCWPExposePathPermission(Models\CheckCWPExposePathPermissionRequest $req) 判断当前用户是否旗舰版(适用于主机)
  * @method Models\CheckImageRegistryInstanceNameDuplicateResponse CheckImageRegistryInstanceNameDuplicate(Models\CheckImageRegistryInstanceNameDuplicateRequest $req) 检查镜像仓库实例名是否重复
@@ -109,12 +116,18 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\CreateImageAssetListExportJobResponse CreateImageAssetListExportJob(Models\CreateImageAssetListExportJobRequest $req) 创建镜像资产列表导出任务
  * @method Models\CreateImageAssociatedContainerListExportJobResponse CreateImageAssociatedContainerListExportJob(Models\CreateImageAssociatedContainerListExportJobRequest $req) 创建镜像关联容器资产导出任务
  * @method Models\CreateImageAssociatedHostListExportJobResponse CreateImageAssociatedHostListExportJob(Models\CreateImageAssociatedHostListExportJobRequest $req) 创建镜像关联主机资产列表导出任务
+ * @method Models\CreateImageAssociatedSuperNodeListExportJobResponse CreateImageAssociatedSuperNodeListExportJob(Models\CreateImageAssociatedSuperNodeListExportJobRequest $req) 创建镜像关联超级节点导出任务
+ * @method Models\CreateImageBuildRiskListExportJobResponse CreateImageBuildRiskListExportJob(Models\CreateImageBuildRiskListExportJobRequest $req) 创建镜像构建指令风险导出任务
+ * @method Models\CreateImageBuildRiskWhitelistResponse CreateImageBuildRiskWhitelist(Models\CreateImageBuildRiskWhitelistRequest $req) 创建容器镜像构建指令风险白名单
+ * @method Models\CreateImageCICDAccessTokenResponse CreateImageCICDAccessToken(Models\CreateImageCICDAccessTokenRequest $req) 创建镜像扫描CICD访问Token
  * @method Models\CreateImageComponentListExportJobResponse CreateImageComponentListExportJob(Models\CreateImageComponentListExportJobRequest $req) 创建镜像组件列表导出任务
  * @method Models\CreateImageLayerVulListExportJobResponse CreateImageLayerVulListExportJob(Models\CreateImageLayerVulListExportJobRequest $req) 创建镜像层漏洞列表导出任务
  * @method Models\CreateImageRegistryConnectivityTaskResponse CreateImageRegistryConnectivityTask(Models\CreateImageRegistryConnectivityTaskRequest $req) 创建镜像仓库联通性检查任务
  * @method Models\CreateImageRegistryListExportJobResponse CreateImageRegistryListExportJob(Models\CreateImageRegistryListExportJobRequest $req) 创建镜像仓库列表导出任务
  * @method Models\CreateImageRegistryScanTaskResponse CreateImageRegistryScanTask(Models\CreateImageRegistryScanTaskRequest $req) 创建镜像扫描任务
  * @method Models\CreateImageRegistryTimedScanTaskConfigResponse CreateImageRegistryTimedScanTaskConfig(Models\CreateImageRegistryTimedScanTaskConfigRequest $req) 创建镜像仓库镜像扫描任务配置
+ * @method Models\CreateImageSensitiveFileListExportJobResponse CreateImageSensitiveFileListExportJob(Models\CreateImageSensitiveFileListExportJobRequest $req) 创建镜像敏感文件列表导出任务
+ * @method Models\CreateImageSensitiveFileWhitelistResponse CreateImageSensitiveFileWhitelist(Models\CreateImageSensitiveFileWhitelistRequest $req) 创建容器镜像敏感文件白名单
  * @method Models\CreateImageSensitiveInfoListExportJobResponse CreateImageSensitiveInfoListExportJob(Models\CreateImageSensitiveInfoListExportJobRequest $req) 创建镜像敏感信息列表导出任务
  * @method Models\CreateImageSensitiveWhitelistResponse CreateImageSensitiveWhitelist(Models\CreateImageSensitiveWhitelistRequest $req) 创建容器镜像敏感信息白名单
  * @method Models\CreateImageVirusListExportJobResponse CreateImageVirusListExportJob(Models\CreateImageVirusListExportJobRequest $req) 创建镜像木马病毒列表导出任务
@@ -122,6 +135,26 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\CreateImageVulListExportJobResponse CreateImageVulListExportJob(Models\CreateImageVulListExportJobRequest $req) 创建镜像漏洞列表导出任务
  * @method Models\CreateImageVulSummaryListExportJobResponse CreateImageVulSummaryListExportJob(Models\CreateImageVulSummaryListExportJobRequest $req) 创建镜像漏洞概览列表导出任务
  * @method Models\CreateImageVulWhitelistResponse CreateImageVulWhitelist(Models\CreateImageVulWhitelistRequest $req) 创建容器镜像漏洞白名单
+ * @method Models\CreateLocalImageAssetComponentListExportJobResponse CreateLocalImageAssetComponentListExportJob(Models\CreateLocalImageAssetComponentListExportJobRequest $req) 创建本地镜像资产中组件列表导出任务
+ * @method Models\CreateLocalImageAssetComponentRelatedImageListExportJobResponse CreateLocalImageAssetComponentRelatedImageListExportJob(Models\CreateLocalImageAssetComponentRelatedImageListExportJobRequest $req) 创建本地镜像组件关联镜像列表导出任务
+ * @method Models\CreateLocalImageAssetListExportJobResponse CreateLocalImageAssetListExportJob(Models\CreateLocalImageAssetListExportJobRequest $req) 创建本地镜像资产列表导出任务
+ * @method Models\CreateLocalImageAssociatedClusterListExportJobResponse CreateLocalImageAssociatedClusterListExportJob(Models\CreateLocalImageAssociatedClusterListExportJobRequest $req) 创建本地镜像关联集群信息导出任务
+ * @method Models\CreateLocalImageAssociatedContainerListExportJobResponse CreateLocalImageAssociatedContainerListExportJob(Models\CreateLocalImageAssociatedContainerListExportJobRequest $req) 创建本地镜像关联容器资产导出任务
+ * @method Models\CreateLocalImageAssociatedHostListExportJobResponse CreateLocalImageAssociatedHostListExportJob(Models\CreateLocalImageAssociatedHostListExportJobRequest $req) 创建本地镜像关联主机资产列表导出任务
+ * @method Models\CreateLocalImageAssociatedSuperNodeListExportJobResponse CreateLocalImageAssociatedSuperNodeListExportJob(Models\CreateLocalImageAssociatedSuperNodeListExportJobRequest $req) 创建本地镜像关联超级节点导出任务
+ * @method Models\CreateLocalImageBuildRiskListExportJobResponse CreateLocalImageBuildRiskListExportJob(Models\CreateLocalImageBuildRiskListExportJobRequest $req) 创建本地镜像构建指令风险列表导出任务
+ * @method Models\CreateLocalImageBuildRiskWhitelistResponse CreateLocalImageBuildRiskWhitelist(Models\CreateLocalImageBuildRiskWhitelistRequest $req) 创建本地镜像构建指令风险白名单
+ * @method Models\CreateLocalImageComponentListExportJobResponse CreateLocalImageComponentListExportJob(Models\CreateLocalImageComponentListExportJobRequest $req) 创建本地镜像组件列表导出任务
+ * @method Models\CreateLocalImageScanTaskResponse CreateLocalImageScanTask(Models\CreateLocalImageScanTaskRequest $req) 创建本地镜像扫描任务
+ * @method Models\CreateLocalImageSensitiveFileListExportJobResponse CreateLocalImageSensitiveFileListExportJob(Models\CreateLocalImageSensitiveFileListExportJobRequest $req) 创建本地镜像敏感文件列表导出任务
+ * @method Models\CreateLocalImageSensitiveFileWhitelistResponse CreateLocalImageSensitiveFileWhitelist(Models\CreateLocalImageSensitiveFileWhitelistRequest $req) 创建本地镜像敏感文件白名单
+ * @method Models\CreateLocalImageSyncTaskResponse CreateLocalImageSyncTask(Models\CreateLocalImageSyncTaskRequest $req) 创建本地镜像同步任务
+ * @method Models\CreateLocalImageTimedScanTaskConfigResponse CreateLocalImageTimedScanTaskConfig(Models\CreateLocalImageTimedScanTaskConfigRequest $req) 创建本地镜像扫描任务配置
+ * @method Models\CreateLocalImageVirusListExportJobResponse CreateLocalImageVirusListExportJob(Models\CreateLocalImageVirusListExportJobRequest $req) 创建本地镜像木马病毒列表导出任务
+ * @method Models\CreateLocalImageVirusWhitelistResponse CreateLocalImageVirusWhitelist(Models\CreateLocalImageVirusWhitelistRequest $req) 创建本地镜像木马白名单
+ * @method Models\CreateLocalImageVulListExportJobResponse CreateLocalImageVulListExportJob(Models\CreateLocalImageVulListExportJobRequest $req) 创建本地镜像漏洞列表导出任务
+ * @method Models\CreateLocalImageVulSummaryListExportJobResponse CreateLocalImageVulSummaryListExportJob(Models\CreateLocalImageVulSummaryListExportJobRequest $req) 创建本地镜像漏洞概览列表导出任务
+ * @method Models\CreateLocalImageVulWhitelistResponse CreateLocalImageVulWhitelist(Models\CreateLocalImageVulWhitelistRequest $req) 创建本地镜像漏洞白名单
  * @method Models\CreatePodContainerListExportJobResponse CreatePodContainerListExportJob(Models\CreatePodContainerListExportJobRequest $req) 创建Pod关联容器列表导出任务。导出字段包含容器ID、容器名称、运行状态、节点ID、节点类型、镜像ID、镜像名称、隔离状态。支持Filter过滤。导出通过异步任务实现，返回JobId后前端轮询查询导出任务状态。
  * @method Models\CreatePodServiceListExportJobResponse CreatePodServiceListExportJob(Models\CreatePodServiceListExportJobRequest $req) 创建Pod关联服务列表导出任务。导出字段包含服务名称、类型、Selector、命名空间、创建时间。支持Filter过滤。当传入PodUniqueID时，复用DescribeClusterServiceList的Pod关联匹配逻辑。导出通过异步任务实现，返回JobId后前端轮询查询导出任务状态。
  * @method Models\CreatePublicAssetsExportJobResponse CreatePublicAssetsExportJob(Models\CreatePublicAssetsExportJobRequest $req) 创建公网资产导出任务
@@ -176,12 +209,21 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DeleteExposureAutoTagRuleResponse DeleteExposureAutoTagRule(Models\DeleteExposureAutoTagRuleRequest $req) 云边界自动打标-删除规则
  * @method Models\DeleteIaCAccessTokenResponse DeleteIaCAccessToken(Models\DeleteIaCAccessTokenRequest $req) 删除IaC检测接入Token
  * @method Models\DeleteIaCFileResponse DeleteIaCFile(Models\DeleteIaCFileRequest $req) 删除IaC检测文件
+ * @method Models\DeleteImageBuildRiskWhitelistResponse DeleteImageBuildRiskWhitelist(Models\DeleteImageBuildRiskWhitelistRequest $req) 删除容器镜像构建指令风险白名单
+ * @method Models\DeleteImageCICDAccessTokenResponse DeleteImageCICDAccessToken(Models\DeleteImageCICDAccessTokenRequest $req) 删除镜像扫描CICD访问token
  * @method Models\DeleteImageRegistryResponse DeleteImageRegistry(Models\DeleteImageRegistryRequest $req) 删除镜像仓库信息
  * @method Models\DeleteImageRegistryScanTaskResponse DeleteImageRegistryScanTask(Models\DeleteImageRegistryScanTaskRequest $req) 删除镜像仓库扫描任务
  * @method Models\DeleteImageRegistryTimedScanTaskConfigResponse DeleteImageRegistryTimedScanTaskConfig(Models\DeleteImageRegistryTimedScanTaskConfigRequest $req) 删除镜像仓库定时扫描任务配置
+ * @method Models\DeleteImageSensitiveFileWhitelistResponse DeleteImageSensitiveFileWhitelist(Models\DeleteImageSensitiveFileWhitelistRequest $req) 删除容器镜像敏感文件白名单
  * @method Models\DeleteImageSensitiveWhitelistResponse DeleteImageSensitiveWhitelist(Models\DeleteImageSensitiveWhitelistRequest $req) 删除容器镜像敏感信息白名单
  * @method Models\DeleteImageVirusWhitelistResponse DeleteImageVirusWhitelist(Models\DeleteImageVirusWhitelistRequest $req) 删除镜像木马白名单
  * @method Models\DeleteImageVulWhitelistResponse DeleteImageVulWhitelist(Models\DeleteImageVulWhitelistRequest $req) 删除容器镜像漏洞白名单
+ * @method Models\DeleteLocalImageBuildRiskWhitelistResponse DeleteLocalImageBuildRiskWhitelist(Models\DeleteLocalImageBuildRiskWhitelistRequest $req) 删除本地镜像构建指令风险白名单
+ * @method Models\DeleteLocalImageScanTaskResponse DeleteLocalImageScanTask(Models\DeleteLocalImageScanTaskRequest $req) 删除本地镜像扫描任务
+ * @method Models\DeleteLocalImageSensitiveFileWhitelistResponse DeleteLocalImageSensitiveFileWhitelist(Models\DeleteLocalImageSensitiveFileWhitelistRequest $req) 删除本地镜像敏感文件白名单
+ * @method Models\DeleteLocalImageTimedScanTaskConfigResponse DeleteLocalImageTimedScanTaskConfig(Models\DeleteLocalImageTimedScanTaskConfigRequest $req) 删除本地镜像定时扫描任务配置
+ * @method Models\DeleteLocalImageVirusWhitelistResponse DeleteLocalImageVirusWhitelist(Models\DeleteLocalImageVirusWhitelistRequest $req) 删除本地镜像木马白名单
+ * @method Models\DeleteLocalImageVulWhitelistResponse DeleteLocalImageVulWhitelist(Models\DeleteLocalImageVulWhitelistRequest $req) 删除本地镜像漏洞白名单
  * @method Models\DeleteLoginWhiteCustomEDRResponse DeleteLoginWhiteCustomEDR(Models\DeleteLoginWhiteCustomEDRRequest $req) 批量删除 CSC 异常登录自定义白名单（软删 status=2），支持跨页全选。Ids 与 SelectAll 二选一，均为空时返回 InvalidParameter；跨页全选总量超过 100000 条时整体拒绝。
  * @method Models\DeleteLoginWhiteLearnEDRResponse DeleteLoginWhiteLearnEDR(Models\DeleteLoginWhiteLearnEDRRequest $req) 批量删除 CSC 异常登录自学习白名单规则组（整组软删 enable=0），传入组内任一行 ID 即可定位整组，支持跨页全选（上限 100000 个规则组）。删除后不会被自动重学，需重新开关自学习刷新学习锚点；本接口不回扫历史告警。
  * @method Models\DeleteLoginWhiteListResponse DeleteLoginWhiteList(Models\DeleteLoginWhiteListRequest $req) 本接口用于删除异地登录白名单规则。
@@ -349,6 +391,16 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeClusterContainerPortListResponse DescribeClusterContainerPortList(Models\DescribeClusterContainerPortListRequest $req) 查询容器关联端口列表。通过容器ID获取关联的端口信息，支持分页。
  * @method Models\DescribeClusterContainerProcessListResponse DescribeClusterContainerProcessList(Models\DescribeClusterContainerProcessListRequest $req) 查询容器关联进程列表。通过容器ID获取关联的进程信息，支持按启动时间排序和分页。Filter.By支持StartTime；Filter.Order支持ASC/DESC。
  * @method Models\DescribeClusterContainerWebServiceListResponse DescribeClusterContainerWebServiceList(Models\DescribeClusterContainerWebServiceListRequest $req) 查询容器关联Web服务列表。通过容器ID获取关联的Web服务信息，支持分页。
+ * @method Models\DescribeClusterDefendQuotaInfoResponse DescribeClusterDefendQuotaInfo(Models\DescribeClusterDefendQuotaInfoRequest $req) 查询集群防护额度信息，用于开启容器防护前展示各账号可用的主机旗舰版授权与容器防护核数。
+
+按额度来源分组返回：共用同一主机旗舰版授权池与同一容器防护核数池的账号归为一组，每组返回两类额度的订单账号、购买量、用量、剩余量及共享账号列表。
+
+补充说明：
+1. 账号自身有有效订单时使用自身订单额度，否则使用共享给该账号的订单额度；主机旗舰版授权与容器防护核数分别共享，同一账号的两类额度可能来自不同订单账号；
+2. 用量为订单账号与全部共享账号的合计，与开启集群防护时的额度校验口径一致；
+3. 两类额度均无有效订单的账号各自单独成组，HasOrder 返回 false；
+4. AppIDList 中存在当前账号无权访问的账号时，返回 InvalidParameter 错误；
+5. 两类额度分别回显订单弹性扩容是否开启（ElasticEnabled），与计费方式无关（主机取自动扩容总开关，容器取容器弹性扩容开关），true 仅表示订单已开启该开关，超额部分是否可继续使用及是否按量计费还取决于订单状态、到期时间与后付费资源开通情况，由开启防护的额度校验与计费链路判定。
  * @method Models\DescribeClusterDetailResponse DescribeClusterDetail(Models\DescribeClusterDetailRequest $req) 查询集群详情
  * @method Models\DescribeClusterInstallCommandResponse DescribeClusterInstallCommand(Models\DescribeClusterInstallCommandRequest $req) 查询集群安装命令
  * @method Models\DescribeClusterNamespaceListResponse DescribeClusterNamespaceList(Models\DescribeClusterNamespaceListRequest $req) 查询集群命名空间列表
@@ -493,6 +545,7 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeExposuresResponse DescribeExposures(Models\DescribeExposuresRequest $req) 云边界分析资产列表
  * @method Models\DescribeGatewayAssetsResponse DescribeGatewayAssets(Models\DescribeGatewayAssetsRequest $req) 获取网关列表
  * @method Models\DescribeHighBaseLineRiskListResponse DescribeHighBaseLineRiskList(Models\DescribeHighBaseLineRiskListRequest $req) 查询云边界分析-暴露路径下主机节点的高危基线风险列表
+ * @method Models\DescribeHostImageListResponse DescribeHostImageList(Models\DescribeHostImageListRequest $req) 查询本地镜像列表，返回镜像基础信息和关联容器/主机统计。ClusterCaMD5 为空时查全量镜像（不富化风险信息），不为空时按集群过滤并富化扫描状态+漏洞/木马/敏感信息计数+扫描时间。Filter 支持 4 类过滤：Host / ImageId / ImageName / HasRunningContainer。排序字段白名单：CreateTime / ContainerCount / HostCount / ImageName。
  * @method Models\DescribeHostKBRiskListResponse DescribeHostKBRiskList(Models\DescribeHostKBRiskListRequest $req) 获取主机kb风险列表
  * @method Models\DescribeHostVulItemVPRInfoResponse DescribeHostVulItemVPRInfo(Models\DescribeHostVulItemVPRInfoRequest $req) 获取主机漏洞VPR信息
  * @method Models\DescribeHostVulOverviewResponse DescribeHostVulOverview(Models\DescribeHostVulOverviewRequest $req) 获取主机漏洞概览
@@ -508,6 +561,11 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeImageAssociatedAssetCountResponse DescribeImageAssociatedAssetCount(Models\DescribeImageAssociatedAssetCountRequest $req) 查询镜像关联资产数
  * @method Models\DescribeImageAssociatedContainerListResponse DescribeImageAssociatedContainerList(Models\DescribeImageAssociatedContainerListRequest $req) 查询镜像关联容器资产
  * @method Models\DescribeImageAssociatedHostListResponse DescribeImageAssociatedHostList(Models\DescribeImageAssociatedHostListRequest $req) 查询镜像关联主机资产列表
+ * @method Models\DescribeImageAssociatedSuperNodeListResponse DescribeImageAssociatedSuperNodeList(Models\DescribeImageAssociatedSuperNodeListRequest $req) 查询镜像关联超级节点
+ * @method Models\DescribeImageBuildRiskDetailResponse DescribeImageBuildRiskDetail(Models\DescribeImageBuildRiskDetailRequest $req) 查询镜像构建指令风险详情
+ * @method Models\DescribeImageBuildRiskListResponse DescribeImageBuildRiskList(Models\DescribeImageBuildRiskListRequest $req) 查询镜像构建指令风险列表
+ * @method Models\DescribeImageBuildRiskWhitelistResponse DescribeImageBuildRiskWhitelist(Models\DescribeImageBuildRiskWhitelistRequest $req) 查询容器镜像构建指令风险白名单
+ * @method Models\DescribeImageCICDAccessTokenListResponse DescribeImageCICDAccessTokenList(Models\DescribeImageCICDAccessTokenListRequest $req) 查询镜像扫描CICD访问token列表
  * @method Models\DescribeImageComponentListResponse DescribeImageComponentList(Models\DescribeImageComponentListRequest $req) 查询镜像组件列表
  * @method Models\DescribeImageExportJobListResponse DescribeImageExportJobList(Models\DescribeImageExportJobListRequest $req) 查询镜像仓库导出任务列表
  * @method Models\DescribeImageLayerListResponse DescribeImageLayerList(Models\DescribeImageLayerListRequest $req) 查询镜像层信息列表
@@ -520,6 +578,10 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeImageRegistryScanTaskListResponse DescribeImageRegistryScanTaskList(Models\DescribeImageRegistryScanTaskListRequest $req) 查询镜像仓库镜像扫描任务列表
  * @method Models\DescribeImageRegistryTimedScanTaskConfigResponse DescribeImageRegistryTimedScanTaskConfig(Models\DescribeImageRegistryTimedScanTaskConfigRequest $req) 查看镜像仓库定时扫描任务配置
  * @method Models\DescribeImageRegistryTimedScanTaskPreviewResponse DescribeImageRegistryTimedScanTaskPreview(Models\DescribeImageRegistryTimedScanTaskPreviewRequest $req) 查询镜像仓库定时扫描任务预览
+ * @method Models\DescribeImageSensitiveFileCategoryListResponse DescribeImageSensitiveFileCategoryList(Models\DescribeImageSensitiveFileCategoryListRequest $req) 查询镜像敏感文件分类列表
+ * @method Models\DescribeImageSensitiveFileDetailResponse DescribeImageSensitiveFileDetail(Models\DescribeImageSensitiveFileDetailRequest $req) 查询镜像敏感文件详情
+ * @method Models\DescribeImageSensitiveFileListResponse DescribeImageSensitiveFileList(Models\DescribeImageSensitiveFileListRequest $req) 查询镜像敏感文件列表
+ * @method Models\DescribeImageSensitiveFileWhitelistResponse DescribeImageSensitiveFileWhitelist(Models\DescribeImageSensitiveFileWhitelistRequest $req) 查询容器镜像敏感文件白名单
  * @method Models\DescribeImageSensitiveInfoListResponse DescribeImageSensitiveInfoList(Models\DescribeImageSensitiveInfoListRequest $req) 查询镜像敏感信息列表
  * @method Models\DescribeImageSensitiveWhitelistResponse DescribeImageSensitiveWhitelist(Models\DescribeImageSensitiveWhitelistRequest $req) 查询容器镜像敏感信息白名单
  * @method Models\DescribeImageVirusListResponse DescribeImageVirusList(Models\DescribeImageVirusListRequest $req) 查询镜像木马病毒列表
@@ -538,6 +600,33 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeLicenseStatusResponse DescribeLicenseStatus(Models\DescribeLicenseStatusRequest $req) 查询当前账号下所有有效授权的汇总状态，按计费项分组返回总数、已用、剩余及到期时间，同时返回自动加购开关状态和合并剩余解绑次数。输出顺序固定为：旗舰版 → 专业版 → RASP → 其他。
  * @method Models\DescribeLighthouseFirewallRulesResponse DescribeLighthouseFirewallRules(Models\DescribeLighthouseFirewallRulesRequest $req) 查询轻量应用服务器防火墙规则
  * @method Models\DescribeListenerListResponse DescribeListenerList(Models\DescribeListenerListRequest $req) 查询clb监听器列表
+ * @method Models\DescribeLocalImageAssetComponentListResponse DescribeLocalImageAssetComponentList(Models\DescribeLocalImageAssetComponentListRequest $req) 查询本地镜像资产中组件列表
+ * @method Models\DescribeLocalImageAssetComponentRelatedImageListResponse DescribeLocalImageAssetComponentRelatedImageList(Models\DescribeLocalImageAssetComponentRelatedImageListRequest $req) 查询本地镜像组件关联镜像列表
+ * @method Models\DescribeLocalImageAssetDetailResponse DescribeLocalImageAssetDetail(Models\DescribeLocalImageAssetDetailRequest $req) 查询本地镜像资产详情
+ * @method Models\DescribeLocalImageAssetListResponse DescribeLocalImageAssetList(Models\DescribeLocalImageAssetListRequest $req) 查询本地镜像资产列表
+ * @method Models\DescribeLocalImageAssetOverviewResponse DescribeLocalImageAssetOverview(Models\DescribeLocalImageAssetOverviewRequest $req) 查询本地镜像资产总览
+ * @method Models\DescribeLocalImageAssociatedAssetCountResponse DescribeLocalImageAssociatedAssetCount(Models\DescribeLocalImageAssociatedAssetCountRequest $req) 查询本地镜像关联资产数
+ * @method Models\DescribeLocalImageAssociatedClusterListResponse DescribeLocalImageAssociatedClusterList(Models\DescribeLocalImageAssociatedClusterListRequest $req) 查询本地镜像关联集群信息
+ * @method Models\DescribeLocalImageAssociatedContainerListResponse DescribeLocalImageAssociatedContainerList(Models\DescribeLocalImageAssociatedContainerListRequest $req) 查询本地镜像关联容器资产
+ * @method Models\DescribeLocalImageAssociatedHostListResponse DescribeLocalImageAssociatedHostList(Models\DescribeLocalImageAssociatedHostListRequest $req) 查询本地镜像关联主机资产列表
+ * @method Models\DescribeLocalImageAssociatedSuperNodeListResponse DescribeLocalImageAssociatedSuperNodeList(Models\DescribeLocalImageAssociatedSuperNodeListRequest $req) 查询本地镜像关联超级节点
+ * @method Models\DescribeLocalImageBuildRiskListResponse DescribeLocalImageBuildRiskList(Models\DescribeLocalImageBuildRiskListRequest $req) 查询本地镜像构建指令风险列表
+ * @method Models\DescribeLocalImageBuildRiskWhitelistResponse DescribeLocalImageBuildRiskWhitelist(Models\DescribeLocalImageBuildRiskWhitelistRequest $req) 查询本地镜像构建指令风险白名单
+ * @method Models\DescribeLocalImageComponentListResponse DescribeLocalImageComponentList(Models\DescribeLocalImageComponentListRequest $req) 查询本地镜像组件列表
+ * @method Models\DescribeLocalImageLastSyncTimeResponse DescribeLocalImageLastSyncTime(Models\DescribeLocalImageLastSyncTimeRequest $req) 查询本地镜像最后同步时间
+ * @method Models\DescribeLocalImageLayerListResponse DescribeLocalImageLayerList(Models\DescribeLocalImageLayerListRequest $req) 查询本地镜像层信息列表
+ * @method Models\DescribeLocalImageScanSubTaskListResponse DescribeLocalImageScanSubTaskList(Models\DescribeLocalImageScanSubTaskListRequest $req) 查询本地镜像扫描子任务信息
+ * @method Models\DescribeLocalImageScanTaskListResponse DescribeLocalImageScanTaskList(Models\DescribeLocalImageScanTaskListRequest $req) 查询本地镜像扫描任务列表
+ * @method Models\DescribeLocalImageSensitiveFileDetailResponse DescribeLocalImageSensitiveFileDetail(Models\DescribeLocalImageSensitiveFileDetailRequest $req) 查询本地镜像敏感文件详情
+ * @method Models\DescribeLocalImageSensitiveFileListResponse DescribeLocalImageSensitiveFileList(Models\DescribeLocalImageSensitiveFileListRequest $req) 查询本地镜像敏感文件列表
+ * @method Models\DescribeLocalImageSensitiveFileWhitelistResponse DescribeLocalImageSensitiveFileWhitelist(Models\DescribeLocalImageSensitiveFileWhitelistRequest $req) 查询本地镜像敏感文件白名单
+ * @method Models\DescribeLocalImageTimedScanTaskConfigResponse DescribeLocalImageTimedScanTaskConfig(Models\DescribeLocalImageTimedScanTaskConfigRequest $req) 查看本地镜像定时扫描任务配置
+ * @method Models\DescribeLocalImageTimedScanTaskPreviewResponse DescribeLocalImageTimedScanTaskPreview(Models\DescribeLocalImageTimedScanTaskPreviewRequest $req) 查询本地镜像定时扫描任务预览
+ * @method Models\DescribeLocalImageVirusListResponse DescribeLocalImageVirusList(Models\DescribeLocalImageVirusListRequest $req) 查询本地镜像木马病毒列表
+ * @method Models\DescribeLocalImageVirusWhitelistResponse DescribeLocalImageVirusWhitelist(Models\DescribeLocalImageVirusWhitelistRequest $req) 查询本地镜像木马白名单
+ * @method Models\DescribeLocalImageVulListResponse DescribeLocalImageVulList(Models\DescribeLocalImageVulListRequest $req) 查询本地镜像漏洞列表
+ * @method Models\DescribeLocalImageVulSummaryListResponse DescribeLocalImageVulSummaryList(Models\DescribeLocalImageVulSummaryListRequest $req) 查询本地镜像漏洞概览列表
+ * @method Models\DescribeLocalImageVulWhitelistResponse DescribeLocalImageVulWhitelist(Models\DescribeLocalImageVulWhitelistRequest $req) 查询本地镜像漏洞白名单
  * @method Models\DescribeLogAnalysisAccessAutoSyncConfigResponse DescribeLogAnalysisAccessAutoSyncConfig(Models\DescribeLogAnalysisAccessAutoSyncConfigRequest $req) 查询当前集团的日志存储配置自动同步策略。开启后，源账号的日志接入与存储配置将自动同步给存量及新纳管的集团成员账号。
  * @method Models\DescribeLogAnalysisAccessConfigResponse DescribeLogAnalysisAccessConfig(Models\DescribeLogAnalysisAccessConfigRequest $req) 查询日志接入概览信息列表。返回当前版本配置、检索页的 V1 栏，以及存储页和投递页使用的可配置产品列表。
  * @method Models\DescribeLogAnalysisAccessOrganizationResponse DescribeLogAnalysisAccessOrganization(Models\DescribeLogAnalysisAccessOrganizationRequest $req) 查询管理员管辖的集团成员日志接入配置。集团管理员查看整个集团，委派管理员只查看其管辖账号。仅管理员或委派管理员可调用，否则返回 UnauthorizedOperation。
@@ -550,6 +639,7 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeLogAnalysisKafkaRoutersResponse DescribeLogAnalysisKafkaRouters(Models\DescribeLogAnalysisKafkaRoutersRequest $req) 查询指定地域 CKafka 实例的路由配置，并按接入方式返回接入地址及认证信息。
  * @method Models\DescribeLogAnalysisKafkaTopicsResponse DescribeLogAnalysisKafkaTopics(Models\DescribeLogAnalysisKafkaTopicsRequest $req) 查询指定地域 CKafka 实例中的 Topic 列表。
  * @method Models\DescribeLogAnalysisPayInfoResponse DescribeLogAnalysisPayInfo(Models\DescribeLogAnalysisPayInfoRequest $req) 查询日志分析的整体权益信息
+ * @method Models\DescribeLogAnalysisSearchResponse DescribeLogAnalysisSearch(Models\DescribeLogAnalysisSearchRequest $req) 日志分析检索接口v3
  * @method Models\DescribeLogAnalysisSplunkDeliveryResponse DescribeLogAnalysisSplunkDelivery(Models\DescribeLogAnalysisSplunkDeliveryRequest $req) 获取当前账号的 SPLUNK 投递配置（仅目标地址类配置）及投递的日志类型开关
  * @method Models\DescribeLogAnalysisStorageLanguageResponse DescribeLogAnalysisStorageLanguage(Models\DescribeLogAnalysisStorageLanguageRequest $req) 查询日志中心存储语言配置列表
  * @method Models\DescribeLogAnalysisStoreRegionResponse DescribeLogAnalysisStoreRegion(Models\DescribeLogAnalysisStoreRegionRequest $req) 获取用户日志存储地域
@@ -594,6 +684,9 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribePolicyHitDataResponse DescribePolicyHitData(Models\DescribePolicyHitDataRequest $req) 按日期查看策略命中详情
  * @method Models\DescribePortDetectListResponse DescribePortDetectList(Models\DescribePortDetectListRequest $req) 端口探测列表
  * @method Models\DescribePortScanTaskCountResponse DescribePortScanTaskCount(Models\DescribePortScanTaskCountRequest $req) 查询当前账号下端口扫描任务次数
+ * @method Models\DescribePostPayStatusResponse DescribePostPayStatus(Models\DescribePostPayStatusRequest $req) 批量查询当前账号各后付费模块的资源状态。仅查询当前账号，不使用成员选择器，也不查询预付费额度、业务开关或用量。
+
+每个模块返回最新的正常或隔离资源，已销毁的资源视为未开通。请求中的重复模块自动去重，返回顺序与首次出现的顺序一致。
  * @method Models\DescribePreventUninstallGlobalConfResponse DescribePreventUninstallGlobalConf(Models\DescribePreventUninstallGlobalConfRequest $req) 获取防卸载全局配置
  * @method Models\DescribePreventUninstallHostResponse DescribePreventUninstallHost(Models\DescribePreventUninstallHostRequest $req) 获取防卸载主机列表
  * @method Models\DescribeProcessDaemonGlobalConfResponse DescribeProcessDaemonGlobalConf(Models\DescribeProcessDaemonGlobalConfRequest $req) 获取进程防护全局配置
@@ -652,11 +745,22 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeSecurityRiskTrendResponse DescribeSecurityRiskTrend(Models\DescribeSecurityRiskTrendRequest $req) 获取安全风险趋势，返回按维度分组的每日风险数量
  * @method Models\DescribeSecurityScoreOverviewResponse DescribeSecurityScoreOverview(Models\DescribeSecurityScoreOverviewRequest $req) 获取安全评分概览，实时计算各维度和子项扣分情况
  * @method Models\DescribeSecurityScoreRuleResponse DescribeSecurityScoreRule(Models\DescribeSecurityScoreRuleRequest $req) 获取当前账号的安全评分规则，无自定义则返回内置默认规则
+ * @method Models\DescribeShareQuotaInfoResponse DescribeShareQuotaInfo(Models\DescribeShareQuotaInfoRequest $req) 查询当前账号各计费模块的共享配额信息，用于「编辑共享配额」弹窗回显。
+
+返回各模块当前已共享的账号列表、可共享给所选账号的账号集合、所选账号的账号信息，以及单账号场景下该账号不能共享的原因。配额数值（总量、已用量）请调用 DescribeCSCPayInfo 查询。
+
+补充说明：
+1. 仅管理员或委派管理员可调用，普通成员调用返回参数错误；
+2. 目标账号集合取公共参数 MemberId 转换后的集团成员账号（未传 MemberId 时退化为当前登录账号自身），用于计算各模块可共享账号集合，需在组织成员范围内；
+3. 可共享账号已排除操作者自身、已自行购买该模块配额的账号、已被其他账号共享该模块配额的账号；
+4. 操作者无有效订单的模块，HasOrder 返回 false，该模块不可共享（前端置灰），且不计算可共享账号集合；
+5. 目标账号为单个成员时，NonShareableReason 返回该账号不能共享到对应模块的原因（NO_ORDER/SELF/SELF_BOUGHT/SHARED_BY_OTHER），可共享时为空字符串；目标账号为多个成员时不返回逐账号原因，该字段为空字符串。
  * @method Models\DescribeSkillScanAlertDetailResponse DescribeSkillScanAlertDetail(Models\DescribeSkillScanAlertDetailRequest $req) 查询 Skill 安全检测告警详情，包含本地告警信息和引擎实时检测数据
  * @method Models\DescribeSkillScanAlertListResponse DescribeSkillScanAlertList(Models\DescribeSkillScanAlertListRequest $req) 查询 Skill 安全检测告警列表，支持分页、过滤和排序
  * @method Models\DescribeSkillScanPayInfoResponse DescribeSkillScanPayInfo(Models\DescribeSkillScanPayInfoRequest $req) 查询 Skill 安全检测计费信息，包括订单状态、总配额、已消耗配额、到期时间、支付模式等。无订单时返回零值（仅含 TimeNow 和 BetaEndTime）。试用订单通过 ModifyTrialStatus(Module=9) 领取，正式订单通过计费系统创建。后付费资源信息通过 PostPayStatus、PostPayResourceId、PostPayBeginTime 返回，与预付费订单字段相互独立，二者可同时有效（预付额度耗尽后溢出用量进入后付费）。
  * @method Models\DescribeSkillScanResultResponse DescribeSkillScanResult(Models\DescribeSkillScanResultRequest $req) 查询 Skill 安全检测结果。调用 CreateSkillScan 成功后使用返回的 ContentHash + EngineVersion 轮询本接口获取结果。上传成功后建议5分钟后首次轮询，如未检测完成之后每隔1分钟轮询一次。响应通过 Status 字段区分四种状态：检测完成（SUCCESS）、检测中（SCANNING）、无记录（NOT_FOUND）、检测失败（FAILED）。注意：检测结果保留90天，超期后将返回 NOT_FOUND。
  * @method Models\DescribeSkillScanTaskListResponse DescribeSkillScanTaskList(Models\DescribeSkillScanTaskListRequest $req) 分页查询 Skill 扫描任务列表，返回每个任务的 Skill 名称、消耗次数与上传时间，按上传时间倒序排列。默认查询本月数据，可通过 StartTime / EndTime 指定时间范围。
+ * @method Models\DescribeSkillScanUsageStatResponse DescribeSkillScanUsageStat(Models\DescribeSkillScanUsageStatRequest $req) 统计指定时间段内 Skill 扫描任务的用量总和，返回总消耗次数、预付费消耗次数与后付费消耗次数。默认统计本月数据，可通过 StartTime / EndTime 指定时间范围。
  * @method Models\DescribeSourceIPAssetResponse DescribeSourceIPAsset(Models\DescribeSourceIPAssetRequest $req) 获取用户访问密钥资产列表（源IP视角）
  * @method Models\DescribeSourceIPDetailResponse DescribeSourceIPDetail(Models\DescribeSourceIPDetailRequest $req) 获取用户访问密钥资产列表（源IP视角）
  * @method Models\DescribeSubUserInfoResponse DescribeSubUserInfo(Models\DescribeSubUserInfoRequest $req) 查询集团的子账号列表
@@ -674,7 +778,28 @@ use TencentCloud\Csip\V20221121\Models as Models;
  * @method Models\DescribeUserCSPMInfoListResponse DescribeUserCSPMInfoList(Models\DescribeUserCSPMInfoListRequest $req) 获取账号CSPM信息
  * @method Models\DescribeUserCallRecordResponse DescribeUserCallRecord(Models\DescribeUserCallRecordRequest $req) 获取账号调用记录列表
  * @method Models\DescribeUserDspmInfoListResponse DescribeUserDspmInfoList(Models\DescribeUserDspmInfoListRequest $req) 获取账号dspm信息列表
+ * @method Models\DescribeUserImageScanInfoListResponse DescribeUserImageScanInfoList(Models\DescribeUserImageScanInfoListRequest $req) 查询集团成员账号的容器镜像扫描配额信息，用于多账号配额列表展示。
+
+返回各账号的配额来源（自行购买或被共享）、所属订单的配额和已使用量，以及账号信息。
+
+补充说明：
+1. 目标账号取公共参数 MemberId 转换后的集团成员账号，未传 MemberId 时为当前登录账号自身；重复的成员会去重，结果按 AppID 升序返回；
+2. 账号自行购买了容器镜像扫描（包含正式、隔离、试用中的订单）时按自行购买返回；未自行购买但被其他账号共享时按被共享返回；两者都没有时配额字段为 0；
+3. 容器镜像扫描配额按订单统一计算，不按账号拆分：ImageScanNum、UsedCount 均为账号所属订单的值，被共享账号返回共享来源订单的值，同一订单下的账号返回相同数值；
+4. 订单剩余可扫描次数 = ImageScanNum - UsedCount，试用中的订单与正式订单口径相同；
+5. TrialStatus 表示账号所属订单是否试用中：0 非试用（正式、隔离订单或无订单）、1 试用中；试用订单与正式订单的配额字段口径相同，前端据此区分试用中的账号；
+6. 账号信息获取失败时 Uin、NickName、Role、Department 返回空字符串、CloudType 返回 0，配额信息仍正常返回。
  * @method Models\DescribeUserInfoResponse DescribeUserInfo(Models\DescribeUserInfoRequest $req) 用户CSPM配额信息
+ * @method Models\DescribeUserNetScanInfoListResponse DescribeUserNetScanInfoList(Models\DescribeUserNetScanInfoListRequest $req) 查询集团成员账号的网络风险扫描配额信息，用于多账号配额列表展示。
+
+返回各账号的配额来源（自行购买或被共享）、所属订单的配额和本周期已使用量，以及账号信息。
+
+补充说明：
+1. 目标账号取公共参数 MemberId 转换后的集团成员账号，未传 MemberId 时为当前登录账号自身；重复的成员会去重，结果按 AppID 升序返回；
+2. 账号自行购买了网络风险扫描（包含正式、隔离、试用中的订单）时按自行购买返回；未自行购买但被其他账号共享时按被共享返回；两者都没有时配额字段为 0；
+3. 网络风险扫描配额按订单统一计算，不按账号拆分：NetScanNum、UsedCount 均为账号所属订单的值，被共享账号返回共享来源订单的值，同一订单下的账号返回相同数值；
+4. 试用订单的试用配额同样通过 NetScanNum 返回，订单剩余可扫描次数 = NetScanNum - UsedCount；
+5. 账号信息获取失败时 Uin、NickName、Role、Department 返回空字符串、CloudType 返回 0，配额信息仍正常返回。
  * @method Models\DescribeUserSecurityLakeInfoListResponse DescribeUserSecurityLakeInfoList(Models\DescribeUserSecurityLakeInfoListRequest $req) 获取账号安全湖信息
  * @method Models\DescribeVULListResponse DescribeVULList(Models\DescribeVULListRequest $req) 新安全中心风险中心-漏洞列表
  * @method Models\DescribeVULRiskAdvanceCFGListResponse DescribeVULRiskAdvanceCFGList(Models\DescribeVULRiskAdvanceCFGListRequest $req) 查询漏洞风险高级配置
@@ -804,11 +929,19 @@ capi 层处理流程：
  * @method Models\ModifyExposureAutoTagRuleStatusResponse ModifyExposureAutoTagRuleStatus(Models\ModifyExposureAutoTagRuleStatusRequest $req) 云边界自动打标-启停规则
  * @method Models\ModifyExposureTagResponse ModifyExposureTag(Models\ModifyExposureTagRequest $req) 更新云边界自定义标签
  * @method Models\ModifyIaCTokenPeriodResponse ModifyIaCTokenPeriod(Models\ModifyIaCTokenPeriodRequest $req) 修改IaC检测接入Token存储周期
+ * @method Models\ModifyImageBuildRiskWhitelistResponse ModifyImageBuildRiskWhitelist(Models\ModifyImageBuildRiskWhitelistRequest $req) 修改容器镜像构建指令风险白名单
+ * @method Models\ModifyImageCICDAccessTokenResponse ModifyImageCICDAccessToken(Models\ModifyImageCICDAccessTokenRequest $req) 修改镜像扫描CICD访问Token
  * @method Models\ModifyImageRegistryResponse ModifyImageRegistry(Models\ModifyImageRegistryRequest $req) 修改镜像仓库信息
  * @method Models\ModifyImageRegistryTimedScanTaskConfigResponse ModifyImageRegistryTimedScanTaskConfig(Models\ModifyImageRegistryTimedScanTaskConfigRequest $req) 修改镜像仓库定时扫描任务配置
+ * @method Models\ModifyImageSensitiveFileWhitelistResponse ModifyImageSensitiveFileWhitelist(Models\ModifyImageSensitiveFileWhitelistRequest $req) 修改容器镜像敏感文件白名单
  * @method Models\ModifyImageSensitiveWhitelistResponse ModifyImageSensitiveWhitelist(Models\ModifyImageSensitiveWhitelistRequest $req) 修改容器镜像敏感信息白名单
  * @method Models\ModifyImageVirusWhitelistResponse ModifyImageVirusWhitelist(Models\ModifyImageVirusWhitelistRequest $req) 查询资产数据库信息
  * @method Models\ModifyImageVulWhitelistResponse ModifyImageVulWhitelist(Models\ModifyImageVulWhitelistRequest $req) 修改容器镜像漏洞白名单
+ * @method Models\ModifyLocalImageBuildRiskWhitelistResponse ModifyLocalImageBuildRiskWhitelist(Models\ModifyLocalImageBuildRiskWhitelistRequest $req) 修改本地镜像构建指令风险白名单
+ * @method Models\ModifyLocalImageSensitiveFileWhitelistResponse ModifyLocalImageSensitiveFileWhitelist(Models\ModifyLocalImageSensitiveFileWhitelistRequest $req) 修改本地镜像敏感文件白名单
+ * @method Models\ModifyLocalImageTimedScanTaskConfigResponse ModifyLocalImageTimedScanTaskConfig(Models\ModifyLocalImageTimedScanTaskConfigRequest $req) 修改本地镜像定时扫描任务配置
+ * @method Models\ModifyLocalImageVirusWhitelistResponse ModifyLocalImageVirusWhitelist(Models\ModifyLocalImageVirusWhitelistRequest $req) 修改本地镜像木马白名单
+ * @method Models\ModifyLocalImageVulWhitelistResponse ModifyLocalImageVulWhitelist(Models\ModifyLocalImageVulWhitelistRequest $req) 修改本地镜像漏洞白名单
  * @method Models\ModifyLogAnalysisAccessAutoSyncConfigResponse ModifyLogAnalysisAccessAutoSyncConfig(Models\ModifyLogAnalysisAccessAutoSyncConfigRequest $req) 开启、修改或关闭当前集团的日志存储配置自动同步策略。开启后，除对当前符合条件的成员账号执行同步外，后续新纳管进集团的账号也将由后台定时任务自动同步源账号配置。关闭时仅需传入 Enabled=false。
  * @method Models\ModifyLogAnalysisAccessConfigResponse ModifyLogAnalysisAccessConfig(Models\ModifyLogAnalysisAccessConfigRequest $req) 修改日志接入概览信息
  * @method Models\ModifyLogAnalysisCLSDeliveryConfigResponse ModifyLogAnalysisCLSDeliveryConfig(Models\ModifyLogAnalysisCLSDeliveryConfigRequest $req) 保存CLS接入配置，只写接入账号；未接入时按当前用户建接入配置（即首次接入），已接入时更新member_appids
@@ -879,6 +1012,21 @@ capi 层处理流程：
  * @method Models\ModifySandboxLLMAuditRuleResponse ModifySandboxLLMAuditRule(Models\ModifySandboxLLMAuditRuleRequest $req) 修改已有的 LLM 审计用户规则。未传字段保持原值，支持部分字段更新
  * @method Models\ModifySandboxLLMAuditRuleStatusResponse ModifySandboxLLMAuditRuleStatus(Models\ModifySandboxLLMAuditRuleStatusRequest $req) 批量切换 LLM 审计用户规则的启禁用状态。任一规则不存在、属于其他租户或已删除时整体返回错误
  * @method Models\ModifySecurityScoreRuleResponse ModifySecurityScoreRule(Models\ModifySecurityScoreRuleRequest $req) 修改安全评分规则，必须传入完整规则集
+ * @method Models\ModifyShareQuotaResponse ModifyShareQuota(Models\ModifyShareQuotaRequest $req) 修改当前账号各计费模块的共享账号列表，用于「编辑共享配额」弹窗提交。
+
+按模块全量替换共享账号集合：传入某个模块最终的共享账号列表，不在列表中的账号将取消共享；传入空数组表示关闭该模块的共享。
+
+补充说明：
+1. 仅管理员或委派管理员可调用，普通成员调用返回参数错误；
+2. 共享账号需在组织成员范围内且可由订单账号管理，不要求在本次 MemberId 所选列表中，重复账号自动去重，同一模块不可重复传入；
+3. 不可管理账号及冲突账号自动剔除且不阻断请求，剔除原因如下：
+SELF：共享账号包含操作者自身
+NOT_MANAGED：该账号不在当前订单账号的可管理范围内
+SELF_BOUGHT：该账号已自行购买本模块配额
+SHARED_BY_OTHER：该账号已被其他账号共享本模块配额
+4. 各模块独立处理，单个模块失败不影响其他模块，可通过 ModuleResults 的 Status 与 Msg 判断各模块结果；
+5. 传入的账号被全部剔除时仍执行全量替换（共享列表会被置空），ModuleResults 对应项 Msg 返回 all shared appids skipped；
+6. 仅支持上述统一共享模块。请求包含 COS_AUDIT 或其他不支持的模块时整体返回参数错误，不写入任何模块；COS 审计共享请通过 ModifyCosAuditMonitorAccount 接口维护。
  * @method Models\ModifyShareUserAKResponse ModifyShareUserAK(Models\ModifyShareUserAKRequest $req) 编辑ak监测账号
  * @method Models\ModifyShareUserCSPMResponse ModifyShareUserCSPM(Models\ModifyShareUserCSPMRequest $req) 编辑CSPM共享账号
  * @method Models\ModifyShareUserDspmResponse ModifyShareUserDspm(Models\ModifyShareUserDspmRequest $req) 编辑dspm监测账号
@@ -909,6 +1057,7 @@ capi 层处理流程：
  * @method Models\StopCSIPManualMalwareScanResponse StopCSIPManualMalwareScan(Models\StopCSIPManualMalwareScanRequest $req) CSIP 手动扫描停止接口
  * @method Models\StopEDRScanTaskResponse StopEDRScanTask(Models\StopEDRScanTaskRequest $req) 停止或取消扫描任务。SCANNING状态调RPC停止，WAIT状态直接改库取消。只有任务创建者可操作。
  * @method Models\StopImageRegistryScanTaskResponse StopImageRegistryScanTask(Models\StopImageRegistryScanTaskRequest $req) 停止镜像仓库镜像扫描任务
+ * @method Models\StopLocalImageScanTaskResponse StopLocalImageScanTask(Models\StopLocalImageScanTaskRequest $req) 停止本地镜像扫描任务
  * @method Models\StopPreventUninstallResponse StopPreventUninstall(Models\StopPreventUninstallRequest $req) 关闭防卸载功能
  * @method Models\StopProcessDaemonResponse StopProcessDaemon(Models\StopProcessDaemonRequest $req) 关闭进程守护功能
  * @method Models\StopRiskCenterTaskResponse StopRiskCenterTask(Models\StopRiskCenterTaskRequest $req) 停止扫风险中心扫描任务

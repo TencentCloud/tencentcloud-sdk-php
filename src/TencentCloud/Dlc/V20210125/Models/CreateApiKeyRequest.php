@@ -28,6 +28,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setWorkloadId(string $WorkloadId) 设置<p>负载类型编号</p>
  * @method string getPublicKey() 获取<p>lab 公钥</p>
  * @method void setPublicKey(string $PublicKey) 设置<p>lab 公钥</p>
+ * @method string getScope() 获取<p>Key 用途。可选值 serve、ssh、dashboard、proxy。不传时按 serve 处理，但不能显式传 null 或空串</p>
+ * @method void setScope(string $Scope) 设置<p>Key 用途。可选值 serve、ssh、dashboard、proxy。不传时按 serve 处理，但不能显式传 null 或空串</p>
  */
 class CreateApiKeyRequest extends AbstractModel
 {
@@ -52,10 +54,16 @@ class CreateApiKeyRequest extends AbstractModel
     public $PublicKey;
 
     /**
+     * @var string <p>Key 用途。可选值 serve、ssh、dashboard、proxy。不传时按 serve 处理，但不能显式传 null 或空串</p>
+     */
+    public $Scope;
+
+    /**
      * @param string $Name <p>API Key 名称</p>
      * @param string $ServiceId <p>绑定的推理服务ID（可选，为空表示创建后不绑定任何服务）</p>
      * @param string $WorkloadId <p>负载类型编号</p>
      * @param string $PublicKey <p>lab 公钥</p>
+     * @param string $Scope <p>Key 用途。可选值 serve、ssh、dashboard、proxy。不传时按 serve 处理，但不能显式传 null 或空串</p>
      */
     function __construct()
     {
@@ -84,6 +92,10 @@ class CreateApiKeyRequest extends AbstractModel
 
         if (array_key_exists("PublicKey",$param) and $param["PublicKey"] !== null) {
             $this->PublicKey = $param["PublicKey"];
+        }
+
+        if (array_key_exists("Scope",$param) and $param["Scope"] !== null) {
+            $this->Scope = $param["Scope"];
         }
     }
 }

@@ -112,6 +112,8 @@ use TencentCloud\Live\V20180801\Models as Models;
 <br>转码相关文档：[直播转封装及转码](/document/product/267/32736)。
  * @method Models\CreateLiveWatermarkRuleResponse CreateLiveWatermarkRule(Models\CreateLiveWatermarkRuleRequest $req) 创建水印规则，需要先调用[AddLiveWatermark](/document/product/267/30154)接口添加水印，将返回的水印id绑定到流使用。
 创建规则后生效时间为10分钟，规则仅对推流时间晚于配置生效时间的流有效，对正在直播的流不生效。
+ * @method Models\CreateManagedEditingLiveResponse CreateManagedEditingLive(Models\CreateManagedEditingLiveRequest $req) 调用该接口，用于创建托管实时编辑。
+ * @method Models\CreateManagedRealtimeSessionResponse CreateManagedRealtimeSession(Models\CreateManagedRealtimeSessionRequest $req) 调用该接口，用于创建托管实时会话。
  * @method Models\CreatePullStreamConfigResponse CreatePullStreamConfig(Models\CreatePullStreamConfigRequest $req) 创建临时拉流转推任务，目前限制添加10条任务。
 该接口已下线,请使用新接口 CreateLivePullStreamTask。
 
@@ -195,6 +197,7 @@ DomainName+AppName+StreamName+TemplateId唯一标识单个转码规则，如需�
  * @method Models\DescribeAuditTemplateResponse DescribeAuditTemplate(Models\DescribeAuditTemplateRequest $req) 获取单个审核模板。
  * @method Models\DescribeAuditTemplatesResponse DescribeAuditTemplates(Models\DescribeAuditTemplatesRequest $req) 返回当前用户的审核模板列表。
  * @method Models\DescribeAvatarEditingLiveResponse DescribeAvatarEditingLive(Models\DescribeAvatarEditingLiveRequest $req) 调用该接口，查询实时编辑视频流状态。
+ * @method Models\DescribeAvatarEditingSwitchResultResponse DescribeAvatarEditingSwitchResult(Models\DescribeAvatarEditingSwitchResultRequest $req) 调用该接口，查询切换实时编辑场景后结果。
  * @method Models\DescribeAvatarRealtimeSessionResponse DescribeAvatarRealtimeSession(Models\DescribeAvatarRealtimeSessionRequest $req) 调用该接口，查询数字人直播间信息列表。
  * @method Models\DescribeBackupStreamListResponse DescribeBackupStreamList(Models\DescribeBackupStreamListRequest $req) 返回正在直播中的流列表。适用于推流成功后查询在线流信息。
 
@@ -365,6 +368,7 @@ DomainName+AppName+StreamName+TemplateId唯一标识单个转码规则，如需�
  * @method Models\EnableLiveDomainResponse EnableLiveDomain(Models\EnableLiveDomainRequest $req) 启用状态为停用的直播域名。
  * @method Models\EnableOptimalSwitchingResponse EnableOptimalSwitching(Models\EnableOptimalSwitchingRequest $req) 启用择优调度。
 注意：流维度的择优调度，当主备流结束后自动失效。
+ * @method Models\EnhanceAvatarEditingPromptResponse EnhanceAvatarEditingPrompt(Models\EnhanceAvatarEditingPromptRequest $req) 调用该接口，用于增强实时编辑提示词。
  * @method Models\ForbidLiveDomainResponse ForbidLiveDomain(Models\ForbidLiveDomainRequest $req) 停止使用某个直播域名。
  * @method Models\ForbidLiveStreamResponse ForbidLiveStream(Models\ForbidLiveStreamRequest $req) 禁止某条流的推送，可以预设某个时刻将流恢复。
 注意：

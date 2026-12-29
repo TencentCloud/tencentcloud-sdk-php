@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method BudgetInfoApiResponse getData() 获取创建预算返回信息
  * @method void setData(BudgetInfoApiResponse $Data) 设置创建预算返回信息
- * @method string getMessage() 获取create success
- * @method void setMessage(string $Message) 设置create success
+ * @method string getMessage() 获取<p>创建预算结果信息提示</p><p>创建成功时返回 create success；创建失败时返回对应错误信息</p>
+ * @method void setMessage(string $Message) 设置<p>创建预算结果信息提示</p><p>创建成功时返回 create success；创建失败时返回对应错误信息</p>
  * @method integer getCode() 获取返回码
  * @method void setCode(integer $Code) 设置返回码
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -37,7 +37,7 @@ class CreateBudgetResponse extends AbstractModel
     public $Data;
 
     /**
-     * @var string create success
+     * @var string <p>创建预算结果信息提示</p><p>创建成功时返回 create success；创建失败时返回对应错误信息</p>
      */
     public $Message;
 
@@ -53,7 +53,7 @@ class CreateBudgetResponse extends AbstractModel
 
     /**
      * @param BudgetInfoApiResponse $Data 创建预算返回信息
-     * @param string $Message create success
+     * @param string $Message <p>创建预算结果信息提示</p><p>创建成功时返回 create success；创建失败时返回对应错误信息</p>
      * @param integer $Code 返回码
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */

@@ -20,31 +20,38 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeUserSAMLConfig返回参数结构体
  *
- * @method string getSAMLMetadata() 获取SAML元数据文档
- * @method void setSAMLMetadata(string $SAMLMetadata) 设置SAML元数据文档
- * @method integer getStatus() 获取状态：0:未设置，11:已开启，2:已禁用
- * @method void setStatus(integer $Status) 设置状态：0:未设置，11:已开启，2:已禁用
- * @method string getAuxiliaryDomain() 获取辅助域名
- * @method void setAuxiliaryDomain(string $AuxiliaryDomain) 设置辅助域名
+ * @method string getSAMLMetadata() 获取<p>SAML元数据文档</p>
+ * @method void setSAMLMetadata(string $SAMLMetadata) 设置<p>SAML元数据文档</p>
+ * @method integer getStatus() 获取<p>状态：0:未设置，11:已开启，2:已禁用</p>
+ * @method void setStatus(integer $Status) 设置<p>状态：0:未设置，11:已开启，2:已禁用</p>
+ * @method string getAuxiliaryDomain() 获取<p>辅助域名</p>
+ * @method void setAuxiliaryDomain(string $AuxiliaryDomain) 设置<p>辅助域名</p>
+ * @method array getCertificates() 获取<p>SAML身份提供商的 X.509 证书概要信息</p>
+ * @method void setCertificates(array $Certificates) 设置<p>SAML身份提供商的 X.509 证书概要信息</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeUserSAMLConfigResponse extends AbstractModel
 {
     /**
-     * @var string SAML元数据文档
+     * @var string <p>SAML元数据文档</p>
      */
     public $SAMLMetadata;
 
     /**
-     * @var integer 状态：0:未设置，11:已开启，2:已禁用
+     * @var integer <p>状态：0:未设置，11:已开启，2:已禁用</p>
      */
     public $Status;
 
     /**
-     * @var string 辅助域名
+     * @var string <p>辅助域名</p>
      */
     public $AuxiliaryDomain;
+
+    /**
+     * @var array <p>SAML身份提供商的 X.509 证书概要信息</p>
+     */
+    public $Certificates;
 
     /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -52,9 +59,10 @@ class DescribeUserSAMLConfigResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $SAMLMetadata SAML元数据文档
-     * @param integer $Status 状态：0:未设置，11:已开启，2:已禁用
-     * @param string $AuxiliaryDomain 辅助域名
+     * @param string $SAMLMetadata <p>SAML元数据文档</p>
+     * @param integer $Status <p>状态：0:未设置，11:已开启，2:已禁用</p>
+     * @param string $AuxiliaryDomain <p>辅助域名</p>
+     * @param array $Certificates <p>SAML身份提供商的 X.509 证书概要信息</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -80,6 +88,15 @@ class DescribeUserSAMLConfigResponse extends AbstractModel
 
         if (array_key_exists("AuxiliaryDomain",$param) and $param["AuxiliaryDomain"] !== null) {
             $this->AuxiliaryDomain = $param["AuxiliaryDomain"];
+        }
+
+        if (array_key_exists("Certificates",$param) and $param["Certificates"] !== null) {
+            $this->Certificates = [];
+            foreach ($param["Certificates"] as $key => $value){
+                $obj = new IdPMetadataCertificate();
+                $obj->deserialize($value);
+                array_push($this->Certificates, $obj);
+            }
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

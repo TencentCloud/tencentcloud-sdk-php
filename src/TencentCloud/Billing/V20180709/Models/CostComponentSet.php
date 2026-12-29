@@ -32,18 +32,18 @@ use TencentCloud\Common\AbstractModel;
  * @method void setUsedAmount(string $UsedAmount) 设置<p>用量</p>
  * @method string getUsedAmountUnit() 获取<p>用量单位</p>
  * @method void setUsedAmountUnit(string $UsedAmountUnit) 设置<p>用量单位</p>
- * @method string getCost() 获取<p>原价</p>
- * @method void setCost(string $Cost) 设置<p>原价</p>
+ * @method string getCost() 获取<p>原价，单位：元</p>
+ * @method void setCost(string $Cost) 设置<p>原价，单位：元</p>
  * @method string getDiscount() 获取<p>折扣</p>
  * @method void setDiscount(string $Discount) 设置<p>折扣</p>
- * @method string getRealCost() 获取<p>折后价</p>
- * @method void setRealCost(string $RealCost) 设置<p>折后价</p>
- * @method string getVoucherPayAmount() 获取<p>代金券支付金额</p>
- * @method void setVoucherPayAmount(string $VoucherPayAmount) 设置<p>代金券支付金额</p>
- * @method string getCashPayAmount() 获取<p>现金支付金额</p>
- * @method void setCashPayAmount(string $CashPayAmount) 设置<p>现金支付金额</p>
- * @method string getIncentivePayAmount() 获取<p>赠送金支付金额</p>
- * @method void setIncentivePayAmount(string $IncentivePayAmount) 设置<p>赠送金支付金额</p>
+ * @method string getRealCost() 获取<p>折后价，单位：元</p>
+ * @method void setRealCost(string $RealCost) 设置<p>折后价，单位：元</p>
+ * @method string getVoucherPayAmount() 获取<p>代金券支付金额，单位：元</p>
+ * @method void setVoucherPayAmount(string $VoucherPayAmount) 设置<p>代金券支付金额，单位：元</p>
+ * @method string getCashPayAmount() 获取<p>现金支付金额，单位：元</p>
+ * @method void setCashPayAmount(string $CashPayAmount) 设置<p>现金支付金额，单位：元</p>
+ * @method string getIncentivePayAmount() 获取<p>赠送金支付金额，单位：元</p>
+ * @method void setIncentivePayAmount(string $IncentivePayAmount) 设置<p>赠送金支付金额，单位：元</p>
  * @method string getComponentCode() 获取<p>组件类型code</p>
  * @method void setComponentCode(string $ComponentCode) 设置<p>组件类型code</p>
  * @method string getItemCode() 获取<p>组件名称code</p>
@@ -82,7 +82,7 @@ class CostComponentSet extends AbstractModel
     public $UsedAmountUnit;
 
     /**
-     * @var string <p>原价</p>
+     * @var string <p>原价，单位：元</p>
      */
     public $Cost;
 
@@ -92,22 +92,22 @@ class CostComponentSet extends AbstractModel
     public $Discount;
 
     /**
-     * @var string <p>折后价</p>
+     * @var string <p>折后价，单位：元</p>
      */
     public $RealCost;
 
     /**
-     * @var string <p>代金券支付金额</p>
+     * @var string <p>代金券支付金额，单位：元</p>
      */
     public $VoucherPayAmount;
 
     /**
-     * @var string <p>现金支付金额</p>
+     * @var string <p>现金支付金额，单位：元</p>
      */
     public $CashPayAmount;
 
     /**
-     * @var string <p>赠送金支付金额</p>
+     * @var string <p>赠送金支付金额，单位：元</p>
      */
     public $IncentivePayAmount;
 
@@ -128,12 +128,12 @@ class CostComponentSet extends AbstractModel
      * @param string $PriceUnit <p>刊例价单位</p>
      * @param string $UsedAmount <p>用量</p>
      * @param string $UsedAmountUnit <p>用量单位</p>
-     * @param string $Cost <p>原价</p>
+     * @param string $Cost <p>原价，单位：元</p>
      * @param string $Discount <p>折扣</p>
-     * @param string $RealCost <p>折后价</p>
-     * @param string $VoucherPayAmount <p>代金券支付金额</p>
-     * @param string $CashPayAmount <p>现金支付金额</p>
-     * @param string $IncentivePayAmount <p>赠送金支付金额</p>
+     * @param string $RealCost <p>折后价，单位：元</p>
+     * @param string $VoucherPayAmount <p>代金券支付金额，单位：元</p>
+     * @param string $CashPayAmount <p>现金支付金额，单位：元</p>
+     * @param string $IncentivePayAmount <p>赠送金支付金额，单位：元</p>
      * @param string $ComponentCode <p>组件类型code</p>
      * @param string $ItemCode <p>组件名称code</p>
      */

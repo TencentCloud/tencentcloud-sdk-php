@@ -24,19 +24,6 @@ use TencentCloud\Gme\V20180711\Models as Models;
 
 /**
  * @method Models\ControlAIConversationResponse ControlAIConversation(Models\ControlAIConversationRequest $req) 提供服务端控制机器人的功能
- * @method Models\CreateAgeDetectTaskResponse CreateAgeDetectTask(Models\CreateAgeDetectTaskRequest $req) 目前该功能底层能力已不具备，不对外提供，目前需要下线，走预下线流程。
-
-用于创建年龄语音识别任务的接口，请求频率10次/秒。该接口目前通过白名单开放试用，如有需求，请提交工单申请。
-</br>
-<h4><b>接口功能说明：</b></h4>
-<li>支持对语音文件进行检测，判断是否为未成年人。</li>
-<li>支持批量提交检测子任务。检测子任务列表最多支持100个。</li>
-</br>
-<h4><b>音频文件限制说明：</b></h4>
-<li>音频文件大小限制：10 M</li>
-<li>音频文件时长限制：3分钟</li>
-<li>音频文件格式支持的类型：.wav、.m4a、.amr、.mp3、.aac、.wma、.ogg</li>
-</br>
  * @method Models\CreateAppResponse CreateApp(Models\CreateAppRequest $req) 本接口(CreateApp)用于创建一个GME应用。
  * @method Models\CreateAudioModerationSyncResponse CreateAudioModerationSync(Models\CreateAudioModerationSyncRequest $req) 短音频内容理解同步接口
  * @method Models\CreateCustomizationResponse CreateCustomization(Models\CreateCustomizationRequest $req) 用户使用该接口可以创建语音消息转文本热句模型，以供识别调用
@@ -46,9 +33,6 @@ use TencentCloud\Gme\V20180711\Models as Models;
  * @method Models\DeleteScanUserResponse DeleteScanUser(Models\DeleteScanUserRequest $req) 删除自定义送检用户。**接口使用前提**：目前 DeleteScanUser 接口通过白名单开放，如需使用，需要 [提交工单申请](https://console.cloud.tencent.com/workorder/category?level1_id=438&level2_id=445&source=0&data_title=%E6%B8%B8%E6%88%8F%E5%A4%9A%E5%AA%92%E4%BD%93%E5%BC%95%E6%93%8EGME&step=1)。
  * @method Models\DeleteVoicePrintResponse DeleteVoicePrint(Models\DeleteVoicePrintRequest $req) 传入声纹ID，删除之前注册的声纹信息
  * @method Models\DescribeAIConversationResponse DescribeAIConversation(Models\DescribeAIConversationRequest $req) 查询AI对话任务状态。
- * @method Models\DescribeAgeDetectTaskResponse DescribeAgeDetectTask(Models\DescribeAgeDetectTaskRequest $req) 目前该功能底层能力已不具备，不对外提供，目前需要下线，走预下线流程。
-
-查询年龄语音识别任务结果，请求频率10次/秒。该接口目前通过白名单开放试用，如有需求，请提交工单申请。
  * @method Models\DescribeAppStatisticsResponse DescribeAppStatistics(Models\DescribeAppStatisticsRequest $req) 本接口(DescribeAppStatistics)用于获取某个GME应用的用量数据。包括实时语音，语音消息及转文本，语音分析等。最长查询周期为最近60天。
  * @method Models\DescribeApplicationDataResponse DescribeApplicationData(Models\DescribeApplicationDataRequest $req) 本接口(DescribeApplicationData)用于获取数据详情信息，最多可拉取最近90天的数据。
  * @method Models\DescribeApplicationListResponse DescribeApplicationList(Models\DescribeApplicationListRequest $req) 本接口(DescribeApplicationList)用于查询自己账号下的应用列表，**默认只返回GME2.0应用，如果还需要包含GME3.0应用请将NewVersion置为1**

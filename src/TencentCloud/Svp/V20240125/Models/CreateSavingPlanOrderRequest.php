@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRegionId(integer $RegionId) 设置<p>地域编码</p>
  * @method integer getZoneId() 获取<p>区域编码</p>
  * @method void setZoneId(integer $ZoneId) 设置<p>区域编码</p>
- * @method string getPrePayType() 获取<p>预付费类型</p><p>枚举值：</p><ul><li>1： 全预费</li><li>2： 部分预付</li><li>3： 不预付</li></ul>
- * @method void setPrePayType(string $PrePayType) 设置<p>预付费类型</p><p>枚举值：</p><ul><li>1： 全预费</li><li>2： 部分预付</li><li>3： 不预付</li></ul>
+ * @method string getPrePayType() 获取<p>预付费类型</p><p>枚举值：</p><ul><li>1： 全预付</li><li>2： 部分预付</li><li>3： 不预付</li></ul>
+ * @method void setPrePayType(string $PrePayType) 设置<p>预付费类型</p><p>枚举值：</p><ul><li>1： 全预付</li><li>2： 部分预付</li><li>3： 不预付</li></ul>
  * @method integer getTimeSpan() 获取<p>时长</p>
  * @method void setTimeSpan(integer $TimeSpan) 设置<p>时长</p>
  * @method string getTimeUnit() 获取<p>时长单位</p>
@@ -38,8 +38,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSpecifyEffectTime(string $SpecifyEffectTime) 设置<p>节省计划的指定生效时间，若不传则为当前下单时间。传参数格式:&quot;2023-10-01 00:00:00&quot;，仅支持指定日期的0点时刻</p>
  * @method string getClientToken() 获取<p>可重入ID</p>
  * @method void setClientToken(string $ClientToken) 设置<p>可重入ID</p>
- * @method integer getCommitmentPeriod() 获取<p>节省计划结算类型</p><p>枚举值：</p><ul><li>1： 小时结算包</li><li>2： 日结算包</li><li>3： 月结算包</li></ul><p>默认值：1</p><p>不填写是默认是小时结算包</p>
- * @method void setCommitmentPeriod(integer $CommitmentPeriod) 设置<p>节省计划结算类型</p><p>枚举值：</p><ul><li>1： 小时结算包</li><li>2： 日结算包</li><li>3： 月结算包</li></ul><p>默认值：1</p><p>不填写是默认是小时结算包</p>
+ * @method integer getCommitmentPeriod() 获取<p>节省计划结算类型</p><p>枚举值：</p><ul><li>1： 小时结算包</li><li>2： 日结算包</li><li>3： 月结算包</li></ul><p>默认值：1</p><p>不填写时默认为小时结算包</p>
+ * @method void setCommitmentPeriod(integer $CommitmentPeriod) 设置<p>节省计划结算类型</p><p>枚举值：</p><ul><li>1： 小时结算包</li><li>2： 日结算包</li><li>3： 月结算包</li></ul><p>默认值：1</p><p>不填写时默认为小时结算包</p>
  */
 class CreateSavingPlanOrderRequest extends AbstractModel
 {
@@ -54,7 +54,7 @@ class CreateSavingPlanOrderRequest extends AbstractModel
     public $ZoneId;
 
     /**
-     * @var string <p>预付费类型</p><p>枚举值：</p><ul><li>1： 全预费</li><li>2： 部分预付</li><li>3： 不预付</li></ul>
+     * @var string <p>预付费类型</p><p>枚举值：</p><ul><li>1： 全预付</li><li>2： 部分预付</li><li>3： 不预付</li></ul>
      */
     public $PrePayType;
 
@@ -89,21 +89,21 @@ class CreateSavingPlanOrderRequest extends AbstractModel
     public $ClientToken;
 
     /**
-     * @var integer <p>节省计划结算类型</p><p>枚举值：</p><ul><li>1： 小时结算包</li><li>2： 日结算包</li><li>3： 月结算包</li></ul><p>默认值：1</p><p>不填写是默认是小时结算包</p>
+     * @var integer <p>节省计划结算类型</p><p>枚举值：</p><ul><li>1： 小时结算包</li><li>2： 日结算包</li><li>3： 月结算包</li></ul><p>默认值：1</p><p>不填写时默认为小时结算包</p>
      */
     public $CommitmentPeriod;
 
     /**
      * @param integer $RegionId <p>地域编码</p>
      * @param integer $ZoneId <p>区域编码</p>
-     * @param string $PrePayType <p>预付费类型</p><p>枚举值：</p><ul><li>1： 全预费</li><li>2： 部分预付</li><li>3： 不预付</li></ul>
+     * @param string $PrePayType <p>预付费类型</p><p>枚举值：</p><ul><li>1： 全预付</li><li>2： 部分预付</li><li>3： 不预付</li></ul>
      * @param integer $TimeSpan <p>时长</p>
      * @param string $TimeUnit <p>时长单位</p>
      * @param string $CommodityCode <p>商品唯一标识</p>
      * @param integer $PromiseUseAmount <p>承诺时长内的小额金额（单位：元）</p>
      * @param string $SpecifyEffectTime <p>节省计划的指定生效时间，若不传则为当前下单时间。传参数格式:&quot;2023-10-01 00:00:00&quot;，仅支持指定日期的0点时刻</p>
      * @param string $ClientToken <p>可重入ID</p>
-     * @param integer $CommitmentPeriod <p>节省计划结算类型</p><p>枚举值：</p><ul><li>1： 小时结算包</li><li>2： 日结算包</li><li>3： 月结算包</li></ul><p>默认值：1</p><p>不填写是默认是小时结算包</p>
+     * @param integer $CommitmentPeriod <p>节省计划结算类型</p><p>枚举值：</p><ul><li>1： 小时结算包</li><li>2： 日结算包</li><li>3： 月结算包</li></ul><p>默认值：1</p><p>不填写时默认为小时结算包</p>
      */
     function __construct()
     {

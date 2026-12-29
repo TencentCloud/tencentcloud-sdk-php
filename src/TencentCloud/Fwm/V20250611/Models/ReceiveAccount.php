@@ -20,42 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 账号信息
  *
- * @method string getUin() 获取租户 uin
- * @method void setUin(string $Uin) 设置租户 uin
- * @method string getNickname() 获取租户名称
- * @method void setNickname(string $Nickname) 设置租户名称
- * @method integer getReceiverType() 获取0=账号uin，1=账号组
- * @method void setReceiverType(integer $ReceiverType) 设置0=账号uin，1=账号组
- * @method array getMembers() 获取只有ReceiverType 是 1 时 才返回账号列表
- * @method void setMembers(array $Members) 设置只有ReceiverType 是 1 时 才返回账号列表
+ * @method string getUin() 获取<p>租户 uin</p>
+ * @method void setUin(string $Uin) 设置<p>租户 uin</p>
+ * @method string getNickname() 获取<p>租户名称</p>
+ * @method void setNickname(string $Nickname) 设置<p>租户名称</p>
+ * @method integer getReceiverType() 获取<p>0=账号uin，1=账号组</p>
+ * @method void setReceiverType(integer $ReceiverType) 设置<p>0=账号uin，1=账号组</p>
+ * @method array getMembers() 获取<p>只有ReceiverType 是 1 时 才返回账号列表</p>
+ * @method void setMembers(array $Members) 设置<p>只有ReceiverType 是 1 时 才返回账号列表</p>
+ * @method string getAppId() 获取<p>用户Id</p>
+ * @method void setAppId(string $AppId) 设置<p>用户Id</p>
  */
 class ReceiveAccount extends AbstractModel
 {
     /**
-     * @var string 租户 uin
+     * @var string <p>租户 uin</p>
      */
     public $Uin;
 
     /**
-     * @var string 租户名称
+     * @var string <p>租户名称</p>
      */
     public $Nickname;
 
     /**
-     * @var integer 0=账号uin，1=账号组
+     * @var integer <p>0=账号uin，1=账号组</p>
      */
     public $ReceiverType;
 
     /**
-     * @var array 只有ReceiverType 是 1 时 才返回账号列表
+     * @var array <p>只有ReceiverType 是 1 时 才返回账号列表</p>
      */
     public $Members;
 
     /**
-     * @param string $Uin 租户 uin
-     * @param string $Nickname 租户名称
-     * @param integer $ReceiverType 0=账号uin，1=账号组
-     * @param array $Members 只有ReceiverType 是 1 时 才返回账号列表
+     * @var string <p>用户Id</p>
+     */
+    public $AppId;
+
+    /**
+     * @param string $Uin <p>租户 uin</p>
+     * @param string $Nickname <p>租户名称</p>
+     * @param integer $ReceiverType <p>0=账号uin，1=账号组</p>
+     * @param array $Members <p>只有ReceiverType 是 1 时 才返回账号列表</p>
+     * @param string $AppId <p>用户Id</p>
      */
     function __construct()
     {
@@ -89,6 +97,10 @@ class ReceiveAccount extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->Members, $obj);
             }
+        }
+
+        if (array_key_exists("AppId",$param) and $param["AppId"] !== null) {
+            $this->AppId = $param["AppId"];
         }
     }
 }

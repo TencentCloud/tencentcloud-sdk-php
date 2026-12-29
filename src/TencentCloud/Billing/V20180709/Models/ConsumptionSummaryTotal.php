@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 消耗汇总详情
  *
- * @method string getRealTotalCost() 获取折后总价
- * @method void setRealTotalCost(string $RealTotalCost) 设置折后总价
+ * @method string getRealTotalCost() 获取<p>折后总价，单位：元</p>
+ * @method void setRealTotalCost(string $RealTotalCost) 设置<p>折后总价，单位：元</p>
  */
 class ConsumptionSummaryTotal extends AbstractModel
 {
     /**
-     * @var string 折后总价
+     * @var string <p>折后总价，单位：元</p>
      */
     public $RealTotalCost;
 
     /**
-     * @param string $RealTotalCost 折后总价
+     * @param string $RealTotalCost <p>折后总价，单位：元</p>
      */
     function __construct()
     {

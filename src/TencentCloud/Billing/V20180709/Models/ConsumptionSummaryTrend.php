@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getType() 获取趋势类型，upward上升/downward下降/none无
  * @method void setType(string $Type) 设置趋势类型，upward上升/downward下降/none无
- * @method string getValue() 获取趋势值，Type为none是该字段值为null
- * @method void setValue(string $Value) 设置趋势值，Type为none是该字段值为null
+ * @method string getValue() 获取<p>环比变化率，单位：%（百分比），取绝对值并保留两位小数</p><p>趋势值，Type为none时该字段值为null</p>
+ * @method void setValue(string $Value) 设置<p>环比变化率，单位：%（百分比），取绝对值并保留两位小数</p><p>趋势值，Type为none时该字段值为null</p>
  */
 class ConsumptionSummaryTrend extends AbstractModel
 {
@@ -33,13 +33,13 @@ class ConsumptionSummaryTrend extends AbstractModel
     public $Type;
 
     /**
-     * @var string 趋势值，Type为none是该字段值为null
+     * @var string <p>环比变化率，单位：%（百分比），取绝对值并保留两位小数</p><p>趋势值，Type为none时该字段值为null</p>
      */
     public $Value;
 
     /**
      * @param string $Type 趋势类型，upward上升/downward下降/none无
-     * @param string $Value 趋势值，Type为none是该字段值为null
+     * @param string $Value <p>环比变化率，单位：%（百分比），取绝对值并保留两位小数</p><p>趋势值，Type为none时该字段值为null</p>
      */
     function __construct()
     {

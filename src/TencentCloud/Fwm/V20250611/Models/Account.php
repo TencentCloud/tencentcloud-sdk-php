@@ -20,74 +20,82 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 账号基本信息，主要有 Uin 和 AppId
  *
- * @method string getAppId() 获取租户appid
- * @method void setAppId(string $AppId) 设置租户appid
- * @method string getUin() 获取租户uin
- * @method void setUin(string $Uin) 设置租户uin
- * @method integer getRemainQuota() 获取剩余可用额度
- * @method void setRemainQuota(integer $RemainQuota) 设置剩余可用额度
- * @method string getNickname() 获取租户名称
- * @method void setNickname(string $Nickname) 设置租户名称
- * @method integer getDispatchRuleNum() 获取下发规则数
- * @method void setDispatchRuleNum(integer $DispatchRuleNum) 设置下发规则数
- * @method integer getOriginRuleNum() 获取产品已有规则数
- * @method void setOriginRuleNum(integer $OriginRuleNum) 设置产品已有规则数
- * @method integer getTotalQuota() 获取总额度
- * @method void setTotalQuota(integer $TotalQuota) 设置总额度
- * @method string getMemberId() 获取成员Id
- * @method void setMemberId(string $MemberId) 设置成员Id
+ * @method string getAppId() 获取<p>租户appid</p>
+ * @method void setAppId(string $AppId) 设置<p>租户appid</p>
+ * @method string getUin() 获取<p>租户uin</p>
+ * @method void setUin(string $Uin) 设置<p>租户uin</p>
+ * @method integer getRemainQuota() 获取<p>剩余可用额度</p>
+ * @method void setRemainQuota(integer $RemainQuota) 设置<p>剩余可用额度</p>
+ * @method string getNickname() 获取<p>租户名称</p>
+ * @method void setNickname(string $Nickname) 设置<p>租户名称</p>
+ * @method integer getDispatchRuleNum() 获取<p>下发规则数</p>
+ * @method void setDispatchRuleNum(integer $DispatchRuleNum) 设置<p>下发规则数</p>
+ * @method integer getOriginRuleNum() 获取<p>产品已有规则数</p>
+ * @method void setOriginRuleNum(integer $OriginRuleNum) 设置<p>产品已有规则数</p>
+ * @method integer getTotalQuota() 获取<p>总额度</p>
+ * @method void setTotalQuota(integer $TotalQuota) 设置<p>总额度</p>
+ * @method string getMemberId() 获取<p>成员Id</p>
+ * @method void setMemberId(string $MemberId) 设置<p>成员Id</p>
+ * @method MemberInfo getMember() 获取<p>成员信息</p>
+ * @method void setMember(MemberInfo $Member) 设置<p>成员信息</p>
  */
 class Account extends AbstractModel
 {
     /**
-     * @var string 租户appid
+     * @var string <p>租户appid</p>
      */
     public $AppId;
 
     /**
-     * @var string 租户uin
+     * @var string <p>租户uin</p>
      */
     public $Uin;
 
     /**
-     * @var integer 剩余可用额度
+     * @var integer <p>剩余可用额度</p>
      */
     public $RemainQuota;
 
     /**
-     * @var string 租户名称
+     * @var string <p>租户名称</p>
      */
     public $Nickname;
 
     /**
-     * @var integer 下发规则数
+     * @var integer <p>下发规则数</p>
      */
     public $DispatchRuleNum;
 
     /**
-     * @var integer 产品已有规则数
+     * @var integer <p>产品已有规则数</p>
      */
     public $OriginRuleNum;
 
     /**
-     * @var integer 总额度
+     * @var integer <p>总额度</p>
      */
     public $TotalQuota;
 
     /**
-     * @var string 成员Id
+     * @var string <p>成员Id</p>
      */
     public $MemberId;
 
     /**
-     * @param string $AppId 租户appid
-     * @param string $Uin 租户uin
-     * @param integer $RemainQuota 剩余可用额度
-     * @param string $Nickname 租户名称
-     * @param integer $DispatchRuleNum 下发规则数
-     * @param integer $OriginRuleNum 产品已有规则数
-     * @param integer $TotalQuota 总额度
-     * @param string $MemberId 成员Id
+     * @var MemberInfo <p>成员信息</p>
+     */
+    public $Member;
+
+    /**
+     * @param string $AppId <p>租户appid</p>
+     * @param string $Uin <p>租户uin</p>
+     * @param integer $RemainQuota <p>剩余可用额度</p>
+     * @param string $Nickname <p>租户名称</p>
+     * @param integer $DispatchRuleNum <p>下发规则数</p>
+     * @param integer $OriginRuleNum <p>产品已有规则数</p>
+     * @param integer $TotalQuota <p>总额度</p>
+     * @param string $MemberId <p>成员Id</p>
+     * @param MemberInfo $Member <p>成员信息</p>
      */
     function __construct()
     {
@@ -132,6 +140,11 @@ class Account extends AbstractModel
 
         if (array_key_exists("MemberId",$param) and $param["MemberId"] !== null) {
             $this->MemberId = $param["MemberId"];
+        }
+
+        if (array_key_exists("Member",$param) and $param["Member"] !== null) {
+            $this->Member = new MemberInfo();
+            $this->Member->deserialize($param["Member"]);
         }
     }
 }

@@ -26,8 +26,8 @@ FORECAST 预测金额
 FORECAST 预测金额
  * @method string getCalType() 获取PERCENTAGE 预算金额的百分比，ABS 固定值
  * @method void setCalType(string $CalType) 设置PERCENTAGE 预算金额的百分比，ABS 固定值
- * @method string getThresholdValue() 获取阈值（大于等于0）
- * @method void setThresholdValue(string $ThresholdValue) 设置阈值（大于等于0）
+ * @method string getThresholdValue() 获取<p>阈值（大于等于0），CalType 为 PERCENTAGE 时为百分比，CalType 为 ABS 时单位为元</p>
+ * @method void setThresholdValue(string $ThresholdValue) 设置<p>阈值（大于等于0），CalType 为 PERCENTAGE 时为百分比，CalType 为 ABS 时单位为元</p>
  */
 class BudgetWarn extends AbstractModel
 {
@@ -43,7 +43,7 @@ FORECAST 预测金额
     public $CalType;
 
     /**
-     * @var string 阈值（大于等于0）
+     * @var string <p>阈值（大于等于0），CalType 为 PERCENTAGE 时为百分比，CalType 为 ABS 时单位为元</p>
      */
     public $ThresholdValue;
 
@@ -51,7 +51,7 @@ FORECAST 预测金额
      * @param string $WarnType ACTUAL 实际金额，
 FORECAST 预测金额
      * @param string $CalType PERCENTAGE 预算金额的百分比，ABS 固定值
-     * @param string $ThresholdValue 阈值（大于等于0）
+     * @param string $ThresholdValue <p>阈值（大于等于0），CalType 为 PERCENTAGE 时为百分比，CalType 为 ABS 时单位为元</p>
      */
     function __construct()
     {

@@ -207,6 +207,11 @@ use TencentCloud\Ess\V20201111\Models as Models;
 6. 生成批量签署或合同组签署链接时，需通过以下参数重新指定签署配置( `SignatureTypes`和`ApproverSignTypes`的配置将覆盖合同发起时设置的签名类型和身份认证方式，并应用于本次生成的批量签署或合同组签署链接。)
    - `SignatureTypes`：指定签名类型；未传入时，<font color='red'>默认使用手写签名</font>。
    - `ApproverSignTypes`：指定签署人的身份认证方式；未传入时，<font color='red'>默认使用人脸认证</font>。
+ * @method Models\CreateBatchSignPinsUrlResponse CreateBatchSignPinsUrl(Models\CreateBatchSignPinsUrlRequest $req) 通过此接口，可以创建小程序的批量设置员工授权pin码链接，企业员工可通过此链接跳转至小程序进行批量设置pin码。请确保生成链接时，该员工已经**加入**对应企业。
+
+注意事项：
+- 使用此接口生成链接，需要贵企业先开通 <font color="red">企业授权签署</font>功能。您可以在 <b>【腾讯电子签网页端控制台】->【更多】->【高级签署能力】</b>中找到该功能。
+- 一次最多可以对**50**个企业设置pin码。
  * @method Models\CreateBatchSignUrlResponse CreateBatchSignUrl(Models\CreateBatchSignUrlRequest $req) 通过此接口，可以创建小程序批量签署链接，个人/企业员工可通过此链接跳转至小程序进行批量签署。请确保生成链接时的身份信息与签署合同参与方的信息保持一致。
 
 注意事项：

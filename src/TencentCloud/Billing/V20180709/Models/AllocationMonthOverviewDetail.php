@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 分账账单月概览金额明细
  *
- * @method string getGatherCashPayAmount() 获取归集费用(现金)：基于归集规则直接归集到分账单元的现金
- * @method void setGatherCashPayAmount(string $GatherCashPayAmount) 设置归集费用(现金)：基于归集规则直接归集到分账单元的现金
+ * @method string getGatherCashPayAmount() 获取<p>归集现金支付金额，单位为元</p><p>归集费用(现金)：基于归集规则直接归集到分账单元的现金</p>
+ * @method void setGatherCashPayAmount(string $GatherCashPayAmount) 设置<p>归集现金支付金额，单位为元</p><p>归集费用(现金)：基于归集规则直接归集到分账单元的现金</p>
  * @method string getGatherVoucherPayAmount() 获取归集费用(优惠券)：基于归集规则直接归集到分账单元的资源优惠券
  * @method void setGatherVoucherPayAmount(string $GatherVoucherPayAmount) 设置归集费用(优惠券)：基于归集规则直接归集到分账单元的资源优惠券
  * @method string getGatherIncentivePayAmount() 获取归集费用(赠送金)：基于归集规则直接归集到分账单元的资源赠送金
@@ -42,14 +42,14 @@ use TencentCloud\Common\AbstractModel;
  * @method void setTotalVoucherPayAmount(string $TotalVoucherPayAmount) 设置合计费用(优惠券)：分账单元总费用，归集费用(优惠券) + 分摊费用(优惠券)
  * @method string getTotalIncentivePayAmount() 获取合计费用(赠送金)：分账单元总费用，归集费用(赠送金) + 分摊费用(赠送金)
  * @method void setTotalIncentivePayAmount(string $TotalIncentivePayAmount) 设置合计费用(赠送金)：分账单元总费用，归集费用(赠送金) + 分摊费用(赠送金)
- * @method string getTotalTransferPayAmount() 获取合计费用(分成金)：分账单元总费用，归集费用(分成金)+分摊费用(分成金)
- * @method void setTotalTransferPayAmount(string $TotalTransferPayAmount) 设置合计费用(分成金)：分账单元总费用，归集费用(分成金)+分摊费用(分成金)
- * @method string getGatherRealCost() 获取归集费用(折后总额)：基于归集规则直接归集到分账单元的资源优惠后总价
- * @method void setGatherRealCost(string $GatherRealCost) 设置归集费用(折后总额)：基于归集规则直接归集到分账单元的资源优惠后总价
- * @method string getAllocateRealCost() 获取分摊费用(折后总额)：基于分摊规则分摊到分账单元的资源优惠后总价
- * @method void setAllocateRealCost(string $AllocateRealCost) 设置分摊费用(折后总额)：基于分摊规则分摊到分账单元的资源优惠后总价
- * @method string getRealTotalCost() 获取合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)
- * @method void setRealTotalCost(string $RealTotalCost) 设置合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)
+ * @method string getTotalTransferPayAmount() 获取<p>转账支付总额，单位为元</p><p>合计费用(分成金)：分账单元总费用，归集费用(分成金)+分摊费用(分成金)</p>
+ * @method void setTotalTransferPayAmount(string $TotalTransferPayAmount) 设置<p>转账支付总额，单位为元</p><p>合计费用(分成金)：分账单元总费用，归集费用(分成金)+分摊费用(分成金)</p>
+ * @method string getGatherRealCost() 获取<p>归集实际成本，单位为元</p><p>归集费用(折后总额)：基于归集规则直接归集到分账单元的资源优惠后总价</p>
+ * @method void setGatherRealCost(string $GatherRealCost) 设置<p>归集实际成本，单位为元</p><p>归集费用(折后总额)：基于归集规则直接归集到分账单元的资源优惠后总价</p>
+ * @method string getAllocateRealCost() 获取<p>分摊实际成本，单位为元</p><p>分摊费用(折后总额)：基于分摊规则分摊到分账单元的资源优惠后总价</p>
+ * @method void setAllocateRealCost(string $AllocateRealCost) 设置<p>分摊实际成本，单位为元</p><p>分摊费用(折后总额)：基于分摊规则分摊到分账单元的资源优惠后总价</p>
+ * @method string getRealTotalCost() 获取<p>优惠后总价，单位为元</p><p>合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)</p>
+ * @method void setRealTotalCost(string $RealTotalCost) 设置<p>优惠后总价，单位为元</p><p>合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)</p>
  * @method string getRatio() 获取占比(折后总额)：本分账单元合计费用(折后总额)/合计费用(折后总额)*100%
  * @method void setRatio(string $Ratio) 设置占比(折后总额)：本分账单元合计费用(折后总额)/合计费用(折后总额)*100%
  * @method string getTrend() 获取环比(折后总额)：[本月分账单元合计费用(折后总额) - 上月分账单元合计费用(折后总额)] / 上月分账单元合计费用(折后总额) * 100%
@@ -66,7 +66,7 @@ none - 平稳
 class AllocationMonthOverviewDetail extends AbstractModel
 {
     /**
-     * @var string 归集费用(现金)：基于归集规则直接归集到分账单元的现金
+     * @var string <p>归集现金支付金额，单位为元</p><p>归集费用(现金)：基于归集规则直接归集到分账单元的现金</p>
      */
     public $GatherCashPayAmount;
 
@@ -121,22 +121,22 @@ class AllocationMonthOverviewDetail extends AbstractModel
     public $TotalIncentivePayAmount;
 
     /**
-     * @var string 合计费用(分成金)：分账单元总费用，归集费用(分成金)+分摊费用(分成金)
+     * @var string <p>转账支付总额，单位为元</p><p>合计费用(分成金)：分账单元总费用，归集费用(分成金)+分摊费用(分成金)</p>
      */
     public $TotalTransferPayAmount;
 
     /**
-     * @var string 归集费用(折后总额)：基于归集规则直接归集到分账单元的资源优惠后总价
+     * @var string <p>归集实际成本，单位为元</p><p>归集费用(折后总额)：基于归集规则直接归集到分账单元的资源优惠后总价</p>
      */
     public $GatherRealCost;
 
     /**
-     * @var string 分摊费用(折后总额)：基于分摊规则分摊到分账单元的资源优惠后总价
+     * @var string <p>分摊实际成本，单位为元</p><p>分摊费用(折后总额)：基于分摊规则分摊到分账单元的资源优惠后总价</p>
      */
     public $AllocateRealCost;
 
     /**
-     * @var string 合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)
+     * @var string <p>优惠后总价，单位为元</p><p>合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)</p>
      */
     public $RealTotalCost;
 
@@ -159,7 +159,7 @@ none - 平稳
     public $TrendType;
 
     /**
-     * @param string $GatherCashPayAmount 归集费用(现金)：基于归集规则直接归集到分账单元的现金
+     * @param string $GatherCashPayAmount <p>归集现金支付金额，单位为元</p><p>归集费用(现金)：基于归集规则直接归集到分账单元的现金</p>
      * @param string $GatherVoucherPayAmount 归集费用(优惠券)：基于归集规则直接归集到分账单元的资源优惠券
      * @param string $GatherIncentivePayAmount 归集费用(赠送金)：基于归集规则直接归集到分账单元的资源赠送金
      * @param string $GatherTransferPayAmount 归集费用(分成金)：基于归集规则直接归集到分账单元的资源分成金
@@ -170,10 +170,10 @@ none - 平稳
      * @param string $TotalCashPayAmount 合计费用(现金)：分账单元总费用，归集费用(现金) + 分摊费用(现金)
      * @param string $TotalVoucherPayAmount 合计费用(优惠券)：分账单元总费用，归集费用(优惠券) + 分摊费用(优惠券)
      * @param string $TotalIncentivePayAmount 合计费用(赠送金)：分账单元总费用，归集费用(赠送金) + 分摊费用(赠送金)
-     * @param string $TotalTransferPayAmount 合计费用(分成金)：分账单元总费用，归集费用(分成金)+分摊费用(分成金)
-     * @param string $GatherRealCost 归集费用(折后总额)：基于归集规则直接归集到分账单元的资源优惠后总价
-     * @param string $AllocateRealCost 分摊费用(折后总额)：基于分摊规则分摊到分账单元的资源优惠后总价
-     * @param string $RealTotalCost 合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)
+     * @param string $TotalTransferPayAmount <p>转账支付总额，单位为元</p><p>合计费用(分成金)：分账单元总费用，归集费用(分成金)+分摊费用(分成金)</p>
+     * @param string $GatherRealCost <p>归集实际成本，单位为元</p><p>归集费用(折后总额)：基于归集规则直接归集到分账单元的资源优惠后总价</p>
+     * @param string $AllocateRealCost <p>分摊实际成本，单位为元</p><p>分摊费用(折后总额)：基于分摊规则分摊到分账单元的资源优惠后总价</p>
+     * @param string $RealTotalCost <p>优惠后总价，单位为元</p><p>合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)</p>
      * @param string $Ratio 占比(折后总额)：本分账单元合计费用(折后总额)/合计费用(折后总额)*100%
      * @param string $Trend 环比(折后总额)：[本月分账单元合计费用(折后总额) - 上月分账单元合计费用(折后总额)] / 上月分账单元合计费用(折后总额) * 100%
      * @param string $TrendType 环比箭头

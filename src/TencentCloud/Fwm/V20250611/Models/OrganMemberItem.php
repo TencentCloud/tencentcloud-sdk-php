@@ -98,6 +98,18 @@ use TencentCloud\Common\AbstractModel;
  * @method void setIsCfwPostPay(integer $IsCfwPostPay) 设置<p>是否是后付费云防版本</p><p>枚举值：</p><ul><li>1： 后付费</li><li>0： 非后付费</li><li>-1： 未知</li></ul>
  * @method integer getSgFreeClaimed() 获取<p>企业安全组免费额度领取态：0-未领用，1-已领用（永久领取态）</p>
  * @method void setSgFreeClaimed(integer $SgFreeClaimed) 设置<p>企业安全组免费额度领取态：0-未领用，1-已领用（永久领取态）</p>
+ * @method integer getWafPayStatus() 获取<p>waf 购买状态</p><p>枚举值：</p><ul><li>1： 已购买</li><li>0： 未购买</li></ul>
+ * @method void setWafPayStatus(integer $WafPayStatus) 设置<p>waf 购买状态</p><p>枚举值：</p><ul><li>1： 已购买</li><li>0： 未购买</li></ul>
+ * @method string getWafShareRole() 获取<p>waf 角色</p>
+ * @method void setWafShareRole(string $WafShareRole) 设置<p>waf 角色</p>
+ * @method MemberInfo getWafSharer() 获取<p>共享者信息</p>
+ * @method void setWafSharer(MemberInfo $WafSharer) 设置<p>共享者信息</p>
+ * @method array getWafSharedUsers() 获取<p>作为共享者时使用者列表</p>
+ * @method void setWafSharedUsers(array $WafSharedUsers) 设置<p>作为共享者时使用者列表</p>
+ * @method integer getWafShareTaskPending() 获取<p>该成员是否有进行中的 WAF 共享任务：0-无，1-有。为 1 时前端显示处理中并在变 0 后停止轮询</p><p>枚举值：</p><ul><li>0： 无</li><li>1： 有</li></ul>
+ * @method void setWafShareTaskPending(integer $WafShareTaskPending) 设置<p>该成员是否有进行中的 WAF 共享任务：0-无，1-有。为 1 时前端显示处理中并在变 0 后停止轮询</p><p>枚举值：</p><ul><li>0： 无</li><li>1： 有</li></ul>
+ * @method array getWafPendingUsers() 获取<p>设置waf共享使用者中的用户列表</p>
+ * @method void setWafPendingUsers(array $WafPendingUsers) 设置<p>设置waf共享使用者中的用户列表</p>
  */
 class OrganMemberItem extends AbstractModel
 {
@@ -233,6 +245,36 @@ class OrganMemberItem extends AbstractModel
     public $SgFreeClaimed;
 
     /**
+     * @var integer <p>waf 购买状态</p><p>枚举值：</p><ul><li>1： 已购买</li><li>0： 未购买</li></ul>
+     */
+    public $WafPayStatus;
+
+    /**
+     * @var string <p>waf 角色</p>
+     */
+    public $WafShareRole;
+
+    /**
+     * @var MemberInfo <p>共享者信息</p>
+     */
+    public $WafSharer;
+
+    /**
+     * @var array <p>作为共享者时使用者列表</p>
+     */
+    public $WafSharedUsers;
+
+    /**
+     * @var integer <p>该成员是否有进行中的 WAF 共享任务：0-无，1-有。为 1 时前端显示处理中并在变 0 后停止轮询</p><p>枚举值：</p><ul><li>0： 无</li><li>1： 有</li></ul>
+     */
+    public $WafShareTaskPending;
+
+    /**
+     * @var array <p>设置waf共享使用者中的用户列表</p>
+     */
+    public $WafPendingUsers;
+
+    /**
      * @param string $MemberId <p>成员 ID</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $AppId <p>成员账号 AppId</p>
@@ -272,6 +314,12 @@ class OrganMemberItem extends AbstractModel
      * @param integer $SgManaged <p>私有安全组纳管开关， 0:未纳管，1:已纳管</p>
      * @param integer $IsCfwPostPay <p>是否是后付费云防版本</p><p>枚举值：</p><ul><li>1： 后付费</li><li>0： 非后付费</li><li>-1： 未知</li></ul>
      * @param integer $SgFreeClaimed <p>企业安全组免费额度领取态：0-未领用，1-已领用（永久领取态）</p>
+     * @param integer $WafPayStatus <p>waf 购买状态</p><p>枚举值：</p><ul><li>1： 已购买</li><li>0： 未购买</li></ul>
+     * @param string $WafShareRole <p>waf 角色</p>
+     * @param MemberInfo $WafSharer <p>共享者信息</p>
+     * @param array $WafSharedUsers <p>作为共享者时使用者列表</p>
+     * @param integer $WafShareTaskPending <p>该成员是否有进行中的 WAF 共享任务：0-无，1-有。为 1 时前端显示处理中并在变 0 后停止轮询</p><p>枚举值：</p><ul><li>0： 无</li><li>1： 有</li></ul>
+     * @param array $WafPendingUsers <p>设置waf共享使用者中的用户列表</p>
      */
     function __construct()
     {
@@ -377,6 +425,41 @@ class OrganMemberItem extends AbstractModel
 
         if (array_key_exists("SgFreeClaimed",$param) and $param["SgFreeClaimed"] !== null) {
             $this->SgFreeClaimed = $param["SgFreeClaimed"];
+        }
+
+        if (array_key_exists("WafPayStatus",$param) and $param["WafPayStatus"] !== null) {
+            $this->WafPayStatus = $param["WafPayStatus"];
+        }
+
+        if (array_key_exists("WafShareRole",$param) and $param["WafShareRole"] !== null) {
+            $this->WafShareRole = $param["WafShareRole"];
+        }
+
+        if (array_key_exists("WafSharer",$param) and $param["WafSharer"] !== null) {
+            $this->WafSharer = new MemberInfo();
+            $this->WafSharer->deserialize($param["WafSharer"]);
+        }
+
+        if (array_key_exists("WafSharedUsers",$param) and $param["WafSharedUsers"] !== null) {
+            $this->WafSharedUsers = [];
+            foreach ($param["WafSharedUsers"] as $key => $value){
+                $obj = new MemberInfo();
+                $obj->deserialize($value);
+                array_push($this->WafSharedUsers, $obj);
+            }
+        }
+
+        if (array_key_exists("WafShareTaskPending",$param) and $param["WafShareTaskPending"] !== null) {
+            $this->WafShareTaskPending = $param["WafShareTaskPending"];
+        }
+
+        if (array_key_exists("WafPendingUsers",$param) and $param["WafPendingUsers"] !== null) {
+            $this->WafPendingUsers = [];
+            foreach ($param["WafPendingUsers"] as $key => $value){
+                $obj = new MemberInfo();
+                $obj->deserialize($value);
+                array_push($this->WafPendingUsers, $obj);
+            }
         }
     }
 }

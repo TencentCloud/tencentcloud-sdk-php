@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setMonth(string $Month) 设置账单月份
  * @method string getName() 获取账单月份展示名称
  * @method void setName(string $Name) 设置账单月份展示名称
- * @method string getRealTotalCost() 获取合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)
- * @method void setRealTotalCost(string $RealTotalCost) 设置合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)
+ * @method string getRealTotalCost() 获取<p>优惠后总价，单位为元</p><p>合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)</p>
+ * @method void setRealTotalCost(string $RealTotalCost) 设置<p>优惠后总价，单位为元</p><p>合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)</p>
  */
 class AllocationBillTrendDetail extends AbstractModel
 {
@@ -40,14 +40,14 @@ class AllocationBillTrendDetail extends AbstractModel
     public $Name;
 
     /**
-     * @var string 合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)
+     * @var string <p>优惠后总价，单位为元</p><p>合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)</p>
      */
     public $RealTotalCost;
 
     /**
      * @param string $Month 账单月份
      * @param string $Name 账单月份展示名称
-     * @param string $RealTotalCost 合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)
+     * @param string $RealTotalCost <p>优惠后总价，单位为元</p><p>合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)</p>
      */
     function __construct()
     {

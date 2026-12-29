@@ -20,17 +20,9 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 预算提醒
  *
- * @method array getWeekDays() 获取通知周期,逗号隔开。
-枚举值:
-周一:1,
-周二:2,
-周天:7
+ * @method array getWeekDays() 获取<p>通知周期，使用数字表示星期几（1-7），多个用逗号隔开</p><p>枚举值：</p><ul><li>1： 周一</li><li>2： 周二</li><li>3： 周三</li><li>4： 周四</li><li>5： 周五</li><li>6： 周六</li><li>7： 周日</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setWeekDays(array $WeekDays) 设置通知周期,逗号隔开。
-枚举值:
-周一:1,
-周二:2,
-周天:7
+ * @method void setWeekDays(array $WeekDays) 设置<p>通知周期，使用数字表示星期几（1-7），多个用逗号隔开</p><p>枚举值：</p><ul><li>1： 周一</li><li>2： 周二</li><li>3： 周三</li><li>4： 周四</li><li>5： 周五</li><li>6： 周六</li><li>7： 周日</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method string getReceiverType() 获取接收类型。
 枚举值:
@@ -76,9 +68,9 @@ QYWX 企业微信;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setStartTime(string $StartTime) 设置发送开始窗口HH:mm:ss
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getId() 获取id
+ * @method string getId() 获取<p>预算提醒配置记录 ID（唯一标识）</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setId(string $Id) 设置id
+ * @method void setId(string $Id) 设置<p>预算提醒配置记录 ID（唯一标识）</p>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method array getReceiverIds() 获取用户id,用户组id
 注意：此字段可能返回 null，表示取不到有效值。
@@ -88,11 +80,7 @@ QYWX 企业微信;
 class BudgetSendInfoDto extends AbstractModel
 {
     /**
-     * @var array 通知周期,逗号隔开。
-枚举值:
-周一:1,
-周二:2,
-周天:7
+     * @var array <p>通知周期，使用数字表示星期几（1-7），多个用逗号隔开</p><p>枚举值：</p><ul><li>1： 周一</li><li>2： 周二</li><li>3： 周三</li><li>4： 周四</li><li>5： 周五</li><li>6： 周六</li><li>7： 周日</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $WeekDays;
@@ -140,7 +128,7 @@ QYWX 企业微信;
     public $StartTime;
 
     /**
-     * @var string id
+     * @var string <p>预算提醒配置记录 ID（唯一标识）</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Id;
@@ -152,11 +140,7 @@ QYWX 企业微信;
     public $ReceiverIds;
 
     /**
-     * @param array $WeekDays 通知周期,逗号隔开。
-枚举值:
-周一:1,
-周二:2,
-周天:7
+     * @param array $WeekDays <p>通知周期，使用数字表示星期几（1-7），多个用逗号隔开</p><p>枚举值：</p><ul><li>1： 周一</li><li>2： 周二</li><li>3： 周三</li><li>4： 周四</li><li>5： 周五</li><li>6： 周六</li><li>7： 周日</li></ul>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $ReceiverType 接收类型。
 枚举值:
@@ -180,7 +164,7 @@ QYWX 企业微信;
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $StartTime 发送开始窗口HH:mm:ss
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $Id id
+     * @param string $Id <p>预算提醒配置记录 ID（唯一标识）</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param array $ReceiverIds 用户id,用户组id
 注意：此字段可能返回 null，表示取不到有效值。

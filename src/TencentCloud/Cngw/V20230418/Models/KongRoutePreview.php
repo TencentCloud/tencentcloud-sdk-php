@@ -56,8 +56,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setServiceID(string $ServiceID) 设置<p>服务ID</p>
  * @method array getDestinationPorts() 获取<p>目的端口</p>
  * @method void setDestinationPorts(array $DestinationPorts) 设置<p>目的端口</p>
- * @method array getHeaders() 获取<p>headers</p>
- * @method void setHeaders(array $Headers) 设置<p>headers</p>
+ * @method array getHeaders() 获取<p>路由匹配的 Headers 键值列表</p>
+ * @method void setHeaders(array $Headers) 设置<p>路由匹配的 Headers 键值列表</p>
  * @method boolean getRequestBuffering() 获取<p>是否缓存请求body，默认true</p>
  * @method void setRequestBuffering(boolean $RequestBuffering) 设置<p>是否缓存请求body，默认true</p>
  * @method boolean getResponseBuffering() 获取<p>是否缓存响应body，默认true</p>
@@ -76,6 +76,12 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method string getTimeoutSource() 获取<p>路由超时配置的来源。</p>
  * @method void setTimeoutSource(string $TimeoutSource) 设置<p>路由超时配置的来源。</p>
+ * @method array getHostCerts() 获取<p>路由各 Host 的证书状态列表</p>
+ * @method void setHostCerts(array $HostCerts) 设置<p>路由各 Host 的证书状态列表</p>
+ * @method string getBreakerBadge() 获取<p>熔断标识：路由 route/inherited，服务 service；空串/缺失=无标识</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setBreakerBadge(string $BreakerBadge) 设置<p>熔断标识：路由 route/inherited，服务 service；空串/缺失=无标识</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class KongRoutePreview extends AbstractModel
 {
@@ -155,7 +161,7 @@ class KongRoutePreview extends AbstractModel
     public $DestinationPorts;
 
     /**
-     * @var array <p>headers</p>
+     * @var array <p>路由匹配的 Headers 键值列表</p>
      */
     public $Headers;
 
@@ -201,6 +207,17 @@ class KongRoutePreview extends AbstractModel
     public $TimeoutSource;
 
     /**
+     * @var array <p>路由各 Host 的证书状态列表</p>
+     */
+    public $HostCerts;
+
+    /**
+     * @var string <p>熔断标识：路由 route/inherited，服务 service；空串/缺失=无标识</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $BreakerBadge;
+
+    /**
      * @param string $ID <p>服务ID</p>
      * @param string $Name <p>服务名字</p>
      * @param array $Methods <p>请求方法列表</p>
@@ -219,7 +236,7 @@ class KongRoutePreview extends AbstractModel
      * @param string $ServiceName <p>服务名</p>
      * @param string $ServiceID <p>服务ID</p>
      * @param array $DestinationPorts <p>目的端口</p>
-     * @param array $Headers <p>headers</p>
+     * @param array $Headers <p>路由匹配的 Headers 键值列表</p>
      * @param boolean $RequestBuffering <p>是否缓存请求body，默认true</p>
      * @param boolean $ResponseBuffering <p>是否缓存响应body，默认true</p>
      * @param integer $RegexPriority <p>正则优先级</p>
@@ -229,6 +246,9 @@ class KongRoutePreview extends AbstractModel
      * @param integer $Timeout <p>超时时间，单位ms</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $TimeoutSource <p>路由超时配置的来源。</p>
+     * @param array $HostCerts <p>路由各 Host 的证书状态列表</p>
+     * @param string $BreakerBadge <p>熔断标识：路由 route/inherited，服务 service；空串/缺失=无标识</p>
+注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
     {
@@ -348,6 +368,19 @@ class KongRoutePreview extends AbstractModel
 
         if (array_key_exists("TimeoutSource",$param) and $param["TimeoutSource"] !== null) {
             $this->TimeoutSource = $param["TimeoutSource"];
+        }
+
+        if (array_key_exists("HostCerts",$param) and $param["HostCerts"] !== null) {
+            $this->HostCerts = [];
+            foreach ($param["HostCerts"] as $key => $value){
+                $obj = new HostCertStatus();
+                $obj->deserialize($value);
+                array_push($this->HostCerts, $obj);
+            }
+        }
+
+        if (array_key_exists("BreakerBadge",$param) and $param["BreakerBadge"] !== null) {
+            $this->BreakerBadge = $param["BreakerBadge"];
         }
     }
 }

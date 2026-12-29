@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteDevice请求参数结构体
  *
- * @method string getProductId() 获取产品ID。
- * @method void setProductId(string $ProductId) 设置产品ID。
- * @method string getDeviceName() 获取设备名称。
- * @method void setDeviceName(string $DeviceName) 设置设备名称。
- * @method boolean getForceDelete() 获取是否删除绑定设备
- * @method void setForceDelete(boolean $ForceDelete) 设置是否删除绑定设备
+ * @method string getProductId() 获取<p>产品ID。</p>
+ * @method void setProductId(string $ProductId) 设置<p>产品ID。</p>
+ * @method string getDeviceName() 获取<p>设备名称。</p>
+ * @method void setDeviceName(string $DeviceName) 设置<p>设备名称。</p>
+ * @method boolean getForceDelete() 获取<p>是否删除绑定设备</p>
+ * @method void setForceDelete(boolean $ForceDelete) 设置<p>是否删除绑定设备</p>
  */
 class DeleteDeviceRequest extends AbstractModel
 {
     /**
-     * @var string 产品ID。
+     * @var string <p>产品ID。</p>
      */
     public $ProductId;
 
     /**
-     * @var string 设备名称。
+     * @var string <p>设备名称。</p>
      */
     public $DeviceName;
 
     /**
-     * @var boolean 是否删除绑定设备
+     * @var boolean <p>是否删除绑定设备</p>
      */
     public $ForceDelete;
 
     /**
-     * @param string $ProductId 产品ID。
-     * @param string $DeviceName 设备名称。
-     * @param boolean $ForceDelete 是否删除绑定设备
+     * @param string $ProductId <p>产品ID。</p>
+     * @param string $DeviceName <p>设备名称。</p>
+     * @param boolean $ForceDelete <p>是否删除绑定设备</p>
      */
     function __construct()
     {

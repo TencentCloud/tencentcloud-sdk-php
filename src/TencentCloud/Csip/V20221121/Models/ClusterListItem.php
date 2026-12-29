@@ -48,8 +48,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRiskEventLowCount(integer $RiskEventLowCount) 设置<p>低危风险事件数</p>
  * @method integer getNodeCount() 获取<p>节点总数</p>
  * @method void setNodeCount(integer $NodeCount) 设置<p>节点总数</p>
- * @method integer getOfflineNodeCount() 获取<p>离线节点总数</p>
- * @method void setOfflineNodeCount(integer $OfflineNodeCount) 设置<p>离线节点总数</p>
+ * @method integer getOfflineNodeCount() 获取<p>Agent状态为离线的节点总数</p>
+ * @method void setOfflineNodeCount(integer $OfflineNodeCount) 设置<p>Agent状态为离线的节点总数</p>
  * @method integer getUninstallNodeCount() 获取<p>未安装节点总数</p>
  * @method void setUninstallNodeCount(integer $UninstallNodeCount) 设置<p>未安装节点总数</p>
  * @method integer getTotalCoresCount() 获取<p>总核数</p>
@@ -189,7 +189,7 @@ class ClusterListItem extends AbstractModel
     public $NodeCount;
 
     /**
-     * @var integer <p>离线节点总数</p>
+     * @var integer <p>Agent状态为离线的节点总数</p>
      */
     public $OfflineNodeCount;
 
@@ -256,6 +256,7 @@ class ClusterListItem extends AbstractModel
 
     /**
      * @var string <p>负责人名称</p>
+     * @deprecated
      */
     public $OwnerName;
 
@@ -351,7 +352,7 @@ class ClusterListItem extends AbstractModel
      * @param integer $RiskEventMiddleCount <p>中危风险事件数</p>
      * @param integer $RiskEventLowCount <p>低危风险事件数</p>
      * @param integer $NodeCount <p>节点总数</p>
-     * @param integer $OfflineNodeCount <p>离线节点总数</p>
+     * @param integer $OfflineNodeCount <p>Agent状态为离线的节点总数</p>
      * @param integer $UninstallNodeCount <p>未安装节点总数</p>
      * @param integer $TotalCoresCount <p>总核数</p>
      * @param integer $DefendCoresCount <p>已防护核数</p>

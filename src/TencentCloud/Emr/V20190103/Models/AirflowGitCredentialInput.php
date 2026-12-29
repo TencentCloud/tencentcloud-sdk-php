@@ -31,6 +31,7 @@ class AirflowGitCredentialInput extends AbstractModel
 {
     /**
      * @var string <p>用户名</p>
+     * @deprecated
      */
     public $Username;
 

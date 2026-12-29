@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getDomain() 获取域名
  * @method void setDomain(string $Domain) 设置域名
- * @method array getDetailPoints() 获取使用数据明细
- * @method void setDetailPoints(array $DetailPoints) 设置使用数据明细
+ * @method array getDetailPoints() 获取<p>使用数据明细</p>
+ * @method void setDetailPoints(array $DetailPoints) 设置<p>使用数据明细</p>
  * @method string getInstanceID() 获取实例ID
  * @method void setInstanceID(string $InstanceID) 设置实例ID
  */
@@ -35,7 +35,7 @@ class DetailSet extends AbstractModel
     public $Domain;
 
     /**
-     * @var array 使用数据明细
+     * @var array <p>使用数据明细</p>
      */
     public $DetailPoints;
 
@@ -46,7 +46,7 @@ class DetailSet extends AbstractModel
 
     /**
      * @param string $Domain 域名
-     * @param array $DetailPoints 使用数据明细
+     * @param array $DetailPoints <p>使用数据明细</p>
      * @param string $InstanceID 实例ID
      */
     function __construct()

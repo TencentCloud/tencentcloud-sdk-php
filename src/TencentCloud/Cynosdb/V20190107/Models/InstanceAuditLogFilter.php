@@ -20,94 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 审计日志搜索条件
  *
- * @method string getType() 获取过滤项。目前支持以下搜索条件：
-
-包含、不包含、包含（分词维度）、不包含（分词维度）: sql - SQL详情；alarmLevel - 告警等级；ruleTemplateId - 规则模板Id
-
-等于、不等于、包含、不包含： host - 客户端地址； user - 用户名； dbName - 数据库名称；
-
-等于、不等于： sqlType - SQL类型； errCode - 错误码； threadId - 线程ID；
-
-范围搜索（时间类型统一为微秒）： execTime - 执行时间； lockWaitTime - 执行时间； ioWaitTime - IO等待时间； trxLivingTime - 事务持续时间； cpuTime - cpu时间； checkRows - 扫描行数； affectRows - 影响行数； sentRows - 返回行数。
- * @method void setType(string $Type) 设置过滤项。目前支持以下搜索条件：
-
-包含、不包含、包含（分词维度）、不包含（分词维度）: sql - SQL详情；alarmLevel - 告警等级；ruleTemplateId - 规则模板Id
-
-等于、不等于、包含、不包含： host - 客户端地址； user - 用户名； dbName - 数据库名称；
-
-等于、不等于： sqlType - SQL类型； errCode - 错误码； threadId - 线程ID；
-
-范围搜索（时间类型统一为微秒）： execTime - 执行时间； lockWaitTime - 执行时间； ioWaitTime - IO等待时间； trxLivingTime - 事务持续时间； cpuTime - cpu时间； checkRows - 扫描行数； affectRows - 影响行数； sentRows - 返回行数。
- * @method string getCompare() 获取过滤条件。支持以下条件：
-WINC-包含（分词维度），
-WEXC-不包含（分词维度）,
-INC - 包含,
-EXC - 不包含,
-EQS - 等于,
-NEQ - 不等于,
-RA - 范围。
- * @method void setCompare(string $Compare) 设置过滤条件。支持以下条件：
-WINC-包含（分词维度），
-WEXC-不包含（分词维度）,
-INC - 包含,
-EXC - 不包含,
-EQS - 等于,
-NEQ - 不等于,
-RA - 范围。
- * @method array getValue() 获取过滤的值。反向查询时，多个值之前是且的关系，正向查询多个值是或的关系。
- * @method void setValue(array $Value) 设置过滤的值。反向查询时，多个值之前是且的关系，正向查询多个值是或的关系。
+ * @method string getType() 获取<p>过滤项。目前支持以下搜索条件：</p><p>包含、不包含、包含（分词维度）、不包含（分词维度）: sql - SQL详情；alarmLevel - 告警等级；ruleTemplateId - 规则模板Id</p><p>等于、不等于、包含、不包含： host - 客户端地址； user - 用户名； dbName - 数据库名称；</p><p>等于、不等于： sqlType - SQL类型； errCode - 错误码； threadId - 线程ID；</p><p>范围搜索（时间类型统一为微秒）： execTime - 执行时间； lockWaitTime - 执行时间； ioWaitTime - IO等待时间； trxLivingTime - 事务持续时间； cpuTime - cpu时间； checkRows - 扫描行数； affectRows - 影响行数； sentRows - 返回行数。</p>
+ * @method void setType(string $Type) 设置<p>过滤项。目前支持以下搜索条件：</p><p>包含、不包含、包含（分词维度）、不包含（分词维度）: sql - SQL详情；alarmLevel - 告警等级；ruleTemplateId - 规则模板Id</p><p>等于、不等于、包含、不包含： host - 客户端地址； user - 用户名； dbName - 数据库名称；</p><p>等于、不等于： sqlType - SQL类型； errCode - 错误码； threadId - 线程ID；</p><p>范围搜索（时间类型统一为微秒）： execTime - 执行时间； lockWaitTime - 执行时间； ioWaitTime - IO等待时间； trxLivingTime - 事务持续时间； cpuTime - cpu时间； checkRows - 扫描行数； affectRows - 影响行数； sentRows - 返回行数。</p>
+ * @method string getCompare() 获取<p>过滤条件。支持以下条件：<br>WINC-包含（分词维度），<br>WEXC-不包含（分词维度）,<br>INC - 包含,<br>EXC - 不包含,<br>EQS - 等于,<br>NEQ - 不等于,<br>RA - 范围。</p>
+ * @method void setCompare(string $Compare) 设置<p>过滤条件。支持以下条件：<br>WINC-包含（分词维度），<br>WEXC-不包含（分词维度）,<br>INC - 包含,<br>EXC - 不包含,<br>EQS - 等于,<br>NEQ - 不等于,<br>RA - 范围。</p>
+ * @method array getValue() 获取<p>过滤的值。反向查询时，多个值之间是且的关系；正向查询时，多个值之间是或的关系。</p>
+ * @method void setValue(array $Value) 设置<p>过滤的值。反向查询时，多个值之间是且的关系；正向查询时，多个值之间是或的关系。</p>
  */
 class InstanceAuditLogFilter extends AbstractModel
 {
     /**
-     * @var string 过滤项。目前支持以下搜索条件：
-
-包含、不包含、包含（分词维度）、不包含（分词维度）: sql - SQL详情；alarmLevel - 告警等级；ruleTemplateId - 规则模板Id
-
-等于、不等于、包含、不包含： host - 客户端地址； user - 用户名； dbName - 数据库名称；
-
-等于、不等于： sqlType - SQL类型； errCode - 错误码； threadId - 线程ID；
-
-范围搜索（时间类型统一为微秒）： execTime - 执行时间； lockWaitTime - 执行时间； ioWaitTime - IO等待时间； trxLivingTime - 事务持续时间； cpuTime - cpu时间； checkRows - 扫描行数； affectRows - 影响行数； sentRows - 返回行数。
+     * @var string <p>过滤项。目前支持以下搜索条件：</p><p>包含、不包含、包含（分词维度）、不包含（分词维度）: sql - SQL详情；alarmLevel - 告警等级；ruleTemplateId - 规则模板Id</p><p>等于、不等于、包含、不包含： host - 客户端地址； user - 用户名； dbName - 数据库名称；</p><p>等于、不等于： sqlType - SQL类型； errCode - 错误码； threadId - 线程ID；</p><p>范围搜索（时间类型统一为微秒）： execTime - 执行时间； lockWaitTime - 执行时间； ioWaitTime - IO等待时间； trxLivingTime - 事务持续时间； cpuTime - cpu时间； checkRows - 扫描行数； affectRows - 影响行数； sentRows - 返回行数。</p>
      */
     public $Type;
 
     /**
-     * @var string 过滤条件。支持以下条件：
-WINC-包含（分词维度），
-WEXC-不包含（分词维度）,
-INC - 包含,
-EXC - 不包含,
-EQS - 等于,
-NEQ - 不等于,
-RA - 范围。
+     * @var string <p>过滤条件。支持以下条件：<br>WINC-包含（分词维度），<br>WEXC-不包含（分词维度）,<br>INC - 包含,<br>EXC - 不包含,<br>EQS - 等于,<br>NEQ - 不等于,<br>RA - 范围。</p>
      */
     public $Compare;
 
     /**
-     * @var array 过滤的值。反向查询时，多个值之前是且的关系，正向查询多个值是或的关系。
+     * @var array <p>过滤的值。反向查询时，多个值之间是且的关系；正向查询时，多个值之间是或的关系。</p>
      */
     public $Value;
 
     /**
-     * @param string $Type 过滤项。目前支持以下搜索条件：
-
-包含、不包含、包含（分词维度）、不包含（分词维度）: sql - SQL详情；alarmLevel - 告警等级；ruleTemplateId - 规则模板Id
-
-等于、不等于、包含、不包含： host - 客户端地址； user - 用户名； dbName - 数据库名称；
-
-等于、不等于： sqlType - SQL类型； errCode - 错误码； threadId - 线程ID；
-
-范围搜索（时间类型统一为微秒）： execTime - 执行时间； lockWaitTime - 执行时间； ioWaitTime - IO等待时间； trxLivingTime - 事务持续时间； cpuTime - cpu时间； checkRows - 扫描行数； affectRows - 影响行数； sentRows - 返回行数。
-     * @param string $Compare 过滤条件。支持以下条件：
-WINC-包含（分词维度），
-WEXC-不包含（分词维度）,
-INC - 包含,
-EXC - 不包含,
-EQS - 等于,
-NEQ - 不等于,
-RA - 范围。
-     * @param array $Value 过滤的值。反向查询时，多个值之前是且的关系，正向查询多个值是或的关系。
+     * @param string $Type <p>过滤项。目前支持以下搜索条件：</p><p>包含、不包含、包含（分词维度）、不包含（分词维度）: sql - SQL详情；alarmLevel - 告警等级；ruleTemplateId - 规则模板Id</p><p>等于、不等于、包含、不包含： host - 客户端地址； user - 用户名； dbName - 数据库名称；</p><p>等于、不等于： sqlType - SQL类型； errCode - 错误码； threadId - 线程ID；</p><p>范围搜索（时间类型统一为微秒）： execTime - 执行时间； lockWaitTime - 执行时间； ioWaitTime - IO等待时间； trxLivingTime - 事务持续时间； cpuTime - cpu时间； checkRows - 扫描行数； affectRows - 影响行数； sentRows - 返回行数。</p>
+     * @param string $Compare <p>过滤条件。支持以下条件：<br>WINC-包含（分词维度），<br>WEXC-不包含（分词维度）,<br>INC - 包含,<br>EXC - 不包含,<br>EQS - 等于,<br>NEQ - 不等于,<br>RA - 范围。</p>
+     * @param array $Value <p>过滤的值。反向查询时，多个值之间是且的关系；正向查询时，多个值之间是或的关系。</p>
      */
     function __construct()
     {

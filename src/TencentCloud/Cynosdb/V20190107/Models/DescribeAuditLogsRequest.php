@@ -20,99 +20,83 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeAuditLogs请求参数结构体
  *
- * @method string getInstanceId() 获取实例 ID。
- * @method void setInstanceId(string $InstanceId) 设置实例 ID。
- * @method string getStartTime() 获取开始时间，格式为："2017-07-12 10:29:20"。
- * @method void setStartTime(string $StartTime) 设置开始时间，格式为："2017-07-12 10:29:20"。
- * @method string getEndTime() 获取结束时间，格式为："2017-07-12 10:29:20"。
- * @method void setEndTime(string $EndTime) 设置结束时间，格式为："2017-07-12 10:29:20"。
- * @method string getOrder() 获取排序方式。支持值包括："ASC" - 升序，"DESC" - 降序。
- * @method void setOrder(string $Order) 设置排序方式。支持值包括："ASC" - 升序，"DESC" - 降序。
- * @method string getOrderBy() 获取排序字段。支持值包括：
-"timestamp" - 时间戳；
-"affectRows" - 影响行数；
-"execTime" - 执行时间。
- * @method void setOrderBy(string $OrderBy) 设置排序字段。支持值包括：
-"timestamp" - 时间戳；
-"affectRows" - 影响行数；
-"execTime" - 执行时间。
- * @method AuditLogFilter getFilter() 获取已废弃。
- * @method void setFilter(AuditLogFilter $Filter) 设置已废弃。
- * @method integer getLimit() 获取分页参数，单次返回的数据条数。默认值为100，最大值为100。
- * @method void setLimit(integer $Limit) 设置分页参数，单次返回的数据条数。默认值为100，最大值为100。
- * @method integer getOffset() 获取分页偏移量。
-说明：Limit 和 Offset 的取值之和需小于等于65536。
- * @method void setOffset(integer $Offset) 设置分页偏移量。
-说明：Limit 和 Offset 的取值之和需小于等于65536。
- * @method array getLogFilter() 获取过滤条件。多个值之前是且的关系。
- * @method void setLogFilter(array $LogFilter) 设置过滤条件。多个值之前是且的关系。
+ * @method string getInstanceId() 获取<p>实例 ID。</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>实例 ID。</p>
+ * @method string getStartTime() 获取<p>开始时间，格式为：&quot;2017-07-12 10:29:20&quot;。</p>
+ * @method void setStartTime(string $StartTime) 设置<p>开始时间，格式为：&quot;2017-07-12 10:29:20&quot;。</p>
+ * @method string getEndTime() 获取<p>结束时间，格式为：&quot;2017-07-12 10:29:20&quot;。</p>
+ * @method void setEndTime(string $EndTime) 设置<p>结束时间，格式为：&quot;2017-07-12 10:29:20&quot;。</p>
+ * @method string getOrder() 获取<p>排序方式。支持值包括：&quot;ASC&quot; - 升序，&quot;DESC&quot; - 降序。</p>
+ * @method void setOrder(string $Order) 设置<p>排序方式。支持值包括：&quot;ASC&quot; - 升序，&quot;DESC&quot; - 降序。</p>
+ * @method string getOrderBy() 获取<p>排序字段。支持值包括：<br>&quot;timestamp&quot; - 时间戳；<br>&quot;affectRows&quot; - 影响行数；<br>&quot;execTime&quot; - 执行时间。</p>
+ * @method void setOrderBy(string $OrderBy) 设置<p>排序字段。支持值包括：<br>&quot;timestamp&quot; - 时间戳；<br>&quot;affectRows&quot; - 影响行数；<br>&quot;execTime&quot; - 执行时间。</p>
+ * @method AuditLogFilter getFilter() 获取<p>已废弃。</p>
+ * @method void setFilter(AuditLogFilter $Filter) 设置<p>已废弃。</p>
+ * @method integer getLimit() 获取<p>分页参数，单次返回的数据条数。默认值为100，最大值为100。</p>
+ * @method void setLimit(integer $Limit) 设置<p>分页参数，单次返回的数据条数。默认值为100，最大值为100。</p>
+ * @method integer getOffset() 获取<p>分页偏移量。<br>说明：Limit 和 Offset 的取值之和需小于等于65536。</p>
+ * @method void setOffset(integer $Offset) 设置<p>分页偏移量。<br>说明：Limit 和 Offset 的取值之和需小于等于65536。</p>
+ * @method array getLogFilter() 获取<p>过滤条件。多个值之间是且的关系。</p>
+ * @method void setLogFilter(array $LogFilter) 设置<p>过滤条件。多个值之间是且的关系。</p>
  */
 class DescribeAuditLogsRequest extends AbstractModel
 {
     /**
-     * @var string 实例 ID。
+     * @var string <p>实例 ID。</p>
      */
     public $InstanceId;
 
     /**
-     * @var string 开始时间，格式为："2017-07-12 10:29:20"。
+     * @var string <p>开始时间，格式为：&quot;2017-07-12 10:29:20&quot;。</p>
      */
     public $StartTime;
 
     /**
-     * @var string 结束时间，格式为："2017-07-12 10:29:20"。
+     * @var string <p>结束时间，格式为：&quot;2017-07-12 10:29:20&quot;。</p>
      */
     public $EndTime;
 
     /**
-     * @var string 排序方式。支持值包括："ASC" - 升序，"DESC" - 降序。
+     * @var string <p>排序方式。支持值包括：&quot;ASC&quot; - 升序，&quot;DESC&quot; - 降序。</p>
      */
     public $Order;
 
     /**
-     * @var string 排序字段。支持值包括：
-"timestamp" - 时间戳；
-"affectRows" - 影响行数；
-"execTime" - 执行时间。
+     * @var string <p>排序字段。支持值包括：<br>&quot;timestamp&quot; - 时间戳；<br>&quot;affectRows&quot; - 影响行数；<br>&quot;execTime&quot; - 执行时间。</p>
      */
     public $OrderBy;
 
     /**
-     * @var AuditLogFilter 已废弃。
+     * @var AuditLogFilter <p>已废弃。</p>
      * @deprecated
      */
     public $Filter;
 
     /**
-     * @var integer 分页参数，单次返回的数据条数。默认值为100，最大值为100。
+     * @var integer <p>分页参数，单次返回的数据条数。默认值为100，最大值为100。</p>
      */
     public $Limit;
 
     /**
-     * @var integer 分页偏移量。
-说明：Limit 和 Offset 的取值之和需小于等于65536。
+     * @var integer <p>分页偏移量。<br>说明：Limit 和 Offset 的取值之和需小于等于65536。</p>
      */
     public $Offset;
 
     /**
-     * @var array 过滤条件。多个值之前是且的关系。
+     * @var array <p>过滤条件。多个值之间是且的关系。</p>
      */
     public $LogFilter;
 
     /**
-     * @param string $InstanceId 实例 ID。
-     * @param string $StartTime 开始时间，格式为："2017-07-12 10:29:20"。
-     * @param string $EndTime 结束时间，格式为："2017-07-12 10:29:20"。
-     * @param string $Order 排序方式。支持值包括："ASC" - 升序，"DESC" - 降序。
-     * @param string $OrderBy 排序字段。支持值包括：
-"timestamp" - 时间戳；
-"affectRows" - 影响行数；
-"execTime" - 执行时间。
-     * @param AuditLogFilter $Filter 已废弃。
-     * @param integer $Limit 分页参数，单次返回的数据条数。默认值为100，最大值为100。
-     * @param integer $Offset 分页偏移量。
-说明：Limit 和 Offset 的取值之和需小于等于65536。
-     * @param array $LogFilter 过滤条件。多个值之前是且的关系。
+     * @param string $InstanceId <p>实例 ID。</p>
+     * @param string $StartTime <p>开始时间，格式为：&quot;2017-07-12 10:29:20&quot;。</p>
+     * @param string $EndTime <p>结束时间，格式为：&quot;2017-07-12 10:29:20&quot;。</p>
+     * @param string $Order <p>排序方式。支持值包括：&quot;ASC&quot; - 升序，&quot;DESC&quot; - 降序。</p>
+     * @param string $OrderBy <p>排序字段。支持值包括：<br>&quot;timestamp&quot; - 时间戳；<br>&quot;affectRows&quot; - 影响行数；<br>&quot;execTime&quot; - 执行时间。</p>
+     * @param AuditLogFilter $Filter <p>已废弃。</p>
+     * @param integer $Limit <p>分页参数，单次返回的数据条数。默认值为100，最大值为100。</p>
+     * @param integer $Offset <p>分页偏移量。<br>说明：Limit 和 Offset 的取值之和需小于等于65536。</p>
+     * @param array $LogFilter <p>过滤条件。多个值之间是且的关系。</p>
      */
     function __construct()
     {

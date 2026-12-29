@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setBeginMonth(string $BeginMonth) 设置起始月份
  * @method string getEndMonth() 获取结束月份
  * @method void setEndMonth(string $EndMonth) 设置结束月份
- * @method string getRealTotalCost() 获取合计费用(折后总额)平均值
- * @method void setRealTotalCost(string $RealTotalCost) 设置合计费用(折后总额)平均值
+ * @method string getRealTotalCost() 获取<p>优惠后总价，单位为元</p><p>合计费用(折后总额)平均值</p>
+ * @method void setRealTotalCost(string $RealTotalCost) 设置<p>优惠后总价，单位为元</p><p>合计费用(折后总额)平均值</p>
  */
 class AllocationAverageData extends AbstractModel
 {
@@ -40,14 +40,14 @@ class AllocationAverageData extends AbstractModel
     public $EndMonth;
 
     /**
-     * @var string 合计费用(折后总额)平均值
+     * @var string <p>优惠后总价，单位为元</p><p>合计费用(折后总额)平均值</p>
      */
     public $RealTotalCost;
 
     /**
      * @param string $BeginMonth 起始月份
      * @param string $EndMonth 结束月份
-     * @param string $RealTotalCost 合计费用(折后总额)平均值
+     * @param string $RealTotalCost <p>优惠后总价，单位为元</p><p>合计费用(折后总额)平均值</p>
      */
     function __construct()
     {

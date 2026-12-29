@@ -20,146 +20,155 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 精简集群信息
  *
- * @method integer getID() 获取ID
- * @method void setID(integer $ID) 设置ID
- * @method string getInstanceId() 获取集群Id
- * @method void setInstanceId(string $InstanceId) 设置集群Id
- * @method string getInstanceName() 获取集群名字
- * @method void setInstanceName(string $InstanceName) 设置集群名字
- * @method string getVersion() 获取内核版本
- * @method void setVersion(string $Version) 设置内核版本
- * @method string getRegion() 获取地域
- * @method void setRegion(string $Region) 设置地域
- * @method integer getRegionId() 获取地域Id
- * @method void setRegionId(integer $RegionId) 设置地域Id
- * @method string getRegionDesc() 获取地域详情
- * @method void setRegionDesc(string $RegionDesc) 设置地域详情
- * @method string getZone() 获取地区
- * @method void setZone(string $Zone) 设置地区
- * @method integer getZoneId() 获取地区id
- * @method void setZoneId(integer $ZoneId) 设置地区id
- * @method string getZoneDesc() 获取地区详情
- * @method void setZoneDesc(string $ZoneDesc) 设置地区详情
- * @method string getVpcId() 获取私有网络
- * @method void setVpcId(string $VpcId) 设置私有网络
- * @method string getSubnetId() 获取子网
- * @method void setSubnetId(string $SubnetId) 设置子网
- * @method string getCreateTime() 获取开始时间
- * @method void setCreateTime(string $CreateTime) 设置开始时间
- * @method string getExpireTime() 获取过期时间
- * @method void setExpireTime(string $ExpireTime) 设置过期时间
- * @method string getAccessInfo() 获取访问地址
- * @method void setAccessInfo(string $AccessInfo) 设置访问地址
- * @method string getPayMode() 获取计费方式
- * @method void setPayMode(string $PayMode) 设置计费方式
- * @method boolean getRenewFlag() 获取自动续费
- * @method void setRenewFlag(boolean $RenewFlag) 设置自动续费
+ * @method integer getID() 获取<p>ID</p>
+ * @method void setID(integer $ID) 设置<p>ID</p>
+ * @method integer getId() 获取<p>Id</p>
+ * @method void setId(integer $Id) 设置<p>Id</p>
+ * @method string getInstanceId() 获取<p>集群Id</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>集群Id</p>
+ * @method string getInstanceName() 获取<p>集群名字</p>
+ * @method void setInstanceName(string $InstanceName) 设置<p>集群名字</p>
+ * @method string getVersion() 获取<p>内核版本</p>
+ * @method void setVersion(string $Version) 设置<p>内核版本</p>
+ * @method string getRegion() 获取<p>地域</p>
+ * @method void setRegion(string $Region) 设置<p>地域</p>
+ * @method integer getRegionId() 获取<p>地域Id</p>
+ * @method void setRegionId(integer $RegionId) 设置<p>地域Id</p>
+ * @method string getRegionDesc() 获取<p>地域详情</p>
+ * @method void setRegionDesc(string $RegionDesc) 设置<p>地域详情</p>
+ * @method string getZone() 获取<p>地区</p>
+ * @method void setZone(string $Zone) 设置<p>地区</p>
+ * @method integer getZoneId() 获取<p>地区id</p>
+ * @method void setZoneId(integer $ZoneId) 设置<p>地区id</p>
+ * @method string getZoneDesc() 获取<p>地区详情</p>
+ * @method void setZoneDesc(string $ZoneDesc) 设置<p>地区详情</p>
+ * @method string getVpcId() 获取<p>私有网络</p>
+ * @method void setVpcId(string $VpcId) 设置<p>私有网络</p>
+ * @method string getSubnetId() 获取<p>子网</p>
+ * @method void setSubnetId(string $SubnetId) 设置<p>子网</p>
+ * @method string getCreateTime() 获取<p>开始时间</p>
+ * @method void setCreateTime(string $CreateTime) 设置<p>开始时间</p>
+ * @method string getExpireTime() 获取<p>过期时间</p>
+ * @method void setExpireTime(string $ExpireTime) 设置<p>过期时间</p>
+ * @method string getAccessInfo() 获取<p>访问地址</p>
+ * @method void setAccessInfo(string $AccessInfo) 设置<p>访问地址</p>
+ * @method string getPayMode() 获取<p>计费方式</p>
+ * @method void setPayMode(string $PayMode) 设置<p>计费方式</p>
+ * @method boolean getRenewFlag() 获取<p>自动续费</p>
+ * @method void setRenewFlag(boolean $RenewFlag) 设置<p>自动续费</p>
  */
 class InstanceSimpleInfoNew extends AbstractModel
 {
     /**
-     * @var integer ID
+     * @var integer <p>ID</p>
+     * @deprecated
      */
     public $ID;
 
     /**
-     * @var string 集群Id
+     * @var integer <p>Id</p>
+     */
+    public $Id;
+
+    /**
+     * @var string <p>集群Id</p>
      */
     public $InstanceId;
 
     /**
-     * @var string 集群名字
+     * @var string <p>集群名字</p>
      */
     public $InstanceName;
 
     /**
-     * @var string 内核版本
+     * @var string <p>内核版本</p>
      */
     public $Version;
 
     /**
-     * @var string 地域
+     * @var string <p>地域</p>
      */
     public $Region;
 
     /**
-     * @var integer 地域Id
+     * @var integer <p>地域Id</p>
      */
     public $RegionId;
 
     /**
-     * @var string 地域详情
+     * @var string <p>地域详情</p>
      */
     public $RegionDesc;
 
     /**
-     * @var string 地区
+     * @var string <p>地区</p>
      */
     public $Zone;
 
     /**
-     * @var integer 地区id
+     * @var integer <p>地区id</p>
      */
     public $ZoneId;
 
     /**
-     * @var string 地区详情
+     * @var string <p>地区详情</p>
      */
     public $ZoneDesc;
 
     /**
-     * @var string 私有网络
+     * @var string <p>私有网络</p>
      */
     public $VpcId;
 
     /**
-     * @var string 子网
+     * @var string <p>子网</p>
      */
     public $SubnetId;
 
     /**
-     * @var string 开始时间
+     * @var string <p>开始时间</p>
      */
     public $CreateTime;
 
     /**
-     * @var string 过期时间
+     * @var string <p>过期时间</p>
      */
     public $ExpireTime;
 
     /**
-     * @var string 访问地址
+     * @var string <p>访问地址</p>
      */
     public $AccessInfo;
 
     /**
-     * @var string 计费方式
+     * @var string <p>计费方式</p>
      */
     public $PayMode;
 
     /**
-     * @var boolean 自动续费
+     * @var boolean <p>自动续费</p>
      */
     public $RenewFlag;
 
     /**
-     * @param integer $ID ID
-     * @param string $InstanceId 集群Id
-     * @param string $InstanceName 集群名字
-     * @param string $Version 内核版本
-     * @param string $Region 地域
-     * @param integer $RegionId 地域Id
-     * @param string $RegionDesc 地域详情
-     * @param string $Zone 地区
-     * @param integer $ZoneId 地区id
-     * @param string $ZoneDesc 地区详情
-     * @param string $VpcId 私有网络
-     * @param string $SubnetId 子网
-     * @param string $CreateTime 开始时间
-     * @param string $ExpireTime 过期时间
-     * @param string $AccessInfo 访问地址
-     * @param string $PayMode 计费方式
-     * @param boolean $RenewFlag 自动续费
+     * @param integer $ID <p>ID</p>
+     * @param integer $Id <p>Id</p>
+     * @param string $InstanceId <p>集群Id</p>
+     * @param string $InstanceName <p>集群名字</p>
+     * @param string $Version <p>内核版本</p>
+     * @param string $Region <p>地域</p>
+     * @param integer $RegionId <p>地域Id</p>
+     * @param string $RegionDesc <p>地域详情</p>
+     * @param string $Zone <p>地区</p>
+     * @param integer $ZoneId <p>地区id</p>
+     * @param string $ZoneDesc <p>地区详情</p>
+     * @param string $VpcId <p>私有网络</p>
+     * @param string $SubnetId <p>子网</p>
+     * @param string $CreateTime <p>开始时间</p>
+     * @param string $ExpireTime <p>过期时间</p>
+     * @param string $AccessInfo <p>访问地址</p>
+     * @param string $PayMode <p>计费方式</p>
+     * @param boolean $RenewFlag <p>自动续费</p>
      */
     function __construct()
     {
@@ -176,6 +185,10 @@ class InstanceSimpleInfoNew extends AbstractModel
         }
         if (array_key_exists("ID",$param) and $param["ID"] !== null) {
             $this->ID = $param["ID"];
+        }
+
+        if (array_key_exists("Id",$param) and $param["Id"] !== null) {
+            $this->Id = $param["Id"];
         }
 
         if (array_key_exists("InstanceId",$param) and $param["InstanceId"] !== null) {

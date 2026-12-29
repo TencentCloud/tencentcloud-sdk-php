@@ -20,138 +20,165 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 集群信息
  *
- * @method integer getID() 获取ID
- * @method void setID(integer $ID) 设置ID
- * @method string getInstanceId() 获取集群Id
- * @method void setInstanceId(string $InstanceId) 设置集群Id
- * @method string getInstanceName() 获取集群名字
- * @method void setInstanceName(string $InstanceName) 设置集群名字
- * @method string getVersion() 获取内核版本
- * @method void setVersion(string $Version) 设置内核版本
- * @method string getRegion() 获取地域
- * @method void setRegion(string $Region) 设置地域
- * @method string getZone() 获取地区
- * @method void setZone(string $Zone) 设置地区
- * @method string getUserVPCID() 获取私有网络
- * @method void setUserVPCID(string $UserVPCID) 设置私有网络
- * @method string getUserSubnetID() 获取子网
- * @method void setUserSubnetID(string $UserSubnetID) 设置子网
- * @method string getCreateTime() 获取开始时间
- * @method void setCreateTime(string $CreateTime) 设置开始时间
- * @method string getExpireTime() 获取到期时间
- * @method void setExpireTime(string $ExpireTime) 设置到期时间
- * @method string getAccessInfo() 获取访问地址
- * @method void setAccessInfo(string $AccessInfo) 设置访问地址
- * @method integer getRenewFlag() 获取自动续费开关，0为不自动续费，1为自动续费
- * @method void setRenewFlag(integer $RenewFlag) 设置自动续费开关，0为不自动续费，1为自动续费
- * @method ChargeProperties getChargeProperties() 获取计费方式
- * @method void setChargeProperties(ChargeProperties $ChargeProperties) 设置计费方式
- * @method array getResources() 获取资源集合
- * @method void setResources(array $Resources) 设置资源集合
- * @method array getTags() 获取标签列表
- * @method void setTags(array $Tags) 设置标签列表
- * @method integer getStatus() 获取集群状态
- * @method void setStatus(integer $Status) 设置集群状态
+ * @method integer getID() 获取<p>ID</p>
+ * @method void setID(integer $ID) 设置<p>ID</p>
+ * @method integer getId() 获取<p>Id</p>
+ * @method void setId(integer $Id) 设置<p>Id</p>
+ * @method string getInstanceId() 获取<p>集群Id</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>集群Id</p>
+ * @method string getInstanceName() 获取<p>集群名字</p>
+ * @method void setInstanceName(string $InstanceName) 设置<p>集群名字</p>
+ * @method string getVersion() 获取<p>内核版本</p>
+ * @method void setVersion(string $Version) 设置<p>内核版本</p>
+ * @method string getRegion() 获取<p>地域</p>
+ * @method void setRegion(string $Region) 设置<p>地域</p>
+ * @method string getZone() 获取<p>地区</p>
+ * @method void setZone(string $Zone) 设置<p>地区</p>
+ * @method string getUserVPCID() 获取<p>私有网络</p>
+ * @method void setUserVPCID(string $UserVPCID) 设置<p>私有网络</p>
+ * @method string getUserVPCId() 获取<p>私有网络</p>
+ * @method void setUserVPCId(string $UserVPCId) 设置<p>私有网络</p>
+ * @method string getUserSubnetID() 获取<p>子网</p>
+ * @method void setUserSubnetID(string $UserSubnetID) 设置<p>子网</p>
+ * @method string getUserSubnetId() 获取<p>子网</p>
+ * @method void setUserSubnetId(string $UserSubnetId) 设置<p>子网</p>
+ * @method string getCreateTime() 获取<p>开始时间</p>
+ * @method void setCreateTime(string $CreateTime) 设置<p>开始时间</p>
+ * @method string getExpireTime() 获取<p>到期时间</p>
+ * @method void setExpireTime(string $ExpireTime) 设置<p>到期时间</p>
+ * @method string getAccessInfo() 获取<p>访问地址</p>
+ * @method void setAccessInfo(string $AccessInfo) 设置<p>访问地址</p>
+ * @method integer getRenewFlag() 获取<p>自动续费开关，0为不自动续费，1为自动续费</p>
+ * @method void setRenewFlag(integer $RenewFlag) 设置<p>自动续费开关，0为不自动续费，1为自动续费</p>
+ * @method ChargeProperties getChargeProperties() 获取<p>计费方式</p>
+ * @method void setChargeProperties(ChargeProperties $ChargeProperties) 设置<p>计费方式</p>
+ * @method array getResources() 获取<p>资源集合</p>
+ * @method void setResources(array $Resources) 设置<p>资源集合</p>
+ * @method array getTags() 获取<p>标签列表</p>
+ * @method void setTags(array $Tags) 设置<p>标签列表</p>
+ * @method integer getStatus() 获取<p>集群状态</p>
+ * @method void setStatus(integer $Status) 设置<p>集群状态</p>
  */
 class SimpleInstanceInfo extends AbstractModel
 {
     /**
-     * @var integer ID
+     * @var integer <p>ID</p>
+     * @deprecated
      */
     public $ID;
 
     /**
-     * @var string 集群Id
+     * @var integer <p>Id</p>
+     */
+    public $Id;
+
+    /**
+     * @var string <p>集群Id</p>
      */
     public $InstanceId;
 
     /**
-     * @var string 集群名字
+     * @var string <p>集群名字</p>
      */
     public $InstanceName;
 
     /**
-     * @var string 内核版本
+     * @var string <p>内核版本</p>
      */
     public $Version;
 
     /**
-     * @var string 地域
+     * @var string <p>地域</p>
      */
     public $Region;
 
     /**
-     * @var string 地区
+     * @var string <p>地区</p>
      */
     public $Zone;
 
     /**
-     * @var string 私有网络
+     * @var string <p>私有网络</p>
+     * @deprecated
      */
     public $UserVPCID;
 
     /**
-     * @var string 子网
+     * @var string <p>私有网络</p>
+     */
+    public $UserVPCId;
+
+    /**
+     * @var string <p>子网</p>
+     * @deprecated
      */
     public $UserSubnetID;
 
     /**
-     * @var string 开始时间
+     * @var string <p>子网</p>
+     */
+    public $UserSubnetId;
+
+    /**
+     * @var string <p>开始时间</p>
      */
     public $CreateTime;
 
     /**
-     * @var string 到期时间
+     * @var string <p>到期时间</p>
      */
     public $ExpireTime;
 
     /**
-     * @var string 访问地址
+     * @var string <p>访问地址</p>
      */
     public $AccessInfo;
 
     /**
-     * @var integer 自动续费开关，0为不自动续费，1为自动续费
+     * @var integer <p>自动续费开关，0为不自动续费，1为自动续费</p>
      */
     public $RenewFlag;
 
     /**
-     * @var ChargeProperties 计费方式
+     * @var ChargeProperties <p>计费方式</p>
      */
     public $ChargeProperties;
 
     /**
-     * @var array 资源集合
+     * @var array <p>资源集合</p>
      */
     public $Resources;
 
     /**
-     * @var array 标签列表
+     * @var array <p>标签列表</p>
      */
     public $Tags;
 
     /**
-     * @var integer 集群状态
+     * @var integer <p>集群状态</p>
      */
     public $Status;
 
     /**
-     * @param integer $ID ID
-     * @param string $InstanceId 集群Id
-     * @param string $InstanceName 集群名字
-     * @param string $Version 内核版本
-     * @param string $Region 地域
-     * @param string $Zone 地区
-     * @param string $UserVPCID 私有网络
-     * @param string $UserSubnetID 子网
-     * @param string $CreateTime 开始时间
-     * @param string $ExpireTime 到期时间
-     * @param string $AccessInfo 访问地址
-     * @param integer $RenewFlag 自动续费开关，0为不自动续费，1为自动续费
-     * @param ChargeProperties $ChargeProperties 计费方式
-     * @param array $Resources 资源集合
-     * @param array $Tags 标签列表
-     * @param integer $Status 集群状态
+     * @param integer $ID <p>ID</p>
+     * @param integer $Id <p>Id</p>
+     * @param string $InstanceId <p>集群Id</p>
+     * @param string $InstanceName <p>集群名字</p>
+     * @param string $Version <p>内核版本</p>
+     * @param string $Region <p>地域</p>
+     * @param string $Zone <p>地区</p>
+     * @param string $UserVPCID <p>私有网络</p>
+     * @param string $UserVPCId <p>私有网络</p>
+     * @param string $UserSubnetID <p>子网</p>
+     * @param string $UserSubnetId <p>子网</p>
+     * @param string $CreateTime <p>开始时间</p>
+     * @param string $ExpireTime <p>到期时间</p>
+     * @param string $AccessInfo <p>访问地址</p>
+     * @param integer $RenewFlag <p>自动续费开关，0为不自动续费，1为自动续费</p>
+     * @param ChargeProperties $ChargeProperties <p>计费方式</p>
+     * @param array $Resources <p>资源集合</p>
+     * @param array $Tags <p>标签列表</p>
+     * @param integer $Status <p>集群状态</p>
      */
     function __construct()
     {
@@ -168,6 +195,10 @@ class SimpleInstanceInfo extends AbstractModel
         }
         if (array_key_exists("ID",$param) and $param["ID"] !== null) {
             $this->ID = $param["ID"];
+        }
+
+        if (array_key_exists("Id",$param) and $param["Id"] !== null) {
+            $this->Id = $param["Id"];
         }
 
         if (array_key_exists("InstanceId",$param) and $param["InstanceId"] !== null) {
@@ -194,8 +225,16 @@ class SimpleInstanceInfo extends AbstractModel
             $this->UserVPCID = $param["UserVPCID"];
         }
 
+        if (array_key_exists("UserVPCId",$param) and $param["UserVPCId"] !== null) {
+            $this->UserVPCId = $param["UserVPCId"];
+        }
+
         if (array_key_exists("UserSubnetID",$param) and $param["UserSubnetID"] !== null) {
             $this->UserSubnetID = $param["UserSubnetID"];
+        }
+
+        if (array_key_exists("UserSubnetId",$param) and $param["UserSubnetId"] !== null) {
+            $this->UserSubnetId = $param["UserSubnetId"];
         }
 
         if (array_key_exists("CreateTime",$param) and $param["CreateTime"] !== null) {

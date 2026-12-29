@@ -32,14 +32,14 @@ use TencentCloud\Common\AbstractModel;
  * @method void setStartDate(string $StartDate) 设置<p>费用起始日期，格式yyyy-MM-dd</p>
  * @method string getEndDate() 获取<p>费用结束日期，格式yyyy-MM-dd，目前与StartDate相等</p>
  * @method void setEndDate(string $EndDate) 设置<p>费用结束日期，格式yyyy-MM-dd，目前与StartDate相等</p>
- * @method float getSpCoveredAmount() 获取<p>节省计划覆盖金额（即节省计划支付金额）</p>
- * @method void setSpCoveredAmount(float $SpCoveredAmount) 设置<p>节省计划覆盖金额（即节省计划支付金额）</p>
- * @method float getSpUncoveredAmount() 获取<p>节省计划未覆盖金额（即优惠后总价）</p>
- * @method void setSpUncoveredAmount(float $SpUncoveredAmount) 设置<p>节省计划未覆盖金额（即优惠后总价）</p>
- * @method float getTotalRealAmount() 获取<p>总支出（即节省计划未覆盖金额 + 节省计划覆盖金额）</p>
- * @method void setTotalRealAmount(float $TotalRealAmount) 设置<p>总支出（即节省计划未覆盖金额 + 节省计划覆盖金额）</p>
- * @method float getExpectedAmount() 获取<p>按量计费预期金额（即折前价 * 折扣）</p>
- * @method void setExpectedAmount(float $ExpectedAmount) 设置<p>按量计费预期金额（即折前价 * 折扣）</p>
+ * @method float getSpCoveredAmount() 获取<p>节省计划覆盖金额（即节省计划支付金额）</p><p>单位：元</p>
+ * @method void setSpCoveredAmount(float $SpCoveredAmount) 设置<p>节省计划覆盖金额（即节省计划支付金额）</p><p>单位：元</p>
+ * @method float getSpUncoveredAmount() 获取<p>节省计划未覆盖金额（即优惠后总价）</p><p>单位：元</p>
+ * @method void setSpUncoveredAmount(float $SpUncoveredAmount) 设置<p>节省计划未覆盖金额（即优惠后总价）</p><p>单位：元</p>
+ * @method float getTotalRealAmount() 获取<p>总支出（即节省计划未覆盖金额 + 节省计划覆盖金额）</p><p>单位：元</p>
+ * @method void setTotalRealAmount(float $TotalRealAmount) 设置<p>总支出（即节省计划未覆盖金额 + 节省计划覆盖金额）</p><p>单位：元</p>
+ * @method float getExpectedAmount() 获取<p>按量计费预期金额（即折前价 * 折扣）</p><p>单位：元</p>
+ * @method void setExpectedAmount(float $ExpectedAmount) 设置<p>按量计费预期金额（即折前价 * 折扣）</p><p>单位：元</p>
  * @method float getSpCoverage() 获取<p>覆盖率结果，取值为百分比值，取值范围[0,100]</p>
  * @method void setSpCoverage(float $SpCoverage) 设置<p>覆盖率结果，取值为百分比值，取值范围[0,100]</p>
  * @method string getPayerUinName() 获取<p>支付者昵称</p>
@@ -92,22 +92,22 @@ class SavingPlanCoverageDetail extends AbstractModel
     public $EndDate;
 
     /**
-     * @var float <p>节省计划覆盖金额（即节省计划支付金额）</p>
+     * @var float <p>节省计划覆盖金额（即节省计划支付金额）</p><p>单位：元</p>
      */
     public $SpCoveredAmount;
 
     /**
-     * @var float <p>节省计划未覆盖金额（即优惠后总价）</p>
+     * @var float <p>节省计划未覆盖金额（即优惠后总价）</p><p>单位：元</p>
      */
     public $SpUncoveredAmount;
 
     /**
-     * @var float <p>总支出（即节省计划未覆盖金额 + 节省计划覆盖金额）</p>
+     * @var float <p>总支出（即节省计划未覆盖金额 + 节省计划覆盖金额）</p><p>单位：元</p>
      */
     public $TotalRealAmount;
 
     /**
-     * @var float <p>按量计费预期金额（即折前价 * 折扣）</p>
+     * @var float <p>按量计费预期金额（即折前价 * 折扣）</p><p>单位：元</p>
      */
     public $ExpectedAmount;
 
@@ -163,10 +163,10 @@ class SavingPlanCoverageDetail extends AbstractModel
      * @param string $SubProductCode <p>子产品编码</p>
      * @param string $StartDate <p>费用起始日期，格式yyyy-MM-dd</p>
      * @param string $EndDate <p>费用结束日期，格式yyyy-MM-dd，目前与StartDate相等</p>
-     * @param float $SpCoveredAmount <p>节省计划覆盖金额（即节省计划支付金额）</p>
-     * @param float $SpUncoveredAmount <p>节省计划未覆盖金额（即优惠后总价）</p>
-     * @param float $TotalRealAmount <p>总支出（即节省计划未覆盖金额 + 节省计划覆盖金额）</p>
-     * @param float $ExpectedAmount <p>按量计费预期金额（即折前价 * 折扣）</p>
+     * @param float $SpCoveredAmount <p>节省计划覆盖金额（即节省计划支付金额）</p><p>单位：元</p>
+     * @param float $SpUncoveredAmount <p>节省计划未覆盖金额（即优惠后总价）</p><p>单位：元</p>
+     * @param float $TotalRealAmount <p>总支出（即节省计划未覆盖金额 + 节省计划覆盖金额）</p><p>单位：元</p>
+     * @param float $ExpectedAmount <p>按量计费预期金额（即折前价 * 折扣）</p><p>单位：元</p>
      * @param float $SpCoverage <p>覆盖率结果，取值为百分比值，取值范围[0,100]</p>
      * @param string $PayerUinName <p>支付者昵称</p>
      * @param string $OwnerUinName <p>使用者昵称</p>

@@ -24,22 +24,22 @@ use TencentCloud\Common\AbstractModel;
  * @method void setRegionId(string $RegionId) 设置<p>地域ID</p>
  * @method string getRegionName() 获取<p>地域名称</p>
  * @method void setRegionName(string $RegionName) 设置<p>地域名称</p>
- * @method string getRealTotalCost() 获取<p>折后总价</p>
- * @method void setRealTotalCost(string $RealTotalCost) 设置<p>折后总价</p>
+ * @method string getRealTotalCost() 获取<p>折后总价，单位：元</p>
+ * @method void setRealTotalCost(string $RealTotalCost) 设置<p>折后总价，单位：元</p>
  * @method ConsumptionSummaryTrend getTrend() 获取<p>趋势</p>
  * @method void setTrend(ConsumptionSummaryTrend $Trend) 设置<p>趋势</p>
  * @method array getBusiness() 获取<p>产品消费详情</p>
  * @method void setBusiness(array $Business) 设置<p>产品消费详情</p>
- * @method string getCashPayAmount() 获取<p>现金</p>
- * @method void setCashPayAmount(string $CashPayAmount) 设置<p>现金</p>
- * @method string getVoucherPayAmount() 获取<p>代金券</p>
- * @method void setVoucherPayAmount(string $VoucherPayAmount) 设置<p>代金券</p>
- * @method string getIncentivePayAmount() 获取<p>赠送金</p>
- * @method void setIncentivePayAmount(string $IncentivePayAmount) 设置<p>赠送金</p>
- * @method string getTransferPayAmount() 获取<p>分成金</p>
- * @method void setTransferPayAmount(string $TransferPayAmount) 设置<p>分成金</p>
- * @method string getLeftRealTotalCost() 获取<p>待分摊金额</p><p>剩余待分摊的折后总金额</p>
- * @method void setLeftRealTotalCost(string $LeftRealTotalCost) 设置<p>待分摊金额</p><p>剩余待分摊的折后总金额</p>
+ * @method string getCashPayAmount() 获取<p>现金，单位：元</p>
+ * @method void setCashPayAmount(string $CashPayAmount) 设置<p>现金，单位：元</p>
+ * @method string getVoucherPayAmount() 获取<p>代金券，单位：元</p>
+ * @method void setVoucherPayAmount(string $VoucherPayAmount) 设置<p>代金券，单位：元</p>
+ * @method string getIncentivePayAmount() 获取<p>赠送金，单位：元</p>
+ * @method void setIncentivePayAmount(string $IncentivePayAmount) 设置<p>赠送金，单位：元</p>
+ * @method string getTransferPayAmount() 获取<p>分成金，单位：元</p>
+ * @method void setTransferPayAmount(string $TransferPayAmount) 设置<p>分成金，单位：元</p>
+ * @method string getLeftRealTotalCost() 获取<p>待分摊金额，单位：元</p><p>剩余待分摊的折后总金额</p>
+ * @method void setLeftRealTotalCost(string $LeftRealTotalCost) 设置<p>待分摊金额，单位：元</p><p>剩余待分摊的折后总金额</p>
  */
 class ConsumptionRegionSummaryDataItem extends AbstractModel
 {
@@ -54,7 +54,7 @@ class ConsumptionRegionSummaryDataItem extends AbstractModel
     public $RegionName;
 
     /**
-     * @var string <p>折后总价</p>
+     * @var string <p>折后总价，单位：元</p>
      */
     public $RealTotalCost;
 
@@ -69,41 +69,41 @@ class ConsumptionRegionSummaryDataItem extends AbstractModel
     public $Business;
 
     /**
-     * @var string <p>现金</p>
+     * @var string <p>现金，单位：元</p>
      */
     public $CashPayAmount;
 
     /**
-     * @var string <p>代金券</p>
+     * @var string <p>代金券，单位：元</p>
      */
     public $VoucherPayAmount;
 
     /**
-     * @var string <p>赠送金</p>
+     * @var string <p>赠送金，单位：元</p>
      */
     public $IncentivePayAmount;
 
     /**
-     * @var string <p>分成金</p>
+     * @var string <p>分成金，单位：元</p>
      */
     public $TransferPayAmount;
 
     /**
-     * @var string <p>待分摊金额</p><p>剩余待分摊的折后总金额</p>
+     * @var string <p>待分摊金额，单位：元</p><p>剩余待分摊的折后总金额</p>
      */
     public $LeftRealTotalCost;
 
     /**
      * @param string $RegionId <p>地域ID</p>
      * @param string $RegionName <p>地域名称</p>
-     * @param string $RealTotalCost <p>折后总价</p>
+     * @param string $RealTotalCost <p>折后总价，单位：元</p>
      * @param ConsumptionSummaryTrend $Trend <p>趋势</p>
      * @param array $Business <p>产品消费详情</p>
-     * @param string $CashPayAmount <p>现金</p>
-     * @param string $VoucherPayAmount <p>代金券</p>
-     * @param string $IncentivePayAmount <p>赠送金</p>
-     * @param string $TransferPayAmount <p>分成金</p>
-     * @param string $LeftRealTotalCost <p>待分摊金额</p><p>剩余待分摊的折后总金额</p>
+     * @param string $CashPayAmount <p>现金，单位：元</p>
+     * @param string $VoucherPayAmount <p>代金券，单位：元</p>
+     * @param string $IncentivePayAmount <p>赠送金，单位：元</p>
+     * @param string $TransferPayAmount <p>分成金，单位：元</p>
+     * @param string $LeftRealTotalCost <p>待分摊金额，单位：元</p><p>剩余待分摊的折后总金额</p>
      */
     function __construct()
     {

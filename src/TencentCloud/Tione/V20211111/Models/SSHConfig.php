@@ -44,6 +44,14 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setPodSSHInfo(PodSSHInfo $PodSSHInfo) 设置<p>POD访问信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method array getVpcSSHInfoList() 获取<p>VPC内访问信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setVpcSSHInfoList(array $VpcSSHInfoList) 设置<p>VPC内访问信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getSSHUserName() 获取<p>SSH登陆时系统用户名称</p>
+ * @method void setSSHUserName(string $SSHUserName) 设置<p>SSH登陆时系统用户名称</p>
+ * @method string getIP() 获取<p>共享网关SSH登陆IP</p>
+ * @method void setIP(string $IP) 设置<p>共享网关SSH登陆IP</p>
  * @method array getUserCredentialIdList() 获取<p>SSH凭证列表</p>
  * @method void setUserCredentialIdList(array $UserCredentialIdList) 设置<p>SSH凭证列表</p>
  * @method boolean getDisableSharedPublicAccess() 获取<p>是否关闭 SSH 共享公网访问。仅在 SSHConfig.Enable=true 时生效。false 或未传表示使用共享公网入口；true 表示只开启任务 SSH，不申请共享公网入口。</p><p>默认值：false</p>
@@ -88,6 +96,22 @@ class SSHConfig extends AbstractModel
     public $PodSSHInfo;
 
     /**
+     * @var array <p>VPC内访问信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $VpcSSHInfoList;
+
+    /**
+     * @var string <p>SSH登陆时系统用户名称</p>
+     */
+    public $SSHUserName;
+
+    /**
+     * @var string <p>共享网关SSH登陆IP</p>
+     */
+    public $IP;
+
+    /**
      * @var array <p>SSH凭证列表</p>
      */
     public $UserCredentialIdList;
@@ -110,6 +134,10 @@ class SSHConfig extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param PodSSHInfo $PodSSHInfo <p>POD访问信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $VpcSSHInfoList <p>VPC内访问信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $SSHUserName <p>SSH登陆时系统用户名称</p>
+     * @param string $IP <p>共享网关SSH登陆IP</p>
      * @param array $UserCredentialIdList <p>SSH凭证列表</p>
      * @param boolean $DisableSharedPublicAccess <p>是否关闭 SSH 共享公网访问。仅在 SSHConfig.Enable=true 时生效。false 或未传表示使用共享公网入口；true 表示只开启任务 SSH，不申请共享公网入口。</p><p>默认值：false</p>
      */
@@ -149,6 +177,23 @@ class SSHConfig extends AbstractModel
         if (array_key_exists("PodSSHInfo",$param) and $param["PodSSHInfo"] !== null) {
             $this->PodSSHInfo = new PodSSHInfo();
             $this->PodSSHInfo->deserialize($param["PodSSHInfo"]);
+        }
+
+        if (array_key_exists("VpcSSHInfoList",$param) and $param["VpcSSHInfoList"] !== null) {
+            $this->VpcSSHInfoList = [];
+            foreach ($param["VpcSSHInfoList"] as $key => $value){
+                $obj = new VpcSSHInfo();
+                $obj->deserialize($value);
+                array_push($this->VpcSSHInfoList, $obj);
+            }
+        }
+
+        if (array_key_exists("SSHUserName",$param) and $param["SSHUserName"] !== null) {
+            $this->SSHUserName = $param["SSHUserName"];
+        }
+
+        if (array_key_exists("IP",$param) and $param["IP"] !== null) {
+            $this->IP = $param["IP"];
         }
 
         if (array_key_exists("UserCredentialIdList",$param) and $param["UserCredentialIdList"] !== null) {

@@ -20,262 +20,272 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 云原生实例详情
  *
- * @method integer getID() 获取ID值
- * @method void setID(integer $ID) 设置ID值
- * @method string getInstanceType() 获取内核版本类型
- * @method void setInstanceType(string $InstanceType) 设置内核版本类型
- * @method string getInstanceName() 获取集群名字
- * @method void setInstanceName(string $InstanceName) 设置集群名字
- * @method string getStatus() 获取集群状态
- * @method void setStatus(string $Status) 设置集群状态
- * @method string getStatusDesc() 获取集群状态详情
- * @method void setStatusDesc(string $StatusDesc) 设置集群状态详情
- * @method InstanceStateInfo getInstanceStateInfo() 获取集群状态信息
+ * @method integer getID() 获取<p>ID值</p>
+ * @method void setID(integer $ID) 设置<p>ID值</p>
+ * @method integer getId() 获取<p>Id</p>
+ * @method void setId(integer $Id) 设置<p>Id</p>
+ * @method string getInstanceType() 获取<p>内核版本类型</p>
+ * @method void setInstanceType(string $InstanceType) 设置<p>内核版本类型</p>
+ * @method string getInstanceName() 获取<p>集群名字</p>
+ * @method void setInstanceName(string $InstanceName) 设置<p>集群名字</p>
+ * @method string getStatus() 获取<p>集群状态</p>
+ * @method void setStatus(string $Status) 设置<p>集群状态</p>
+ * @method string getStatusDesc() 获取<p>集群状态详情</p>
+ * @method void setStatusDesc(string $StatusDesc) 设置<p>集群状态详情</p>
+ * @method InstanceStateInfo getInstanceStateInfo() 获取<p>集群状态信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setInstanceStateInfo(InstanceStateInfo $InstanceStateInfo) 设置集群状态信息
+ * @method void setInstanceStateInfo(InstanceStateInfo $InstanceStateInfo) 设置<p>集群状态信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getInstanceID() 获取集群id
- * @method void setInstanceID(string $InstanceID) 设置集群id
- * @method string getCreateTime() 获取创建时间
- * @method void setCreateTime(string $CreateTime) 设置创建时间
- * @method string getRegion() 获取地域
- * @method void setRegion(string $Region) 设置地域
- * @method string getZone() 获取地区
- * @method void setZone(string $Zone) 设置地区
- * @method string getRegionDesc() 获取地域详情
- * @method void setRegionDesc(string $RegionDesc) 设置地域详情
- * @method string getZoneDesc() 获取地区详情
- * @method void setZoneDesc(string $ZoneDesc) 设置地区详情
- * @method array getTags() 获取标签
- * @method void setTags(array $Tags) 设置标签
- * @method string getVersion() 获取内核版本
- * @method void setVersion(string $Version) 设置内核版本
- * @method string getCharset() 获取字符集
- * @method void setCharset(string $Charset) 设置字符集
- * @method array getCNNodes() 获取CN节点列表
- * @method void setCNNodes(array $CNNodes) 设置CN节点列表
- * @method array getDNNodes() 获取DN节点列表
- * @method void setDNNodes(array $DNNodes) 设置DN节点列表
- * @method integer getRegionId() 获取地域id
- * @method void setRegionId(integer $RegionId) 设置地域id
- * @method integer getZoneId() 获取地区id
- * @method void setZoneId(integer $ZoneId) 设置地区id
- * @method string getVpcId() 获取私有网络
- * @method void setVpcId(string $VpcId) 设置私有网络
- * @method string getSubnetId() 获取子网
- * @method void setSubnetId(string $SubnetId) 设置子网
- * @method string getExpireTime() 获取过期时间
- * @method void setExpireTime(string $ExpireTime) 设置过期时间
- * @method string getPayMode() 获取计费方式
- * @method void setPayMode(string $PayMode) 设置计费方式
- * @method boolean getRenewFlag() 获取自动续费
- * @method void setRenewFlag(boolean $RenewFlag) 设置自动续费
- * @method string getInstanceId() 获取集群id
- * @method void setInstanceId(string $InstanceId) 设置集群id
- * @method array getAccessDetails() 获取访问信息
- * @method void setAccessDetails(array $AccessDetails) 设置访问信息
- * @method integer getIsAz() 获取集群是否跨az，为0不跨az；为1跨az
- * @method void setIsAz(integer $IsAz) 设置集群是否跨az，为0不跨az；为1跨az
- * @method string getSecondaryZone() 获取备可用区
- * @method void setSecondaryZone(string $SecondaryZone) 设置备可用区
- * @method string getSecondarySubnet() 获取备子网
- * @method void setSecondarySubnet(string $SecondarySubnet) 设置备子网
- * @method string getAccessInfo() 获取访问信息
- * @method void setAccessInfo(string $AccessInfo) 设置访问信息
- * @method array getGTMNodes() 获取GTM节点信息
- * @method void setGTMNodes(array $GTMNodes) 设置GTM节点信息
+ * @method string getInstanceID() 获取<p>集群id</p>
+ * @method void setInstanceID(string $InstanceID) 设置<p>集群id</p>
+ * @method string getCreateTime() 获取<p>创建时间</p>
+ * @method void setCreateTime(string $CreateTime) 设置<p>创建时间</p>
+ * @method string getRegion() 获取<p>地域</p>
+ * @method void setRegion(string $Region) 设置<p>地域</p>
+ * @method string getZone() 获取<p>地区</p>
+ * @method void setZone(string $Zone) 设置<p>地区</p>
+ * @method string getRegionDesc() 获取<p>地域详情</p>
+ * @method void setRegionDesc(string $RegionDesc) 设置<p>地域详情</p>
+ * @method string getZoneDesc() 获取<p>地区详情</p>
+ * @method void setZoneDesc(string $ZoneDesc) 设置<p>地区详情</p>
+ * @method array getTags() 获取<p>标签</p>
+ * @method void setTags(array $Tags) 设置<p>标签</p>
+ * @method string getVersion() 获取<p>内核版本</p>
+ * @method void setVersion(string $Version) 设置<p>内核版本</p>
+ * @method string getCharset() 获取<p>字符集</p>
+ * @method void setCharset(string $Charset) 设置<p>字符集</p>
+ * @method array getCNNodes() 获取<p>CN节点列表</p>
+ * @method void setCNNodes(array $CNNodes) 设置<p>CN节点列表</p>
+ * @method array getDNNodes() 获取<p>DN节点列表</p>
+ * @method void setDNNodes(array $DNNodes) 设置<p>DN节点列表</p>
+ * @method integer getRegionId() 获取<p>地域id</p>
+ * @method void setRegionId(integer $RegionId) 设置<p>地域id</p>
+ * @method integer getZoneId() 获取<p>地区id</p>
+ * @method void setZoneId(integer $ZoneId) 设置<p>地区id</p>
+ * @method string getVpcId() 获取<p>私有网络</p>
+ * @method void setVpcId(string $VpcId) 设置<p>私有网络</p>
+ * @method string getSubnetId() 获取<p>子网</p>
+ * @method void setSubnetId(string $SubnetId) 设置<p>子网</p>
+ * @method string getExpireTime() 获取<p>过期时间</p>
+ * @method void setExpireTime(string $ExpireTime) 设置<p>过期时间</p>
+ * @method string getPayMode() 获取<p>计费方式</p>
+ * @method void setPayMode(string $PayMode) 设置<p>计费方式</p>
+ * @method boolean getRenewFlag() 获取<p>自动续费</p>
+ * @method void setRenewFlag(boolean $RenewFlag) 设置<p>自动续费</p>
+ * @method string getInstanceId() 获取<p>集群id</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>集群id</p>
+ * @method array getAccessDetails() 获取<p>访问信息</p>
+ * @method void setAccessDetails(array $AccessDetails) 设置<p>访问信息</p>
+ * @method integer getIsAz() 获取<p>集群是否跨az，为0不跨az；为1跨az</p>
+ * @method void setIsAz(integer $IsAz) 设置<p>集群是否跨az，为0不跨az；为1跨az</p>
+ * @method string getSecondaryZone() 获取<p>备可用区</p>
+ * @method void setSecondaryZone(string $SecondaryZone) 设置<p>备可用区</p>
+ * @method string getSecondarySubnet() 获取<p>备子网</p>
+ * @method void setSecondarySubnet(string $SecondarySubnet) 设置<p>备子网</p>
+ * @method string getAccessInfo() 获取<p>访问信息</p>
+ * @method void setAccessInfo(string $AccessInfo) 设置<p>访问信息</p>
+ * @method array getGTMNodes() 获取<p>GTM节点信息</p>
+ * @method void setGTMNodes(array $GTMNodes) 设置<p>GTM节点信息</p>
  */
 class InstanceInfo extends AbstractModel
 {
     /**
-     * @var integer ID值
+     * @var integer <p>ID值</p>
+     * @deprecated
      */
     public $ID;
 
     /**
-     * @var string 内核版本类型
+     * @var integer <p>Id</p>
+     */
+    public $Id;
+
+    /**
+     * @var string <p>内核版本类型</p>
      */
     public $InstanceType;
 
     /**
-     * @var string 集群名字
+     * @var string <p>集群名字</p>
      */
     public $InstanceName;
 
     /**
-     * @var string 集群状态
+     * @var string <p>集群状态</p>
      */
     public $Status;
 
     /**
-     * @var string 集群状态详情
+     * @var string <p>集群状态详情</p>
      */
     public $StatusDesc;
 
     /**
-     * @var InstanceStateInfo 集群状态信息
+     * @var InstanceStateInfo <p>集群状态信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $InstanceStateInfo;
 
     /**
-     * @var string 集群id
+     * @var string <p>集群id</p>
+     * @deprecated
      */
     public $InstanceID;
 
     /**
-     * @var string 创建时间
+     * @var string <p>创建时间</p>
      */
     public $CreateTime;
 
     /**
-     * @var string 地域
+     * @var string <p>地域</p>
      */
     public $Region;
 
     /**
-     * @var string 地区
+     * @var string <p>地区</p>
      */
     public $Zone;
 
     /**
-     * @var string 地域详情
+     * @var string <p>地域详情</p>
      */
     public $RegionDesc;
 
     /**
-     * @var string 地区详情
+     * @var string <p>地区详情</p>
      */
     public $ZoneDesc;
 
     /**
-     * @var array 标签
+     * @var array <p>标签</p>
      */
     public $Tags;
 
     /**
-     * @var string 内核版本
+     * @var string <p>内核版本</p>
      */
     public $Version;
 
     /**
-     * @var string 字符集
+     * @var string <p>字符集</p>
      */
     public $Charset;
 
     /**
-     * @var array CN节点列表
+     * @var array <p>CN节点列表</p>
      */
     public $CNNodes;
 
     /**
-     * @var array DN节点列表
+     * @var array <p>DN节点列表</p>
      */
     public $DNNodes;
 
     /**
-     * @var integer 地域id
+     * @var integer <p>地域id</p>
      */
     public $RegionId;
 
     /**
-     * @var integer 地区id
+     * @var integer <p>地区id</p>
      */
     public $ZoneId;
 
     /**
-     * @var string 私有网络
+     * @var string <p>私有网络</p>
      */
     public $VpcId;
 
     /**
-     * @var string 子网
+     * @var string <p>子网</p>
      */
     public $SubnetId;
 
     /**
-     * @var string 过期时间
+     * @var string <p>过期时间</p>
      */
     public $ExpireTime;
 
     /**
-     * @var string 计费方式
+     * @var string <p>计费方式</p>
      */
     public $PayMode;
 
     /**
-     * @var boolean 自动续费
+     * @var boolean <p>自动续费</p>
      */
     public $RenewFlag;
 
     /**
-     * @var string 集群id
+     * @var string <p>集群id</p>
      */
     public $InstanceId;
 
     /**
-     * @var array 访问信息
+     * @var array <p>访问信息</p>
      */
     public $AccessDetails;
 
     /**
-     * @var integer 集群是否跨az，为0不跨az；为1跨az
+     * @var integer <p>集群是否跨az，为0不跨az；为1跨az</p>
      */
     public $IsAz;
 
     /**
-     * @var string 备可用区
+     * @var string <p>备可用区</p>
      */
     public $SecondaryZone;
 
     /**
-     * @var string 备子网
+     * @var string <p>备子网</p>
      */
     public $SecondarySubnet;
 
     /**
-     * @var string 访问信息
+     * @var string <p>访问信息</p>
      */
     public $AccessInfo;
 
     /**
-     * @var array GTM节点信息
+     * @var array <p>GTM节点信息</p>
      */
     public $GTMNodes;
 
     /**
-     * @param integer $ID ID值
-     * @param string $InstanceType 内核版本类型
-     * @param string $InstanceName 集群名字
-     * @param string $Status 集群状态
-     * @param string $StatusDesc 集群状态详情
-     * @param InstanceStateInfo $InstanceStateInfo 集群状态信息
+     * @param integer $ID <p>ID值</p>
+     * @param integer $Id <p>Id</p>
+     * @param string $InstanceType <p>内核版本类型</p>
+     * @param string $InstanceName <p>集群名字</p>
+     * @param string $Status <p>集群状态</p>
+     * @param string $StatusDesc <p>集群状态详情</p>
+     * @param InstanceStateInfo $InstanceStateInfo <p>集群状态信息</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $InstanceID 集群id
-     * @param string $CreateTime 创建时间
-     * @param string $Region 地域
-     * @param string $Zone 地区
-     * @param string $RegionDesc 地域详情
-     * @param string $ZoneDesc 地区详情
-     * @param array $Tags 标签
-     * @param string $Version 内核版本
-     * @param string $Charset 字符集
-     * @param array $CNNodes CN节点列表
-     * @param array $DNNodes DN节点列表
-     * @param integer $RegionId 地域id
-     * @param integer $ZoneId 地区id
-     * @param string $VpcId 私有网络
-     * @param string $SubnetId 子网
-     * @param string $ExpireTime 过期时间
-     * @param string $PayMode 计费方式
-     * @param boolean $RenewFlag 自动续费
-     * @param string $InstanceId 集群id
-     * @param array $AccessDetails 访问信息
-     * @param integer $IsAz 集群是否跨az，为0不跨az；为1跨az
-     * @param string $SecondaryZone 备可用区
-     * @param string $SecondarySubnet 备子网
-     * @param string $AccessInfo 访问信息
-     * @param array $GTMNodes GTM节点信息
+     * @param string $InstanceID <p>集群id</p>
+     * @param string $CreateTime <p>创建时间</p>
+     * @param string $Region <p>地域</p>
+     * @param string $Zone <p>地区</p>
+     * @param string $RegionDesc <p>地域详情</p>
+     * @param string $ZoneDesc <p>地区详情</p>
+     * @param array $Tags <p>标签</p>
+     * @param string $Version <p>内核版本</p>
+     * @param string $Charset <p>字符集</p>
+     * @param array $CNNodes <p>CN节点列表</p>
+     * @param array $DNNodes <p>DN节点列表</p>
+     * @param integer $RegionId <p>地域id</p>
+     * @param integer $ZoneId <p>地区id</p>
+     * @param string $VpcId <p>私有网络</p>
+     * @param string $SubnetId <p>子网</p>
+     * @param string $ExpireTime <p>过期时间</p>
+     * @param string $PayMode <p>计费方式</p>
+     * @param boolean $RenewFlag <p>自动续费</p>
+     * @param string $InstanceId <p>集群id</p>
+     * @param array $AccessDetails <p>访问信息</p>
+     * @param integer $IsAz <p>集群是否跨az，为0不跨az；为1跨az</p>
+     * @param string $SecondaryZone <p>备可用区</p>
+     * @param string $SecondarySubnet <p>备子网</p>
+     * @param string $AccessInfo <p>访问信息</p>
+     * @param array $GTMNodes <p>GTM节点信息</p>
      */
     function __construct()
     {
@@ -292,6 +302,10 @@ class InstanceInfo extends AbstractModel
         }
         if (array_key_exists("ID",$param) and $param["ID"] !== null) {
             $this->ID = $param["ID"];
+        }
+
+        if (array_key_exists("Id",$param) and $param["Id"] !== null) {
+            $this->Id = $param["Id"];
         }
 
         if (array_key_exists("InstanceType",$param) and $param["InstanceType"] !== null) {

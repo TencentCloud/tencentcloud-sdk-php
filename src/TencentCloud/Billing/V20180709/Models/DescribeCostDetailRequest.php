@@ -36,14 +36,14 @@ use TencentCloud\Common\AbstractModel;
  * @method void setProductCode(string $ProductCode) 设置<p>查询指定产品信息</p>
  * @method string getPayMode() 获取<p>付费模式 prePay/postPay</p>
  * @method void setPayMode(string $PayMode) 设置<p>付费模式 prePay/postPay</p>
- * @method string getResourceId() 获取<p>查询指定资源信息</p>
- * @method void setResourceId(string $ResourceId) 设置<p>查询指定资源信息</p>
+ * @method string getResourceId() 获取<p>资源ID，用于查询指定资源信息</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/555/41006">DescribeCostSummaryByResource</a></p><p>可通过 DescribeCostSummaryByResource 接口返回的 Data.ResourceId 获取，或在控制台资源页查看</p>
+ * @method void setResourceId(string $ResourceId) 设置<p>资源ID，用于查询指定资源信息</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/555/41006">DescribeCostSummaryByResource</a></p><p>可通过 DescribeCostSummaryByResource 接口返回的 Data.ResourceId 获取，或在控制台资源页查看</p>
  * @method string getBusinessCode() 获取<p>产品名称代码</p>
  * @method void setBusinessCode(string $BusinessCode) 设置<p>产品名称代码</p>
  * @method string getProjectId() 获取<p>项目ID:资源所属项目ID</p>
  * @method void setProjectId(string $ProjectId) 设置<p>项目ID:资源所属项目ID</p>
- * @method string getRegionId() 获取<p>地域ID</p>
- * @method void setRegionId(string $RegionId) 设置<p>地域ID</p>
+ * @method string getRegionId() 获取<p>地域ID</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/555/41007">DescribeCostSummaryByRegion</a></p><p>可通过 DescribeCostSummaryByRegion 接口返回的 Data.RegionId 获取，或在控制台地域列表查看</p>
+ * @method void setRegionId(string $RegionId) 设置<p>地域ID</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/555/41007">DescribeCostSummaryByRegion</a></p><p>可通过 DescribeCostSummaryByRegion 接口返回的 Data.RegionId 获取，或在控制台地域列表查看</p>
  */
 class DescribeCostDetailRequest extends AbstractModel
 {
@@ -88,7 +88,7 @@ class DescribeCostDetailRequest extends AbstractModel
     public $PayMode;
 
     /**
-     * @var string <p>查询指定资源信息</p>
+     * @var string <p>资源ID，用于查询指定资源信息</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/555/41006">DescribeCostSummaryByResource</a></p><p>可通过 DescribeCostSummaryByResource 接口返回的 Data.ResourceId 获取，或在控制台资源页查看</p>
      */
     public $ResourceId;
 
@@ -103,7 +103,7 @@ class DescribeCostDetailRequest extends AbstractModel
     public $ProjectId;
 
     /**
-     * @var string <p>地域ID</p>
+     * @var string <p>地域ID</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/555/41007">DescribeCostSummaryByRegion</a></p><p>可通过 DescribeCostSummaryByRegion 接口返回的 Data.RegionId 获取，或在控制台地域列表查看</p>
      */
     public $RegionId;
 
@@ -116,10 +116,10 @@ class DescribeCostDetailRequest extends AbstractModel
      * @param string $Month <p>月份，格式为yyyy-mm，Month和BeginTime&amp;EndTime必传一个，如果有传BeginTime&amp;EndTime则Month字段无效。不能早于开通消耗账单的月份，最多可拉取18个月内的数据。</p>
      * @param string $ProductCode <p>查询指定产品信息</p>
      * @param string $PayMode <p>付费模式 prePay/postPay</p>
-     * @param string $ResourceId <p>查询指定资源信息</p>
+     * @param string $ResourceId <p>资源ID，用于查询指定资源信息</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/555/41006">DescribeCostSummaryByResource</a></p><p>可通过 DescribeCostSummaryByResource 接口返回的 Data.ResourceId 获取，或在控制台资源页查看</p>
      * @param string $BusinessCode <p>产品名称代码</p>
      * @param string $ProjectId <p>项目ID:资源所属项目ID</p>
-     * @param string $RegionId <p>地域ID</p>
+     * @param string $RegionId <p>地域ID</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/555/41007">DescribeCostSummaryByRegion</a></p><p>可通过 DescribeCostSummaryByRegion 接口返回的 Data.RegionId 获取，或在控制台地域列表查看</p>
      */
     function __construct()
     {

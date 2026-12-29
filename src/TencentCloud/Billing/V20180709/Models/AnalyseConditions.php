@@ -26,10 +26,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setProductCodes(string $ProductCodes) 设置<p>子产品名称代码</p>
  * @method string getComponentCode() 获取<p>组件类型代码</p>
  * @method void setComponentCode(string $ComponentCode) 设置<p>组件类型代码</p>
- * @method string getZoneIds() 获取<p>可用区ID：资源所属可用区ID</p>
- * @method void setZoneIds(string $ZoneIds) 设置<p>可用区ID：资源所属可用区ID</p>
- * @method string getRegionIds() 获取<p>地域ID:资源所属地域ID</p>
- * @method void setRegionIds(string $RegionIds) 设置<p>地域ID:资源所属地域ID</p>
+ * @method string getZoneIds() 获取<p>可用区ID:资源所属可用区 ID</p><p>可通过控制台「地域与可用区」页面获取</p>
+ * @method void setZoneIds(string $ZoneIds) 设置<p>可用区ID:资源所属可用区 ID</p><p>可通过控制台「地域与可用区」页面获取</p>
+ * @method string getRegionIds() 获取<p>地域 ID:资源所属地域 ID</p><p>可通过查询接口DescribeBillDetail的RegionId字段获取或控制台「地域与可用区」页面获取</p>
+ * @method void setRegionIds(string $RegionIds) 设置<p>地域 ID:资源所属地域 ID</p><p>可通过查询接口DescribeBillDetail的RegionId字段获取或控制台「地域与可用区」页面获取</p>
  * @method string getProjectIds() 获取<p>项目ID:资源所属项目ID</p>
  * @method void setProjectIds(string $ProjectIds) 设置<p>项目ID:资源所属项目ID</p>
  * @method string getPayModes() 获取<p>计费模式 prePay(表示包年包月)/postPay(表示按量计费)</p>
@@ -65,12 +65,12 @@ class AnalyseConditions extends AbstractModel
     public $ComponentCode;
 
     /**
-     * @var string <p>可用区ID：资源所属可用区ID</p>
+     * @var string <p>可用区ID:资源所属可用区 ID</p><p>可通过控制台「地域与可用区」页面获取</p>
      */
     public $ZoneIds;
 
     /**
-     * @var string <p>地域ID:资源所属地域ID</p>
+     * @var string <p>地域 ID:资源所属地域 ID</p><p>可通过查询接口DescribeBillDetail的RegionId字段获取或控制台「地域与可用区」页面获取</p>
      */
     public $RegionIds;
 
@@ -118,8 +118,8 @@ class AnalyseConditions extends AbstractModel
      * @param string $BusinessCodes <p>产品名称代码</p>
      * @param string $ProductCodes <p>子产品名称代码</p>
      * @param string $ComponentCode <p>组件类型代码</p>
-     * @param string $ZoneIds <p>可用区ID：资源所属可用区ID</p>
-     * @param string $RegionIds <p>地域ID:资源所属地域ID</p>
+     * @param string $ZoneIds <p>可用区ID:资源所属可用区 ID</p><p>可通过控制台「地域与可用区」页面获取</p>
+     * @param string $RegionIds <p>地域 ID:资源所属地域 ID</p><p>可通过查询接口DescribeBillDetail的RegionId字段获取或控制台「地域与可用区」页面获取</p>
      * @param string $ProjectIds <p>项目ID:资源所属项目ID</p>
      * @param string $PayModes <p>计费模式 prePay(表示包年包月)/postPay(表示按量计费)</p>
      * @param string $ActionTypes <p>交易类型，查询交易类型（请使用交易类型code入参）</p>

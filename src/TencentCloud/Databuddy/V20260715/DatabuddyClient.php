@@ -141,7 +141,7 @@ use TencentCloud\Databuddy\V20260715\Models as Models;
  * @method Models\GetWorkflowTaskRunResponse GetWorkflowTaskRun(Models\GetWorkflowTaskRunRequest $req) 查询任务运行详情
  * @method Models\GetWorkspaceResponse GetWorkspace(Models\GetWorkspaceRequest $req) 查询工作空间详情
  * @method Models\GrantEntityPermissionResponse GrantEntityPermission(Models\GrantEntityPermissionRequest $req) 批量授予实体操作权限
- * @method Models\KillWorkflowRunResponse KillWorkflowRun(Models\KillWorkflowRunRequest $req) 终止工作流的运行
+ * @method Models\KillWorkflowRunResponse KillWorkflowRun(Models\KillWorkflowRunRequest $req) 终止工作流的运行。WorkflowRunIds、KillAllRuns、OnlyKillPendingRuns 三者至少指定一项；同时指定时，按 WorkflowRunIds、KillAllRuns、OnlyKillPendingRuns 的顺序只取第一个生效
  * @method Models\ListAnalysisSpacesResponse ListAnalysisSpaces(Models\ListAnalysisSpacesRequest $req) 查询分析空间列表（页码分页）。企业级共享：同企业同工作空间下的成员均可见。按创建时间倒序固定排序。
  * @method Models\ListCatalogNamesResponse ListCatalogNames(Models\ListCatalogNamesRequest $req) 分页查询数据目录名称列表
  * @method Models\ListCatalogsResponse ListCatalogs(Models\ListCatalogsRequest $req) 分页获取数据目录列表

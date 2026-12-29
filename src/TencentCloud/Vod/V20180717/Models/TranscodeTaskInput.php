@@ -42,8 +42,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setOverrideParameter(OverrideTranscodeParameter $OverrideParameter) 设置<p>自定义视频转码参数。</p>
  * @method array getSubtitleInfoSet() 获取<p>字幕压制信息列表。最大可支持 2 个。</p>
  * @method void setSubtitleInfoSet(array $SubtitleInfoSet) 设置<p>字幕压制信息列表。最大可支持 2 个。</p>
- * @method string getOutputObjectPath() 获取<p>输出文件的保存路径。</p><p>需要设置OutputAsIndependentMedia=ON<br>需要与 <a href="https://cloud.tencent.com/document/product/266/126825">FileID + Path 模式</a>的应用配合使用</p>
- * @method void setOutputObjectPath(string $OutputObjectPath) 设置<p>输出文件的保存路径。</p><p>需要设置OutputAsIndependentMedia=ON<br>需要与 <a href="https://cloud.tencent.com/document/product/266/126825">FileID + Path 模式</a>的应用配合使用</p>
+ * @method string getOutputObjectPath() 获取<p>输出文件的保存路径。可以使用以下变量名：</p><ul><li><code>{inputName}</code>: 源对象文件名，不含扩展名</li><li><code>{inputFormat}</code>: 源对象文件扩展名，不含 <code>.</code></li><li><code>{format}</code>: 产物扩展名，不含 <code>.</code></li><li><code>{definition}</code>:此子任务使用的处理模板 ID</li><li><code>{inputFileId}</code>: 源媒资的 FileId</li></ul><p>需要设置OutputAsIndependentMedia=ON<br>需要与 <a href="https://cloud.tencent.com/document/product/266/126825">FileID + Path 模式</a>的应用配合使用</p>
+ * @method void setOutputObjectPath(string $OutputObjectPath) 设置<p>输出文件的保存路径。可以使用以下变量名：</p><ul><li><code>{inputName}</code>: 源对象文件名，不含扩展名</li><li><code>{inputFormat}</code>: 源对象文件扩展名，不含 <code>.</code></li><li><code>{format}</code>: 产物扩展名，不含 <code>.</code></li><li><code>{definition}</code>:此子任务使用的处理模板 ID</li><li><code>{inputFileId}</code>: 源媒资的 FileId</li></ul><p>需要设置OutputAsIndependentMedia=ON<br>需要与 <a href="https://cloud.tencent.com/document/product/266/126825">FileID + Path 模式</a>的应用配合使用</p>
  */
 class TranscodeTaskInput extends AbstractModel
 {
@@ -103,7 +103,7 @@ class TranscodeTaskInput extends AbstractModel
     public $SubtitleInfoSet;
 
     /**
-     * @var string <p>输出文件的保存路径。</p><p>需要设置OutputAsIndependentMedia=ON<br>需要与 <a href="https://cloud.tencent.com/document/product/266/126825">FileID + Path 模式</a>的应用配合使用</p>
+     * @var string <p>输出文件的保存路径。可以使用以下变量名：</p><ul><li><code>{inputName}</code>: 源对象文件名，不含扩展名</li><li><code>{inputFormat}</code>: 源对象文件扩展名，不含 <code>.</code></li><li><code>{format}</code>: 产物扩展名，不含 <code>.</code></li><li><code>{definition}</code>:此子任务使用的处理模板 ID</li><li><code>{inputFileId}</code>: 源媒资的 FileId</li></ul><p>需要设置OutputAsIndependentMedia=ON<br>需要与 <a href="https://cloud.tencent.com/document/product/266/126825">FileID + Path 模式</a>的应用配合使用</p>
      */
     public $OutputObjectPath;
 
@@ -119,7 +119,7 @@ class TranscodeTaskInput extends AbstractModel
      * @param float $EndTimeOffset <p>转码后视频的终止时间偏移，单位：秒。</p><li>不填或填0，表示转码后的视频持续到原始视频的末尾终止；</li><li>当数值大于0时（假设为 n），表示转码后的视频持续到原始视频第 n 秒时终止；</li><li>当数值小于0时（假设为 -n），表示转码后的视频持续到原始视频结束 n 秒前终止。</li>
      * @param OverrideTranscodeParameter $OverrideParameter <p>自定义视频转码参数。</p>
      * @param array $SubtitleInfoSet <p>字幕压制信息列表。最大可支持 2 个。</p>
-     * @param string $OutputObjectPath <p>输出文件的保存路径。</p><p>需要设置OutputAsIndependentMedia=ON<br>需要与 <a href="https://cloud.tencent.com/document/product/266/126825">FileID + Path 模式</a>的应用配合使用</p>
+     * @param string $OutputObjectPath <p>输出文件的保存路径。可以使用以下变量名：</p><ul><li><code>{inputName}</code>: 源对象文件名，不含扩展名</li><li><code>{inputFormat}</code>: 源对象文件扩展名，不含 <code>.</code></li><li><code>{format}</code>: 产物扩展名，不含 <code>.</code></li><li><code>{definition}</code>:此子任务使用的处理模板 ID</li><li><code>{inputFileId}</code>: 源媒资的 FileId</li></ul><p>需要设置OutputAsIndependentMedia=ON<br>需要与 <a href="https://cloud.tencent.com/document/product/266/126825">FileID + Path 模式</a>的应用配合使用</p>
      */
     function __construct()
     {

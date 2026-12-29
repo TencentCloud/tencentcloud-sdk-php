@@ -36,8 +36,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAdjustNum(string $AdjustNum) 设置调整单号
  * @method string getAdjustCompletionTime() 获取异常调整完成时间，格式：yyyy-MM-dd HH:mm:ss
  * @method void setAdjustCompletionTime(string $AdjustCompletionTime) 设置异常调整完成时间，格式：yyyy-MM-dd HH:mm:ss
- * @method float getAdjustAmount() 获取调整金额
- * @method void setAdjustAmount(float $AdjustAmount) 设置调整金额
+ * @method float getAdjustAmount() 获取<p>调整金额</p><p>单位：元</p>
+ * @method void setAdjustAmount(float $AdjustAmount) 设置<p>调整金额</p><p>单位：元</p>
  */
 class AdjustInfoDetail extends AbstractModel
 {
@@ -70,7 +70,7 @@ class AdjustInfoDetail extends AbstractModel
     public $AdjustCompletionTime;
 
     /**
-     * @var float 调整金额
+     * @var float <p>调整金额</p><p>单位：元</p>
      */
     public $AdjustAmount;
 
@@ -83,7 +83,7 @@ class AdjustInfoDetail extends AbstractModel
 重结算：reSettlement
      * @param string $AdjustNum 调整单号
      * @param string $AdjustCompletionTime 异常调整完成时间，格式：yyyy-MM-dd HH:mm:ss
-     * @param float $AdjustAmount 调整金额
+     * @param float $AdjustAmount <p>调整金额</p><p>单位：元</p>
      */
     function __construct()
     {

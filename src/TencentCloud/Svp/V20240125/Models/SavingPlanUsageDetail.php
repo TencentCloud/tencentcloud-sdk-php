@@ -32,8 +32,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPromiseAmount(string $PromiseAmount) 设置<p>累计承诺消费金额（单位：元）</p>
  * @method string getNetSavings() 获取<p>累计净节省金额（单位：元）</p>
  * @method void setNetSavings(string $NetSavings) 设置<p>累计净节省金额（单位：元）</p>
- * @method float getUtilizationRate() 获取<p>使用率</p>
- * @method void setUtilizationRate(float $UtilizationRate) 设置<p>使用率</p>
+ * @method float getUtilizationRate() 获取<p>使用率</p><p>单位：%</p><p>取值范围为[0, 100]，保留两位小数</p>
+ * @method void setUtilizationRate(float $UtilizationRate) 设置<p>使用率</p><p>单位：%</p><p>取值范围为[0, 100]，保留两位小数</p>
  * @method string getLossAmount() 获取<p>累计流失金额（单位：元）</p>
  * @method void setLossAmount(string $LossAmount) 设置<p>累计流失金额（单位：元）</p>
  * @method string getDosageAmount() 获取<p>累计按量计费预期金额（单位：元）</p>
@@ -76,7 +76,7 @@ class SavingPlanUsageDetail extends AbstractModel
     public $NetSavings;
 
     /**
-     * @var float <p>使用率</p>
+     * @var float <p>使用率</p><p>单位：%</p><p>取值范围为[0, 100]，保留两位小数</p>
      */
     public $UtilizationRate;
 
@@ -107,7 +107,7 @@ class SavingPlanUsageDetail extends AbstractModel
      * @param string $DeductAmount <p>累计抵扣的金额（单位：元）</p>
      * @param string $PromiseAmount <p>累计承诺消费金额（单位：元）</p>
      * @param string $NetSavings <p>累计净节省金额（单位：元）</p>
-     * @param float $UtilizationRate <p>使用率</p>
+     * @param float $UtilizationRate <p>使用率</p><p>单位：%</p><p>取值范围为[0, 100]，保留两位小数</p>
      * @param string $LossAmount <p>累计流失金额（单位：元）</p>
      * @param string $DosageAmount <p>累计按量计费预期金额（单位：元）</p>
      * @param string $CostAmount <p>累计成本金额（单位：元）</p>

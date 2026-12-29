@@ -74,6 +74,7 @@ use TencentCloud\Cbs\V20170312\Models as Models;
 
 *  支持批量操作。如果多个定期快照策略存在无法删除的，则操作不执行，以特定错误码返回。
  * @method Models\DeleteDiskBackupsResponse DeleteDiskBackups(Models\DeleteDiskBackupsRequest $req) 批量删除指定的云硬盘备份点。
+ * @method Models\DeleteDiskSecurityConfigurationsResponse DeleteDiskSecurityConfigurations(Models\DeleteDiskSecurityConfigurationsRequest $req) 本接口(DeleteDiskSecurityConfigurations)用于删除用户云盘安全配置
  * @method Models\DeleteSnapshotGroupResponse DeleteSnapshotGroup(Models\DeleteSnapshotGroupRequest $req) 本接口（DeleteSnapshotGroup）用于删除快照组，一次调用仅支持删除一个快照组。
 * 默认会删除快照组内的所有快照；
 * 如果快照组内的快照有关联镜像，则删除失败，所有快照均不会删除；如果需要同时删除快照绑定的镜像，可传入参数DeleteBindImages等于true。
@@ -92,6 +93,7 @@ use TencentCloud\Cbs\V20170312\Models as Models;
 根据备份点ID、创建备份点的云硬盘ID、创建备份点的云硬盘类型等对结果进行过滤，不同条件之间为与(AND)的关系，过滤信息详细请见过滤器Filter。
 如果参数为空，返回当前用户一定数量（Limit所指定的数量，默认为20）的备份点列表。
  * @method Models\DescribeDiskConfigQuotaResponse DescribeDiskConfigQuota(Models\DescribeDiskConfigQuotaRequest $req) 本接口（DescribeDiskConfigQuota）用于查询云硬盘配额。
+ * @method Models\DescribeDiskSecurityConfigurationsResponse DescribeDiskSecurityConfigurations(Models\DescribeDiskSecurityConfigurationsRequest $req) 本接口(DescribeDiskSecurityConfigurations)用来查询用户云硬盘安全配置
  * @method Models\DescribeDiskStoragePoolResponse DescribeDiskStoragePool(Models\DescribeDiskStoragePoolRequest $req) 本接口（DescribeDiskStoragePool）查询用户的云硬盘独享集群列表。
 
 * 可以根据独享集群ID(CdcId)、可用区(zone)等信息来查询和过滤云硬盘独享集群详细信息，不同的过滤条件之间为与(AND)的关系，过滤信息详细请见过滤器`Filter`。
@@ -152,6 +154,7 @@ use TencentCloud\Cbs\V20170312\Models as Models;
  * @method Models\ModifyDiskExtraPerformanceResponse ModifyDiskExtraPerformance(Models\ModifyDiskExtraPerformanceRequest $req) 本接口（ModifyDiskExtraPerformance）用于调整云硬盘额外的性能。
 
 * 目前仅支持增强型SSD云硬盘(CLOUD_HSSD)和极速型SSD云硬盘（CLOUD_TSSD）。
+ * @method Models\ModifyDiskSecurityConfigurationsResponse ModifyDiskSecurityConfigurations(Models\ModifyDiskSecurityConfigurationsRequest $req) 本接口(ModifyDiskSecurityConfigurations)用于修改云硬盘安全配置
  * @method Models\ModifyDisksChargeTypeResponse ModifyDisksChargeType(Models\ModifyDisksChargeTypeRequest $req) 本接口 (ModifyDisksChargeType) 用于切换云硬盘的计费模式。
 
 非弹性云硬盘不支持此接口，请通过修改实例计费模式接口将实例连同非弹性云硬盘一起转换。

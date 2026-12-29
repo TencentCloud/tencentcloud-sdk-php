@@ -34,6 +34,14 @@ use TencentCloud\Common\AbstractModel;
  * @method void setInstanceDesc(string $InstanceDesc) 设置<p>实例描述</p>
  * @method string getGrafanaDashboardURL() 获取<p>dashboard 的 URL</p>
  * @method void setGrafanaDashboardURL(string $GrafanaDashboardURL) 设置<p>dashboard 的 URL</p>
+ * @method string getMonitorName() 获取<p>Target名</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setMonitorName(string $MonitorName) 设置<p>Target名</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getMonitorType() 获取<p>监控类型。值包括 PodMonitor、ServiceMonitor、Probe、RawJob</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setMonitorType(string $MonitorType) 设置<p>监控类型。值包括 PodMonitor、ServiceMonitor、Probe、RawJob</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class IntegrationConfiguration extends AbstractModel
 {
@@ -73,6 +81,18 @@ class IntegrationConfiguration extends AbstractModel
     public $GrafanaDashboardURL;
 
     /**
+     * @var string <p>Target名</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $MonitorName;
+
+    /**
+     * @var string <p>监控类型。值包括 PodMonitor、ServiceMonitor、Probe、RawJob</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $MonitorType;
+
+    /**
      * @param string $Name <p>名字</p>
      * @param string $Kind <p>类型</p>
      * @param string $Content <p>内容</p>
@@ -80,6 +100,10 @@ class IntegrationConfiguration extends AbstractModel
      * @param string $Category <p>实例类型</p>
      * @param string $InstanceDesc <p>实例描述</p>
      * @param string $GrafanaDashboardURL <p>dashboard 的 URL</p>
+     * @param string $MonitorName <p>Target名</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $MonitorType <p>监控类型。值包括 PodMonitor、ServiceMonitor、Probe、RawJob</p>
+注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
     {
@@ -120,6 +144,14 @@ class IntegrationConfiguration extends AbstractModel
 
         if (array_key_exists("GrafanaDashboardURL",$param) and $param["GrafanaDashboardURL"] !== null) {
             $this->GrafanaDashboardURL = $param["GrafanaDashboardURL"];
+        }
+
+        if (array_key_exists("MonitorName",$param) and $param["MonitorName"] !== null) {
+            $this->MonitorName = $param["MonitorName"];
+        }
+
+        if (array_key_exists("MonitorType",$param) and $param["MonitorType"] !== null) {
+            $this->MonitorType = $param["MonitorType"];
         }
     }
 }

@@ -150,6 +150,16 @@ use TencentCloud\Common\AbstractModel;
  * @method void setTimeZone(string $TimeZone) 设置<p>集群时区，默认+08:00</p>
  * @method string getCacheDiskType() 获取<p>缓存盘介质：任一计算组为单副本SSD即ELASTIC_REMOTE_SSD（不支持变配多可用区部署等），否则为默认计算组介质；非存算分离为空</p>
  * @method void setCacheDiskType(string $CacheDiskType) 设置<p>缓存盘介质：任一计算组为单副本SSD即ELASTIC_REMOTE_SSD（不支持变配多可用区部署等），否则为默认计算组介质；非存算分离为空</p>
+ * @method string getSslFingerprint() 获取<p>SSL指纹</p>
+ * @method void setSslFingerprint(string $SslFingerprint) 设置<p>SSL指纹</p>
+ * @method string getSslExpireTime() 获取<p>SSL过期时间</p>
+ * @method void setSslExpireTime(string $SslExpireTime) 设置<p>SSL过期时间</p>
+ * @method string getSslCertSource() 获取<p>SSL证书来源</p>
+ * @method void setSslCertSource(string $SslCertSource) 设置<p>SSL证书来源</p>
+ * @method KernelUpgradeInfo getKernelUpgradeInfo() 获取<p>内核升级信息</p>
+ * @method void setKernelUpgradeInfo(KernelUpgradeInfo $KernelUpgradeInfo) 设置<p>内核升级信息</p>
+ * @method boolean getRangerDorisEnabled() 获取<p>集群是否开启内表 Ranger 鉴权</p>
+ * @method void setRangerDorisEnabled(boolean $RangerDorisEnabled) 设置<p>集群是否开启内表 Ranger 鉴权</p>
  */
 class InstanceInfo extends AbstractModel
 {
@@ -476,6 +486,31 @@ class InstanceInfo extends AbstractModel
     public $CacheDiskType;
 
     /**
+     * @var string <p>SSL指纹</p>
+     */
+    public $SslFingerprint;
+
+    /**
+     * @var string <p>SSL过期时间</p>
+     */
+    public $SslExpireTime;
+
+    /**
+     * @var string <p>SSL证书来源</p>
+     */
+    public $SslCertSource;
+
+    /**
+     * @var KernelUpgradeInfo <p>内核升级信息</p>
+     */
+    public $KernelUpgradeInfo;
+
+    /**
+     * @var boolean <p>集群是否开启内表 Ranger 鉴权</p>
+     */
+    public $RangerDorisEnabled;
+
+    /**
      * @param string $InstanceId <p>集群实例ID, &quot;cdwdoris-xxxx&quot; 字符串类型</p>
      * @param string $InstanceName <p>集群实例名称</p>
      * @param string $Status <p>状态,<br>Init  创建中<br>Serving   运行中<br>Isolated   已隔离<br>Changing  变更中</p>
@@ -541,6 +576,11 @@ class InstanceInfo extends AbstractModel
      * @param integer $EnableSqlConv <p>是否支持sql convertor</p>
      * @param string $TimeZone <p>集群时区，默认+08:00</p>
      * @param string $CacheDiskType <p>缓存盘介质：任一计算组为单副本SSD即ELASTIC_REMOTE_SSD（不支持变配多可用区部署等），否则为默认计算组介质；非存算分离为空</p>
+     * @param string $SslFingerprint <p>SSL指纹</p>
+     * @param string $SslExpireTime <p>SSL过期时间</p>
+     * @param string $SslCertSource <p>SSL证书来源</p>
+     * @param KernelUpgradeInfo $KernelUpgradeInfo <p>内核升级信息</p>
+     * @param boolean $RangerDorisEnabled <p>集群是否开启内表 Ranger 鉴权</p>
      */
     function __construct()
     {
@@ -818,6 +858,27 @@ class InstanceInfo extends AbstractModel
 
         if (array_key_exists("CacheDiskType",$param) and $param["CacheDiskType"] !== null) {
             $this->CacheDiskType = $param["CacheDiskType"];
+        }
+
+        if (array_key_exists("SslFingerprint",$param) and $param["SslFingerprint"] !== null) {
+            $this->SslFingerprint = $param["SslFingerprint"];
+        }
+
+        if (array_key_exists("SslExpireTime",$param) and $param["SslExpireTime"] !== null) {
+            $this->SslExpireTime = $param["SslExpireTime"];
+        }
+
+        if (array_key_exists("SslCertSource",$param) and $param["SslCertSource"] !== null) {
+            $this->SslCertSource = $param["SslCertSource"];
+        }
+
+        if (array_key_exists("KernelUpgradeInfo",$param) and $param["KernelUpgradeInfo"] !== null) {
+            $this->KernelUpgradeInfo = new KernelUpgradeInfo();
+            $this->KernelUpgradeInfo->deserialize($param["KernelUpgradeInfo"]);
+        }
+
+        if (array_key_exists("RangerDorisEnabled",$param) and $param["RangerDorisEnabled"] !== null) {
+            $this->RangerDorisEnabled = $param["RangerDorisEnabled"];
         }
     }
 }

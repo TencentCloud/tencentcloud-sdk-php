@@ -48,10 +48,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setActionTypes(array $ActionTypes) 设置<p>交易类型编码，用作筛选</p>
  * @method array getProductCodes() 获取<p>子产品编码，用作筛选</p>
  * @method void setProductCodes(array $ProductCodes) 设置<p>子产品编码，用作筛选</p>
- * @method array getRegionIds() 获取<p>地域ID，用作筛选</p>
- * @method void setRegionIds(array $RegionIds) 设置<p>地域ID，用作筛选</p>
- * @method array getZoneIds() 获取<p>可用区ID，用作筛选</p>
- * @method void setZoneIds(array $ZoneIds) 设置<p>可用区ID，用作筛选</p>
+ * @method array getRegionIds() 获取<p>地域ID，用作筛选。可通过 DescribeAllocationBillConditions 接口返回的 Region 地域筛选列表获取，或在控制台地域列表查看</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/555/104185">DescribeAllocationBillConditions</a></p>
+ * @method void setRegionIds(array $RegionIds) 设置<p>地域ID，用作筛选。可通过 DescribeAllocationBillConditions 接口返回的 Region 地域筛选列表获取，或在控制台地域列表查看</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/555/104185">DescribeAllocationBillConditions</a></p>
+ * @method array getZoneIds() 获取<p>可用区ID，用作筛选。可通过 DescribeAllocationBillConditions 接口返回的 Zone 可用区筛选列表获取，或在控制台可用区列表查看</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/555/104185">DescribeAllocationBillConditions</a></p>
+ * @method void setZoneIds(array $ZoneIds) 设置<p>可用区ID，用作筛选。可通过 DescribeAllocationBillConditions 接口返回的 Zone 可用区筛选列表获取，或在控制台可用区列表查看</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/555/104185">DescribeAllocationBillConditions</a></p>
  * @method array getInstanceTypes() 获取<p>实例类型编码，用作筛选</p>
  * @method void setInstanceTypes(array $InstanceTypes) 设置<p>实例类型编码，用作筛选</p>
  * @method array getTag() 获取<p>标签，用作筛选</p>
@@ -140,12 +140,12 @@ class DescribeAllocationSummaryByItemRequest extends AbstractModel
     public $ProductCodes;
 
     /**
-     * @var array <p>地域ID，用作筛选</p>
+     * @var array <p>地域ID，用作筛选。可通过 DescribeAllocationBillConditions 接口返回的 Region 地域筛选列表获取，或在控制台地域列表查看</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/555/104185">DescribeAllocationBillConditions</a></p>
      */
     public $RegionIds;
 
     /**
-     * @var array <p>可用区ID，用作筛选</p>
+     * @var array <p>可用区ID，用作筛选。可通过 DescribeAllocationBillConditions 接口返回的 Zone 可用区筛选列表获取，或在控制台可用区列表查看</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/555/104185">DescribeAllocationBillConditions</a></p>
      */
     public $ZoneIds;
 
@@ -199,8 +199,8 @@ class DescribeAllocationSummaryByItemRequest extends AbstractModel
      * @param array $PayModes <p>计费模式编码，用作筛选</p>
      * @param array $ActionTypes <p>交易类型编码，用作筛选</p>
      * @param array $ProductCodes <p>子产品编码，用作筛选</p>
-     * @param array $RegionIds <p>地域ID，用作筛选</p>
-     * @param array $ZoneIds <p>可用区ID，用作筛选</p>
+     * @param array $RegionIds <p>地域ID，用作筛选。可通过 DescribeAllocationBillConditions 接口返回的 Region 地域筛选列表获取，或在控制台地域列表查看</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/555/104185">DescribeAllocationBillConditions</a></p>
+     * @param array $ZoneIds <p>可用区ID，用作筛选。可通过 DescribeAllocationBillConditions 接口返回的 Zone 可用区筛选列表获取，或在控制台可用区列表查看</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/555/104185">DescribeAllocationBillConditions</a></p>
      * @param array $InstanceTypes <p>实例类型编码，用作筛选</p>
      * @param array $Tag <p>标签，用作筛选</p>
      * @param array $ComponentCodes <p>组件类型编码，用作筛选</p>

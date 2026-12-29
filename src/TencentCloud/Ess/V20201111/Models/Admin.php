@@ -20,32 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 企业超管信息
  *
- * @method string getName() 获取超管名
- * @method void setName(string $Name) 设置超管名
- * @method string getMobile() 获取超管手机号，打码显示
-示例值：138****1569
-
- * @method void setMobile(string $Mobile) 设置超管手机号，打码显示
-示例值：138****1569
+ * @method string getName() 获取<p>超管名</p>
+ * @method void setName(string $Name) 设置<p>超管名</p>
+ * @method string getMobile() 获取<p>超管手机号，打码显示<br>示例值：138****1569</p>
+ * @method void setMobile(string $Mobile) 设置<p>超管手机号，打码显示<br>示例值：138****1569</p>
+ * @method string getUserId() 获取<p>超管UserId</p>
+ * @method void setUserId(string $UserId) 设置<p>超管UserId</p>
  */
 class Admin extends AbstractModel
 {
     /**
-     * @var string 超管名
+     * @var string <p>超管名</p>
      */
     public $Name;
 
     /**
-     * @var string 超管手机号，打码显示
-示例值：138****1569
-
+     * @var string <p>超管手机号，打码显示<br>示例值：138****1569</p>
      */
     public $Mobile;
 
     /**
-     * @param string $Name 超管名
-     * @param string $Mobile 超管手机号，打码显示
-示例值：138****1569
+     * @var string <p>超管UserId</p>
+     */
+    public $UserId;
+
+    /**
+     * @param string $Name <p>超管名</p>
+     * @param string $Mobile <p>超管手机号，打码显示<br>示例值：138****1569</p>
+     * @param string $UserId <p>超管UserId</p>
      */
     function __construct()
     {
@@ -66,6 +68,10 @@ class Admin extends AbstractModel
 
         if (array_key_exists("Mobile",$param) and $param["Mobile"] !== null) {
             $this->Mobile = $param["Mobile"];
+        }
+
+        if (array_key_exists("UserId",$param) and $param["UserId"] !== null) {
+            $this->UserId = $param["UserId"];
         }
     }
 }

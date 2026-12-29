@@ -22,9 +22,9 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method BudgetInfoApiResponse getData() 获取更新预算返回信息
  * @method void setData(BudgetInfoApiResponse $Data) 设置更新预算返回信息
- * @method string getMessage() 获取update success
+ * @method string getMessage() 获取<p>更新预算结果信息提示</p><p>成功时返回 update success</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setMessage(string $Message) 设置update success
+ * @method void setMessage(string $Message) 设置<p>更新预算结果信息提示</p><p>成功时返回 update success</p>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method integer getCode() 获取返回码
  * @method void setCode(integer $Code) 设置返回码
@@ -39,7 +39,7 @@ class ModifyBudgetResponse extends AbstractModel
     public $Data;
 
     /**
-     * @var string update success
+     * @var string <p>更新预算结果信息提示</p><p>成功时返回 update success</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Message;
@@ -56,7 +56,7 @@ class ModifyBudgetResponse extends AbstractModel
 
     /**
      * @param BudgetInfoApiResponse $Data 更新预算返回信息
-     * @param string $Message update success
+     * @param string $Message <p>更新预算结果信息提示</p><p>成功时返回 update success</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param integer $Code 返回码
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。

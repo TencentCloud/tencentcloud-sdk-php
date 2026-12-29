@@ -34,6 +34,12 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method string getMountParams() 获取<p>COSFS 自定义挂载参数，用于覆盖 cosfs2 默认配置。</p>
  * @method void setMountParams(string $MountParams) 设置<p>COSFS 自定义挂载参数，用于覆盖 cosfs2 默认配置。</p>
+ * @method string getZone() 获取<p>COS 高性能桶（Rapid Bucket）所在可用区</p>
+ * @method void setZone(string $Zone) 设置<p>COS 高性能桶（Rapid Bucket）所在可用区</p>
+ * @method string getVpcId() 获取<p>COS 高性能桶所在私有网络 ID</p>
+ * @method void setVpcId(string $VpcId) 设置<p>COS 高性能桶所在私有网络 ID</p>
+ * @method string getSubnetId() 获取<p>COS 高性能桶所在子网 ID</p>
+ * @method void setSubnetId(string $SubnetId) 设置<p>COS 高性能桶所在子网 ID</p>
  */
 class CosPathInfo extends AbstractModel
 {
@@ -61,6 +67,21 @@ class CosPathInfo extends AbstractModel
     public $MountParams;
 
     /**
+     * @var string <p>COS 高性能桶（Rapid Bucket）所在可用区</p>
+     */
+    public $Zone;
+
+    /**
+     * @var string <p>COS 高性能桶所在私有网络 ID</p>
+     */
+    public $VpcId;
+
+    /**
+     * @var string <p>COS 高性能桶所在子网 ID</p>
+     */
+    public $SubnetId;
+
+    /**
      * @param string $Bucket <p>存储桶</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $Region <p>所在地域</p>
@@ -68,6 +89,9 @@ class CosPathInfo extends AbstractModel
      * @param array $Paths <p>路径列表，目前只支持单个</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $MountParams <p>COSFS 自定义挂载参数，用于覆盖 cosfs2 默认配置。</p>
+     * @param string $Zone <p>COS 高性能桶（Rapid Bucket）所在可用区</p>
+     * @param string $VpcId <p>COS 高性能桶所在私有网络 ID</p>
+     * @param string $SubnetId <p>COS 高性能桶所在子网 ID</p>
      */
     function __construct()
     {
@@ -96,6 +120,18 @@ class CosPathInfo extends AbstractModel
 
         if (array_key_exists("MountParams",$param) and $param["MountParams"] !== null) {
             $this->MountParams = $param["MountParams"];
+        }
+
+        if (array_key_exists("Zone",$param) and $param["Zone"] !== null) {
+            $this->Zone = $param["Zone"];
+        }
+
+        if (array_key_exists("VpcId",$param) and $param["VpcId"] !== null) {
+            $this->VpcId = $param["VpcId"];
+        }
+
+        if (array_key_exists("SubnetId",$param) and $param["SubnetId"] !== null) {
+            $this->SubnetId = $param["SubnetId"];
         }
     }
 }

@@ -78,14 +78,14 @@ use TencentCloud\Common\AbstractModel;
 0 - 分摊 
 1 - 归集 
 -1 -  未分配
- * @method string getTotalCost() 获取组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式
- * @method void setTotalCost(string $TotalCost) 设置组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式
+ * @method string getTotalCost() 获取<p>组件原价，单位为元</p><p>组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式</p>
+ * @method void setTotalCost(string $TotalCost) 设置<p>组件原价，单位为元</p><p>组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式</p>
  * @method string getRiTimeSpan() 获取预留实例抵扣时长：本产品或服务使用预留实例抵扣的使用时长
  * @method void setRiTimeSpan(string $RiTimeSpan) 设置预留实例抵扣时长：本产品或服务使用预留实例抵扣的使用时长
- * @method string getRiCost() 获取预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额
- * @method void setRiCost(string $RiCost) 设置预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额
- * @method string getRealTotalCost() 获取优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率
- * @method void setRealTotalCost(string $RealTotalCost) 设置优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率
+ * @method string getRiCost() 获取<p>预留实例抵扣原价，单位为元</p><p>预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额</p>
+ * @method void setRiCost(string $RiCost) 设置<p>预留实例抵扣原价，单位为元</p><p>预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额</p>
+ * @method string getRealTotalCost() 获取<p>优惠后总价，单位为元</p><p>优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率</p>
+ * @method void setRealTotalCost(string $RealTotalCost) 设置<p>优惠后总价，单位为元</p><p>优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率</p>
  * @method string getCashPayAmount() 获取现金账户支出(元)：通过现金账户支付的金额
  * @method void setCashPayAmount(string $CashPayAmount) 设置现金账户支出(元)：通过现金账户支付的金额
  * @method string getVoucherPayAmount() 获取代金券支出(元)：使用各类优惠券（如代金券、现金券等）支付的金额
@@ -106,16 +106,16 @@ use TencentCloud\Common\AbstractModel;
  * @method void setFeeBeginTime(string $FeeBeginTime) 设置开始使用时间：产品服务开始使用时间
  * @method string getFeeEndTime() 获取结束使用时间：产品服务结束使用时间
  * @method void setFeeEndTime(string $FeeEndTime) 设置结束使用时间：产品服务结束使用时间
- * @method string getSPCost() 获取节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率
- * @method void setSPCost(string $SPCost) 设置节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率
+ * @method string getSPCost() 获取<p>节省计划抵扣原价，单位为元</p><p>节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率</p>
+ * @method void setSPCost(string $SPCost) 设置<p>节省计划抵扣原价，单位为元</p><p>节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率</p>
  * @method string getRegionType() 获取国内国际编码
  * @method void setRegionType(string $RegionType) 设置国内国际编码
  * @method string getRegionTypeName() 获取国内国际：资源所属区域类型（国内、国际）
  * @method void setRegionTypeName(string $RegionTypeName) 设置国内国际：资源所属区域类型（国内、国际）
  * @method string getComponentConfig() 获取配置描述：对应资源下各组件名称及用量（如组件为用量累加型计费则为合计用量）
  * @method void setComponentConfig(string $ComponentConfig) 设置配置描述：对应资源下各组件名称及用量（如组件为用量累加型计费则为合计用量）
- * @method string getSPDeduction() 获取SPDeduction
- * @method void setSPDeduction(string $SPDeduction) 设置SPDeduction
+ * @method string getSPDeduction() 获取<p>节省计划抵扣金额</p>
+ * @method void setSPDeduction(string $SPDeduction) 设置<p>节省计划抵扣金额</p>
  * @method string getBillMonth() 获取账单月
  * @method void setBillMonth(string $BillMonth) 设置账单月
  */
@@ -255,7 +255,7 @@ class AllocationSummaryByResource extends AbstractModel
     public $AllocationType;
 
     /**
-     * @var string 组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式
+     * @var string <p>组件原价，单位为元</p><p>组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式</p>
      */
     public $TotalCost;
 
@@ -265,12 +265,12 @@ class AllocationSummaryByResource extends AbstractModel
     public $RiTimeSpan;
 
     /**
-     * @var string 预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额
+     * @var string <p>预留实例抵扣原价，单位为元</p><p>预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额</p>
      */
     public $RiCost;
 
     /**
-     * @var string 优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率
+     * @var string <p>优惠后总价，单位为元</p><p>优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率</p>
      */
     public $RealTotalCost;
 
@@ -319,7 +319,7 @@ class AllocationSummaryByResource extends AbstractModel
     public $FeeEndTime;
 
     /**
-     * @var string 节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率
+     * @var string <p>节省计划抵扣原价，单位为元</p><p>节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率</p>
      */
     public $SPCost;
 
@@ -339,7 +339,7 @@ class AllocationSummaryByResource extends AbstractModel
     public $ComponentConfig;
 
     /**
-     * @var string SPDeduction
+     * @var string <p>节省计划抵扣金额</p>
      */
     public $SPDeduction;
 
@@ -378,10 +378,10 @@ class AllocationSummaryByResource extends AbstractModel
 0 - 分摊 
 1 - 归集 
 -1 -  未分配
-     * @param string $TotalCost 组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式
+     * @param string $TotalCost <p>组件原价，单位为元</p><p>组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式</p>
      * @param string $RiTimeSpan 预留实例抵扣时长：本产品或服务使用预留实例抵扣的使用时长
-     * @param string $RiCost 预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额
-     * @param string $RealTotalCost 优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率
+     * @param string $RiCost <p>预留实例抵扣原价，单位为元</p><p>预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额</p>
+     * @param string $RealTotalCost <p>优惠后总价，单位为元</p><p>优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率</p>
      * @param string $CashPayAmount 现金账户支出(元)：通过现金账户支付的金额
      * @param string $VoucherPayAmount 代金券支出(元)：使用各类优惠券（如代金券、现金券等）支付的金额
      * @param string $IncentivePayAmount 赠送账户支出(元)：使用赠送金支付的金额
@@ -392,11 +392,11 @@ class AllocationSummaryByResource extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $FeeBeginTime 开始使用时间：产品服务开始使用时间
      * @param string $FeeEndTime 结束使用时间：产品服务结束使用时间
-     * @param string $SPCost 节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率
+     * @param string $SPCost <p>节省计划抵扣原价，单位为元</p><p>节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率</p>
      * @param string $RegionType 国内国际编码
      * @param string $RegionTypeName 国内国际：资源所属区域类型（国内、国际）
      * @param string $ComponentConfig 配置描述：对应资源下各组件名称及用量（如组件为用量累加型计费则为合计用量）
-     * @param string $SPDeduction SPDeduction
+     * @param string $SPDeduction <p>节省计划抵扣金额</p>
      * @param string $BillMonth 账单月
      */
     function __construct()

@@ -54,6 +54,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setUser(string $User) 设置<p>用户名称</p>
  * @method string getDashboardUrl() 获取<p>访问地址</p>
  * @method void setDashboardUrl(string $DashboardUrl) 设置<p>访问地址</p>
+ * @method string getScope() 获取<p>Key 用途。可选值 serve、ssh、dashboard、proxy。不传时按 serve 处理，但不能显式传 null 或空串</p>
+ * @method void setScope(string $Scope) 设置<p>Key 用途。可选值 serve、ssh、dashboard、proxy。不传时按 serve 处理，但不能显式传 null 或空串</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
@@ -145,6 +147,11 @@ class CreateApiKeyResponse extends AbstractModel
     public $DashboardUrl;
 
     /**
+     * @var string <p>Key 用途。可选值 serve、ssh、dashboard、proxy。不传时按 serve 处理，但不能显式传 null 或空串</p>
+     */
+    public $Scope;
+
+    /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     public $RequestId;
@@ -167,6 +174,7 @@ class CreateApiKeyResponse extends AbstractModel
      * @param string $HostKey <p>Lab 上 SSH 服务的主机公钥</p>
      * @param string $User <p>用户名称</p>
      * @param string $DashboardUrl <p>访问地址</p>
+     * @param string $Scope <p>Key 用途。可选值 serve、ssh、dashboard、proxy。不传时按 serve 处理，但不能显式传 null 或空串</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -248,6 +256,10 @@ class CreateApiKeyResponse extends AbstractModel
 
         if (array_key_exists("DashboardUrl",$param) and $param["DashboardUrl"] !== null) {
             $this->DashboardUrl = $param["DashboardUrl"];
+        }
+
+        if (array_key_exists("Scope",$param) and $param["Scope"] !== null) {
+            $this->Scope = $param["Scope"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

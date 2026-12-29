@@ -20,33 +20,33 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 预算管理自定义费用范围，tag 参数
  *
- * @method string getTagKey() 获取key
+ * @method string getTagKey() 获取<p>分账标签键</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTagKey(string $TagKey) 设置key
+ * @method void setTagKey(string $TagKey) 设置<p>分账标签键</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method array getTagValue() 获取value
+ * @method array getTagValue() 获取<p>分账标签值列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTagValue(array $TagValue) 设置value
+ * @method void setTagValue(array $TagValue) 设置<p>分账标签值列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class TagsForm extends AbstractModel
 {
     /**
-     * @var string key
+     * @var string <p>分账标签键</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TagKey;
 
     /**
-     * @var array value
+     * @var array <p>分账标签值列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TagValue;
 
     /**
-     * @param string $TagKey key
+     * @param string $TagKey <p>分账标签键</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param array $TagValue value
+     * @param array $TagValue <p>分账标签值列表</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()

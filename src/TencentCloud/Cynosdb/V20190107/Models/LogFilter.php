@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 日志过滤条件
  *
- * @method string getType() 获取过滤项。
- * @method void setType(string $Type) 设置过滤项。
- * @method string getCompare() 获取过滤条件。支持以下条件： WINC-包含（分词维度）， WEXC-不包含（分词维度）, INC - 包含, EXC - 不包含, EQS - 等于, NEQ - 不等于, RA - 范围。
- * @method void setCompare(string $Compare) 设置过滤条件。支持以下条件： WINC-包含（分词维度）， WEXC-不包含（分词维度）, INC - 包含, EXC - 不包含, EQS - 等于, NEQ - 不等于, RA - 范围。
- * @method array getValue() 获取过滤的值。反向查询时，多个值之前是且的关系，正向查询多个值是或的关系
- * @method void setValue(array $Value) 设置过滤的值。反向查询时，多个值之前是且的关系，正向查询多个值是或的关系
+ * @method string getType() 获取<p>过滤项。</p>
+ * @method void setType(string $Type) 设置<p>过滤项。</p>
+ * @method string getCompare() 获取<p>过滤条件。支持以下条件： WINC-包含（分词维度）， WEXC-不包含（分词维度）, INC - 包含, EXC - 不包含, EQS - 等于, NEQ - 不等于, RA - 范围。</p>
+ * @method void setCompare(string $Compare) 设置<p>过滤条件。支持以下条件： WINC-包含（分词维度）， WEXC-不包含（分词维度）, INC - 包含, EXC - 不包含, EQS - 等于, NEQ - 不等于, RA - 范围。</p>
+ * @method array getValue() 获取<p>过滤的值。反向查询时，多个值之间是且的关系；正向查询时，多个值之间是或的关系。</p>
+ * @method void setValue(array $Value) 设置<p>过滤的值。反向查询时，多个值之间是且的关系；正向查询时，多个值之间是或的关系。</p>
  */
 class LogFilter extends AbstractModel
 {
     /**
-     * @var string 过滤项。
+     * @var string <p>过滤项。</p>
      */
     public $Type;
 
     /**
-     * @var string 过滤条件。支持以下条件： WINC-包含（分词维度）， WEXC-不包含（分词维度）, INC - 包含, EXC - 不包含, EQS - 等于, NEQ - 不等于, RA - 范围。
+     * @var string <p>过滤条件。支持以下条件： WINC-包含（分词维度）， WEXC-不包含（分词维度）, INC - 包含, EXC - 不包含, EQS - 等于, NEQ - 不等于, RA - 范围。</p>
      */
     public $Compare;
 
     /**
-     * @var array 过滤的值。反向查询时，多个值之前是且的关系，正向查询多个值是或的关系
+     * @var array <p>过滤的值。反向查询时，多个值之间是且的关系；正向查询时，多个值之间是或的关系。</p>
      */
     public $Value;
 
     /**
-     * @param string $Type 过滤项。
-     * @param string $Compare 过滤条件。支持以下条件： WINC-包含（分词维度）， WEXC-不包含（分词维度）, INC - 包含, EXC - 不包含, EQS - 等于, NEQ - 不等于, RA - 范围。
-     * @param array $Value 过滤的值。反向查询时，多个值之前是且的关系，正向查询多个值是或的关系
+     * @param string $Type <p>过滤项。</p>
+     * @param string $Compare <p>过滤条件。支持以下条件： WINC-包含（分词维度）， WEXC-不包含（分词维度）, INC - 包含, EXC - 不包含, EQS - 等于, NEQ - 不等于, RA - 范围。</p>
+     * @param array $Value <p>过滤的值。反向查询时，多个值之间是且的关系；正向查询时，多个值之间是或的关系。</p>
      */
     function __construct()
     {

@@ -32,9 +32,9 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setOrders(array $Orders) 设置排序字段信息，允许前端传入的时候，注意 SQL 注入问题，可以使用 SqlInjectionUtils.check(...) 检查文本
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getCountId() 获取xml 自定义 count 查询的 statementId 也可以不用指定在分页 statementId 后面加上 _mpCount 例如分页 selectPageById 指定 count 的查询 statementId 设置为 selectPageById_mpCount 即可默认找到该 SQL 执行
+ * @method string getCountId() 获取<p>分页查询计数标识</p><p>用于预算提醒历史列表分页统计总记录数，由分页组件自动生成，业务侧无需传入</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setCountId(string $CountId) 设置xml 自定义 count 查询的 statementId 也可以不用指定在分页 statementId 后面加上 _mpCount 例如分页 selectPageById 指定 count 的查询 statementId 设置为 selectPageById_mpCount 即可默认找到该 SQL 执行
+ * @method void setCountId(string $CountId) 设置<p>分页查询计数标识</p><p>用于预算提醒历史列表分页统计总记录数，由分页组件自动生成，业务侧无需传入</p>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method integer getSize() 获取分页大小
 注意：此字段可能返回 null，表示取不到有效值。
@@ -82,7 +82,7 @@ class BudgetRemindRecordList extends AbstractModel
     public $Orders;
 
     /**
-     * @var string xml 自定义 count 查询的 statementId 也可以不用指定在分页 statementId 后面加上 _mpCount 例如分页 selectPageById 指定 count 的查询 statementId 设置为 selectPageById_mpCount 即可默认找到该 SQL 执行
+     * @var string <p>分页查询计数标识</p><p>用于预算提醒历史列表分页统计总记录数，由分页组件自动生成，业务侧无需传入</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $CountId;
@@ -130,7 +130,7 @@ class BudgetRemindRecordList extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param array $Orders 排序字段信息，允许前端传入的时候，注意 SQL 注入问题，可以使用 SqlInjectionUtils.check(...) 检查文本
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $CountId xml 自定义 count 查询的 statementId 也可以不用指定在分页 statementId 后面加上 _mpCount 例如分页 selectPageById 指定 count 的查询 statementId 设置为 selectPageById_mpCount 即可默认找到该 SQL 执行
+     * @param string $CountId <p>分页查询计数标识</p><p>用于预算提醒历史列表分页统计总记录数，由分页组件自动生成，业务侧无需传入</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param integer $Size 分页大小
 注意：此字段可能返回 null，表示取不到有效值。

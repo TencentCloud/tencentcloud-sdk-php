@@ -26,8 +26,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setTaskId(string $TaskId) 设置<p>对话任务的唯一Id，在启动对话成功后会返回。</p>
  * @method integer getSequenceNumber() 获取<p>需要保证同一个任务，每次更新请求中的SequenceNumber递增，防止请求乱序。</p>
  * @method void setSequenceNumber(integer $SequenceNumber) 设置<p>需要保证同一个任务，每次更新请求中的SequenceNumber递增，防止请求乱序。</p>
- * @method VoiceConversationLLMConfig getLLMConfig() 获取<p>大模型配置。<strong>仅 <code>Cascade</code> 模式生效</strong>；<code>S2S</code> 模式报错。</p>
- * @method void setLLMConfig(VoiceConversationLLMConfig $LLMConfig) 设置<p>大模型配置。<strong>仅 <code>Cascade</code> 模式生效</strong>；<code>S2S</code> 模式报错。</p>
+ * @method VoiceConversationLLMConfig getLLMConfig() 获取<p>大模型配置。<strong>仅 <code>Cascade</code> 模式生效</strong>；<code>S2S</code> 模式报错。<br>该参数和ADPConfig互斥，只能填写一个。</p>
+ * @method void setLLMConfig(VoiceConversationLLMConfig $LLMConfig) 设置<p>大模型配置。<strong>仅 <code>Cascade</code> 模式生效</strong>；<code>S2S</code> 模式报错。<br>该参数和ADPConfig互斥，只能填写一个。</p>
+ * @method VoiceConversationADPConfig getADPConfig() 获取<p>腾讯云智能体开发平台（ADP）对话端专用配置。<strong>仅 <code>Cascade</code> 模式需要填写</strong>；<code>S2S</code> 模式报错。<br>该参数和LLMConfig互斥，只能填写一个。</p>
+ * @method void setADPConfig(VoiceConversationADPConfig $ADPConfig) 设置<p>腾讯云智能体开发平台（ADP）对话端专用配置。<strong>仅 <code>Cascade</code> 模式需要填写</strong>；<code>S2S</code> 模式报错。<br>该参数和LLMConfig互斥，只能填写一个。</p>
  * @method VoiceConversationS2SConfig getS2SConfig() 获取<p>端到端语音大模型配置。仅 <strong><code>S2S</code> 模式</strong>生效；<code>Cascade</code> 报错。</p>
  * @method void setS2SConfig(VoiceConversationS2SConfig $S2SConfig) 设置<p>端到端语音大模型配置。仅 <strong><code>S2S</code> 模式</strong>生效；<code>Cascade</code> 报错。</p>
  * @method VoiceConversationDialogConfig getDialogConfig() 获取<p>对话控制配置。<strong>仅 <code>Cascade</code> 模式生效</strong>。</p>
@@ -51,9 +53,14 @@ class ModifyVoiceConversationRequest extends AbstractModel
     public $SequenceNumber;
 
     /**
-     * @var VoiceConversationLLMConfig <p>大模型配置。<strong>仅 <code>Cascade</code> 模式生效</strong>；<code>S2S</code> 模式报错。</p>
+     * @var VoiceConversationLLMConfig <p>大模型配置。<strong>仅 <code>Cascade</code> 模式生效</strong>；<code>S2S</code> 模式报错。<br>该参数和ADPConfig互斥，只能填写一个。</p>
      */
     public $LLMConfig;
+
+    /**
+     * @var VoiceConversationADPConfig <p>腾讯云智能体开发平台（ADP）对话端专用配置。<strong>仅 <code>Cascade</code> 模式需要填写</strong>；<code>S2S</code> 模式报错。<br>该参数和LLMConfig互斥，只能填写一个。</p>
+     */
+    public $ADPConfig;
 
     /**
      * @var VoiceConversationS2SConfig <p>端到端语音大模型配置。仅 <strong><code>S2S</code> 模式</strong>生效；<code>Cascade</code> 报错。</p>
@@ -69,7 +76,8 @@ class ModifyVoiceConversationRequest extends AbstractModel
      * @param integer $SdkAppId <p>TRTC的<a href="https://cloud.tencent.com/document/product/647/46351#sdkappid">SdkAppId</a>，和对话的房间所对应的SdkAppId相同。</p>
      * @param string $TaskId <p>对话任务的唯一Id，在启动对话成功后会返回。</p>
      * @param integer $SequenceNumber <p>需要保证同一个任务，每次更新请求中的SequenceNumber递增，防止请求乱序。</p>
-     * @param VoiceConversationLLMConfig $LLMConfig <p>大模型配置。<strong>仅 <code>Cascade</code> 模式生效</strong>；<code>S2S</code> 模式报错。</p>
+     * @param VoiceConversationLLMConfig $LLMConfig <p>大模型配置。<strong>仅 <code>Cascade</code> 模式生效</strong>；<code>S2S</code> 模式报错。<br>该参数和ADPConfig互斥，只能填写一个。</p>
+     * @param VoiceConversationADPConfig $ADPConfig <p>腾讯云智能体开发平台（ADP）对话端专用配置。<strong>仅 <code>Cascade</code> 模式需要填写</strong>；<code>S2S</code> 模式报错。<br>该参数和LLMConfig互斥，只能填写一个。</p>
      * @param VoiceConversationS2SConfig $S2SConfig <p>端到端语音大模型配置。仅 <strong><code>S2S</code> 模式</strong>生效；<code>Cascade</code> 报错。</p>
      * @param VoiceConversationDialogConfig $DialogConfig <p>对话控制配置。<strong>仅 <code>Cascade</code> 模式生效</strong>。</p>
      */
@@ -101,6 +109,11 @@ class ModifyVoiceConversationRequest extends AbstractModel
         if (array_key_exists("LLMConfig",$param) and $param["LLMConfig"] !== null) {
             $this->LLMConfig = new VoiceConversationLLMConfig();
             $this->LLMConfig->deserialize($param["LLMConfig"]);
+        }
+
+        if (array_key_exists("ADPConfig",$param) and $param["ADPConfig"] !== null) {
+            $this->ADPConfig = new VoiceConversationADPConfig();
+            $this->ADPConfig->deserialize($param["ADPConfig"]);
         }
 
         if (array_key_exists("S2SConfig",$param) and $param["S2SConfig"] !== null) {

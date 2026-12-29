@@ -20,29 +20,29 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetHardwareList返回参数结构体
  *
- * @method array getHardwareInfos() 获取硬件信息列表
- * @method void setHardwareInfos(array $HardwareInfos) 设置硬件信息列表
- * @method integer getLength() 获取硬件总数
- * @method void setLength(integer $Length) 设置硬件总数
- * @method integer getTotalPage() 获取总页数
- * @method void setTotalPage(integer $TotalPage) 设置总页数
+ * @method array getHardwareInfos() 获取<p>硬件信息列表</p>
+ * @method void setHardwareInfos(array $HardwareInfos) 设置<p>硬件信息列表</p>
+ * @method integer getLength() 获取<p>硬件总数</p>
+ * @method void setLength(integer $Length) 设置<p>硬件总数</p>
+ * @method integer getTotalPage() 获取<p>总页数</p>
+ * @method void setTotalPage(integer $TotalPage) 设置<p>总页数</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class GetHardwareListResponse extends AbstractModel
 {
     /**
-     * @var array 硬件信息列表
+     * @var array <p>硬件信息列表</p>
      */
     public $HardwareInfos;
 
     /**
-     * @var integer 硬件总数
+     * @var integer <p>硬件总数</p>
      */
     public $Length;
 
     /**
-     * @var integer 总页数
+     * @var integer <p>总页数</p>
      */
     public $TotalPage;
 
@@ -52,9 +52,9 @@ class GetHardwareListResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param array $HardwareInfos 硬件信息列表
-     * @param integer $Length 硬件总数
-     * @param integer $TotalPage 总页数
+     * @param array $HardwareInfos <p>硬件信息列表</p>
+     * @param integer $Length <p>硬件总数</p>
+     * @param integer $TotalPage <p>总页数</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

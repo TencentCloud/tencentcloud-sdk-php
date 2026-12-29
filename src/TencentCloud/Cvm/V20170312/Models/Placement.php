@@ -20,66 +20,74 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 描述了实例的抽象位置，包括其所在的可用区，所属的项目，宿主机（仅专用宿主机产品可用），母机IP，专有预扣资源等
  *
- * @method string getZone() 获取实例所属的可用区名称。该参数可以通过调用  [DescribeZones](https://cloud.tencent.com/document/product/213/15707) 的返回值中的Zone字段来获取。
- * @method void setZone(string $Zone) 设置实例所属的可用区名称。该参数可以通过调用  [DescribeZones](https://cloud.tencent.com/document/product/213/15707) 的返回值中的Zone字段来获取。
- * @method integer getProjectId() 获取实例所属项目ID。该参数可以通过调用 [DescribeProject](https://cloud.tencent.com/document/api/651/78725) 的返回值中的 `ProjectId` 字段来获取。默认取值0，表示默认项目。
- * @method void setProjectId(integer $ProjectId) 设置实例所属项目ID。该参数可以通过调用 [DescribeProject](https://cloud.tencent.com/document/api/651/78725) 的返回值中的 `ProjectId` 字段来获取。默认取值0，表示默认项目。
- * @method array getHostIds() 获取实例所属的专用宿主机ID列表，仅用于入参。如果您有购买专用宿主机并且指定了该参数，则您购买的实例就会随机的部署在这些专用宿主机上。该参数可以通过调用 [DescribeHosts](https://cloud.tencent.com/document/api/213/16474) 的返回值中的 `HostId` 字段来获取。
- * @method void setHostIds(array $HostIds) 设置实例所属的专用宿主机ID列表，仅用于入参。如果您有购买专用宿主机并且指定了该参数，则您购买的实例就会随机的部署在这些专用宿主机上。该参数可以通过调用 [DescribeHosts](https://cloud.tencent.com/document/api/213/16474) 的返回值中的 `HostId` 字段来获取。
- * @method string getHostId() 获取实例所属的专用宿主机ID，仅用于出参。
- * @method void setHostId(string $HostId) 设置实例所属的专用宿主机ID，仅用于出参。
- * @method string getDedicatedResourcePackTenancy() 获取专有资源预扣策略。取值范围：<li>ResourcePool：使用实例资源池进行资源预扣</li>
- * @method void setDedicatedResourcePackTenancy(string $DedicatedResourcePackTenancy) 设置专有资源预扣策略。取值范围：<li>ResourcePool：使用实例资源池进行资源预扣</li>
- * @method array getDedicatedResourcePackIds() 获取专有预扣资源ID列表。形如：rpp-7eumgm3l。通过指定专有预扣资源创建实例时，必须同时指定匹配的DedicatedResourcePackTenancy。
- * @method void setDedicatedResourcePackIds(array $DedicatedResourcePackIds) 设置专有预扣资源ID列表。形如：rpp-7eumgm3l。通过指定专有预扣资源创建实例时，必须同时指定匹配的DedicatedResourcePackTenancy。
- * @method string getRackId() 获取实例所属的实例资源池机架ID，仅用于出参。
- * @method void setRackId(string $RackId) 设置实例所属的实例资源池机架ID，仅用于出参。
+ * @method string getZone() 获取<p>实例所属的可用区名称。该参数可以通过调用  <a href="https://cloud.tencent.com/document/product/213/15707">DescribeZones</a> 的返回值中的Zone字段来获取。</p>
+ * @method void setZone(string $Zone) 设置<p>实例所属的可用区名称。该参数可以通过调用  <a href="https://cloud.tencent.com/document/product/213/15707">DescribeZones</a> 的返回值中的Zone字段来获取。</p>
+ * @method integer getProjectId() 获取<p>实例所属项目ID。该参数可以通过调用 <a href="https://cloud.tencent.com/document/api/651/78725">DescribeProject</a> 的返回值中的 <code>ProjectId</code> 字段来获取。默认取值0，表示默认项目。</p>
+ * @method void setProjectId(integer $ProjectId) 设置<p>实例所属项目ID。该参数可以通过调用 <a href="https://cloud.tencent.com/document/api/651/78725">DescribeProject</a> 的返回值中的 <code>ProjectId</code> 字段来获取。默认取值0，表示默认项目。</p>
+ * @method array getHostIds() 获取<p>实例所属的专用宿主机ID列表，仅用于入参。如果您有购买专用宿主机并且指定了该参数，则您购买的实例就会随机的部署在这些专用宿主机上。该参数可以通过调用 <a href="https://cloud.tencent.com/document/api/213/16474">DescribeHosts</a> 的返回值中的 <code>HostId</code> 字段来获取。</p>
+ * @method void setHostIds(array $HostIds) 设置<p>实例所属的专用宿主机ID列表，仅用于入参。如果您有购买专用宿主机并且指定了该参数，则您购买的实例就会随机的部署在这些专用宿主机上。该参数可以通过调用 <a href="https://cloud.tencent.com/document/api/213/16474">DescribeHosts</a> 的返回值中的 <code>HostId</code> 字段来获取。</p>
+ * @method string getHostId() 获取<p>实例所属的专用宿主机ID，仅用于出参。</p>
+ * @method void setHostId(string $HostId) 设置<p>实例所属的专用宿主机ID，仅用于出参。</p>
+ * @method string getDedicatedResourcePackTenancy() 获取<p>专有资源预扣策略。</p><p>枚举值：</p><ul><li>ResourcePool： 实例资源池</li><li>PreparedInstance： 预扣包</li></ul>
+ * @method void setDedicatedResourcePackTenancy(string $DedicatedResourcePackTenancy) 设置<p>专有资源预扣策略。</p><p>枚举值：</p><ul><li>ResourcePool： 实例资源池</li><li>PreparedInstance： 预扣包</li></ul>
+ * @method array getDedicatedResourcePackIds() 获取<p>专有预扣资源ID列表。形如：rpp-7eumgm3l。通过指定专有预扣资源创建实例时，必须同时指定匹配的DedicatedResourcePackTenancy。</p>
+ * @method void setDedicatedResourcePackIds(array $DedicatedResourcePackIds) 设置<p>专有预扣资源ID列表。形如：rpp-7eumgm3l。通过指定专有预扣资源创建实例时，必须同时指定匹配的DedicatedResourcePackTenancy。</p>
+ * @method string getRackId() 获取<p>实例所属的实例资源池机架ID，仅用于出参。</p>
+ * @method void setRackId(string $RackId) 设置<p>实例所属的实例资源池机架ID，仅用于出参。</p>
+ * @method array getPhysicalMachineIds() 获取<p>专有预扣资源池实例所在的物理机ID列表。</p><p>参数格式：形如：pm-6prezzv7。</p><p>入参限制：通过指定专有预扣资源池创建实例时，必须同时指定匹配的DedicatedResourcePackTenancy。</p>
+ * @method void setPhysicalMachineIds(array $PhysicalMachineIds) 设置<p>专有预扣资源池实例所在的物理机ID列表。</p><p>参数格式：形如：pm-6prezzv7。</p><p>入参限制：通过指定专有预扣资源池创建实例时，必须同时指定匹配的DedicatedResourcePackTenancy。</p>
  */
 class Placement extends AbstractModel
 {
     /**
-     * @var string 实例所属的可用区名称。该参数可以通过调用  [DescribeZones](https://cloud.tencent.com/document/product/213/15707) 的返回值中的Zone字段来获取。
+     * @var string <p>实例所属的可用区名称。该参数可以通过调用  <a href="https://cloud.tencent.com/document/product/213/15707">DescribeZones</a> 的返回值中的Zone字段来获取。</p>
      */
     public $Zone;
 
     /**
-     * @var integer 实例所属项目ID。该参数可以通过调用 [DescribeProject](https://cloud.tencent.com/document/api/651/78725) 的返回值中的 `ProjectId` 字段来获取。默认取值0，表示默认项目。
+     * @var integer <p>实例所属项目ID。该参数可以通过调用 <a href="https://cloud.tencent.com/document/api/651/78725">DescribeProject</a> 的返回值中的 <code>ProjectId</code> 字段来获取。默认取值0，表示默认项目。</p>
      */
     public $ProjectId;
 
     /**
-     * @var array 实例所属的专用宿主机ID列表，仅用于入参。如果您有购买专用宿主机并且指定了该参数，则您购买的实例就会随机的部署在这些专用宿主机上。该参数可以通过调用 [DescribeHosts](https://cloud.tencent.com/document/api/213/16474) 的返回值中的 `HostId` 字段来获取。
+     * @var array <p>实例所属的专用宿主机ID列表，仅用于入参。如果您有购买专用宿主机并且指定了该参数，则您购买的实例就会随机的部署在这些专用宿主机上。该参数可以通过调用 <a href="https://cloud.tencent.com/document/api/213/16474">DescribeHosts</a> 的返回值中的 <code>HostId</code> 字段来获取。</p>
      */
     public $HostIds;
 
     /**
-     * @var string 实例所属的专用宿主机ID，仅用于出参。
+     * @var string <p>实例所属的专用宿主机ID，仅用于出参。</p>
      */
     public $HostId;
 
     /**
-     * @var string 专有资源预扣策略。取值范围：<li>ResourcePool：使用实例资源池进行资源预扣</li>
+     * @var string <p>专有资源预扣策略。</p><p>枚举值：</p><ul><li>ResourcePool： 实例资源池</li><li>PreparedInstance： 预扣包</li></ul>
      */
     public $DedicatedResourcePackTenancy;
 
     /**
-     * @var array 专有预扣资源ID列表。形如：rpp-7eumgm3l。通过指定专有预扣资源创建实例时，必须同时指定匹配的DedicatedResourcePackTenancy。
+     * @var array <p>专有预扣资源ID列表。形如：rpp-7eumgm3l。通过指定专有预扣资源创建实例时，必须同时指定匹配的DedicatedResourcePackTenancy。</p>
      */
     public $DedicatedResourcePackIds;
 
     /**
-     * @var string 实例所属的实例资源池机架ID，仅用于出参。
+     * @var string <p>实例所属的实例资源池机架ID，仅用于出参。</p>
      */
     public $RackId;
 
     /**
-     * @param string $Zone 实例所属的可用区名称。该参数可以通过调用  [DescribeZones](https://cloud.tencent.com/document/product/213/15707) 的返回值中的Zone字段来获取。
-     * @param integer $ProjectId 实例所属项目ID。该参数可以通过调用 [DescribeProject](https://cloud.tencent.com/document/api/651/78725) 的返回值中的 `ProjectId` 字段来获取。默认取值0，表示默认项目。
-     * @param array $HostIds 实例所属的专用宿主机ID列表，仅用于入参。如果您有购买专用宿主机并且指定了该参数，则您购买的实例就会随机的部署在这些专用宿主机上。该参数可以通过调用 [DescribeHosts](https://cloud.tencent.com/document/api/213/16474) 的返回值中的 `HostId` 字段来获取。
-     * @param string $HostId 实例所属的专用宿主机ID，仅用于出参。
-     * @param string $DedicatedResourcePackTenancy 专有资源预扣策略。取值范围：<li>ResourcePool：使用实例资源池进行资源预扣</li>
-     * @param array $DedicatedResourcePackIds 专有预扣资源ID列表。形如：rpp-7eumgm3l。通过指定专有预扣资源创建实例时，必须同时指定匹配的DedicatedResourcePackTenancy。
-     * @param string $RackId 实例所属的实例资源池机架ID，仅用于出参。
+     * @var array <p>专有预扣资源池实例所在的物理机ID列表。</p><p>参数格式：形如：pm-6prezzv7。</p><p>入参限制：通过指定专有预扣资源池创建实例时，必须同时指定匹配的DedicatedResourcePackTenancy。</p>
+     */
+    public $PhysicalMachineIds;
+
+    /**
+     * @param string $Zone <p>实例所属的可用区名称。该参数可以通过调用  <a href="https://cloud.tencent.com/document/product/213/15707">DescribeZones</a> 的返回值中的Zone字段来获取。</p>
+     * @param integer $ProjectId <p>实例所属项目ID。该参数可以通过调用 <a href="https://cloud.tencent.com/document/api/651/78725">DescribeProject</a> 的返回值中的 <code>ProjectId</code> 字段来获取。默认取值0，表示默认项目。</p>
+     * @param array $HostIds <p>实例所属的专用宿主机ID列表，仅用于入参。如果您有购买专用宿主机并且指定了该参数，则您购买的实例就会随机的部署在这些专用宿主机上。该参数可以通过调用 <a href="https://cloud.tencent.com/document/api/213/16474">DescribeHosts</a> 的返回值中的 <code>HostId</code> 字段来获取。</p>
+     * @param string $HostId <p>实例所属的专用宿主机ID，仅用于出参。</p>
+     * @param string $DedicatedResourcePackTenancy <p>专有资源预扣策略。</p><p>枚举值：</p><ul><li>ResourcePool： 实例资源池</li><li>PreparedInstance： 预扣包</li></ul>
+     * @param array $DedicatedResourcePackIds <p>专有预扣资源ID列表。形如：rpp-7eumgm3l。通过指定专有预扣资源创建实例时，必须同时指定匹配的DedicatedResourcePackTenancy。</p>
+     * @param string $RackId <p>实例所属的实例资源池机架ID，仅用于出参。</p>
+     * @param array $PhysicalMachineIds <p>专有预扣资源池实例所在的物理机ID列表。</p><p>参数格式：形如：pm-6prezzv7。</p><p>入参限制：通过指定专有预扣资源池创建实例时，必须同时指定匹配的DedicatedResourcePackTenancy。</p>
      */
     function __construct()
     {
@@ -120,6 +128,10 @@ class Placement extends AbstractModel
 
         if (array_key_exists("RackId",$param) and $param["RackId"] !== null) {
             $this->RackId = $param["RackId"];
+        }
+
+        if (array_key_exists("PhysicalMachineIds",$param) and $param["PhysicalMachineIds"] !== null) {
+            $this->PhysicalMachineIds = $param["PhysicalMachineIds"];
         }
     }
 }

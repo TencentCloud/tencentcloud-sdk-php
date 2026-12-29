@@ -38,6 +38,14 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setPath(string $Path) 设置<p>请求路径</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getBreakerBadge() 获取<p>该服务是否有服务级熔断策略。service=有，前端显示 [熔断]；空字符串=无，不显示</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setBreakerBadge(string $BreakerBadge) 设置<p>该服务是否有服务级熔断策略。service=有，前端显示 [熔断]；空字符串=无，不显示</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getFallbackTargetBadge() 获取<p>该服务是否被别的熔断策略当作降级目标。referenced=被至少一个策略引用，前端显示 [降级目标]；空字符串=没有被引用，不显示</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setFallbackTargetBadge(string $FallbackTargetBadge) 设置<p>该服务是否被别的熔断策略当作降级目标。referenced=被至少一个策略引用，前端显示 [降级目标]；空字符串=没有被引用，不显示</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class KongServicePreview extends AbstractModel
 {
@@ -83,6 +91,18 @@ class KongServicePreview extends AbstractModel
     public $Path;
 
     /**
+     * @var string <p>该服务是否有服务级熔断策略。service=有，前端显示 [熔断]；空字符串=无，不显示</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $BreakerBadge;
+
+    /**
+     * @var string <p>该服务是否被别的熔断策略当作降级目标。referenced=被至少一个策略引用，前端显示 [降级目标]；空字符串=没有被引用，不显示</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $FallbackTargetBadge;
+
+    /**
      * @param string $ID <p>服务ID</p>
      * @param string $Name <p>服务名字</p>
      * @param array $Tags <p>标签</p>
@@ -91,6 +111,10 @@ class KongServicePreview extends AbstractModel
      * @param string $CreatedTime <p>创建时间</p>
      * @param boolean $Editable <p>是否可编辑</p>
      * @param string $Path <p>请求路径</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $BreakerBadge <p>该服务是否有服务级熔断策略。service=有，前端显示 [熔断]；空字符串=无，不显示</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $FallbackTargetBadge <p>该服务是否被别的熔断策略当作降级目标。referenced=被至少一个策略引用，前端显示 [降级目标]；空字符串=没有被引用，不显示</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
@@ -137,6 +161,14 @@ class KongServicePreview extends AbstractModel
 
         if (array_key_exists("Path",$param) and $param["Path"] !== null) {
             $this->Path = $param["Path"];
+        }
+
+        if (array_key_exists("BreakerBadge",$param) and $param["BreakerBadge"] !== null) {
+            $this->BreakerBadge = $param["BreakerBadge"];
+        }
+
+        if (array_key_exists("FallbackTargetBadge",$param) and $param["FallbackTargetBadge"] !== null) {
+            $this->FallbackTargetBadge = $param["FallbackTargetBadge"];
         }
     }
 }

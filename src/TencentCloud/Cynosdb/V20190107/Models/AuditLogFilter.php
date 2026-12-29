@@ -20,114 +20,114 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 审计日志过滤条件。查询审计日志时，用户过滤返回的审计日志。
  *
- * @method array getHost() 获取客户端地址。
- * @method void setHost(array $Host) 设置客户端地址。
- * @method array getUser() 获取用户名。
- * @method void setUser(array $User) 设置用户名。
- * @method array getDBName() 获取数据库名称。
- * @method void setDBName(array $DBName) 设置数据库名称。
- * @method array getTableName() 获取表名称。
- * @method void setTableName(array $TableName) 设置表名称。
- * @method array getPolicyName() 获取审计策略名称。
- * @method void setPolicyName(array $PolicyName) 设置审计策略名称。
- * @method string getSql() 获取SQL 语句。支持模糊匹配。
- * @method void setSql(string $Sql) 设置SQL 语句。支持模糊匹配。
- * @method string getSqlType() 获取SQL 类型。目前支持："SELECT", "INSERT", "UPDATE", "DELETE", "CREATE", "DROP", "ALTER", "SET", "REPLACE", "EXECUTE"。
- * @method void setSqlType(string $SqlType) 设置SQL 类型。目前支持："SELECT", "INSERT", "UPDATE", "DELETE", "CREATE", "DROP", "ALTER", "SET", "REPLACE", "EXECUTE"。
- * @method integer getExecTime() 获取执行时间。单位为：ms。表示筛选执行时间大于该值的审计日志。
- * @method void setExecTime(integer $ExecTime) 设置执行时间。单位为：ms。表示筛选执行时间大于该值的审计日志。
- * @method integer getAffectRows() 获取影响行数。表示筛选影响行数大于该值的审计日志。
- * @method void setAffectRows(integer $AffectRows) 设置影响行数。表示筛选影响行数大于该值的审计日志。
- * @method array getSqlTypes() 获取SQL 类型。支持多个类型同时查询。目前支持："SELECT", "INSERT", "UPDATE", "DELETE", "CREATE", "DROP", "ALTER", "SET", "REPLACE", "EXECUTE"。
- * @method void setSqlTypes(array $SqlTypes) 设置SQL 类型。支持多个类型同时查询。目前支持："SELECT", "INSERT", "UPDATE", "DELETE", "CREATE", "DROP", "ALTER", "SET", "REPLACE", "EXECUTE"。
- * @method array getSqls() 获取SQL 语句。支持传递多个sql语句。
- * @method void setSqls(array $Sqls) 设置SQL 语句。支持传递多个sql语句。
- * @method integer getSentRows() 获取返回行数。
- * @method void setSentRows(integer $SentRows) 设置返回行数。
- * @method array getThreadId() 获取线程ID。
- * @method void setThreadId(array $ThreadId) 设置线程ID。
+ * @method array getHost() 获取<p>客户端地址。</p>
+ * @method void setHost(array $Host) 设置<p>客户端地址。</p>
+ * @method array getUser() 获取<p>用户名。</p>
+ * @method void setUser(array $User) 设置<p>用户名。</p>
+ * @method array getDBName() 获取<p>数据库名称。</p>
+ * @method void setDBName(array $DBName) 设置<p>数据库名称。</p>
+ * @method array getTableName() 获取<p>表名称。</p>
+ * @method void setTableName(array $TableName) 设置<p>表名称。</p>
+ * @method array getPolicyName() 获取<p>审计策略名称。</p>
+ * @method void setPolicyName(array $PolicyName) 设置<p>审计策略名称。</p>
+ * @method string getSql() 获取<p>SQL 语句。支持模糊匹配。</p>
+ * @method void setSql(string $Sql) 设置<p>SQL 语句。支持模糊匹配。</p>
+ * @method string getSqlType() 获取<p>SQL 类型。目前支持：&quot;SELECT&quot;, &quot;INSERT&quot;, &quot;UPDATE&quot;, &quot;DELETE&quot;, &quot;CREATE&quot;, &quot;DROP&quot;, &quot;ALTER&quot;, &quot;SET&quot;, &quot;REPLACE&quot;, &quot;EXECUTE&quot;。</p>
+ * @method void setSqlType(string $SqlType) 设置<p>SQL 类型。目前支持：&quot;SELECT&quot;, &quot;INSERT&quot;, &quot;UPDATE&quot;, &quot;DELETE&quot;, &quot;CREATE&quot;, &quot;DROP&quot;, &quot;ALTER&quot;, &quot;SET&quot;, &quot;REPLACE&quot;, &quot;EXECUTE&quot;。</p>
+ * @method integer getExecTime() 获取<p>执行时间。单位为：ms。表示筛选执行时间大于该值的审计日志。</p>
+ * @method void setExecTime(integer $ExecTime) 设置<p>执行时间。单位为：ms。表示筛选执行时间大于该值的审计日志。</p>
+ * @method integer getAffectRows() 获取<p>影响行数。表示筛选影响行数大于该值的审计日志。</p>
+ * @method void setAffectRows(integer $AffectRows) 设置<p>影响行数。表示筛选影响行数大于该值的审计日志。</p>
+ * @method array getSqlTypes() 获取<p>SQL 类型。支持多个类型同时查询。目前支持：&quot;SELECT&quot;, &quot;INSERT&quot;, &quot;UPDATE&quot;, &quot;DELETE&quot;, &quot;CREATE&quot;, &quot;DROP&quot;, &quot;ALTER&quot;, &quot;SET&quot;, &quot;REPLACE&quot;, &quot;EXECUTE&quot;。</p>
+ * @method void setSqlTypes(array $SqlTypes) 设置<p>SQL 类型。支持多个类型同时查询。目前支持：&quot;SELECT&quot;, &quot;INSERT&quot;, &quot;UPDATE&quot;, &quot;DELETE&quot;, &quot;CREATE&quot;, &quot;DROP&quot;, &quot;ALTER&quot;, &quot;SET&quot;, &quot;REPLACE&quot;, &quot;EXECUTE&quot;。</p>
+ * @method array getSqls() 获取<p>SQL 语句。支持传递多个sql语句。</p>
+ * @method void setSqls(array $Sqls) 设置<p>SQL 语句。支持传递多个sql语句。</p>
+ * @method integer getSentRows() 获取<p>返回行数。</p>
+ * @method void setSentRows(integer $SentRows) 设置<p>返回行数。</p>
+ * @method array getThreadId() 获取<p>线程ID。</p>
+ * @method void setThreadId(array $ThreadId) 设置<p>线程ID。</p>
  */
 class AuditLogFilter extends AbstractModel
 {
     /**
-     * @var array 客户端地址。
+     * @var array <p>客户端地址。</p>
      */
     public $Host;
 
     /**
-     * @var array 用户名。
+     * @var array <p>用户名。</p>
      */
     public $User;
 
     /**
-     * @var array 数据库名称。
+     * @var array <p>数据库名称。</p>
      */
     public $DBName;
 
     /**
-     * @var array 表名称。
+     * @var array <p>表名称。</p>
      */
     public $TableName;
 
     /**
-     * @var array 审计策略名称。
+     * @var array <p>审计策略名称。</p>
      */
     public $PolicyName;
 
     /**
-     * @var string SQL 语句。支持模糊匹配。
+     * @var string <p>SQL 语句。支持模糊匹配。</p>
      */
     public $Sql;
 
     /**
-     * @var string SQL 类型。目前支持："SELECT", "INSERT", "UPDATE", "DELETE", "CREATE", "DROP", "ALTER", "SET", "REPLACE", "EXECUTE"。
+     * @var string <p>SQL 类型。目前支持：&quot;SELECT&quot;, &quot;INSERT&quot;, &quot;UPDATE&quot;, &quot;DELETE&quot;, &quot;CREATE&quot;, &quot;DROP&quot;, &quot;ALTER&quot;, &quot;SET&quot;, &quot;REPLACE&quot;, &quot;EXECUTE&quot;。</p>
      */
     public $SqlType;
 
     /**
-     * @var integer 执行时间。单位为：ms。表示筛选执行时间大于该值的审计日志。
+     * @var integer <p>执行时间。单位为：ms。表示筛选执行时间大于该值的审计日志。</p>
      */
     public $ExecTime;
 
     /**
-     * @var integer 影响行数。表示筛选影响行数大于该值的审计日志。
+     * @var integer <p>影响行数。表示筛选影响行数大于该值的审计日志。</p>
      */
     public $AffectRows;
 
     /**
-     * @var array SQL 类型。支持多个类型同时查询。目前支持："SELECT", "INSERT", "UPDATE", "DELETE", "CREATE", "DROP", "ALTER", "SET", "REPLACE", "EXECUTE"。
+     * @var array <p>SQL 类型。支持多个类型同时查询。目前支持：&quot;SELECT&quot;, &quot;INSERT&quot;, &quot;UPDATE&quot;, &quot;DELETE&quot;, &quot;CREATE&quot;, &quot;DROP&quot;, &quot;ALTER&quot;, &quot;SET&quot;, &quot;REPLACE&quot;, &quot;EXECUTE&quot;。</p>
      */
     public $SqlTypes;
 
     /**
-     * @var array SQL 语句。支持传递多个sql语句。
+     * @var array <p>SQL 语句。支持传递多个sql语句。</p>
      */
     public $Sqls;
 
     /**
-     * @var integer 返回行数。
+     * @var integer <p>返回行数。</p>
      */
     public $SentRows;
 
     /**
-     * @var array 线程ID。
+     * @var array <p>线程ID。</p>
      */
     public $ThreadId;
 
     /**
-     * @param array $Host 客户端地址。
-     * @param array $User 用户名。
-     * @param array $DBName 数据库名称。
-     * @param array $TableName 表名称。
-     * @param array $PolicyName 审计策略名称。
-     * @param string $Sql SQL 语句。支持模糊匹配。
-     * @param string $SqlType SQL 类型。目前支持："SELECT", "INSERT", "UPDATE", "DELETE", "CREATE", "DROP", "ALTER", "SET", "REPLACE", "EXECUTE"。
-     * @param integer $ExecTime 执行时间。单位为：ms。表示筛选执行时间大于该值的审计日志。
-     * @param integer $AffectRows 影响行数。表示筛选影响行数大于该值的审计日志。
-     * @param array $SqlTypes SQL 类型。支持多个类型同时查询。目前支持："SELECT", "INSERT", "UPDATE", "DELETE", "CREATE", "DROP", "ALTER", "SET", "REPLACE", "EXECUTE"。
-     * @param array $Sqls SQL 语句。支持传递多个sql语句。
-     * @param integer $SentRows 返回行数。
-     * @param array $ThreadId 线程ID。
+     * @param array $Host <p>客户端地址。</p>
+     * @param array $User <p>用户名。</p>
+     * @param array $DBName <p>数据库名称。</p>
+     * @param array $TableName <p>表名称。</p>
+     * @param array $PolicyName <p>审计策略名称。</p>
+     * @param string $Sql <p>SQL 语句。支持模糊匹配。</p>
+     * @param string $SqlType <p>SQL 类型。目前支持：&quot;SELECT&quot;, &quot;INSERT&quot;, &quot;UPDATE&quot;, &quot;DELETE&quot;, &quot;CREATE&quot;, &quot;DROP&quot;, &quot;ALTER&quot;, &quot;SET&quot;, &quot;REPLACE&quot;, &quot;EXECUTE&quot;。</p>
+     * @param integer $ExecTime <p>执行时间。单位为：ms。表示筛选执行时间大于该值的审计日志。</p>
+     * @param integer $AffectRows <p>影响行数。表示筛选影响行数大于该值的审计日志。</p>
+     * @param array $SqlTypes <p>SQL 类型。支持多个类型同时查询。目前支持：&quot;SELECT&quot;, &quot;INSERT&quot;, &quot;UPDATE&quot;, &quot;DELETE&quot;, &quot;CREATE&quot;, &quot;DROP&quot;, &quot;ALTER&quot;, &quot;SET&quot;, &quot;REPLACE&quot;, &quot;EXECUTE&quot;。</p>
+     * @param array $Sqls <p>SQL 语句。支持传递多个sql语句。</p>
+     * @param integer $SentRows <p>返回行数。</p>
+     * @param array $ThreadId <p>线程ID。</p>
      */
     function __construct()
     {

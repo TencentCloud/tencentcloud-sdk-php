@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetSAMLProvider请求参数结构体
  *
- * @method string getName() 获取SAML身份提供商名称
- * @method void setName(string $Name) 设置SAML身份提供商名称
+ * @method string getName() 获取<p>SAML身份提供商名称</p>
+ * @method void setName(string $Name) 设置<p>SAML身份提供商名称</p>
  */
 class GetSAMLProviderRequest extends AbstractModel
 {
     /**
-     * @var string SAML身份提供商名称
+     * @var string <p>SAML身份提供商名称</p>
      */
     public $Name;
 
     /**
-     * @param string $Name SAML身份提供商名称
+     * @param string $Name <p>SAML身份提供商名称</p>
      */
     function __construct()
     {

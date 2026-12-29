@@ -20,45 +20,52 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetSAMLProvider返回参数结构体
  *
- * @method string getName() 获取SAML身份提供商名称
- * @method void setName(string $Name) 设置SAML身份提供商名称
- * @method string getDescription() 获取SAML身份提供商描述
- * @method void setDescription(string $Description) 设置SAML身份提供商描述
- * @method string getCreateTime() 获取SAML身份提供商创建时间
- * @method void setCreateTime(string $CreateTime) 设置SAML身份提供商创建时间
- * @method string getModifyTime() 获取SAML身份提供商上次修改时间
- * @method void setModifyTime(string $ModifyTime) 设置SAML身份提供商上次修改时间
- * @method string getSAMLMetadata() 获取SAML身份提供商元数据文档
- * @method void setSAMLMetadata(string $SAMLMetadata) 设置SAML身份提供商元数据文档
+ * @method string getName() 获取<p>SAML身份提供商名称</p>
+ * @method void setName(string $Name) 设置<p>SAML身份提供商名称</p>
+ * @method string getDescription() 获取<p>SAML身份提供商描述</p>
+ * @method void setDescription(string $Description) 设置<p>SAML身份提供商描述</p>
+ * @method string getCreateTime() 获取<p>SAML身份提供商创建时间</p>
+ * @method void setCreateTime(string $CreateTime) 设置<p>SAML身份提供商创建时间</p>
+ * @method string getModifyTime() 获取<p>SAML身份提供商上次修改时间</p>
+ * @method void setModifyTime(string $ModifyTime) 设置<p>SAML身份提供商上次修改时间</p>
+ * @method string getSAMLMetadata() 获取<p>SAML身份提供商元数据文档</p>
+ * @method void setSAMLMetadata(string $SAMLMetadata) 设置<p>SAML身份提供商元数据文档</p>
+ * @method array getCertificates() 获取<p>SAML身份提供商的 X.509 证书概要信息</p>
+ * @method void setCertificates(array $Certificates) 设置<p>SAML身份提供商的 X.509 证书概要信息</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class GetSAMLProviderResponse extends AbstractModel
 {
     /**
-     * @var string SAML身份提供商名称
+     * @var string <p>SAML身份提供商名称</p>
      */
     public $Name;
 
     /**
-     * @var string SAML身份提供商描述
+     * @var string <p>SAML身份提供商描述</p>
      */
     public $Description;
 
     /**
-     * @var string SAML身份提供商创建时间
+     * @var string <p>SAML身份提供商创建时间</p>
      */
     public $CreateTime;
 
     /**
-     * @var string SAML身份提供商上次修改时间
+     * @var string <p>SAML身份提供商上次修改时间</p>
      */
     public $ModifyTime;
 
     /**
-     * @var string SAML身份提供商元数据文档
+     * @var string <p>SAML身份提供商元数据文档</p>
      */
     public $SAMLMetadata;
+
+    /**
+     * @var array <p>SAML身份提供商的 X.509 证书概要信息</p>
+     */
+    public $Certificates;
 
     /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -66,11 +73,12 @@ class GetSAMLProviderResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $Name SAML身份提供商名称
-     * @param string $Description SAML身份提供商描述
-     * @param string $CreateTime SAML身份提供商创建时间
-     * @param string $ModifyTime SAML身份提供商上次修改时间
-     * @param string $SAMLMetadata SAML身份提供商元数据文档
+     * @param string $Name <p>SAML身份提供商名称</p>
+     * @param string $Description <p>SAML身份提供商描述</p>
+     * @param string $CreateTime <p>SAML身份提供商创建时间</p>
+     * @param string $ModifyTime <p>SAML身份提供商上次修改时间</p>
+     * @param string $SAMLMetadata <p>SAML身份提供商元数据文档</p>
+     * @param array $Certificates <p>SAML身份提供商的 X.509 证书概要信息</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -104,6 +112,15 @@ class GetSAMLProviderResponse extends AbstractModel
 
         if (array_key_exists("SAMLMetadata",$param) and $param["SAMLMetadata"] !== null) {
             $this->SAMLMetadata = $param["SAMLMetadata"];
+        }
+
+        if (array_key_exists("Certificates",$param) and $param["Certificates"] !== null) {
+            $this->Certificates = [];
+            foreach ($param["Certificates"] as $key => $value){
+                $obj = new IdPMetadataCertificate();
+                $obj->deserialize($value);
+                array_push($this->Certificates, $obj);
+            }
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

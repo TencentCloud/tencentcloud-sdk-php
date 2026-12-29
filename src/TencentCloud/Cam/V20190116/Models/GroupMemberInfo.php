@@ -20,110 +20,118 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 用户组用户信息
  *
- * @method integer getUid() 获取子用户 Uid。
- * @method void setUid(integer $Uid) 设置子用户 Uid。
- * @method integer getUin() 获取子用户 Uin。
- * @method void setUin(integer $Uin) 设置子用户 Uin。
- * @method string getName() 获取子用户名称。
- * @method void setName(string $Name) 设置子用户名称。
- * @method string getPhoneNum() 获取手机号。
- * @method void setPhoneNum(string $PhoneNum) 设置手机号。
- * @method string getCountryCode() 获取手机区域代码。
- * @method void setCountryCode(string $CountryCode) 设置手机区域代码。
- * @method integer getPhoneFlag() 获取是否已验证手机。0-未验证  1-验证
- * @method void setPhoneFlag(integer $PhoneFlag) 设置是否已验证手机。0-未验证  1-验证
- * @method string getEmail() 获取邮箱地址。
- * @method void setEmail(string $Email) 设置邮箱地址。
- * @method integer getEmailFlag() 获取是否已验证邮箱。0-未验证  1-验证
- * @method void setEmailFlag(integer $EmailFlag) 设置是否已验证邮箱。0-未验证  1-验证
- * @method integer getUserType() 获取用户类型。1-全局协作者 2-项目协作者 3-消息接收者
- * @method void setUserType(integer $UserType) 设置用户类型。1-全局协作者 2-项目协作者 3-消息接收者
- * @method string getCreateTime() 获取创建时间。
- * @method void setCreateTime(string $CreateTime) 设置创建时间。
- * @method integer getIsReceiverOwner() 获取是否为主消息接收人。0-否 1-是
- * @method void setIsReceiverOwner(integer $IsReceiverOwner) 设置是否为主消息接收人。0-否 1-是
- * @method string getRemark() 获取昵称
+ * @method integer getUid() 获取<p>子用户 Uid。</p>
+ * @method void setUid(integer $Uid) 设置<p>子用户 Uid。</p>
+ * @method integer getUin() 获取<p>子用户 Uin。</p>
+ * @method void setUin(integer $Uin) 设置<p>子用户 Uin。</p>
+ * @method string getName() 获取<p>子用户名称。</p>
+ * @method void setName(string $Name) 设置<p>子用户名称。</p>
+ * @method string getPhoneNum() 获取<p>手机号。</p>
+ * @method void setPhoneNum(string $PhoneNum) 设置<p>手机号。</p>
+ * @method string getCountryCode() 获取<p>手机区域代码。</p>
+ * @method void setCountryCode(string $CountryCode) 设置<p>手机区域代码。</p>
+ * @method integer getPhoneFlag() 获取<p>是否已验证手机。0-未验证  1-验证</p>
+ * @method void setPhoneFlag(integer $PhoneFlag) 设置<p>是否已验证手机。0-未验证  1-验证</p>
+ * @method string getEmail() 获取<p>邮箱地址。</p>
+ * @method void setEmail(string $Email) 设置<p>邮箱地址。</p>
+ * @method integer getEmailFlag() 获取<p>是否已验证邮箱。0-未验证  1-验证</p>
+ * @method void setEmailFlag(integer $EmailFlag) 设置<p>是否已验证邮箱。0-未验证  1-验证</p>
+ * @method integer getUserType() 获取<p>用户类型。1-全局协作者 2-项目协作者 3-消息接收者</p>
+ * @method void setUserType(integer $UserType) 设置<p>用户类型。1-全局协作者 2-项目协作者 3-消息接收者</p>
+ * @method string getCreateTime() 获取<p>创建时间。</p>
+ * @method void setCreateTime(string $CreateTime) 设置<p>创建时间。</p>
+ * @method integer getIsReceiverOwner() 获取<p>是否为主消息接收人。0-否 1-是</p>
+ * @method void setIsReceiverOwner(integer $IsReceiverOwner) 设置<p>是否为主消息接收人。0-否 1-是</p>
+ * @method string getRemark() 获取<p>昵称</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setRemark(string $Remark) 设置昵称
+ * @method void setRemark(string $Remark) 设置<p>昵称</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getJoinTime() 获取<p>用户组员添加时间。</p>
+ * @method void setJoinTime(string $JoinTime) 设置<p>用户组员添加时间。</p>
  */
 class GroupMemberInfo extends AbstractModel
 {
     /**
-     * @var integer 子用户 Uid。
+     * @var integer <p>子用户 Uid。</p>
      */
     public $Uid;
 
     /**
-     * @var integer 子用户 Uin。
+     * @var integer <p>子用户 Uin。</p>
      */
     public $Uin;
 
     /**
-     * @var string 子用户名称。
+     * @var string <p>子用户名称。</p>
      */
     public $Name;
 
     /**
-     * @var string 手机号。
+     * @var string <p>手机号。</p>
      */
     public $PhoneNum;
 
     /**
-     * @var string 手机区域代码。
+     * @var string <p>手机区域代码。</p>
      */
     public $CountryCode;
 
     /**
-     * @var integer 是否已验证手机。0-未验证  1-验证
+     * @var integer <p>是否已验证手机。0-未验证  1-验证</p>
      */
     public $PhoneFlag;
 
     /**
-     * @var string 邮箱地址。
+     * @var string <p>邮箱地址。</p>
      */
     public $Email;
 
     /**
-     * @var integer 是否已验证邮箱。0-未验证  1-验证
+     * @var integer <p>是否已验证邮箱。0-未验证  1-验证</p>
      */
     public $EmailFlag;
 
     /**
-     * @var integer 用户类型。1-全局协作者 2-项目协作者 3-消息接收者
+     * @var integer <p>用户类型。1-全局协作者 2-项目协作者 3-消息接收者</p>
      */
     public $UserType;
 
     /**
-     * @var string 创建时间。
+     * @var string <p>创建时间。</p>
      */
     public $CreateTime;
 
     /**
-     * @var integer 是否为主消息接收人。0-否 1-是
+     * @var integer <p>是否为主消息接收人。0-否 1-是</p>
      */
     public $IsReceiverOwner;
 
     /**
-     * @var string 昵称
+     * @var string <p>昵称</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Remark;
 
     /**
-     * @param integer $Uid 子用户 Uid。
-     * @param integer $Uin 子用户 Uin。
-     * @param string $Name 子用户名称。
-     * @param string $PhoneNum 手机号。
-     * @param string $CountryCode 手机区域代码。
-     * @param integer $PhoneFlag 是否已验证手机。0-未验证  1-验证
-     * @param string $Email 邮箱地址。
-     * @param integer $EmailFlag 是否已验证邮箱。0-未验证  1-验证
-     * @param integer $UserType 用户类型。1-全局协作者 2-项目协作者 3-消息接收者
-     * @param string $CreateTime 创建时间。
-     * @param integer $IsReceiverOwner 是否为主消息接收人。0-否 1-是
-     * @param string $Remark 昵称
+     * @var string <p>用户组员添加时间。</p>
+     */
+    public $JoinTime;
+
+    /**
+     * @param integer $Uid <p>子用户 Uid。</p>
+     * @param integer $Uin <p>子用户 Uin。</p>
+     * @param string $Name <p>子用户名称。</p>
+     * @param string $PhoneNum <p>手机号。</p>
+     * @param string $CountryCode <p>手机区域代码。</p>
+     * @param integer $PhoneFlag <p>是否已验证手机。0-未验证  1-验证</p>
+     * @param string $Email <p>邮箱地址。</p>
+     * @param integer $EmailFlag <p>是否已验证邮箱。0-未验证  1-验证</p>
+     * @param integer $UserType <p>用户类型。1-全局协作者 2-项目协作者 3-消息接收者</p>
+     * @param string $CreateTime <p>创建时间。</p>
+     * @param integer $IsReceiverOwner <p>是否为主消息接收人。0-否 1-是</p>
+     * @param string $Remark <p>昵称</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $JoinTime <p>用户组员添加时间。</p>
      */
     function __construct()
     {
@@ -184,6 +192,10 @@ class GroupMemberInfo extends AbstractModel
 
         if (array_key_exists("Remark",$param) and $param["Remark"] !== null) {
             $this->Remark = $param["Remark"];
+        }
+
+        if (array_key_exists("JoinTime",$param) and $param["JoinTime"] !== null) {
+            $this->JoinTime = $param["JoinTime"];
         }
     }
 }

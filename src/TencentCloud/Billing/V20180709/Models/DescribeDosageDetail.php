@@ -56,8 +56,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDeductValue(float $DeductValue) 设置抵扣用量
  * @method float getRemainValue() 获取抵扣余量
  * @method void setRemainValue(float $RemainValue) 设置抵扣余量
- * @method string getSdkAppId() 获取sdkAppId
- * @method void setSdkAppId(string $SdkAppId) 设置sdkAppId
+ * @method string getSdkAppId() 获取<p>应用/资源实例 ID</p>
+ * @method void setSdkAppId(string $SdkAppId) 设置<p>应用/资源实例 ID</p>
  * @method array getAttrStr() 获取其他信息
  * @method void setAttrStr(array $AttrStr) 设置其他信息
  * @method array getSheetName() 获取用量模板名称
@@ -152,7 +152,7 @@ class DescribeDosageDetail extends AbstractModel
     public $RemainValue;
 
     /**
-     * @var string sdkAppId
+     * @var string <p>应用/资源实例 ID</p>
      */
     public $SdkAppId;
 
@@ -185,7 +185,7 @@ class DescribeDosageDetail extends AbstractModel
      * @param float $DosageValue 标准用量
      * @param float $DeductValue 抵扣用量
      * @param float $RemainValue 抵扣余量
-     * @param string $SdkAppId sdkAppId
+     * @param string $SdkAppId <p>应用/资源实例 ID</p>
      * @param array $AttrStr 其他信息
      * @param array $SheetName 用量模板名称
      */

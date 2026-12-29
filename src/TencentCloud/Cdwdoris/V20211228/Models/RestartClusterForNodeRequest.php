@@ -20,50 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * RestartClusterForNode请求参数结构体
  *
- * @method string getInstanceId() 获取集群ID，例如cdwch-xxxx
- * @method void setInstanceId(string $InstanceId) 设置集群ID，例如cdwch-xxxx
- * @method string getConfigName() 获取配置文件名称
- * @method void setConfigName(string $ConfigName) 设置配置文件名称
- * @method integer getBatchSize() 获取每次重启的批次
- * @method void setBatchSize(integer $BatchSize) 设置每次重启的批次
- * @method array getNodeList() 获取重启节点
- * @method void setNodeList(array $NodeList) 设置重启节点
- * @method boolean getRollingRestart() 获取false表示非滚动重启，true表示滚动重启
- * @method void setRollingRestart(boolean $RollingRestart) 设置false表示非滚动重启，true表示滚动重启
+ * @method string getInstanceId() 获取<p>集群ID，例如cdwch-xxxx</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>集群ID，例如cdwch-xxxx</p>
+ * @method string getConfigName() 获取<p>配置文件名称</p>
+ * @method void setConfigName(string $ConfigName) 设置<p>配置文件名称</p>
+ * @method integer getBatchSize() 获取<p>每次重启的批次</p>
+ * @method void setBatchSize(integer $BatchSize) 设置<p>每次重启的批次</p>
+ * @method array getNodeList() 获取<p>重启节点</p>
+ * @method void setNodeList(array $NodeList) 设置<p>重启节点</p>
+ * @method boolean getRollingRestart() 获取<p>false表示非滚动重启，true表示滚动重启</p>
+ * @method void setRollingRestart(boolean $RollingRestart) 设置<p>false表示非滚动重启，true表示滚动重启</p>
+ * @method integer getGracefulWaitingTime() 获取<p>滚动重启摘流等待时间，支持60、120、180秒，默认60秒</p>
+ * @method void setGracefulWaitingTime(integer $GracefulWaitingTime) 设置<p>滚动重启摘流等待时间，支持60、120、180秒，默认60秒</p>
  */
 class RestartClusterForNodeRequest extends AbstractModel
 {
     /**
-     * @var string 集群ID，例如cdwch-xxxx
+     * @var string <p>集群ID，例如cdwch-xxxx</p>
      */
     public $InstanceId;
 
     /**
-     * @var string 配置文件名称
+     * @var string <p>配置文件名称</p>
      */
     public $ConfigName;
 
     /**
-     * @var integer 每次重启的批次
+     * @var integer <p>每次重启的批次</p>
      */
     public $BatchSize;
 
     /**
-     * @var array 重启节点
+     * @var array <p>重启节点</p>
      */
     public $NodeList;
 
     /**
-     * @var boolean false表示非滚动重启，true表示滚动重启
+     * @var boolean <p>false表示非滚动重启，true表示滚动重启</p>
      */
     public $RollingRestart;
 
     /**
-     * @param string $InstanceId 集群ID，例如cdwch-xxxx
-     * @param string $ConfigName 配置文件名称
-     * @param integer $BatchSize 每次重启的批次
-     * @param array $NodeList 重启节点
-     * @param boolean $RollingRestart false表示非滚动重启，true表示滚动重启
+     * @var integer <p>滚动重启摘流等待时间，支持60、120、180秒，默认60秒</p>
+     */
+    public $GracefulWaitingTime;
+
+    /**
+     * @param string $InstanceId <p>集群ID，例如cdwch-xxxx</p>
+     * @param string $ConfigName <p>配置文件名称</p>
+     * @param integer $BatchSize <p>每次重启的批次</p>
+     * @param array $NodeList <p>重启节点</p>
+     * @param boolean $RollingRestart <p>false表示非滚动重启，true表示滚动重启</p>
+     * @param integer $GracefulWaitingTime <p>滚动重启摘流等待时间，支持60、120、180秒，默认60秒</p>
      */
     function __construct()
     {
@@ -96,6 +104,10 @@ class RestartClusterForNodeRequest extends AbstractModel
 
         if (array_key_exists("RollingRestart",$param) and $param["RollingRestart"] !== null) {
             $this->RollingRestart = $param["RollingRestart"];
+        }
+
+        if (array_key_exists("GracefulWaitingTime",$param) and $param["GracefulWaitingTime"] !== null) {
+            $this->GracefulWaitingTime = $param["GracefulWaitingTime"];
         }
     }
 }

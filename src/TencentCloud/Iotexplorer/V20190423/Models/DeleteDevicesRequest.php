@@ -20,18 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteDevices请求参数结构体
  *
- * @method array getDevicesItems() 获取多个设备标识
- * @method void setDevicesItems(array $DevicesItems) 设置多个设备标识
+ * @method array getDevicesItems() 获取<p>多个设备标识</p>
+ * @method void setDevicesItems(array $DevicesItems) 设置<p>多个设备标识</p>
  */
 class DeleteDevicesRequest extends AbstractModel
 {
     /**
-     * @var array 多个设备标识
+     * @var array <p>多个设备标识</p>
      */
     public $DevicesItems;
 
     /**
-     * @param array $DevicesItems 多个设备标识
+     * @param array $DevicesItems <p>多个设备标识</p>
      */
     function __construct()
     {

@@ -26,16 +26,16 @@ use TencentCloud\Common\AbstractModel;
  * @method void setActionTypeName(string $ActionTypeName) 设置交易类型：如包年包月新购、包年包月续费、按量计费扣费等类型
  * @method string getRealTotalCostRatio() 获取费用所占百分比，两位小数
  * @method void setRealTotalCostRatio(string $RealTotalCostRatio) 设置费用所占百分比，两位小数
- * @method string getRealTotalCost() 获取优惠后总价
- * @method void setRealTotalCost(string $RealTotalCost) 设置优惠后总价
- * @method string getCashPayAmount() 获取现金账户支出：通过现金账户支付的金额
- * @method void setCashPayAmount(string $CashPayAmount) 设置现金账户支出：通过现金账户支付的金额
- * @method string getIncentivePayAmount() 获取赠送账户支出：使用赠送金支付的金额
- * @method void setIncentivePayAmount(string $IncentivePayAmount) 设置赠送账户支出：使用赠送金支付的金额
- * @method string getVoucherPayAmount() 获取优惠券支出：使用各类优惠券（如代金券、现金券等）支付的金额
- * @method void setVoucherPayAmount(string $VoucherPayAmount) 设置优惠券支出：使用各类优惠券（如代金券、现金券等）支付的金额
- * @method string getTransferPayAmount() 获取分成金账户支出：通过分成金账户支付的金额
- * @method void setTransferPayAmount(string $TransferPayAmount) 设置分成金账户支出：通过分成金账户支付的金额
+ * @method string getRealTotalCost() 获取<p>优惠后总价，单位：元</p>
+ * @method void setRealTotalCost(string $RealTotalCost) 设置<p>优惠后总价，单位：元</p>
+ * @method string getCashPayAmount() 获取<p>现金账户支出：通过现金账户支付的金额，单位：元</p>
+ * @method void setCashPayAmount(string $CashPayAmount) 设置<p>现金账户支出：通过现金账户支付的金额，单位：元</p>
+ * @method string getIncentivePayAmount() 获取<p>赠送账户支出：使用赠送金支付的金额，单位：元</p>
+ * @method void setIncentivePayAmount(string $IncentivePayAmount) 设置<p>赠送账户支出：使用赠送金支付的金额，单位：元</p>
+ * @method string getVoucherPayAmount() 获取<p>优惠券支出：使用各类优惠券（如代金券、现金券等）支付的金额，单位：元</p>
+ * @method void setVoucherPayAmount(string $VoucherPayAmount) 设置<p>优惠券支出：使用各类优惠券（如代金券、现金券等）支付的金额，单位：元</p>
+ * @method string getTransferPayAmount() 获取<p>分成金账户支出：通过分成金账户支付的金额，单位：元</p>
+ * @method void setTransferPayAmount(string $TransferPayAmount) 设置<p>分成金账户支出：通过分成金账户支付的金额，单位：元</p>
  * @method string getBillMonth() 获取账单月份，格式2019-08
  * @method void setBillMonth(string $BillMonth) 设置账单月份，格式2019-08
  * @method string getTotalCost() 获取原价，单位为元。TotalCost字段自账单3.0（即2021-05）之后开始生效，账单3.0之前返回"-"。合同价的情况下，TotalCost字段与官网价格存在差异，也返回“-”。
@@ -59,27 +59,27 @@ class ActionSummaryOverviewItem extends AbstractModel
     public $RealTotalCostRatio;
 
     /**
-     * @var string 优惠后总价
+     * @var string <p>优惠后总价，单位：元</p>
      */
     public $RealTotalCost;
 
     /**
-     * @var string 现金账户支出：通过现金账户支付的金额
+     * @var string <p>现金账户支出：通过现金账户支付的金额，单位：元</p>
      */
     public $CashPayAmount;
 
     /**
-     * @var string 赠送账户支出：使用赠送金支付的金额
+     * @var string <p>赠送账户支出：使用赠送金支付的金额，单位：元</p>
      */
     public $IncentivePayAmount;
 
     /**
-     * @var string 优惠券支出：使用各类优惠券（如代金券、现金券等）支付的金额
+     * @var string <p>优惠券支出：使用各类优惠券（如代金券、现金券等）支付的金额，单位：元</p>
      */
     public $VoucherPayAmount;
 
     /**
-     * @var string 分成金账户支出：通过分成金账户支付的金额
+     * @var string <p>分成金账户支出：通过分成金账户支付的金额，单位：元</p>
      */
     public $TransferPayAmount;
 
@@ -97,11 +97,11 @@ class ActionSummaryOverviewItem extends AbstractModel
      * @param string $ActionType 交易类型编码
      * @param string $ActionTypeName 交易类型：如包年包月新购、包年包月续费、按量计费扣费等类型
      * @param string $RealTotalCostRatio 费用所占百分比，两位小数
-     * @param string $RealTotalCost 优惠后总价
-     * @param string $CashPayAmount 现金账户支出：通过现金账户支付的金额
-     * @param string $IncentivePayAmount 赠送账户支出：使用赠送金支付的金额
-     * @param string $VoucherPayAmount 优惠券支出：使用各类优惠券（如代金券、现金券等）支付的金额
-     * @param string $TransferPayAmount 分成金账户支出：通过分成金账户支付的金额
+     * @param string $RealTotalCost <p>优惠后总价，单位：元</p>
+     * @param string $CashPayAmount <p>现金账户支出：通过现金账户支付的金额，单位：元</p>
+     * @param string $IncentivePayAmount <p>赠送账户支出：使用赠送金支付的金额，单位：元</p>
+     * @param string $VoucherPayAmount <p>优惠券支出：使用各类优惠券（如代金券、现金券等）支付的金额，单位：元</p>
+     * @param string $TransferPayAmount <p>分成金账户支出：通过分成金账户支付的金额，单位：元</p>
      * @param string $BillMonth 账单月份，格式2019-08
      * @param string $TotalCost 原价，单位为元。TotalCost字段自账单3.0（即2021-05）之后开始生效，账单3.0之前返回"-"。合同价的情况下，TotalCost字段与官网价格存在差异，也返回“-”。
      */

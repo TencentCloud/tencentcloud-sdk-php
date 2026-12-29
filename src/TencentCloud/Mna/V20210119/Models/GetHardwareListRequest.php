@@ -20,34 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * GetHardwareList请求参数结构体
  *
- * @method integer getPageNumber() 获取页码
- * @method void setPageNumber(integer $PageNumber) 设置页码
- * @method integer getPageSize() 获取页面设备数量
- * @method void setPageSize(integer $PageSize) 设置页面设备数量
- * @method string getKeyword() 获取关键字
- * @method void setKeyword(string $Keyword) 设置关键字
+ * @method integer getPageNumber() 获取<p>页码</p>
+ * @method void setPageNumber(integer $PageNumber) 设置<p>页码</p>
+ * @method integer getPageSize() 获取<p>页面设备数量</p>
+ * @method void setPageSize(integer $PageSize) 设置<p>页面设备数量</p>
+ * @method string getKeyword() 获取<p>关键字</p>
+ * @method void setKeyword(string $Keyword) 设置<p>关键字</p>
  */
 class GetHardwareListRequest extends AbstractModel
 {
     /**
-     * @var integer 页码
+     * @var integer <p>页码</p>
      */
     public $PageNumber;
 
     /**
-     * @var integer 页面设备数量
+     * @var integer <p>页面设备数量</p>
      */
     public $PageSize;
 
     /**
-     * @var string 关键字
+     * @var string <p>关键字</p>
      */
     public $Keyword;
 
     /**
-     * @param integer $PageNumber 页码
-     * @param integer $PageSize 页面设备数量
-     * @param string $Keyword 关键字
+     * @param integer $PageNumber <p>页码</p>
+     * @param integer $PageSize <p>页面设备数量</p>
+     * @param string $Keyword <p>关键字</p>
      */
     function __construct()
     {

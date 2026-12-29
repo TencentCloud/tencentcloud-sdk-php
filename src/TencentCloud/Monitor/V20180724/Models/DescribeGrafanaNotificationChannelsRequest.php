@@ -30,6 +30,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setChannelName(string $ChannelName) 设置<p>告警通道名称，例如：test</p>
  * @method array getChannelIDs() 获取<p>告警通道 ID，例如：nchannel-abcd1234</p>
  * @method void setChannelIDs(array $ChannelIDs) 设置<p>告警通道 ID，例如：nchannel-abcd1234</p>
+ * @method array getChannelIds() 获取<p>告警通道 ID</p>
+ * @method void setChannelIds(array $ChannelIds) 设置<p>告警通道 ID</p>
  * @method integer getChannelState() 获取<p>告警通道状态</p>
  * @method void setChannelState(integer $ChannelState) 设置<p>告警通道状态</p>
  */
@@ -57,8 +59,14 @@ class DescribeGrafanaNotificationChannelsRequest extends AbstractModel
 
     /**
      * @var array <p>告警通道 ID，例如：nchannel-abcd1234</p>
+     * @deprecated
      */
     public $ChannelIDs;
+
+    /**
+     * @var array <p>告警通道 ID</p>
+     */
+    public $ChannelIds;
 
     /**
      * @var integer <p>告警通道状态</p>
@@ -71,6 +79,7 @@ class DescribeGrafanaNotificationChannelsRequest extends AbstractModel
      * @param integer $Limit <p>查询数量</p>
      * @param string $ChannelName <p>告警通道名称，例如：test</p>
      * @param array $ChannelIDs <p>告警通道 ID，例如：nchannel-abcd1234</p>
+     * @param array $ChannelIds <p>告警通道 ID</p>
      * @param integer $ChannelState <p>告警通道状态</p>
      */
     function __construct()
@@ -104,6 +113,10 @@ class DescribeGrafanaNotificationChannelsRequest extends AbstractModel
 
         if (array_key_exists("ChannelIDs",$param) and $param["ChannelIDs"] !== null) {
             $this->ChannelIDs = $param["ChannelIDs"];
+        }
+
+        if (array_key_exists("ChannelIds",$param) and $param["ChannelIds"] !== null) {
+            $this->ChannelIds = $param["ChannelIds"];
         }
 
         if (array_key_exists("ChannelState",$param) and $param["ChannelState"] !== null) {

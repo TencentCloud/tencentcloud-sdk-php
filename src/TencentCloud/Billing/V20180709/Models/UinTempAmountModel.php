@@ -20,42 +20,42 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 临时额度详情
  *
- * @method string getUin() 获取用户uin
- * @method void setUin(string $Uin) 设置用户uin
- * @method float getTempAmount() 获取临时额度
- * @method void setTempAmount(float $TempAmount) 设置临时额度
- * @method string getStartTime() 获取开始时间
- * @method void setStartTime(string $StartTime) 设置开始时间
- * @method string getEndTime() 获取结束时间
- * @method void setEndTime(string $EndTime) 设置结束时间
+ * @method string getUin() 获取<p>用户uin</p>
+ * @method void setUin(string $Uin) 设置<p>用户uin</p>
+ * @method float getTempAmount() 获取<p>临时额度</p><p>单位：分</p>
+ * @method void setTempAmount(float $TempAmount) 设置<p>临时额度</p><p>单位：分</p>
+ * @method string getStartTime() 获取<p>开始时间</p>
+ * @method void setStartTime(string $StartTime) 设置<p>开始时间</p>
+ * @method string getEndTime() 获取<p>结束时间</p>
+ * @method void setEndTime(string $EndTime) 设置<p>结束时间</p>
  */
 class UinTempAmountModel extends AbstractModel
 {
     /**
-     * @var string 用户uin
+     * @var string <p>用户uin</p>
      */
     public $Uin;
 
     /**
-     * @var float 临时额度
+     * @var float <p>临时额度</p><p>单位：分</p>
      */
     public $TempAmount;
 
     /**
-     * @var string 开始时间
+     * @var string <p>开始时间</p>
      */
     public $StartTime;
 
     /**
-     * @var string 结束时间
+     * @var string <p>结束时间</p>
      */
     public $EndTime;
 
     /**
-     * @param string $Uin 用户uin
-     * @param float $TempAmount 临时额度
-     * @param string $StartTime 开始时间
-     * @param string $EndTime 结束时间
+     * @param string $Uin <p>用户uin</p>
+     * @param float $TempAmount <p>临时额度</p><p>单位：分</p>
+     * @param string $StartTime <p>开始时间</p>
+     * @param string $EndTime <p>结束时间</p>
      */
     function __construct()
     {

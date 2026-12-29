@@ -78,14 +78,14 @@ use TencentCloud\Common\AbstractModel;
 0 - 分摊
 1 - 归集
 -1 - 未分配
- * @method string getTotalCost() 获取组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式
- * @method void setTotalCost(string $TotalCost) 设置组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式
+ * @method string getTotalCost() 获取<p>组件原价，单位为元</p><p>组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式</p>
+ * @method void setTotalCost(string $TotalCost) 设置<p>组件原价，单位为元</p><p>组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式</p>
  * @method string getRiTimeSpan() 获取预留实例抵扣时长：本产品或服务使用预留实例抵扣的使用时长
  * @method void setRiTimeSpan(string $RiTimeSpan) 设置预留实例抵扣时长：本产品或服务使用预留实例抵扣的使用时长
- * @method string getRiCost() 获取预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额
- * @method void setRiCost(string $RiCost) 设置预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额
- * @method string getRealTotalCost() 获取优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率
- * @method void setRealTotalCost(string $RealTotalCost) 设置优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率
+ * @method string getRiCost() 获取<p>预留实例抵扣原价，单位为元</p><p>预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额</p>
+ * @method void setRiCost(string $RiCost) 设置<p>预留实例抵扣原价，单位为元</p><p>预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额</p>
+ * @method string getRealTotalCost() 获取<p>优惠后总价，单位为元</p><p>优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率</p>
+ * @method void setRealTotalCost(string $RealTotalCost) 设置<p>优惠后总价，单位为元</p><p>优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率</p>
  * @method string getCashPayAmount() 获取现金账户支出(元)：通过现金账户支付的金额
  * @method void setCashPayAmount(string $CashPayAmount) 设置现金账户支出(元)：通过现金账户支付的金额
  * @method string getVoucherPayAmount() 获取代金券支出(元)：使用各类优惠券（如代金券、现金券等）支付的金额
@@ -114,8 +114,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setFeeBeginTime(string $FeeBeginTime) 设置开始使用时间：产品服务开始使用时间
  * @method string getFeeEndTime() 获取结束使用时间：产品服务结束使用时间
  * @method void setFeeEndTime(string $FeeEndTime) 设置结束使用时间：产品服务结束使用时间
- * @method string getSPCost() 获取节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率
- * @method void setSPCost(string $SPCost) 设置节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率
+ * @method string getSPCost() 获取<p>节省计划抵扣原价，单位为元</p><p>节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率</p>
+ * @method void setSPCost(string $SPCost) 设置<p>节省计划抵扣原价，单位为元</p><p>节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率</p>
  * @method string getRegionType() 获取国内国际编码
  * @method void setRegionType(string $RegionType) 设置国内国际编码
  * @method string getRegionTypeName() 获取国内国际：资源所属区域类型（国内、国际）
@@ -148,20 +148,20 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDiscount(string $Discount) 设置折扣率：本资源享受的折扣率（如客户享受一口价/合同价则默认不展示，退费场景也默认不展示）
  * @method string getBlendedDiscount() 获取混合折扣率：综合各类折扣抵扣信息后的最终折扣率，混合折扣率=优惠后总价/原价
  * @method void setBlendedDiscount(string $BlendedDiscount) 设置混合折扣率：综合各类折扣抵扣信息后的最终折扣率，混合折扣率=优惠后总价/原价
- * @method array getPriceInfo() 获取价格属性：该组件除单价、时长外的其他影响折扣定价的属性信息
- * @method void setPriceInfo(array $PriceInfo) 设置价格属性：该组件除单价、时长外的其他影响折扣定价的属性信息
+ * @method array getPriceInfo() 获取<p>价格属性：该组件除单价、时长外的其他影响折扣定价的属性信息</p>
+ * @method void setPriceInfo(array $PriceInfo) 设置<p>价格属性：该组件除单价、时长外的其他影响折扣定价的属性信息</p>
  * @method string getFormula() 获取计算规则说明：特殊交易类型计费结算的详细计算说明，如退费及变配
  * @method void setFormula(string $Formula) 设置计算规则说明：特殊交易类型计费结算的详细计算说明，如退费及变配
  * @method string getFormulaUrl() 获取计费规则：各产品详细的计费规则官网说明链接
  * @method void setFormulaUrl(string $FormulaUrl) 设置计费规则：各产品详细的计费规则官网说明链接
  * @method string getComponentConfig() 获取配置描述：资源配置规格信息
  * @method void setComponentConfig(string $ComponentConfig) 设置配置描述：资源配置规格信息
- * @method string getSPDeduction() 获取SPDeduction
- * @method void setSPDeduction(string $SPDeduction) 设置SPDeduction
+ * @method string getSPDeduction() 获取<p>节省计划抵扣金额</p>
+ * @method void setSPDeduction(string $SPDeduction) 设置<p>节省计划抵扣金额</p>
  * @method string getSPDeductionRate() 获取节省计划抵扣率：节省计划可用余额额度范围内，节省计划对于此组件打的折扣率
  * @method void setSPDeductionRate(string $SPDeductionRate) 设置节省计划抵扣率：节省计划可用余额额度范围内，节省计划对于此组件打的折扣率
- * @method string getAssociatedOrder() 获取AssociatedOrder
- * @method void setAssociatedOrder(string $AssociatedOrder) 设置AssociatedOrder
+ * @method string getAssociatedOrder() 获取<p>关联单据ID</p>
+ * @method void setAssociatedOrder(string $AssociatedOrder) 设置<p>关联单据ID</p>
  * @method string getDiscountObject() 获取当前消费项的优惠对象，例如：官网折扣、用户折扣、活动折扣。
  * @method void setDiscountObject(string $DiscountObject) 设置当前消费项的优惠对象，例如：官网折扣、用户折扣、活动折扣。
  * @method string getDiscountType() 获取当前消费项的优惠类型，例如：折扣、合同价。
@@ -307,7 +307,7 @@ class AllocationSummaryByItem extends AbstractModel
     public $AllocationType;
 
     /**
-     * @var string 组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式
+     * @var string <p>组件原价，单位为元</p><p>组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式</p>
      */
     public $TotalCost;
 
@@ -317,12 +317,12 @@ class AllocationSummaryByItem extends AbstractModel
     public $RiTimeSpan;
 
     /**
-     * @var string 预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额
+     * @var string <p>预留实例抵扣原价，单位为元</p><p>预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额</p>
      */
     public $RiCost;
 
     /**
-     * @var string 优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率
+     * @var string <p>优惠后总价，单位为元</p><p>优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率</p>
      */
     public $RealTotalCost;
 
@@ -391,7 +391,7 @@ class AllocationSummaryByItem extends AbstractModel
     public $FeeEndTime;
 
     /**
-     * @var string 节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率
+     * @var string <p>节省计划抵扣原价，单位为元</p><p>节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率</p>
      */
     public $SPCost;
 
@@ -468,7 +468,7 @@ class AllocationSummaryByItem extends AbstractModel
     public $BlendedDiscount;
 
     /**
-     * @var array 价格属性：该组件除单价、时长外的其他影响折扣定价的属性信息
+     * @var array <p>价格属性：该组件除单价、时长外的其他影响折扣定价的属性信息</p>
      */
     public $PriceInfo;
 
@@ -488,7 +488,7 @@ class AllocationSummaryByItem extends AbstractModel
     public $ComponentConfig;
 
     /**
-     * @var string SPDeduction
+     * @var string <p>节省计划抵扣金额</p>
      */
     public $SPDeduction;
 
@@ -498,7 +498,7 @@ class AllocationSummaryByItem extends AbstractModel
     public $SPDeductionRate;
 
     /**
-     * @var string AssociatedOrder
+     * @var string <p>关联单据ID</p>
      */
     public $AssociatedOrder;
 
@@ -552,10 +552,10 @@ class AllocationSummaryByItem extends AbstractModel
 0 - 分摊
 1 - 归集
 -1 - 未分配
-     * @param string $TotalCost 组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式
+     * @param string $TotalCost <p>组件原价，单位为元</p><p>组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式</p>
      * @param string $RiTimeSpan 预留实例抵扣时长：本产品或服务使用预留实例抵扣的使用时长
-     * @param string $RiCost 预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额
-     * @param string $RealTotalCost 优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率
+     * @param string $RiCost <p>预留实例抵扣原价，单位为元</p><p>预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额</p>
+     * @param string $RealTotalCost <p>优惠后总价，单位为元</p><p>优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率</p>
      * @param string $CashPayAmount 现金账户支出(元)：通过现金账户支付的金额
      * @param string $VoucherPayAmount 代金券支出(元)：使用各类优惠券（如代金券、现金券等）支付的金额
      * @param string $IncentivePayAmount 赠送账户支出(元)：使用赠送金支付的金额
@@ -570,7 +570,7 @@ class AllocationSummaryByItem extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $FeeBeginTime 开始使用时间：产品服务开始使用时间
      * @param string $FeeEndTime 结束使用时间：产品服务结束使用时间
-     * @param string $SPCost 节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率
+     * @param string $SPCost <p>节省计划抵扣原价，单位为元</p><p>节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率</p>
      * @param string $RegionType 国内国际编码
      * @param string $RegionTypeName 国内国际：资源所属区域类型（国内、国际）
      * @param string $SinglePrice 组件刊例价：组件的官网原始单价（如客户享受一口价/合同价则默认不展示）
@@ -587,13 +587,13 @@ class AllocationSummaryByItem extends AbstractModel
 （目前仅实时音视频、弹性微服务、云呼叫中心及专属可用区产品支持该信息外显，其他产品尚在接入中）
      * @param string $Discount 折扣率：本资源享受的折扣率（如客户享受一口价/合同价则默认不展示，退费场景也默认不展示）
      * @param string $BlendedDiscount 混合折扣率：综合各类折扣抵扣信息后的最终折扣率，混合折扣率=优惠后总价/原价
-     * @param array $PriceInfo 价格属性：该组件除单价、时长外的其他影响折扣定价的属性信息
+     * @param array $PriceInfo <p>价格属性：该组件除单价、时长外的其他影响折扣定价的属性信息</p>
      * @param string $Formula 计算规则说明：特殊交易类型计费结算的详细计算说明，如退费及变配
      * @param string $FormulaUrl 计费规则：各产品详细的计费规则官网说明链接
      * @param string $ComponentConfig 配置描述：资源配置规格信息
-     * @param string $SPDeduction SPDeduction
+     * @param string $SPDeduction <p>节省计划抵扣金额</p>
      * @param string $SPDeductionRate 节省计划抵扣率：节省计划可用余额额度范围内，节省计划对于此组件打的折扣率
-     * @param string $AssociatedOrder AssociatedOrder
+     * @param string $AssociatedOrder <p>关联单据ID</p>
      * @param string $DiscountObject 当前消费项的优惠对象，例如：官网折扣、用户折扣、活动折扣。
      * @param string $DiscountType 当前消费项的优惠类型，例如：折扣、合同价。
      * @param string $DiscountContent 对优惠类型的补充描述，例如：商务折扣8折，则优惠类型为“折扣”，优惠内容为“0.8”。

@@ -54,8 +54,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setGatherRealCost(string $GatherRealCost) 设置归集费用(折后总额)：基于归集规则直接归集到分账单元的资源优惠后总价
  * @method string getAllocateRealCost() 获取分摊费用(折后总额)：基于分摊规则分摊到分账单元的资源优惠后总价
  * @method void setAllocateRealCost(string $AllocateRealCost) 设置分摊费用(折后总额)：基于分摊规则分摊到分账单元的资源优惠后总价
- * @method string getRealTotalCost() 获取合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)
- * @method void setRealTotalCost(string $RealTotalCost) 设置合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)
+ * @method string getRealTotalCost() 获取<p>优惠后总价，单位为元</p><p>合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)</p>
+ * @method void setRealTotalCost(string $RealTotalCost) 设置<p>优惠后总价，单位为元</p><p>合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)</p>
  * @method string getRatio() 获取占比(折后总额)：本分账单元合计费用(折后总额)/合计费用(折后总额)*100%
  * @method void setRatio(string $Ratio) 设置占比(折后总额)：本分账单元合计费用(折后总额)/合计费用(折后总额)*100%
  * @method string getTrend() 获取环比(折后总额)：[本月分账单元合计费用(折后总额) - 上月分账单元合计费用(折后总额)] / 上月分账单元合计费用(折后总额) * 100%
@@ -72,12 +72,12 @@ none - 平稳
  * @method void setBusinessCode(string $BusinessCode) 设置产品编码
  * @method string getBusinessCodeName() 获取产品名称：用户所采购的各类云产品
  * @method void setBusinessCodeName(string $BusinessCodeName) 设置产品名称：用户所采购的各类云产品
- * @method string getTotalCost() 获取组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式
- * @method void setTotalCost(string $TotalCost) 设置组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式
- * @method string getRICost() 获取预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额
- * @method void setRICost(string $RICost) 设置预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额
- * @method string getSPCost() 获取节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率
- * @method void setSPCost(string $SPCost) 设置节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率
+ * @method string getTotalCost() 获取<p>组件原价，单位为元</p><p>组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式</p>
+ * @method void setTotalCost(string $TotalCost) 设置<p>组件原价，单位为元</p><p>组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式</p>
+ * @method string getRICost() 获取<p>预留实例抵扣原价，单位为元</p><p>预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额</p>
+ * @method void setRICost(string $RICost) 设置<p>预留实例抵扣原价，单位为元</p><p>预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额</p>
+ * @method string getSPCost() 获取<p>节省计划抵扣原价，单位为元</p><p>节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率</p>
+ * @method void setSPCost(string $SPCost) 设置<p>节省计划抵扣原价，单位为元</p><p>节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率</p>
  * @method string getCashPayAmount() 获取现金账户支出(元)：通过现金账户支付的金额
  * @method void setCashPayAmount(string $CashPayAmount) 设置现金账户支出(元)：通过现金账户支付的金额
  * @method string getVoucherPayAmount() 获取代金券支出(元)：使用各类优惠券（如代金券、现金券等）支付的金额
@@ -88,8 +88,8 @@ none - 平稳
  * @method void setIncentivePayAmount(string $IncentivePayAmount) 设置赠送账户支出(元)：使用赠送金支付的金额
  * @method string getTransferPayAmount() 获取分成账户支出(元)：通过分成金账户支付的金额
  * @method void setTransferPayAmount(string $TransferPayAmount) 设置分成账户支出(元)：通过分成金账户支付的金额
- * @method string getAllocationRealTotalCost() 获取优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率
- * @method void setAllocationRealTotalCost(string $AllocationRealTotalCost) 设置优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率
+ * @method string getAllocationRealTotalCost() 获取<p>分摊后实际总价，单位为元</p><p>优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率</p>
+ * @method void setAllocationRealTotalCost(string $AllocationRealTotalCost) 设置<p>分摊后实际总价，单位为元</p><p>优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率</p>
  */
 class AllocationSummaryByBusiness extends AbstractModel
 {
@@ -179,7 +179,7 @@ class AllocationSummaryByBusiness extends AbstractModel
     public $AllocateRealCost;
 
     /**
-     * @var string 合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)
+     * @var string <p>优惠后总价，单位为元</p><p>合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)</p>
      */
     public $RealTotalCost;
 
@@ -212,17 +212,17 @@ none - 平稳
     public $BusinessCodeName;
 
     /**
-     * @var string 组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式
+     * @var string <p>组件原价，单位为元</p><p>组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式</p>
      */
     public $TotalCost;
 
     /**
-     * @var string 预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额
+     * @var string <p>预留实例抵扣原价，单位为元</p><p>预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额</p>
      */
     public $RICost;
 
     /**
-     * @var string 节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率
+     * @var string <p>节省计划抵扣原价，单位为元</p><p>节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率</p>
      */
     public $SPCost;
 
@@ -248,7 +248,7 @@ none - 平稳
     public $TransferPayAmount;
 
     /**
-     * @var string 优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率
+     * @var string <p>分摊后实际总价，单位为元</p><p>优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率</p>
      */
     public $AllocationRealTotalCost;
 
@@ -270,7 +270,7 @@ none - 平稳
      * @param string $TotalTransferPayAmount 合计费用(分成金)：分账单元总费用，归集费用(分成金)+分摊费用(分成金)
      * @param string $GatherRealCost 归集费用(折后总额)：基于归集规则直接归集到分账单元的资源优惠后总价
      * @param string $AllocateRealCost 分摊费用(折后总额)：基于分摊规则分摊到分账单元的资源优惠后总价
-     * @param string $RealTotalCost 合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)
+     * @param string $RealTotalCost <p>优惠后总价，单位为元</p><p>合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)</p>
      * @param string $Ratio 占比(折后总额)：本分账单元合计费用(折后总额)/合计费用(折后总额)*100%
      * @param string $Trend 环比(折后总额)：[本月分账单元合计费用(折后总额) - 上月分账单元合计费用(折后总额)] / 上月分账单元合计费用(折后总额) * 100%
      * @param string $TrendType 环比箭头
@@ -279,15 +279,15 @@ downward - 下降
 none - 平稳
      * @param string $BusinessCode 产品编码
      * @param string $BusinessCodeName 产品名称：用户所采购的各类云产品
-     * @param string $TotalCost 组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式
-     * @param string $RICost 预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额
-     * @param string $SPCost 节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率
+     * @param string $TotalCost <p>组件原价，单位为元</p><p>组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式</p>
+     * @param string $RICost <p>预留实例抵扣原价，单位为元</p><p>预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额</p>
+     * @param string $SPCost <p>节省计划抵扣原价，单位为元</p><p>节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率</p>
      * @param string $CashPayAmount 现金账户支出(元)：通过现金账户支付的金额
      * @param string $VoucherPayAmount 代金券支出(元)：使用各类优惠券（如代金券、现金券等）支付的金额
 
      * @param string $IncentivePayAmount 赠送账户支出(元)：使用赠送金支付的金额
      * @param string $TransferPayAmount 分成账户支出(元)：通过分成金账户支付的金额
-     * @param string $AllocationRealTotalCost 优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率
+     * @param string $AllocationRealTotalCost <p>分摊后实际总价，单位为元</p><p>优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率</p>
      */
     function __construct()
     {

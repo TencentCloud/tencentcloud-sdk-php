@@ -20,69 +20,69 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 分账账单概览金额汇总
  *
- * @method string getRealTotalCost() 获取总费用：现金费用合计+分成金费用合计+赠送金费用合计+优惠券费用合计
+ * @method string getRealTotalCost() 获取<p>优惠后总价，单位为元</p><p>总费用：现金费用合计+分成金费用合计+赠送金费用合计+优惠券费用合计</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setRealTotalCost(string $RealTotalCost) 设置总费用：现金费用合计+分成金费用合计+赠送金费用合计+优惠券费用合计
+ * @method void setRealTotalCost(string $RealTotalCost) 设置<p>优惠后总价，单位为元</p><p>总费用：现金费用合计+分成金费用合计+赠送金费用合计+优惠券费用合计</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getCashPayAmount() 获取现金： 现金费用合计
+ * @method string getCashPayAmount() 获取<p>现金支付金额，单位为元</p><p>现金： 现金费用合计</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setCashPayAmount(string $CashPayAmount) 设置现金： 现金费用合计
+ * @method void setCashPayAmount(string $CashPayAmount) 设置<p>现金支付金额，单位为元</p><p>现金： 现金费用合计</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getIncentivePayAmount() 获取赠送金：赠送金费用合计
+ * @method string getIncentivePayAmount() 获取<p>激励支付金额，单位为元</p><p>赠送金：赠送金费用合计</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setIncentivePayAmount(string $IncentivePayAmount) 设置赠送金：赠送金费用合计
+ * @method void setIncentivePayAmount(string $IncentivePayAmount) 设置<p>激励支付金额，单位为元</p><p>赠送金：赠送金费用合计</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getVoucherPayAmount() 获取优惠券：优惠券费用合计
+ * @method string getVoucherPayAmount() 获取<p>代金券支付金额，单位为元</p><p>优惠券：优惠券费用合计</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setVoucherPayAmount(string $VoucherPayAmount) 设置优惠券：优惠券费用合计
+ * @method void setVoucherPayAmount(string $VoucherPayAmount) 设置<p>代金券支付金额，单位为元</p><p>优惠券：优惠券费用合计</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getTransferPayAmount() 获取分成金：分成金费用合计
+ * @method string getTransferPayAmount() 获取<p>分成金支付金额，单位为元</p><p>分成金：分成金费用合计</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setTransferPayAmount(string $TransferPayAmount) 设置分成金：分成金费用合计
+ * @method void setTransferPayAmount(string $TransferPayAmount) 设置<p>分成金支付金额，单位为元</p><p>分成金：分成金费用合计</p>
 注意：此字段可能返回 null，表示取不到有效值。
  */
 class AllocationOverviewTotal extends AbstractModel
 {
     /**
-     * @var string 总费用：现金费用合计+分成金费用合计+赠送金费用合计+优惠券费用合计
+     * @var string <p>优惠后总价，单位为元</p><p>总费用：现金费用合计+分成金费用合计+赠送金费用合计+优惠券费用合计</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $RealTotalCost;
 
     /**
-     * @var string 现金： 现金费用合计
+     * @var string <p>现金支付金额，单位为元</p><p>现金： 现金费用合计</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $CashPayAmount;
 
     /**
-     * @var string 赠送金：赠送金费用合计
+     * @var string <p>激励支付金额，单位为元</p><p>赠送金：赠送金费用合计</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $IncentivePayAmount;
 
     /**
-     * @var string 优惠券：优惠券费用合计
+     * @var string <p>代金券支付金额，单位为元</p><p>优惠券：优惠券费用合计</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $VoucherPayAmount;
 
     /**
-     * @var string 分成金：分成金费用合计
+     * @var string <p>分成金支付金额，单位为元</p><p>分成金：分成金费用合计</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $TransferPayAmount;
 
     /**
-     * @param string $RealTotalCost 总费用：现金费用合计+分成金费用合计+赠送金费用合计+优惠券费用合计
+     * @param string $RealTotalCost <p>优惠后总价，单位为元</p><p>总费用：现金费用合计+分成金费用合计+赠送金费用合计+优惠券费用合计</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $CashPayAmount 现金： 现金费用合计
+     * @param string $CashPayAmount <p>现金支付金额，单位为元</p><p>现金： 现金费用合计</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $IncentivePayAmount 赠送金：赠送金费用合计
+     * @param string $IncentivePayAmount <p>激励支付金额，单位为元</p><p>赠送金：赠送金费用合计</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $VoucherPayAmount 优惠券：优惠券费用合计
+     * @param string $VoucherPayAmount <p>代金券支付金额，单位为元</p><p>优惠券：优惠券费用合计</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $TransferPayAmount 分成金：分成金费用合计
+     * @param string $TransferPayAmount <p>分成金支付金额，单位为元</p><p>分成金：分成金费用合计</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()

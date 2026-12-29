@@ -150,6 +150,10 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setVolumeSourceGooseFS(GooseFS $VolumeSourceGooseFS) 设置<p>GooseFS存储配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method array getWarnings() 获取<p>告警信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setWarnings(array $Warnings) 设置<p>告警信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
  * @method string getSubUin() 获取<p>子用户ID</p>
  * @method void setSubUin(string $SubUin) 设置<p>子用户ID</p>
  * @method string getResourceGroupInstanceId() 获取<p>调度节点ID</p>
@@ -162,12 +166,40 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setAppId(string $AppId) 设置<p>Appid</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method array getEnvs() 获取<p>自定义环境变量</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setEnvs(array $Envs) 设置<p>自定义环境变量</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method ExposePortConfig getExposePortConfig() 获取<p>自定义端口暴露</p>
+ * @method void setExposePortConfig(ExposePortConfig $ExposePortConfig) 设置<p>自定义端口暴露</p>
+ * @method SystemDiskConfig getSystemDiskConfig() 获取<p>系统盘信息</p>
+ * @method void setSystemDiskConfig(SystemDiskConfig $SystemDiskConfig) 设置<p>系统盘信息</p>
+ * @method string getTiProjectId() 获取<p>项目ID</p>
+ * @method void setTiProjectId(string $TiProjectId) 设置<p>项目ID</p>
  * @method string getDescription() 获取<p>描述</p>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setDescription(string $Description) 设置<p>描述</p>
 注意：此字段可能返回 null，表示取不到有效值。
+ * @method IsaacSimConfig getIsaacSimConfig() 获取<p>Isaac Sim GUI 配置</p>
+ * @method void setIsaacSimConfig(IsaacSimConfig $IsaacSimConfig) 设置<p>Isaac Sim GUI 配置</p>
+ * @method array getRunRecords() 获取<p>运行记录列表</p>
+ * @method void setRunRecords(array $RunRecords) 设置<p>运行记录列表</p>
  * @method OperatorInfo getLatestOperatorInfo() 获取<p>最后操作者信息</p>
  * @method void setLatestOperatorInfo(OperatorInfo $LatestOperatorInfo) 设置<p>最后操作者信息</p>
+ * @method WorkerConfig getWorkerConfig() 获取<p>Worker配置</p>
+ * @method void setWorkerConfig(WorkerConfig $WorkerConfig) 设置<p>Worker配置</p>
+ * @method boolean getHasWorkerInstance() 获取<p>是否有 worker 实例</p>
+ * @method void setHasWorkerInstance(boolean $HasWorkerInstance) 设置<p>是否有 worker 实例</p>
+ * @method string getFailureTitle() 获取<p>错误标题说明</p>
+ * @method void setFailureTitle(string $FailureTitle) 设置<p>错误标题说明</p>
+ * @method array getFailureInstanceIds() 获取<p>发生错误的实例 ID</p>
+ * @method void setFailureInstanceIds(array $FailureInstanceIds) 设置<p>发生错误的实例 ID</p>
+ * @method NotebookSchedulePolicy getSchedulePolicy() 获取<p>开发机调度策略</p>
+ * @method void setSchedulePolicy(NotebookSchedulePolicy $SchedulePolicy) 设置<p>开发机调度策略</p>
+ * @method string getStartScheduleTime() 获取<p>开始排队时间</p>
+ * @method void setStartScheduleTime(string $StartScheduleTime) 设置<p>开始排队时间</p>
+ * @method ResourceSupplyAttribute getResourceSupplyAttribute() 获取<p>资源供应属性</p>
+ * @method void setResourceSupplyAttribute(ResourceSupplyAttribute $ResourceSupplyAttribute) 设置<p>资源供应属性</p>
  */
 class NotebookDetail extends AbstractModel
 {
@@ -393,6 +425,12 @@ class NotebookDetail extends AbstractModel
     public $VolumeSourceGooseFS;
 
     /**
+     * @var array <p>告警信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $Warnings;
+
+    /**
      * @var string <p>子用户ID</p>
      */
     public $SubUin;
@@ -419,15 +457,81 @@ class NotebookDetail extends AbstractModel
     public $AppId;
 
     /**
+     * @var array <p>自定义环境变量</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $Envs;
+
+    /**
+     * @var ExposePortConfig <p>自定义端口暴露</p>
+     */
+    public $ExposePortConfig;
+
+    /**
+     * @var SystemDiskConfig <p>系统盘信息</p>
+     */
+    public $SystemDiskConfig;
+
+    /**
+     * @var string <p>项目ID</p>
+     */
+    public $TiProjectId;
+
+    /**
      * @var string <p>描述</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Description;
 
     /**
+     * @var IsaacSimConfig <p>Isaac Sim GUI 配置</p>
+     */
+    public $IsaacSimConfig;
+
+    /**
+     * @var array <p>运行记录列表</p>
+     */
+    public $RunRecords;
+
+    /**
      * @var OperatorInfo <p>最后操作者信息</p>
      */
     public $LatestOperatorInfo;
+
+    /**
+     * @var WorkerConfig <p>Worker配置</p>
+     */
+    public $WorkerConfig;
+
+    /**
+     * @var boolean <p>是否有 worker 实例</p>
+     */
+    public $HasWorkerInstance;
+
+    /**
+     * @var string <p>错误标题说明</p>
+     */
+    public $FailureTitle;
+
+    /**
+     * @var array <p>发生错误的实例 ID</p>
+     */
+    public $FailureInstanceIds;
+
+    /**
+     * @var NotebookSchedulePolicy <p>开发机调度策略</p>
+     */
+    public $SchedulePolicy;
+
+    /**
+     * @var string <p>开始排队时间</p>
+     */
+    public $StartScheduleTime;
+
+    /**
+     * @var ResourceSupplyAttribute <p>资源供应属性</p>
+     */
+    public $ResourceSupplyAttribute;
 
     /**
      * @param string $Id <p>notebook  ID</p>
@@ -495,15 +599,31 @@ class NotebookDetail extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param GooseFS $VolumeSourceGooseFS <p>GooseFS存储配置</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $Warnings <p>告警信息</p>
+注意：此字段可能返回 null，表示取不到有效值。
      * @param string $SubUin <p>子用户ID</p>
      * @param string $ResourceGroupInstanceId <p>调度节点ID</p>
      * @param string $SubUinName <p>子用户名称</p>
      * @param string $JobCreateTime <p>任务实例创建时间</p>
      * @param string $AppId <p>Appid</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $Envs <p>自定义环境变量</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param ExposePortConfig $ExposePortConfig <p>自定义端口暴露</p>
+     * @param SystemDiskConfig $SystemDiskConfig <p>系统盘信息</p>
+     * @param string $TiProjectId <p>项目ID</p>
      * @param string $Description <p>描述</p>
 注意：此字段可能返回 null，表示取不到有效值。
+     * @param IsaacSimConfig $IsaacSimConfig <p>Isaac Sim GUI 配置</p>
+     * @param array $RunRecords <p>运行记录列表</p>
      * @param OperatorInfo $LatestOperatorInfo <p>最后操作者信息</p>
+     * @param WorkerConfig $WorkerConfig <p>Worker配置</p>
+     * @param boolean $HasWorkerInstance <p>是否有 worker 实例</p>
+     * @param string $FailureTitle <p>错误标题说明</p>
+     * @param array $FailureInstanceIds <p>发生错误的实例 ID</p>
+     * @param NotebookSchedulePolicy $SchedulePolicy <p>开发机调度策略</p>
+     * @param string $StartScheduleTime <p>开始排队时间</p>
+     * @param ResourceSupplyAttribute $ResourceSupplyAttribute <p>资源供应属性</p>
      */
     function __construct()
     {
@@ -690,6 +810,15 @@ class NotebookDetail extends AbstractModel
             $this->VolumeSourceGooseFS->deserialize($param["VolumeSourceGooseFS"]);
         }
 
+        if (array_key_exists("Warnings",$param) and $param["Warnings"] !== null) {
+            $this->Warnings = [];
+            foreach ($param["Warnings"] as $key => $value){
+                $obj = new Warning();
+                $obj->deserialize($value);
+                array_push($this->Warnings, $obj);
+            }
+        }
+
         if (array_key_exists("SubUin",$param) and $param["SubUin"] !== null) {
             $this->SubUin = $param["SubUin"];
         }
@@ -710,13 +839,81 @@ class NotebookDetail extends AbstractModel
             $this->AppId = $param["AppId"];
         }
 
+        if (array_key_exists("Envs",$param) and $param["Envs"] !== null) {
+            $this->Envs = [];
+            foreach ($param["Envs"] as $key => $value){
+                $obj = new EnvVar();
+                $obj->deserialize($value);
+                array_push($this->Envs, $obj);
+            }
+        }
+
+        if (array_key_exists("ExposePortConfig",$param) and $param["ExposePortConfig"] !== null) {
+            $this->ExposePortConfig = new ExposePortConfig();
+            $this->ExposePortConfig->deserialize($param["ExposePortConfig"]);
+        }
+
+        if (array_key_exists("SystemDiskConfig",$param) and $param["SystemDiskConfig"] !== null) {
+            $this->SystemDiskConfig = new SystemDiskConfig();
+            $this->SystemDiskConfig->deserialize($param["SystemDiskConfig"]);
+        }
+
+        if (array_key_exists("TiProjectId",$param) and $param["TiProjectId"] !== null) {
+            $this->TiProjectId = $param["TiProjectId"];
+        }
+
         if (array_key_exists("Description",$param) and $param["Description"] !== null) {
             $this->Description = $param["Description"];
+        }
+
+        if (array_key_exists("IsaacSimConfig",$param) and $param["IsaacSimConfig"] !== null) {
+            $this->IsaacSimConfig = new IsaacSimConfig();
+            $this->IsaacSimConfig->deserialize($param["IsaacSimConfig"]);
+        }
+
+        if (array_key_exists("RunRecords",$param) and $param["RunRecords"] !== null) {
+            $this->RunRecords = [];
+            foreach ($param["RunRecords"] as $key => $value){
+                $obj = new NotebookRunRecord();
+                $obj->deserialize($value);
+                array_push($this->RunRecords, $obj);
+            }
         }
 
         if (array_key_exists("LatestOperatorInfo",$param) and $param["LatestOperatorInfo"] !== null) {
             $this->LatestOperatorInfo = new OperatorInfo();
             $this->LatestOperatorInfo->deserialize($param["LatestOperatorInfo"]);
+        }
+
+        if (array_key_exists("WorkerConfig",$param) and $param["WorkerConfig"] !== null) {
+            $this->WorkerConfig = new WorkerConfig();
+            $this->WorkerConfig->deserialize($param["WorkerConfig"]);
+        }
+
+        if (array_key_exists("HasWorkerInstance",$param) and $param["HasWorkerInstance"] !== null) {
+            $this->HasWorkerInstance = $param["HasWorkerInstance"];
+        }
+
+        if (array_key_exists("FailureTitle",$param) and $param["FailureTitle"] !== null) {
+            $this->FailureTitle = $param["FailureTitle"];
+        }
+
+        if (array_key_exists("FailureInstanceIds",$param) and $param["FailureInstanceIds"] !== null) {
+            $this->FailureInstanceIds = $param["FailureInstanceIds"];
+        }
+
+        if (array_key_exists("SchedulePolicy",$param) and $param["SchedulePolicy"] !== null) {
+            $this->SchedulePolicy = new NotebookSchedulePolicy();
+            $this->SchedulePolicy->deserialize($param["SchedulePolicy"]);
+        }
+
+        if (array_key_exists("StartScheduleTime",$param) and $param["StartScheduleTime"] !== null) {
+            $this->StartScheduleTime = $param["StartScheduleTime"];
+        }
+
+        if (array_key_exists("ResourceSupplyAttribute",$param) and $param["ResourceSupplyAttribute"] !== null) {
+            $this->ResourceSupplyAttribute = new ResourceSupplyAttribute();
+            $this->ResourceSupplyAttribute->deserialize($param["ResourceSupplyAttribute"]);
         }
     }
 }

@@ -24,10 +24,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setResourceId(string $ResourceId) 设置<p>资源ID</p>
  * @method string getResourceName() 获取<p>资源名称</p>
  * @method void setResourceName(string $ResourceName) 设置<p>资源名称</p>
- * @method string getRealTotalCost() 获取<p>折后总价</p>
- * @method void setRealTotalCost(string $RealTotalCost) 设置<p>折后总价</p>
- * @method string getCashPayAmount() 获取<p>现金花费</p>
- * @method void setCashPayAmount(string $CashPayAmount) 设置<p>现金花费</p>
+ * @method string getRealTotalCost() 获取<p>折后总价，单位：元</p>
+ * @method void setRealTotalCost(string $RealTotalCost) 设置<p>折后总价，单位：元</p>
+ * @method string getCashPayAmount() 获取<p>现金花费，单位：元</p>
+ * @method void setCashPayAmount(string $CashPayAmount) 设置<p>现金花费，单位：元</p>
  * @method string getProjectId() 获取<p>项目ID</p>
  * @method void setProjectId(string $ProjectId) 设置<p>项目ID</p>
  * @method string getProjectName() 获取<p>项目名称</p>
@@ -46,24 +46,24 @@ use TencentCloud\Common\AbstractModel;
  * @method void setBusinessCodeName(string $BusinessCodeName) 设置<p>产品名称</p>
  * @method string getConsumptionTypeName() 获取<p>消耗类型</p>
  * @method void setConsumptionTypeName(string $ConsumptionTypeName) 设置<p>消耗类型</p>
- * @method string getRealCost() 获取<p>折前价</p>
- * @method void setRealCost(string $RealCost) 设置<p>折前价</p>
+ * @method string getRealCost() 获取<p>折前价，单位：元</p>
+ * @method void setRealCost(string $RealCost) 设置<p>折前价，单位：元</p>
  * @method string getFeeBeginTime() 获取<p>费用起始时间</p>
  * @method void setFeeBeginTime(string $FeeBeginTime) 设置<p>费用起始时间</p>
  * @method string getFeeEndTime() 获取<p>费用结束时间</p>
  * @method void setFeeEndTime(string $FeeEndTime) 设置<p>费用结束时间</p>
  * @method string getDayDiff() 获取<p>天数</p>
  * @method void setDayDiff(string $DayDiff) 设置<p>天数</p>
- * @method string getDailyTotalCost() 获取<p>每日消耗</p>
- * @method void setDailyTotalCost(string $DailyTotalCost) 设置<p>每日消耗</p>
+ * @method string getDailyTotalCost() 获取<p>每日消耗，单位：元</p>
+ * @method void setDailyTotalCost(string $DailyTotalCost) 设置<p>每日消耗，单位：元</p>
  * @method string getOrderId() 获取<p>订单号</p>
  * @method void setOrderId(string $OrderId) 设置<p>订单号</p>
- * @method string getVoucherPayAmount() 获取<p>代金券</p>
- * @method void setVoucherPayAmount(string $VoucherPayAmount) 设置<p>代金券</p>
- * @method string getIncentivePayAmount() 获取<p>赠送金</p>
- * @method void setIncentivePayAmount(string $IncentivePayAmount) 设置<p>赠送金</p>
- * @method string getTransferPayAmount() 获取<p>分成金</p>
- * @method void setTransferPayAmount(string $TransferPayAmount) 设置<p>分成金</p>
+ * @method string getVoucherPayAmount() 获取<p>代金券，单位：元</p>
+ * @method void setVoucherPayAmount(string $VoucherPayAmount) 设置<p>代金券，单位：元</p>
+ * @method string getIncentivePayAmount() 获取<p>赠送金，单位：元</p>
+ * @method void setIncentivePayAmount(string $IncentivePayAmount) 设置<p>赠送金，单位：元</p>
+ * @method string getTransferPayAmount() 获取<p>分成金，单位：元</p>
+ * @method void setTransferPayAmount(string $TransferPayAmount) 设置<p>分成金，单位：元</p>
  * @method string getPayerUin() 获取<p>支付者UIN：支付者的账号 ID，账号 ID 是用户在腾讯云的唯一账号标识</p>
  * @method void setPayerUin(string $PayerUin) 设置<p>支付者UIN：支付者的账号 ID，账号 ID 是用户在腾讯云的唯一账号标识</p>
  * @method string getOwnerUin() 获取<p>使用者UIN：实际使用资源的账号 ID</p>
@@ -100,8 +100,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setComponentConfig(string $ComponentConfig) 设置<p>配置描述</p>
  * @method string getTags() 获取<p>标签信息</p>
  * @method void setTags(string $Tags) 设置<p>标签信息</p>
- * @method string getLeftRealTotalCost() 获取<p>待分摊金额</p><p>剩余待分摊的折后总金额</p>
- * @method void setLeftRealTotalCost(string $LeftRealTotalCost) 设置<p>待分摊金额</p><p>剩余待分摊的折后总金额</p>
+ * @method string getLeftRealTotalCost() 获取<p>待分摊金额，单位：元</p><p>剩余待分摊的折后总金额</p>
+ * @method void setLeftRealTotalCost(string $LeftRealTotalCost) 设置<p>待分摊金额，单位：元</p><p>剩余待分摊的折后总金额</p>
  */
 class ConsumptionResourceSummaryDataItem extends AbstractModel
 {
@@ -116,12 +116,12 @@ class ConsumptionResourceSummaryDataItem extends AbstractModel
     public $ResourceName;
 
     /**
-     * @var string <p>折后总价</p>
+     * @var string <p>折后总价，单位：元</p>
      */
     public $RealTotalCost;
 
     /**
-     * @var string <p>现金花费</p>
+     * @var string <p>现金花费，单位：元</p>
      */
     public $CashPayAmount;
 
@@ -171,7 +171,7 @@ class ConsumptionResourceSummaryDataItem extends AbstractModel
     public $ConsumptionTypeName;
 
     /**
-     * @var string <p>折前价</p>
+     * @var string <p>折前价，单位：元</p>
      */
     public $RealCost;
 
@@ -191,7 +191,7 @@ class ConsumptionResourceSummaryDataItem extends AbstractModel
     public $DayDiff;
 
     /**
-     * @var string <p>每日消耗</p>
+     * @var string <p>每日消耗，单位：元</p>
      */
     public $DailyTotalCost;
 
@@ -201,17 +201,17 @@ class ConsumptionResourceSummaryDataItem extends AbstractModel
     public $OrderId;
 
     /**
-     * @var string <p>代金券</p>
+     * @var string <p>代金券，单位：元</p>
      */
     public $VoucherPayAmount;
 
     /**
-     * @var string <p>赠送金</p>
+     * @var string <p>赠送金，单位：元</p>
      */
     public $IncentivePayAmount;
 
     /**
-     * @var string <p>分成金</p>
+     * @var string <p>分成金，单位：元</p>
      */
     public $TransferPayAmount;
 
@@ -306,15 +306,15 @@ class ConsumptionResourceSummaryDataItem extends AbstractModel
     public $Tags;
 
     /**
-     * @var string <p>待分摊金额</p><p>剩余待分摊的折后总金额</p>
+     * @var string <p>待分摊金额，单位：元</p><p>剩余待分摊的折后总金额</p>
      */
     public $LeftRealTotalCost;
 
     /**
      * @param string $ResourceId <p>资源ID</p>
      * @param string $ResourceName <p>资源名称</p>
-     * @param string $RealTotalCost <p>折后总价</p>
-     * @param string $CashPayAmount <p>现金花费</p>
+     * @param string $RealTotalCost <p>折后总价，单位：元</p>
+     * @param string $CashPayAmount <p>现金花费，单位：元</p>
      * @param string $ProjectId <p>项目ID</p>
      * @param string $ProjectName <p>项目名称</p>
      * @param string $RegionId <p>地域ID</p>
@@ -324,15 +324,15 @@ class ConsumptionResourceSummaryDataItem extends AbstractModel
      * @param string $BusinessCode <p>产品名称代码</p>
      * @param string $BusinessCodeName <p>产品名称</p>
      * @param string $ConsumptionTypeName <p>消耗类型</p>
-     * @param string $RealCost <p>折前价</p>
+     * @param string $RealCost <p>折前价，单位：元</p>
      * @param string $FeeBeginTime <p>费用起始时间</p>
      * @param string $FeeEndTime <p>费用结束时间</p>
      * @param string $DayDiff <p>天数</p>
-     * @param string $DailyTotalCost <p>每日消耗</p>
+     * @param string $DailyTotalCost <p>每日消耗，单位：元</p>
      * @param string $OrderId <p>订单号</p>
-     * @param string $VoucherPayAmount <p>代金券</p>
-     * @param string $IncentivePayAmount <p>赠送金</p>
-     * @param string $TransferPayAmount <p>分成金</p>
+     * @param string $VoucherPayAmount <p>代金券，单位：元</p>
+     * @param string $IncentivePayAmount <p>赠送金，单位：元</p>
+     * @param string $TransferPayAmount <p>分成金，单位：元</p>
      * @param string $PayerUin <p>支付者UIN：支付者的账号 ID，账号 ID 是用户在腾讯云的唯一账号标识</p>
      * @param string $OwnerUin <p>使用者UIN：实际使用资源的账号 ID</p>
      * @param string $OperateUin <p>操作者UIN：操作者账号 ID（预付费资源下单或后付费操作开通资源账号的 ID 或者角色 ID ）</p>
@@ -351,7 +351,7 @@ class ConsumptionResourceSummaryDataItem extends AbstractModel
      * @param string $ZoneName <p>可用区：资源所属可用区，如广州三区</p>
      * @param string $ComponentConfig <p>配置描述</p>
      * @param string $Tags <p>标签信息</p>
-     * @param string $LeftRealTotalCost <p>待分摊金额</p><p>剩余待分摊的折后总金额</p>
+     * @param string $LeftRealTotalCost <p>待分摊金额，单位：元</p><p>剩余待分摊的折后总金额</p>
      */
     function __construct()
     {

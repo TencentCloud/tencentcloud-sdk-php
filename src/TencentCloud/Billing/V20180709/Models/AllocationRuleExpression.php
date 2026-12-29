@@ -48,14 +48,8 @@ tag - 标签键值对,
 payMode - 计费模式,
 instanceType - 实例类型,
 actionType - 交易类型
- * @method string getOperator() 获取分账维度规则
-枚举值：
-in - 是
-not in - 不是
- * @method void setOperator(string $Operator) 设置分账维度规则
-枚举值：
-in - 是
-not in - 不是
+ * @method string getOperator() 获取<p>操作符</p><p>分账维度规则<br>枚举值：<br>in - 是<br>not in - 不是</p>
+ * @method void setOperator(string $Operator) 设置<p>操作符</p><p>分账维度规则<br>枚举值：<br>in - 是<br>not in - 不是</p>
  * @method array getRuleValue() 获取分账维度值，例如当RuleKey为businessCode时，["p_cbs","p_sqlserver"]表示产品一层是"p_cbs","p_sqlserver"的费用
  * @method void setRuleValue(array $RuleValue) 设置分账维度值，例如当RuleKey为businessCode时，["p_cbs","p_sqlserver"]表示产品一层是"p_cbs","p_sqlserver"的费用
  * @method string getConnectors() 获取分账逻辑连接词，枚举值如下：
@@ -88,10 +82,7 @@ actionType - 交易类型
     public $RuleKey;
 
     /**
-     * @var string 分账维度规则
-枚举值：
-in - 是
-not in - 不是
+     * @var string <p>操作符</p><p>分账维度规则<br>枚举值：<br>in - 是<br>not in - 不是</p>
      */
     public $Operator;
 
@@ -127,10 +118,7 @@ tag - 标签键值对,
 payMode - 计费模式,
 instanceType - 实例类型,
 actionType - 交易类型
-     * @param string $Operator 分账维度规则
-枚举值：
-in - 是
-not in - 不是
+     * @param string $Operator <p>操作符</p><p>分账维度规则<br>枚举值：<br>in - 是<br>not in - 不是</p>
      * @param array $RuleValue 分账维度值，例如当RuleKey为businessCode时，["p_cbs","p_sqlserver"]表示产品一层是"p_cbs","p_sqlserver"的费用
      * @param string $Connectors 分账逻辑连接词，枚举值如下：
 and - 且

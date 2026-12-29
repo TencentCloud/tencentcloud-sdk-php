@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 当前归属单元信息
  *
- * @method string getTreeNodeUniqKey() 获取分账单元唯一标识
- * @method void setTreeNodeUniqKey(string $TreeNodeUniqKey) 设置分账单元唯一标识
+ * @method string getTreeNodeUniqKey() 获取<p>分账单元唯一标识</p>
+ * @method void setTreeNodeUniqKey(string $TreeNodeUniqKey) 设置<p>分账单元唯一标识</p>
  * @method string getTreeNodeUniqKeyName() 获取分账单元名称
  * @method void setTreeNodeUniqKeyName(string $TreeNodeUniqKeyName) 设置分账单元名称
  */
 class AllocationTreeNode extends AbstractModel
 {
     /**
-     * @var string 分账单元唯一标识
+     * @var string <p>分账单元唯一标识</p>
      */
     public $TreeNodeUniqKey;
 
@@ -38,7 +38,7 @@ class AllocationTreeNode extends AbstractModel
     public $TreeNodeUniqKeyName;
 
     /**
-     * @param string $TreeNodeUniqKey 分账单元唯一标识
+     * @param string $TreeNodeUniqKey <p>分账单元唯一标识</p>
      * @param string $TreeNodeUniqKeyName 分账单元名称
      */
     function __construct()

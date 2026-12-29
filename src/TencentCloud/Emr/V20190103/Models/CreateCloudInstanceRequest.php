@@ -36,6 +36,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setProductId(integer $ProductId) 设置<p>产品Id，不同产品ID表示不同的EMR产品版本。取值范围：</p><li>60:表示EMR-TKE-V1.1.0</li><li>55:表示EMR-TKE-V1.0.1</li><li>52:表示EMR-TKE-V1.0.0</li>
  * @method string getClientToken() 获取<p>客户端token，唯一随机标识，时效5分钟，需要调用者指定 防止客户端重新创建资源，小于等于64个字符，例如 a9a90aa6fae36063280<br>示例值：a9a90aa6fae36063280</p>
  * @method void setClientToken(string $ClientToken) 设置<p>客户端token，唯一随机标识，时效5分钟，需要调用者指定 防止客户端重新创建资源，小于等于64个字符，例如 a9a90aa6fae36063280<br>示例值：a9a90aa6fae36063280</p>
+ * @method string getTCLakeApplicationRole() 获取<p>访问TCLake所使用的角色</p>
+ * @method void setTCLakeApplicationRole(string $TCLakeApplicationRole) 设置<p>访问TCLake所使用的角色</p>
  * @method VPCSettings getVPCSettings() 获取<p>私有网络相关信息配置。通过该参数可以指定私有网络的ID，子网ID等信息。</p>
  * @method void setVPCSettings(VPCSettings $VPCSettings) 设置<p>私有网络相关信息配置。通过该参数可以指定私有网络的ID，子网ID等信息。</p>
  * @method array getCloudResources() 获取<p>所有组件角色及其对应的Pod资源请求信息</p>
@@ -76,6 +78,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAirflowGitCredential(AirflowGitCredentialInput $AirflowGitCredential) 设置<p>airflow源凭证</p>
  * @method array getSgIds() 获取<p>多安全组绑定</p>
  * @method void setSgIds(array $SgIds) 设置<p>多安全组绑定</p>
+ * @method string getPrometheusInstanceId() 获取<p>Prometheus实例ID</p>
+ * @method void setPrometheusInstanceId(string $PrometheusInstanceId) 设置<p>Prometheus实例ID</p>
+ * @method array getMetricsCollectionServices() 获取<p>开启指标采集的服务</p>
+ * @method void setMetricsCollectionServices(array $MetricsCollectionServices) 设置<p>开启指标采集的服务</p>
+ * @method array getLogCollectionServices() 获取<p>开启日志采集的服务</p>
+ * @method void setLogCollectionServices(array $LogCollectionServices) 设置<p>开启日志采集的服务</p>
  */
 class CreateCloudInstanceRequest extends AbstractModel
 {
@@ -118,6 +126,11 @@ class CreateCloudInstanceRequest extends AbstractModel
      * @var string <p>客户端token，唯一随机标识，时效5分钟，需要调用者指定 防止客户端重新创建资源，小于等于64个字符，例如 a9a90aa6fae36063280<br>示例值：a9a90aa6fae36063280</p>
      */
     public $ClientToken;
+
+    /**
+     * @var string <p>访问TCLake所使用的角色</p>
+     */
+    public $TCLakeApplicationRole;
 
     /**
      * @var VPCSettings <p>私有网络相关信息配置。通过该参数可以指定私有网络的ID，子网ID等信息。</p>
@@ -220,6 +233,21 @@ class CreateCloudInstanceRequest extends AbstractModel
     public $SgIds;
 
     /**
+     * @var string <p>Prometheus实例ID</p>
+     */
+    public $PrometheusInstanceId;
+
+    /**
+     * @var array <p>开启指标采集的服务</p>
+     */
+    public $MetricsCollectionServices;
+
+    /**
+     * @var array <p>开启日志采集的服务</p>
+     */
+    public $LogCollectionServices;
+
+    /**
      * @param string $InstanceName <p>实例名称。</p><li>长度限制为6-36个字符。</li><li>只允许包含中文、字母、数字、-、_。</li>
      * @param string $ClusterClass <p>容器集群类型，取值范围</p><li>EMR容器集群实例: EMR-TKE</li>
      * @param array $Software <p>部署的组件列表，不同的EMR产品ID（ProductId：具体含义参考入参ProductId字段）对应不同可选组件列表，不同产品版本可选组件列表查询：<a href="https://cloud.tencent.com/document/product/589/20279">组件版本</a> ；</p>
@@ -228,6 +256,7 @@ class CreateCloudInstanceRequest extends AbstractModel
      * @param string $EksClusterId <p>容器集群id</p>
      * @param integer $ProductId <p>产品Id，不同产品ID表示不同的EMR产品版本。取值范围：</p><li>60:表示EMR-TKE-V1.1.0</li><li>55:表示EMR-TKE-V1.0.1</li><li>52:表示EMR-TKE-V1.0.0</li>
      * @param string $ClientToken <p>客户端token，唯一随机标识，时效5分钟，需要调用者指定 防止客户端重新创建资源，小于等于64个字符，例如 a9a90aa6fae36063280<br>示例值：a9a90aa6fae36063280</p>
+     * @param string $TCLakeApplicationRole <p>访问TCLake所使用的角色</p>
      * @param VPCSettings $VPCSettings <p>私有网络相关信息配置。通过该参数可以指定私有网络的ID，子网ID等信息。</p>
      * @param array $CloudResources <p>所有组件角色及其对应的Pod资源请求信息</p>
      * @param string $SgId <p>安全组Id，为空默认创建新的安全组</p>
@@ -248,6 +277,9 @@ class CreateCloudInstanceRequest extends AbstractModel
      * @param AirflowDagSourceInput $AirflowDagSource <p>airflow目录源</p>
      * @param AirflowGitCredentialInput $AirflowGitCredential <p>airflow源凭证</p>
      * @param array $SgIds <p>多安全组绑定</p>
+     * @param string $PrometheusInstanceId <p>Prometheus实例ID</p>
+     * @param array $MetricsCollectionServices <p>开启指标采集的服务</p>
+     * @param array $LogCollectionServices <p>开启日志采集的服务</p>
      */
     function __construct()
     {
@@ -292,6 +324,10 @@ class CreateCloudInstanceRequest extends AbstractModel
 
         if (array_key_exists("ClientToken",$param) and $param["ClientToken"] !== null) {
             $this->ClientToken = $param["ClientToken"];
+        }
+
+        if (array_key_exists("TCLakeApplicationRole",$param) and $param["TCLakeApplicationRole"] !== null) {
+            $this->TCLakeApplicationRole = $param["TCLakeApplicationRole"];
         }
 
         if (array_key_exists("VPCSettings",$param) and $param["VPCSettings"] !== null) {
@@ -394,6 +430,18 @@ class CreateCloudInstanceRequest extends AbstractModel
 
         if (array_key_exists("SgIds",$param) and $param["SgIds"] !== null) {
             $this->SgIds = $param["SgIds"];
+        }
+
+        if (array_key_exists("PrometheusInstanceId",$param) and $param["PrometheusInstanceId"] !== null) {
+            $this->PrometheusInstanceId = $param["PrometheusInstanceId"];
+        }
+
+        if (array_key_exists("MetricsCollectionServices",$param) and $param["MetricsCollectionServices"] !== null) {
+            $this->MetricsCollectionServices = $param["MetricsCollectionServices"];
+        }
+
+        if (array_key_exists("LogCollectionServices",$param) and $param["LogCollectionServices"] !== null) {
+            $this->LogCollectionServices = $param["LogCollectionServices"];
         }
     }
 }

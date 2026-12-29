@@ -638,6 +638,12 @@ use TencentCloud\Essbasic\V20210526\Models as Models;
 | ------------ | ------------ | ------------ |
 | 腾讯电子签（正式版） | wxa023b292fd19d41d | gh_da88f6188665 |
 | 腾讯电子签Demo | wx371151823f6f3edf | gh_39a5d3de69fa |
+ * @method Models\CreateBatchSignPinsUrlResponse CreateBatchSignPinsUrl(Models\CreateBatchSignPinsUrlRequest $req) 通过此接口，可以创建小程序的批量设置员工授权pin码链接，企业员工可通过此链接跳转至小程序进行批量设置pin码。请确保生成链接时，该员工已经**加入**对应企业。
+
+注意事项：
+- 使用此接口生成链接，需要贵企业先开通 <font color="red">企业授权签署</font>功能。您可以在 <b>【腾讯电子签网页端控制台】->【更多】->【高级签署能力】</b>中找到该功能。
+- OrganizationOpenIds中的企业需要在**同一个应用**下。
+- 一次最多可以对**50**个企业设置pin码。
  * @method Models\CreateChannelFlowEvidenceReportResponse CreateChannelFlowEvidenceReport(Models\CreateChannelFlowEvidenceReportRequest $req) 提交申请出证报告任务并返回报告ID。
 
 出证报告的示例样式可以参考 [出证报告.PDF](https://qcloudimg.tencent-cloud.cn/raw/a55214fcddaebbd1582cc9c57cc6cf1b.pdf)

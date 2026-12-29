@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getProjectId() 获取项目id
  * @method void setProjectId(string $ProjectId) 设置项目id
- * @method string getProjectName() 获取默认项目
- * @method void setProjectName(string $ProjectName) 设置默认项目
+ * @method string getProjectName() 获取<p>项目名称</p>
+ * @method void setProjectName(string $ProjectName) 设置<p>项目名称</p>
  */
 class AnalyseProjectDetail extends AbstractModel
 {
@@ -33,13 +33,13 @@ class AnalyseProjectDetail extends AbstractModel
     public $ProjectId;
 
     /**
-     * @var string 默认项目
+     * @var string <p>项目名称</p>
      */
     public $ProjectName;
 
     /**
      * @param string $ProjectId 项目id
-     * @param string $ProjectName 默认项目
+     * @param string $ProjectName <p>项目名称</p>
      */
     function __construct()
     {

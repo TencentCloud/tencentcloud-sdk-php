@@ -20,78 +20,102 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 云原生网关服务预览信息
  *
- * @method string getID() 获取服务ID
- * @method void setID(string $ID) 设置服务ID
- * @method string getCreatedTime() 获取创建时间
- * @method void setCreatedTime(string $CreatedTime) 设置创建时间
- * @method boolean getEditable() 获取是否可编辑
- * @method void setEditable(boolean $Editable) 设置是否可编辑
- * @method string getName() 获取服务名字
- * @method void setName(string $Name) 设置服务名字
- * @method string getPath() 获取请求路径
+ * @method string getID() 获取<p>服务ID</p>
+ * @method void setID(string $ID) 设置<p>服务ID</p>
+ * @method string getCreatedTime() 获取<p>创建时间</p>
+ * @method void setCreatedTime(string $CreatedTime) 设置<p>创建时间</p>
+ * @method boolean getEditable() 获取<p>是否可编辑</p>
+ * @method void setEditable(boolean $Editable) 设置<p>是否可编辑</p>
+ * @method string getName() 获取<p>服务名字</p>
+ * @method void setName(string $Name) 设置<p>服务名字</p>
+ * @method string getPath() 获取<p>请求路径</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setPath(string $Path) 设置请求路径
+ * @method void setPath(string $Path) 设置<p>请求路径</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method array getTags() 获取标签
- * @method void setTags(array $Tags) 设置标签
- * @method KongUpstreamInfo getUpstreamInfo() 获取后端配置
- * @method void setUpstreamInfo(KongUpstreamInfo $UpstreamInfo) 设置后端配置
- * @method string getUpstreamType() 获取后端类型
- * @method void setUpstreamType(string $UpstreamType) 设置后端类型
+ * @method array getTags() 获取<p>标签</p>
+ * @method void setTags(array $Tags) 设置<p>标签</p>
+ * @method KongUpstreamInfo getUpstreamInfo() 获取<p>后端配置</p>
+ * @method void setUpstreamInfo(KongUpstreamInfo $UpstreamInfo) 设置<p>后端配置</p>
+ * @method string getUpstreamType() 获取<p>后端类型</p>
+ * @method void setUpstreamType(string $UpstreamType) 设置<p>后端类型</p>
+ * @method string getBreakerBadge() 获取<p>该服务是否有服务级熔断策略。service=有，前端显示 [熔断]；空字符串=无，不显示</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setBreakerBadge(string $BreakerBadge) 设置<p>该服务是否有服务级熔断策略。service=有，前端显示 [熔断]；空字符串=无，不显示</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method string getFallbackTargetBadge() 获取<p>该服务是否被别的熔断策略当作降级目标。referenced=被至少一个策略引用，前端显示 [降级目标]；空字符串=没有被引用，不显示</p>
+注意：此字段可能返回 null，表示取不到有效值。
+ * @method void setFallbackTargetBadge(string $FallbackTargetBadge) 设置<p>该服务是否被别的熔断策略当作降级目标。referenced=被至少一个策略引用，前端显示 [降级目标]；空字符串=没有被引用，不显示</p>
+注意：此字段可能返回 null，表示取不到有效值。
  */
 class KongServicePreview extends AbstractModel
 {
     /**
-     * @var string 服务ID
+     * @var string <p>服务ID</p>
      */
     public $ID;
 
     /**
-     * @var string 创建时间
+     * @var string <p>创建时间</p>
      */
     public $CreatedTime;
 
     /**
-     * @var boolean 是否可编辑
+     * @var boolean <p>是否可编辑</p>
      */
     public $Editable;
 
     /**
-     * @var string 服务名字
+     * @var string <p>服务名字</p>
      */
     public $Name;
 
     /**
-     * @var string 请求路径
+     * @var string <p>请求路径</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $Path;
 
     /**
-     * @var array 标签
+     * @var array <p>标签</p>
      */
     public $Tags;
 
     /**
-     * @var KongUpstreamInfo 后端配置
+     * @var KongUpstreamInfo <p>后端配置</p>
      */
     public $UpstreamInfo;
 
     /**
-     * @var string 后端类型
+     * @var string <p>后端类型</p>
      */
     public $UpstreamType;
 
     /**
-     * @param string $ID 服务ID
-     * @param string $CreatedTime 创建时间
-     * @param boolean $Editable 是否可编辑
-     * @param string $Name 服务名字
-     * @param string $Path 请求路径
+     * @var string <p>该服务是否有服务级熔断策略。service=有，前端显示 [熔断]；空字符串=无，不显示</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param array $Tags 标签
-     * @param KongUpstreamInfo $UpstreamInfo 后端配置
-     * @param string $UpstreamType 后端类型
+     */
+    public $BreakerBadge;
+
+    /**
+     * @var string <p>该服务是否被别的熔断策略当作降级目标。referenced=被至少一个策略引用，前端显示 [降级目标]；空字符串=没有被引用，不显示</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     */
+    public $FallbackTargetBadge;
+
+    /**
+     * @param string $ID <p>服务ID</p>
+     * @param string $CreatedTime <p>创建时间</p>
+     * @param boolean $Editable <p>是否可编辑</p>
+     * @param string $Name <p>服务名字</p>
+     * @param string $Path <p>请求路径</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param array $Tags <p>标签</p>
+     * @param KongUpstreamInfo $UpstreamInfo <p>后端配置</p>
+     * @param string $UpstreamType <p>后端类型</p>
+     * @param string $BreakerBadge <p>该服务是否有服务级熔断策略。service=有，前端显示 [熔断]；空字符串=无，不显示</p>
+注意：此字段可能返回 null，表示取不到有效值。
+     * @param string $FallbackTargetBadge <p>该服务是否被别的熔断策略当作降级目标。referenced=被至少一个策略引用，前端显示 [降级目标]；空字符串=没有被引用，不显示</p>
+注意：此字段可能返回 null，表示取不到有效值。
      */
     function __construct()
     {
@@ -137,6 +161,14 @@ class KongServicePreview extends AbstractModel
 
         if (array_key_exists("UpstreamType",$param) and $param["UpstreamType"] !== null) {
             $this->UpstreamType = $param["UpstreamType"];
+        }
+
+        if (array_key_exists("BreakerBadge",$param) and $param["BreakerBadge"] !== null) {
+            $this->BreakerBadge = $param["BreakerBadge"];
+        }
+
+        if (array_key_exists("FallbackTargetBadge",$param) and $param["FallbackTargetBadge"] !== null) {
+            $this->FallbackTargetBadge = $param["FallbackTargetBadge"];
         }
     }
 }

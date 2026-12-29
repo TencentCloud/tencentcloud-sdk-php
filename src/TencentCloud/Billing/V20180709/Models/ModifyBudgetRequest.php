@@ -32,12 +32,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPeriodEnd(string $PeriodEnd) 设置有效期结束时间  2025-12-01
  * @method string getPlanType() 获取FIX 固定值，CYCLE 不同值
  * @method void setPlanType(string $PlanType) 设置FIX 固定值，CYCLE 不同值
- * @method string getBudgetQuota() 获取预算值额度 
-预算计划类型固定预算时设为定值；
-预算计划类型为CYCLE(计划预算)时传[{"dateDesc":"2025-07","quota":"1000"},{"dateDesc":"2025-08","quota":"2000"}]；
- * @method void setBudgetQuota(string $BudgetQuota) 设置预算值额度 
-预算计划类型固定预算时设为定值；
-预算计划类型为CYCLE(计划预算)时传[{"dateDesc":"2025-07","quota":"1000"},{"dateDesc":"2025-08","quota":"2000"}]；
+ * @method string getBudgetQuota() 获取<p>预算值额度，单位：元</p><p>预算计划类型固定预算时设为定值；预算计划类型为CYCLE(计划预算)时传[{&quot;dateDesc&quot;:&quot;2025-07&quot;,&quot;quota&quot;:&quot;1000&quot;},{&quot;dateDesc&quot;:&quot;2025-08&quot;,&quot;quota&quot;:&quot;2000&quot;}]</p>
+ * @method void setBudgetQuota(string $BudgetQuota) 设置<p>预算值额度，单位：元</p><p>预算计划类型固定预算时设为定值；预算计划类型为CYCLE(计划预算)时传[{&quot;dateDesc&quot;:&quot;2025-07&quot;,&quot;quota&quot;:&quot;1000&quot;},{&quot;dateDesc&quot;:&quot;2025-08&quot;,&quot;quota&quot;:&quot;2000&quot;}]</p>
  * @method string getBillType() 获取BILL  系统账单，CONSUMPTION  消耗账单
  * @method void setBillType(string $BillType) 设置BILL  系统账单，CONSUMPTION  消耗账单
  * @method string getFeeType() 获取COST 原价，REAL_COST 实际费用，CASH 现金，INCENTIVE 赠送金，VOUCHER 代金券，TRANSFER 分成金，TAX 税，AMOUNT_BEFORE_TAX 现金支付(税前)
@@ -84,9 +80,7 @@ class ModifyBudgetRequest extends AbstractModel
     public $PlanType;
 
     /**
-     * @var string 预算值额度 
-预算计划类型固定预算时设为定值；
-预算计划类型为CYCLE(计划预算)时传[{"dateDesc":"2025-07","quota":"1000"},{"dateDesc":"2025-08","quota":"2000"}]；
+     * @var string <p>预算值额度，单位：元</p><p>预算计划类型固定预算时设为定值；预算计划类型为CYCLE(计划预算)时传[{&quot;dateDesc&quot;:&quot;2025-07&quot;,&quot;quota&quot;:&quot;1000&quot;},{&quot;dateDesc&quot;:&quot;2025-08&quot;,&quot;quota&quot;:&quot;2000&quot;}]</p>
      */
     public $BudgetQuota;
 
@@ -127,9 +121,7 @@ class ModifyBudgetRequest extends AbstractModel
      * @param string $PeriodBegin 有效期起始时间 2025-01-01
      * @param string $PeriodEnd 有效期结束时间  2025-12-01
      * @param string $PlanType FIX 固定值，CYCLE 不同值
-     * @param string $BudgetQuota 预算值额度 
-预算计划类型固定预算时设为定值；
-预算计划类型为CYCLE(计划预算)时传[{"dateDesc":"2025-07","quota":"1000"},{"dateDesc":"2025-08","quota":"2000"}]；
+     * @param string $BudgetQuota <p>预算值额度，单位：元</p><p>预算计划类型固定预算时设为定值；预算计划类型为CYCLE(计划预算)时传[{&quot;dateDesc&quot;:&quot;2025-07&quot;,&quot;quota&quot;:&quot;1000&quot;},{&quot;dateDesc&quot;:&quot;2025-08&quot;,&quot;quota&quot;:&quot;2000&quot;}]</p>
      * @param string $BillType BILL  系统账单，CONSUMPTION  消耗账单
      * @param string $FeeType COST 原价，REAL_COST 实际费用，CASH 现金，INCENTIVE 赠送金，VOUCHER 代金券，TRANSFER 分成金，TAX 税，AMOUNT_BEFORE_TAX 现金支付(税前)
      * @param array $WarnJson 阈值提醒

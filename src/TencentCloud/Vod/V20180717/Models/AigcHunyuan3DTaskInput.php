@@ -20,6 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * AIGC 混元 3D 任务的输入。
  *
+ * @method string getModelVersion() 获取<p>指定模型版本。</p><p>枚举值：</p><ul><li>3.1： 混元 v3.1 系列。</li><li>3.6： 混元 v3.6 旗舰版，支持 1000 至 2000000 面，纹理支持 2k/4k/8k（默认 4k）。</li><li>3.6-flash： 混元 v3.6 极速版，支持 1000 至 2000000 面，纹理支持 2k/4k（默认 2k），生成速度约为旗舰版 1/3。</li></ul><p>默认值：3.1</p>
+ * @method void setModelVersion(string $ModelVersion) 设置<p>指定模型版本。</p><p>枚举值：</p><ul><li>3.1： 混元 v3.1 系列。</li><li>3.6： 混元 v3.6 旗舰版，支持 1000 至 2000000 面，纹理支持 2k/4k/8k（默认 4k）。</li><li>3.6-flash： 混元 v3.6 极速版，支持 1000 至 2000000 面，纹理支持 2k/4k（默认 2k），生成速度约为旗舰版 1/3。</li></ul><p>默认值：3.1</p>
  * @method array getImageInfos() 获取<p>生成 3D 的参考图片信息。</p>
  * @method void setImageInfos(array $ImageInfos) 设置<p>生成 3D 的参考图片信息。</p>
  * @method array getMultiViewImageInfos() 获取<p>用于生成 3D 模型的多视角图片信息。</p><p>数组长度必须在2-8之间，且必须包含 front 视角。</p>
@@ -44,9 +46,30 @@ use TencentCloud\Common\AbstractModel;
  * @method void setStyle(string $Style) 设置<p>风格控制词。</p>
  * @method AigcHunyuan3DOutputConfig getOutputConfig() 获取<p>任务的输出媒体文件配置。</p>
  * @method void setOutputConfig(AigcHunyuan3DOutputConfig $OutputConfig) 设置<p>任务的输出媒体文件配置。</p>
+ * @method string getFaceStrictMode() 获取<p>是否按 FaceCount 强制生成面数。</p><p>枚举值：</p><ul><li>Enabled： 强制。</li><li>Disabled： 不强制。</li></ul><p>默认值：Disabled</p><p>支持范围：3.6 / 3.6-flash 的 Normal（text2gen / image2gen / views2gen）与 Geometry（text2geometry / image2geometry / views2geometry）场景；3.1 与 Texture 场景不生效。</p>
+ * @method void setFaceStrictMode(string $FaceStrictMode) 设置<p>是否按 FaceCount 强制生成面数。</p><p>枚举值：</p><ul><li>Enabled： 强制。</li><li>Disabled： 不强制。</li></ul><p>默认值：Disabled</p><p>支持范围：3.6 / 3.6-flash 的 Normal（text2gen / image2gen / views2gen）与 Geometry（text2geometry / image2geometry / views2geometry）场景；3.1 与 Texture 场景不生效。</p>
+ * @method string getSeamLess() 获取<p>纹理贴图偏好，是否优先减少接缝。</p><p>枚举值：</p><ul><li>Enabled： 优先减少接缝。</li><li>Disabled： 优先保留细节。</li></ul><p>默认值：Disabled</p><p>支持范围：3.6 / 3.6-flash 的 Normal（text2gen / image2gen / views2gen）与 Texture（image2texture / views2texture）场景；Geometry 场景不生效。</p>
+ * @method void setSeamLess(string $SeamLess) 设置<p>纹理贴图偏好，是否优先减少接缝。</p><p>枚举值：</p><ul><li>Enabled： 优先减少接缝。</li><li>Disabled： 优先保留细节。</li></ul><p>默认值：Disabled</p><p>支持范围：3.6 / 3.6-flash 的 Normal（text2gen / image2gen / views2gen）与 Texture（image2texture / views2texture）场景；Geometry 场景不生效。</p>
+ * @method string getTexRes() 获取<p>纹理贴图分辨率，可选值：2k、4k、8k。支持范围：3.6 支持 2k/4k/8k，默认 4k；3.6-flash 支持 2k/4k，默认 2k，不支持 8k。仅 3.6 / 3.6-flash 的 Normal 与 Texture 场景支持；Geometry 场景不生效。</p>
+ * @method void setTexRes(string $TexRes) 设置<p>纹理贴图分辨率，可选值：2k、4k、8k。支持范围：3.6 支持 2k/4k/8k，默认 4k；3.6-flash 支持 2k/4k，默认 2k，不支持 8k。仅 3.6 / 3.6-flash 的 Normal 与 Texture 场景支持；Geometry 场景不生效。</p>
+ * @method string getTexFmt() 获取<p>纹理贴图格式，可选值：png、jpeg、jpg、webp，默认 jpeg。支持范围：仅 3.6 / 3.6-flash 的 Normal 与 Texture 场景支持；Geometry 场景不生效。</p>
+ * @method void setTexFmt(string $TexFmt) 设置<p>纹理贴图格式，可选值：png、jpeg、jpg、webp，默认 jpeg。支持范围：仅 3.6 / 3.6-flash 的 Normal 与 Texture 场景支持；Geometry 场景不生效。</p>
+ * @method string getBakeLighting() 获取<p>是否将输入图中的光照效果烘焙到贴图。</p><p>枚举值：</p><ul><li>Enabled： 保留原图光影。</li><li>Disabled： 去除光照生成固有色贴图。</li></ul><p>默认值：Disabled</p><p>支持范围：仅 3.6 / 3.6-flash 的 Normal 与 Texture 场景支持；Geometry 场景不生效。</p>
+ * @method void setBakeLighting(string $BakeLighting) 设置<p>是否将输入图中的光照效果烘焙到贴图。</p><p>枚举值：</p><ul><li>Enabled： 保留原图光影。</li><li>Disabled： 去除光照生成固有色贴图。</li></ul><p>默认值：Disabled</p><p>支持范围：仅 3.6 / 3.6-flash 的 Normal 与 Texture 场景支持；Geometry 场景不生效。</p>
+ * @method float getAoStrength() 获取<p>AO（环境光遮蔽）强度。</p><p>取值范围：[0, 1]</p><p>默认值：0</p><p>支持范围：3.6 为 views2gen（Normal）与 views2texture；3.6-flash 为 text2gen / image2gen / views2gen（Normal）与 image2texture / views2texture。Geometry 及其他模型不生效。</p>
+ * @method void setAoStrength(float $AoStrength) 设置<p>AO（环境光遮蔽）强度。</p><p>取值范围：[0, 1]</p><p>默认值：0</p><p>支持范围：3.6 为 views2gen（Normal）与 views2texture；3.6-flash 为 text2gen / image2gen / views2gen（Normal）与 image2texture / views2texture。Geometry 及其他模型不生效。</p>
+ * @method string getAddRma() 获取<p>是否额外输出 RMA 贴图。</p><p>枚举值：</p><ul><li>Enabled： 输出。</li><li>Disabled： 不输出。</li></ul><p>默认值：Disabled</p><p>支持范围：仅 3.6 / 3.6-flash 的 image2texture / views2texture 支持；其他模型不生效。</p>
+ * @method void setAddRma(string $AddRma) 设置<p>是否额外输出 RMA 贴图。</p><p>枚举值：</p><ul><li>Enabled： 输出。</li><li>Disabled： 不输出。</li></ul><p>默认值：Disabled</p><p>支持范围：仅 3.6 / 3.6-flash 的 image2texture / views2texture 支持；其他模型不生效。</p>
+ * @method string getFootnote() 获取<p>业务自定义水印内容，生成在图片右下角。去除换行和空格后最多 16 个字符。支持范围：3.6 / 3.6-flash 的 gen（Normal：text2gen / image2gen / views2gen）、text2geometry 及 image2texture / views2texture；image2geometry / views2geometry 不支持。</p>
+ * @method void setFootnote(string $Footnote) 设置<p>业务自定义水印内容，生成在图片右下角。去除换行和空格后最多 16 个字符。支持范围：3.6 / 3.6-flash 的 gen（Normal：text2gen / image2gen / views2gen）、text2geometry 及 image2texture / views2texture；image2geometry / views2geometry 不支持。</p>
  */
 class AigcHunyuan3DTaskInput extends AbstractModel
 {
+    /**
+     * @var string <p>指定模型版本。</p><p>枚举值：</p><ul><li>3.1： 混元 v3.1 系列。</li><li>3.6： 混元 v3.6 旗舰版，支持 1000 至 2000000 面，纹理支持 2k/4k/8k（默认 4k）。</li><li>3.6-flash： 混元 v3.6 极速版，支持 1000 至 2000000 面，纹理支持 2k/4k（默认 2k），生成速度约为旗舰版 1/3。</li></ul><p>默认值：3.1</p>
+     */
+    public $ModelVersion;
+
     /**
      * @var array <p>生成 3D 的参考图片信息。</p>
      */
@@ -108,6 +131,47 @@ class AigcHunyuan3DTaskInput extends AbstractModel
     public $OutputConfig;
 
     /**
+     * @var string <p>是否按 FaceCount 强制生成面数。</p><p>枚举值：</p><ul><li>Enabled： 强制。</li><li>Disabled： 不强制。</li></ul><p>默认值：Disabled</p><p>支持范围：3.6 / 3.6-flash 的 Normal（text2gen / image2gen / views2gen）与 Geometry（text2geometry / image2geometry / views2geometry）场景；3.1 与 Texture 场景不生效。</p>
+     */
+    public $FaceStrictMode;
+
+    /**
+     * @var string <p>纹理贴图偏好，是否优先减少接缝。</p><p>枚举值：</p><ul><li>Enabled： 优先减少接缝。</li><li>Disabled： 优先保留细节。</li></ul><p>默认值：Disabled</p><p>支持范围：3.6 / 3.6-flash 的 Normal（text2gen / image2gen / views2gen）与 Texture（image2texture / views2texture）场景；Geometry 场景不生效。</p>
+     */
+    public $SeamLess;
+
+    /**
+     * @var string <p>纹理贴图分辨率，可选值：2k、4k、8k。支持范围：3.6 支持 2k/4k/8k，默认 4k；3.6-flash 支持 2k/4k，默认 2k，不支持 8k。仅 3.6 / 3.6-flash 的 Normal 与 Texture 场景支持；Geometry 场景不生效。</p>
+     */
+    public $TexRes;
+
+    /**
+     * @var string <p>纹理贴图格式，可选值：png、jpeg、jpg、webp，默认 jpeg。支持范围：仅 3.6 / 3.6-flash 的 Normal 与 Texture 场景支持；Geometry 场景不生效。</p>
+     */
+    public $TexFmt;
+
+    /**
+     * @var string <p>是否将输入图中的光照效果烘焙到贴图。</p><p>枚举值：</p><ul><li>Enabled： 保留原图光影。</li><li>Disabled： 去除光照生成固有色贴图。</li></ul><p>默认值：Disabled</p><p>支持范围：仅 3.6 / 3.6-flash 的 Normal 与 Texture 场景支持；Geometry 场景不生效。</p>
+     */
+    public $BakeLighting;
+
+    /**
+     * @var float <p>AO（环境光遮蔽）强度。</p><p>取值范围：[0, 1]</p><p>默认值：0</p><p>支持范围：3.6 为 views2gen（Normal）与 views2texture；3.6-flash 为 text2gen / image2gen / views2gen（Normal）与 image2texture / views2texture。Geometry 及其他模型不生效。</p>
+     */
+    public $AoStrength;
+
+    /**
+     * @var string <p>是否额外输出 RMA 贴图。</p><p>枚举值：</p><ul><li>Enabled： 输出。</li><li>Disabled： 不输出。</li></ul><p>默认值：Disabled</p><p>支持范围：仅 3.6 / 3.6-flash 的 image2texture / views2texture 支持；其他模型不生效。</p>
+     */
+    public $AddRma;
+
+    /**
+     * @var string <p>业务自定义水印内容，生成在图片右下角。去除换行和空格后最多 16 个字符。支持范围：3.6 / 3.6-flash 的 gen（Normal：text2gen / image2gen / views2gen）、text2geometry 及 image2texture / views2texture；image2geometry / views2geometry 不支持。</p>
+     */
+    public $Footnote;
+
+    /**
+     * @param string $ModelVersion <p>指定模型版本。</p><p>枚举值：</p><ul><li>3.1： 混元 v3.1 系列。</li><li>3.6： 混元 v3.6 旗舰版，支持 1000 至 2000000 面，纹理支持 2k/4k/8k（默认 4k）。</li><li>3.6-flash： 混元 v3.6 极速版，支持 1000 至 2000000 面，纹理支持 2k/4k（默认 2k），生成速度约为旗舰版 1/3。</li></ul><p>默认值：3.1</p>
      * @param array $ImageInfos <p>生成 3D 的参考图片信息。</p>
      * @param array $MultiViewImageInfos <p>用于生成 3D 模型的多视角图片信息。</p><p>数组长度必须在2-8之间，且必须包含 front 视角。</p>
      * @param string $Prompt <p>生成 3D 模型的提示词。</p>
@@ -120,6 +184,14 @@ class AigcHunyuan3DTaskInput extends AbstractModel
      * @param integer $Seed <p>随机种子，同一 Seed 输入下结果可复现。</p>
      * @param string $Style <p>风格控制词。</p>
      * @param AigcHunyuan3DOutputConfig $OutputConfig <p>任务的输出媒体文件配置。</p>
+     * @param string $FaceStrictMode <p>是否按 FaceCount 强制生成面数。</p><p>枚举值：</p><ul><li>Enabled： 强制。</li><li>Disabled： 不强制。</li></ul><p>默认值：Disabled</p><p>支持范围：3.6 / 3.6-flash 的 Normal（text2gen / image2gen / views2gen）与 Geometry（text2geometry / image2geometry / views2geometry）场景；3.1 与 Texture 场景不生效。</p>
+     * @param string $SeamLess <p>纹理贴图偏好，是否优先减少接缝。</p><p>枚举值：</p><ul><li>Enabled： 优先减少接缝。</li><li>Disabled： 优先保留细节。</li></ul><p>默认值：Disabled</p><p>支持范围：3.6 / 3.6-flash 的 Normal（text2gen / image2gen / views2gen）与 Texture（image2texture / views2texture）场景；Geometry 场景不生效。</p>
+     * @param string $TexRes <p>纹理贴图分辨率，可选值：2k、4k、8k。支持范围：3.6 支持 2k/4k/8k，默认 4k；3.6-flash 支持 2k/4k，默认 2k，不支持 8k。仅 3.6 / 3.6-flash 的 Normal 与 Texture 场景支持；Geometry 场景不生效。</p>
+     * @param string $TexFmt <p>纹理贴图格式，可选值：png、jpeg、jpg、webp，默认 jpeg。支持范围：仅 3.6 / 3.6-flash 的 Normal 与 Texture 场景支持；Geometry 场景不生效。</p>
+     * @param string $BakeLighting <p>是否将输入图中的光照效果烘焙到贴图。</p><p>枚举值：</p><ul><li>Enabled： 保留原图光影。</li><li>Disabled： 去除光照生成固有色贴图。</li></ul><p>默认值：Disabled</p><p>支持范围：仅 3.6 / 3.6-flash 的 Normal 与 Texture 场景支持；Geometry 场景不生效。</p>
+     * @param float $AoStrength <p>AO（环境光遮蔽）强度。</p><p>取值范围：[0, 1]</p><p>默认值：0</p><p>支持范围：3.6 为 views2gen（Normal）与 views2texture；3.6-flash 为 text2gen / image2gen / views2gen（Normal）与 image2texture / views2texture。Geometry 及其他模型不生效。</p>
+     * @param string $AddRma <p>是否额外输出 RMA 贴图。</p><p>枚举值：</p><ul><li>Enabled： 输出。</li><li>Disabled： 不输出。</li></ul><p>默认值：Disabled</p><p>支持范围：仅 3.6 / 3.6-flash 的 image2texture / views2texture 支持；其他模型不生效。</p>
+     * @param string $Footnote <p>业务自定义水印内容，生成在图片右下角。去除换行和空格后最多 16 个字符。支持范围：3.6 / 3.6-flash 的 gen（Normal：text2gen / image2gen / views2gen）、text2geometry 及 image2texture / views2texture；image2geometry / views2geometry 不支持。</p>
      */
     function __construct()
     {
@@ -134,6 +206,10 @@ class AigcHunyuan3DTaskInput extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("ModelVersion",$param) and $param["ModelVersion"] !== null) {
+            $this->ModelVersion = $param["ModelVersion"];
+        }
+
         if (array_key_exists("ImageInfos",$param) and $param["ImageInfos"] !== null) {
             $this->ImageInfos = [];
             foreach ($param["ImageInfos"] as $key => $value){
@@ -196,6 +272,38 @@ class AigcHunyuan3DTaskInput extends AbstractModel
         if (array_key_exists("OutputConfig",$param) and $param["OutputConfig"] !== null) {
             $this->OutputConfig = new AigcHunyuan3DOutputConfig();
             $this->OutputConfig->deserialize($param["OutputConfig"]);
+        }
+
+        if (array_key_exists("FaceStrictMode",$param) and $param["FaceStrictMode"] !== null) {
+            $this->FaceStrictMode = $param["FaceStrictMode"];
+        }
+
+        if (array_key_exists("SeamLess",$param) and $param["SeamLess"] !== null) {
+            $this->SeamLess = $param["SeamLess"];
+        }
+
+        if (array_key_exists("TexRes",$param) and $param["TexRes"] !== null) {
+            $this->TexRes = $param["TexRes"];
+        }
+
+        if (array_key_exists("TexFmt",$param) and $param["TexFmt"] !== null) {
+            $this->TexFmt = $param["TexFmt"];
+        }
+
+        if (array_key_exists("BakeLighting",$param) and $param["BakeLighting"] !== null) {
+            $this->BakeLighting = $param["BakeLighting"];
+        }
+
+        if (array_key_exists("AoStrength",$param) and $param["AoStrength"] !== null) {
+            $this->AoStrength = $param["AoStrength"];
+        }
+
+        if (array_key_exists("AddRma",$param) and $param["AddRma"] !== null) {
+            $this->AddRma = $param["AddRma"];
+        }
+
+        if (array_key_exists("Footnote",$param) and $param["Footnote"] !== null) {
+            $this->Footnote = $param["Footnote"];
         }
     }
 }

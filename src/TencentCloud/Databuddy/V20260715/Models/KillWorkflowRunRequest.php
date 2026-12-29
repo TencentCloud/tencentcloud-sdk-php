@@ -28,8 +28,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setWorkflowRunIds(array $WorkflowRunIds) 设置<p>待终止的工作流运行ID列表，可通过 ListWorkflowRuns 获取</p>
  * @method boolean getKillAllRuns() 获取<p>是否终止该工作流下所有未进入终态的运行。非必填，默认 false</p>
  * @method void setKillAllRuns(boolean $KillAllRuns) 设置<p>是否终止该工作流下所有未进入终态的运行。非必填，默认 false</p>
- * @method boolean getOnlyKillPendingRuns() 获取<p>是否只终止处于等待中（Pending）状态的运行。非必填，默认 false</p>
- * @method void setOnlyKillPendingRuns(boolean $OnlyKillPendingRuns) 设置<p>是否只终止处于等待中（Pending）状态的运行。非必填，默认 false</p>
+ * @method boolean getOnlyKillPendingRuns() 获取<p>是否只终止处于准备中（Pending）状态的运行，即已获得并发、任务尚未开始下发的运行；不包含排队等待并发中的运行。非必填，默认 false。仅在未指定 WorkflowRunIds 且 KillAllRuns未指定 或为 false 时生效</p>
+ * @method void setOnlyKillPendingRuns(boolean $OnlyKillPendingRuns) 设置<p>是否只终止处于准备中（Pending）状态的运行，即已获得并发、任务尚未开始下发的运行；不包含排队等待并发中的运行。非必填，默认 false。仅在未指定 WorkflowRunIds 且 KillAllRuns未指定 或为 false 时生效</p>
  */
 class KillWorkflowRunRequest extends AbstractModel
 {
@@ -54,7 +54,7 @@ class KillWorkflowRunRequest extends AbstractModel
     public $KillAllRuns;
 
     /**
-     * @var boolean <p>是否只终止处于等待中（Pending）状态的运行。非必填，默认 false</p>
+     * @var boolean <p>是否只终止处于准备中（Pending）状态的运行，即已获得并发、任务尚未开始下发的运行；不包含排队等待并发中的运行。非必填，默认 false。仅在未指定 WorkflowRunIds 且 KillAllRuns未指定 或为 false 时生效</p>
      */
     public $OnlyKillPendingRuns;
 
@@ -63,7 +63,7 @@ class KillWorkflowRunRequest extends AbstractModel
      * @param string $WorkflowId <p>工作流ID，可通过 ListWorkflows 获取。必填</p>
      * @param array $WorkflowRunIds <p>待终止的工作流运行ID列表，可通过 ListWorkflowRuns 获取</p>
      * @param boolean $KillAllRuns <p>是否终止该工作流下所有未进入终态的运行。非必填，默认 false</p>
-     * @param boolean $OnlyKillPendingRuns <p>是否只终止处于等待中（Pending）状态的运行。非必填，默认 false</p>
+     * @param boolean $OnlyKillPendingRuns <p>是否只终止处于准备中（Pending）状态的运行，即已获得并发、任务尚未开始下发的运行；不包含排队等待并发中的运行。非必填，默认 false。仅在未指定 WorkflowRunIds 且 KillAllRuns未指定 或为 false 时生效</p>
      */
     function __construct()
     {

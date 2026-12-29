@@ -28,8 +28,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setWeight(integer $Weight) 设置<p>权重</p>
  * @method string getCreatedTime() 获取<p>创建时间</p>
  * @method void setCreatedTime(string $CreatedTime) 设置<p>创建时间</p>
- * @method string getCvmInstanceId() 获取<p>CVM实例ID</p>
- * @method void setCvmInstanceId(string $CvmInstanceId) 设置<p>CVM实例ID</p>
+ * @method string getCvmInstanceId() 获取<p>Target 对应的 CVM 实例 ID。查询时由网关按 Target IP 在当前 VPC 反查得到；非 CVM 后端为空。</p>
+ * @method void setCvmInstanceId(string $CvmInstanceId) 设置<p>Target 对应的 CVM 实例 ID。查询时由网关按 Target IP 在当前 VPC 反查得到；非 CVM 后端为空。</p>
  * @method string getCvmInstanceName() 获取<p>CVM实例名称</p>
  * @method void setCvmInstanceName(string $CvmInstanceName) 设置<p>CVM实例名称</p>
  * @method string getHealth() 获取<p>健康状态</p>
@@ -64,7 +64,7 @@ class KongTarget extends AbstractModel
     public $CreatedTime;
 
     /**
-     * @var string <p>CVM实例ID</p>
+     * @var string <p>Target 对应的 CVM 实例 ID。查询时由网关按 Target IP 在当前 VPC 反查得到；非 CVM 后端为空。</p>
      */
     public $CvmInstanceId;
 
@@ -98,7 +98,7 @@ class KongTarget extends AbstractModel
      * @param integer $Port <p>端口</p>
      * @param integer $Weight <p>权重</p>
      * @param string $CreatedTime <p>创建时间</p>
-     * @param string $CvmInstanceId <p>CVM实例ID</p>
+     * @param string $CvmInstanceId <p>Target 对应的 CVM 实例 ID。查询时由网关按 Target IP 在当前 VPC 反查得到；非 CVM 后端为空。</p>
      * @param string $CvmInstanceName <p>CVM实例名称</p>
      * @param string $Health <p>健康状态</p>
      * @param string $Id <p>Target ID</p>

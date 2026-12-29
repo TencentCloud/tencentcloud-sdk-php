@@ -22,18 +22,18 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getBudgetName() 获取预算名称
  * @method void setBudgetName(string $BudgetName) 设置预算名称
- * @method string getBudgetQuota() 获取预算额度
- * @method void setBudgetQuota(string $BudgetQuota) 设置预算额度
+ * @method string getBudgetQuota() 获取<p>预算额度，单位：元</p>
+ * @method void setBudgetQuota(string $BudgetQuota) 设置<p>预算额度，单位：元</p>
  * @method string getCycleType() 获取DAY 天，MONTH 月度，QUARTER 季度 ，YEAR 年度
  * @method void setCycleType(string $CycleType) 设置DAY 天，MONTH 月度，QUARTER 季度 ，YEAR 年度
  * @method string getBillType() 获取BILL  系统账单，CONSUMPTION  消耗账单
  * @method void setBillType(string $BillType) 设置BILL  系统账单，CONSUMPTION  消耗账单
  * @method string getFeeType() 获取COST 原价，REAL_COST 实际费用，CASH 现金，INCENTIVE 赠送金，VOUCHER 代金券，TRANSFER 分成金，TAX 税，AMOUNT_BEFORE_TAX 现金支付(税前)
  * @method void setFeeType(string $FeeType) 设置COST 原价，REAL_COST 实际费用，CASH 现金，INCENTIVE 赠送金，VOUCHER 代金券，TRANSFER 分成金，TAX 税，AMOUNT_BEFORE_TAX 现金支付(税前)
- * @method string getPeriodBegin() 获取有效期起始时间 2025-01-01
- * @method void setPeriodBegin(string $PeriodBegin) 设置有效期起始时间 2025-01-01
- * @method string getPeriodEnd() 获取有效期结束时间  2025-12-01
- * @method void setPeriodEnd(string $PeriodEnd) 设置有效期结束时间  2025-12-01
+ * @method string getPeriodBegin() 获取<p>有效期起始时间</p><p>周期为天时格式为 2025-01-01；周期为月时格式为 2025-01</p>
+ * @method void setPeriodBegin(string $PeriodBegin) 设置<p>有效期起始时间</p><p>周期为天时格式为 2025-01-01；周期为月时格式为 2025-01</p>
+ * @method string getPeriodEnd() 获取<p>有效期结束时间</p><p>周期为天时格式为 2025-12-01；周期为月时格式为 2025-12</p>
+ * @method void setPeriodEnd(string $PeriodEnd) 设置<p>有效期结束时间</p><p>周期为天时格式为 2025-12-01；周期为月时格式为 2025-12</p>
  * @method string getDimensions() 获取COST，USAGE，RI，SP
  * @method void setDimensions(string $Dimensions) 设置COST，USAGE，RI，SP
  * @method string getPlanType() 获取FIX 固定值，CYCLE 不同值
@@ -74,16 +74,16 @@ FORECAST_HAS_DATA(设置了预测,且有预测数据)
  FORECAST_NO_DATA(设置了预测,但是没有数据),
 FORECAST_HAS_DATA(设置了预测,且有预测数据)
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getForecastCost() 获取预测费用
+ * @method string getForecastCost() 获取<p>预测费用，单位：元</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setForecastCost(string $ForecastCost) 设置预测费用
+ * @method void setForecastCost(string $ForecastCost) 设置<p>预测费用，单位：元</p>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method string getForecastProgress() 获取预测进度
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setForecastProgress(string $ForecastProgress) 设置预测进度
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getRealCost() 获取实际费用
- * @method void setRealCost(string $RealCost) 设置实际费用
+ * @method string getRealCost() 获取<p>实际费用，单位：元</p>
+ * @method void setRealCost(string $RealCost) 设置<p>实际费用，单位：元</p>
  * @method array getBudgetSendInfoForm() 获取自定义发送
  * @method void setBudgetSendInfoForm(array $BudgetSendInfoForm) 设置自定义发送
  * @method string getCurDateDesc() 获取当前周期
@@ -117,7 +117,7 @@ class BudgetExtend extends AbstractModel
     public $BudgetName;
 
     /**
-     * @var string 预算额度
+     * @var string <p>预算额度，单位：元</p>
      */
     public $BudgetQuota;
 
@@ -137,12 +137,12 @@ class BudgetExtend extends AbstractModel
     public $FeeType;
 
     /**
-     * @var string 有效期起始时间 2025-01-01
+     * @var string <p>有效期起始时间</p><p>周期为天时格式为 2025-01-01；周期为月时格式为 2025-01</p>
      */
     public $PeriodBegin;
 
     /**
-     * @var string 有效期结束时间  2025-12-01
+     * @var string <p>有效期结束时间</p><p>周期为天时格式为 2025-12-01；周期为月时格式为 2025-12</p>
      */
     public $PeriodEnd;
 
@@ -227,7 +227,7 @@ FORECAST_HAS_DATA(设置了预测,且有预测数据)
     public $HasForecast;
 
     /**
-     * @var string 预测费用
+     * @var string <p>预测费用，单位：元</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $ForecastCost;
@@ -239,7 +239,7 @@ FORECAST_HAS_DATA(设置了预测,且有预测数据)
     public $ForecastProgress;
 
     /**
-     * @var string 实际费用
+     * @var string <p>实际费用，单位：元</p>
      */
     public $RealCost;
 
@@ -281,12 +281,12 @@ ACTIVATED 待生效
 
     /**
      * @param string $BudgetName 预算名称
-     * @param string $BudgetQuota 预算额度
+     * @param string $BudgetQuota <p>预算额度，单位：元</p>
      * @param string $CycleType DAY 天，MONTH 月度，QUARTER 季度 ，YEAR 年度
      * @param string $BillType BILL  系统账单，CONSUMPTION  消耗账单
      * @param string $FeeType COST 原价，REAL_COST 实际费用，CASH 现金，INCENTIVE 赠送金，VOUCHER 代金券，TRANSFER 分成金，TAX 税，AMOUNT_BEFORE_TAX 现金支付(税前)
-     * @param string $PeriodBegin 有效期起始时间 2025-01-01
-     * @param string $PeriodEnd 有效期结束时间  2025-12-01
+     * @param string $PeriodBegin <p>有效期起始时间</p><p>周期为天时格式为 2025-01-01；周期为月时格式为 2025-01</p>
+     * @param string $PeriodEnd <p>有效期结束时间</p><p>周期为天时格式为 2025-12-01；周期为月时格式为 2025-12</p>
      * @param string $Dimensions COST，USAGE，RI，SP
      * @param string $PlanType FIX 固定值，CYCLE 不同值
      * @param array $WarnJson 阈值提醒
@@ -307,11 +307,11 @@ ACTIVATED 待生效
  FORECAST_NO_DATA(设置了预测,但是没有数据),
 FORECAST_HAS_DATA(设置了预测,且有预测数据)
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $ForecastCost 预测费用
+     * @param string $ForecastCost <p>预测费用，单位：元</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $ForecastProgress 预测进度
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $RealCost 实际费用
+     * @param string $RealCost <p>实际费用，单位：元</p>
      * @param array $BudgetSendInfoForm 自定义发送
      * @param string $CurDateDesc 当前周期
      * @param string $BudgetStatus  EXPIRED  已过期

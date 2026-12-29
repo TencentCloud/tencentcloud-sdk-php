@@ -20,14 +20,26 @@ use TencentCloud\Common\AbstractModel;
 /**
  * UnlockAccount请求参数结构体
  *
-
+ * @method string getInstanceId() 获取<p>实例ID，格式如：cdb-c1nl9rpv</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>实例ID，格式如：cdb-c1nl9rpv</p>
+ * @method array getAccounts() 获取<p>待解锁的账号列表，支持批量操作</p>
+ * @method void setAccounts(array $Accounts) 设置<p>待解锁的账号列表，支持批量操作</p>
  */
 class UnlockAccountRequest extends AbstractModel
 {
-
+    /**
+     * @var string <p>实例ID，格式如：cdb-c1nl9rpv</p>
+     */
+    public $InstanceId;
 
     /**
+     * @var array <p>待解锁的账号列表，支持批量操作</p>
+     */
+    public $Accounts;
 
+    /**
+     * @param string $InstanceId <p>实例ID，格式如：cdb-c1nl9rpv</p>
+     * @param array $Accounts <p>待解锁的账号列表，支持批量操作</p>
      */
     function __construct()
     {
@@ -42,6 +54,17 @@ class UnlockAccountRequest extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("InstanceId",$param) and $param["InstanceId"] !== null) {
+            $this->InstanceId = $param["InstanceId"];
+        }
 
+        if (array_key_exists("Accounts",$param) and $param["Accounts"] !== null) {
+            $this->Accounts = [];
+            foreach ($param["Accounts"] as $key => $value){
+                $obj = new Account();
+                $obj->deserialize($value);
+                array_push($this->Accounts, $obj);
+            }
+        }
     }
 }

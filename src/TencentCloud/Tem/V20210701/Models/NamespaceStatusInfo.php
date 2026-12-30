@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setEnvironmentId(string $EnvironmentId) 设置命名空间id
  * @method string getEnvironmentName() 获取命名空间名称
  * @method void setEnvironmentName(string $EnvironmentName) 设置命名空间名称
- * @method string getClusterId() 获取TCB envId | EKS clusterId
- * @method void setClusterId(string $ClusterId) 设置TCB envId | EKS clusterId
+ * @method string getClusterId() 获取集群 ID（TCB 环境 ID 或 EKS 集群 ID），可在容器服务控制台集群列表中查看，或通过查询集群列表接口获取
+ * @method void setClusterId(string $ClusterId) 设置集群 ID（TCB 环境 ID 或 EKS 集群 ID），可在容器服务控制台集群列表中查看，或通过查询集群列表接口获取
  * @method string getClusterStatus() 获取环境状态
  * @method void setClusterStatus(string $ClusterStatus) 设置环境状态
  * @method TemEnvironmentStartingStatus getEnvironmentStartingStatus() 获取环境启动状态（不在启动中为null）
@@ -50,7 +50,7 @@ class NamespaceStatusInfo extends AbstractModel
     public $EnvironmentName;
 
     /**
-     * @var string TCB envId | EKS clusterId
+     * @var string 集群 ID（TCB 环境 ID 或 EKS 集群 ID），可在容器服务控制台集群列表中查看，或通过查询集群列表接口获取
      */
     public $ClusterId;
 
@@ -74,7 +74,7 @@ class NamespaceStatusInfo extends AbstractModel
     /**
      * @param string $EnvironmentId 命名空间id
      * @param string $EnvironmentName 命名空间名称
-     * @param string $ClusterId TCB envId | EKS clusterId
+     * @param string $ClusterId 集群 ID（TCB 环境 ID 或 EKS 集群 ID），可在容器服务控制台集群列表中查看，或通过查询集群列表接口获取
      * @param string $ClusterStatus 环境状态
      * @param TemEnvironmentStartingStatus $EnvironmentStartingStatus 环境启动状态（不在启动中为null）
 注意：此字段可能返回 null，表示取不到有效值。

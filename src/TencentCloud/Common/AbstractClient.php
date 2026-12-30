@@ -37,7 +37,7 @@ abstract class AbstractClient
     /**
      * @var string SDK版本
      */
-    public static $SDK_VERSION = "SDK_PHP_3.0.1732";
+    public static $SDK_VERSION = "SDK_PHP_3.0.1733";
 
     /**
      * @var integer http响应码200

@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setHosts(array $Hosts) 设置host 数组, 空数组表示全部域名的默认证书
  * @method string getSecretName() 获取secret name，如使用证书，则填空字符串
  * @method void setSecretName(string $SecretName) 设置secret name，如使用证书，则填空字符串
- * @method string getCertificateId() 获取SSL Certificate Id
- * @method void setCertificateId(string $CertificateId) 设置SSL Certificate Id
+ * @method string getCertificateId() 获取SSL 证书 ID，可在 SSL 证书控制台证书管理页面查看，或通过 SSL 证书列表接口获取
+ * @method void setCertificateId(string $CertificateId) 设置SSL 证书 ID，可在 SSL 证书控制台证书管理页面查看，或通过 SSL 证书列表接口获取
  */
 class IngressTls extends AbstractModel
 {
@@ -40,14 +40,14 @@ class IngressTls extends AbstractModel
     public $SecretName;
 
     /**
-     * @var string SSL Certificate Id
+     * @var string SSL 证书 ID，可在 SSL 证书控制台证书管理页面查看，或通过 SSL 证书列表接口获取
      */
     public $CertificateId;
 
     /**
      * @param array $Hosts host 数组, 空数组表示全部域名的默认证书
      * @param string $SecretName secret name，如使用证书，则填空字符串
-     * @param string $CertificateId SSL Certificate Id
+     * @param string $CertificateId SSL 证书 ID，可在 SSL 证书控制台证书管理页面查看，或通过 SSL 证书列表接口获取
      */
     function __construct()
     {

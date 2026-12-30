@@ -28,8 +28,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPath(string $Path) 设置仅当健康检查类型为 HttpGet 时有效，表示请求路径
  * @method string getExec() 获取仅当健康检查类型为 Exec 时有效，表示执行的脚本内容
  * @method void setExec(string $Exec) 设置仅当健康检查类型为 Exec 时有效，表示执行的脚本内容
- * @method integer getPort() 获取仅当健康检查类型为 HttpGet\TcpSocket 时有效，表示请求路径
- * @method void setPort(integer $Port) 设置仅当健康检查类型为 HttpGet\TcpSocket 时有效，表示请求路径
+ * @method integer getPort() 获取仅当健康检查类型为 HttpGet\TcpSocket 时有效，表示请求端口
+ * @method void setPort(integer $Port) 设置仅当健康检查类型为 HttpGet\TcpSocket 时有效，表示请求端口
  * @method integer getInitialDelaySeconds() 获取检查延迟开始时间，单位为秒，默认为 0
  * @method void setInitialDelaySeconds(integer $InitialDelaySeconds) 设置检查延迟开始时间，单位为秒，默认为 0
  * @method integer getTimeoutSeconds() 获取超时时间，单位为秒，默认为 1
@@ -60,7 +60,7 @@ class HealthCheckConfig extends AbstractModel
     public $Exec;
 
     /**
-     * @var integer 仅当健康检查类型为 HttpGet\TcpSocket 时有效，表示请求路径
+     * @var integer 仅当健康检查类型为 HttpGet\TcpSocket 时有效，表示请求端口
      */
     public $Port;
 
@@ -84,7 +84,7 @@ class HealthCheckConfig extends AbstractModel
      * @param string $Protocol 仅当健康检查类型为 HttpGet 时有效，表示协议类型，如 HTTP，HTTPS
      * @param string $Path 仅当健康检查类型为 HttpGet 时有效，表示请求路径
      * @param string $Exec 仅当健康检查类型为 Exec 时有效，表示执行的脚本内容
-     * @param integer $Port 仅当健康检查类型为 HttpGet\TcpSocket 时有效，表示请求路径
+     * @param integer $Port 仅当健康检查类型为 HttpGet\TcpSocket 时有效，表示请求端口
      * @param integer $InitialDelaySeconds 检查延迟开始时间，单位为秒，默认为 0
      * @param integer $TimeoutSeconds 超时时间，单位为秒，默认为 1
      * @param integer $PeriodSeconds 间隔时间，单位为秒，默认为 10

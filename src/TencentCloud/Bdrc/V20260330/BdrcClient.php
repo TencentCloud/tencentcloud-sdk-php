@@ -33,6 +33,7 @@ use TencentCloud\Bdrc\V20260330\Models as Models;
  * @method Models\CreateDisasterRecoveryVpcMappingResponse CreateDisasterRecoveryVpcMapping(Models\CreateDisasterRecoveryVpcMappingRequest $req) 本接口用于创建容灾站点VPC网络映射
  * @method Models\CreateFileBackupResponse CreateFileBackup(Models\CreateFileBackupRequest $req) 本接口用于创建文件备份点
  * @method Models\CreateFileBackupPlanResponse CreateFileBackupPlan(Models\CreateFileBackupPlanRequest $req) 本接口用于创建备份计划
+ * @method Models\CreateFileBackupSourceResponse CreateFileBackupSource(Models\CreateFileBackupSourceRequest $req) 本接口用于创建备份数据源实例
  * @method Models\CreateFileRestoreTaskResponse CreateFileRestoreTask(Models\CreateFileRestoreTaskRequest $req) 创建恢复任务。
  * @method Models\CreateInstanceCopyPairResponse CreateInstanceCopyPair(Models\CreateInstanceCopyPairRequest $req) 本接口用于创建CVM复制对
  * @method Models\CreateInstanceDrillPairsResponse CreateInstanceDrillPairs(Models\CreateInstanceDrillPairsRequest $req) 创建cvm演练
@@ -46,6 +47,7 @@ use TencentCloud\Bdrc\V20260330\Models as Models;
  * @method Models\DeleteDisasterRecoveryVpcMappingResponse DeleteDisasterRecoveryVpcMapping(Models\DeleteDisasterRecoveryVpcMappingRequest $req) 本接口用于删除容灾站点对vpc映射信息
  * @method Models\DeleteDrillPairsResponse DeleteDrillPairs(Models\DeleteDrillPairsRequest $req) 删除演练对/演练组
  * @method Models\DeleteFileBackupPlansResponse DeleteFileBackupPlans(Models\DeleteFileBackupPlansRequest $req) 删除备份计划
+ * @method Models\DeleteFileBackupSourcesResponse DeleteFileBackupSources(Models\DeleteFileBackupSourcesRequest $req) 删除已注册的数据源
  * @method Models\DeleteFileBackupsResponse DeleteFileBackups(Models\DeleteFileBackupsRequest $req) 删除文件备份点
  * @method Models\DeleteSecurityGroupMappingResponse DeleteSecurityGroupMapping(Models\DeleteSecurityGroupMappingRequest $req) 本接口用于删除站点对已添加的安全组映射
  * @method Models\DescribeAutoBackupPoliciesResponse DescribeAutoBackupPolicies(Models\DescribeAutoBackupPoliciesRequest $req) 查询定期备份策略列表
@@ -71,6 +73,8 @@ use TencentCloud\Bdrc\V20260330\Models as Models;
  * @method Models\DescribeDrillPairsDeniedActionsResponse DescribeDrillPairsDeniedActions(Models\DescribeDrillPairsDeniedActionsRequest $req) 查询演练操作掩码
  * @method Models\DescribeFileBackupObjectsResponse DescribeFileBackupObjects(Models\DescribeFileBackupObjectsRequest $req) 本接口用来浏览已有备份目录/文件内容
  * @method Models\DescribeFileBackupPlansResponse DescribeFileBackupPlans(Models\DescribeFileBackupPlansRequest $req) 本接口用来浏览已有备份计划内容
+ * @method Models\DescribeFileBackupSourcesResponse DescribeFileBackupSources(Models\DescribeFileBackupSourcesRequest $req) 查询数据源列表
+ * @method Models\DescribeFileBackupSourcesDeniedActionsResponse DescribeFileBackupSourcesDeniedActions(Models\DescribeFileBackupSourcesDeniedActionsRequest $req) 本接口用来查询数据源操作掩码
  * @method Models\DescribeFileBackupsResponse DescribeFileBackups(Models\DescribeFileBackupsRequest $req) 本接口用来浏览已有备份点详情
  * @method Models\DescribeFileBackupsDeniedActionsResponse DescribeFileBackupsDeniedActions(Models\DescribeFileBackupsDeniedActionsRequest $req) 本接口用来查询备份操作掩码
  * @method Models\DescribeFileRestoreTasksResponse DescribeFileRestoreTasks(Models\DescribeFileRestoreTasksRequest $req) 查询备份恢复任务列表
@@ -89,6 +93,7 @@ use TencentCloud\Bdrc\V20260330\Models as Models;
  * @method Models\ModifyDrillPairAttributeResponse ModifyDrillPairAttribute(Models\ModifyDrillPairAttributeRequest $req) 修改演练
  * @method Models\ModifyFileBackupAttributeResponse ModifyFileBackupAttribute(Models\ModifyFileBackupAttributeRequest $req) 修改文件备份信息
  * @method Models\ModifyFileBackupPlanResponse ModifyFileBackupPlan(Models\ModifyFileBackupPlanRequest $req) 本接口用于修改已有的备份计划配置
+ * @method Models\ModifyFileBackupSourceResponse ModifyFileBackupSource(Models\ModifyFileBackupSourceRequest $req) 本接口用于修改已注册的数据源配置
  * @method Models\ModifyProtectGroupAttributeResponse ModifyProtectGroupAttribute(Models\ModifyProtectGroupAttributeRequest $req) 修改容灾保护组
  * @method Models\ModifySitePairAttributeResponse ModifySitePairAttribute(Models\ModifySitePairAttributeRequest $req) 修改容灾站点对
  * @method Models\ReportAgentMetricsResponse ReportAgentMetrics(Models\ReportAgentMetricsRequest $req) 本接口用于上报Agent指标信息

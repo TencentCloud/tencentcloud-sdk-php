@@ -46,6 +46,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setTagIds(array $TagIds) 设置<p>按标签 ID 过滤路由（AND 语义，需同时命中所有传入的 tag），最多 10 个。关联需求：路由/服务标签分组管理</p>
  * @method array getTagFilters() 获取<p>按标签 K:V 过滤路由（AND 语义，前端下拉直传场景），最多 10 个。与 TagIds 同时传时取交集</p>
  * @method void setTagFilters(array $TagFilters) 设置<p>按标签 K:V 过滤路由（AND 语义，前端下拉直传场景），最多 10 个。与 TagIds 同时传时取交集</p>
+ * @method string getRouteNameOrID() 获取<p>按路由名称或路由 ID 模糊查询。</p>
+ * @method void setRouteNameOrID(string $RouteNameOrID) 设置<p>按路由名称或路由 ID 模糊查询。</p>
  */
 class DescribeCloudNativeAPIGatewayRoutesRequest extends AbstractModel
 {
@@ -115,6 +117,11 @@ class DescribeCloudNativeAPIGatewayRoutesRequest extends AbstractModel
     public $TagFilters;
 
     /**
+     * @var string <p>按路由名称或路由 ID 模糊查询。</p>
+     */
+    public $RouteNameOrID;
+
+    /**
      * @param string $GatewayId <p>网关ID</p>
      * @param integer $Limit <p>翻页单页查询限制数量[0,1000], 默认值0</p>
      * @param integer $Offset <p>翻页单页偏移量，默认值0</p>
@@ -128,6 +135,7 @@ class DescribeCloudNativeAPIGatewayRoutesRequest extends AbstractModel
      * @param string $OrderType <p>排序方式</p><p>枚举值：</p><ul><li>DESC： 降序</li><li>ASC： 升序</li></ul>
      * @param array $TagIds <p>按标签 ID 过滤路由（AND 语义，需同时命中所有传入的 tag），最多 10 个。关联需求：路由/服务标签分组管理</p>
      * @param array $TagFilters <p>按标签 K:V 过滤路由（AND 语义，前端下拉直传场景），最多 10 个。与 TagIds 同时传时取交集</p>
+     * @param string $RouteNameOrID <p>按路由名称或路由 ID 模糊查询。</p>
      */
     function __construct()
     {
@@ -202,6 +210,10 @@ class DescribeCloudNativeAPIGatewayRoutesRequest extends AbstractModel
                 $obj->deserialize($value);
                 array_push($this->TagFilters, $obj);
             }
+        }
+
+        if (array_key_exists("RouteNameOrID",$param) and $param["RouteNameOrID"] !== null) {
+            $this->RouteNameOrID = $param["RouteNameOrID"];
         }
     }
 }

@@ -92,6 +92,7 @@ use TencentCloud\Dts\V20211206\Models as Models;
  * @method Models\ModifySubscribeObjectsResponse ModifySubscribeObjects(Models\ModifySubscribeObjectsRequest $req) 本接口(ModifySubscribeObjects)用于修改数据订阅对象和kafka分区规则，如果是mongo订阅，还可以修改输出聚合规则。
  * @method Models\ModifySyncCompareTaskResponse ModifySyncCompareTask(Models\ModifySyncCompareTaskRequest $req) 修改一致性校验任务，在任务创建后启动之前，可修改一致性校验参数
  * @method Models\ModifySyncCompareTaskNameResponse ModifySyncCompareTaskName(Models\ModifySyncCompareTaskNameRequest $req) 修改同步一致性校验任务名称
+ * @method Models\ModifySyncEndpointInfosResponse ModifySyncEndpointInfos(Models\ModifySyncEndpointInfosRequest $req) 在任务运行启动后，如果需要修改源库或者目标库的地址，可通过该接口进行修改，修改后任务会重启。
  * @method Models\ModifySyncJobConfigResponse ModifySyncJobConfig(Models\ModifySyncJobConfigRequest $req) 该接口支持在同步任务启动后修改任务的配置
 修改同步配置的完整流程：修改同步任务配置->创建修改同步任务配置的校验任务->查询修改配置的校验任务的结果->启动修改配置任务
  * @method Models\ModifySyncRateLimitResponse ModifySyncRateLimit(Models\ModifySyncRateLimitRequest $req) 用户在发现同步任务对用户的数据库的负载影响较大时、可通过该接口限制任务的传输速率

@@ -22,8 +22,8 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getKey() 获取键
  * @method void setKey(string $Key) 设置键
- * @method string getValue() 获取值
- * @method void setValue(string $Value) 设置值
+ * @method string getValue() 获取值。请勿在此填入真实口令、Token 等凭据明文。
+ * @method void setValue(string $Value) 设置值。请勿在此填入真实口令、Token 等凭据明文。
  * @method string getType() 获取类型，default 为自定义，reserved 为系统变量，referenced 为引用配置项
  * @method void setType(string $Type) 设置类型，default 为自定义，reserved 为系统变量，referenced 为引用配置项
  * @method string getConfig() 获取配置名称
@@ -39,7 +39,7 @@ class Pair extends AbstractModel
     public $Key;
 
     /**
-     * @var string 值
+     * @var string 值。请勿在此填入真实口令、Token 等凭据明文。
      */
     public $Value;
 
@@ -60,7 +60,7 @@ class Pair extends AbstractModel
 
     /**
      * @param string $Key 键
-     * @param string $Value 值
+     * @param string $Value 值。请勿在此填入真实口令、Token 等凭据明文。
      * @param string $Type 类型，default 为自定义，reserved 为系统变量，referenced 为引用配置项
      * @param string $Config 配置名称
      * @param string $Secret 加密配置名称

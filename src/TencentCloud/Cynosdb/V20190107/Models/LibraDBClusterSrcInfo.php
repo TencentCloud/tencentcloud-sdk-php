@@ -20,130 +20,130 @@ use TencentCloud\Common\AbstractModel;
 /**
  * libra分析集群源数据库信息
  *
- * @method string getSrcInstanceType() 获取源端类型
- * @method void setSrcInstanceType(string $SrcInstanceType) 设置源端类型
- * @method string getAccessType() 获取网络类型
- * @method void setAccessType(string $AccessType) 设置网络类型
- * @method string getSrcInstanceId() 获取源端实例ID
- * @method void setSrcInstanceId(string $SrcInstanceId) 设置源端实例ID
- * @method string getSrcClusterId() 获取源端集群ID
- * @method void setSrcClusterId(string $SrcClusterId) 设置源端集群ID
- * @method string getIP() 获取地址
- * @method void setIP(string $IP) 设置地址
- * @method string getPort() 获取端口
- * @method void setPort(string $Port) 设置端口
- * @method string getUser() 获取用户名
- * @method void setUser(string $User) 设置用户名
- * @method string getPassword() 获取密码
- * @method void setPassword(string $Password) 设置密码
- * @method string getSqlMode() 获取源端sql_mode
- * @method void setSqlMode(string $SqlMode) 设置源端sql_mode
- * @method integer getSrcAppId() 获取源端应用id
- * @method void setSrcAppId(integer $SrcAppId) 设置源端应用id
- * @method string getSrcUin() 获取源端账号
- * @method void setSrcUin(string $SrcUin) 设置源端账号
- * @method string getSrcSubAccountUin() 获取源端子账号
- * @method void setSrcSubAccountUin(string $SrcSubAccountUin) 设置源端子账号
- * @method string getAccountMode() 获取账号
- * @method void setAccountMode(string $AccountMode) 设置账号
- * @method string getRegion() 获取源端实例地域
- * @method void setRegion(string $Region) 设置源端实例地域
- * @method string getOperation() 获取对源端实例的操作
- * @method void setOperation(string $Operation) 设置对源端实例的操作
+ * @method string getSrcInstanceType() 获取<p>源端类型</p>
+ * @method void setSrcInstanceType(string $SrcInstanceType) 设置<p>源端类型</p>
+ * @method string getAccessType() 获取<p>网络类型</p>
+ * @method void setAccessType(string $AccessType) 设置<p>网络类型</p>
+ * @method string getSrcInstanceId() 获取<p>源端实例ID</p>
+ * @method void setSrcInstanceId(string $SrcInstanceId) 设置<p>源端实例ID</p>
+ * @method string getSrcClusterId() 获取<p>源端集群ID</p>
+ * @method void setSrcClusterId(string $SrcClusterId) 设置<p>源端集群ID</p>
+ * @method string getIP() 获取<p>地址</p>
+ * @method void setIP(string $IP) 设置<p>地址</p>
+ * @method string getPort() 获取<p>端口</p>
+ * @method void setPort(string $Port) 设置<p>端口</p>
+ * @method string getUser() 获取<p>用户名</p>
+ * @method void setUser(string $User) 设置<p>用户名</p>
+ * @method string getPassword() 获取<p>密码</p>
+ * @method void setPassword(string $Password) 设置<p>密码</p>
+ * @method string getSqlMode() 获取<p>源端sql_mode</p>
+ * @method void setSqlMode(string $SqlMode) 设置<p>源端sql_mode</p>
+ * @method integer getSrcAppId() 获取<p>源端应用id</p>
+ * @method void setSrcAppId(integer $SrcAppId) 设置<p>源端应用id</p>
+ * @method string getSrcUin() 获取<p>源端账号</p>
+ * @method void setSrcUin(string $SrcUin) 设置<p>源端账号</p>
+ * @method string getSrcSubAccountUin() 获取<p>源端子账号</p>
+ * @method void setSrcSubAccountUin(string $SrcSubAccountUin) 设置<p>源端子账号</p>
+ * @method string getAccountMode() 获取<p>账号</p>
+ * @method void setAccountMode(string $AccountMode) 设置<p>账号</p>
+ * @method string getRegion() 获取<p>源端实例地域</p>
+ * @method void setRegion(string $Region) 设置<p>源端实例地域</p>
+ * @method string getOperation() 获取<p>对源端实例的操作</p>
+ * @method void setOperation(string $Operation) 设置<p>对源端实例的操作</p>
  */
 class LibraDBClusterSrcInfo extends AbstractModel
 {
     /**
-     * @var string 源端类型
+     * @var string <p>源端类型</p>
      */
     public $SrcInstanceType;
 
     /**
-     * @var string 网络类型
+     * @var string <p>网络类型</p>
      */
     public $AccessType;
 
     /**
-     * @var string 源端实例ID
+     * @var string <p>源端实例ID</p>
      */
     public $SrcInstanceId;
 
     /**
-     * @var string 源端集群ID
+     * @var string <p>源端集群ID</p>
      */
     public $SrcClusterId;
 
     /**
-     * @var string 地址
+     * @var string <p>地址</p>
      */
     public $IP;
 
     /**
-     * @var string 端口
+     * @var string <p>端口</p>
      */
     public $Port;
 
     /**
-     * @var string 用户名
+     * @var string <p>用户名</p>
      */
     public $User;
 
     /**
-     * @var string 密码
+     * @var string <p>密码</p>
      */
     public $Password;
 
     /**
-     * @var string 源端sql_mode
+     * @var string <p>源端sql_mode</p>
      */
     public $SqlMode;
 
     /**
-     * @var integer 源端应用id
+     * @var integer <p>源端应用id</p>
      */
     public $SrcAppId;
 
     /**
-     * @var string 源端账号
+     * @var string <p>源端账号</p>
      */
     public $SrcUin;
 
     /**
-     * @var string 源端子账号
+     * @var string <p>源端子账号</p>
      */
     public $SrcSubAccountUin;
 
     /**
-     * @var string 账号
+     * @var string <p>账号</p>
      */
     public $AccountMode;
 
     /**
-     * @var string 源端实例地域
+     * @var string <p>源端实例地域</p>
      */
     public $Region;
 
     /**
-     * @var string 对源端实例的操作
+     * @var string <p>对源端实例的操作</p>
      */
     public $Operation;
 
     /**
-     * @param string $SrcInstanceType 源端类型
-     * @param string $AccessType 网络类型
-     * @param string $SrcInstanceId 源端实例ID
-     * @param string $SrcClusterId 源端集群ID
-     * @param string $IP 地址
-     * @param string $Port 端口
-     * @param string $User 用户名
-     * @param string $Password 密码
-     * @param string $SqlMode 源端sql_mode
-     * @param integer $SrcAppId 源端应用id
-     * @param string $SrcUin 源端账号
-     * @param string $SrcSubAccountUin 源端子账号
-     * @param string $AccountMode 账号
-     * @param string $Region 源端实例地域
-     * @param string $Operation 对源端实例的操作
+     * @param string $SrcInstanceType <p>源端类型</p>
+     * @param string $AccessType <p>网络类型</p>
+     * @param string $SrcInstanceId <p>源端实例ID</p>
+     * @param string $SrcClusterId <p>源端集群ID</p>
+     * @param string $IP <p>地址</p>
+     * @param string $Port <p>端口</p>
+     * @param string $User <p>用户名</p>
+     * @param string $Password <p>密码</p>
+     * @param string $SqlMode <p>源端sql_mode</p>
+     * @param integer $SrcAppId <p>源端应用id</p>
+     * @param string $SrcUin <p>源端账号</p>
+     * @param string $SrcSubAccountUin <p>源端子账号</p>
+     * @param string $AccountMode <p>账号</p>
+     * @param string $Region <p>源端实例地域</p>
+     * @param string $Operation <p>对源端实例的操作</p>
      */
     function __construct()
     {

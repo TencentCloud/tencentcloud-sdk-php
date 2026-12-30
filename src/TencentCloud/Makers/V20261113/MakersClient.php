@@ -64,6 +64,8 @@ use TencentCloud\Makers\V20261113\Models as Models;
  * @method Models\DescribeKVNamespacesResponse DescribeKVNamespaces(Models\DescribeKVNamespacesRequest $req) 查询当前账号在指定站点的新 KV 命名空间。省略所有过滤条件时列出本站新 KV；同时传入 NamespaceId 和 Name 时取交集，Name 精确相等，不支持 LIKE 模糊匹配。
  * @method Models\DescribeKVRecordResponse DescribeKVRecord(Models\DescribeKVRecordRequest $req) 按完整键名读取单条记录。仅确认键不存在时返回 Found=false、Value=null；无权限、命名空间不存在或服务出错均不算缺键。
  * @method Models\DescribePlatformMiddlewareResponse DescribePlatformMiddleware(Models\DescribePlatformMiddlewareRequest $req) 查询平台请求中间件。
+ * @method Models\DescribePlatformMiddlewareEnvsResponse DescribePlatformMiddlewareEnvs(Models\DescribePlatformMiddlewareEnvsRequest $req) 查询指定工作空间（站点）下平台请求中间件的环境变量列表，按创建时间倒序。加密变量的 Value 固定返回空字符串；环境变量注入到 fetch(request, env, ctx) 的 env 上，最多 64 个。
+ * @method Models\DescribePlatformMiddlewareKvBindsResponse DescribePlatformMiddlewareKvBinds(Models\DescribePlatformMiddlewareKvBindsRequest $req) 查询指定工作空间（站点）下平台请求中间件的 KV 命名空间绑定列表。绑定变量名会以 js_binding 注入运行时成为全局变量，供中间件脚本调用 KV 方法；NamespaceId 即其它 KV 接口里的 OeKvNsId。
  * @method Models\DescribePlatformMiddlewareTokenResponse DescribePlatformMiddlewareToken(Models\DescribePlatformMiddlewareTokenRequest $req) 查询平台中间件上传Token。
  * @method Models\DescribeProjectDatabasesResponse DescribeProjectDatabases(Models\DescribeProjectDatabasesRequest $req) 列出某项目已绑定的库，按绑定时间降序。已删除的库不出现。
  * @method Models\DescribeProjectEnvsResponse DescribeProjectEnvs(Models\DescribeProjectEnvsRequest $req) 查询项目环境变量。不传 Env 时返回全部作用域。
@@ -86,6 +88,8 @@ use TencentCloud\Makers\V20261113\Models as Models;
 3. 调用此接口传入DescribePlatformMiddlewareToken返回的SourceKey和FileName。
 
 否则此接口会报错。
+ * @method Models\ModifyPlatformMiddlewareEnvsResponse ModifyPlatformMiddlewareEnvs(Models\ModifyPlatformMiddlewareEnvsRequest $req) 按完整目标列表全量覆盖本站点平台请求中间件的环境变量，最多 64 项；漏传的变量会被删除。保存成功后若中间件已发布，会从 COS 重读原文并重新编译下发 js_mod，不刷新泛域名。成功时返回与查询接口相同的 Envs 结构。
+ * @method Models\ModifyPlatformMiddlewareKvBindsResponse ModifyPlatformMiddlewareKvBinds(Models\ModifyPlatformMiddlewareKvBindsRequest $req) 按完整目标列表全量覆盖本站点平台请求中间件的 KV 绑定，并刷新本站点全部平台泛域名；传空数组清空全部绑定。一个命名空间在同一站点只能绑定一次，变量名也不能重复。
  * @method Models\ModifyProjectResponse ModifyProject(Models\ModifyProjectRequest $req) 修改项目名称和构建配置。未传的字段保持原值。
  * @method Models\ModifyProjectEnvsResponse ModifyProjectEnvs(Models\ModifyProjectEnvsRequest $req) 按传入的 EnvVars 写入环境变量。
  * @method Models\ModifyZoneCustomDomainEnvResponse ModifyZoneCustomDomainEnv(Models\ModifyZoneCustomDomainEnvRequest $req) 把已绑定的自定义域名切到另一个环境。

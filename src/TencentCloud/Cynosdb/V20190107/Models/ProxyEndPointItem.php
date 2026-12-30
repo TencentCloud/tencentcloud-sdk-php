@@ -50,10 +50,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setLoadBalanceMode(string $LoadBalanceMode) 设置<p>自动负载模式</p><p>枚举值：</p><ul><li>static： 静态</li><li>dynamic： 自适应</li></ul>
  * @method string getOpenConnectionPool() 获取<p>是否开启连接池</p><p>枚举值：</p><ul><li>yes： 打开</li><li>no： 不打开</li></ul>
  * @method void setOpenConnectionPool(string $OpenConnectionPool) 设置<p>是否开启连接池</p><p>枚举值：</p><ul><li>yes： 打开</li><li>no： 不打开</li></ul>
- * @method string getConnectionPoolType() 获取<p>连接池类型</p><p>枚举值：</p><ul><li>SessionConnectionPool： 会话级连接池</li><li>TransactionConnectionPool： 事物级连接池</li></ul>
- * @method void setConnectionPoolType(string $ConnectionPoolType) 设置<p>连接池类型</p><p>枚举值：</p><ul><li>SessionConnectionPool： 会话级连接池</li><li>TransactionConnectionPool： 事物级连接池</li></ul>
- * @method integer getConnectionPoolTimeOut() 获取<p>连接池阀值</p>
- * @method void setConnectionPoolTimeOut(integer $ConnectionPoolTimeOut) 设置<p>连接池阀值</p>
+ * @method string getConnectionPoolType() 获取<p>连接池类型</p><p>枚举值：</p><ul><li>SessionConnectionPool： 会话级连接池</li><li>TransactionConnectionPool： 事务级连接池</li></ul>
+ * @method void setConnectionPoolType(string $ConnectionPoolType) 设置<p>连接池类型</p><p>枚举值：</p><ul><li>SessionConnectionPool： 会话级连接池</li><li>TransactionConnectionPool： 事务级连接池</li></ul>
+ * @method integer getConnectionPoolTimeOut() 获取<p>连接池阈值</p>
+ * @method void setConnectionPoolTimeOut(integer $ConnectionPoolTimeOut) 设置<p>连接池阈值</p>
  */
 class ProxyEndPointItem extends AbstractModel
 {
@@ -133,12 +133,12 @@ class ProxyEndPointItem extends AbstractModel
     public $OpenConnectionPool;
 
     /**
-     * @var string <p>连接池类型</p><p>枚举值：</p><ul><li>SessionConnectionPool： 会话级连接池</li><li>TransactionConnectionPool： 事物级连接池</li></ul>
+     * @var string <p>连接池类型</p><p>枚举值：</p><ul><li>SessionConnectionPool： 会话级连接池</li><li>TransactionConnectionPool： 事务级连接池</li></ul>
      */
     public $ConnectionPoolType;
 
     /**
-     * @var integer <p>连接池阀值</p>
+     * @var integer <p>连接池阈值</p>
      */
     public $ConnectionPoolTimeOut;
 
@@ -158,8 +158,8 @@ class ProxyEndPointItem extends AbstractModel
      * @param string $Description <p>描述信息</p>
      * @param string $LoadBalanceMode <p>自动负载模式</p><p>枚举值：</p><ul><li>static： 静态</li><li>dynamic： 自适应</li></ul>
      * @param string $OpenConnectionPool <p>是否开启连接池</p><p>枚举值：</p><ul><li>yes： 打开</li><li>no： 不打开</li></ul>
-     * @param string $ConnectionPoolType <p>连接池类型</p><p>枚举值：</p><ul><li>SessionConnectionPool： 会话级连接池</li><li>TransactionConnectionPool： 事物级连接池</li></ul>
-     * @param integer $ConnectionPoolTimeOut <p>连接池阀值</p>
+     * @param string $ConnectionPoolType <p>连接池类型</p><p>枚举值：</p><ul><li>SessionConnectionPool： 会话级连接池</li><li>TransactionConnectionPool： 事务级连接池</li></ul>
+     * @param integer $ConnectionPoolTimeOut <p>连接池阈值</p>
      */
     function __construct()
     {

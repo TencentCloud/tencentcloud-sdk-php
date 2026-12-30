@@ -20,194 +20,194 @@ use TencentCloud\Common\AbstractModel;
 /**
  * libra实例信息
  *
- * @method string getDbMode() 获取数据库模式
- * @method void setDbMode(string $DbMode) 设置数据库模式
- * @method integer getInstanceCpu() 获取cpu核数
- * @method void setInstanceCpu(integer $InstanceCpu) 设置cpu核数
- * @method string getInstanceDeviceType() 获取实例类型
- * @method void setInstanceDeviceType(string $InstanceDeviceType) 设置实例类型
- * @method string getInstanceGroupId() 获取组id
- * @method void setInstanceGroupId(string $InstanceGroupId) 设置组id
- * @method string getInstanceId() 获取实例id
- * @method void setInstanceId(string $InstanceId) 设置实例id
- * @method integer getInstanceMemory() 获取内存
- * @method void setInstanceMemory(integer $InstanceMemory) 设置内存
- * @method string getInstanceName() 获取实例名称
- * @method void setInstanceName(string $InstanceName) 设置实例名称
- * @method integer getInstancePayMode() 获取付费模式
- * @method void setInstancePayMode(integer $InstancePayMode) 设置付费模式
- * @method string getInstancePeriodEndTime() 获取付费结束时间
- * @method void setInstancePeriodEndTime(string $InstancePeriodEndTime) 设置付费结束时间
- * @method string getInstanceRole() 获取实例角色
- * @method void setInstanceRole(string $InstanceRole) 设置实例角色
- * @method string getInstanceStatus() 获取实例状态
- * @method void setInstanceStatus(string $InstanceStatus) 设置实例状态
- * @method string getInstanceStatusDesc() 获取实例状态描述
- * @method void setInstanceStatusDesc(string $InstanceStatusDesc) 设置实例状态描述
- * @method string getNetType() 获取网络类型
- * @method void setNetType(string $NetType) 设置网络类型
- * @method string getUniqSubnetId() 获取子网id
- * @method void setUniqSubnetId(string $UniqSubnetId) 设置子网id
- * @method string getUniqVpcId() 获取vpcid
- * @method void setUniqVpcId(string $UniqVpcId) 设置vpcid
- * @method string getVip() 获取虚拟ip
- * @method void setVip(string $Vip) 设置虚拟ip
- * @method integer getVport() 获取虚拟端口
- * @method void setVport(integer $Vport) 设置虚拟端口
- * @method string getWanDomain() 获取外网区域
- * @method void setWanDomain(string $WanDomain) 设置外网区域
- * @method string getWanIP() 获取外网ip
- * @method void setWanIP(string $WanIP) 设置外网ip
- * @method integer getWanPort() 获取外网port
- * @method void setWanPort(integer $WanPort) 设置外网port
- * @method string getWanStatus() 获取外网状态
- * @method void setWanStatus(string $WanStatus) 设置外网状态
- * @method integer getInstanceStorage() 获取硬盘
- * @method void setInstanceStorage(integer $InstanceStorage) 设置硬盘
- * @method string getInstanceStorageType() 获取硬盘类型
- * @method void setInstanceStorageType(string $InstanceStorageType) 设置硬盘类型
+ * @method string getDbMode() 获取<p>数据库模式</p>
+ * @method void setDbMode(string $DbMode) 设置<p>数据库模式</p>
+ * @method integer getInstanceCpu() 获取<p>cpu核数</p>
+ * @method void setInstanceCpu(integer $InstanceCpu) 设置<p>cpu核数</p>
+ * @method string getInstanceDeviceType() 获取<p>实例类型</p>
+ * @method void setInstanceDeviceType(string $InstanceDeviceType) 设置<p>实例类型</p>
+ * @method string getInstanceGroupId() 获取<p>组id</p>
+ * @method void setInstanceGroupId(string $InstanceGroupId) 设置<p>组id</p>
+ * @method string getInstanceId() 获取<p>实例id</p>
+ * @method void setInstanceId(string $InstanceId) 设置<p>实例id</p>
+ * @method integer getInstanceMemory() 获取<p>内存</p>
+ * @method void setInstanceMemory(integer $InstanceMemory) 设置<p>内存</p>
+ * @method string getInstanceName() 获取<p>实例名称</p>
+ * @method void setInstanceName(string $InstanceName) 设置<p>实例名称</p>
+ * @method integer getInstancePayMode() 获取<p>付费模式</p>
+ * @method void setInstancePayMode(integer $InstancePayMode) 设置<p>付费模式</p>
+ * @method string getInstancePeriodEndTime() 获取<p>付费结束时间</p>
+ * @method void setInstancePeriodEndTime(string $InstancePeriodEndTime) 设置<p>付费结束时间</p>
+ * @method string getInstanceRole() 获取<p>实例角色</p>
+ * @method void setInstanceRole(string $InstanceRole) 设置<p>实例角色</p>
+ * @method string getInstanceStatus() 获取<p>实例状态</p>
+ * @method void setInstanceStatus(string $InstanceStatus) 设置<p>实例状态</p>
+ * @method string getInstanceStatusDesc() 获取<p>实例状态描述</p>
+ * @method void setInstanceStatusDesc(string $InstanceStatusDesc) 设置<p>实例状态描述</p>
+ * @method string getNetType() 获取<p>网络类型</p>
+ * @method void setNetType(string $NetType) 设置<p>网络类型</p>
+ * @method string getUniqSubnetId() 获取<p>子网id</p>
+ * @method void setUniqSubnetId(string $UniqSubnetId) 设置<p>子网id</p>
+ * @method string getUniqVpcId() 获取<p>vpcid</p>
+ * @method void setUniqVpcId(string $UniqVpcId) 设置<p>vpcid</p>
+ * @method string getVip() 获取<p>虚拟ip</p>
+ * @method void setVip(string $Vip) 设置<p>虚拟ip</p>
+ * @method integer getVport() 获取<p>虚拟端口</p>
+ * @method void setVport(integer $Vport) 设置<p>虚拟端口</p>
+ * @method string getWanDomain() 获取<p>外网区域</p>
+ * @method void setWanDomain(string $WanDomain) 设置<p>外网区域</p>
+ * @method string getWanIP() 获取<p>外网ip</p>
+ * @method void setWanIP(string $WanIP) 设置<p>外网ip</p>
+ * @method integer getWanPort() 获取<p>外网port</p>
+ * @method void setWanPort(integer $WanPort) 设置<p>外网port</p>
+ * @method string getWanStatus() 获取<p>外网状态</p>
+ * @method void setWanStatus(string $WanStatus) 设置<p>外网状态</p>
+ * @method integer getInstanceStorage() 获取<p>硬盘</p>
+ * @method void setInstanceStorage(integer $InstanceStorage) 设置<p>硬盘</p>
+ * @method string getInstanceStorageType() 获取<p>硬盘类型</p>
+ * @method void setInstanceStorageType(string $InstanceStorageType) 设置<p>硬盘类型</p>
  */
 class LibraInstanceSet extends AbstractModel
 {
     /**
-     * @var string 数据库模式
+     * @var string <p>数据库模式</p>
      */
     public $DbMode;
 
     /**
-     * @var integer cpu核数
+     * @var integer <p>cpu核数</p>
      */
     public $InstanceCpu;
 
     /**
-     * @var string 实例类型
+     * @var string <p>实例类型</p>
      */
     public $InstanceDeviceType;
 
     /**
-     * @var string 组id
+     * @var string <p>组id</p>
      */
     public $InstanceGroupId;
 
     /**
-     * @var string 实例id
+     * @var string <p>实例id</p>
      */
     public $InstanceId;
 
     /**
-     * @var integer 内存
+     * @var integer <p>内存</p>
      */
     public $InstanceMemory;
 
     /**
-     * @var string 实例名称
+     * @var string <p>实例名称</p>
      */
     public $InstanceName;
 
     /**
-     * @var integer 付费模式
+     * @var integer <p>付费模式</p>
      */
     public $InstancePayMode;
 
     /**
-     * @var string 付费结束时间
+     * @var string <p>付费结束时间</p>
      */
     public $InstancePeriodEndTime;
 
     /**
-     * @var string 实例角色
+     * @var string <p>实例角色</p>
      */
     public $InstanceRole;
 
     /**
-     * @var string 实例状态
+     * @var string <p>实例状态</p>
      */
     public $InstanceStatus;
 
     /**
-     * @var string 实例状态描述
+     * @var string <p>实例状态描述</p>
      */
     public $InstanceStatusDesc;
 
     /**
-     * @var string 网络类型
+     * @var string <p>网络类型</p>
      */
     public $NetType;
 
     /**
-     * @var string 子网id
+     * @var string <p>子网id</p>
      */
     public $UniqSubnetId;
 
     /**
-     * @var string vpcid
+     * @var string <p>vpcid</p>
      */
     public $UniqVpcId;
 
     /**
-     * @var string 虚拟ip
+     * @var string <p>虚拟ip</p>
      */
     public $Vip;
 
     /**
-     * @var integer 虚拟端口
+     * @var integer <p>虚拟端口</p>
      */
     public $Vport;
 
     /**
-     * @var string 外网区域
+     * @var string <p>外网区域</p>
      */
     public $WanDomain;
 
     /**
-     * @var string 外网ip
+     * @var string <p>外网ip</p>
      */
     public $WanIP;
 
     /**
-     * @var integer 外网port
+     * @var integer <p>外网port</p>
      */
     public $WanPort;
 
     /**
-     * @var string 外网状态
+     * @var string <p>外网状态</p>
      */
     public $WanStatus;
 
     /**
-     * @var integer 硬盘
+     * @var integer <p>硬盘</p>
      */
     public $InstanceStorage;
 
     /**
-     * @var string 硬盘类型
+     * @var string <p>硬盘类型</p>
      */
     public $InstanceStorageType;
 
     /**
-     * @param string $DbMode 数据库模式
-     * @param integer $InstanceCpu cpu核数
-     * @param string $InstanceDeviceType 实例类型
-     * @param string $InstanceGroupId 组id
-     * @param string $InstanceId 实例id
-     * @param integer $InstanceMemory 内存
-     * @param string $InstanceName 实例名称
-     * @param integer $InstancePayMode 付费模式
-     * @param string $InstancePeriodEndTime 付费结束时间
-     * @param string $InstanceRole 实例角色
-     * @param string $InstanceStatus 实例状态
-     * @param string $InstanceStatusDesc 实例状态描述
-     * @param string $NetType 网络类型
-     * @param string $UniqSubnetId 子网id
-     * @param string $UniqVpcId vpcid
-     * @param string $Vip 虚拟ip
-     * @param integer $Vport 虚拟端口
-     * @param string $WanDomain 外网区域
-     * @param string $WanIP 外网ip
-     * @param integer $WanPort 外网port
-     * @param string $WanStatus 外网状态
-     * @param integer $InstanceStorage 硬盘
-     * @param string $InstanceStorageType 硬盘类型
+     * @param string $DbMode <p>数据库模式</p>
+     * @param integer $InstanceCpu <p>cpu核数</p>
+     * @param string $InstanceDeviceType <p>实例类型</p>
+     * @param string $InstanceGroupId <p>组id</p>
+     * @param string $InstanceId <p>实例id</p>
+     * @param integer $InstanceMemory <p>内存</p>
+     * @param string $InstanceName <p>实例名称</p>
+     * @param integer $InstancePayMode <p>付费模式</p>
+     * @param string $InstancePeriodEndTime <p>付费结束时间</p>
+     * @param string $InstanceRole <p>实例角色</p>
+     * @param string $InstanceStatus <p>实例状态</p>
+     * @param string $InstanceStatusDesc <p>实例状态描述</p>
+     * @param string $NetType <p>网络类型</p>
+     * @param string $UniqSubnetId <p>子网id</p>
+     * @param string $UniqVpcId <p>vpcid</p>
+     * @param string $Vip <p>虚拟ip</p>
+     * @param integer $Vport <p>虚拟端口</p>
+     * @param string $WanDomain <p>外网区域</p>
+     * @param string $WanIP <p>外网ip</p>
+     * @param integer $WanPort <p>外网port</p>
+     * @param string $WanStatus <p>外网状态</p>
+     * @param integer $InstanceStorage <p>硬盘</p>
+     * @param string $InstanceStorageType <p>硬盘类型</p>
      */
     function __construct()
     {

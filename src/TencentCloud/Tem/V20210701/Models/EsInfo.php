@@ -26,8 +26,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setMaxAliveInstances(integer $MaxAliveInstances) 设置最大实例数
  * @method integer getEsStrategy() 获取弹性策略,1:cpu，2:内存
  * @method void setEsStrategy(integer $EsStrategy) 设置弹性策略,1:cpu，2:内存
- * @method integer getThreshold() 获取弹性扩缩容条件值
- * @method void setThreshold(integer $Threshold) 设置弹性扩缩容条件值
+ * @method integer getThreshold() 获取弹性扩缩容条件值，单位：%
+ * @method void setThreshold(integer $Threshold) 设置弹性扩缩容条件值，单位：%
  * @method string getVersionId() 获取版本Id
  * @method void setVersionId(string $VersionId) 设置版本Id
  */
@@ -49,7 +49,7 @@ class EsInfo extends AbstractModel
     public $EsStrategy;
 
     /**
-     * @var integer 弹性扩缩容条件值
+     * @var integer 弹性扩缩容条件值，单位：%
      */
     public $Threshold;
 
@@ -62,7 +62,7 @@ class EsInfo extends AbstractModel
      * @param integer $MinAliveInstances 最小实例数
      * @param integer $MaxAliveInstances 最大实例数
      * @param integer $EsStrategy 弹性策略,1:cpu，2:内存
-     * @param integer $Threshold 弹性扩缩容条件值
+     * @param integer $Threshold 弹性扩缩容条件值，单位：%
      * @param string $VersionId 版本Id
      */
     function __construct()

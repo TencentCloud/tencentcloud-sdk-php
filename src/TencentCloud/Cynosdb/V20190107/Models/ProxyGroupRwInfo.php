@@ -32,8 +32,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAutoAddRo(string $AutoAddRo) 设置<p>是否自动添加只读实例，yes-是，no-不自动添加</p>
  * @method array getInstanceWeights() 获取<p>实例权重数组</p>
  * @method void setInstanceWeights(array $InstanceWeights) 设置<p>实例权重数组</p>
- * @method string getOpenRw() 获取<p>是否开通读写节点，yse-是，no-否</p>
- * @method void setOpenRw(string $OpenRw) 设置<p>是否开通读写节点，yse-是，no-否</p>
+ * @method string getOpenRw() 获取<p>是否开通读写节点</p><p>枚举值：</p><ul><li>yes： 是</li><li>no： 否</li></ul>
+ * @method void setOpenRw(string $OpenRw) 设置<p>是否开通读写节点</p><p>枚举值：</p><ul><li>yes： 是</li><li>no： 否</li></ul>
  * @method string getRwType() 获取<p>读写属性，可选值：READWRITE,READONLY</p>
  * @method void setRwType(string $RwType) 设置<p>读写属性，可选值：READWRITE,READONLY</p>
  * @method boolean getTransSplit() 获取<p>事务拆分</p>
@@ -82,7 +82,7 @@ class ProxyGroupRwInfo extends AbstractModel
     public $InstanceWeights;
 
     /**
-     * @var string <p>是否开通读写节点，yse-是，no-否</p>
+     * @var string <p>是否开通读写节点</p><p>枚举值：</p><ul><li>yes： 是</li><li>no： 否</li></ul>
      */
     public $OpenRw;
 
@@ -128,7 +128,7 @@ class ProxyGroupRwInfo extends AbstractModel
      * @param string $FailOver <p>是否开启故障转移</p>
      * @param string $AutoAddRo <p>是否自动添加只读实例，yes-是，no-不自动添加</p>
      * @param array $InstanceWeights <p>实例权重数组</p>
-     * @param string $OpenRw <p>是否开通读写节点，yse-是，no-否</p>
+     * @param string $OpenRw <p>是否开通读写节点</p><p>枚举值：</p><ul><li>yes： 是</li><li>no： 否</li></ul>
      * @param string $RwType <p>读写属性，可选值：READWRITE,READONLY</p>
      * @param boolean $TransSplit <p>事务拆分</p>
      * @param string $AccessMode <p>连接模式，可选值：balance，nearby</p>

@@ -24,10 +24,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setName(string $Name) 设置名称
  * @method string getInputType() 获取收集类型，container_stdout 为标准输出；container_file 为文件；
  * @method void setInputType(string $InputType) 设置收集类型，container_stdout 为标准输出；container_file 为文件；
- * @method string getLogsetId() 获取日志集 ID
- * @method void setLogsetId(string $LogsetId) 设置日志集 ID
- * @method string getTopicId() 获取日志主题 ID
- * @method void setTopicId(string $TopicId) 设置日志主题 ID
+ * @method string getLogsetId() 获取日志集 ID，可在日志服务 CLS 控制台日志集页面查看，或通过查询日志集接口获取
+ * @method void setLogsetId(string $LogsetId) 设置日志集 ID，可在日志服务 CLS 控制台日志集页面查看，或通过查询日志集接口获取
+ * @method string getTopicId() 获取日志主题 ID，可在日志服务 CLS 控制台日志主题页面查看，或通过查询日志主题接口获取
+ * @method void setTopicId(string $TopicId) 设置日志主题 ID，可在日志服务 CLS 控制台日志主题页面查看，或通过查询日志主题接口获取
  * @method string getLogType() 获取日志提取模式，minimalist_log 为单行全文；multiline_log 为多行全文；  fullregex_log 为单行正则； multiline_fullregex_log 为多行正则； json_log 为 json；
  * @method void setLogType(string $LogType) 设置日志提取模式，minimalist_log 为单行全文；multiline_log 为多行全文；  fullregex_log 为单行正则； multiline_fullregex_log 为多行正则； json_log 为 json；
  * @method string getBeginningRegex() 获取首行正则表达式，当 LogType 为多行全文、多行正则时生效
@@ -60,12 +60,12 @@ class LogConfig extends AbstractModel
     public $InputType;
 
     /**
-     * @var string 日志集 ID
+     * @var string 日志集 ID，可在日志服务 CLS 控制台日志集页面查看，或通过查询日志集接口获取
      */
     public $LogsetId;
 
     /**
-     * @var string 日志主题 ID
+     * @var string 日志主题 ID，可在日志服务 CLS 控制台日志主题页面查看，或通过查询日志主题接口获取
      */
     public $TopicId;
 
@@ -117,8 +117,8 @@ class LogConfig extends AbstractModel
     /**
      * @param string $Name 名称
      * @param string $InputType 收集类型，container_stdout 为标准输出；container_file 为文件；
-     * @param string $LogsetId 日志集 ID
-     * @param string $TopicId 日志主题 ID
+     * @param string $LogsetId 日志集 ID，可在日志服务 CLS 控制台日志集页面查看，或通过查询日志集接口获取
+     * @param string $TopicId 日志主题 ID，可在日志服务 CLS 控制台日志主题页面查看，或通过查询日志主题接口获取
      * @param string $LogType 日志提取模式，minimalist_log 为单行全文；multiline_log 为多行全文；  fullregex_log 为单行正则； multiline_fullregex_log 为多行正则； json_log 为 json；
      * @param string $BeginningRegex 首行正则表达式，当 LogType 为多行全文、多行正则时生效
      * @param string $LogPath 收集文件目录，当 InputType=container_file 时生效

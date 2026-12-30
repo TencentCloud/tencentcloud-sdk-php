@@ -36,8 +36,6 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAudioBizType(string $AudioBizType) 设置<p>天御音频审核策略BizType ShortAudio 。</p><p>取值为DescribeAuditTemplates返回的SceneInfos下BizInfos里面的对应的StrategyType为&quot;ShortAudio&quot;的BizType值</p>
  * @method string getAudioTextBizType() 获取<p>天御音频文本审核策略BizType ShortAudio</p><p>取值为DescribeAuditTemplates返回的SceneInfos下BizInfos里面的对应的StrategyType为&quot;Text&quot;的BizType值</p>
  * @method void setAudioTextBizType(string $AudioTextBizType) 设置<p>天御音频文本审核策略BizType ShortAudio</p><p>取值为DescribeAuditTemplates返回的SceneInfos下BizInfos里面的对应的StrategyType为&quot;Text&quot;的BizType值</p>
- * @method integer getDisplayMode() 获取<p>展示模式，取值 1:延时稳态展示; 3.实时动态展示。默认1 。</p>
- * @method void setDisplayMode(integer $DisplayMode) 设置<p>展示模式，取值 1:延时稳态展示; 3.实时动态展示。默认1 。</p>
  * @method integer getDisplayDelayTime() 获取<p>字幕延迟展示时间,单位毫秒。默认10000。</p>
  * @method void setDisplayDelayTime(integer $DisplayDelayTime) 设置<p>字幕延迟展示时间,单位毫秒。默认10000。</p>
  * @method string getPrivacyProtection() 获取<p>擦除类型选择“隐私保护”后，该项可见</p><p>枚举值：</p><ul><li>blur face： 人脸模糊</li><li>license plate： 车牌模糊</li></ul>
@@ -88,11 +86,6 @@ class ModifyLiveSmartEraseTemplateRequest extends AbstractModel
     public $AudioTextBizType;
 
     /**
-     * @var integer <p>展示模式，取值 1:延时稳态展示; 3.实时动态展示。默认1 。</p>
-     */
-    public $DisplayMode;
-
-    /**
      * @var integer <p>字幕延迟展示时间,单位毫秒。默认10000。</p>
      */
     public $DisplayDelayTime;
@@ -116,7 +109,6 @@ class ModifyLiveSmartEraseTemplateRequest extends AbstractModel
      * @param string $ImageBizType <p>天御图片审核策略BizType Image 。</p><p>取值为DescribeAuditTemplates返回的SceneInfos下BizInfos里面的对应的StrategyType为&quot;Image&quot;的BizType值</p>
      * @param string $AudioBizType <p>天御音频审核策略BizType ShortAudio 。</p><p>取值为DescribeAuditTemplates返回的SceneInfos下BizInfos里面的对应的StrategyType为&quot;ShortAudio&quot;的BizType值</p>
      * @param string $AudioTextBizType <p>天御音频文本审核策略BizType ShortAudio</p><p>取值为DescribeAuditTemplates返回的SceneInfos下BizInfos里面的对应的StrategyType为&quot;Text&quot;的BizType值</p>
-     * @param integer $DisplayMode <p>展示模式，取值 1:延时稳态展示; 3.实时动态展示。默认1 。</p>
      * @param integer $DisplayDelayTime <p>字幕延迟展示时间,单位毫秒。默认10000。</p>
      * @param string $PrivacyProtection <p>擦除类型选择“隐私保护”后，该项可见</p><p>枚举值：</p><ul><li>blur face： 人脸模糊</li><li>license plate： 车牌模糊</li></ul>
      * @param integer $AudioErasureMode <p>仅当擦除类型选择了违规音频，该项可见</p><p>枚举值：</p><ul><li>0： 静音</li><li>1： 哔音</li></ul><p>默认值：0</p>
@@ -164,10 +156,6 @@ class ModifyLiveSmartEraseTemplateRequest extends AbstractModel
 
         if (array_key_exists("AudioTextBizType",$param) and $param["AudioTextBizType"] !== null) {
             $this->AudioTextBizType = $param["AudioTextBizType"];
-        }
-
-        if (array_key_exists("DisplayMode",$param) and $param["DisplayMode"] !== null) {
-            $this->DisplayMode = $param["DisplayMode"];
         }
 
         if (array_key_exists("DisplayDelayTime",$param) and $param["DisplayDelayTime"] !== null) {

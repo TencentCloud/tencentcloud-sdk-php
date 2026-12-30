@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * eks service info
  *
- * @method string getName() 获取service name
- * @method void setName(string $Name) 设置service name
+ * @method string getName() 获取服务名称
+ * @method void setName(string $Name) 设置服务名称
  * @method array getPorts() 获取可用端口
  * @method void setPorts(array $Ports) 设置可用端口
  * @method string getYaml() 获取yaml 内容
@@ -42,10 +42,10 @@ use TencentCloud\Common\AbstractModel;
 - EXTERNAL（公网访问）
 - VPC（vpc内访问）
 - CLUSTER（集群内访问）
- * @method string getSubnetId() 获取子网ID，只在类型为vpc访问时才有值
- * @method void setSubnetId(string $SubnetId) 设置子网ID，只在类型为vpc访问时才有值
- * @method string getLoadBalanceId() 获取负载均衡ID，只在外网访问和vpc内访问才有值，默认自动创建
- * @method void setLoadBalanceId(string $LoadBalanceId) 设置负载均衡ID，只在外网访问和vpc内访问才有值，默认自动创建
+ * @method string getSubnetId() 获取子网 ID，只在类型为 vpc 访问时才有值，可在私有网络控制台子网页查看，或通过查询子网列表接口获取
+ * @method void setSubnetId(string $SubnetId) 设置子网 ID，只在类型为 vpc 访问时才有值，可在私有网络控制台子网页查看，或通过查询子网列表接口获取
+ * @method string getLoadBalanceId() 获取负载均衡实例 ID，只在外网访问和 vpc 内访问时才有值（默认自动创建），可在负载均衡 CLB 控制台实例页面查看，或通过查询负载均衡实例列表接口获取
+ * @method void setLoadBalanceId(string $LoadBalanceId) 设置负载均衡实例 ID，只在外网访问和 vpc 内访问时才有值（默认自动创建），可在负载均衡 CLB 控制台实例页面查看，或通过查询负载均衡实例列表接口获取
  * @method array getPortMappings() 获取端口映射
  * @method void setPortMappings(array $PortMappings) 设置端口映射
  * @method array getServicePortMappingList() 获取每种类型访问配置详情
@@ -66,7 +66,7 @@ use TencentCloud\Common\AbstractModel;
 class EksService extends AbstractModel
 {
     /**
-     * @var string service name
+     * @var string 服务名称
      */
     public $Name;
 
@@ -109,12 +109,12 @@ class EksService extends AbstractModel
     public $Type;
 
     /**
-     * @var string 子网ID，只在类型为vpc访问时才有值
+     * @var string 子网 ID，只在类型为 vpc 访问时才有值，可在私有网络控制台子网页查看，或通过查询子网列表接口获取
      */
     public $SubnetId;
 
     /**
-     * @var string 负载均衡ID，只在外网访问和vpc内访问才有值，默认自动创建
+     * @var string 负载均衡实例 ID，只在外网访问和 vpc 内访问时才有值（默认自动创建），可在负载均衡 CLB 控制台实例页面查看，或通过查询负载均衡实例列表接口获取
      */
     public $LoadBalanceId;
 
@@ -155,7 +155,7 @@ class EksService extends AbstractModel
     public $ExternalDomain;
 
     /**
-     * @param string $Name service name
+     * @param string $Name 服务名称
      * @param array $Ports 可用端口
      * @param string $Yaml yaml 内容
      * @param string $ApplicationName 服务名
@@ -166,8 +166,8 @@ class EksService extends AbstractModel
 - EXTERNAL（公网访问）
 - VPC（vpc内访问）
 - CLUSTER（集群内访问）
-     * @param string $SubnetId 子网ID，只在类型为vpc访问时才有值
-     * @param string $LoadBalanceId 负载均衡ID，只在外网访问和vpc内访问才有值，默认自动创建
+     * @param string $SubnetId 子网 ID，只在类型为 vpc 访问时才有值，可在私有网络控制台子网页查看，或通过查询子网列表接口获取
+     * @param string $LoadBalanceId 负载均衡实例 ID，只在外网访问和 vpc 内访问时才有值（默认自动创建），可在负载均衡 CLB 控制台实例页面查看，或通过查询负载均衡实例列表接口获取
      * @param array $PortMappings 端口映射
      * @param array $ServicePortMappingList 每种类型访问配置详情
      * @param boolean $FlushAll 刷新复写所有类型

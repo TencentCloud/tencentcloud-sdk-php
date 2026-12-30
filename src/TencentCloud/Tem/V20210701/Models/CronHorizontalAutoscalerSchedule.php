@@ -20,10 +20,10 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 定时伸缩策略明细
  *
- * @method string getStartAt() 获取触发事件，小时分钟，用:分割
+ * @method string getStartAt() 获取触发时间，小时分钟，用:分割
 例如
 00:00（零点零分触发）
- * @method void setStartAt(string $StartAt) 设置触发事件，小时分钟，用:分割
+ * @method void setStartAt(string $StartAt) 设置触发时间，小时分钟，用:分割
 例如
 00:00（零点零分触发）
  * @method integer getTargetReplicas() 获取目标实例数（不大于50）
@@ -32,7 +32,7 @@ use TencentCloud\Common\AbstractModel;
 class CronHorizontalAutoscalerSchedule extends AbstractModel
 {
     /**
-     * @var string 触发事件，小时分钟，用:分割
+     * @var string 触发时间，小时分钟，用:分割
 例如
 00:00（零点零分触发）
      */
@@ -44,7 +44,7 @@ class CronHorizontalAutoscalerSchedule extends AbstractModel
     public $TargetReplicas;
 
     /**
-     * @param string $StartAt 触发事件，小时分钟，用:分割
+     * @param string $StartAt 触发时间，小时分钟，用:分割
 例如
 00:00（零点零分触发）
      * @param integer $TargetReplicas 目标实例数（不大于50）

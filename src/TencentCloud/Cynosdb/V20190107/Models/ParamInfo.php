@@ -20,138 +20,138 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 参数信息
  *
- * @method string getCurrentValue() 获取当前值
- * @method void setCurrentValue(string $CurrentValue) 设置当前值
- * @method string getDefault() 获取默认值
- * @method void setDefault(string $Default) 设置默认值
- * @method array getEnumValue() 获取参数为enum/string/bool时，可选值列表
- * @method void setEnumValue(array $EnumValue) 设置参数为enum/string/bool时，可选值列表
- * @method string getMax() 获取参数类型为float/integer时的最大值
- * @method void setMax(string $Max) 设置参数类型为float/integer时的最大值
- * @method string getMin() 获取参数类型为float/integer时的最小值
- * @method void setMin(string $Min) 设置参数类型为float/integer时的最小值
- * @method string getParamName() 获取参数名称
- * @method void setParamName(string $ParamName) 设置参数名称
- * @method integer getNeedReboot() 获取是否需要重启生效
- * @method void setNeedReboot(integer $NeedReboot) 设置是否需要重启生效
- * @method string getParamType() 获取参数类型：integer/float/string/enum/bool
- * @method void setParamType(string $ParamType) 设置参数类型：integer/float/string/enum/bool
- * @method string getMatchType() 获取匹配类型，multiVal, regex在参数类型是string时使用
- * @method void setMatchType(string $MatchType) 设置匹配类型，multiVal, regex在参数类型是string时使用
- * @method string getMatchValue() 获取匹配目标值，当multiVal时，各个key用;分割
- * @method void setMatchValue(string $MatchValue) 设置匹配目标值，当multiVal时，各个key用;分割
- * @method string getDescription() 获取参数描述
- * @method void setDescription(string $Description) 设置参数描述
- * @method integer getIsGlobal() 获取是否为全局参数
- * @method void setIsGlobal(integer $IsGlobal) 设置是否为全局参数
- * @method ModifiableInfo getModifiableInfo() 获取参数是否可修改
- * @method void setModifiableInfo(ModifiableInfo $ModifiableInfo) 设置参数是否可修改
- * @method boolean getIsFunc() 获取是否为函数
- * @method void setIsFunc(boolean $IsFunc) 设置是否为函数
- * @method string getFunc() 获取函数
- * @method void setFunc(string $Func) 设置函数
- * @method string getFuncPattern() 获取支持公式的参数的默认公式样式
- * @method void setFuncPattern(string $FuncPattern) 设置支持公式的参数的默认公式样式
+ * @method string getCurrentValue() 获取<p>当前值</p>
+ * @method void setCurrentValue(string $CurrentValue) 设置<p>当前值</p>
+ * @method string getDefault() 获取<p>默认值</p>
+ * @method void setDefault(string $Default) 设置<p>默认值</p>
+ * @method array getEnumValue() 获取<p>参数为enum/string/bool时，可选值列表</p>
+ * @method void setEnumValue(array $EnumValue) 设置<p>参数为enum/string/bool时，可选值列表</p>
+ * @method string getMax() 获取<p>参数类型为float/integer时的最大值</p>
+ * @method void setMax(string $Max) 设置<p>参数类型为float/integer时的最大值</p>
+ * @method string getMin() 获取<p>参数类型为float/integer时的最小值</p>
+ * @method void setMin(string $Min) 设置<p>参数类型为float/integer时的最小值</p>
+ * @method string getParamName() 获取<p>参数名称</p>
+ * @method void setParamName(string $ParamName) 设置<p>参数名称</p>
+ * @method integer getNeedReboot() 获取<p>修改参数后，是否需要重启数据库以使参数生效。</p><p>枚举值：</p><ul><li>0： 不需要重启</li><li>1： 需要重启</li></ul>
+ * @method void setNeedReboot(integer $NeedReboot) 设置<p>修改参数后，是否需要重启数据库以使参数生效。</p><p>枚举值：</p><ul><li>0： 不需要重启</li><li>1： 需要重启</li></ul>
+ * @method string getParamType() 获取<p>参数类型：integer/float/string/enum/bool</p>
+ * @method void setParamType(string $ParamType) 设置<p>参数类型：integer/float/string/enum/bool</p>
+ * @method string getMatchType() 获取<p>匹配类型，multiVal, regex在参数类型是string时使用</p>
+ * @method void setMatchType(string $MatchType) 设置<p>匹配类型，multiVal, regex在参数类型是string时使用</p>
+ * @method string getMatchValue() 获取<p>匹配目标值，当multiVal时，各个key用;分割</p>
+ * @method void setMatchValue(string $MatchValue) 设置<p>匹配目标值，当multiVal时，各个key用;分割</p>
+ * @method string getDescription() 获取<p>参数描述</p>
+ * @method void setDescription(string $Description) 设置<p>参数描述</p>
+ * @method integer getIsGlobal() 获取<p>是否为全局参数</p>
+ * @method void setIsGlobal(integer $IsGlobal) 设置<p>是否为全局参数</p>
+ * @method ModifiableInfo getModifiableInfo() 获取<p>参数是否可修改</p>
+ * @method void setModifiableInfo(ModifiableInfo $ModifiableInfo) 设置<p>参数是否可修改</p>
+ * @method boolean getIsFunc() 获取<p>是否为函数</p>
+ * @method void setIsFunc(boolean $IsFunc) 设置<p>是否为函数</p>
+ * @method string getFunc() 获取<p>函数</p>
+ * @method void setFunc(string $Func) 设置<p>函数</p>
+ * @method string getFuncPattern() 获取<p>支持公式的参数的默认公式样式</p>
+ * @method void setFuncPattern(string $FuncPattern) 设置<p>支持公式的参数的默认公式样式</p>
  */
 class ParamInfo extends AbstractModel
 {
     /**
-     * @var string 当前值
+     * @var string <p>当前值</p>
      */
     public $CurrentValue;
 
     /**
-     * @var string 默认值
+     * @var string <p>默认值</p>
      */
     public $Default;
 
     /**
-     * @var array 参数为enum/string/bool时，可选值列表
+     * @var array <p>参数为enum/string/bool时，可选值列表</p>
      */
     public $EnumValue;
 
     /**
-     * @var string 参数类型为float/integer时的最大值
+     * @var string <p>参数类型为float/integer时的最大值</p>
      */
     public $Max;
 
     /**
-     * @var string 参数类型为float/integer时的最小值
+     * @var string <p>参数类型为float/integer时的最小值</p>
      */
     public $Min;
 
     /**
-     * @var string 参数名称
+     * @var string <p>参数名称</p>
      */
     public $ParamName;
 
     /**
-     * @var integer 是否需要重启生效
+     * @var integer <p>修改参数后，是否需要重启数据库以使参数生效。</p><p>枚举值：</p><ul><li>0： 不需要重启</li><li>1： 需要重启</li></ul>
      */
     public $NeedReboot;
 
     /**
-     * @var string 参数类型：integer/float/string/enum/bool
+     * @var string <p>参数类型：integer/float/string/enum/bool</p>
      */
     public $ParamType;
 
     /**
-     * @var string 匹配类型，multiVal, regex在参数类型是string时使用
+     * @var string <p>匹配类型，multiVal, regex在参数类型是string时使用</p>
      */
     public $MatchType;
 
     /**
-     * @var string 匹配目标值，当multiVal时，各个key用;分割
+     * @var string <p>匹配目标值，当multiVal时，各个key用;分割</p>
      */
     public $MatchValue;
 
     /**
-     * @var string 参数描述
+     * @var string <p>参数描述</p>
      */
     public $Description;
 
     /**
-     * @var integer 是否为全局参数
+     * @var integer <p>是否为全局参数</p>
      */
     public $IsGlobal;
 
     /**
-     * @var ModifiableInfo 参数是否可修改
+     * @var ModifiableInfo <p>参数是否可修改</p>
      */
     public $ModifiableInfo;
 
     /**
-     * @var boolean 是否为函数
+     * @var boolean <p>是否为函数</p>
      */
     public $IsFunc;
 
     /**
-     * @var string 函数
+     * @var string <p>函数</p>
      */
     public $Func;
 
     /**
-     * @var string 支持公式的参数的默认公式样式
+     * @var string <p>支持公式的参数的默认公式样式</p>
      */
     public $FuncPattern;
 
     /**
-     * @param string $CurrentValue 当前值
-     * @param string $Default 默认值
-     * @param array $EnumValue 参数为enum/string/bool时，可选值列表
-     * @param string $Max 参数类型为float/integer时的最大值
-     * @param string $Min 参数类型为float/integer时的最小值
-     * @param string $ParamName 参数名称
-     * @param integer $NeedReboot 是否需要重启生效
-     * @param string $ParamType 参数类型：integer/float/string/enum/bool
-     * @param string $MatchType 匹配类型，multiVal, regex在参数类型是string时使用
-     * @param string $MatchValue 匹配目标值，当multiVal时，各个key用;分割
-     * @param string $Description 参数描述
-     * @param integer $IsGlobal 是否为全局参数
-     * @param ModifiableInfo $ModifiableInfo 参数是否可修改
-     * @param boolean $IsFunc 是否为函数
-     * @param string $Func 函数
-     * @param string $FuncPattern 支持公式的参数的默认公式样式
+     * @param string $CurrentValue <p>当前值</p>
+     * @param string $Default <p>默认值</p>
+     * @param array $EnumValue <p>参数为enum/string/bool时，可选值列表</p>
+     * @param string $Max <p>参数类型为float/integer时的最大值</p>
+     * @param string $Min <p>参数类型为float/integer时的最小值</p>
+     * @param string $ParamName <p>参数名称</p>
+     * @param integer $NeedReboot <p>修改参数后，是否需要重启数据库以使参数生效。</p><p>枚举值：</p><ul><li>0： 不需要重启</li><li>1： 需要重启</li></ul>
+     * @param string $ParamType <p>参数类型：integer/float/string/enum/bool</p>
+     * @param string $MatchType <p>匹配类型，multiVal, regex在参数类型是string时使用</p>
+     * @param string $MatchValue <p>匹配目标值，当multiVal时，各个key用;分割</p>
+     * @param string $Description <p>参数描述</p>
+     * @param integer $IsGlobal <p>是否为全局参数</p>
+     * @param ModifiableInfo $ModifiableInfo <p>参数是否可修改</p>
+     * @param boolean $IsFunc <p>是否为函数</p>
+     * @param string $Func <p>函数</p>
+     * @param string $FuncPattern <p>支持公式的参数的默认公式样式</p>
      */
     function __construct()
     {

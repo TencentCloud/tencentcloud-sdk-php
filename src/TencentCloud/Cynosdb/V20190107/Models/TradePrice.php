@@ -20,82 +20,82 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 计费询价结果
  *
- * @method integer getTotalPrice() 获取预付费模式下资源总价，不包含优惠，单位:分
- * @method void setTotalPrice(integer $TotalPrice) 设置预付费模式下资源总价，不包含优惠，单位:分
- * @method float getDiscount() 获取总的折扣，100表示100%不打折
- * @method void setDiscount(float $Discount) 设置总的折扣，100表示100%不打折
- * @method integer getTotalPriceDiscount() 获取预付费模式下的优惠后总价, 单位: 分,例如用户享有折扣 =TotalPrice × Discount
- * @method void setTotalPriceDiscount(integer $TotalPriceDiscount) 设置预付费模式下的优惠后总价, 单位: 分,例如用户享有折扣 =TotalPrice × Discount
- * @method integer getUnitPrice() 获取后付费模式下的单位资源价格，不包含优惠，单位:分
- * @method void setUnitPrice(integer $UnitPrice) 设置后付费模式下的单位资源价格，不包含优惠，单位:分
- * @method integer getUnitPriceDiscount() 获取优惠后后付费模式下的单位资源价格, 单位: 分,例如用户享有折扣=UnitPricet × Discount
- * @method void setUnitPriceDiscount(integer $UnitPriceDiscount) 设置优惠后后付费模式下的单位资源价格, 单位: 分,例如用户享有折扣=UnitPricet × Discount
- * @method string getChargeUnit() 获取计费价格单位
- * @method void setChargeUnit(string $ChargeUnit) 设置计费价格单位
- * @method string getUnitPriceHighPrecision() 获取高精度下不包含优惠价格
- * @method void setUnitPriceHighPrecision(string $UnitPriceHighPrecision) 设置高精度下不包含优惠价格
- * @method string getUnitPriceDiscountHighPrecision() 获取高精度下优惠后价格
- * @method void setUnitPriceDiscountHighPrecision(string $UnitPriceDiscountHighPrecision) 设置高精度下优惠后价格
- * @method string getAmountUnit() 获取货币单位
- * @method void setAmountUnit(string $AmountUnit) 设置货币单位
+ * @method integer getTotalPrice() 获取<p>预付费模式下资源总价，不包含优惠，单位:分</p>
+ * @method void setTotalPrice(integer $TotalPrice) 设置<p>预付费模式下资源总价，不包含优惠，单位:分</p>
+ * @method float getDiscount() 获取<p>总的折扣，100表示100%不打折</p>
+ * @method void setDiscount(float $Discount) 设置<p>总的折扣，100表示100%不打折</p>
+ * @method integer getTotalPriceDiscount() 获取<p>预付费模式下的优惠后总价, 单位: 分,例如用户享有折扣 =TotalPrice × Discount</p>
+ * @method void setTotalPriceDiscount(integer $TotalPriceDiscount) 设置<p>预付费模式下的优惠后总价, 单位: 分,例如用户享有折扣 =TotalPrice × Discount</p>
+ * @method integer getUnitPrice() 获取<p>后付费模式下的单位资源价格，不包含优惠，单位:分</p>
+ * @method void setUnitPrice(integer $UnitPrice) 设置<p>后付费模式下的单位资源价格，不包含优惠，单位:分</p>
+ * @method integer getUnitPriceDiscount() 获取<p>优惠后，后付费模式下的单位资源价格, 单位: 分,例如用户享有折扣=UnitPrice × Discount</p>
+ * @method void setUnitPriceDiscount(integer $UnitPriceDiscount) 设置<p>优惠后，后付费模式下的单位资源价格, 单位: 分,例如用户享有折扣=UnitPrice × Discount</p>
+ * @method string getChargeUnit() 获取<p>计费价格单位</p>
+ * @method void setChargeUnit(string $ChargeUnit) 设置<p>计费价格单位</p>
+ * @method string getUnitPriceHighPrecision() 获取<p>高精度下不包含优惠价格</p>
+ * @method void setUnitPriceHighPrecision(string $UnitPriceHighPrecision) 设置<p>高精度下不包含优惠价格</p>
+ * @method string getUnitPriceDiscountHighPrecision() 获取<p>高精度下优惠后价格</p>
+ * @method void setUnitPriceDiscountHighPrecision(string $UnitPriceDiscountHighPrecision) 设置<p>高精度下优惠后价格</p>
+ * @method string getAmountUnit() 获取<p>货币单位</p>
+ * @method void setAmountUnit(string $AmountUnit) 设置<p>货币单位</p>
  */
 class TradePrice extends AbstractModel
 {
     /**
-     * @var integer 预付费模式下资源总价，不包含优惠，单位:分
+     * @var integer <p>预付费模式下资源总价，不包含优惠，单位:分</p>
      */
     public $TotalPrice;
 
     /**
-     * @var float 总的折扣，100表示100%不打折
+     * @var float <p>总的折扣，100表示100%不打折</p>
      */
     public $Discount;
 
     /**
-     * @var integer 预付费模式下的优惠后总价, 单位: 分,例如用户享有折扣 =TotalPrice × Discount
+     * @var integer <p>预付费模式下的优惠后总价, 单位: 分,例如用户享有折扣 =TotalPrice × Discount</p>
      */
     public $TotalPriceDiscount;
 
     /**
-     * @var integer 后付费模式下的单位资源价格，不包含优惠，单位:分
+     * @var integer <p>后付费模式下的单位资源价格，不包含优惠，单位:分</p>
      */
     public $UnitPrice;
 
     /**
-     * @var integer 优惠后后付费模式下的单位资源价格, 单位: 分,例如用户享有折扣=UnitPricet × Discount
+     * @var integer <p>优惠后，后付费模式下的单位资源价格, 单位: 分,例如用户享有折扣=UnitPrice × Discount</p>
      */
     public $UnitPriceDiscount;
 
     /**
-     * @var string 计费价格单位
+     * @var string <p>计费价格单位</p>
      */
     public $ChargeUnit;
 
     /**
-     * @var string 高精度下不包含优惠价格
+     * @var string <p>高精度下不包含优惠价格</p>
      */
     public $UnitPriceHighPrecision;
 
     /**
-     * @var string 高精度下优惠后价格
+     * @var string <p>高精度下优惠后价格</p>
      */
     public $UnitPriceDiscountHighPrecision;
 
     /**
-     * @var string 货币单位
+     * @var string <p>货币单位</p>
      */
     public $AmountUnit;
 
     /**
-     * @param integer $TotalPrice 预付费模式下资源总价，不包含优惠，单位:分
-     * @param float $Discount 总的折扣，100表示100%不打折
-     * @param integer $TotalPriceDiscount 预付费模式下的优惠后总价, 单位: 分,例如用户享有折扣 =TotalPrice × Discount
-     * @param integer $UnitPrice 后付费模式下的单位资源价格，不包含优惠，单位:分
-     * @param integer $UnitPriceDiscount 优惠后后付费模式下的单位资源价格, 单位: 分,例如用户享有折扣=UnitPricet × Discount
-     * @param string $ChargeUnit 计费价格单位
-     * @param string $UnitPriceHighPrecision 高精度下不包含优惠价格
-     * @param string $UnitPriceDiscountHighPrecision 高精度下优惠后价格
-     * @param string $AmountUnit 货币单位
+     * @param integer $TotalPrice <p>预付费模式下资源总价，不包含优惠，单位:分</p>
+     * @param float $Discount <p>总的折扣，100表示100%不打折</p>
+     * @param integer $TotalPriceDiscount <p>预付费模式下的优惠后总价, 单位: 分,例如用户享有折扣 =TotalPrice × Discount</p>
+     * @param integer $UnitPrice <p>后付费模式下的单位资源价格，不包含优惠，单位:分</p>
+     * @param integer $UnitPriceDiscount <p>优惠后，后付费模式下的单位资源价格, 单位: 分,例如用户享有折扣=UnitPrice × Discount</p>
+     * @param string $ChargeUnit <p>计费价格单位</p>
+     * @param string $UnitPriceHighPrecision <p>高精度下不包含优惠价格</p>
+     * @param string $UnitPriceDiscountHighPrecision <p>高精度下优惠后价格</p>
+     * @param string $AmountUnit <p>货币单位</p>
      */
     function __construct()
     {

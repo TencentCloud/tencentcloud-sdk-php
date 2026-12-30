@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ingress rule 配置
  *
- * @method IngressRuleValue getHttp() 获取ingress rule value
- * @method void setHttp(IngressRuleValue $Http) 设置ingress rule value
+ * @method IngressRuleValue getHttp() 获取HTTP 转发规则取值配置
+ * @method void setHttp(IngressRuleValue $Http) 设置HTTP 转发规则取值配置
  * @method string getHost() 获取host 地址
  * @method void setHost(string $Host) 设置host 地址
  * @method string getProtocol() 获取协议，选项为 http， https，默认为 http
@@ -30,7 +30,7 @@ use TencentCloud\Common\AbstractModel;
 class IngressRule extends AbstractModel
 {
     /**
-     * @var IngressRuleValue ingress rule value
+     * @var IngressRuleValue HTTP 转发规则取值配置
      */
     public $Http;
 
@@ -45,7 +45,7 @@ class IngressRule extends AbstractModel
     public $Protocol;
 
     /**
-     * @param IngressRuleValue $Http ingress rule value
+     * @param IngressRuleValue $Http HTTP 转发规则取值配置
      * @param string $Host host 地址
      * @param string $Protocol 协议，选项为 http， https，默认为 http
      */

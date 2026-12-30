@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setEnterpriseInstanceName(string $EnterpriseInstanceName) 设置企业版实例名
  * @method integer getEnterpriseInstanceChargeType() 获取企业版收费类型  0 按量收费   1 包年包月
  * @method void setEnterpriseInstanceChargeType(integer $EnterpriseInstanceChargeType) 设置企业版收费类型  0 按量收费   1 包年包月
- * @method string getEnterpriseInstanceType() 获取企业版规格：basic-基础班 ，standard-标准版，premium-高级版
- * @method void setEnterpriseInstanceType(string $EnterpriseInstanceType) 设置企业版规格：basic-基础班 ，standard-标准版，premium-高级版
+ * @method string getEnterpriseInstanceType() 获取企业版规格：basic-基础版，standard-标准版，premium-高级版
+ * @method void setEnterpriseInstanceType(string $EnterpriseInstanceType) 设置企业版规格：basic-基础版，standard-标准版，premium-高级版
  */
 class UseDefaultRepoParameters extends AbstractModel
 {
@@ -40,14 +40,14 @@ class UseDefaultRepoParameters extends AbstractModel
     public $EnterpriseInstanceChargeType;
 
     /**
-     * @var string 企业版规格：basic-基础班 ，standard-标准版，premium-高级版
+     * @var string 企业版规格：basic-基础版，standard-标准版，premium-高级版
      */
     public $EnterpriseInstanceType;
 
     /**
      * @param string $EnterpriseInstanceName 企业版实例名
      * @param integer $EnterpriseInstanceChargeType 企业版收费类型  0 按量收费   1 包年包月
-     * @param string $EnterpriseInstanceType 企业版规格：basic-基础班 ，standard-标准版，premium-高级版
+     * @param string $EnterpriseInstanceType 企业版规格：basic-基础版，standard-标准版，premium-高级版
      */
     function __construct()
     {

@@ -28,10 +28,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setInputType(string $InputType) 设置收集类型，container_stdout 为标准输出；container_file 为文件；
  * @method string getApplicationId() 获取应用 ID
  * @method void setApplicationId(string $ApplicationId) 设置应用 ID
- * @method string getLogsetId() 获取日志集 ID
- * @method void setLogsetId(string $LogsetId) 设置日志集 ID
- * @method string getTopicId() 获取日志主题 ID
- * @method void setTopicId(string $TopicId) 设置日志主题 ID
+ * @method string getLogsetId() 获取日志集 ID，可在日志服务 CLS 控制台日志集页面查看，或通过查询日志集接口获取
+ * @method void setLogsetId(string $LogsetId) 设置日志集 ID，可在日志服务 CLS 控制台日志集页面查看，或通过查询日志集接口获取
+ * @method string getTopicId() 获取日志主题 ID，可在日志服务 CLS 控制台日志主题页面查看，或通过查询日志主题接口获取
+ * @method void setTopicId(string $TopicId) 设置日志主题 ID，可在日志服务 CLS 控制台日志主题页面查看，或通过查询日志主题接口获取
  * @method string getLogType() 获取日志提取模式，minimalist_log 为单行全文；multiline_log 为多行全文；json_log 为 json格式；fullregex_log 为单行正则；multiline_fullregex_log 为多行正则
  * @method void setLogType(string $LogType) 设置日志提取模式，minimalist_log 为单行全文；multiline_log 为多行全文；json_log 为 json格式；fullregex_log 为单行正则；multiline_fullregex_log 为多行正则
  * @method string getBeginningRegex() 获取首行正则表达式，当LogType=multiline_log 时生效
@@ -40,8 +40,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setLogPath(string $LogPath) 设置收集文件目录，当 InputType=container_file 时生效
  * @method string getFilePattern() 获取收集文件名模式，当 InputType=container_file 时生效
  * @method void setFilePattern(string $FilePattern) 设置收集文件名模式，当 InputType=container_file 时生效
- * @method LogConfigExtractRule getExtractRule() 获取导出规则
- * @method void setExtractRule(LogConfigExtractRule $ExtractRule) 设置导出规则
+ * @method LogConfigExtractRule getExtractRule() 获取日志提取规则
+ * @method void setExtractRule(LogConfigExtractRule $ExtractRule) 设置日志提取规则
  */
 class CreateLogConfigRequest extends AbstractModel
 {
@@ -66,12 +66,12 @@ class CreateLogConfigRequest extends AbstractModel
     public $ApplicationId;
 
     /**
-     * @var string 日志集 ID
+     * @var string 日志集 ID，可在日志服务 CLS 控制台日志集页面查看，或通过查询日志集接口获取
      */
     public $LogsetId;
 
     /**
-     * @var string 日志主题 ID
+     * @var string 日志主题 ID，可在日志服务 CLS 控制台日志主题页面查看，或通过查询日志主题接口获取
      */
     public $TopicId;
 
@@ -96,7 +96,7 @@ class CreateLogConfigRequest extends AbstractModel
     public $FilePattern;
 
     /**
-     * @var LogConfigExtractRule 导出规则
+     * @var LogConfigExtractRule 日志提取规则
      */
     public $ExtractRule;
 
@@ -105,13 +105,13 @@ class CreateLogConfigRequest extends AbstractModel
      * @param string $Name 配置名
      * @param string $InputType 收集类型，container_stdout 为标准输出；container_file 为文件；
      * @param string $ApplicationId 应用 ID
-     * @param string $LogsetId 日志集 ID
-     * @param string $TopicId 日志主题 ID
+     * @param string $LogsetId 日志集 ID，可在日志服务 CLS 控制台日志集页面查看，或通过查询日志集接口获取
+     * @param string $TopicId 日志主题 ID，可在日志服务 CLS 控制台日志主题页面查看，或通过查询日志主题接口获取
      * @param string $LogType 日志提取模式，minimalist_log 为单行全文；multiline_log 为多行全文；json_log 为 json格式；fullregex_log 为单行正则；multiline_fullregex_log 为多行正则
      * @param string $BeginningRegex 首行正则表达式，当LogType=multiline_log 时生效
      * @param string $LogPath 收集文件目录，当 InputType=container_file 时生效
      * @param string $FilePattern 收集文件名模式，当 InputType=container_file 时生效
-     * @param LogConfigExtractRule $ExtractRule 导出规则
+     * @param LogConfigExtractRule $ExtractRule 日志提取规则
      */
     function __construct()
     {

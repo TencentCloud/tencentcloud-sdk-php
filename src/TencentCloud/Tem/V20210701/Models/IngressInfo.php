@@ -22,14 +22,14 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getEnvironmentId() 获取环境ID
  * @method void setEnvironmentId(string $EnvironmentId) 设置环境ID
- * @method string getAddressIPVersion() 获取ip version
- * @method void setAddressIPVersion(string $AddressIPVersion) 设置ip version
- * @method string getIngressName() 获取ingress name
- * @method void setIngressName(string $IngressName) 设置ingress name
+ * @method string getAddressIPVersion() 获取IP 地址版本，如 IPV4、IPV6
+ * @method void setAddressIPVersion(string $AddressIPVersion) 设置IP 地址版本，如 IPV4、IPV6
+ * @method string getIngressName() 获取Ingress 名称
+ * @method void setIngressName(string $IngressName) 设置Ingress 名称
  * @method array getRules() 获取rules 配置
  * @method void setRules(array $Rules) 设置rules 配置
- * @method string getClbId() 获取clb ID
- * @method void setClbId(string $ClbId) 设置clb ID
+ * @method string getClbId() 获取负载均衡实例 ID，可在负载均衡 CLB 控制台实例页面查看，或通过查询负载均衡实例列表接口获取
+ * @method void setClbId(string $ClbId) 设置负载均衡实例 ID，可在负载均衡 CLB 控制台实例页面查看，或通过查询负载均衡实例列表接口获取
  * @method string getClusterNamespace() 获取环境namespace
  * @method void setClusterNamespace(string $ClusterNamespace) 设置环境namespace
  * @method array getTls() 获取tls 配置
@@ -61,12 +61,12 @@ class IngressInfo extends AbstractModel
     public $EnvironmentId;
 
     /**
-     * @var string ip version
+     * @var string IP 地址版本，如 IPV4、IPV6
      */
     public $AddressIPVersion;
 
     /**
-     * @var string ingress name
+     * @var string Ingress 名称
      */
     public $IngressName;
 
@@ -76,7 +76,7 @@ class IngressInfo extends AbstractModel
     public $Rules;
 
     /**
-     * @var string clb ID
+     * @var string 负载均衡实例 ID，可在负载均衡 CLB 控制台实例页面查看，或通过查询负载均衡实例列表接口获取
      */
     public $ClbId;
 
@@ -125,10 +125,10 @@ class IngressInfo extends AbstractModel
 
     /**
      * @param string $EnvironmentId 环境ID
-     * @param string $AddressIPVersion ip version
-     * @param string $IngressName ingress name
+     * @param string $AddressIPVersion IP 地址版本，如 IPV4、IPV6
+     * @param string $IngressName Ingress 名称
      * @param array $Rules rules 配置
-     * @param string $ClbId clb ID
+     * @param string $ClbId 负载均衡实例 ID，可在负载均衡 CLB 控制台实例页面查看，或通过查询负载均衡实例列表接口获取
      * @param string $ClusterNamespace 环境namespace
      * @param array $Tls tls 配置
 注意：此字段可能返回 null，表示取不到有效值。

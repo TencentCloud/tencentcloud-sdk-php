@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeApplicationServiceList请求参数结构体
  *
- * @method string getEnvironmentId() 获取namespace id
- * @method void setEnvironmentId(string $EnvironmentId) 设置namespace id
+ * @method string getEnvironmentId() 获取环境 ID
+ * @method void setEnvironmentId(string $EnvironmentId) 设置环境 ID
  * @method string getApplicationId() 获取服务ID
  * @method void setApplicationId(string $ApplicationId) 设置服务ID
  * @method integer getSourceChannel() 获取来源渠道
@@ -30,7 +30,7 @@ use TencentCloud\Common\AbstractModel;
 class DescribeApplicationServiceListRequest extends AbstractModel
 {
     /**
-     * @var string namespace id
+     * @var string 环境 ID
      */
     public $EnvironmentId;
 
@@ -45,7 +45,7 @@ class DescribeApplicationServiceListRequest extends AbstractModel
     public $SourceChannel;
 
     /**
-     * @param string $EnvironmentId namespace id
+     * @param string $EnvironmentId 环境 ID
      * @param string $ApplicationId 服务ID
      * @param integer $SourceChannel 来源渠道
      */

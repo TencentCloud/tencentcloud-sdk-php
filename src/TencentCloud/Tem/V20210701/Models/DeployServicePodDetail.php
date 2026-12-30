@@ -20,8 +20,8 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 分批发布单批次详情
  *
- * @method string getPodId() 获取pod Id
- * @method void setPodId(string $PodId) 设置pod Id
+ * @method string getPodId() 获取Pod ID
+ * @method void setPodId(string $PodId) 设置Pod ID
  * @method array getPodStatus() 获取pod状态
  * @method void setPodStatus(array $PodStatus) 设置pod状态
  * @method string getPodVersion() 获取pod版本
@@ -38,7 +38,7 @@ use TencentCloud\Common\AbstractModel;
 class DeployServicePodDetail extends AbstractModel
 {
     /**
-     * @var string pod Id
+     * @var string Pod ID
      */
     public $PodId;
 
@@ -73,7 +73,7 @@ class DeployServicePodDetail extends AbstractModel
     public $Status;
 
     /**
-     * @param string $PodId pod Id
+     * @param string $PodId Pod ID
      * @param array $PodStatus pod状态
      * @param string $PodVersion pod版本
      * @param string $CreateTime pod创建时间

@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 备份下载限制参数
  *
- * @method string getLimitType() 获取限制类型
- * @method void setLimitType(string $LimitType) 设置限制类型
- * @method string getVpcComparisonSymbol() 获取该参数仅支持 In， 表示 LimitVpc 指定的vpc可以下载。默认为In
- * @method void setVpcComparisonSymbol(string $VpcComparisonSymbol) 设置该参数仅支持 In， 表示 LimitVpc 指定的vpc可以下载。默认为In
- * @method string getIpComparisonSymbol() 获取In: 指定的ip可以下载； NotIn: 指定的ip不可以下载
- * @method void setIpComparisonSymbol(string $IpComparisonSymbol) 设置In: 指定的ip可以下载； NotIn: 指定的ip不可以下载
- * @method array getLimitVpcs() 获取限制下载的vpc设置
- * @method void setLimitVpcs(array $LimitVpcs) 设置限制下载的vpc设置
- * @method array getLimitIps() 获取限制下载的ip设置
- * @method void setLimitIps(array $LimitIps) 设置限制下载的ip设置
+ * @method string getLimitType() 获取<p>限制类型</p>
+ * @method void setLimitType(string $LimitType) 设置<p>限制类型</p>
+ * @method string getVpcComparisonSymbol() 获取<p>该参数仅支持 In， 表示 LimitVpc 指定的vpc可以下载。默认为In</p>
+ * @method void setVpcComparisonSymbol(string $VpcComparisonSymbol) 设置<p>该参数仅支持 In， 表示 LimitVpc 指定的vpc可以下载。默认为In</p>
+ * @method string getIpComparisonSymbol() 获取<p>In: 指定的ip可以下载； NotIn: 指定的ip不可以下载</p>
+ * @method void setIpComparisonSymbol(string $IpComparisonSymbol) 设置<p>In: 指定的ip可以下载； NotIn: 指定的ip不可以下载</p>
+ * @method array getLimitVpcs() 获取<p>限制下载的vpc设置</p>
+ * @method void setLimitVpcs(array $LimitVpcs) 设置<p>限制下载的vpc设置</p>
+ * @method array getLimitIps() 获取<p>限制下载的ip设置</p>
+ * @method void setLimitIps(array $LimitIps) 设置<p>限制下载的ip设置</p>
  */
 class BackupLimitRestriction extends AbstractModel
 {
     /**
-     * @var string 限制类型
+     * @var string <p>限制类型</p>
      */
     public $LimitType;
 
     /**
-     * @var string 该参数仅支持 In， 表示 LimitVpc 指定的vpc可以下载。默认为In
+     * @var string <p>该参数仅支持 In， 表示 LimitVpc 指定的vpc可以下载。默认为In</p>
      */
     public $VpcComparisonSymbol;
 
     /**
-     * @var string In: 指定的ip可以下载； NotIn: 指定的ip不可以下载
+     * @var string <p>In: 指定的ip可以下载； NotIn: 指定的ip不可以下载</p>
      */
     public $IpComparisonSymbol;
 
     /**
-     * @var array 限制下载的vpc设置
+     * @var array <p>限制下载的vpc设置</p>
      */
     public $LimitVpcs;
 
     /**
-     * @var array 限制下载的ip设置
+     * @var array <p>限制下载的ip设置</p>
      */
     public $LimitIps;
 
     /**
-     * @param string $LimitType 限制类型
-     * @param string $VpcComparisonSymbol 该参数仅支持 In， 表示 LimitVpc 指定的vpc可以下载。默认为In
-     * @param string $IpComparisonSymbol In: 指定的ip可以下载； NotIn: 指定的ip不可以下载
-     * @param array $LimitVpcs 限制下载的vpc设置
-     * @param array $LimitIps 限制下载的ip设置
+     * @param string $LimitType <p>限制类型</p>
+     * @param string $VpcComparisonSymbol <p>该参数仅支持 In， 表示 LimitVpc 指定的vpc可以下载。默认为In</p>
+     * @param string $IpComparisonSymbol <p>In: 指定的ip可以下载； NotIn: 指定的ip不可以下载</p>
+     * @param array $LimitVpcs <p>限制下载的vpc设置</p>
+     * @param array $LimitIps <p>限制下载的ip设置</p>
      */
     function __construct()
     {

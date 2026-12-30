@@ -38,8 +38,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setUnMatchUpload(string $UnMatchUpload) 设置是否上传解析失败日志
  * @method string getUnMatchedKey() 获取解析失败日志的键名称
  * @method void setUnMatchedKey(string $UnMatchedKey) 设置解析失败日志的键名称
- * @method string getBacktracking() 获取tracking
- * @method void setBacktracking(string $Backtracking) 设置tracking
+ * @method string getBacktracking() 获取回溯解析行数
+ * @method void setBacktracking(string $Backtracking) 设置回溯解析行数
  * @method string getDelimiter() 获取分隔符
  * @method void setDelimiter(string $Delimiter) 设置分隔符
  */
@@ -91,7 +91,7 @@ class LogConfigExtractRule extends AbstractModel
     public $UnMatchedKey;
 
     /**
-     * @var string tracking
+     * @var string 回溯解析行数
      */
     public $Backtracking;
 
@@ -110,7 +110,7 @@ class LogConfigExtractRule extends AbstractModel
      * @param string $TimeFormat 时间格式
      * @param string $UnMatchUpload 是否上传解析失败日志
      * @param string $UnMatchedKey 解析失败日志的键名称
-     * @param string $Backtracking tracking
+     * @param string $Backtracking 回溯解析行数
      * @param string $Delimiter 分隔符
      */
     function __construct()

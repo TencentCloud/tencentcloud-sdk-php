@@ -44,6 +44,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setShareFromUser(string $ShareFromUser) 设置<p>配额共享方账号</p>
  * @method integer getIsTrialOrder() 获取<p>是否试用订单</p>
  * @method void setIsTrialOrder(integer $IsTrialOrder) 设置<p>是否试用订单</p>
+ * @method integer getIsExpireWithinOneMonth() 获取<p>是否到期30天内</p>
+ * @method void setIsExpireWithinOneMonth(integer $IsExpireWithinOneMonth) 设置<p>是否到期30天内</p>
+ * @method boolean getManagerHasOrder() 获取<p>多账号场景下管理者是否购买</p>
+ * @method void setManagerHasOrder(boolean $ManagerHasOrder) 设置<p>多账号场景下管理者是否购买</p>
+ * @method boolean getIsSelfBoughtExpired() 获取<p>自购订单是否过期</p>
+ * @method void setIsSelfBoughtExpired(boolean $IsSelfBoughtExpired) 设置<p>自购订单是否过期</p>
  */
 class UserItem extends AbstractModel
 {
@@ -108,6 +114,21 @@ class UserItem extends AbstractModel
     public $IsTrialOrder;
 
     /**
+     * @var integer <p>是否到期30天内</p>
+     */
+    public $IsExpireWithinOneMonth;
+
+    /**
+     * @var boolean <p>多账号场景下管理者是否购买</p>
+     */
+    public $ManagerHasOrder;
+
+    /**
+     * @var boolean <p>自购订单是否过期</p>
+     */
+    public $IsSelfBoughtExpired;
+
+    /**
      * @param integer $AppID <p>登录用户appid</p>
      * @param integer $AccountType <p>用户类型</p>
      * @param integer $PayType <p>用户付费类型</p>
@@ -120,6 +141,9 @@ class UserItem extends AbstractModel
      * @param integer $ShareFromAppID <p>被共享时为共享方appid，自购或无配额时为0</p>
      * @param string $ShareFromUser <p>配额共享方账号</p>
      * @param integer $IsTrialOrder <p>是否试用订单</p>
+     * @param integer $IsExpireWithinOneMonth <p>是否到期30天内</p>
+     * @param boolean $ManagerHasOrder <p>多账号场景下管理者是否购买</p>
+     * @param boolean $IsSelfBoughtExpired <p>自购订单是否过期</p>
      */
     function __construct()
     {
@@ -180,6 +204,18 @@ class UserItem extends AbstractModel
 
         if (array_key_exists("IsTrialOrder",$param) and $param["IsTrialOrder"] !== null) {
             $this->IsTrialOrder = $param["IsTrialOrder"];
+        }
+
+        if (array_key_exists("IsExpireWithinOneMonth",$param) and $param["IsExpireWithinOneMonth"] !== null) {
+            $this->IsExpireWithinOneMonth = $param["IsExpireWithinOneMonth"];
+        }
+
+        if (array_key_exists("ManagerHasOrder",$param) and $param["ManagerHasOrder"] !== null) {
+            $this->ManagerHasOrder = $param["ManagerHasOrder"];
+        }
+
+        if (array_key_exists("IsSelfBoughtExpired",$param) and $param["IsSelfBoughtExpired"] !== null) {
+            $this->IsSelfBoughtExpired = $param["IsSelfBoughtExpired"];
         }
     }
 }

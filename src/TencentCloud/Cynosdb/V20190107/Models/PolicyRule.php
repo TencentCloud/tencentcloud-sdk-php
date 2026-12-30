@@ -20,74 +20,74 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 安全组规则
  *
- * @method string getAction() 获取策略，ACCEPT或者DROP
- * @method void setAction(string $Action) 设置策略，ACCEPT或者DROP
- * @method string getCidrIp() 获取来源Ip或Ip段，例如192.168.0.0/16
- * @method void setCidrIp(string $CidrIp) 设置来源Ip或Ip段，例如192.168.0.0/16
- * @method string getPortRange() 获取端口
- * @method void setPortRange(string $PortRange) 设置端口
- * @method string getIpProtocol() 获取网络协议，支持udp、tcp等
- * @method void setIpProtocol(string $IpProtocol) 设置网络协议，支持udp、tcp等
- * @method string getServiceModule() 获取协议端口ID或者协议端口组ID。
- * @method void setServiceModule(string $ServiceModule) 设置协议端口ID或者协议端口组ID。
- * @method string getAddressModule() 获取IP地址ID或者ID地址组ID。
- * @method void setAddressModule(string $AddressModule) 设置IP地址ID或者ID地址组ID。
- * @method string getId() 获取id
- * @method void setId(string $Id) 设置id
- * @method string getDesc() 获取描述
- * @method void setDesc(string $Desc) 设置描述
+ * @method string getAction() 获取<p>策略，ACCEPT或者DROP</p>
+ * @method void setAction(string $Action) 设置<p>策略，ACCEPT或者DROP</p>
+ * @method string getCidrIp() 获取<p>来源Ip或Ip段，例如192.168.0.0/16</p>
+ * @method void setCidrIp(string $CidrIp) 设置<p>来源Ip或Ip段，例如192.168.0.0/16</p>
+ * @method string getPortRange() 获取<p>端口</p>
+ * @method void setPortRange(string $PortRange) 设置<p>端口</p>
+ * @method string getIpProtocol() 获取<p>网络协议，支持udp、tcp等</p>
+ * @method void setIpProtocol(string $IpProtocol) 设置<p>网络协议，支持udp、tcp等</p>
+ * @method string getServiceModule() 获取<p>协议端口ID或者协议端口组ID。</p>
+ * @method void setServiceModule(string $ServiceModule) 设置<p>协议端口ID或者协议端口组ID。</p>
+ * @method string getAddressModule() 获取<p>IP地址ID或者IP地址组ID。</p>
+ * @method void setAddressModule(string $AddressModule) 设置<p>IP地址ID或者IP地址组ID。</p>
+ * @method string getId() 获取<p>id</p>
+ * @method void setId(string $Id) 设置<p>id</p>
+ * @method string getDesc() 获取<p>描述</p>
+ * @method void setDesc(string $Desc) 设置<p>描述</p>
  */
 class PolicyRule extends AbstractModel
 {
     /**
-     * @var string 策略，ACCEPT或者DROP
+     * @var string <p>策略，ACCEPT或者DROP</p>
      */
     public $Action;
 
     /**
-     * @var string 来源Ip或Ip段，例如192.168.0.0/16
+     * @var string <p>来源Ip或Ip段，例如192.168.0.0/16</p>
      */
     public $CidrIp;
 
     /**
-     * @var string 端口
+     * @var string <p>端口</p>
      */
     public $PortRange;
 
     /**
-     * @var string 网络协议，支持udp、tcp等
+     * @var string <p>网络协议，支持udp、tcp等</p>
      */
     public $IpProtocol;
 
     /**
-     * @var string 协议端口ID或者协议端口组ID。
+     * @var string <p>协议端口ID或者协议端口组ID。</p>
      */
     public $ServiceModule;
 
     /**
-     * @var string IP地址ID或者ID地址组ID。
+     * @var string <p>IP地址ID或者IP地址组ID。</p>
      */
     public $AddressModule;
 
     /**
-     * @var string id
+     * @var string <p>id</p>
      */
     public $Id;
 
     /**
-     * @var string 描述
+     * @var string <p>描述</p>
      */
     public $Desc;
 
     /**
-     * @param string $Action 策略，ACCEPT或者DROP
-     * @param string $CidrIp 来源Ip或Ip段，例如192.168.0.0/16
-     * @param string $PortRange 端口
-     * @param string $IpProtocol 网络协议，支持udp、tcp等
-     * @param string $ServiceModule 协议端口ID或者协议端口组ID。
-     * @param string $AddressModule IP地址ID或者ID地址组ID。
-     * @param string $Id id
-     * @param string $Desc 描述
+     * @param string $Action <p>策略，ACCEPT或者DROP</p>
+     * @param string $CidrIp <p>来源Ip或Ip段，例如192.168.0.0/16</p>
+     * @param string $PortRange <p>端口</p>
+     * @param string $IpProtocol <p>网络协议，支持udp、tcp等</p>
+     * @param string $ServiceModule <p>协议端口ID或者协议端口组ID。</p>
+     * @param string $AddressModule <p>IP地址ID或者IP地址组ID。</p>
+     * @param string $Id <p>id</p>
+     * @param string $Desc <p>描述</p>
      */
     function __construct()
     {

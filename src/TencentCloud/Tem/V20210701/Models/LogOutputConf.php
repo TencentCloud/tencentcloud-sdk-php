@@ -24,10 +24,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setOutputType(string $OutputType) 设置日志消费端类型
  * @method string getClsLogsetName() 获取cls日志集
  * @method void setClsLogsetName(string $ClsLogsetName) 设置cls日志集
- * @method string getClsLogTopicId() 获取cls日志主题
- * @method void setClsLogTopicId(string $ClsLogTopicId) 设置cls日志主题
- * @method string getClsLogsetId() 获取cls日志集id
- * @method void setClsLogsetId(string $ClsLogsetId) 设置cls日志集id
+ * @method string getClsLogTopicId() 获取日志服务 CLS 日志主题 ID，可在 CLS 控制台日志主题页面查看，或通过查询日志主题接口获取
+ * @method void setClsLogTopicId(string $ClsLogTopicId) 设置日志服务 CLS 日志主题 ID，可在 CLS 控制台日志主题页面查看，或通过查询日志主题接口获取
+ * @method string getClsLogsetId() 获取日志服务 CLS 日志集 ID，可在 CLS 控制台日志集页面查看，或通过查询日志集接口获取
+ * @method void setClsLogsetId(string $ClsLogsetId) 设置日志服务 CLS 日志集 ID，可在 CLS 控制台日志集页面查看，或通过查询日志集接口获取
  * @method string getClsLogTopicName() 获取cls日志名称
  * @method void setClsLogTopicName(string $ClsLogTopicName) 设置cls日志名称
  */
@@ -44,12 +44,12 @@ class LogOutputConf extends AbstractModel
     public $ClsLogsetName;
 
     /**
-     * @var string cls日志主题
+     * @var string 日志服务 CLS 日志主题 ID，可在 CLS 控制台日志主题页面查看，或通过查询日志主题接口获取
      */
     public $ClsLogTopicId;
 
     /**
-     * @var string cls日志集id
+     * @var string 日志服务 CLS 日志集 ID，可在 CLS 控制台日志集页面查看，或通过查询日志集接口获取
      */
     public $ClsLogsetId;
 
@@ -61,8 +61,8 @@ class LogOutputConf extends AbstractModel
     /**
      * @param string $OutputType 日志消费端类型
      * @param string $ClsLogsetName cls日志集
-     * @param string $ClsLogTopicId cls日志主题
-     * @param string $ClsLogsetId cls日志集id
+     * @param string $ClsLogTopicId 日志服务 CLS 日志主题 ID，可在 CLS 控制台日志主题页面查看，或通过查询日志主题接口获取
+     * @param string $ClsLogsetId 日志服务 CLS 日志集 ID，可在 CLS 控制台日志集页面查看，或通过查询日志集接口获取
      * @param string $ClsLogTopicName cls日志名称
      */
     function __construct()

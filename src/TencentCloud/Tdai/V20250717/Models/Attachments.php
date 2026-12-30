@@ -24,6 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCosKey(string $CosKey) 设置<p>cos key</p>
  * @method string getMimeType() 获取<p>图片类型</p>
  * @method void setMimeType(string $MimeType) 设置<p>图片类型</p>
+ * @method string getFileName() 获取<p>原始文件名</p>
+ * @method void setFileName(string $FileName) 设置<p>原始文件名</p>
  */
 class Attachments extends AbstractModel
 {
@@ -38,8 +40,14 @@ class Attachments extends AbstractModel
     public $MimeType;
 
     /**
+     * @var string <p>原始文件名</p>
+     */
+    public $FileName;
+
+    /**
      * @param string $CosKey <p>cos key</p>
      * @param string $MimeType <p>图片类型</p>
+     * @param string $FileName <p>原始文件名</p>
      */
     function __construct()
     {
@@ -60,6 +68,10 @@ class Attachments extends AbstractModel
 
         if (array_key_exists("MimeType",$param) and $param["MimeType"] !== null) {
             $this->MimeType = $param["MimeType"];
+        }
+
+        if (array_key_exists("FileName",$param) and $param["FileName"] !== null) {
+            $this->FileName = $param["FileName"];
         }
     }
 }

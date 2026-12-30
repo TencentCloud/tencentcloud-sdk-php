@@ -20,98 +20,98 @@ use TencentCloud\Common\AbstractModel;
 /**
  * libra实例初始化信息
  *
- * @method integer getCpu() 获取cpu
- * @method void setCpu(integer $Cpu) 设置cpu
- * @method integer getMemory() 获取内存
- * @method void setMemory(integer $Memory) 设置内存
- * @method integer getStorageSize() 获取硬盘
- * @method void setStorageSize(integer $StorageSize) 设置硬盘
- * @method string getStorageType() 获取存储类型
- * @method void setStorageType(string $StorageType) 设置存储类型
- * @method string getInstanceType() 获取实例类型
- * @method void setInstanceType(string $InstanceType) 设置实例类型
- * @method string getLibraDBVersion() 获取实例版本
- * @method void setLibraDBVersion(string $LibraDBVersion) 设置实例版本
- * @method integer getInstanceCount() 获取实例数量
- * @method void setInstanceCount(integer $InstanceCount) 设置实例数量
- * @method string getVpcId() 获取vpc id
- * @method void setVpcId(string $VpcId) 设置vpc id
- * @method string getSubnetId() 获取subnet id
- * @method void setSubnetId(string $SubnetId) 设置subnet id
- * @method integer getPort() 获取端口
- * @method void setPort(integer $Port) 设置端口
- * @method integer getReplicasNum() 获取购买实例副本数
- * @method void setReplicasNum(integer $ReplicasNum) 设置购买实例副本数
+ * @method integer getCpu() 获取<p>cpu</p>
+ * @method void setCpu(integer $Cpu) 设置<p>cpu</p>
+ * @method integer getMemory() 获取<p>内存</p>
+ * @method void setMemory(integer $Memory) 设置<p>内存</p>
+ * @method integer getStorageSize() 获取<p>硬盘</p>
+ * @method void setStorageSize(integer $StorageSize) 设置<p>硬盘</p>
+ * @method string getStorageType() 获取<p>存储类型</p>
+ * @method void setStorageType(string $StorageType) 设置<p>存储类型</p>
+ * @method string getInstanceType() 获取<p>实例类型</p>
+ * @method void setInstanceType(string $InstanceType) 设置<p>实例类型</p>
+ * @method string getLibraDBVersion() 获取<p>实例版本</p>
+ * @method void setLibraDBVersion(string $LibraDBVersion) 设置<p>实例版本</p>
+ * @method integer getInstanceCount() 获取<p>实例数量</p>
+ * @method void setInstanceCount(integer $InstanceCount) 设置<p>实例数量</p>
+ * @method string getVpcId() 获取<p>vpc id</p>
+ * @method void setVpcId(string $VpcId) 设置<p>vpc id</p>
+ * @method string getSubnetId() 获取<p>subnet id</p>
+ * @method void setSubnetId(string $SubnetId) 设置<p>subnet id</p>
+ * @method integer getPort() 获取<p>端口</p>
+ * @method void setPort(integer $Port) 设置<p>端口</p>
+ * @method integer getReplicasNum() 获取<p>购买实例副本数</p>
+ * @method void setReplicasNum(integer $ReplicasNum) 设置<p>购买实例副本数</p>
  */
 class LibraDBInstanceInitInfo extends AbstractModel
 {
     /**
-     * @var integer cpu
+     * @var integer <p>cpu</p>
      */
     public $Cpu;
 
     /**
-     * @var integer 内存
+     * @var integer <p>内存</p>
      */
     public $Memory;
 
     /**
-     * @var integer 硬盘
+     * @var integer <p>硬盘</p>
      */
     public $StorageSize;
 
     /**
-     * @var string 存储类型
+     * @var string <p>存储类型</p>
      */
     public $StorageType;
 
     /**
-     * @var string 实例类型
+     * @var string <p>实例类型</p>
      */
     public $InstanceType;
 
     /**
-     * @var string 实例版本
+     * @var string <p>实例版本</p>
      */
     public $LibraDBVersion;
 
     /**
-     * @var integer 实例数量
+     * @var integer <p>实例数量</p>
      */
     public $InstanceCount;
 
     /**
-     * @var string vpc id
+     * @var string <p>vpc id</p>
      */
     public $VpcId;
 
     /**
-     * @var string subnet id
+     * @var string <p>subnet id</p>
      */
     public $SubnetId;
 
     /**
-     * @var integer 端口
+     * @var integer <p>端口</p>
      */
     public $Port;
 
     /**
-     * @var integer 购买实例副本数
+     * @var integer <p>购买实例副本数</p>
      */
     public $ReplicasNum;
 
     /**
-     * @param integer $Cpu cpu
-     * @param integer $Memory 内存
-     * @param integer $StorageSize 硬盘
-     * @param string $StorageType 存储类型
-     * @param string $InstanceType 实例类型
-     * @param string $LibraDBVersion 实例版本
-     * @param integer $InstanceCount 实例数量
-     * @param string $VpcId vpc id
-     * @param string $SubnetId subnet id
-     * @param integer $Port 端口
-     * @param integer $ReplicasNum 购买实例副本数
+     * @param integer $Cpu <p>cpu</p>
+     * @param integer $Memory <p>内存</p>
+     * @param integer $StorageSize <p>硬盘</p>
+     * @param string $StorageType <p>存储类型</p>
+     * @param string $InstanceType <p>实例类型</p>
+     * @param string $LibraDBVersion <p>实例版本</p>
+     * @param integer $InstanceCount <p>实例数量</p>
+     * @param string $VpcId <p>vpc id</p>
+     * @param string $SubnetId <p>subnet id</p>
+     * @param integer $Port <p>端口</p>
+     * @param integer $ReplicasNum <p>购买实例副本数</p>
      */
     function __construct()
     {

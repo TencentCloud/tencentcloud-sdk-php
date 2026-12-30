@@ -28,8 +28,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setVpc(string $Vpc) 设置私有网络名称
  * @method array getSubnetIds() 获取子网列表
  * @method void setSubnetIds(array $SubnetIds) 设置子网列表
- * @method string getK8sVersion() 获取K8s version
- * @method void setK8sVersion(string $K8sVersion) 设置K8s version
+ * @method string getK8sVersion() 获取Kubernetes 版本号，如 1.16.9
+ * @method void setK8sVersion(string $K8sVersion) 设置Kubernetes 版本号，如 1.16.9
  * @method integer getSourceChannel() 获取来源渠道
  * @method void setSourceChannel(integer $SourceChannel) 设置来源渠道
  * @method boolean getEnableTswTraceService() 获取是否开启tsw服务。默认值：false
@@ -44,10 +44,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setSetupVpc(boolean $SetupVpc) 设置是否创建私有网络.默认值:true
  * @method boolean getSetupPrometheus() 获取是否创建 Prometheus 实例。默认值：false
  * @method void setSetupPrometheus(boolean $SetupPrometheus) 设置是否创建 Prometheus 实例。默认值：false
- * @method string getPrometheusId() 获取prometheus 实例 id
- * @method void setPrometheusId(string $PrometheusId) 设置prometheus 实例 id
- * @method string getApmId() 获取apm id
- * @method void setApmId(string $ApmId) 设置apm id
+ * @method string getPrometheusId() 获取Prometheus 实例 ID，可在 Prometheus 控制台实例列表中查看，或通过 Prometheus 实例列表接口获取
+ * @method void setPrometheusId(string $PrometheusId) 设置Prometheus 实例 ID，可在 Prometheus 控制台实例列表中查看，或通过 Prometheus 实例列表接口获取
+ * @method string getApmId() 获取APM 实例 ID，可在 APM 控制台实例列表中查看，或通过 APM 实例列表接口获取
+ * @method void setApmId(string $ApmId) 设置APM 实例 ID，可在 APM 控制台实例列表中查看，或通过 APM 实例列表接口获取
  */
 class CreateEnvironmentRequest extends AbstractModel
 {
@@ -72,7 +72,7 @@ class CreateEnvironmentRequest extends AbstractModel
     public $SubnetIds;
 
     /**
-     * @var string K8s version
+     * @var string Kubernetes 版本号，如 1.16.9
      */
     public $K8sVersion;
 
@@ -112,12 +112,12 @@ class CreateEnvironmentRequest extends AbstractModel
     public $SetupPrometheus;
 
     /**
-     * @var string prometheus 实例 id
+     * @var string Prometheus 实例 ID，可在 Prometheus 控制台实例列表中查看，或通过 Prometheus 实例列表接口获取
      */
     public $PrometheusId;
 
     /**
-     * @var string apm id
+     * @var string APM 实例 ID，可在 APM 控制台实例列表中查看，或通过 APM 实例列表接口获取
      */
     public $ApmId;
 
@@ -126,7 +126,7 @@ class CreateEnvironmentRequest extends AbstractModel
      * @param string $Description 环境描述
      * @param string $Vpc 私有网络名称
      * @param array $SubnetIds 子网列表
-     * @param string $K8sVersion K8s version
+     * @param string $K8sVersion Kubernetes 版本号，如 1.16.9
      * @param integer $SourceChannel 来源渠道
      * @param boolean $EnableTswTraceService 是否开启tsw服务。默认值：false
      * @param array $Tags 标签
@@ -134,8 +134,8 @@ class CreateEnvironmentRequest extends AbstractModel
      * @param string $CreateRegion 创建环境的region
      * @param boolean $SetupVpc 是否创建私有网络.默认值:true
      * @param boolean $SetupPrometheus 是否创建 Prometheus 实例。默认值：false
-     * @param string $PrometheusId prometheus 实例 id
-     * @param string $ApmId apm id
+     * @param string $PrometheusId Prometheus 实例 ID，可在 Prometheus 控制台实例列表中查看，或通过 Prometheus 实例列表接口获取
+     * @param string $ApmId APM 实例 ID，可在 APM 控制台实例列表中查看，或通过 APM 实例列表接口获取
      */
     function __construct()
     {

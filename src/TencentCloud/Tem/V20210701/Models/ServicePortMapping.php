@@ -26,14 +26,14 @@ use TencentCloud\Common\AbstractModel;
  * @method void setServiceName(string $ServiceName) 设置服务名称
  * @method string getClusterIp() 获取集群内访问vip
  * @method void setClusterIp(string $ClusterIp) 设置集群内访问vip
- * @method string getExternalIp() 获取集群外方位vip
- * @method void setExternalIp(string $ExternalIp) 设置集群外方位vip
- * @method string getSubnetId() 获取子网id
- * @method void setSubnetId(string $SubnetId) 设置子网id
- * @method string getVpcId() 获取vpc id
- * @method void setVpcId(string $VpcId) 设置vpc id
- * @method string getLoadBalanceId() 获取LoadBalance Id
- * @method void setLoadBalanceId(string $LoadBalanceId) 设置LoadBalance Id
+ * @method string getExternalIp() 获取集群外访问vip
+ * @method void setExternalIp(string $ExternalIp) 设置集群外访问vip
+ * @method string getSubnetId() 获取子网 ID，可在私有网络控制台子网页查看，或通过查询子网列表接口获取
+ * @method void setSubnetId(string $SubnetId) 设置子网 ID，可在私有网络控制台子网页查看，或通过查询子网列表接口获取
+ * @method string getVpcId() 获取私有网络 VPC ID，可在私有网络控制台 VPC 页面查看，或通过查询私有网络列表接口获取
+ * @method void setVpcId(string $VpcId) 设置私有网络 VPC ID，可在私有网络控制台 VPC 页面查看，或通过查询私有网络列表接口获取
+ * @method string getLoadBalanceId() 获取负载均衡实例 ID，可在负载均衡 CLB 控制台实例页面查看，或通过查询负载均衡实例列表接口获取
+ * @method void setLoadBalanceId(string $LoadBalanceId) 设置负载均衡实例 ID，可在负载均衡 CLB 控制台实例页面查看，或通过查询负载均衡实例列表接口获取
  * @method string getYaml() 获取yaml 内容
  * @method void setYaml(string $Yaml) 设置yaml 内容
  * @method array getPorts() 获取暴露端口列表
@@ -61,22 +61,22 @@ class ServicePortMapping extends AbstractModel
     public $ClusterIp;
 
     /**
-     * @var string 集群外方位vip
+     * @var string 集群外访问vip
      */
     public $ExternalIp;
 
     /**
-     * @var string 子网id
+     * @var string 子网 ID，可在私有网络控制台子网页查看，或通过查询子网列表接口获取
      */
     public $SubnetId;
 
     /**
-     * @var string vpc id
+     * @var string 私有网络 VPC ID，可在私有网络控制台 VPC 页面查看，或通过查询私有网络列表接口获取
      */
     public $VpcId;
 
     /**
-     * @var string LoadBalance Id
+     * @var string 负载均衡实例 ID，可在负载均衡 CLB 控制台实例页面查看，或通过查询负载均衡实例列表接口获取
      */
     public $LoadBalanceId;
 
@@ -104,10 +104,10 @@ class ServicePortMapping extends AbstractModel
      * @param string $Type 服务类型：如：EXTERNAL，VPC，CLUSTER
      * @param string $ServiceName 服务名称
      * @param string $ClusterIp 集群内访问vip
-     * @param string $ExternalIp 集群外方位vip
-     * @param string $SubnetId 子网id
-     * @param string $VpcId vpc id
-     * @param string $LoadBalanceId LoadBalance Id
+     * @param string $ExternalIp 集群外访问vip
+     * @param string $SubnetId 子网 ID，可在私有网络控制台子网页查看，或通过查询子网列表接口获取
+     * @param string $VpcId 私有网络 VPC ID，可在私有网络控制台 VPC 页面查看，或通过查询私有网络列表接口获取
+     * @param string $LoadBalanceId 负载均衡实例 ID，可在负载均衡 CLB 控制台实例页面查看，或通过查询负载均衡实例列表接口获取
      * @param string $Yaml yaml 内容
      * @param array $Ports 暴露端口列表
      * @param array $PortMappingItemList 端口映射数组

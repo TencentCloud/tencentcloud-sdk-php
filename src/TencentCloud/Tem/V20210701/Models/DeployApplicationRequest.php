@@ -78,8 +78,8 @@ use TencentCloud\Common\AbstractModel;
 - OPEN:8：使用 open jdk 8。
 - KONA:11：使用 kona jdk 11。
 - OPEN:11：使用 open jdk 11。
- * @method array getSecurityGroupIds() 获取安全组ID s
- * @method void setSecurityGroupIds(array $SecurityGroupIds) 设置安全组ID s
+ * @method array getSecurityGroupIds() 获取安全组 ID 列表，可在私有网络控制台安全组页面查看，或通过查询安全组列表接口获取
+ * @method void setSecurityGroupIds(array $SecurityGroupIds) 设置安全组 ID 列表，可在私有网络控制台安全组页面查看，或通过查询安全组列表接口获取
  * @method LogOutputConf getLogOutputConf() 获取日志输出配置
  * @method void setLogOutputConf(LogOutputConf $LogOutputConf) 设置日志输出配置
  * @method integer getSourceChannel() 获取来源渠道
@@ -144,8 +144,8 @@ use TencentCloud\Common\AbstractModel;
 0：关闭metrics采集；
  * @method void setEnableMetrics(integer $EnableMetrics) 设置1：开始自动metrics采集（open-telemetry）；
 0：关闭metrics采集；
- * @method string getTcrInstanceId() 获取镜像部署时，选择的tcr实例id
- * @method void setTcrInstanceId(string $TcrInstanceId) 设置镜像部署时，选择的tcr实例id
+ * @method string getTcrInstanceId() 获取镜像部署时选择的 TCR 实例 ID，可在容器镜像服务 TCR 控制台实例列表中查看，或通过 TCR 实例列表接口获取
+ * @method void setTcrInstanceId(string $TcrInstanceId) 设置镜像部署时选择的 TCR 实例 ID，可在容器镜像服务 TCR 控制台实例列表中查看，或通过 TCR 实例列表接口获取
  * @method string getRepoServer() 获取镜像部署时，选择的镜像服务器地址
  * @method void setRepoServer(string $RepoServer) 设置镜像部署时，选择的镜像服务器地址
  * @method integer getRepoType() 获取镜像部署时，仓库类型：0：个人仓库；1：企业版；2：公共仓库；3：tem托管仓库；4：demo仓库
@@ -255,7 +255,7 @@ class DeployApplicationRequest extends AbstractModel
     public $JdkVersion;
 
     /**
-     * @var array 安全组ID s
+     * @var array 安全组 ID 列表，可在私有网络控制台安全组页面查看，或通过查询安全组列表接口获取
      */
     public $SecurityGroupIds;
 
@@ -388,7 +388,7 @@ class DeployApplicationRequest extends AbstractModel
     public $EnableMetrics;
 
     /**
-     * @var string 镜像部署时，选择的tcr实例id
+     * @var string 镜像部署时选择的 TCR 实例 ID，可在容器镜像服务 TCR 控制台实例列表中查看，或通过 TCR 实例列表接口获取
      */
     public $TcrInstanceId;
 
@@ -442,7 +442,7 @@ class DeployApplicationRequest extends AbstractModel
 - OPEN:8：使用 open jdk 8。
 - KONA:11：使用 kona jdk 11。
 - OPEN:11：使用 open jdk 11。
-     * @param array $SecurityGroupIds 安全组ID s
+     * @param array $SecurityGroupIds 安全组 ID 列表，可在私有网络控制台安全组页面查看，或通过查询安全组列表接口获取
      * @param LogOutputConf $LogOutputConf 日志输出配置
      * @param integer $SourceChannel 来源渠道
      * @param string $Description 版本描述
@@ -475,7 +475,7 @@ class DeployApplicationRequest extends AbstractModel
 0：关闭apm采集；
      * @param integer $EnableMetrics 1：开始自动metrics采集（open-telemetry）；
 0：关闭metrics采集；
-     * @param string $TcrInstanceId 镜像部署时，选择的tcr实例id
+     * @param string $TcrInstanceId 镜像部署时选择的 TCR 实例 ID，可在容器镜像服务 TCR 控制台实例列表中查看，或通过 TCR 实例列表接口获取
      * @param string $RepoServer 镜像部署时，选择的镜像服务器地址
      * @param integer $RepoType 镜像部署时，仓库类型：0：个人仓库；1：企业版；2：公共仓库；3：tem托管仓库；4：demo仓库
      * @param string $PostStartEncoded 启动后执行的脚本，base64 编码

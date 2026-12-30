@@ -24,8 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setName(string $Name) 设置node名字
  * @method string getZone() 获取node可用区
  * @method void setZone(string $Zone) 设置node可用区
- * @method string getSubnetId() 获取node子网ID
- * @method void setSubnetId(string $SubnetId) 设置node子网ID
+ * @method string getSubnetId() 获取节点子网 ID，可在私有网络控制台子网页查看，或通过查询子网列表接口获取
+ * @method void setSubnetId(string $SubnetId) 设置节点子网 ID，可在私有网络控制台子网页查看，或通过查询子网列表接口获取
  * @method string getAvailableIpCount() 获取可用IP数
  * @method void setAvailableIpCount(string $AvailableIpCount) 设置可用IP数
  * @method string getCidr() 获取cidr块
@@ -44,7 +44,7 @@ class NodeInfo extends AbstractModel
     public $Zone;
 
     /**
-     * @var string node子网ID
+     * @var string 节点子网 ID，可在私有网络控制台子网页查看，或通过查询子网列表接口获取
      */
     public $SubnetId;
 
@@ -61,7 +61,7 @@ class NodeInfo extends AbstractModel
     /**
      * @param string $Name node名字
      * @param string $Zone node可用区
-     * @param string $SubnetId node子网ID
+     * @param string $SubnetId 节点子网 ID，可在私有网络控制台子网页查看，或通过查询子网列表接口获取
      * @param string $AvailableIpCount 可用IP数
      * @param string $Cidr cidr块
      */

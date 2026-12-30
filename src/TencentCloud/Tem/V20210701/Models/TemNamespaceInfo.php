@@ -52,8 +52,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setClusterStatus(string $ClusterStatus) 设置环境集群 status
  * @method boolean getEnableTswTraceService() 获取是否开启tsw
  * @method void setEnableTswTraceService(boolean $EnableTswTraceService) 设置是否开启tsw
- * @method integer getLocked() 获取环境锁，1为上锁，0则为上锁
- * @method void setLocked(integer $Locked) 设置环境锁，1为上锁，0则为上锁
+ * @method integer getLocked() 获取环境锁，1为上锁，0则为未上锁
+ * @method void setLocked(integer $Locked) 设置环境锁，1为上锁，0则为未上锁
  * @method string getAppId() 获取用户AppId
  * @method void setAppId(string $AppId) 设置用户AppId
  * @method string getUin() 获取用户Uin
@@ -154,7 +154,7 @@ class TemNamespaceInfo extends AbstractModel
     public $EnableTswTraceService;
 
     /**
-     * @var integer 环境锁，1为上锁，0则为上锁
+     * @var integer 环境锁，1为上锁，0则为未上锁
      */
     public $Locked;
 
@@ -215,7 +215,7 @@ class TemNamespaceInfo extends AbstractModel
      * @param string $SubnetId 子网络
      * @param string $ClusterStatus 环境集群 status
      * @param boolean $EnableTswTraceService 是否开启tsw
-     * @param integer $Locked 环境锁，1为上锁，0则为上锁
+     * @param integer $Locked 环境锁，1为上锁，0则为未上锁
      * @param string $AppId 用户AppId
      * @param string $Uin 用户Uin
      * @param string $SubAccountUin 用户SubAccountUin

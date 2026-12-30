@@ -20,74 +20,74 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 快照备份设置
  *
- * @method boolean getBackupCustomAutoTime() 获取系统自动时间
- * @method void setBackupCustomAutoTime(boolean $BackupCustomAutoTime) 设置系统自动时间
- * @method integer getBackupTimeBeg() 获取表示全备开始时间，[0-24*3600]， 如0:00, 1:00, 2:00 分别为 0，3600， 7200
- * @method void setBackupTimeBeg(integer $BackupTimeBeg) 设置表示全备开始时间，[0-24*3600]， 如0:00, 1:00, 2:00 分别为 0，3600， 7200
- * @method integer getBackupTimeEnd() 获取表示全备结束时间，[0-24*3600]， 如0:00, 1:00, 2:00 分别为 0，3600， 7200
- * @method void setBackupTimeEnd(integer $BackupTimeEnd) 设置表示全备结束时间，[0-24*3600]， 如0:00, 1:00, 2:00 分别为 0，3600， 7200
- * @method array getBackupWeekDays() 获取该参数目前不支持修改，无需填写。备份频率，长度为7的数组，分别对应周日到周六的备份方式，full-全量备份，increment-增量备份
- * @method void setBackupWeekDays(array $BackupWeekDays) 设置该参数目前不支持修改，无需填写。备份频率，长度为7的数组，分别对应周日到周六的备份方式，full-全量备份，increment-增量备份
- * @method integer getBackupIntervalTime() 获取间隔时间
- * @method void setBackupIntervalTime(integer $BackupIntervalTime) 设置间隔时间
- * @method integer getReserveDuration() 获取表示保留备份时长, 单位秒，超过该时间将被清理, 七天表示为3600247=604800，最大为158112000
- * @method void setReserveDuration(integer $ReserveDuration) 设置表示保留备份时长, 单位秒，超过该时间将被清理, 七天表示为3600247=604800，最大为158112000
- * @method string getBackupTriggerStrategy() 获取自动数据备份触发策略，periodically:自动周期备份,frequent:高频备份
- * @method void setBackupTriggerStrategy(string $BackupTriggerStrategy) 设置自动数据备份触发策略，periodically:自动周期备份,frequent:高频备份
- * @method array getAutoCopyVaults() 获取保险箱信息
- * @method void setAutoCopyVaults(array $AutoCopyVaults) 设置保险箱信息
+ * @method boolean getBackupCustomAutoTime() 获取<p>系统自动时间</p>
+ * @method void setBackupCustomAutoTime(boolean $BackupCustomAutoTime) 设置<p>系统自动时间</p>
+ * @method integer getBackupTimeBeg() 获取<p>表示全备开始时间，[0-24*3600]， 如0:00, 1:00, 2:00 分别为 0，3600， 7200</p>
+ * @method void setBackupTimeBeg(integer $BackupTimeBeg) 设置<p>表示全备开始时间，[0-24*3600]， 如0:00, 1:00, 2:00 分别为 0，3600， 7200</p>
+ * @method integer getBackupTimeEnd() 获取<p>表示全备结束时间，[0-24*3600]， 如0:00, 1:00, 2:00 分别为 0，3600， 7200</p>
+ * @method void setBackupTimeEnd(integer $BackupTimeEnd) 设置<p>表示全备结束时间，[0-24*3600]， 如0:00, 1:00, 2:00 分别为 0，3600， 7200</p>
+ * @method array getBackupWeekDays() 获取<p>该参数目前不支持修改，无需填写。备份频率，长度为7的数组，分别对应周日到周六的备份方式，full-全量备份，increment-增量备份</p>
+ * @method void setBackupWeekDays(array $BackupWeekDays) 设置<p>该参数目前不支持修改，无需填写。备份频率，长度为7的数组，分别对应周日到周六的备份方式，full-全量备份，increment-增量备份</p>
+ * @method integer getBackupIntervalTime() 获取<p>间隔时间</p>
+ * @method void setBackupIntervalTime(integer $BackupIntervalTime) 设置<p>间隔时间</p>
+ * @method integer getReserveDuration() 获取<p>表示保留备份时长, 单位秒，超过该时间将被清理, 七天表示为3600247=604800，最大为158112000</p>
+ * @method void setReserveDuration(integer $ReserveDuration) 设置<p>表示保留备份时长, 单位秒，超过该时间将被清理, 七天表示为3600247=604800，最大为158112000</p>
+ * @method string getBackupTriggerStrategy() 获取<p>自动数据备份触发策略，periodically:自动周期备份,frequent:高频备份</p>
+ * @method void setBackupTriggerStrategy(string $BackupTriggerStrategy) 设置<p>自动数据备份触发策略，periodically:自动周期备份,frequent:高频备份</p>
+ * @method array getAutoCopyVaults() 获取<p>保险箱信息</p>
+ * @method void setAutoCopyVaults(array $AutoCopyVaults) 设置<p>保险箱信息</p>
  */
 class SnapshotBackupConfig extends AbstractModel
 {
     /**
-     * @var boolean 系统自动时间
+     * @var boolean <p>系统自动时间</p>
      */
     public $BackupCustomAutoTime;
 
     /**
-     * @var integer 表示全备开始时间，[0-24*3600]， 如0:00, 1:00, 2:00 分别为 0，3600， 7200
+     * @var integer <p>表示全备开始时间，[0-24*3600]， 如0:00, 1:00, 2:00 分别为 0，3600， 7200</p>
      */
     public $BackupTimeBeg;
 
     /**
-     * @var integer 表示全备结束时间，[0-24*3600]， 如0:00, 1:00, 2:00 分别为 0，3600， 7200
+     * @var integer <p>表示全备结束时间，[0-24*3600]， 如0:00, 1:00, 2:00 分别为 0，3600， 7200</p>
      */
     public $BackupTimeEnd;
 
     /**
-     * @var array 该参数目前不支持修改，无需填写。备份频率，长度为7的数组，分别对应周日到周六的备份方式，full-全量备份，increment-增量备份
+     * @var array <p>该参数目前不支持修改，无需填写。备份频率，长度为7的数组，分别对应周日到周六的备份方式，full-全量备份，increment-增量备份</p>
      */
     public $BackupWeekDays;
 
     /**
-     * @var integer 间隔时间
+     * @var integer <p>间隔时间</p>
      */
     public $BackupIntervalTime;
 
     /**
-     * @var integer 表示保留备份时长, 单位秒，超过该时间将被清理, 七天表示为3600247=604800，最大为158112000
+     * @var integer <p>表示保留备份时长, 单位秒，超过该时间将被清理, 七天表示为3600247=604800，最大为158112000</p>
      */
     public $ReserveDuration;
 
     /**
-     * @var string 自动数据备份触发策略，periodically:自动周期备份,frequent:高频备份
+     * @var string <p>自动数据备份触发策略，periodically:自动周期备份,frequent:高频备份</p>
      */
     public $BackupTriggerStrategy;
 
     /**
-     * @var array 保险箱信息
+     * @var array <p>保险箱信息</p>
      */
     public $AutoCopyVaults;
 
     /**
-     * @param boolean $BackupCustomAutoTime 系统自动时间
-     * @param integer $BackupTimeBeg 表示全备开始时间，[0-24*3600]， 如0:00, 1:00, 2:00 分别为 0，3600， 7200
-     * @param integer $BackupTimeEnd 表示全备结束时间，[0-24*3600]， 如0:00, 1:00, 2:00 分别为 0，3600， 7200
-     * @param array $BackupWeekDays 该参数目前不支持修改，无需填写。备份频率，长度为7的数组，分别对应周日到周六的备份方式，full-全量备份，increment-增量备份
-     * @param integer $BackupIntervalTime 间隔时间
-     * @param integer $ReserveDuration 表示保留备份时长, 单位秒，超过该时间将被清理, 七天表示为3600247=604800，最大为158112000
-     * @param string $BackupTriggerStrategy 自动数据备份触发策略，periodically:自动周期备份,frequent:高频备份
-     * @param array $AutoCopyVaults 保险箱信息
+     * @param boolean $BackupCustomAutoTime <p>系统自动时间</p>
+     * @param integer $BackupTimeBeg <p>表示全备开始时间，[0-24*3600]， 如0:00, 1:00, 2:00 分别为 0，3600， 7200</p>
+     * @param integer $BackupTimeEnd <p>表示全备结束时间，[0-24*3600]， 如0:00, 1:00, 2:00 分别为 0，3600， 7200</p>
+     * @param array $BackupWeekDays <p>该参数目前不支持修改，无需填写。备份频率，长度为7的数组，分别对应周日到周六的备份方式，full-全量备份，increment-增量备份</p>
+     * @param integer $BackupIntervalTime <p>间隔时间</p>
+     * @param integer $ReserveDuration <p>表示保留备份时长, 单位秒，超过该时间将被清理, 七天表示为3600247=604800，最大为158112000</p>
+     * @param string $BackupTriggerStrategy <p>自动数据备份触发策略，periodically:自动周期备份,frequent:高频备份</p>
+     * @param array $AutoCopyVaults <p>保险箱信息</p>
      */
     function __construct()
     {

@@ -20,90 +20,90 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 审计规则模板的详情
  *
- * @method string getRuleTemplateId() 获取规则模板ID。
- * @method void setRuleTemplateId(string $RuleTemplateId) 设置规则模板ID。
- * @method string getRuleTemplateName() 获取规则模板名称。
- * @method void setRuleTemplateName(string $RuleTemplateName) 设置规则模板名称。
- * @method array getRuleFilters() 获取规则模板的过滤条件
- * @method void setRuleFilters(array $RuleFilters) 设置规则模板的过滤条件
- * @method string getDescription() 获取规则模板描述。
- * @method void setDescription(string $Description) 设置规则模板描述。
- * @method string getCreateAt() 获取规则模板创建时间。
- * @method void setCreateAt(string $CreateAt) 设置规则模板创建时间。
- * @method string getUpdateAt() 获取规则模板修改时间。
- * @method void setUpdateAt(string $UpdateAt) 设置规则模板修改时间。
- * @method integer getAlarmLevel() 获取告警等级。1-低风险，2-中风险，3-高风险。
- * @method void setAlarmLevel(integer $AlarmLevel) 设置告警等级。1-低风险，2-中风险，3-高风险。
- * @method integer getAlarmPolicy() 获取告警策略。0-不告警，1-告警。
- * @method void setAlarmPolicy(integer $AlarmPolicy) 设置告警策略。0-不告警，1-告警。
- * @method integer getStatus() 获取模板状态。0-无任务 ，1-修改中。
- * @method void setStatus(integer $Status) 设置模板状态。0-无任务 ，1-修改中。
- * @method array getAffectedInstances() 获取规则模板应用在哪些在实例。
- * @method void setAffectedInstances(array $AffectedInstances) 设置规则模板应用在哪些在实例。
+ * @method string getRuleTemplateId() 获取<p>规则模板ID。</p>
+ * @method void setRuleTemplateId(string $RuleTemplateId) 设置<p>规则模板ID。</p>
+ * @method string getRuleTemplateName() 获取<p>规则模板名称。</p>
+ * @method void setRuleTemplateName(string $RuleTemplateName) 设置<p>规则模板名称。</p>
+ * @method array getRuleFilters() 获取<p>规则模板的过滤条件</p>
+ * @method void setRuleFilters(array $RuleFilters) 设置<p>规则模板的过滤条件</p>
+ * @method string getDescription() 获取<p>规则模板描述。</p>
+ * @method void setDescription(string $Description) 设置<p>规则模板描述。</p>
+ * @method string getCreateAt() 获取<p>规则模板创建时间。</p>
+ * @method void setCreateAt(string $CreateAt) 设置<p>规则模板创建时间。</p>
+ * @method string getUpdateAt() 获取<p>规则模板修改时间。</p>
+ * @method void setUpdateAt(string $UpdateAt) 设置<p>规则模板修改时间。</p>
+ * @method integer getAlarmLevel() 获取<p>告警等级。1-低风险，2-中风险，3-高风险。</p>
+ * @method void setAlarmLevel(integer $AlarmLevel) 设置<p>告警等级。1-低风险，2-中风险，3-高风险。</p>
+ * @method integer getAlarmPolicy() 获取<p>告警策略。0-不告警，1-告警。</p>
+ * @method void setAlarmPolicy(integer $AlarmPolicy) 设置<p>告警策略。0-不告警，1-告警。</p>
+ * @method integer getStatus() 获取<p>模板状态。0-无任务 ，1-修改中。</p>
+ * @method void setStatus(integer $Status) 设置<p>模板状态。0-无任务 ，1-修改中。</p>
+ * @method array getAffectedInstances() 获取<p>规则模板应用在哪些实例。</p>
+ * @method void setAffectedInstances(array $AffectedInstances) 设置<p>规则模板应用在哪些实例。</p>
  */
 class AuditRuleTemplateInfo extends AbstractModel
 {
     /**
-     * @var string 规则模板ID。
+     * @var string <p>规则模板ID。</p>
      */
     public $RuleTemplateId;
 
     /**
-     * @var string 规则模板名称。
+     * @var string <p>规则模板名称。</p>
      */
     public $RuleTemplateName;
 
     /**
-     * @var array 规则模板的过滤条件
+     * @var array <p>规则模板的过滤条件</p>
      */
     public $RuleFilters;
 
     /**
-     * @var string 规则模板描述。
+     * @var string <p>规则模板描述。</p>
      */
     public $Description;
 
     /**
-     * @var string 规则模板创建时间。
+     * @var string <p>规则模板创建时间。</p>
      */
     public $CreateAt;
 
     /**
-     * @var string 规则模板修改时间。
+     * @var string <p>规则模板修改时间。</p>
      */
     public $UpdateAt;
 
     /**
-     * @var integer 告警等级。1-低风险，2-中风险，3-高风险。
+     * @var integer <p>告警等级。1-低风险，2-中风险，3-高风险。</p>
      */
     public $AlarmLevel;
 
     /**
-     * @var integer 告警策略。0-不告警，1-告警。
+     * @var integer <p>告警策略。0-不告警，1-告警。</p>
      */
     public $AlarmPolicy;
 
     /**
-     * @var integer 模板状态。0-无任务 ，1-修改中。
+     * @var integer <p>模板状态。0-无任务 ，1-修改中。</p>
      */
     public $Status;
 
     /**
-     * @var array 规则模板应用在哪些在实例。
+     * @var array <p>规则模板应用在哪些实例。</p>
      */
     public $AffectedInstances;
 
     /**
-     * @param string $RuleTemplateId 规则模板ID。
-     * @param string $RuleTemplateName 规则模板名称。
-     * @param array $RuleFilters 规则模板的过滤条件
-     * @param string $Description 规则模板描述。
-     * @param string $CreateAt 规则模板创建时间。
-     * @param string $UpdateAt 规则模板修改时间。
-     * @param integer $AlarmLevel 告警等级。1-低风险，2-中风险，3-高风险。
-     * @param integer $AlarmPolicy 告警策略。0-不告警，1-告警。
-     * @param integer $Status 模板状态。0-无任务 ，1-修改中。
-     * @param array $AffectedInstances 规则模板应用在哪些在实例。
+     * @param string $RuleTemplateId <p>规则模板ID。</p>
+     * @param string $RuleTemplateName <p>规则模板名称。</p>
+     * @param array $RuleFilters <p>规则模板的过滤条件</p>
+     * @param string $Description <p>规则模板描述。</p>
+     * @param string $CreateAt <p>规则模板创建时间。</p>
+     * @param string $UpdateAt <p>规则模板修改时间。</p>
+     * @param integer $AlarmLevel <p>告警等级。1-低风险，2-中风险，3-高风险。</p>
+     * @param integer $AlarmPolicy <p>告警策略。0-不告警，1-告警。</p>
+     * @param integer $Status <p>模板状态。0-无任务 ，1-修改中。</p>
+     * @param array $AffectedInstances <p>规则模板应用在哪些实例。</p>
      */
     function __construct()
     {

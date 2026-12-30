@@ -20,66 +20,66 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 集群从可用区信息
  *
- * @method string getOldMasterZone() 获取旧主可用区
- * @method void setOldMasterZone(string $OldMasterZone) 设置旧主可用区
- * @method array getOldSlaveZone() 获取旧从可用区
+ * @method string getOldMasterZone() 获取<p>旧主可用区</p>
+ * @method void setOldMasterZone(string $OldMasterZone) 设置<p>旧主可用区</p>
+ * @method array getOldSlaveZone() 获取<p>旧从可用区</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setOldSlaveZone(array $OldSlaveZone) 设置旧从可用区
+ * @method void setOldSlaveZone(array $OldSlaveZone) 设置<p>旧从可用区</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method string getNewMasterZone() 获取新主可用区
- * @method void setNewMasterZone(string $NewMasterZone) 设置新主可用区
- * @method array getNewSlaveZone() 获取新从可用区
+ * @method string getNewMasterZone() 获取<p>新主可用区</p>
+ * @method void setNewMasterZone(string $NewMasterZone) 设置<p>新主可用区</p>
+ * @method array getNewSlaveZone() 获取<p>新从可用区</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method void setNewSlaveZone(array $NewSlaveZone) 设置新从可用区
+ * @method void setNewSlaveZone(array $NewSlaveZone) 设置<p>新从可用区</p>
 注意：此字段可能返回 null，表示取不到有效值。
- * @method array getNewSlaveZoneAttr() 获取新从可用区属性
- * @method void setNewSlaveZoneAttr(array $NewSlaveZoneAttr) 设置新从可用区属性
- * @method array getOldSlaveZoneAttr() 获取旧可用区属性
- * @method void setOldSlaveZoneAttr(array $OldSlaveZoneAttr) 设置旧可用区属性
+ * @method array getNewSlaveZoneAttr() 获取<p>新从可用区属性</p>
+ * @method void setNewSlaveZoneAttr(array $NewSlaveZoneAttr) 设置<p>新从可用区属性</p>
+ * @method array getOldSlaveZoneAttr() 获取<p>旧可用区属性</p>
+ * @method void setOldSlaveZoneAttr(array $OldSlaveZoneAttr) 设置<p>旧可用区属性</p>
  */
 class ClusterSlaveData extends AbstractModel
 {
     /**
-     * @var string 旧主可用区
+     * @var string <p>旧主可用区</p>
      */
     public $OldMasterZone;
 
     /**
-     * @var array 旧从可用区
+     * @var array <p>旧从可用区</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $OldSlaveZone;
 
     /**
-     * @var string 新主可用区
+     * @var string <p>新主可用区</p>
      */
     public $NewMasterZone;
 
     /**
-     * @var array 新从可用区
+     * @var array <p>新从可用区</p>
 注意：此字段可能返回 null，表示取不到有效值。
      */
     public $NewSlaveZone;
 
     /**
-     * @var array 新从可用区属性
+     * @var array <p>新从可用区属性</p>
      */
     public $NewSlaveZoneAttr;
 
     /**
-     * @var array 旧可用区属性
+     * @var array <p>旧可用区属性</p>
      */
     public $OldSlaveZoneAttr;
 
     /**
-     * @param string $OldMasterZone 旧主可用区
-     * @param array $OldSlaveZone 旧从可用区
+     * @param string $OldMasterZone <p>旧主可用区</p>
+     * @param array $OldSlaveZone <p>旧从可用区</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param string $NewMasterZone 新主可用区
-     * @param array $NewSlaveZone 新从可用区
+     * @param string $NewMasterZone <p>新主可用区</p>
+     * @param array $NewSlaveZone <p>新从可用区</p>
 注意：此字段可能返回 null，表示取不到有效值。
-     * @param array $NewSlaveZoneAttr 新从可用区属性
-     * @param array $OldSlaveZoneAttr 旧可用区属性
+     * @param array $NewSlaveZoneAttr <p>新从可用区属性</p>
+     * @param array $OldSlaveZoneAttr <p>旧可用区属性</p>
      */
     function __construct()
     {

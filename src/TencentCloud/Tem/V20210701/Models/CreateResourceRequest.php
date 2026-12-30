@@ -22,10 +22,10 @@ use TencentCloud\Common\AbstractModel;
  *
  * @method string getEnvironmentId() 获取环境 Id
  * @method void setEnvironmentId(string $EnvironmentId) 设置环境 Id
- * @method string getResourceType() 获取资源类型，目前支持文件系统：CFS；注册中心：TSE_SRE
- * @method void setResourceType(string $ResourceType) 设置资源类型，目前支持文件系统：CFS；注册中心：TSE_SRE
- * @method string getResourceId() 获取资源 Id
- * @method void setResourceId(string $ResourceId) 设置资源 Id
+ * @method string getResourceType() 获取资源类型，目前支持文件系统：CFS；注册中心：nacos
+ * @method void setResourceType(string $ResourceType) 设置资源类型，目前支持文件系统：CFS；注册中心：nacos
+ * @method string getResourceId() 获取资源 ID，可通过对应云产品的资源列表接口查询，或在对应的云产品控制台查看
+ * @method void setResourceId(string $ResourceId) 设置资源 ID，可通过对应云产品的资源列表接口查询，或在对应的云产品控制台查看
  * @method integer getSourceChannel() 获取来源渠道
  * @method void setSourceChannel(integer $SourceChannel) 设置来源渠道
  * @method string getResourceFrom() 获取资源来源，目前支持：existing，已有资源；creating，自动创建
@@ -41,12 +41,12 @@ class CreateResourceRequest extends AbstractModel
     public $EnvironmentId;
 
     /**
-     * @var string 资源类型，目前支持文件系统：CFS；注册中心：TSE_SRE
+     * @var string 资源类型，目前支持文件系统：CFS；注册中心：nacos
      */
     public $ResourceType;
 
     /**
-     * @var string 资源 Id
+     * @var string 资源 ID，可通过对应云产品的资源列表接口查询，或在对应的云产品控制台查看
      */
     public $ResourceId;
 
@@ -67,8 +67,8 @@ class CreateResourceRequest extends AbstractModel
 
     /**
      * @param string $EnvironmentId 环境 Id
-     * @param string $ResourceType 资源类型，目前支持文件系统：CFS；注册中心：TSE_SRE
-     * @param string $ResourceId 资源 Id
+     * @param string $ResourceType 资源类型，目前支持文件系统：CFS；注册中心：nacos
+     * @param string $ResourceId 资源 ID，可通过对应云产品的资源列表接口查询，或在对应的云产品控制台查看
      * @param integer $SourceChannel 来源渠道
      * @param string $ResourceFrom 资源来源，目前支持：existing，已有资源；creating，自动创建
      * @param string $ResourceConfig 设置 resource 的额外配置

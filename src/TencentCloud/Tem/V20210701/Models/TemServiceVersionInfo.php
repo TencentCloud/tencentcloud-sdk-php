@@ -38,10 +38,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setJvmOpts(string $JvmOpts) 设置启动参数
  * @method integer getInitPodNum() 获取初始实例
  * @method void setInitPodNum(integer $InitPodNum) 设置初始实例
- * @method float getCpuSpec() 获取cpu规格
- * @method void setCpuSpec(float $CpuSpec) 设置cpu规格
- * @method float getMemorySpec() 获取内存规格
- * @method void setMemorySpec(float $MemorySpec) 设置内存规格
+ * @method float getCpuSpec() 获取cpu规格，单位：核
+ * @method void setCpuSpec(float $CpuSpec) 设置cpu规格，单位：核
+ * @method float getMemorySpec() 获取内存规格，单位：GiB
+ * @method void setMemorySpec(float $MemorySpec) 设置内存规格，单位：GiB
  * @method string getImgRepo() 获取镜像路径
  * @method void setImgRepo(string $ImgRepo) 设置镜像路径
  * @method string getImgName() 获取镜像名称
@@ -279,12 +279,12 @@ class TemServiceVersionInfo extends AbstractModel
     public $InitPodNum;
 
     /**
-     * @var float cpu规格
+     * @var float cpu规格，单位：核
      */
     public $CpuSpec;
 
     /**
-     * @var float 内存规格
+     * @var float 内存规格，单位：GiB
      */
     public $MemorySpec;
 
@@ -700,8 +700,8 @@ class TemServiceVersionInfo extends AbstractModel
      * @param string $PublishMode 发布方式
      * @param string $JvmOpts 启动参数
      * @param integer $InitPodNum 初始实例
-     * @param float $CpuSpec cpu规格
-     * @param float $MemorySpec 内存规格
+     * @param float $CpuSpec cpu规格，单位：核
+     * @param float $MemorySpec 内存规格，单位：GiB
      * @param string $ImgRepo 镜像路径
      * @param string $ImgName 镜像名称
      * @param string $ImgVersion 镜像版本

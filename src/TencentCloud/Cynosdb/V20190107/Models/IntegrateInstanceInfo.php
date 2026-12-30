@@ -20,50 +20,50 @@ use TencentCloud\Common\AbstractModel;
 /**
  * 实例初始化配置信息
  *
- * @method integer getCpu() 获取实例cpu
- * @method void setCpu(integer $Cpu) 设置实例cpu
- * @method integer getMemory() 获取实例内存
- * @method void setMemory(integer $Memory) 设置实例内存
- * @method string getInstanceType() 获取实例类型 rw/ro
- * @method void setInstanceType(string $InstanceType) 设置实例类型 rw/ro
- * @method integer getInstanceCount() 获取实例个数,范围[1,15]
- * @method void setInstanceCount(integer $InstanceCount) 设置实例个数,范围[1,15]
- * @method string getDeviceType() 获取实例机器类型 common-公通用型,exclusive-独享型
- * @method void setDeviceType(string $DeviceType) 设置实例机器类型 common-公通用型,exclusive-独享型
+ * @method integer getCpu() 获取<p>实例cpu</p>
+ * @method void setCpu(integer $Cpu) 设置<p>实例cpu</p>
+ * @method integer getMemory() 获取<p>实例内存</p>
+ * @method void setMemory(integer $Memory) 设置<p>实例内存</p>
+ * @method string getInstanceType() 获取<p>实例类型 rw/ro</p>
+ * @method void setInstanceType(string $InstanceType) 设置<p>实例类型 rw/ro</p>
+ * @method integer getInstanceCount() 获取<p>实例个数,范围[1,15]</p>
+ * @method void setInstanceCount(integer $InstanceCount) 设置<p>实例个数,范围[1,15]</p>
+ * @method string getDeviceType() 获取<p>实例机器类型。</p><p>枚举值：</p><ul><li>common： 通用型</li><li>exclusive： 独享型</li></ul>
+ * @method void setDeviceType(string $DeviceType) 设置<p>实例机器类型。</p><p>枚举值：</p><ul><li>common： 通用型</li><li>exclusive： 独享型</li></ul>
  */
 class IntegrateInstanceInfo extends AbstractModel
 {
     /**
-     * @var integer 实例cpu
+     * @var integer <p>实例cpu</p>
      */
     public $Cpu;
 
     /**
-     * @var integer 实例内存
+     * @var integer <p>实例内存</p>
      */
     public $Memory;
 
     /**
-     * @var string 实例类型 rw/ro
+     * @var string <p>实例类型 rw/ro</p>
      */
     public $InstanceType;
 
     /**
-     * @var integer 实例个数,范围[1,15]
+     * @var integer <p>实例个数,范围[1,15]</p>
      */
     public $InstanceCount;
 
     /**
-     * @var string 实例机器类型 common-公通用型,exclusive-独享型
+     * @var string <p>实例机器类型。</p><p>枚举值：</p><ul><li>common： 通用型</li><li>exclusive： 独享型</li></ul>
      */
     public $DeviceType;
 
     /**
-     * @param integer $Cpu 实例cpu
-     * @param integer $Memory 实例内存
-     * @param string $InstanceType 实例类型 rw/ro
-     * @param integer $InstanceCount 实例个数,范围[1,15]
-     * @param string $DeviceType 实例机器类型 common-公通用型,exclusive-独享型
+     * @param integer $Cpu <p>实例cpu</p>
+     * @param integer $Memory <p>实例内存</p>
+     * @param string $InstanceType <p>实例类型 rw/ro</p>
+     * @param integer $InstanceCount <p>实例个数,范围[1,15]</p>
+     * @param string $DeviceType <p>实例机器类型。</p><p>枚举值：</p><ul><li>common： 通用型</li><li>exclusive： 独享型</li></ul>
      */
     function __construct()
     {

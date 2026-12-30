@@ -20,18 +20,27 @@ use TencentCloud\Common\AbstractModel;
 /**
  * AI 优化器任务数据
  *
- * @method string getTemplateID() 获取<p>模板ID</p>
- * @method void setTemplateID(string $TemplateID) 设置<p>模板ID</p>
+ * @method string getTemplateID() 获取<p>模板id</p>
+ * @method void setTemplateID(string $TemplateID) 设置<p>模板id</p>
+ * @method string getTemplateId() 获取<p>模板id</p>
+ * @method void setTemplateId(string $TemplateId) 设置<p>模板id</p>
  */
 class AIOptimizerTaskData extends AbstractModel
 {
     /**
-     * @var string <p>模板ID</p>
+     * @var string <p>模板id</p>
+     * @deprecated
      */
     public $TemplateID;
 
     /**
-     * @param string $TemplateID <p>模板ID</p>
+     * @var string <p>模板id</p>
+     */
+    public $TemplateId;
+
+    /**
+     * @param string $TemplateID <p>模板id</p>
+     * @param string $TemplateId <p>模板id</p>
      */
     function __construct()
     {
@@ -48,6 +57,10 @@ class AIOptimizerTaskData extends AbstractModel
         }
         if (array_key_exists("TemplateID",$param) and $param["TemplateID"] !== null) {
             $this->TemplateID = $param["TemplateID"];
+        }
+
+        if (array_key_exists("TemplateId",$param) and $param["TemplateId"] !== null) {
+            $this->TemplateId = $param["TemplateId"];
         }
     }
 }

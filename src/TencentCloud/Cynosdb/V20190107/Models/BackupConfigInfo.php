@@ -34,8 +34,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setBackupIntervalTime(integer $BackupIntervalTime) 设置<p>间隔时间</p>
  * @method integer getReserveDuration() 获取<p>表示保留备份时长, 单位秒，超过该时间将被清理, 七天表示为3600247=604800，最大为158112000</p>
  * @method void setReserveDuration(integer $ReserveDuration) 设置<p>表示保留备份时长, 单位秒，超过该时间将被清理, 七天表示为3600247=604800，最大为158112000</p>
- * @method string getCrossRegionsEnable() 获取<p>跨地域备份开启<br>yes-开启<br>no-关闭</p>
- * @method void setCrossRegionsEnable(string $CrossRegionsEnable) 设置<p>跨地域备份开启<br>yes-开启<br>no-关闭</p>
+ * @method string getCrossRegionsEnable() 获取<p>跨地域备份开启情况。</p><p>枚举值：</p><ul><li>ON： 开启</li><li>OFF： 关闭</li></ul>
+ * @method void setCrossRegionsEnable(string $CrossRegionsEnable) 设置<p>跨地域备份开启情况。</p><p>枚举值：</p><ul><li>ON： 开启</li><li>OFF： 关闭</li></ul>
  * @method array getCrossRegions() 获取<p>跨地域备份地域</p>
 注意：此字段可能返回 null，表示取不到有效值。
  * @method void setCrossRegions(array $CrossRegions) 设置<p>跨地域备份地域</p>
@@ -81,7 +81,7 @@ class BackupConfigInfo extends AbstractModel
     public $ReserveDuration;
 
     /**
-     * @var string <p>跨地域备份开启<br>yes-开启<br>no-关闭</p>
+     * @var string <p>跨地域备份开启情况。</p><p>枚举值：</p><ul><li>ON： 开启</li><li>OFF： 关闭</li></ul>
      */
     public $CrossRegionsEnable;
 
@@ -114,7 +114,7 @@ class BackupConfigInfo extends AbstractModel
 注意：此字段可能返回 null，表示取不到有效值。
      * @param integer $BackupIntervalTime <p>间隔时间</p>
      * @param integer $ReserveDuration <p>表示保留备份时长, 单位秒，超过该时间将被清理, 七天表示为3600247=604800，最大为158112000</p>
-     * @param string $CrossRegionsEnable <p>跨地域备份开启<br>yes-开启<br>no-关闭</p>
+     * @param string $CrossRegionsEnable <p>跨地域备份开启情况。</p><p>枚举值：</p><ul><li>ON： 开启</li><li>OFF： 关闭</li></ul>
      * @param array $CrossRegions <p>跨地域备份地域</p>
 注意：此字段可能返回 null，表示取不到有效值。
      * @param integer $CrossRegionSaveDays <p>跨地域备份保留时间</p><p>单位：天</p>

@@ -38,6 +38,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setAppId(integer $AppId) 设置<p>用户AppId</p>
  * @method string getOpenRw() 获取<p>读写节点开通数据库代理</p>
  * @method void setOpenRw(string $OpenRw) 设置<p>读写节点开通数据库代理</p>
+ * @method string getServerlessGroupId() 获取<p>横弹组ID</p>
+ * @method void setServerlessGroupId(string $ServerlessGroupId) 设置<p>横弹组ID</p>
  * @method string getCreateTime() 获取<p>创建时间</p>
  * @method void setCreateTime(string $CreateTime) 设置<p>创建时间</p>
  * @method string getUpdateTime() 获取<p>更新时间</p>
@@ -91,6 +93,11 @@ class ProxyGroup extends AbstractModel
     public $OpenRw;
 
     /**
+     * @var string <p>横弹组ID</p>
+     */
+    public $ServerlessGroupId;
+
+    /**
      * @var string <p>创建时间</p>
      */
     public $CreateTime;
@@ -110,6 +117,7 @@ class ProxyGroup extends AbstractModel
      * @param string $ClusterId <p>集群ID</p>
      * @param integer $AppId <p>用户AppId</p>
      * @param string $OpenRw <p>读写节点开通数据库代理</p>
+     * @param string $ServerlessGroupId <p>横弹组ID</p>
      * @param string $CreateTime <p>创建时间</p>
      * @param string $UpdateTime <p>更新时间</p>
      */
@@ -160,6 +168,10 @@ class ProxyGroup extends AbstractModel
 
         if (array_key_exists("OpenRw",$param) and $param["OpenRw"] !== null) {
             $this->OpenRw = $param["OpenRw"];
+        }
+
+        if (array_key_exists("ServerlessGroupId",$param) and $param["ServerlessGroupId"] !== null) {
+            $this->ServerlessGroupId = $param["ServerlessGroupId"];
         }
 
         if (array_key_exists("CreateTime",$param) and $param["CreateTime"] !== null) {

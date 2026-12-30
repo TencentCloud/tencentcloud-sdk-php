@@ -74,6 +74,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setCustomTags(array $CustomTags) 设置<p>云安全中心标签</p>
  * @method string getAssetTypeIconURL() 获取<p>资产类型图标</p>
  * @method void setAssetTypeIconURL(string $AssetTypeIconURL) 设置<p>资产类型图标</p>
+ * @method integer getDNSCheckStatus() 获取<p>DNS验证状态</p><p>枚举值：</p><ul><li>0： 不适用</li><li>1： 验证成功</li><li>2： 验证失败</li></ul>
+ * @method void setDNSCheckStatus(integer $DNSCheckStatus) 设置<p>DNS验证状态</p><p>枚举值：</p><ul><li>0： 不适用</li><li>1： 验证成功</li><li>2： 验证失败</li></ul>
  */
 class PublicAssetInfo extends AbstractModel
 {
@@ -213,6 +215,11 @@ class PublicAssetInfo extends AbstractModel
     public $AssetTypeIconURL;
 
     /**
+     * @var integer <p>DNS验证状态</p><p>枚举值：</p><ul><li>0： 不适用</li><li>1： 验证成功</li><li>2： 验证失败</li></ul>
+     */
+    public $DNSCheckStatus;
+
+    /**
      * @param integer $AppID <p>租户ID</p>
      * @param string $Provider <p>云厂商</p>
      * @param string $ProviderName <p>云厂商名称</p>
@@ -240,6 +247,7 @@ class PublicAssetInfo extends AbstractModel
      * @param string $AssetRID <p>资产唯一ID</p>
      * @param array $CustomTags <p>云安全中心标签</p>
      * @param string $AssetTypeIconURL <p>资产类型图标</p>
+     * @param integer $DNSCheckStatus <p>DNS验证状态</p><p>枚举值：</p><ul><li>0： 不适用</li><li>1： 验证成功</li><li>2： 验证失败</li></ul>
      */
     function __construct()
     {
@@ -370,6 +378,10 @@ class PublicAssetInfo extends AbstractModel
 
         if (array_key_exists("AssetTypeIconURL",$param) and $param["AssetTypeIconURL"] !== null) {
             $this->AssetTypeIconURL = $param["AssetTypeIconURL"];
+        }
+
+        if (array_key_exists("DNSCheckStatus",$param) and $param["DNSCheckStatus"] !== null) {
+            $this->DNSCheckStatus = $param["DNSCheckStatus"];
         }
     }
 }

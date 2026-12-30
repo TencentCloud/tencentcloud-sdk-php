@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * kong服务路由列表
  *
- * @method array getRouteList() 获取无
- * @method void setRouteList(array $RouteList) 设置无
+ * @method array getRouteList() 获取路由列表。
+ * @method void setRouteList(array $RouteList) 设置路由列表。
  * @method integer getTotalCount() 获取总数
  * @method void setTotalCount(integer $TotalCount) 设置总数
  */
 class KongServiceRouteList extends AbstractModel
 {
     /**
-     * @var array 无
+     * @var array 路由列表。
      */
     public $RouteList;
 
@@ -38,7 +38,7 @@ class KongServiceRouteList extends AbstractModel
     public $TotalCount;
 
     /**
-     * @param array $RouteList 无
+     * @param array $RouteList 路由列表。
      * @param integer $TotalCount 总数
      */
     function __construct()

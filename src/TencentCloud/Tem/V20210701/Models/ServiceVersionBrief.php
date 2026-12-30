@@ -40,8 +40,8 @@ use TencentCloud\Common\AbstractModel;
 注意：此字段可能返回 null，表示取不到有效值。
  * @method string getDeployMode() 获取部署方式
  * @method void setDeployMode(string $DeployMode) 设置部署方式
- * @method string getBuildTaskId() 获取建构任务ID
- * @method void setBuildTaskId(string $BuildTaskId) 设置建构任务ID
+ * @method string getBuildTaskId() 获取构建任务ID
+ * @method void setBuildTaskId(string $BuildTaskId) 设置构建任务ID
  * @method string getEnvironmentId() 获取环境ID
  * @method void setEnvironmentId(string $EnvironmentId) 设置环境ID
  * @method string getEnvironmentName() 获取环境name
@@ -118,7 +118,7 @@ class ServiceVersionBrief extends AbstractModel
     public $DeployMode;
 
     /**
-     * @var string 建构任务ID
+     * @var string 构建任务ID
      */
     public $BuildTaskId;
 
@@ -196,7 +196,7 @@ class ServiceVersionBrief extends AbstractModel
      * @param integer $ExpectedInstances 期望实例
 注意：此字段可能返回 null，表示取不到有效值。
      * @param string $DeployMode 部署方式
-     * @param string $BuildTaskId 建构任务ID
+     * @param string $BuildTaskId 构建任务ID
      * @param string $EnvironmentId 环境ID
      * @param string $EnvironmentName 环境name
      * @param string $ApplicationId 服务ID

@@ -20,15 +20,15 @@ use TencentCloud\Common\AbstractModel;
 /**
  * SetCustomizedConfigForLoadBalancer返回参数结构体
  *
- * @method string getConfigId() 获取个性化配置ID，如：pz-1234abcd
- * @method void setConfigId(string $ConfigId) 设置个性化配置ID，如：pz-1234abcd
+ * @method string getConfigId() 获取<p>个性化配置ID，如：pz-1234abcd</p>
+ * @method void setConfigId(string $ConfigId) 设置<p>个性化配置ID，如：pz-1234abcd</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class SetCustomizedConfigForLoadBalancerResponse extends AbstractModel
 {
     /**
-     * @var string 个性化配置ID，如：pz-1234abcd
+     * @var string <p>个性化配置ID，如：pz-1234abcd</p>
      */
     public $ConfigId;
 
@@ -38,7 +38,7 @@ class SetCustomizedConfigForLoadBalancerResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $ConfigId 个性化配置ID，如：pz-1234abcd
+     * @param string $ConfigId <p>个性化配置ID，如：pz-1234abcd</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

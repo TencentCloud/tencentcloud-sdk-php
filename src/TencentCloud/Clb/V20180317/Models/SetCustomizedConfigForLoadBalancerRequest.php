@@ -20,86 +20,58 @@ use TencentCloud\Common\AbstractModel;
 /**
  * SetCustomizedConfigForLoadBalancer请求参数结构体
  *
- * @method string getOperationType() 获取操作类型。
-- ADD：创建
-- DELETE：删除
-- UPDATE：修改
-- BIND：绑定
-- UNBIND：解绑
- * @method void setOperationType(string $OperationType) 设置操作类型。
-- ADD：创建
-- DELETE：删除
-- UPDATE：修改
-- BIND：绑定
-- UNBIND：解绑
- * @method string getUconfigId() 获取个性化配置ID。除了创建个性化配置外，必传此字段，如：pz-1234abcd
- * @method void setUconfigId(string $UconfigId) 设置个性化配置ID。除了创建个性化配置外，必传此字段，如：pz-1234abcd
- * @method string getConfigContent() 获取个性化配置内容。创建个性化配置或修改个性化配置的内容时，必传此字段。
-具体限制查看 [七层个性化配置](https://cloud.tencent.com/document/product/214/15171)
- * @method void setConfigContent(string $ConfigContent) 设置个性化配置内容。创建个性化配置或修改个性化配置的内容时，必传此字段。
-具体限制查看 [七层个性化配置](https://cloud.tencent.com/document/product/214/15171)
- * @method string getConfigName() 获取个性化配置名称。创建个性化配置或修改个性化配置的名字时，必传此字段。
- * @method void setConfigName(string $ConfigName) 设置个性化配置名称。创建个性化配置或修改个性化配置的名字时，必传此字段。
- * @method array getLoadBalancerIds() 获取负载均衡实例ID。绑定解绑时，必传此字段。
-可以通过 [DescribeLoadBalancers](https://cloud.tencent.com/document/product/1108/48459) 接口查询。
- * @method void setLoadBalancerIds(array $LoadBalancerIds) 设置负载均衡实例ID。绑定解绑时，必传此字段。
-可以通过 [DescribeLoadBalancers](https://cloud.tencent.com/document/product/1108/48459) 接口查询。
- * @method array getTags() 获取标签
- * @method void setTags(array $Tags) 设置标签
+ * @method string getOperationType() 获取<p>操作类型</p><p>枚举值：</p><ul><li>ADD： 创建</li><li>DELETE： 删除</li><li>UPDATE： 修改</li><li>BIND： 绑定</li><li>UNBIND： 解绑</li><li>REPLACE： 替换</li></ul>
+ * @method void setOperationType(string $OperationType) 设置<p>操作类型</p><p>枚举值：</p><ul><li>ADD： 创建</li><li>DELETE： 删除</li><li>UPDATE： 修改</li><li>BIND： 绑定</li><li>UNBIND： 解绑</li><li>REPLACE： 替换</li></ul>
+ * @method string getUconfigId() 获取<p>个性化配置ID。除了创建个性化配置外，必传此字段，如：pz-1234abcd</p>
+ * @method void setUconfigId(string $UconfigId) 设置<p>个性化配置ID。除了创建个性化配置外，必传此字段，如：pz-1234abcd</p>
+ * @method string getConfigContent() 获取<p>个性化配置内容。创建个性化配置或修改个性化配置的内容时，必传此字段。<br>具体限制查看 <a href="https://cloud.tencent.com/document/product/214/15171">七层个性化配置</a></p>
+ * @method void setConfigContent(string $ConfigContent) 设置<p>个性化配置内容。创建个性化配置或修改个性化配置的内容时，必传此字段。<br>具体限制查看 <a href="https://cloud.tencent.com/document/product/214/15171">七层个性化配置</a></p>
+ * @method string getConfigName() 获取<p>个性化配置名称。创建个性化配置或修改个性化配置的名字时，必传此字段。</p>
+ * @method void setConfigName(string $ConfigName) 设置<p>个性化配置名称。创建个性化配置或修改个性化配置的名字时，必传此字段。</p>
+ * @method array getLoadBalancerIds() 获取<p>负载均衡实例ID。绑定解绑时，必传此字段。<br>可以通过 <a href="https://cloud.tencent.com/document/product/1108/48459">DescribeLoadBalancers</a> 接口查询。</p>
+ * @method void setLoadBalancerIds(array $LoadBalancerIds) 设置<p>负载均衡实例ID。绑定解绑时，必传此字段。<br>可以通过 <a href="https://cloud.tencent.com/document/product/1108/48459">DescribeLoadBalancers</a> 接口查询。</p>
+ * @method array getTags() 获取<p>标签</p>
+ * @method void setTags(array $Tags) 设置<p>标签</p>
  */
 class SetCustomizedConfigForLoadBalancerRequest extends AbstractModel
 {
     /**
-     * @var string 操作类型。
-- ADD：创建
-- DELETE：删除
-- UPDATE：修改
-- BIND：绑定
-- UNBIND：解绑
+     * @var string <p>操作类型</p><p>枚举值：</p><ul><li>ADD： 创建</li><li>DELETE： 删除</li><li>UPDATE： 修改</li><li>BIND： 绑定</li><li>UNBIND： 解绑</li><li>REPLACE： 替换</li></ul>
      */
     public $OperationType;
 
     /**
-     * @var string 个性化配置ID。除了创建个性化配置外，必传此字段，如：pz-1234abcd
+     * @var string <p>个性化配置ID。除了创建个性化配置外，必传此字段，如：pz-1234abcd</p>
      */
     public $UconfigId;
 
     /**
-     * @var string 个性化配置内容。创建个性化配置或修改个性化配置的内容时，必传此字段。
-具体限制查看 [七层个性化配置](https://cloud.tencent.com/document/product/214/15171)
+     * @var string <p>个性化配置内容。创建个性化配置或修改个性化配置的内容时，必传此字段。<br>具体限制查看 <a href="https://cloud.tencent.com/document/product/214/15171">七层个性化配置</a></p>
      */
     public $ConfigContent;
 
     /**
-     * @var string 个性化配置名称。创建个性化配置或修改个性化配置的名字时，必传此字段。
+     * @var string <p>个性化配置名称。创建个性化配置或修改个性化配置的名字时，必传此字段。</p>
      */
     public $ConfigName;
 
     /**
-     * @var array 负载均衡实例ID。绑定解绑时，必传此字段。
-可以通过 [DescribeLoadBalancers](https://cloud.tencent.com/document/product/1108/48459) 接口查询。
+     * @var array <p>负载均衡实例ID。绑定解绑时，必传此字段。<br>可以通过 <a href="https://cloud.tencent.com/document/product/1108/48459">DescribeLoadBalancers</a> 接口查询。</p>
      */
     public $LoadBalancerIds;
 
     /**
-     * @var array 标签
+     * @var array <p>标签</p>
      */
     public $Tags;
 
     /**
-     * @param string $OperationType 操作类型。
-- ADD：创建
-- DELETE：删除
-- UPDATE：修改
-- BIND：绑定
-- UNBIND：解绑
-     * @param string $UconfigId 个性化配置ID。除了创建个性化配置外，必传此字段，如：pz-1234abcd
-     * @param string $ConfigContent 个性化配置内容。创建个性化配置或修改个性化配置的内容时，必传此字段。
-具体限制查看 [七层个性化配置](https://cloud.tencent.com/document/product/214/15171)
-     * @param string $ConfigName 个性化配置名称。创建个性化配置或修改个性化配置的名字时，必传此字段。
-     * @param array $LoadBalancerIds 负载均衡实例ID。绑定解绑时，必传此字段。
-可以通过 [DescribeLoadBalancers](https://cloud.tencent.com/document/product/1108/48459) 接口查询。
-     * @param array $Tags 标签
+     * @param string $OperationType <p>操作类型</p><p>枚举值：</p><ul><li>ADD： 创建</li><li>DELETE： 删除</li><li>UPDATE： 修改</li><li>BIND： 绑定</li><li>UNBIND： 解绑</li><li>REPLACE： 替换</li></ul>
+     * @param string $UconfigId <p>个性化配置ID。除了创建个性化配置外，必传此字段，如：pz-1234abcd</p>
+     * @param string $ConfigContent <p>个性化配置内容。创建个性化配置或修改个性化配置的内容时，必传此字段。<br>具体限制查看 <a href="https://cloud.tencent.com/document/product/214/15171">七层个性化配置</a></p>
+     * @param string $ConfigName <p>个性化配置名称。创建个性化配置或修改个性化配置的名字时，必传此字段。</p>
+     * @param array $LoadBalancerIds <p>负载均衡实例ID。绑定解绑时，必传此字段。<br>可以通过 <a href="https://cloud.tencent.com/document/product/1108/48459">DescribeLoadBalancers</a> 接口查询。</p>
+     * @param array $Tags <p>标签</p>
      */
     function __construct()
     {

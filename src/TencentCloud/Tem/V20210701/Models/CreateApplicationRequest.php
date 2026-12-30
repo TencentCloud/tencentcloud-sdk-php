@@ -26,10 +26,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDescription(string $Description) 设置描述
  * @method integer getUseDefaultImageService() 获取是否使用默认镜像服务 1-是，0-否
  * @method void setUseDefaultImageService(integer $UseDefaultImageService) 设置是否使用默认镜像服务 1-是，0-否
- * @method integer getRepoType() 获取如果是绑定仓库，绑定的仓库类型，0-个人版，1-企业版
- * @method void setRepoType(integer $RepoType) 设置如果是绑定仓库，绑定的仓库类型，0-个人版，1-企业版
- * @method string getInstanceId() 获取企业版镜像服务的实例id
- * @method void setInstanceId(string $InstanceId) 设置企业版镜像服务的实例id
+ * @method integer getRepoType() 获取如果是绑定仓库，绑定的仓库类型，0-个人版，1-企业版，2-公共仓库，3-CUSTOM_REGISTRY
+ * @method void setRepoType(integer $RepoType) 设置如果是绑定仓库，绑定的仓库类型，0-个人版，1-企业版，2-公共仓库，3-CUSTOM_REGISTRY
+ * @method string getInstanceId() 获取企业版镜像服务实例 ID，可在容器镜像服务 TCR 控制台实例列表中查看，或通过 TCR 实例列表接口获取
+ * @method void setInstanceId(string $InstanceId) 设置企业版镜像服务实例 ID，可在容器镜像服务 TCR 控制台实例列表中查看，或通过 TCR 实例列表接口获取
  * @method string getRepoServer() 获取绑定镜像服务器地址
  * @method void setRepoServer(string $RepoServer) 设置绑定镜像服务器地址
  * @method string getRepoName() 获取绑定镜像仓库名
@@ -41,9 +41,17 @@ use TencentCloud\Common\AbstractModel;
  * @method string getCodingLanguage() 获取编程语言 
 - JAVA
 - OTHER
+- GO
+- PYTHON
+- NODE
+- C/C++
  * @method void setCodingLanguage(string $CodingLanguage) 设置编程语言 
 - JAVA
 - OTHER
+- GO
+- PYTHON
+- NODE
+- C/C++
  * @method string getDeployMode() 获取部署方式 
 - IMAGE
 - JAR
@@ -77,12 +85,12 @@ class CreateApplicationRequest extends AbstractModel
     public $UseDefaultImageService;
 
     /**
-     * @var integer 如果是绑定仓库，绑定的仓库类型，0-个人版，1-企业版
+     * @var integer 如果是绑定仓库，绑定的仓库类型，0-个人版，1-企业版，2-公共仓库，3-CUSTOM_REGISTRY
      */
     public $RepoType;
 
     /**
-     * @var string 企业版镜像服务的实例id
+     * @var string 企业版镜像服务实例 ID，可在容器镜像服务 TCR 控制台实例列表中查看，或通过 TCR 实例列表接口获取
      */
     public $InstanceId;
 
@@ -110,6 +118,10 @@ class CreateApplicationRequest extends AbstractModel
      * @var string 编程语言 
 - JAVA
 - OTHER
+- GO
+- PYTHON
+- NODE
+- C/C++
      */
     public $CodingLanguage;
 
@@ -140,8 +152,8 @@ class CreateApplicationRequest extends AbstractModel
      * @param string $ApplicationName 应用名
      * @param string $Description 描述
      * @param integer $UseDefaultImageService 是否使用默认镜像服务 1-是，0-否
-     * @param integer $RepoType 如果是绑定仓库，绑定的仓库类型，0-个人版，1-企业版
-     * @param string $InstanceId 企业版镜像服务的实例id
+     * @param integer $RepoType 如果是绑定仓库，绑定的仓库类型，0-个人版，1-企业版，2-公共仓库，3-CUSTOM_REGISTRY
+     * @param string $InstanceId 企业版镜像服务实例 ID，可在容器镜像服务 TCR 控制台实例列表中查看，或通过 TCR 实例列表接口获取
      * @param string $RepoServer 绑定镜像服务器地址
      * @param string $RepoName 绑定镜像仓库名
      * @param integer $SourceChannel 来源渠道
@@ -149,6 +161,10 @@ class CreateApplicationRequest extends AbstractModel
      * @param string $CodingLanguage 编程语言 
 - JAVA
 - OTHER
+- GO
+- PYTHON
+- NODE
+- C/C++
      * @param string $DeployMode 部署方式 
 - IMAGE
 - JAR

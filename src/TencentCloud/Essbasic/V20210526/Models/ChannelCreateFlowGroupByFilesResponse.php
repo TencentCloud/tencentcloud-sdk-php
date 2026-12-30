@@ -20,41 +20,29 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ChannelCreateFlowGroupByFiles返回参数结构体
  *
- * @method string getFlowGroupId() 获取合同组ID，为32位字符串。
-建议开发者妥善保存此合同组ID，以便于顺利进行后续操作。
- * @method void setFlowGroupId(string $FlowGroupId) 设置合同组ID，为32位字符串。
-建议开发者妥善保存此合同组ID，以便于顺利进行后续操作。
- * @method array getFlowIds() 获取合同组中每个合同流程ID，每个ID均为32位字符串。
-
-注:
-`此数组的顺序和入参中的FlowGroupInfos顺序一致`
- * @method void setFlowIds(array $FlowIds) 设置合同组中每个合同流程ID，每个ID均为32位字符串。
-
-注:
-`此数组的顺序和入参中的FlowGroupInfos顺序一致`
- * @method array getApprovers() 获取合同组签署方信息。
- * @method void setApprovers(array $Approvers) 设置合同组签署方信息。
+ * @method string getFlowGroupId() 获取<p>合同组ID，为32位字符串。<br>建议开发者妥善保存此合同组ID，以便于顺利进行后续操作。</p>
+ * @method void setFlowGroupId(string $FlowGroupId) 设置<p>合同组ID，为32位字符串。<br>建议开发者妥善保存此合同组ID，以便于顺利进行后续操作。</p>
+ * @method array getFlowIds() 获取<p>合同组中每个合同流程ID，每个ID均为32位字符串。</p><p>注:<br><code>此数组的顺序和入参中的FlowGroupInfos顺序一致</code></p>
+ * @method void setFlowIds(array $FlowIds) 设置<p>合同组中每个合同流程ID，每个ID均为32位字符串。</p><p>注:<br><code>此数组的顺序和入参中的FlowGroupInfos顺序一致</code></p>
+ * @method array getApprovers() 获取<p>合同组签署方信息。</p>
+ * @method void setApprovers(array $Approvers) 设置<p>合同组签署方信息。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class ChannelCreateFlowGroupByFilesResponse extends AbstractModel
 {
     /**
-     * @var string 合同组ID，为32位字符串。
-建议开发者妥善保存此合同组ID，以便于顺利进行后续操作。
+     * @var string <p>合同组ID，为32位字符串。<br>建议开发者妥善保存此合同组ID，以便于顺利进行后续操作。</p>
      */
     public $FlowGroupId;
 
     /**
-     * @var array 合同组中每个合同流程ID，每个ID均为32位字符串。
-
-注:
-`此数组的顺序和入参中的FlowGroupInfos顺序一致`
+     * @var array <p>合同组中每个合同流程ID，每个ID均为32位字符串。</p><p>注:<br><code>此数组的顺序和入参中的FlowGroupInfos顺序一致</code></p>
      */
     public $FlowIds;
 
     /**
-     * @var array 合同组签署方信息。
+     * @var array <p>合同组签署方信息。</p>
      */
     public $Approvers;
 
@@ -64,13 +52,9 @@ class ChannelCreateFlowGroupByFilesResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param string $FlowGroupId 合同组ID，为32位字符串。
-建议开发者妥善保存此合同组ID，以便于顺利进行后续操作。
-     * @param array $FlowIds 合同组中每个合同流程ID，每个ID均为32位字符串。
-
-注:
-`此数组的顺序和入参中的FlowGroupInfos顺序一致`
-     * @param array $Approvers 合同组签署方信息。
+     * @param string $FlowGroupId <p>合同组ID，为32位字符串。<br>建议开发者妥善保存此合同组ID，以便于顺利进行后续操作。</p>
+     * @param array $FlowIds <p>合同组中每个合同流程ID，每个ID均为32位字符串。</p><p>注:<br><code>此数组的顺序和入参中的FlowGroupInfos顺序一致</code></p>
+     * @param array $Approvers <p>合同组签署方信息。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()

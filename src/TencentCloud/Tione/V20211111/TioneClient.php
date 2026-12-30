@@ -62,6 +62,7 @@ https://cloud.tencent.com/document/product/1278/85305
  * @method Models\CreateTrainingTaskResponse CreateTrainingTask(Models\CreateTrainingTaskRequest $req) 创建模型训练任务
  * @method Models\DeleteAggregatedMetricConfigResponse DeleteAggregatedMetricConfig(Models\DeleteAggregatedMetricConfigRequest $req) 删除聚合指标配置
  * @method Models\DeleteBaselineResponse DeleteBaseline(Models\DeleteBaselineRequest $req) 删除基线标准
+ * @method Models\DeleteBillingResourceGroupResponse DeleteBillingResourceGroup(Models\DeleteBillingResourceGroupRequest $req) 删除资源组，支持场景：资源组下节点不存在部署中，运行中，释放中状态
  * @method Models\DeleteDataSourceResponse DeleteDataSource(Models\DeleteDataSourceRequest $req) 删除数据源
  * @method Models\DeleteDatasetResponse DeleteDataset(Models\DeleteDatasetRequest $req) 删除数据集
  * @method Models\DeleteEvaluationCustomSpecResponse DeleteEvaluationCustomSpec(Models\DeleteEvaluationCustomSpecRequest $req) 删除评测任务配置
@@ -445,6 +446,7 @@ X-TC-ProjectId: 123456
    - 接口会一次性返回所有配额列表，避免多次查询
    - 建议前端做好缓存，减少重复请求
  * @method Models\DescribeWorkspacesResponse DescribeWorkspaces(Models\DescribeWorkspacesRequest $req) 查询工作空间列表
+ * @method Models\DestroyBillingResourceResponse DestroyBillingResource(Models\DestroyBillingResourceRequest $req) 释放资源组节点; 适用场景：运行中和异常状态的节点
  * @method Models\EnableTrainingTaskClsConfigResponse EnableTrainingTaskClsConfig(Models\EnableTrainingTaskClsConfigRequest $req) 开启CLS日志投递
  * @method Models\ModifyBaselineResponse ModifyBaseline(Models\ModifyBaselineRequest $req) 编辑基线标准
  * @method Models\ModifyBillingResourceGroupResponse ModifyBillingResourceGroup(Models\ModifyBillingResourceGroupRequest $req) 更新资源组名称以及标签绑定

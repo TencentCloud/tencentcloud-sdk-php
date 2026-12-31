@@ -20,17 +20,25 @@ use TencentCloud\Common\AbstractModel;
 /**
  * ModifyDiskSecurityConfigurations返回参数结构体
  *
+ * @method DefaultEncryption getDefaultEncryption() 获取<p>仅修改默认加密时返回当前地域保存的配置。</p>
+ * @method void setDefaultEncryption(DefaultEncryption $DefaultEncryption) 设置<p>仅修改默认加密时返回当前地域保存的配置。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class ModifyDiskSecurityConfigurationsResponse extends AbstractModel
 {
     /**
+     * @var DefaultEncryption <p>仅修改默认加密时返回当前地域保存的配置。</p>
+     */
+    public $DefaultEncryption;
+
+    /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     public $RequestId;
 
     /**
+     * @param DefaultEncryption $DefaultEncryption <p>仅修改默认加密时返回当前地域保存的配置。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -46,6 +54,11 @@ class ModifyDiskSecurityConfigurationsResponse extends AbstractModel
         if ($param === null) {
             return;
         }
+        if (array_key_exists("DefaultEncryption",$param) and $param["DefaultEncryption"] !== null) {
+            $this->DefaultEncryption = new DefaultEncryption();
+            $this->DefaultEncryption->deserialize($param["DefaultEncryption"]);
+        }
+
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {
             $this->RequestId = $param["RequestId"];
         }

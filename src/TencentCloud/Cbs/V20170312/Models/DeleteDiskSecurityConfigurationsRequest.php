@@ -20,26 +20,34 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DeleteDiskSecurityConfigurations请求参数结构体
  *
- * @method boolean getBindAutoSnapshotPolicy() 获取是否删除BindAutoSnapshotPolicy项配置， 为true时，删除
- * @method void setBindAutoSnapshotPolicy(boolean $BindAutoSnapshotPolicy) 设置是否删除BindAutoSnapshotPolicy项配置， 为true时，删除
- * @method boolean getBackupDeleteDisk() 获取是否删除BackupDeleteDisk项配置， 为true时，删除
- * @method void setBackupDeleteDisk(boolean $BackupDeleteDisk) 设置是否删除BackupDeleteDisk项配置， 为true时，删除
+ * @method boolean getBindAutoSnapshotPolicy() 获取<p>是否删除BindAutoSnapshotPolicy项配置， 为true时，删除</p>
+ * @method void setBindAutoSnapshotPolicy(boolean $BindAutoSnapshotPolicy) 设置<p>是否删除BindAutoSnapshotPolicy项配置， 为true时，删除</p>
+ * @method boolean getBackupDeleteDisk() 获取<p>是否删除BackupDeleteDisk项配置， 为true时，删除</p>
+ * @method void setBackupDeleteDisk(boolean $BackupDeleteDisk) 设置<p>是否删除BackupDeleteDisk项配置， 为true时，删除</p>
+ * @method array getConfigurationTypes() 获取<p>需要额外关闭的配置类型列表。</p><p>枚举值：</p><ul><li>DEFAULT_ENCRYPTION： 关闭当前地域的默认加密配置</li></ul><p>不传或传空数组表示不关闭默认加密。包含 DEFAULT_ENCRYPTION 时不能同时传入 BindAutoSnapshotPolicy 或 BackupDeleteDisk，否则返回 InvalidParameter。</p>
+ * @method void setConfigurationTypes(array $ConfigurationTypes) 设置<p>需要额外关闭的配置类型列表。</p><p>枚举值：</p><ul><li>DEFAULT_ENCRYPTION： 关闭当前地域的默认加密配置</li></ul><p>不传或传空数组表示不关闭默认加密。包含 DEFAULT_ENCRYPTION 时不能同时传入 BindAutoSnapshotPolicy 或 BackupDeleteDisk，否则返回 InvalidParameter。</p>
  */
 class DeleteDiskSecurityConfigurationsRequest extends AbstractModel
 {
     /**
-     * @var boolean 是否删除BindAutoSnapshotPolicy项配置， 为true时，删除
+     * @var boolean <p>是否删除BindAutoSnapshotPolicy项配置， 为true时，删除</p>
      */
     public $BindAutoSnapshotPolicy;
 
     /**
-     * @var boolean 是否删除BackupDeleteDisk项配置， 为true时，删除
+     * @var boolean <p>是否删除BackupDeleteDisk项配置， 为true时，删除</p>
      */
     public $BackupDeleteDisk;
 
     /**
-     * @param boolean $BindAutoSnapshotPolicy 是否删除BindAutoSnapshotPolicy项配置， 为true时，删除
-     * @param boolean $BackupDeleteDisk 是否删除BackupDeleteDisk项配置， 为true时，删除
+     * @var array <p>需要额外关闭的配置类型列表。</p><p>枚举值：</p><ul><li>DEFAULT_ENCRYPTION： 关闭当前地域的默认加密配置</li></ul><p>不传或传空数组表示不关闭默认加密。包含 DEFAULT_ENCRYPTION 时不能同时传入 BindAutoSnapshotPolicy 或 BackupDeleteDisk，否则返回 InvalidParameter。</p>
+     */
+    public $ConfigurationTypes;
+
+    /**
+     * @param boolean $BindAutoSnapshotPolicy <p>是否删除BindAutoSnapshotPolicy项配置， 为true时，删除</p>
+     * @param boolean $BackupDeleteDisk <p>是否删除BackupDeleteDisk项配置， 为true时，删除</p>
+     * @param array $ConfigurationTypes <p>需要额外关闭的配置类型列表。</p><p>枚举值：</p><ul><li>DEFAULT_ENCRYPTION： 关闭当前地域的默认加密配置</li></ul><p>不传或传空数组表示不关闭默认加密。包含 DEFAULT_ENCRYPTION 时不能同时传入 BindAutoSnapshotPolicy 或 BackupDeleteDisk，否则返回 InvalidParameter。</p>
      */
     function __construct()
     {
@@ -60,6 +68,10 @@ class DeleteDiskSecurityConfigurationsRequest extends AbstractModel
 
         if (array_key_exists("BackupDeleteDisk",$param) and $param["BackupDeleteDisk"] !== null) {
             $this->BackupDeleteDisk = $param["BackupDeleteDisk"];
+        }
+
+        if (array_key_exists("ConfigurationTypes",$param) and $param["ConfigurationTypes"] !== null) {
+            $this->ConfigurationTypes = $param["ConfigurationTypes"];
         }
     }
 }

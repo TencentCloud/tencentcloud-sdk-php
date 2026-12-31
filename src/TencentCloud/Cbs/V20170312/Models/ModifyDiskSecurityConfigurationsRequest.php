@@ -24,6 +24,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setBindAutoSnapshotPolicy(array $BindAutoSnapshotPolicy) 设置<p>默认绑定定期快照策略的可用区集合</p>
  * @method array getBackupDeleteDisk() 获取<p>默认执行被动销毁时快照备份的可用区集合</p>
  * @method void setBackupDeleteDisk(array $BackupDeleteDisk) 设置<p>默认执行被动销毁时快照备份的可用区集合</p>
+ * @method DefaultEncryptionInput getDefaultEncryption() 获取<p>开启或更换当前地域的默认加密配置。省略 DefaultEncryption 时保留现有默认加密配置。传入空对象 {} 或将 KmsKeyId 设为空字符串时，使用云产品默认密钥。修改默认加密须单独请求：同时传入 BindAutoSnapshotPolicy 或 BackupDeleteDisk（即使为空数组）会返回 InvalidParameter，两类配置均不写入。当前地域未开放此功能或主账号未命中白名单时，返回 ResourceUnavailable.NotSupported。</p>
+ * @method void setDefaultEncryption(DefaultEncryptionInput $DefaultEncryption) 设置<p>开启或更换当前地域的默认加密配置。省略 DefaultEncryption 时保留现有默认加密配置。传入空对象 {} 或将 KmsKeyId 设为空字符串时，使用云产品默认密钥。修改默认加密须单独请求：同时传入 BindAutoSnapshotPolicy 或 BackupDeleteDisk（即使为空数组）会返回 InvalidParameter，两类配置均不写入。当前地域未开放此功能或主账号未命中白名单时，返回 ResourceUnavailable.NotSupported。</p>
  */
 class ModifyDiskSecurityConfigurationsRequest extends AbstractModel
 {
@@ -38,8 +40,14 @@ class ModifyDiskSecurityConfigurationsRequest extends AbstractModel
     public $BackupDeleteDisk;
 
     /**
+     * @var DefaultEncryptionInput <p>开启或更换当前地域的默认加密配置。省略 DefaultEncryption 时保留现有默认加密配置。传入空对象 {} 或将 KmsKeyId 设为空字符串时，使用云产品默认密钥。修改默认加密须单独请求：同时传入 BindAutoSnapshotPolicy 或 BackupDeleteDisk（即使为空数组）会返回 InvalidParameter，两类配置均不写入。当前地域未开放此功能或主账号未命中白名单时，返回 ResourceUnavailable.NotSupported。</p>
+     */
+    public $DefaultEncryption;
+
+    /**
      * @param array $BindAutoSnapshotPolicy <p>默认绑定定期快照策略的可用区集合</p>
      * @param array $BackupDeleteDisk <p>默认执行被动销毁时快照备份的可用区集合</p>
+     * @param DefaultEncryptionInput $DefaultEncryption <p>开启或更换当前地域的默认加密配置。省略 DefaultEncryption 时保留现有默认加密配置。传入空对象 {} 或将 KmsKeyId 设为空字符串时，使用云产品默认密钥。修改默认加密须单独请求：同时传入 BindAutoSnapshotPolicy 或 BackupDeleteDisk（即使为空数组）会返回 InvalidParameter，两类配置均不写入。当前地域未开放此功能或主账号未命中白名单时，返回 ResourceUnavailable.NotSupported。</p>
      */
     function __construct()
     {
@@ -60,6 +68,11 @@ class ModifyDiskSecurityConfigurationsRequest extends AbstractModel
 
         if (array_key_exists("BackupDeleteDisk",$param) and $param["BackupDeleteDisk"] !== null) {
             $this->BackupDeleteDisk = $param["BackupDeleteDisk"];
+        }
+
+        if (array_key_exists("DefaultEncryption",$param) and $param["DefaultEncryption"] !== null) {
+            $this->DefaultEncryption = new DefaultEncryptionInput();
+            $this->DefaultEncryption->deserialize($param["DefaultEncryption"]);
         }
     }
 }

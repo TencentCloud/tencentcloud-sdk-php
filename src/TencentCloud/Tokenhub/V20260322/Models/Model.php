@@ -32,8 +32,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setDescription(string $Description) 设置<p>模型描述。</p>
  * @method string getSummary() 获取<p>模型概要。</p>
  * @method void setSummary(string $Summary) 设置<p>模型概要。</p>
- * @method string getModelType() 获取<p>模型类型。取值：Text（文本）、Vision（视觉）、Multimodal（多模态）、Speech（语音）、Embedding（向量）。</p><p>枚举值：</p><ul><li>Text： 语言模型</li><li>Vision： 视觉模型</li><li>Multimodal： 多模态模型</li></ul>
- * @method void setModelType(string $ModelType) 设置<p>模型类型。取值：Text（文本）、Vision（视觉）、Multimodal（多模态）、Speech（语音）、Embedding（向量）。</p><p>枚举值：</p><ul><li>Text： 语言模型</li><li>Vision： 视觉模型</li><li>Multimodal： 多模态模型</li></ul>
+ * @method string getModelType() 获取<p>模型类型。取值：Text（文本）、Vision（视觉）、Multimodal（多模态）、Speech（语音）、Embedding（向量）、Tool（多媒体工具）。</p><p>枚举值：</p><ul><li>Text： 语言模型</li><li>Vision： 视觉模型</li><li>Multimodal： 多模态模型</li><li>Speech： 语音模型</li><li>Embedding： 向量模型</li><li>Tool： 多媒体工具</li></ul>
+ * @method void setModelType(string $ModelType) 设置<p>模型类型。取值：Text（文本）、Vision（视觉）、Multimodal（多模态）、Speech（语音）、Embedding（向量）、Tool（多媒体工具）。</p><p>枚举值：</p><ul><li>Text： 语言模型</li><li>Vision： 视觉模型</li><li>Multimodal： 多模态模型</li><li>Speech： 语音模型</li><li>Embedding： 向量模型</li><li>Tool： 多媒体工具</li></ul>
  * @method string getBrand() 获取<p>模型品牌。</p>
  * @method void setBrand(string $Brand) 设置<p>模型品牌。</p>
  * @method ModelImage getModelImage() 获取<p>模型图标。</p>
@@ -42,8 +42,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setProvider(string $Provider) 设置<p>模型供应商。</p>
  * @method string getProviderIntroduction() 获取<p>markdown 原生内容的模型提供方详情</p>
  * @method void setProviderIntroduction(string $ProviderIntroduction) 设置<p>markdown 原生内容的模型提供方详情</p>
- * @method string getStatus() 获取<p>模型状态。取值：online（上线）、offline（下线）。</p><p>枚举值：</p><ul><li>online ： 上线</li><li>pre-offline： 预下线</li><li>discontinued： 停止新购</li><li>maintenance： 维护中</li></ul>
- * @method void setStatus(string $Status) 设置<p>模型状态。取值：online（上线）、offline（下线）。</p><p>枚举值：</p><ul><li>online ： 上线</li><li>pre-offline： 预下线</li><li>discontinued： 停止新购</li><li>maintenance： 维护中</li></ul>
+ * @method string getStatus() 获取<p>模型状态。取值：online（上线）、pre-offline（预下线）、discontinued（停止新购）、maintenance（维护中）、offline（已下线）</p><p>枚举值：</p><ul><li>online ： 上线</li><li>pre-offline： 预下线</li><li>discontinued： 停止新购</li><li>maintenance： 维护中</li><li>offline： 下线</li></ul>
+ * @method void setStatus(string $Status) 设置<p>模型状态。取值：online（上线）、pre-offline（预下线）、discontinued（停止新购）、maintenance（维护中）、offline（已下线）</p><p>枚举值：</p><ul><li>online ： 上线</li><li>pre-offline： 预下线</li><li>discontinued： 停止新购</li><li>maintenance： 维护中</li><li>offline： 下线</li></ul>
  * @method array getTags() 获取<p>标签列表。</p>
  * @method void setTags(array $Tags) 设置<p>标签列表。</p>
  * @method array getModelChargingInfo() 获取<p>计费信息列表。</p>
@@ -96,7 +96,7 @@ class Model extends AbstractModel
     public $Summary;
 
     /**
-     * @var string <p>模型类型。取值：Text（文本）、Vision（视觉）、Multimodal（多模态）、Speech（语音）、Embedding（向量）。</p><p>枚举值：</p><ul><li>Text： 语言模型</li><li>Vision： 视觉模型</li><li>Multimodal： 多模态模型</li></ul>
+     * @var string <p>模型类型。取值：Text（文本）、Vision（视觉）、Multimodal（多模态）、Speech（语音）、Embedding（向量）、Tool（多媒体工具）。</p><p>枚举值：</p><ul><li>Text： 语言模型</li><li>Vision： 视觉模型</li><li>Multimodal： 多模态模型</li><li>Speech： 语音模型</li><li>Embedding： 向量模型</li><li>Tool： 多媒体工具</li></ul>
      */
     public $ModelType;
 
@@ -121,7 +121,7 @@ class Model extends AbstractModel
     public $ProviderIntroduction;
 
     /**
-     * @var string <p>模型状态。取值：online（上线）、offline（下线）。</p><p>枚举值：</p><ul><li>online ： 上线</li><li>pre-offline： 预下线</li><li>discontinued： 停止新购</li><li>maintenance： 维护中</li></ul>
+     * @var string <p>模型状态。取值：online（上线）、pre-offline（预下线）、discontinued（停止新购）、maintenance（维护中）、offline（已下线）</p><p>枚举值：</p><ul><li>online ： 上线</li><li>pre-offline： 预下线</li><li>discontinued： 停止新购</li><li>maintenance： 维护中</li><li>offline： 下线</li></ul>
      */
     public $Status;
 
@@ -177,12 +177,12 @@ class Model extends AbstractModel
      * @param string $DisplayName <p>模型显示名称。</p>
      * @param string $Description <p>模型描述。</p>
      * @param string $Summary <p>模型概要。</p>
-     * @param string $ModelType <p>模型类型。取值：Text（文本）、Vision（视觉）、Multimodal（多模态）、Speech（语音）、Embedding（向量）。</p><p>枚举值：</p><ul><li>Text： 语言模型</li><li>Vision： 视觉模型</li><li>Multimodal： 多模态模型</li></ul>
+     * @param string $ModelType <p>模型类型。取值：Text（文本）、Vision（视觉）、Multimodal（多模态）、Speech（语音）、Embedding（向量）、Tool（多媒体工具）。</p><p>枚举值：</p><ul><li>Text： 语言模型</li><li>Vision： 视觉模型</li><li>Multimodal： 多模态模型</li><li>Speech： 语音模型</li><li>Embedding： 向量模型</li><li>Tool： 多媒体工具</li></ul>
      * @param string $Brand <p>模型品牌。</p>
      * @param ModelImage $ModelImage <p>模型图标。</p>
      * @param string $Provider <p>模型供应商。</p>
      * @param string $ProviderIntroduction <p>markdown 原生内容的模型提供方详情</p>
-     * @param string $Status <p>模型状态。取值：online（上线）、offline（下线）。</p><p>枚举值：</p><ul><li>online ： 上线</li><li>pre-offline： 预下线</li><li>discontinued： 停止新购</li><li>maintenance： 维护中</li></ul>
+     * @param string $Status <p>模型状态。取值：online（上线）、pre-offline（预下线）、discontinued（停止新购）、maintenance（维护中）、offline（已下线）</p><p>枚举值：</p><ul><li>online ： 上线</li><li>pre-offline： 预下线</li><li>discontinued： 停止新购</li><li>maintenance： 维护中</li><li>offline： 下线</li></ul>
      * @param array $Tags <p>标签列表。</p>
      * @param array $ModelChargingInfo <p>计费信息列表。</p>
      * @param ModelSpec $ModelSpec <p>模型规格。</p>

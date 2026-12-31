@@ -20,14 +20,18 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeDiskSecurityConfigurations请求参数结构体
  *
-
+ * @method array getConfigurationTypes() 获取<p>额外返回的配置类型列表；当前唯一合法值为 DEFAULT_ENCRYPTION。只选择额外返回的配置，不过滤两个旧列表。</p>
+ * @method void setConfigurationTypes(array $ConfigurationTypes) 设置<p>额外返回的配置类型列表；当前唯一合法值为 DEFAULT_ENCRYPTION。只选择额外返回的配置，不过滤两个旧列表。</p>
  */
 class DescribeDiskSecurityConfigurationsRequest extends AbstractModel
 {
-
+    /**
+     * @var array <p>额外返回的配置类型列表；当前唯一合法值为 DEFAULT_ENCRYPTION。只选择额外返回的配置，不过滤两个旧列表。</p>
+     */
+    public $ConfigurationTypes;
 
     /**
-
+     * @param array $ConfigurationTypes <p>额外返回的配置类型列表；当前唯一合法值为 DEFAULT_ENCRYPTION。只选择额外返回的配置，不过滤两个旧列表。</p>
      */
     function __construct()
     {
@@ -42,6 +46,8 @@ class DescribeDiskSecurityConfigurationsRequest extends AbstractModel
         if ($param === null) {
             return;
         }
-
+        if (array_key_exists("ConfigurationTypes",$param) and $param["ConfigurationTypes"] !== null) {
+            $this->ConfigurationTypes = $param["ConfigurationTypes"];
+        }
     }
 }

@@ -20,24 +20,31 @@ use TencentCloud\Common\AbstractModel;
 /**
  * DescribeDiskSecurityConfigurations返回参数结构体
  *
- * @method array getBindAutoSnapshotPolicy() 获取默认绑定定期快照策略的可用区集合
- * @method void setBindAutoSnapshotPolicy(array $BindAutoSnapshotPolicy) 设置默认绑定定期快照策略的可用区集合
- * @method array getBackupDeleteDisk() 获取默认执行被动销毁时快照备份的可用区集合
- * @method void setBackupDeleteDisk(array $BackupDeleteDisk) 设置默认执行被动销毁时快照备份的可用区集合
+ * @method array getBindAutoSnapshotPolicy() 获取<p>默认绑定定期快照策略的可用区集合</p>
+ * @method void setBindAutoSnapshotPolicy(array $BindAutoSnapshotPolicy) 设置<p>默认绑定定期快照策略的可用区集合</p>
+ * @method array getBackupDeleteDisk() 获取<p>默认执行被动销毁时快照备份的可用区集合</p>
+ * @method void setBackupDeleteDisk(array $BackupDeleteDisk) 设置<p>默认执行被动销毁时快照备份的可用区集合</p>
+ * @method DefaultEncryption getDefaultEncryption() 获取<p>当前请求地域的默认加密配置。ConfigurationTypes 包含 DEFAULT_ENCRYPTION、主账号命中白名单且成功读取地域配置时返回。未请求该配置、主账号未命中白名单或读取地域配置失败时，响应省略此字段，两个原有配置列表照常返回。只有明确返回 State=DISABLED 才表示本地域已关闭默认加密。已关闭时的返回示例：{&quot;State&quot;:&quot;DISABLED&quot;,&quot;KmsKeyId&quot;:&quot;&quot;}。</p>
+ * @method void setDefaultEncryption(DefaultEncryption $DefaultEncryption) 设置<p>当前请求地域的默认加密配置。ConfigurationTypes 包含 DEFAULT_ENCRYPTION、主账号命中白名单且成功读取地域配置时返回。未请求该配置、主账号未命中白名单或读取地域配置失败时，响应省略此字段，两个原有配置列表照常返回。只有明确返回 State=DISABLED 才表示本地域已关闭默认加密。已关闭时的返回示例：{&quot;State&quot;:&quot;DISABLED&quot;,&quot;KmsKeyId&quot;:&quot;&quot;}。</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
 class DescribeDiskSecurityConfigurationsResponse extends AbstractModel
 {
     /**
-     * @var array 默认绑定定期快照策略的可用区集合
+     * @var array <p>默认绑定定期快照策略的可用区集合</p>
      */
     public $BindAutoSnapshotPolicy;
 
     /**
-     * @var array 默认执行被动销毁时快照备份的可用区集合
+     * @var array <p>默认执行被动销毁时快照备份的可用区集合</p>
      */
     public $BackupDeleteDisk;
+
+    /**
+     * @var DefaultEncryption <p>当前请求地域的默认加密配置。ConfigurationTypes 包含 DEFAULT_ENCRYPTION、主账号命中白名单且成功读取地域配置时返回。未请求该配置、主账号未命中白名单或读取地域配置失败时，响应省略此字段，两个原有配置列表照常返回。只有明确返回 State=DISABLED 才表示本地域已关闭默认加密。已关闭时的返回示例：{&quot;State&quot;:&quot;DISABLED&quot;,&quot;KmsKeyId&quot;:&quot;&quot;}。</p>
+     */
+    public $DefaultEncryption;
 
     /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -45,8 +52,9 @@ class DescribeDiskSecurityConfigurationsResponse extends AbstractModel
     public $RequestId;
 
     /**
-     * @param array $BindAutoSnapshotPolicy 默认绑定定期快照策略的可用区集合
-     * @param array $BackupDeleteDisk 默认执行被动销毁时快照备份的可用区集合
+     * @param array $BindAutoSnapshotPolicy <p>默认绑定定期快照策略的可用区集合</p>
+     * @param array $BackupDeleteDisk <p>默认执行被动销毁时快照备份的可用区集合</p>
+     * @param DefaultEncryption $DefaultEncryption <p>当前请求地域的默认加密配置。ConfigurationTypes 包含 DEFAULT_ENCRYPTION、主账号命中白名单且成功读取地域配置时返回。未请求该配置、主账号未命中白名单或读取地域配置失败时，响应省略此字段，两个原有配置列表照常返回。只有明确返回 State=DISABLED 才表示本地域已关闭默认加密。已关闭时的返回示例：{&quot;State&quot;:&quot;DISABLED&quot;,&quot;KmsKeyId&quot;:&quot;&quot;}。</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -68,6 +76,11 @@ class DescribeDiskSecurityConfigurationsResponse extends AbstractModel
 
         if (array_key_exists("BackupDeleteDisk",$param) and $param["BackupDeleteDisk"] !== null) {
             $this->BackupDeleteDisk = $param["BackupDeleteDisk"];
+        }
+
+        if (array_key_exists("DefaultEncryption",$param) and $param["DefaultEncryption"] !== null) {
+            $this->DefaultEncryption = new DefaultEncryption();
+            $this->DefaultEncryption->deserialize($param["DefaultEncryption"]);
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {

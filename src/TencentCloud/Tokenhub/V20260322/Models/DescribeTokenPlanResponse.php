@@ -30,8 +30,8 @@ use TencentCloud\Common\AbstractModel;
  * @method void setUin(string $Uin) 设置<p>主账号 UIN。</p>
  * @method string getStatus() 获取<p>状态。取值：enable（启用）、disable（停用）。</p>
  * @method void setStatus(string $Status) 设置<p>状态。取值：enable（启用）、disable（停用）。</p>
- * @method string getStopReason() 获取<p>关停原因。取值：取值：NORMAL（套餐正常）、ISOLATED（隔离/欠费）、FROZEN（冻结）、EXHAUSTED（额度耗尽）、DESTROYED（已销毁）。</p>
- * @method void setStopReason(string $StopReason) 设置<p>关停原因。取值：取值：NORMAL（套餐正常）、ISOLATED（隔离/欠费）、FROZEN（冻结）、EXHAUSTED（额度耗尽）、DESTROYED（已销毁）。</p>
+ * @method string getStopReason() 获取<p>关停原因。取值：NORMAL（套餐正常）、ISOLATED（隔离/欠费）、FROZEN（冻结）、EXHAUSTED（额度耗尽）、DESTROYED（已销毁）。</p>
+ * @method void setStopReason(string $StopReason) 设置<p>关停原因。取值：NORMAL（套餐正常）、ISOLATED（隔离/欠费）、FROZEN（冻结）、EXHAUSTED（额度耗尽）、DESTROYED（已销毁）。</p>
  * @method integer getApiKeyMax() 获取<p>可创建APIKey 上限。</p>
  * @method void setApiKeyMax(integer $ApiKeyMax) 设置<p>可创建APIKey 上限。</p>
  * @method string getPrepayResourceID() 获取<p>云计费预付费资源包 ID。</p>
@@ -91,7 +91,7 @@ class DescribeTokenPlanResponse extends AbstractModel
     public $Status;
 
     /**
-     * @var string <p>关停原因。取值：取值：NORMAL（套餐正常）、ISOLATED（隔离/欠费）、FROZEN（冻结）、EXHAUSTED（额度耗尽）、DESTROYED（已销毁）。</p>
+     * @var string <p>关停原因。取值：NORMAL（套餐正常）、ISOLATED（隔离/欠费）、FROZEN（冻结）、EXHAUSTED（额度耗尽）、DESTROYED（已销毁）。</p>
      */
     public $StopReason;
 
@@ -176,7 +176,7 @@ class DescribeTokenPlanResponse extends AbstractModel
      * @param string $AppId <p>主账号 APP ID。</p>
      * @param string $Uin <p>主账号 UIN。</p>
      * @param string $Status <p>状态。取值：enable（启用）、disable（停用）。</p>
-     * @param string $StopReason <p>关停原因。取值：取值：NORMAL（套餐正常）、ISOLATED（隔离/欠费）、FROZEN（冻结）、EXHAUSTED（额度耗尽）、DESTROYED（已销毁）。</p>
+     * @param string $StopReason <p>关停原因。取值：NORMAL（套餐正常）、ISOLATED（隔离/欠费）、FROZEN（冻结）、EXHAUSTED（额度耗尽）、DESTROYED（已销毁）。</p>
      * @param integer $ApiKeyMax <p>可创建APIKey 上限。</p>
      * @param string $PrepayResourceID <p>云计费预付费资源包 ID。</p>
      * @param string $Creator <p>创建人，子账号创建的套餐将展示子账号UIN。</p>

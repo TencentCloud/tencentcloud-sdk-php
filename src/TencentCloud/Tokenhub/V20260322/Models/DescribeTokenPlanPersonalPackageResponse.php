@@ -26,12 +26,12 @@ use TencentCloud\Common\AbstractModel;
  * @method void setPackageStatus(string $PackageStatus) 设置<p>套餐状态。取值：active（生效中）、processing（处理中）、failed（创建失败）、isolated（隔离/欠费）、destroyed（已销毁）、used_up（额度用尽）、stopped（已停止）、unpurchased（未购买）。</p>
  * @method string getResourceId() 获取<p>计费资源ID</p>
  * @method void setResourceId(string $ResourceId) 设置<p>计费资源ID</p>
- * @method string getTotalCredits() 获取<p>总额度。</p>
- * @method void setTotalCredits(string $TotalCredits) 设置<p>总额度。</p>
- * @method string getTotalUsed() 获取<p>已使用额度。</p>
- * @method void setTotalUsed(string $TotalUsed) 设置<p>已使用额度。</p>
- * @method string getCycleCredits() 获取<p>单周期额度。</p>
- * @method void setCycleCredits(string $CycleCredits) 设置<p>单周期额度。</p>
+ * @method string getTotalCredits() 获取<p>总额度，计量单位：积分（Credits）。</p>
+ * @method void setTotalCredits(string $TotalCredits) 设置<p>总额度，计量单位：积分（Credits）。</p>
+ * @method string getTotalUsed() 获取<p>已使用额度，计量单位：积分（Credits）。</p>
+ * @method void setTotalUsed(string $TotalUsed) 设置<p>已使用额度，计量单位：积分（Credits）。</p>
+ * @method string getCycleCredits() 获取<p>单周期额度，计量单位：积分（Credits）。</p>
+ * @method void setCycleCredits(string $CycleCredits) 设置<p>单周期额度，计量单位：积分（Credits）。</p>
  * @method integer getTotalCycles() 获取<p>总周期数。</p>
  * @method void setTotalCycles(integer $TotalCycles) 设置<p>总周期数。</p>
  * @method integer getCurrentCycle() 获取<p>当前周期序号。</p>
@@ -52,6 +52,10 @@ use TencentCloud\Common\AbstractModel;
  * @method void setInputToken(integer $InputToken) 设置<p>输入token数</p><p>单位：token</p>
  * @method integer getCacheToken() 获取<p>缓存命中token数</p><p>单位：token</p>
  * @method void setCacheToken(integer $CacheToken) 设置<p>缓存命中token数</p><p>单位：token</p>
+ * @method integer getCacheWrite5mToken() 获取<p>写缓存（5 分钟 TTL）Token 用量</p>
+ * @method void setCacheWrite5mToken(integer $CacheWrite5mToken) 设置<p>写缓存（5 分钟 TTL）Token 用量</p>
+ * @method integer getCacheWrite1hToken() 获取<p>写缓存（1 小时 TTL）Token 用量</p>
+ * @method void setCacheWrite1hToken(integer $CacheWrite1hToken) 设置<p>写缓存（1 小时 TTL）Token 用量</p>
  * @method string getRequestId() 获取唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  * @method void setRequestId(string $RequestId) 设置唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
  */
@@ -73,17 +77,17 @@ class DescribeTokenPlanPersonalPackageResponse extends AbstractModel
     public $ResourceId;
 
     /**
-     * @var string <p>总额度。</p>
+     * @var string <p>总额度，计量单位：积分（Credits）。</p>
      */
     public $TotalCredits;
 
     /**
-     * @var string <p>已使用额度。</p>
+     * @var string <p>已使用额度，计量单位：积分（Credits）。</p>
      */
     public $TotalUsed;
 
     /**
-     * @var string <p>单周期额度。</p>
+     * @var string <p>单周期额度，计量单位：积分（Credits）。</p>
      */
     public $CycleCredits;
 
@@ -138,6 +142,16 @@ class DescribeTokenPlanPersonalPackageResponse extends AbstractModel
     public $CacheToken;
 
     /**
+     * @var integer <p>写缓存（5 分钟 TTL）Token 用量</p>
+     */
+    public $CacheWrite5mToken;
+
+    /**
+     * @var integer <p>写缓存（1 小时 TTL）Token 用量</p>
+     */
+    public $CacheWrite1hToken;
+
+    /**
      * @var string 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     public $RequestId;
@@ -146,9 +160,9 @@ class DescribeTokenPlanPersonalPackageResponse extends AbstractModel
      * @param string $ProductType <p>产品类型。</p>
      * @param string $PackageStatus <p>套餐状态。取值：active（生效中）、processing（处理中）、failed（创建失败）、isolated（隔离/欠费）、destroyed（已销毁）、used_up（额度用尽）、stopped（已停止）、unpurchased（未购买）。</p>
      * @param string $ResourceId <p>计费资源ID</p>
-     * @param string $TotalCredits <p>总额度。</p>
-     * @param string $TotalUsed <p>已使用额度。</p>
-     * @param string $CycleCredits <p>单周期额度。</p>
+     * @param string $TotalCredits <p>总额度，计量单位：积分（Credits）。</p>
+     * @param string $TotalUsed <p>已使用额度，计量单位：积分（Credits）。</p>
+     * @param string $CycleCredits <p>单周期额度，计量单位：积分（Credits）。</p>
      * @param integer $TotalCycles <p>总周期数。</p>
      * @param integer $CurrentCycle <p>当前周期序号。</p>
      * @param integer $RemainCycles <p>剩余周期数。</p>
@@ -159,6 +173,8 @@ class DescribeTokenPlanPersonalPackageResponse extends AbstractModel
      * @param integer $OutputToken <p>输出token数</p><p>单位：tokens</p>
      * @param integer $InputToken <p>输入token数</p><p>单位：token</p>
      * @param integer $CacheToken <p>缓存命中token数</p><p>单位：token</p>
+     * @param integer $CacheWrite5mToken <p>写缓存（5 分钟 TTL）Token 用量</p>
+     * @param integer $CacheWrite1hToken <p>写缓存（1 小时 TTL）Token 用量</p>
      * @param string $RequestId 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
      */
     function __construct()
@@ -236,6 +252,14 @@ class DescribeTokenPlanPersonalPackageResponse extends AbstractModel
 
         if (array_key_exists("CacheToken",$param) and $param["CacheToken"] !== null) {
             $this->CacheToken = $param["CacheToken"];
+        }
+
+        if (array_key_exists("CacheWrite5mToken",$param) and $param["CacheWrite5mToken"] !== null) {
+            $this->CacheWrite5mToken = $param["CacheWrite5mToken"];
+        }
+
+        if (array_key_exists("CacheWrite1hToken",$param) and $param["CacheWrite1hToken"] !== null) {
+            $this->CacheWrite1hToken = $param["CacheWrite1hToken"];
         }
 
         if (array_key_exists("RequestId",$param) and $param["RequestId"] !== null) {
